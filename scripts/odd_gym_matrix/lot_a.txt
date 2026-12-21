@@ -1,0 +1,82 @@
+# ID / Vietnamese title / payoff cover offset from final scene (seconds) / loop match
+# Three scene lines per film. Each clause is an individual wordless beat.
+001 / Quả tạ nhút nhát / 3 / Match the near black edge of the tilted mirror to the pillar wipe in the opening.
+Tạ chao một đầu ngay trước mũi giày A | A cúi với tay, tạ lăn sau cột | A khựng lại; một đầu tạ ló ra
+A kéo gương vào tầm tạ | Tạ nghiêng nhẹ nhìn gương | A lùi, bàn tay còn giữ mép gương | Tạ lăn khỏi cột từng chút | B nhìn thấy và kéo ghế khỏi lối lăn | Chân ghế sượt sàn; tạ đứng sững | B ngồi, để lối giữa thông thoáng | Tạ lại lăn tới và dừng trước gương
+A chỉ nhấc gương lên cao | Tạ rướn một đầu để giữ hình trong gương | Tạ tự giơ cả hai đầu tạo dáng; B há miệng | A và B cùng nghiêng người theo dáng tạ | A nghiêng cạnh tối gương phủ khung hình
+002 / Máy chạy có kế hoạch / 4 / End with B's shoe on the rolled mat edge, matching the opening footfall on the belt.
+B đặt giày lên đầu băng | Mép băng đội cong lên dưới chân B | B dang tay giữ thăng bằng khi băng mở thêm
+B chạy theo nhánh thứ nhất | A chạy theo nhưng nhánh vút sang phía đối diện | B nhảy qua một nếp băng | Nhánh thứ hai cuốn dưới chân A | A đáp vào nhánh kế, nhìn về B | B quay lại khi nhánh thứ ba đổi hướng | Hai người đuổi theo cùng một đường | Đường cuối trở lại sát máy chạy
+B nhảy khỏi băng trước khi nó rút | A bước xuống bên cạnh; băng tự cuộn | Sàn cuộn lại thành tấm thảm nhỏ | A và B ngồi thở dốc trên thảm | B đưa chân ra, mép thảm ngang đúng vệt băng đầu
+021 / Góc phòng biết nảy / 4 / A fresh toss crosses the same corner line at the same height as the opening ball.
+Bóng mềm lao về góc phòng | Bóng bẹt khi chạm tường rồi bật dựng | A thụt tay trước cú bật thẳng đứng
+A nhặt bóng và thử thả thẳng xuống | Bóng bật xiên qua vai A | A thử hướng ngang từ gần sàn | Bóng lại bật, lần này quay ngược | B cúi nhìn khoảng giỏ sau mép tường | A đưa tay định chắn bóng | B chỉ cho A vệt góc còn trống | A thử một cú lăn thấp hơn
+B xoay miệng giỏ vào đường nảy | Bóng bẹt ở góc lần nữa | Bóng bật qua mép che, lọt giỏ | Hai người nhìn vào giỏ rồi cười | A lấy bóng và ném qua vệt góc đầu
+022 / Chiếc lông vũ nặng trịch / 4 / A dark box edge wipes to the scale tray as the feather comes down.
+Lông vũ đáp nhẹ vào một đĩa cân | Đĩa sụp thấp, cánh tay cân bật mạnh | A giật mình đưa hai tay đỡ bên nhẹ
+A đặt một vật nhẹ lên đĩa trống | Đĩa gần như không nhúc nhích | A chồng một vật nữa và cúi kiểm tra | Chồng đồ chao, B đưa tay chặn | B mở chiếc hộp rỗng để A nhìn vào | Hộp đi ngang dưới lông; bóng lông đi vào hộp | B khép nắp và nhấc hộp bằng hai tay | A dọn đĩa cân để B đặt hộp
+Hộp chạm đĩa đối diện lông vũ | Cân xoay ngược lần đầu | Kim dừng giữa; B hé nắp lộ bóng lông | A nhìn lông rồi nhìn bóng, mỉm cười | Hộp sẫm đi ngang ống kính, che mép cân
+041 / Chổi cúi chào / 3 / The broom returns to its opening upright mark and begins the same bow.
+Chổi đứng thẳng cạnh vệt bụi | Cán chổi gập xuống cúi chào | A ngừng đưa tay nhấc chổi
+A chỉ đống bụi trên sàn | Chổi quét ngắn ngang vệt đầu | B theo dõi từ phía kia | Chổi lướt vòng thứ nhất, bụi dồn thành đuôi | A nhấc chân nhường đường chổi | Chổi cong ngược thành vòng thứ hai | B nghiêng người nhìn theo chữ S trên sàn | Chổi dừng tạo dáng, còn một nhúm bụi
+B vỗ tay; chổi nghiêng cảm ơn | A liếc xuống nhúm bụi sót | Chổi tự quay lại gom nốt bụi | B hạ tay, A nhường lại vạch đầu | Cán trở về thẳng rồi bắt đầu cúi như đầu phim
+042 / Chiếc mũ muốn có việc / 4 / Pan past the shelf's upright edge and re-enter on A's hat before the jump.
+Mũ nấc lên trên đầu A | Mũ tự nhảy khỏi đầu, đáp lên kệ | A sờ đầu trống rồi nhìn lên
+A đặt mũ thẳng trên kệ; mũ lắc | A nghiêng vành dựa vào thành kệ | Mũ bật trở lại ngang mặt kệ | B đưa một món nhỏ đặt vào lòng mũ | Vành mũ hạ xuống như mép khay | A đặt món thứ hai, mũ đỡ chắc | B che mắt trước một dải nắng rọi chậu | A lấy đồ ra, B đưa tay nhận mũ
+B mang mũ tới chậu, vừa tầm lá | Mũ nghiêng trên miệng chậu như mái nhỏ | Vệt nắng rút khỏi lá; mũ đứng yên | A nhìn B, cả hai bỏ tay khỏi mũ | Lia sát trụ kệ cho mép gỗ che hết hình
+061 / Cú đập tay bị hiểu nhầm / 3 / The final palm separates in the same orientation as A's opening palm.
+A nâng bàn tay mở ngang mặt | B nhìn chệch xuống mép cốc | B chụp đỡ cốc, A giữ tay giữa không
+A đưa cả hai tay lên để làm rõ | B nhét khăn vào bàn tay thứ nhất | A nhìn khăn; B nghĩ còn một bàn tay rảnh | B trao cốc vào bàn tay kia | A giữ khăn và cốc, nhíu mày | A đặt cả hai xuống và giơ lại một tay | B vừa muốn nhấc khăn lại vừa chần chừ | A nhìn thẳng vào bàn tay B
+A xoay lòng bàn tay hướng vào B | B đặt khăn xuống và mở lòng bàn tay | Hai bàn tay chạm nhau ở giữa | A và B cười, cốc đứng yên bên dưới | Hai lòng bàn tay tách ra; giữ A đúng góc lúc mở đầu
+062 / Hai bước làm hòa / 3 / The picture edges match across the cut with A's elbow approaching again.
+Khuỷu A chạm cạnh khung | Bức hình nghiêng khỏi móc | B quay lại vừa lúc A chìa hai tay đỡ
+A nâng góc trái, góc phải hạ | A chạy sang góc phải | Góc trái tụt trở lại khi A buông | B giữ giá để nó khỏi rung | A nhấc một cạnh lần nữa, liếc sang B | B đưa tay đỡ cạnh còn lại | Hai người chỉnh lệch nhịp và dừng | A gật đầu, B hạ cùng lúc với A
+Hai cạnh khung về ngang và đứng yên | A mở tay sau cạnh khung | B chạm tay A từ phía đối diện | Cả hai lùi một bước, bức hình còn cân đối | Giữ mép khung, khuỷu A lại đi vào trục cắt
+081 / Cánh cửa biết co / 4 / One tall doorpost fills the frame, matching the tall opening post.
+A bước về khung cửa đang cao | Đỉnh cửa co xuống trước mặt A | A cúi mà vẫn không lọt
+B thử đi vòng qua ô thứ nhất | B bước vào ô thứ hai; cửa lại co | A đặt cọc cạnh cửa làm mốc | A so đỉnh cọc với đỉnh cửa | B dựng cọc thứ hai đối xứng | A bước thử vào giữa hai cọc; cửa không hạ thêm | B dịch cọc sang bên để lộ khoảng rộng | Cả hai nhìn nhau từ hai bên lối
+A và B đẩy hai cọc ngang ra ngoài | Lối giữa mở rộng; khung không đuổi theo | Hai người bước qua ngang hàng | Cả hai ngoái nhìn lối đã mở | Lia sát cọc dựng thẳng để ghép với trụ cao ban đầu
+082 / Cây cầu ba bước / 4 / End on a descending shoe over the same board grain as the first step.
+A hạ chân lên tấm ván đầu | Hai tấm kế đổi vị trí cạnh nhau | A nhấc chân lại khi tấm đầu dịch nốt
+B thử gõ chân từ bờ đối diện | Tấm giữa trượt theo một nhịp | A đưa chân ra nhưng chờ, chưa đặt xuống | Tấm gần A đột ngột trượt ngược | B chỉ tấm không dịch, A bước đúng nhịp | A dừng giữa cầu trong tư thế giữ thăng bằng | B kéo ván ngoài vào vị trí tấm giữa | A đổi tấm còn lại, giữ chân trên tấm đứng yên
+Ba tấm vào đúng thứ tự, khe cầu khép lại | B thử từng bước từ cuối | A đặt chân lên bờ và quay đón B | B tới bờ, hai người thả vai | Cận giày hạ lên vân ván trùng cú bước đầu
+101 / Nút bấm đẻ nút bấm / 4 / The control-board press finishes on the same finger and button silhouette as frame zero.
+Ngón tay A hạ trên nút giữa | Nút bên trái nhô lên bên cạnh | Nút bên phải mọc theo; A rút tay
+B nhặt một nút và đặt vào bảng | Nút không khớp rãnh, B lắc đầu | A xoay nút trên tay để lộ cạnh khác | B thử hình khác ở khe thứ hai | Nút bật ra, A đỡ lấy | A đặt nút tròn vào đúng rãnh | B trượt hai nút còn lại vào hai ô | Cả hai chờ khe cuối còn trống
+Nút cuối cùng nhô lên ngay dưới ngón A | B đẩy nó vào khe, bảng liền mặt | A ấn nhẹ và đèn chung bật | B đưa bảng về giữa để hai người cùng với | Cận ngón hạ xuống nút giữa đúng vị trí mở đầu
+102 / Máy làm bản sao tí hon / 4 / Follow a miniature box into foreground to match the opening full-size box.
+A đẩy hộp vuông vào miệng máy | Hộp cực nhỏ lọt ra đầu kia | B cúi xuống cạnh hộp để so kích thước
+A đặt một món cao lên băng vào | B hứng bản sao rồi đặt đứng | Một vật bè theo vào; bản sao trượt rộng | B xoay bản sao thành chân đế | A đưa thêm hộp qua máy | B xếp hộp bé thành hai tầng | A chỉ khoảng trống giữa các mô hình | B dịch hai mô hình để mở một lối nhìn rõ
+B dựng bản sao thành cụm hình chỉ hướng | A bước theo hướng cụm biển | B đặt hộp nhỏ đầu tiên lên mốc dẫn đường | A quay lại gật đầu với B | Lia bám mặt hộp bé cho đầy khung rồi ghép hộp lớn
+121 / Góc vuông biến mất / 4 / A passing square edge matches the first tile edge and exposes the corner again.
+Tấm vuông trượt vào trước A | Mép dừng ngay chỗ một góc khuyết | A đưa ngón tay qua khoảng trống
+B đưa mảnh dài sát chỗ khuyết | A lắc đầu khi mảnh vượt quá cạnh | B xoay mảnh lần nữa, vệt bóng lệch | A đặt hai đạo cụ sát nhau để so bóng | B thử một mảnh nhỏ, còn hở một cạnh | A kéo hai vật sát hơn, để lại khoảng trống vuông | B nghiêng đầu nhận ra biên khoảng trống | A đẩy tấm khuyết về phía khoảng trống
+B chỉ góc âm nằm giữa hai vật | A trượt mảnh theo đúng biên vừa thấy | Mảnh khớp góc, cạnh vuông liền lại | B rút tay để lộ hình trọn vẹn | Một mép vuông đi qua ống kính, ghép với mép tấm đầu
+122 / Ổ khóa của cái bóng / 4 / The lid casts the same keyhole-shaped dark patch as the opening.
+A đưa chìa vào ổ, chìa mắc ngoài | Bật lại một tiếng, A kéo chìa ra | Bóng của chìa vừa khít ngay bên cạnh
+A xoay chìa nửa vòng dưới đèn | Bóng dài ra, không còn vừa | B đỡ ổ cao hơn; A hạ chìa | Bóng đi ngang miệng ổ rồi trượt mất | B giữ ổ cố định bằng hai tay | A nghiêng chìa chậm, so hai mép bóng | Một nét bóng khớp cạnh trên | A hạ cổ tay để nét cuối trùng với ổ
+Bóng chìa chui vừa khít vào ổ | A nhích cổ tay; nắp hộp bật mở | B nhìn thấy một bóng hình mới trong hộp | Hai người lùi đầu để bóng hiện rõ | Nắp đổ vệt tối vào đúng vị trí ổ khóa đầu
+141 / Chiếc trống biết đáp lời / 4 / The last surprise tap leaves A's fingertip in the frame-zero position for the same call.
+A gõ một nhịp ở mặt trống | Mặt trống bật hai vòng sóng liên tiếp | A nhấc tay, ngạc nhiên vì trống vẫn đáp
+B thử gõ nhịp ba bằng ba chạm rõ | Vòng sóng đi ra theo ba lần tiếp xúc | Cả hai ngừng tay, chờ | Trống đáp đúng một nhịp nhỏ | A và B nhìn nhau rồi chia hai bên trống | A gõ nhẹ, B thêm một tiếng cao | Trống đợi lâu hơn một phách | B nhấc tay ra hiệu cho A bắt lại nhịp
+A và B gõ nối nhau, vòng sóng không chồng hẳn | Trống lặp hai nốt của hai bạn | Cả hai buông tay đúng khoảng lặng | Trống tự chen một nhịp cuối, cả hai bật cười | Tay A về sát mặt trống đúng tư thế mở đầu
+142 / Điệu nhảy của ghế đàn / 4 / Match the final chair leg touching its round mark to the first impact.
+Một chân ghế chạm sàn, dấu tròn hiện | Ghế nghiêng sang chân khác; dấu đổi hình | A nghiêng đầu, nhìn từ chân ghế này sang chân kia
+A đẩy ghế đến góc đầu hình vuông | B đánh dấu chỗ chạm bằng đĩa tròn | A đẩy ngang đến góc thứ hai | B đặt dấu khác, ghế phát âm cao hơn | A nắn hướng ghế, chạm góc thứ ba | B gõ một tiếng theo dấu thứ ba | Hai người đưa ghế tới góc cuối | B chỉ trên bốn dấu theo thứ tự
+A và B đẩy ghế qua bốn dấu liên tiếp | Mỗi góc bật một vòng chuyển động ngắn | Ghế về góc đầu, cả hai cùng ngồi | Ghế chạm cả bốn chân như một hợp âm | Cận một chân qua dấu tròn, ghép cú chạm đầu
+161 / Cuộc diễu hành mũ giấy / 4 / A paper hull crossing the lens matches the oversized paper brim.
+A gập chiếc mũ giấy quá to | Vành mũ tụt che cả mặt | A đưa hai tay mò mép bàn
+B gấp mảnh giấy nhỏ hơn | B thử chồng mũ nhỏ lên mũ to | Mũ nhỏ lọt vào, mũ to rũ xuống | A nhấc cả hai khỏi đầu, trải lên bàn | B chỉ một đường gấp trùng nhau | A bóp hai nếp lại thành mũi giấy | B bẻ nếp chiếc còn lại theo mẫu | Cả hai đặt hai hình cạnh nhau
+Hai chiếc mũ gập xuống thành hai thuyền giấy | B đẩy thuyền nhỏ dọc một cạnh bàn | A trượt thuyền lớn theo, cả hai vượt nhau | Hai người chồm xem vạch đích bên mép bàn | Mũi thuyền lớn lướt qua che hình như vành mũ
+162 / Chiếc chậu cây bé xíu / 4 / Return to a single water drop poised over the same rim as frame zero.
+A tưới một giọt vào chậu | Mầm vươn lệch hẳn ra ngoài miệng | A giữ bình giữa không, nhìn theo ngọn
+B xoay chậu về phía sáng | Mầm vẫn sà xuống tại mép chậu | A kê mẩu giấy mềm dưới lá | Giấy cong theo trọng lượng của lá | B xoay thêm một chút, dải sáng tới gốc | A nâng giấy lên để mầm hướng theo sáng | B ngừng xoay; lá thứ hai khẽ nhô | A rút giấy thật chậm khỏi lá
+Mầm tự đứng đúng phía dải sáng | Hai lá mở đối nhau như hai bàn tay | A vẫy lại; lá rung nhẹ | B hạ tay khỏi chậu và mỉm cười | Một giọt còn lại treo ngay trên miệng chậu
+181 / Lá cờ nhỏ trên đồi / 4 / Carry the first flag's flutter across the cut with a matching fabric angle.
+A cắm cờ giấy lên đỉnh khối | Khối nghiêng, cán cờ đổ theo | A giữ cán mà khối vẫn lắc
+B mang miếng đệm tới sát chân khối | A nhấc một góc, B chèn nửa đệm | Cờ dựng hơn nhưng nghiêng sang hướng khác | A đổi tay đỡ cán | B kéo đệm sâu thêm dưới chân | A dịch khối lên chính giữa đệm | B rút tay, khối nhún một lần | A thả cán và đợi vệt cờ ngừng lắc
+Cờ đứng vững trên đồi nhỏ | B lấy cờ thứ hai từ dưới đệm | A và B đặt cờ mới bên cạnh cờ đầu | Hai lá cờ phất nhẹ cùng hướng | Cận lá cờ đầu bay đúng góc của cú cắm
+182 / Cơ hội thứ hai cho đồ chơi / 4 / A big wheel rolls past camera to match the detached wheel in the opener.
+Đồ chơi chạm sàn và nảy một nhịp | Một bánh nhỏ bật khỏi trục | B chụp hụt bánh lăn qua chân
+A nhặt đồ chơi và dựng thẳng | B đưa mảnh vuông vào cạnh trục | Mảnh vuông kẹt, thân đồ chơi lại nghiêng | A thử miếng nhỏ tròn, trục còn hở | B tìm một bánh lớn và lăn thử bên cạnh | A giữ thân, B áp bánh lớn vào trục | Bánh lớn ăn khớp một bên | A lấy bánh lớn thứ hai, B xoay thân để lộ đầu trục
+Hai bánh lớn khớp và đứng cân | A thả tay, B đẩy nhẹ thân xe | Xe chạy thẳng qua chỗ bánh cũ rơi | Hai người đuổi theo bằng vài bước ngắn | Cận bánh lăn sát ống kính cùng hướng bánh rời

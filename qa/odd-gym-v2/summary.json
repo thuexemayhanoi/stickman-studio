@@ -1,0 +1,28 @@
+{
+  "total": 113,
+  "counts": {
+    "character": 20,
+    "background": 10,
+    "prop": 28,
+    "motion": 14,
+    "vfx": 3,
+    "sfx": 38
+  },
+  "pass": 113,
+  "fail": 0,
+  "minimum_technical_score": 10,
+  "human_visual_score": "UNSCORED",
+  "extra_checks": {
+    "layer_completeness": 10,
+    "cycle_closure": 14,
+    "planted_feet": 14,
+    "loop_seam": 28
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "pillow": "13.0.0",
+    "zlib": "1.3.2",
+    "zlib_build": "1.3.2"
+  },
+  "note": "Compare preview SHA-256 only in the same runtime."
+}

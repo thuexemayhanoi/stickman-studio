@@ -59,3 +59,59 @@ The rig's center of mass and grounded support are animation proxies, not a Newto
 
 
 Runtime smoke: 269 concrete IDs exercised via production rendering or the production sound synthesizer. Run `python -m qa.runtime_coverage` to repeat; see `qa/evidence/v2/asset-runtime.json` for each generated hash. This does not render an episode or award visual points.
+
+## CP-MATRIX-V2 · Odd Gym assets và ma trận
+
+Nhánh `studio/odd-gym-matrix-v2` bắt đầu tại `2316784`. Thay đổi gồm asset, ma trận và QA, giữ 12 kịch bản pilot, slate thể thao 60 tập, 250 ID cũ và mọi công thức gốc. Hai workbook v2 nằm cạnh bản gốc trong [matrix/odd-gym](../matrix/odd-gym/).
+
+| Nhóm | Asset mới | Chi tiết |
+|---|---:|---|
+| CHAR | 20 | Tám biểu cảm front và hai góc side/back cho mỗi rig Copper/Slate |
+| BG | 10 | 40 lớp PNG back/mid/floor/foreground |
+| PROP | 28 | 24 set dressing, 4 đạo cụ kể chuyện |
+| MOT | 14 | 14 chu kỳ khép. Walk/run/chase có dữ liệu stride và chân tiếp đất |
+| VFX | 3 | Particle burst, vũng nước hình học và spline dây trang trí |
+| SFX | 38 | 10 cue hai lớp, 10 ambient loop, 10 room tone theo nền, 8 loop nhịp gõ. PCM 48 kHz, peak cao nhất −4,87 dBFS |
+| Tổng | 113 | 363 ID giữa hai catalog |
+
+### Sản xuất
+
+| Có ít nhất một gợi ý asset trên cảnh | Chỉ catalog 250 | Cả hai catalog |
+|---|---:|---:|
+| Prop | 600/600 | 600/600 |
+| BG | 600/600 | 600/600 |
+| Motion | 271/600 | 600/600 |
+| VFX | 214/600 | 262/600 |
+| SFX | 528/600 | 556/600 |
+
+So trước/sau bằng cùng bộ quy tắc với hai tập catalog. Số có gợi ý bao gồm binding gần đúng và cảnh còn thiếu một phần. V2 gán 600 cảnh cho nền bốn lớp và mỗi phim có một cặp set dressing riêng. Motion có fallback `idle-breathe` cho cảnh chưa xác định hành động nhân vật.
+
+- 600 cảnh gồm **0 EXACT**, **404 APPROX**, **196 MISSING**. EXACT đòi mọi nhóm cần thiết khớp rõ. APPROX có gợi ý cần rà theo hành động. MISSING thiếu ít nhất một binding cần thiết. `ENGINE_FEATURE` ghi các yêu cầu dựng riêng.
+- [MISSING_v2.csv](../matrix/odd-gym/MISSING_v2.csv) liệt kê toàn bộ 196 cảnh mở, với 163 mục VFX, 44 mục SFX và 6 mục prop. Các mục prop là “nền trắng” ở OG-132 và “dòng” ở OG-167, mỗi mục xuất hiện ở ba cảnh.
+- 20 phim lô A, 16 beat mỗi phim, 320 beat có timecode frame 30 fps, hook 0–2 giây và không chữ. [JSON](../beats/) giữ trường và cấu trúc beat của pilot, dùng ID asset trong các slot và thêm `production` cho dữ liệu dựng. Pilot runner vẫn được giới hạn theo 12 ID pilot. Timeline v2 là chỉ dẫn sản xuất cần adapter khi tích hợp, gồm [ENGINE_GAPS](../assets/odd_gym_v2/ENGINE_GAPS.md) cho parallax, khóa chân/điểm tiếp xúc, biến dạng, spline, mask chất lỏng, phản chiếu, occlusion và rig đạo cụ.
+- `cover_at`, match cut và khung giờ là đề xuất biên tập. `QA_200` giữ trạng thái gốc, điểm người duyệt là `UNSCORED` và năm trường master/duyệt để trống. Chưa xem hoặc nghe phim hoàn chỉnh.
+
+### SEO
+
+| Giá trị duy nhất | Gốc | v2 |
+|---|---:|---:|
+| Từ khóa chính / long-tail | 19 | 200 |
+| Từ khóa phụ | 7 | 200 |
+| Hashtag riêng lẻ | 14 | 600 |
+| Bộ ba hashtag | 10 | 200 |
+
+16 long-tail dùng nguyên văn dòng liên quan trong `Tu_khoa`. 184 cụm ghép kết hợp từ khóa nguồn với tình huống riêng của phim, có volume và cạnh tranh `CHƯA ĐO`. Số liệu cụm nguồn có mã truy vết. Mô tả, tag, series, bình luận ghim và khung giờ IN/PK/US đã được điền. KPI trống, trạng thái đối tượng là `CHỜ CHỦ KÊNH QUYẾT`.
+
+### Tái lập và kiểm chứng
+
+```sh
+python -m assets.odd_gym_250.qa --reports /workspace/scratch/odd-gym-v1-qa
+python -m assets.odd_gym_v2.qa --write-catalog
+python -m scripts.odd_gym_matrix.production
+python -m scripts.odd_gym_matrix.seo
+python -m unittest discover -s tests
+```
+
+- QA v1 **250 PASS / 0 FAIL** và v2 **113 PASS / 0 FAIL**, gồm 28 seam SFX, 14 closure/kiểm chân và 10 bộ lớp nền. [Runtime QA](../qa/odd-gym-v2/summary.json) dùng Python 3.12.14, Pillow 13.0.0 và zlib 1.3.2. Chỉ đối chiếu SHA preview trong cùng runtime.
+- 34 unittest qua. Mở lại hai workbook bằng openpyxl, đối chiếu giá trị và công thức gốc. LibreOfficeDev 26.8 headless tính lại bản sao, 0 ô lỗi và công thức “Phim lệch tổng thời lượng cảnh” = 0. Giữ bản XLSX do generator tạo để giữ nguyên biểu thức công thức gốc.
+- Contact sheet 113 asset ở `out/odd-gym-assets-v2/contact-sheet.png`. Preview PNG/WAV nằm ngoài Git. Đợt này thực hiện trên CPU, không render MP4, upload media, dispatch Actions hoặc gọi API trả phí.
