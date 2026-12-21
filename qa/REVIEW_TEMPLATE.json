@@ -1,0 +1,48 @@
+{
+  "reviewer": "",
+  "device": "",
+  "date": "",
+  "sha256": "",
+  "scores": {
+    "character_design": {
+      "score": null,
+      "reason": ""
+    },
+    "motion_naturalness": {
+      "score": null,
+      "reason": ""
+    },
+    "sport_presentation": {
+      "score": null,
+      "reason": ""
+    },
+    "physics_contact": {
+      "score": null,
+      "reason": ""
+    },
+    "camera_composition": {
+      "score": null,
+      "reason": ""
+    },
+    "visual_effects": {
+      "score": null,
+      "reason": ""
+    },
+    "sound": {
+      "score": null,
+      "reason": ""
+    },
+    "pacing": {
+      "score": null,
+      "reason": ""
+    },
+    "phone_legibility": {
+      "score": null,
+      "reason": ""
+    },
+    "originality": {
+      "score": null,
+      "reason": ""
+    }
+  }
+}

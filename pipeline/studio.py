@@ -40,15 +40,20 @@ def fingerprint(row):
 
 def audio(path, row):
     from engine.rig import action_tempo
+    from engine.scene import resolve
+    from assets.library import synthesize
     sr=48000
     n=round(row['duration']*sr)
     effects=[]
-    for shot in row['shots']:
+    for index,shot in enumerate(row['shots']):
         cue=CUES.get(shot['sound'])
         if cue:
             crest=.25/action_tempo(shot)-.09
-            start=round((shot['start']+max(0,crest-cue[2]/2))*sr)
-            effects.append((start,cue))
+            asset=resolve(row,index)['sound_id']
+            pcm=synthesize(asset,sr) if asset else []
+            center=len(pcm)/(2*sr) if pcm else cue[2]/2
+            start=round((shot['start']+max(0,crest-center))*sr)
+            effects.append((start,cue,pcm))
     samples=bytearray(n*2)
     for i in range(n):
         t=i/sr
@@ -58,8 +63,10 @@ def audio(path, row):
         fade=min(1,t/.08,(n-i)/sr/.35)
         s=.085*math.sin(2*math.pi*note*t)*math.exp(-7*phase)*min(1,phase/.024)
         s+=.039*math.sin(2*math.pi*51*t)*math.exp(-19*(t%1))
-        for start,(f0,f1,d,g) in effects:
-            if start<=i<start+round(d*sr):
+        for start,(f0,f1,d,g),pcm in effects:
+            if pcm and start<=i<start+len(pcm):
+                s+=pcm[i-start]*.72
+            if not pcm and start<=i<start+round(d*sr):
                 q=(i-start)/sr
                 s+=g*math.sin(2*math.pi*(f0*q+(f1-f0)*q*q/(2*d)))*math.sin(math.pi*q/d)**1.4
         struct.pack_into('<h',samples,i*2,round(max(-.9,min(.9,s*fade))*32767))
@@ -122,7 +129,9 @@ def render(code,out):
         audio(temp/'mix.wav',row)
         encode(row,temp/'cut.mp4',temp/'mix.wav')
         report=probe(temp/'cut.mp4',row['duration'])
-        report.update(id=code,fingerprint=key,wall_seconds=round(time.monotonic()-t,2))
+        from engine.scene import resolve
+        refs=[{field:definition['id'] for field,definition in resolve(row,i).items() if definition} for i in range(len(row['shots']))]
+        report.update(asset_refs=refs,id=code,fingerprint=key,wall_seconds=round(time.monotonic()-t,2))
         (temp/'qa.json').write_text(json.dumps(report,indent=2)+'\n')
         if report['status']!='TECHNICAL_PASS':
             shutil.copy2(temp/'qa.json',out/f'{code}.failed.json')

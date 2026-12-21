@@ -6,6 +6,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 from .rig import ease,pose,action_tempo
 from assets.library import load_catalog
+from .scene import resolve,track,overlap
 import json,re
 W,H=1080,1920
 FLOOR=1310
@@ -53,6 +54,7 @@ def frame_image(ep,w,h,t,layout=None):
     shots=ep['shots']
     i=max(0,bisect_right([s['start'] for s in shots],t)-1)
     s=shots[i]; local=t-s['start']; dur=s['end']-s['start']; p=local/dur
+    slots=resolve(ep,i)
     first=ep['id']; prefix=re.match(r'[A-Z]+',first).group()
     pal=THEMES.get(prefix,('#111429','#3d3b65','#ffcb71','#a5ddff'))
     base,stage,left,right=map(rgb,pal)
@@ -66,7 +68,9 @@ def frame_image(ep,w,h,t,layout=None):
     sx,sy=w/W,h/H
     direction=1 if i%2==0 else -1
     z=1+{'close':.20,'track':.085,'wide':.025}.get(s['camera'],.02)*sin(p*tau/2)**2
-    pan=direction*22*sin(tau*p/2)**2
+    cam=slots['camera_id']['params'] if slots['camera_id'] else {}
+    z+=min(.14,max(0,cam.get('zoom',1)-1))*sin(tau*p/2)**2
+    pan=(direction*22+cam.get('pan_x',0)*.10)*sin(tau*p/2)**2
     def f(pt):return (round(pt[0]*sx),round(pt[1]*sy))
     def v(pt):return f((540+(pt[0]-540)*z+pan,(FLOOR-7)+(pt[1]-(FLOOR-7))*z))
     def line(pts,c,size=5):d.line([v(q) for q in pts],fill=c,width=max(1,round(size*sx*z)),joint='curve')
@@ -76,6 +80,18 @@ def frame_image(ep,w,h,t,layout=None):
     def bar(q,c):d.rectangle(f(q[:2])+f(q[2:]),fill=c)
     def label(q,txt,size,c,anchor='lt'):d.text(f(q),txt,font=font(max(9,round(size*sx))),fill=c,anchor=anchor)
 
+    prop=slots['prop_id']['params'] if slots['prop_id'] else None
+    if prop:
+        tone=mix(stage,rgb(prop['color']),.42)
+        rx=max(8,prop['width']*60); ry=max(10,prop['height']*62)
+        for x in (110,970):
+            y=1112
+            if prop['shape']=='circle':
+                disk((x,y-ry),rx,tone)
+            elif prop['shape']=='triangle':
+                d.polygon([v((x-rx,y)),v((x,y-2*ry)),v((x+rx,y))],fill=tone)
+            else:
+                d.rounded_rectangle(v((x-rx,y-2*ry))+v((x+rx,y)),radius=max(1,round(5*sx)),fill=tone)
     # Animated episode-specific motif; readability does not depend on color alone.
     if first=='MT01':
         x=540+58*sin(tau*t*.64); y=1270-126*abs(sin(tau*t*.64))
@@ -96,9 +112,17 @@ def frame_image(ep,w,h,t,layout=None):
         leader=direction==side
         act=action if leader else ('guard' if action in ('kick','reach') else 'bounce')
         speed=action_tempo(s)
-        b=pose(cx,FLOOR-7,side,act,local+(.09 if leader else .3),amp*(1 if leader else .44),speed)
+        motion=track(slots['motion_id'],max(0,local)*speed) if leader else None
+        args=(cx,FLOOR-7,side,act,local+(.09 if leader else .3),amp*(1 if leader else .44),speed)
+        b=pose(*args,keyframe=motion)
         poses.append((b,c,side,leader))
-    # Correct visual masking only: keep stage-zone bounds and emphasize distinct silhouettes.
+    if overlap(poses[0][0],poses[1][0]):
+        # Preserve planted coordinates: reduce gesture amplitude, not actor location.
+        poses=[]
+        for cx,side,c in ((300,1,left),(780,-1,right)):
+            poses.append((pose(cx,FLOOR-7,side,'idle',local,0),c,side,side==direction))
+        if overlap(poses[0][0],poses[1][0]):raise ValueError('stage cannot fit these colliders')
+    # Render distant limbs first to keep silhouettes legible.
     for b,c,side,leader in sorted(poses,key=lambda p:p[-1]):
         hip,neck,head=b['hip'],b['neck'],b['head']
         darker=mix(stage,c,.60)
@@ -119,14 +143,15 @@ def frame_image(ep,w,h,t,layout=None):
         q=local%1.2
         if leader and amp>.15 and .10<q<.50 and s['effect']!='none':
             q=(q-.10)/.40; anchor=b['knees'][0][1] if action=='kick' else b['arms'][0][1]
-            col=mix(c,stage,.65*q)
+            fx=slots['effect_id']['params'] if slots['effect_id'] else {}
+            col=mix(rgb(fx['color']) if 'color' in fx else c,stage,.65*q)
             if s['effect']=='ring': disk(anchor,27+62*q,None,col,5)
             elif s['effect']=='trail':
                 x,y=anchor;line([(x-side*(30+58*q),y+24),(x-side*34,y+10),anchor],col,7)
             elif s['effect']=='spark':
                 x,y=anchor
-                for k in range(7):
-                    a=k*tau/7;xx,yy=cos(a),sin(a)
+                for k in range(min(9,max(3,fx.get('particles',7)))):
+                    a=k*tau/min(9,max(3,fx.get('particles',7)));xx,yy=cos(a),sin(a)
                     line([(x+xx*(20+42*q),y+yy*(20+42*q)),(x+xx*(35+55*q),y+yy*(35+55*q))],col,6)
     c=left if direction==1 else right
     label((73,145),'STICKMAN STUDIO',33,mix(c,(255,255,255),.44))

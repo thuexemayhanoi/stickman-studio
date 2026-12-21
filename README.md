@@ -15,3 +15,7 @@ python -m pipeline.studio qa MT01 KB01 MMA01
 ```
 
 `out/<ID>.mp4` and its JSON receipt are local, not checked into Git. `batch` also resumes from verified completed files. The Python CLI enforces the pilot hold. The [rubric](qa/RUBRIC.md) is the separate human gate. See [architecture](docs/ARCHITECTURE.md), [asset bible](docs/ASSET_BIBLE.md), and [checkpoint](docs/PROGRESS.md).
+
+For a fresh review cut without replacing a previous local preview:
+`python -m pipeline.studio batch MT01 KB01 MMA01 --out out/cp02 --jobs 2`.
+Use the [review form](qa/REVIEW_TEMPLATE.json) and `python -m qa.review REVIEW.json TECHNICAL.qa.json` for the separate human rubric.

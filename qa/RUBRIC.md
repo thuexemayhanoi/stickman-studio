@@ -5,3 +5,6 @@ Score each from 0 to 10, one timestamp and a reason per concern. Do not promote 
 - Sound and cue placement on phone speakers; pacing and opening hook;
 - Phone legibility at 1×; originality versus the two other pilots.
 Save reviewer, file SHA-256, device, date, individual scores, and approval/rejection. Machine QA checks the encoded structure, decode integrity, duration, FPS, audio presence and peak. Automated checks are not taste scores.
+
+Use REVIEW_TEMPLATE.json and run `python -m qa.review REVIEW.json TECHNICAL.qa.json`.
+A completed review must match the export hash. Meeting the numerical rubric is not the owner's approval to start production.

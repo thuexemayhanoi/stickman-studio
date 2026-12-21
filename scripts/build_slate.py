@@ -31,16 +31,17 @@ for folder in ('storyboards','matrix'):(root/folder).mkdir(exist_ok=True)
 (root/'scripts/episodes.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
 md=['# Shot boards','','Original visual directions, not a record of renders.']
 with (root/'matrix/MASTER_MATRIX.csv').open('w',newline='') as f:
-    table=csv.writer(f)
-    table.writerow(['id','style','title','duration','description','tags','hashtags','storyboard','pilot','status','visual_qa'])
+    table=csv.writer(f,lineterminator=chr(10))
+    table.writerow(['id','style','title','duration','description','tags','hashtags','storyboard','pilot','status','visual_qa','technical_receipt'])
     for e in rows:
         code=e['id'];p=f'storyboards/{code}.md'
-        receipt=root/'qa/evidence'/f'{code}.qa.json'
+        current=root/'qa/evidence/cp02'/f'{code}.qa.json'
+        receipt=current if current.exists() else root/'qa/evidence'/f'{code}.qa.json'
         status,visual=('PLANNED','NOT_REVIEWED')
         if receipt.exists():
             q=json.loads(receipt.read_text())
             status,visual=q['status'],q['visual_review']
-        table.writerow([code,e['style'],e['search_title'],e['duration'],e['description'],';'.join(e['tags']),' '.join(e['hashtags']),p,str(code in pilots).lower(),status,visual])
+        table.writerow([code,e['style'],e['search_title'],e['duration'],e['description'],';'.join(e['tags']),' '.join(e['hashtags']),p,str(code in pilots).lower(),status,visual,str(receipt.relative_to(root)) if receipt.exists() else ''])
         md.append(f"- [{code}]({code}.md) · {e['title']}")
         b=[f"# {code} · {e['search_title']}",'',e['description'],'','| Seconds | Direction | Motion | Camera | FX | Audio |','|---|---|---|---|---|---|']
         b.extend(f"| {s['start']}–{s['end']} | {s['beat']} | {s['action']} | {s['camera']} | {s['effect']} | {s['sound']} |" for s in e['shots'])
