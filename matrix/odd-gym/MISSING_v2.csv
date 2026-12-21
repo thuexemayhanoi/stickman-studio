@@ -1,0 +1,197 @@
+﻿Scene ID,Film ID,Unresolved asset intents,Engine requirements
+OG-006-S01,OG-006,VFX: Roll chỉ khi B quay lưng; squash nhẹ khi làm đệm,PARALLAX; SQUASH_STRETCH; PROP_RIG
+OG-006-S02,OG-006,VFX: Roll chỉ khi B quay lưng; squash nhẹ khi làm đệm,PARALLAX; SQUASH_STRETCH
+OG-006-S03,OG-006,VFX: Roll chỉ khi B quay lưng; squash nhẹ khi làm đệm,PARALLAX; SQUASH_STRETCH; PROP_RIG
+OG-008-S03,OG-008,SFX: đóng cửa êm,PARALLAX; OCCLUSION_HIDE; PROP_RIG
+OG-009-S01,OG-009,SFX: Twong,PARALLAX; SQUASH_STRETCH; ROPE_SPLINE; MESH_MORPH
+OG-009-S03,OG-009,SFX: phựt mềm,PARALLAX; ROPE_SPLINE; MESH_MORPH
+OG-011-S02,OG-011,SFX: tiếng kéo đế,PARALLAX; PROP_RIG; SPAWN_SNAP
+OG-012-S01,OG-012,SFX: Phụt,PARALLAX
+OG-012-S03,OG-012,SFX: nắp hộp,PARALLAX
+OG-013-S01,OG-013,SFX: Véo bánh,PARALLAX; PROP_RIG
+OG-013-S03,OG-013,SFX: quay nhanh,PARALLAX; PROP_RIG
+OG-014-S01,OG-014,SFX: Dính chụp,PARALLAX
+OG-019-S03,OG-019,SFX: cúi chào,PARALLAX; PROP_RIG
+OG-023-S01,OG-023,VFX: Ô sàn spring nối tiếp; giữ chất lỏng trong cốc ổn định,PARALLAX; LIQUID_MASK; PROP_RIG
+OG-023-S02,OG-023,VFX: Ô sàn spring nối tiếp; giữ chất lỏng trong cốc ổn định; SFX: cốc rung,PARALLAX; LIQUID_MASK; PROP_RIG
+OG-023-S03,OG-023,VFX: Ô sàn spring nối tiếp; giữ chất lỏng trong cốc ổn định,PARALLAX; LIQUID_MASK; PROP_RIG
+OG-026-S01,OG-026,VFX: Morph tường lõm và bật; vải đỡ đúng biên,PARALLAX; MESH_MORPH
+OG-026-S02,OG-026,VFX: Morph tường lõm và bật; vải đỡ đúng biên,PARALLAX; SPAWN_SNAP; MESH_MORPH
+OG-026-S03,OG-026,VFX: Morph tường lõm và bật; vải đỡ đúng biên,PARALLAX; MESH_MORPH
+OG-033-S01,OG-033,SFX: Phồng,PARALLAX; PROP_RIG
+OG-036-S01,OG-036,VFX: Texture scrolling; dải tách thành belt loop,PARALLAX; FOOT_LOCK
+OG-036-S02,OG-036,VFX: Texture scrolling; dải tách thành belt loop,PARALLAX
+OG-036-S03,OG-036,VFX: Texture scrolling; dải tách thành belt loop,PARALLAX
+OG-038-S01,OG-038,VFX: Nếp gấp giấy điều khiển khoảng cách world,PARALLAX; MESH_MORPH
+OG-038-S02,OG-038,VFX: Nếp gấp giấy điều khiển khoảng cách world,PARALLAX; MESH_MORPH
+OG-038-S03,OG-038,VFX: Nếp gấp giấy điều khiển khoảng cách world,PARALLAX; MESH_MORPH
+OG-040-S01,OG-040,VFX: Squash đệm lưu lực; release bóng nhẹ theo arc,PARALLAX; SQUASH_STRETCH
+OG-040-S02,OG-040,VFX: Squash đệm lưu lực; release bóng nhẹ theo arc,PARALLAX; SQUASH_STRETCH
+OG-040-S03,OG-040,VFX: Squash đệm lưu lực; release bóng nhẹ theo arc,PARALLAX; SQUASH_STRETCH
+OG-043-S02,OG-043,SFX: xoáy nhanh,PARALLAX; PROP_RIG
+OG-043-S03,OG-043,SFX: nét cuối,PARALLAX; PROP_RIG
+OG-044-S03,OG-044,SFX: kéo khóa,PARALLAX; OCCLUSION_HIDE; MESH_MORPH
+OG-045-S01,OG-045,SFX: Sụt,PARALLAX; LIQUID_MASK; OCCLUSION_HIDE
+OG-045-S03,OG-045,SFX: chấm dấu,PARALLAX; OCCLUSION_HIDE
+OG-046-S01,OG-046,VFX: Tất hop tránh; motif match rõ,PARALLAX
+OG-046-S02,OG-046,VFX: Tất hop tránh; motif match rõ,PARALLAX
+OG-046-S03,OG-046,VFX: Tất hop tránh; motif match rõ,PARALLAX
+OG-048-S01,OG-048,VFX: Rung nhanh giảm dần; growth keyframes,PARALLAX; MESH_MORPH
+OG-048-S02,OG-048,VFX: Rung nhanh giảm dần; growth keyframes,PARALLAX; MESH_MORPH
+OG-048-S03,OG-048,VFX: Rung nhanh giảm dần; growth keyframes,PARALLAX; MESH_MORPH
+OG-052-S01,OG-052,VFX: Stroke dissolve vào viên tròn; viên lớn dần,PARALLAX
+OG-052-S02,OG-052,VFX: Stroke dissolve vào viên tròn; viên lớn dần,PARALLAX
+OG-052-S03,OG-052,VFX: Stroke dissolve vào viên tròn; viên lớn dần,PARALLAX
+OG-053-S02,OG-053,SFX: vẫy,PARALLAX; OCCLUSION_HIDE; PROP_RIG
+OG-054-S03,OG-054,SFX: cổ vũ,PARALLAX; OCCLUSION_HIDE
+OG-055-S01,OG-055,VFX: Flip trang chỉ tại mark; giữ hình ngày trống,PARALLAX; PROP_RIG
+OG-055-S02,OG-055,SFX: lật nhanh,PARALLAX; PROP_RIG
+OG-055-S03,OG-055,VFX: Flip trang chỉ tại mark; giữ hình ngày trống,PARALLAX; PROP_RIG
+OG-059-S01,OG-059,VFX: Màu đổi theo prop cạnh; stroke reveal,PARALLAX
+OG-059-S02,OG-059,VFX: Màu đổi theo prop cạnh; stroke reveal,PARALLAX
+OG-059-S03,OG-059,VFX: Màu đổi theo prop cạnh; stroke reveal,PARALLAX
+OG-060-S02,OG-060,SFX: thả đồ,PARALLAX; PROP_RIG; SPAWN_SNAP
+OG-061-S01,OG-061,VFX: Pose high-five bị hiểu nhầm; hand contact cuối,PARALLAX
+OG-061-S02,OG-061,VFX: Pose high-five bị hiểu nhầm; hand contact cuối,PARALLAX
+OG-061-S03,OG-061,VFX: Pose high-five bị hiểu nhầm; hand contact cuối,PARALLAX
+OG-063-S01,OG-063,VFX: Sticker stretch giữa ngón; dán phẳng; SFX: Dính,PARALLAX
+OG-063-S02,OG-063,VFX: Sticker stretch giữa ngón; dán phẳng; SFX: kéo nhẹ,PARALLAX
+OG-063-S03,OG-063,VFX: Sticker stretch giữa ngón; dán phẳng,PARALLAX
+OG-064-S01,OG-064,VFX: Reveal ô trống; stroke chấm cuối,PARALLAX
+OG-064-S02,OG-064,VFX: Reveal ô trống; stroke chấm cuối; SFX: tìm đồ,PARALLAX
+OG-064-S03,OG-064,VFX: Reveal ô trống; stroke chấm cuối,PARALLAX
+OG-066-S01,OG-066,VFX: B đứng cô lập; A kéo ghế đặt gần,PARALLAX
+OG-066-S02,OG-066,VFX: B đứng cô lập; A kéo ghế đặt gần; SFX: kéo ghế,PARALLAX
+OG-066-S03,OG-066,VFX: B đứng cô lập; A kéo ghế đặt gần,PARALLAX
+OG-067-S01,OG-067,VFX: Pose sai nhịp rồi mirror động tác,PARALLAX
+OG-067-S02,OG-067,VFX: Pose sai nhịp rồi mirror động tác,PARALLAX
+OG-067-S03,OG-067,VFX: Pose sai nhịp rồi mirror động tác,PARALLAX
+OG-068-S01,OG-068,VFX: Walk cycle nhường chỗ; vạch morph thành lối đôi,PARALLAX; MESH_MORPH
+OG-068-S02,OG-068,VFX: Walk cycle nhường chỗ; vạch morph thành lối đôi,PARALLAX; MESH_MORPH
+OG-069-S01,OG-069,VFX: Slide hộp qua lại; reveal nhãn đối xứng,PARALLAX
+OG-069-S02,OG-069,VFX: Slide hộp qua lại; reveal nhãn đối xứng,PARALLAX
+OG-069-S03,OG-069,VFX: Slide hộp qua lại; reveal nhãn đối xứng,PARALLAX
+OG-072-S01,OG-072,VFX: Pose mirror rõ silhoutte; chuyển đối xứng,PARALLAX
+OG-072-S02,OG-072,VFX: Pose mirror rõ silhoutte; chuyển đối xứng,PARALLAX
+OG-072-S03,OG-072,VFX: Pose mirror rõ silhoutte; chuyển đối xứng; SFX: cười không lời,PARALLAX
+OG-073-S01,OG-073,"VFX: Slide props, reposition ghế; pose ngồi",PARALLAX
+OG-073-S02,OG-073,"VFX: Slide props, reposition ghế; pose ngồi; SFX: kéo ghế",PARALLAX
+OG-073-S03,OG-073,"VFX: Slide props, reposition ghế; pose ngồi",PARALLAX
+OG-074-S03,OG-074,SFX: nơ,PARALLAX; MESH_MORPH
+OG-075-S01,OG-075,"VFX: Anticipation hắt hơi bằng pose, giấy theo arc",PARALLAX
+OG-075-S02,OG-075,"VFX: Anticipation hắt hơi bằng pose, giấy theo arc",PARALLAX
+OG-075-S03,OG-075,"VFX: Anticipation hắt hơi bằng pose, giấy theo arc",PARALLAX
+OG-076-S02,OG-076,VFX: Móc đi đúng khe; vòng được nâng ở đầu móc,PARALLAX
+OG-076-S03,OG-076,VFX: Móc đi đúng khe; vòng được nâng ở đầu móc,PARALLAX
+OG-080-S02,OG-080,"VFX: Walk stop; cọc chỉ mốc, B quay lại",PARALLAX
+OG-080-S03,OG-080,"VFX: Walk stop; cọc chỉ mốc, B quay lại",PARALLAX
+OG-083-S01,OG-083,"VFX: Rotate maze corners, overlay map khớp sàn",PARALLAX; PROP_RIG; SPAWN_SNAP
+OG-083-S02,OG-083,"VFX: Rotate maze corners, overlay map khớp sàn",PARALLAX; PROP_RIG; SPAWN_SNAP
+OG-083-S03,OG-083,"VFX: Rotate maze corners, overlay map khớp sàn",PARALLAX; PROP_RIG; SPAWN_SNAP
+OG-092-S01,OG-092,VFX: Shape match; đồng thời turn key,PARALLAX
+OG-092-S02,OG-092,VFX: Shape match; đồng thời turn key; SFX: cửa half-open,PARALLAX
+OG-092-S03,OG-092,VFX: Shape match; đồng thời turn key,PARALLAX
+OG-093-S01,OG-093,"VFX: Rotate tiles, bridge bằng khối mềm",PARALLAX; PROP_RIG
+OG-093-S02,OG-093,"VFX: Rotate tiles, bridge bằng khối mềm",PARALLAX; PROP_RIG
+OG-093-S03,OG-093,"VFX: Rotate tiles, bridge bằng khối mềm",PARALLAX; PROP_RIG
+OG-094-S01,OG-094,VFX: Belt loop; đổi hướng roller; chuyển đúng kệ,PARALLAX
+OG-094-S02,OG-094,VFX: Belt loop; đổi hướng roller; chuyển đúng kệ,PARALLAX; PROP_RIG
+OG-094-S03,OG-094,VFX: Belt loop; đổi hướng roller; chuyển đúng kệ,PARALLAX
+OG-096-S01,OG-096,"VFX: Khối mirror hướng A, cuối mở gap chữ V",PARALLAX
+OG-096-S02,OG-096,"VFX: Khối mirror hướng A, cuối mở gap chữ V",PARALLAX
+OG-096-S03,OG-096,"VFX: Khối mirror hướng A, cuối mở gap chữ V",PARALLAX
+OG-099-S01,OG-099,VFX: Rotation quanh tâm; A/B đứng đối diện,PARALLAX; PROP_RIG
+OG-099-S02,OG-099,VFX: Rotation quanh tâm; A/B đứng đối diện,PARALLAX
+OG-099-S03,OG-099,VFX: Rotation quanh tâm; A/B đứng đối diện,PARALLAX
+OG-109-S02,OG-109,SFX: nâng rì,PARALLAX; ROPE_SPLINE; PROP_RIG; MESH_MORPH
+OG-110-S01,OG-110,"VFX: Rotate canvas, stroke radial; hình hoa thị",PARALLAX; PROP_RIG
+OG-110-S02,OG-110,"VFX: Rotate canvas, stroke radial; hình hoa thị",PARALLAX; PROP_RIG
+OG-110-S03,OG-110,"VFX: Rotate canvas, stroke radial; hình hoa thị",PARALLAX; PROP_RIG
+OG-114-S02,OG-114,"VFX: Stamp half-circle, xoay giấy ghép",PARALLAX; PROP_RIG
+OG-114-S03,OG-114,"VFX: Stamp half-circle, xoay giấy ghép; SFX: stamp",PARALLAX; PROP_RIG
+OG-116-S01,OG-116,VFX: Elevator vertical with stop symbols,PARALLAX
+OG-116-S02,OG-116,VFX: Elevator vertical with stop symbols,PARALLAX; SPAWN_SNAP
+OG-116-S03,OG-116,VFX: Elevator vertical with stop symbols,PARALLAX
+OG-118-S01,OG-118,VFX: Wheel phase marker; thay sound per revolution,PARALLAX
+OG-118-S02,OG-118,VFX: Wheel phase marker; thay sound per revolution,PARALLAX
+OG-118-S03,OG-118,VFX: Wheel phase marker; thay sound per revolution,PARALLAX; SPAWN_SNAP
+OG-120-S01,OG-120,VFX: Pulley giả tưởng; lift nấc theo cân,PARALLAX
+OG-120-S02,OG-120,VFX: Pulley giả tưởng; lift nấc theo cân,PARALLAX
+OG-120-S03,OG-120,VFX: Pulley giả tưởng; lift nấc theo cân,PARALLAX
+OG-122-S02,OG-122,SFX: xoay,PARALLAX; OCCLUSION_HIDE; PROP_RIG; SPAWN_SNAP
+OG-123-S01,OG-123,VFX: Pattern reveal; nửa hình hợp vào hai ô,PARALLAX
+OG-123-S02,OG-123,VFX: Pattern reveal; nửa hình hợp vào hai ô,PARALLAX
+OG-123-S03,OG-123,VFX: Pattern reveal; nửa hình hợp vào hai ô,PARALLAX
+OG-124-S01,OG-124,VFX: Forced perspective bằng camera 2 góc; reveal khoảng cách,PARALLAX
+OG-124-S02,OG-124,VFX: Forced perspective bằng camera 2 góc; reveal khoảng cách,PARALLAX
+OG-124-S03,OG-124,VFX: Forced perspective bằng camera 2 góc; reveal khoảng cách,PARALLAX
+OG-125-S01,OG-125,"VFX: Handle protrude, hinge frame, reveal giấy",PARALLAX
+OG-125-S03,OG-125,"VFX: Handle protrude, hinge frame, reveal giấy",PARALLAX
+OG-127-S01,OG-127,VFX: Rotate 3D giả; camera đối phía,PARALLAX; PROP_RIG
+OG-127-S02,OG-127,VFX: Rotate 3D giả; camera đối phía,PARALLAX; PROP_RIG
+OG-127-S03,OG-127,VFX: Rotate 3D giả; camera đối phía,PARALLAX; PROP_RIG
+OG-128-S02,OG-128,SFX: gương xoay,PARALLAX; REFLECTION
+OG-132-S01,OG-132,PROP: nền trắng; VFX: Arrange negative space; reveal animal outline,PARALLAX
+OG-132-S02,OG-132,PROP: nền trắng; VFX: Arrange negative space; reveal animal outline,PARALLAX
+OG-132-S03,OG-132,PROP: nền trắng; VFX: Arrange negative space; reveal animal outline,PARALLAX
+OG-134-S01,OG-134,VFX: Align hole masks; light ray đến đích,PARALLAX
+OG-134-S02,OG-134,VFX: Align hole masks; light ray đến đích,PARALLAX
+OG-135-S01,OG-135,VFX: Slide row/column; ball follows grid,PARALLAX
+OG-135-S02,OG-135,VFX: Slide row/column; ball follows grid,PARALLAX
+OG-135-S03,OG-135,VFX: Slide row/column; ball follows grid,PARALLAX
+OG-138-S02,OG-138,VFX: Blend intersection màu; layer reorder,PARALLAX
+OG-138-S03,OG-138,VFX: Blend intersection màu; layer reorder,PARALLAX
+OG-144-S02,OG-144,SFX: echo,PARALLAX
+OG-145-S01,OG-145,"VFX: Beat miss, bounce thay nhịp; sync cuối",PARALLAX
+OG-145-S02,OG-145,"VFX: Beat miss, bounce thay nhịp; sync cuối",PARALLAX
+OG-145-S03,OG-145,"VFX: Beat miss, bounce thay nhịp; sync cuối",PARALLAX
+OG-147-S01,OG-147,VFX: Origami folds; squash nhịp tay,PARALLAX; SQUASH_STRETCH
+OG-147-S02,OG-147,VFX: Origami folds; squash nhịp tay,PARALLAX; SQUASH_STRETCH; MESH_MORPH
+OG-147-S03,OG-147,VFX: Origami folds; squash nhịp tay,PARALLAX; SQUASH_STRETCH
+OG-148-S01,OG-148,"VFX: Swing hit, damping rồi resonance",PARALLAX
+OG-148-S03,OG-148,"VFX: Swing hit, damping rồi resonance",PARALLAX
+OG-150-S01,OG-150,VFX: Anticipation footsteps visual trước contact,PARALLAX
+OG-150-S02,OG-150,VFX: Anticipation footsteps visual trước contact,PARALLAX
+OG-151-S02,OG-151,"VFX: Drop timed, move canvas, dấu hoa",PARALLAX
+OG-151-S03,OG-151,"VFX: Drop timed, move canvas, dấu hoa",PARALLAX
+OG-152-S01,OG-152,SFX: Twong 3 cao độ,PARALLAX; SQUASH_STRETCH; ROPE_SPLINE
+OG-154-S02,OG-154,SFX: hop tone,PARALLAX
+OG-156-S01,OG-156,VFX: Spin rate chậm dần; dải biểu tượng beat; SFX: Âm tự tạo nhanh,PARALLAX
+OG-156-S02,OG-156,VFX: Spin rate chậm dần; dải biểu tượng beat; SFX: chậm,PARALLAX
+OG-156-S03,OG-156,VFX: Spin rate chậm dần; dải biểu tượng beat; SFX: kết nhẹ,PARALLAX
+OG-158-S01,OG-158,VFX: Vibrate theo beat; roll vào khe,PARALLAX
+OG-158-S02,OG-158,VFX: Vibrate theo beat; roll vào khe,PARALLAX
+OG-158-S03,OG-158,VFX: Vibrate theo beat; roll vào khe,PARALLAX; PROP_RIG
+OG-160-S01,OG-160,VFX: Giảm nhịp; chuyển pose tay im lặng,PARALLAX
+OG-160-S02,OG-160,VFX: Giảm nhịp; chuyển pose tay im lặng,PARALLAX
+OG-160-S03,OG-160,VFX: Giảm nhịp; chuyển pose tay im lặng,PARALLAX
+OG-165-S01,OG-165,VFX: Slide frame along guide; reveal hình,PARALLAX; PROP_RIG
+OG-165-S03,OG-165,VFX: Slide frame along guide; reveal hình,PARALLAX
+OG-167-S01,OG-167,PROP: dòng,PARALLAX; LIQUID_MASK; PROP_RIG
+OG-167-S02,OG-167,PROP: dòng,PARALLAX; LIQUID_MASK; PROP_RIG
+OG-167-S03,OG-167,PROP: dòng,PARALLAX; LIQUID_MASK; PROP_RIG
+OG-169-S01,OG-169,VFX: Float book khi sai; xếp đúng thứ tự,PARALLAX
+OG-169-S02,OG-169,VFX: Float book khi sai; xếp đúng thứ tự,PARALLAX
+OG-169-S03,OG-169,VFX: Float book khi sai; xếp đúng thứ tự,PARALLAX
+OG-170-S01,OG-170,VFX: Warp lines qua lens; merge curves,PARALLAX; MESH_MORPH
+OG-170-S02,OG-170,VFX: Warp lines qua lens; merge curves,PARALLAX; MESH_MORPH
+OG-170-S03,OG-170,VFX: Warp lines qua lens; merge curves,PARALLAX; MESH_MORPH
+OG-172-S01,OG-172,VFX: Cloth drape; kéo căng thành cờ,PARALLAX; MESH_MORPH
+OG-172-S02,OG-172,VFX: Cloth drape; kéo căng thành cờ; SFX: kéo nhẹ,PARALLAX; PROP_RIG; MESH_MORPH
+OG-172-S03,OG-172,VFX: Cloth drape; kéo căng thành cờ,PARALLAX; MESH_MORPH
+OG-178-S02,OG-178,SFX: xoay,PARALLAX; SPAWN_SNAP
+OG-184-S03,OG-184,"VFX: Ball tether, reach, cuối xuống thấp",PARALLAX; ROPE_SPLINE
+OG-187-S01,OG-187,"VFX: Props stage silhouettes; A pose, B clap",PARALLAX; FOOT_LOCK
+OG-187-S02,OG-187,"VFX: Props stage silhouettes; A pose, B clap",PARALLAX
+OG-187-S03,OG-187,"VFX: Props stage silhouettes; A pose, B clap",PARALLAX
+OG-193-S01,OG-193,VFX: Stroke shrink; merge outlines animal,PARALLAX
+OG-193-S02,OG-193,VFX: Stroke shrink; merge outlines animal,PARALLAX
+OG-193-S03,OG-193,VFX: Stroke shrink; merge outlines animal,PARALLAX
+OG-196-S01,OG-196,VFX: Sticker arrange; two icons share space,PARALLAX
+OG-196-S02,OG-196,VFX: Sticker arrange; two icons share space; SFX: dính nhãn,PARALLAX; SPAWN_SNAP
+OG-196-S03,OG-196,VFX: Sticker arrange; two icons share space,PARALLAX
+OG-197-S01,OG-197,VFX: Crack morph to decorative line; reshape,PARALLAX; MESH_MORPH
+OG-197-S02,OG-197,VFX: Crack morph to decorative line; reshape,PARALLAX; MESH_MORPH
+OG-197-S03,OG-197,VFX: Crack morph to decorative line; reshape,PARALLAX; MESH_MORPH
+OG-198-S03,OG-198,SFX: khép nhẹ,PARALLAX; SPAWN_SNAP; MESH_MORPH
+OG-200-S02,OG-200,SFX: chuyển,PARALLAX; PROP_RIG

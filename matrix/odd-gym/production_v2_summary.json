@@ -1,0 +1,29 @@
+{
+  "scene_status": {
+    "EXACT": 0,
+    "APPROX": 404,
+    "MISSING": 196
+  },
+  "coverage_before": {
+    "prop": 600,
+    "bg": 600,
+    "motion": 271,
+    "vfx": 214,
+    "sfx": 528
+  },
+  "coverage_after": {
+    "prop": 600,
+    "bg": 600,
+    "motion": 600,
+    "vfx": 262,
+    "sfx": 556
+  },
+  "layered_background_shots": 600,
+  "missing_by_kind": {
+    "VFX": 163,
+    "SFX": 44,
+    "PROP": 6
+  },
+  "lot_a_films": 20,
+  "lot_a_beats": 320
+}

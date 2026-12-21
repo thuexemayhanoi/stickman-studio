@@ -1,0 +1,2564 @@
+[
+  {
+    "id": "OG-CHAR-003",
+    "kind": "character",
+    "name": "Copper / front / neutral",
+    "params": {
+      "rig": "A",
+      "view": "front",
+      "expression": "neutral"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-004",
+    "kind": "character",
+    "name": "Copper / front / happy",
+    "params": {
+      "rig": "A",
+      "view": "front",
+      "expression": "happy"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-005",
+    "kind": "character",
+    "name": "Copper / front / laugh",
+    "params": {
+      "rig": "A",
+      "view": "front",
+      "expression": "laugh"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-006",
+    "kind": "character",
+    "name": "Copper / front / surprise",
+    "params": {
+      "rig": "A",
+      "view": "front",
+      "expression": "surprise"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-007",
+    "kind": "character",
+    "name": "Copper / front / confused",
+    "params": {
+      "rig": "A",
+      "view": "front",
+      "expression": "confused"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-008",
+    "kind": "character",
+    "name": "Copper / front / sad",
+    "params": {
+      "rig": "A",
+      "view": "front",
+      "expression": "sad"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-009",
+    "kind": "character",
+    "name": "Copper / front / angry",
+    "params": {
+      "rig": "A",
+      "view": "front",
+      "expression": "angry"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-010",
+    "kind": "character",
+    "name": "Copper / front / tired",
+    "params": {
+      "rig": "A",
+      "view": "front",
+      "expression": "tired"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-011",
+    "kind": "character",
+    "name": "Copper / side / neutral",
+    "params": {
+      "rig": "A",
+      "view": "side",
+      "expression": "neutral"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-012",
+    "kind": "character",
+    "name": "Copper / back / neutral",
+    "params": {
+      "rig": "A",
+      "view": "back",
+      "expression": "neutral"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-013",
+    "kind": "character",
+    "name": "Slate / front / neutral",
+    "params": {
+      "rig": "B",
+      "view": "front",
+      "expression": "neutral"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-014",
+    "kind": "character",
+    "name": "Slate / front / happy",
+    "params": {
+      "rig": "B",
+      "view": "front",
+      "expression": "happy"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-015",
+    "kind": "character",
+    "name": "Slate / front / laugh",
+    "params": {
+      "rig": "B",
+      "view": "front",
+      "expression": "laugh"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-016",
+    "kind": "character",
+    "name": "Slate / front / surprise",
+    "params": {
+      "rig": "B",
+      "view": "front",
+      "expression": "surprise"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-017",
+    "kind": "character",
+    "name": "Slate / front / confused",
+    "params": {
+      "rig": "B",
+      "view": "front",
+      "expression": "confused"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-018",
+    "kind": "character",
+    "name": "Slate / front / sad",
+    "params": {
+      "rig": "B",
+      "view": "front",
+      "expression": "sad"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-019",
+    "kind": "character",
+    "name": "Slate / front / angry",
+    "params": {
+      "rig": "B",
+      "view": "front",
+      "expression": "angry"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-020",
+    "kind": "character",
+    "name": "Slate / front / tired",
+    "params": {
+      "rig": "B",
+      "view": "front",
+      "expression": "tired"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-021",
+    "kind": "character",
+    "name": "Slate / side / neutral",
+    "params": {
+      "rig": "B",
+      "view": "side",
+      "expression": "neutral"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-022",
+    "kind": "character",
+    "name": "Slate / back / neutral",
+    "params": {
+      "rig": "B",
+      "view": "back",
+      "expression": "neutral"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-011",
+    "kind": "background",
+    "name": "Phòng tập / parallax",
+    "params": {
+      "wall": "#f4e6cb",
+      "trim": "#d99b81",
+      "floor": "#b7a697",
+      "layout": "gym",
+      "layers": {
+        "back": 0.18,
+        "mid": 0.44,
+        "floor": 0.75,
+        "foreground": 1
+      },
+      "parent_id": "OG-BG-001"
+    },
+    "aliases": [
+      "Phòng tập"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-012",
+    "kind": "background",
+    "name": "Phòng thí nghiệm đồ chơi / parallax",
+    "params": {
+      "wall": "#e6ebe4",
+      "trim": "#7da5a4",
+      "floor": "#b4c3bd",
+      "layout": "lab",
+      "layers": {
+        "back": 0.18,
+        "mid": 0.44,
+        "floor": 0.75,
+        "foreground": 1
+      },
+      "parent_id": "OG-BG-002"
+    },
+    "aliases": [
+      "Phòng thí nghiệm đồ chơi"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-013",
+    "kind": "background",
+    "name": "Góc đồ dùng / parallax",
+    "params": {
+      "wall": "#f0e4dc",
+      "trim": "#a58271",
+      "floor": "#d1baab",
+      "layout": "shelf",
+      "layers": {
+        "back": 0.18,
+        "mid": 0.44,
+        "floor": 0.75,
+        "foreground": 1
+      },
+      "parent_id": "OG-BG-003"
+    },
+    "aliases": [
+      "Góc đồ dùng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-014",
+    "kind": "background",
+    "name": "Sảnh sinh hoạt / parallax",
+    "params": {
+      "wall": "#e9e1ec",
+      "trim": "#bca9bd",
+      "floor": "#b7b5ca",
+      "layout": "hall",
+      "layers": {
+        "back": 0.18,
+        "mid": 0.44,
+        "floor": 0.75,
+        "foreground": 1
+      },
+      "parent_id": "OG-BG-004"
+    },
+    "aliases": [
+      "Sảnh sinh hoạt"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-015",
+    "kind": "background",
+    "name": "Sân thử thách mô hình / parallax",
+    "params": {
+      "wall": "#dce8e3",
+      "trim": "#8eb4a4",
+      "floor": "#a6bbb0",
+      "layout": "course",
+      "layers": {
+        "back": 0.18,
+        "mid": 0.44,
+        "floor": 0.75,
+        "foreground": 1
+      },
+      "parent_id": "OG-BG-005"
+    },
+    "aliases": [
+      "Sân thử thách mô hình"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-016",
+    "kind": "background",
+    "name": "Xưởng đồ chơi / parallax",
+    "params": {
+      "wall": "#f2e3c7",
+      "trim": "#b98854",
+      "floor": "#c2a788",
+      "layout": "workshop",
+      "layers": {
+        "back": 0.18,
+        "mid": 0.44,
+        "floor": 0.75,
+        "foreground": 1
+      },
+      "parent_id": "OG-BG-006"
+    },
+    "aliases": [
+      "Xưởng đồ chơi"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-017",
+    "kind": "background",
+    "name": "Bàn giải đố / parallax",
+    "params": {
+      "wall": "#e6e7ed",
+      "trim": "#929ab8",
+      "floor": "#b5bccb",
+      "layout": "puzzle",
+      "layers": {
+        "back": 0.18,
+        "mid": 0.44,
+        "floor": 0.75,
+        "foreground": 1
+      },
+      "parent_id": "OG-BG-007"
+    },
+    "aliases": [
+      "Bàn giải đố"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-018",
+    "kind": "background",
+    "name": "Phòng nhịp điệu / parallax",
+    "params": {
+      "wall": "#ede0dc",
+      "trim": "#bc8686",
+      "floor": "#baacb3",
+      "layout": "rhythm",
+      "layers": {
+        "back": 0.18,
+        "mid": 0.44,
+        "floor": 0.75,
+        "foreground": 1
+      },
+      "parent_id": "OG-BG-008"
+    },
+    "aliases": [
+      "Phòng nhịp điệu"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-019",
+    "kind": "background",
+    "name": "Góc sáng tạo / parallax",
+    "params": {
+      "wall": "#faf0dd",
+      "trim": "#c19d69",
+      "floor": "#d4bea1",
+      "layout": "craft",
+      "layers": {
+        "back": 0.18,
+        "mid": 0.44,
+        "floor": 0.75,
+        "foreground": 1
+      },
+      "parent_id": "OG-BG-009"
+    },
+    "aliases": [
+      "Góc sáng tạo"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-020",
+    "kind": "background",
+    "name": "Góc nghỉ và trưng bày / parallax",
+    "params": {
+      "wall": "#dbe7df",
+      "trim": "#85a39a",
+      "floor": "#b4c0ae",
+      "layout": "rest",
+      "layers": {
+        "back": 0.18,
+        "mid": 0.44,
+        "floor": 0.75,
+        "foreground": 1
+      },
+      "parent_id": "OG-BG-010"
+    },
+    "aliases": [
+      "Góc nghỉ và trưng bày"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-151",
+    "kind": "prop",
+    "name": "peg rail 1",
+    "params": {
+      "shape": "peg rail",
+      "variant": 0,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-152",
+    "kind": "prop",
+    "name": "peg rail 2",
+    "params": {
+      "shape": "peg rail",
+      "variant": 1,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-153",
+    "kind": "prop",
+    "name": "stacked trays 1",
+    "params": {
+      "shape": "stacked trays",
+      "variant": 0,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-154",
+    "kind": "prop",
+    "name": "stacked trays 2",
+    "params": {
+      "shape": "stacked trays",
+      "variant": 1,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-155",
+    "kind": "prop",
+    "name": "small pennant 1",
+    "params": {
+      "shape": "small pennant",
+      "variant": 0,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-156",
+    "kind": "prop",
+    "name": "small pennant 2",
+    "params": {
+      "shape": "small pennant",
+      "variant": 1,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-157",
+    "kind": "prop",
+    "name": "bolt tin 1",
+    "params": {
+      "shape": "bolt tin",
+      "variant": 0,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-158",
+    "kind": "prop",
+    "name": "bolt tin 2",
+    "params": {
+      "shape": "bolt tin",
+      "variant": 1,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-159",
+    "kind": "prop",
+    "name": "padded block 1",
+    "params": {
+      "shape": "padded block",
+      "variant": 0,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-160",
+    "kind": "prop",
+    "name": "padded block 2",
+    "params": {
+      "shape": "padded block",
+      "variant": 1,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-161",
+    "kind": "prop",
+    "name": "paper rosette 1",
+    "params": {
+      "shape": "paper rosette",
+      "variant": 0,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-162",
+    "kind": "prop",
+    "name": "paper rosette 2",
+    "params": {
+      "shape": "paper rosette",
+      "variant": 1,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-163",
+    "kind": "prop",
+    "name": "floor cones 1",
+    "params": {
+      "shape": "floor cones",
+      "variant": 0,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-164",
+    "kind": "prop",
+    "name": "floor cones 2",
+    "params": {
+      "shape": "floor cones",
+      "variant": 1,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-165",
+    "kind": "prop",
+    "name": "thread spool 1",
+    "params": {
+      "shape": "thread spool",
+      "variant": 0,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-166",
+    "kind": "prop",
+    "name": "thread spool 2",
+    "params": {
+      "shape": "thread spool",
+      "variant": 1,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-167",
+    "kind": "prop",
+    "name": "bunting 1",
+    "params": {
+      "shape": "bunting",
+      "variant": 0,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-168",
+    "kind": "prop",
+    "name": "bunting 2",
+    "params": {
+      "shape": "bunting",
+      "variant": 1,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-169",
+    "kind": "prop",
+    "name": "reed jar 1",
+    "params": {
+      "shape": "reed jar",
+      "variant": 0,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-170",
+    "kind": "prop",
+    "name": "reed jar 2",
+    "params": {
+      "shape": "reed jar",
+      "variant": 1,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-171",
+    "kind": "prop",
+    "name": "peg rack 1",
+    "params": {
+      "shape": "peg rack",
+      "variant": 0,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-172",
+    "kind": "prop",
+    "name": "peg rack 2",
+    "params": {
+      "shape": "peg rack",
+      "variant": 1,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-173",
+    "kind": "prop",
+    "name": "nested bowls 1",
+    "params": {
+      "shape": "nested bowls",
+      "variant": 0,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-174",
+    "kind": "prop",
+    "name": "nested bowls 2",
+    "params": {
+      "shape": "nested bowls",
+      "variant": 1,
+      "dressing": true
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-175",
+    "kind": "prop",
+    "name": "pull sled",
+    "params": {
+      "shape": "pull sled",
+      "variant": 0,
+      "dressing": false
+    },
+    "aliases": [
+      "vật kéo"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-176",
+    "kind": "prop",
+    "name": "fabric strip",
+    "params": {
+      "shape": "fabric strip",
+      "variant": 0,
+      "dressing": false
+    },
+    "aliases": [
+      "dải"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-177",
+    "kind": "prop",
+    "name": "folded paper",
+    "params": {
+      "shape": "folded paper",
+      "variant": 0,
+      "dressing": false
+    },
+    "aliases": [
+      "giấy gấp"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-178",
+    "kind": "prop",
+    "name": "missing-corner tile",
+    "params": {
+      "shape": "missing-corner tile",
+      "variant": 0,
+      "dressing": false
+    },
+    "aliases": [
+      "vuông khuyết"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-026",
+    "kind": "motion",
+    "name": "walk-cycle",
+    "params": {
+      "duration": 1.0,
+      "stride": 54,
+      "stance": 0.62,
+      "lift": 14,
+      "swing": 21,
+      "lean": 4
+    },
+    "aliases": [
+      "đi bộ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-027",
+    "kind": "motion",
+    "name": "run-cycle",
+    "params": {
+      "duration": 0.62,
+      "stride": 98,
+      "stance": 0.4,
+      "lift": 23,
+      "swing": 35,
+      "lean": 13
+    },
+    "aliases": [
+      "chạy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-028",
+    "kind": "motion",
+    "name": "jump",
+    "params": {
+      "duration": 0.9,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.19,
+          [
+            0,
+            23,
+            9,
+            -36,
+            24,
+            36,
+            24,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.47,
+          [
+            0,
+            -34,
+            -3,
+            -45,
+            -31,
+            45,
+            -31,
+            -17,
+            -37,
+            17,
+            -37
+          ]
+        ],
+        [
+          0.72,
+          [
+            0,
+            18,
+            10,
+            -49,
+            -10,
+            49,
+            -10,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [
+      "nhảy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-029",
+    "kind": "motion",
+    "name": "fall-land",
+    "params": {
+      "duration": 1.15,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.19,
+          [
+            0,
+            -35,
+            -18,
+            -54,
+            -25,
+            54,
+            -25,
+            -21,
+            -39,
+            21,
+            -41
+          ]
+        ],
+        [
+          0.47,
+          [
+            4,
+            29,
+            28,
+            -40,
+            12,
+            44,
+            16,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.72,
+          [
+            1,
+            11,
+            12,
+            -32,
+            14,
+            31,
+            10,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [
+      "ngã đáp"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-030",
+    "kind": "motion",
+    "name": "throw",
+    "params": {
+      "duration": 0.85,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.19,
+          [
+            -7,
+            5,
+            -14,
+            -23,
+            7,
+            -49,
+            -30,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.47,
+          [
+            11,
+            -3,
+            18,
+            -27,
+            17,
+            64,
+            -22,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.72,
+          [
+            7,
+            4,
+            14,
+            -33,
+            19,
+            47,
+            24,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [
+      "ném"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-031",
+    "kind": "motion",
+    "name": "catch",
+    "params": {
+      "duration": 0.8,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.19,
+          [
+            3,
+            -2,
+            7,
+            4,
+            -33,
+            56,
+            -27,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.47,
+          [
+            -5,
+            18,
+            -12,
+            2,
+            7,
+            28,
+            6,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.72,
+          [
+            0,
+            6,
+            1,
+            -11,
+            10,
+            24,
+            10,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [
+      "bắt lấy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-032",
+    "kind": "motion",
+    "name": "turn-around",
+    "params": {
+      "duration": 1.2,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.19,
+          [
+            -3,
+            0,
+            8,
+            -14,
+            4,
+            25,
+            9,
+            -22,
+            0,
+            15,
+            -9
+          ]
+        ],
+        [
+          0.47,
+          [
+            1,
+            4,
+            -4,
+            7,
+            8,
+            -11,
+            8,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.72,
+          [
+            3,
+            0,
+            -8,
+            -25,
+            9,
+            14,
+            4,
+            -15,
+            -9,
+            22,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [
+      "quay lại"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-033",
+    "kind": "motion",
+    "name": "idle-breathe",
+    "params": {
+      "duration": 2.3,
+      "count": 1,
+      "height": 4,
+      "lean": 1
+    },
+    "aliases": [
+      "thở nhẹ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-034",
+    "kind": "motion",
+    "name": "look-around",
+    "params": {
+      "duration": 1.6,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.19,
+          [
+            3,
+            -1,
+            15,
+            -27,
+            9,
+            23,
+            -11,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.47,
+          [
+            -4,
+            -2,
+            -14,
+            -28,
+            -12,
+            25,
+            6,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.72,
+          [
+            1,
+            1,
+            7,
+            -28,
+            9,
+            32,
+            10,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [
+      "nhìn quanh"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-035",
+    "kind": "motion",
+    "name": "laugh",
+    "params": {
+      "duration": 1.4,
+      "count": 3,
+      "height": 9,
+      "lean": 8
+    },
+    "aliases": [
+      "cười"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-036",
+    "kind": "motion",
+    "name": "sad",
+    "params": {
+      "duration": 1.8,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.19,
+          [
+            0,
+            5,
+            8,
+            -24,
+            13,
+            23,
+            12,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.47,
+          [
+            0,
+            13,
+            18,
+            -20,
+            22,
+            19,
+            23,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.72,
+          [
+            1,
+            8,
+            12,
+            -19,
+            17,
+            24,
+            19,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [
+      "buồn"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-037",
+    "kind": "motion",
+    "name": "tired-pant",
+    "params": {
+      "duration": 1.2,
+      "count": 2,
+      "height": 7,
+      "lean": 17
+    },
+    "aliases": [
+      "thở dốc"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-038",
+    "kind": "motion",
+    "name": "chase",
+    "params": {
+      "duration": 0.51,
+      "stride": 112,
+      "stance": 0.36,
+      "lift": 28,
+      "swing": 42,
+      "lean": 21
+    },
+    "aliases": [
+      "đuổi theo"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-039",
+    "kind": "motion",
+    "name": "push-heavy",
+    "params": {
+      "duration": 1.65,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.19,
+          [
+            -8,
+            12,
+            4,
+            10,
+            1,
+            41,
+            -2,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.47,
+          [
+            12,
+            9,
+            26,
+            32,
+            -13,
+            56,
+            -15,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.72,
+          [
+            6,
+            16,
+            25,
+            34,
+            -5,
+            55,
+            -6,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [
+      "đẩy nặng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-021",
+    "kind": "vfx",
+    "name": "particle-burst",
+    "params": {
+      "effect": "particle-burst",
+      "duration": 0.6
+    },
+    "aliases": [
+      "bụi",
+      "bụi hạt",
+      "particle burst"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-022",
+    "kind": "vfx",
+    "name": "liquid-puddle",
+    "params": {
+      "effect": "liquid-puddle",
+      "duration": 0.6
+    },
+    "aliases": [
+      "vũng nước",
+      "puddle"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-023",
+    "kind": "vfx",
+    "name": "rope-spline",
+    "params": {
+      "effect": "rope-spline",
+      "duration": 0.6
+    },
+    "aliases": [
+      "spline dây",
+      "rope spline"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-044",
+    "kind": "sfx",
+    "name": "mirror-metal-roll",
+    "params": {
+      "mode": "cue",
+      "duration": 0.4,
+      "frequency": 312,
+      "grit": 0.52,
+      "loop": false,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [
+      "lăn kim loại"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-045",
+    "kind": "sfx",
+    "name": "mat-soft-fold",
+    "params": {
+      "mode": "cue",
+      "duration": 0.33,
+      "frequency": 125,
+      "grit": 0.62,
+      "loop": false,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [
+      "thảm phập"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-046",
+    "kind": "sfx",
+    "name": "corner-boing",
+    "params": {
+      "mode": "cue",
+      "duration": 0.32,
+      "frequency": 273,
+      "grit": 0.12,
+      "loop": false,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [
+      "bật góc"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-047",
+    "kind": "sfx",
+    "name": "scale-balance-chime",
+    "params": {
+      "mode": "cue",
+      "duration": 0.38,
+      "frequency": 879,
+      "grit": 0.16,
+      "loop": false,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [
+      "chuông cân bằng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-048",
+    "kind": "sfx",
+    "name": "broom-brush",
+    "params": {
+      "mode": "cue",
+      "duration": 0.27,
+      "frequency": 427,
+      "grit": 0.93,
+      "loop": false,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [
+      "quét nhịp"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-049",
+    "kind": "sfx",
+    "name": "paper-fold",
+    "params": {
+      "mode": "cue",
+      "duration": 0.23,
+      "frequency": 615,
+      "grit": 0.88,
+      "loop": false,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [
+      "soạt gấp"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-050",
+    "kind": "sfx",
+    "name": "box-latch",
+    "params": {
+      "mode": "cue",
+      "duration": 0.17,
+      "frequency": 270,
+      "grit": 0.54,
+      "loop": false,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [
+      "click mở"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-051",
+    "kind": "sfx",
+    "name": "toy-wheel-snap",
+    "params": {
+      "mode": "cue",
+      "duration": 0.23,
+      "frequency": 199,
+      "grit": 0.4,
+      "loop": false,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [
+      "khớp bánh"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-052",
+    "kind": "sfx",
+    "name": "drum-deform-tap",
+    "params": {
+      "mode": "cue",
+      "duration": 0.24,
+      "frequency": 133,
+      "grit": 0.25,
+      "loop": false,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [
+      "gõ trống"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-053",
+    "kind": "sfx",
+    "name": "water-leaf-tap",
+    "params": {
+      "mode": "cue",
+      "duration": 0.22,
+      "frequency": 459,
+      "grit": 0.46,
+      "loop": false,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [
+      "lá nhẹ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-054",
+    "kind": "sfx",
+    "name": "motor-hum",
+    "params": {
+      "mode": "ambient",
+      "frequency": 96,
+      "rate": 7,
+      "grit": 0.18,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ]
+    },
+    "aliases": [
+      "motor"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-055",
+    "kind": "sfx",
+    "name": "running-water",
+    "params": {
+      "mode": "ambient",
+      "frequency": 430,
+      "rate": 11,
+      "grit": 0.85,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ]
+    },
+    "aliases": [
+      "nước chảy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-056",
+    "kind": "sfx",
+    "name": "wind-draft",
+    "params": {
+      "mode": "ambient",
+      "frequency": 84,
+      "rate": 2,
+      "grit": 0.68,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ]
+    },
+    "aliases": [
+      "gió"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-057",
+    "kind": "sfx",
+    "name": "treadmill-belt",
+    "params": {
+      "mode": "ambient",
+      "frequency": 59,
+      "rate": 5,
+      "grit": 0.46,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ]
+    },
+    "aliases": [
+      "băng chạy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-058",
+    "kind": "sfx",
+    "name": "fan-whirr",
+    "params": {
+      "mode": "ambient",
+      "frequency": 124,
+      "rate": 9,
+      "grit": 0.32,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ]
+    },
+    "aliases": [
+      "quạt"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-059",
+    "kind": "sfx",
+    "name": "gear-train",
+    "params": {
+      "mode": "ambient",
+      "frequency": 158,
+      "rate": 13,
+      "grit": 0.5,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ]
+    },
+    "aliases": [
+      "bánh răng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-060",
+    "kind": "sfx",
+    "name": "pump-cycle",
+    "params": {
+      "mode": "ambient",
+      "frequency": 52,
+      "rate": 3,
+      "grit": 0.28,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ]
+    },
+    "aliases": [
+      "máy bơm"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-061",
+    "kind": "sfx",
+    "name": "pulley-rotation",
+    "params": {
+      "mode": "ambient",
+      "frequency": 183,
+      "rate": 4,
+      "grit": 0.34,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ]
+    },
+    "aliases": [
+      "ròng rọc"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-062",
+    "kind": "sfx",
+    "name": "rolling-bearings",
+    "params": {
+      "mode": "ambient",
+      "frequency": 211,
+      "rate": 14,
+      "grit": 0.62,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ]
+    },
+    "aliases": [
+      "bi lăn"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-063",
+    "kind": "sfx",
+    "name": "bubble-stream",
+    "params": {
+      "mode": "ambient",
+      "frequency": 318,
+      "rate": 6,
+      "grit": 0.52,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ]
+    },
+    "aliases": [
+      "bọt khí"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-064",
+    "kind": "sfx",
+    "name": "room-tone-01",
+    "params": {
+      "mode": "room-tone",
+      "frequency": 73,
+      "rate": 3,
+      "grit": 0.26,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ],
+      "bg_id": "OG-BG-011"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-065",
+    "kind": "sfx",
+    "name": "room-tone-02",
+    "params": {
+      "mode": "room-tone",
+      "frequency": 106,
+      "rate": 4,
+      "grit": 0.17,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ],
+      "bg_id": "OG-BG-012"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-066",
+    "kind": "sfx",
+    "name": "room-tone-03",
+    "params": {
+      "mode": "room-tone",
+      "frequency": 57,
+      "rate": 2,
+      "grit": 0.32,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ],
+      "bg_id": "OG-BG-013"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-067",
+    "kind": "sfx",
+    "name": "room-tone-04",
+    "params": {
+      "mode": "room-tone",
+      "frequency": 48,
+      "rate": 1,
+      "grit": 0.4,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ],
+      "bg_id": "OG-BG-014"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-068",
+    "kind": "sfx",
+    "name": "room-tone-05",
+    "params": {
+      "mode": "room-tone",
+      "frequency": 83,
+      "rate": 2,
+      "grit": 0.56,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ],
+      "bg_id": "OG-BG-015"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-069",
+    "kind": "sfx",
+    "name": "room-tone-06",
+    "params": {
+      "mode": "room-tone",
+      "frequency": 92,
+      "rate": 8,
+      "grit": 0.34,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ],
+      "bg_id": "OG-BG-016"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-070",
+    "kind": "sfx",
+    "name": "room-tone-07",
+    "params": {
+      "mode": "room-tone",
+      "frequency": 61,
+      "rate": 3,
+      "grit": 0.12,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ],
+      "bg_id": "OG-BG-017"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-071",
+    "kind": "sfx",
+    "name": "room-tone-08",
+    "params": {
+      "mode": "room-tone",
+      "frequency": 101,
+      "rate": 5,
+      "grit": 0.2,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ],
+      "bg_id": "OG-BG-018"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-072",
+    "kind": "sfx",
+    "name": "room-tone-09",
+    "params": {
+      "mode": "room-tone",
+      "frequency": 69,
+      "rate": 4,
+      "grit": 0.29,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ],
+      "bg_id": "OG-BG-019"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-073",
+    "kind": "sfx",
+    "name": "room-tone-10",
+    "params": {
+      "mode": "room-tone",
+      "frequency": 43,
+      "rate": 2,
+      "grit": 0.42,
+      "duration": 2,
+      "loop": true,
+      "layers": [
+        "body",
+        "air/mechanical texture"
+      ],
+      "bg_id": "OG-BG-020"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-074",
+    "kind": "sfx",
+    "name": "wood-call",
+    "params": {
+      "mode": "rhythm",
+      "duration": 2.4,
+      "loop": true,
+      "pattern": "w.w...h.",
+      "bpm": 100,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-075",
+    "kind": "sfx",
+    "name": "drum-answer",
+    "params": {
+      "mode": "rhythm",
+      "duration": 2.5,
+      "loop": true,
+      "pattern": "k.hh..k.",
+      "bpm": 96,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-076",
+    "kind": "sfx",
+    "name": "bench-four",
+    "params": {
+      "mode": "rhythm",
+      "duration": 2.2222222222222223,
+      "loop": true,
+      "pattern": "kwthkwth",
+      "bpm": 108,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-077",
+    "kind": "sfx",
+    "name": "glass-triples",
+    "params": {
+      "mode": "rhythm",
+      "duration": 4.0,
+      "loop": true,
+      "pattern": "t.tt.tt.tt..",
+      "bpm": 90,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-078",
+    "kind": "sfx",
+    "name": "offbeat-clap",
+    "params": {
+      "mode": "rhythm",
+      "duration": 2.142857142857143,
+      "loop": true,
+      "pattern": "k.c.ck.c",
+      "bpm": 112,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-079",
+    "kind": "sfx",
+    "name": "brush-swing",
+    "params": {
+      "mode": "rhythm",
+      "duration": 4.090909090909091,
+      "loop": true,
+      "pattern": "h..ch.c.h..c",
+      "bpm": 88,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-080",
+    "kind": "sfx",
+    "name": "gear-syncopation",
+    "params": {
+      "mode": "rhythm",
+      "duration": 2.0,
+      "loop": true,
+      "pattern": "k.t..t.h",
+      "bpm": 120,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-081",
+    "kind": "sfx",
+    "name": "quiet-finale",
+    "params": {
+      "mode": "rhythm",
+      "duration": 3.0,
+      "loop": true,
+      "pattern": "w...t.h.",
+      "bpm": 80,
+      "layers": [
+        "transient",
+        "body/tail"
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym Matrix v2 original procedural asset pack"
+  }
+]
