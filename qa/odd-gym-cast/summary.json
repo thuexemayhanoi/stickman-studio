@@ -1,0 +1,170 @@
+{
+  "module": "assets.odd_gym_cast",
+  "counts": {
+    "characters": 51,
+    "motions": 18
+  },
+  "checks": {
+    "coach_silhouette_distinct_from_A_B": true,
+    "pip_silhouette_distinct_from_A_B": true,
+    "robot_silhouette_distinct_from_A_B": true,
+    "coach_vs_pip_distinct": true,
+    "coach_vs_robot_distinct": true,
+    "pip_vs_robot_distinct": true,
+    "coach_8_expressions_distinct": true,
+    "coach_front_side_back_distinct": true,
+    "pip_8_expressions_distinct": true,
+    "pip_front_side_back_distinct": true,
+    "robot_8_expressions_distinct": true,
+    "robot_front_side_back_distinct": true,
+    "coach_has_6_motions": true,
+    "coach_motions_closed_loops": true,
+    "coach_motions_no_pops": true,
+    "coach_motions_unique": true,
+    "pip_has_6_motions": true,
+    "pip_motions_closed_loops": true,
+    "pip_motions_no_pops": true,
+    "pip_motions_unique": true,
+    "robot_has_6_motions": true,
+    "robot_motions_closed_loops": true,
+    "robot_motions_no_pops": true,
+    "robot_motions_unique": true,
+    "every_asset_original_license": true,
+    "robot_derived_from_OG_PROP_114": true,
+    "not_used_in_lot_a": true
+  },
+  "details": {
+    "coach": {
+      "width": 122,
+      "height": 218,
+      "area": 9667,
+      "iou_vs": {
+        "A": 0.545,
+        "B": 0.53
+      },
+      "size_gap_vs": {
+        "A": 1.382,
+        "B": 1.125
+      }
+    },
+    "pip": {
+      "width": 63,
+      "height": 153,
+      "area": 5304,
+      "iou_vs": {
+        "A": 0.491,
+        "B": 0.517
+      },
+      "size_gap_vs": {
+        "A": 0.173,
+        "B": 0.157
+      }
+    },
+    "robot": {
+      "width": 104,
+      "height": 194,
+      "area": 7942,
+      "iou_vs": {
+        "A": 0.497,
+        "B": 0.465
+      },
+      "size_gap_vs": {
+        "A": 0.871,
+        "B": 0.653
+      }
+    },
+    "iou_coach_pip": 0.519,
+    "iou_coach_robot": 0.565,
+    "iou_pip_robot": 0.64,
+    "coach_expression_min_diff": 0.00052,
+    "coach_view_min_diff": 0.01819,
+    "pip_expression_min_diff": 0.00055,
+    "pip_view_min_diff": 0.01694,
+    "robot_expression_min_diff": 0.00082,
+    "robot_view_min_diff": 0.02437,
+    "coach_max_channel_step_per_24th": [
+      [
+        "Coach Juniper / whistle-call",
+        12.19
+      ],
+      [
+        "Coach Juniper / clipboard-check",
+        5.54
+      ],
+      [
+        "Coach Juniper / point-ahead",
+        8.09
+      ],
+      [
+        "Coach Juniper / encourage-clap",
+        5.78
+      ],
+      [
+        "Coach Juniper / stretch-reach",
+        18.06
+      ],
+      [
+        "Coach Juniper / march-in-place",
+        3.61
+      ]
+    ],
+    "pip_max_channel_step_per_24th": [
+      [
+        "Pip / excited-hop",
+        8.19
+      ],
+      [
+        "Pip / big-wave",
+        14.2
+      ],
+      [
+        "Pip / peek-out",
+        4.41
+      ],
+      [
+        "Pip / twirl",
+        2.94
+      ],
+      [
+        "Pip / cheer-jump",
+        14.88
+      ],
+      [
+        "Pip / tiptoe",
+        2.57
+      ]
+    ],
+    "robot_max_channel_step_per_24th": [
+      [
+        "Bolt-114 / antenna-scan",
+        2.93
+      ],
+      [
+        "Bolt-114 / arm-wave",
+        14.69
+      ],
+      [
+        "Bolt-114 / beep-bounce",
+        2.93
+      ],
+      [
+        "Bolt-114 / glide-turn",
+        2.41
+      ],
+      [
+        "Bolt-114 / power-down",
+        4.23
+      ],
+      [
+        "Bolt-114 / head-tilt",
+        4.4
+      ]
+    ]
+  },
+  "auto_qa": "PASS",
+  "human_visual_score": "UNSCORED",
+  "human_reviewer": null,
+  "note": "Automatic checks only; a person must still review the contact sheet.",
+  "contact_sheet": "out/odd-gym-cast/contact-sheet.png",
+  "contact_sheet_sha256": "15e4bb2be7b219c6bdcb4e41fca66b9d3f0abbe1d240baa1957be56e7a91014a"
+}

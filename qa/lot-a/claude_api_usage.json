@@ -1,0 +1,428 @@
+{
+  "model": "claude-opus-5-5",
+  "cap_usd": 5.0,
+  "calls": [
+    {
+      "label": "OG-041",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2766,
+      "output_tokens": 578,
+      "usd": 0.02262,
+      "request_id": "req_011CiFKH2Bp6hjPSti86zfTC",
+      "at": "2026-12-21T18:06:54Z"
+    },
+    {
+      "label": "OG-001",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2759,
+      "output_tokens": 659,
+      "usd": 0.02422,
+      "request_id": "req_011CiFL6NaiQ8J9NGxdz9Wea",
+      "at": "2026-12-21T18:17:37Z"
+    },
+    {
+      "label": "OG-002",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2754,
+      "output_tokens": 1057,
+      "usd": 0.03216,
+      "request_id": "req_011CiFL6xk2rNdHuaMb5cTGt",
+      "at": "2026-12-21T18:17:48Z"
+    },
+    {
+      "label": "OG-021",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2714,
+      "output_tokens": 632,
+      "usd": 0.0235,
+      "request_id": "req_011CiFL7mzuA6xUWPh4ZduuM",
+      "at": "2026-12-21T18:17:54Z"
+    },
+    {
+      "label": "OG-022",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2787,
+      "output_tokens": 742,
+      "usd": 0.02599,
+      "request_id": "req_011CiFL8GhZHEgR1nqFKcF56",
+      "at": "2026-12-21T18:18:02Z"
+    },
+    {
+      "label": "OG-041",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2766,
+      "output_tokens": 683,
+      "usd": 0.02472,
+      "request_id": "req_011CiFL8pfAgkqKYrgSXeKc4",
+      "at": "2026-12-21T18:18:10Z"
+    },
+    {
+      "label": "OG-042",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2767,
+      "output_tokens": 613,
+      "usd": 0.02333,
+      "request_id": "req_011CiFL9NcHNQakXMHk7VWdU",
+      "at": "2026-12-21T18:18:17Z"
+    },
+    {
+      "label": "OG-061",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2770,
+      "output_tokens": 635,
+      "usd": 0.02378,
+      "request_id": "req_011CiFL9vMFHbP9fiWgQNyFB",
+      "at": "2026-12-21T18:18:24Z"
+    },
+    {
+      "label": "OG-062",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2734,
+      "output_tokens": 553,
+      "usd": 0.022,
+      "request_id": "req_011CiFLAQKWHiTXoCtgj46Go",
+      "at": "2026-12-21T18:18:29Z"
+    },
+    {
+      "label": "OG-081",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2765,
+      "output_tokens": 676,
+      "usd": 0.02458,
+      "request_id": "req_011CiFLAp9ToWpwjknU6kLtJ",
+      "at": "2026-12-21T18:18:36Z"
+    },
+    {
+      "label": "OG-082",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2782,
+      "output_tokens": 642,
+      "usd": 0.02397,
+      "request_id": "req_011CiFLBKjx7pNG792AabTFh",
+      "at": "2026-12-21T18:18:43Z"
+    },
+    {
+      "label": "OG-101",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2748,
+      "output_tokens": 638,
+      "usd": 0.02375,
+      "request_id": "req_011CiFLBr3bbd1p2rhYyio5s",
+      "at": "2026-12-21T18:18:50Z"
+    },
+    {
+      "label": "OG-102",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2767,
+      "output_tokens": 613,
+      "usd": 0.02333,
+      "request_id": "req_011CiFLCPH3wDMGbCTRLPDYU",
+      "at": "2026-12-21T18:18:57Z"
+    },
+    {
+      "label": "OG-121",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2757,
+      "output_tokens": 522,
+      "usd": 0.02147,
+      "request_id": "req_011CiFLCsskzPvEEbeT9BPb7",
+      "at": "2026-12-21T18:19:02Z"
+    },
+    {
+      "label": "OG-122",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2779,
+      "output_tokens": 597,
+      "usd": 0.02306,
+      "request_id": "req_011CiFLDGcVHZoMVBMY2nZB9",
+      "at": "2026-12-21T18:19:08Z"
+    },
+    {
+      "label": "OG-141",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2784,
+      "output_tokens": 659,
+      "usd": 0.02432,
+      "request_id": "req_011CiFLDi1hp851tWhSPCxTK",
+      "at": "2026-12-21T18:19:15Z"
+    },
+    {
+      "label": "OG-142",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2783,
+      "output_tokens": 810,
+      "usd": 0.02733,
+      "request_id": "req_011CiFLEBd8Qw17fuFURHDMF",
+      "at": "2026-12-21T18:19:22Z"
+    },
+    {
+      "label": "OG-161",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2785,
+      "output_tokens": 593,
+      "usd": 0.023,
+      "request_id": "req_011CiFLEjQpiE4okN9dacutY",
+      "at": "2026-12-21T18:19:28Z"
+    },
+    {
+      "label": "OG-162",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2761,
+      "output_tokens": 603,
+      "usd": 0.0231,
+      "request_id": "req_011CiFLFDVGXSSv941YqtNr1",
+      "at": "2026-12-21T18:19:35Z"
+    },
+    {
+      "label": "OG-181",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2749,
+      "output_tokens": 587,
+      "usd": 0.02274,
+      "request_id": "req_011CiFLFfrXzenTtRXxQA2SR",
+      "at": "2026-12-21T18:19:41Z"
+    },
+    {
+      "label": "OG-182",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2780,
+      "output_tokens": 587,
+      "usd": 0.02286,
+      "request_id": "req_011CiFLG7MhqYQsLBuAvUw11",
+      "at": "2026-12-21T18:19:48Z"
+    },
+    {
+      "label": "OG-001",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2759,
+      "output_tokens": 737,
+      "usd": 0.02578,
+      "request_id": "req_011CiFMMVAsnFNsLbFKNxbAk",
+      "at": "2026-12-21T18:34:09Z"
+    },
+    {
+      "label": "OG-002",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2754,
+      "output_tokens": 908,
+      "usd": 0.02918,
+      "request_id": "req_011CiFMN7uj87mD3PmP2pVYf",
+      "at": "2026-12-21T18:34:19Z"
+    },
+    {
+      "label": "OG-021",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2714,
+      "output_tokens": 677,
+      "usd": 0.0244,
+      "request_id": "req_011CiFMNndPHmPw2JCESnsNj",
+      "at": "2026-12-21T18:34:27Z"
+    },
+    {
+      "label": "OG-022",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2787,
+      "output_tokens": 655,
+      "usd": 0.02425,
+      "request_id": "req_011CiFMPRFnXDL5jEdRTRMzt",
+      "at": "2026-12-21T18:34:34Z"
+    },
+    {
+      "label": "OG-041",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2766,
+      "output_tokens": 629,
+      "usd": 0.02364,
+      "request_id": "req_011CiFMPvFoXhcuNpWUvcTLh",
+      "at": "2026-12-21T18:34:41Z"
+    },
+    {
+      "label": "OG-042",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2767,
+      "output_tokens": 559,
+      "usd": 0.02225,
+      "request_id": "req_011CiFMQQrFyEJ5kqUMeJnDV",
+      "at": "2026-12-21T18:34:46Z"
+    },
+    {
+      "label": "OG-061",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2770,
+      "output_tokens": 659,
+      "usd": 0.02426,
+      "request_id": "req_011CiFMQrRPsSZZe2xy1nAvd",
+      "at": "2026-12-21T18:34:53Z"
+    },
+    {
+      "label": "OG-062",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2734,
+      "output_tokens": 617,
+      "usd": 0.02328,
+      "request_id": "req_011CiFMRM9nQj2yMnTaqjpPN",
+      "at": "2026-12-21T18:34:59Z"
+    },
+    {
+      "label": "OG-081",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2765,
+      "output_tokens": 716,
+      "usd": 0.02538,
+      "request_id": "req_011CiFMRpFhLsVXUCkfS88Ke",
+      "at": "2026-12-21T18:35:07Z"
+    },
+    {
+      "label": "OG-082",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2782,
+      "output_tokens": 620,
+      "usd": 0.02353,
+      "request_id": "req_011CiFMSKqSBzRrka7fBafZn",
+      "at": "2026-12-21T18:35:13Z"
+    },
+    {
+      "label": "OG-101",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2748,
+      "output_tokens": 541,
+      "usd": 0.02181,
+      "request_id": "req_011CiFMSoaJUVRSANRiXgtrn",
+      "at": "2026-12-21T18:35:19Z"
+    },
+    {
+      "label": "OG-102",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2767,
+      "output_tokens": 697,
+      "usd": 0.02501,
+      "request_id": "req_011CiFMTFP5T1LvWoqGXBGWp",
+      "at": "2026-12-21T18:35:26Z"
+    },
+    {
+      "label": "OG-121",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2757,
+      "output_tokens": 589,
+      "usd": 0.02281,
+      "request_id": "req_011CiFMTkV3R7g44pqMm7XFb",
+      "at": "2026-12-21T18:35:32Z"
+    },
+    {
+      "label": "OG-122",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2779,
+      "output_tokens": 606,
+      "usd": 0.02324,
+      "request_id": "req_011CiFMUD8v34azCvxbhPHfU",
+      "at": "2026-12-21T18:35:38Z"
+    },
+    {
+      "label": "OG-141",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2784,
+      "output_tokens": 656,
+      "usd": 0.02426,
+      "request_id": "req_011CiFMUf6sDZTqJCx7w71mQ",
+      "at": "2026-12-21T18:35:45Z"
+    },
+    {
+      "label": "OG-142",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2783,
+      "output_tokens": 583,
+      "usd": 0.02279,
+      "request_id": "req_011CiFMV9Zdu3AzajQ3YuQDX",
+      "at": "2026-12-21T18:35:51Z"
+    },
+    {
+      "label": "OG-161",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2785,
+      "output_tokens": 665,
+      "usd": 0.02444,
+      "request_id": "req_011CiFMVZwqNFMNfMiVQF6Jk",
+      "at": "2026-12-21T18:35:58Z"
+    },
+    {
+      "label": "OG-162",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2761,
+      "output_tokens": 528,
+      "usd": 0.0216,
+      "request_id": "req_011CiFMW8gLK8rgcehx99BBR",
+      "at": "2026-12-21T18:36:03Z"
+    },
+    {
+      "label": "OG-181",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2749,
+      "output_tokens": 618,
+      "usd": 0.02336,
+      "request_id": "req_011CiFMWWZDoGdYoH31Gqtug",
+      "at": "2026-12-21T18:36:09Z"
+    },
+    {
+      "label": "OG-182",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 2780,
+      "output_tokens": 587,
+      "usd": 0.02286,
+      "request_id": "req_011CiFMWxs1nTj2sC8HoptgX",
+      "at": "2026-12-21T18:36:15Z"
+    },
+    {
+      "label": "compilation",
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "input_tokens": 4979,
+      "output_tokens": 577,
+      "usd": 0.03146,
+      "request_id": "req_011CiFMuDf7XPtzQZorKB4Gf",
+      "at": "2026-12-21T18:41:19Z"
+    }
+  ],
+  "total_usd": 1.01542,
+  "note": "Owner-approved Claude API use (limit $50). Prices: $4/$20 per 1M in/out tokens."
+}

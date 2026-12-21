@@ -115,3 +115,69 @@ python -m unittest discover -s tests
 - QA v1 **250 PASS / 0 FAIL** và v2 **113 PASS / 0 FAIL**, gồm 28 seam SFX, 14 closure/kiểm chân và 10 bộ lớp nền. [Runtime QA](../qa/odd-gym-v2/summary.json) dùng Python 3.12.14, Pillow 13.0.0 và zlib 1.3.2. Chỉ đối chiếu SHA preview trong cùng runtime.
 - 34 unittest qua. Mở lại hai workbook bằng openpyxl, đối chiếu giá trị và công thức gốc. LibreOfficeDev 26.8 headless tính lại bản sao, 0 ô lỗi và công thức “Phim lệch tổng thời lượng cảnh” = 0. Giữ bản XLSX do generator tạo để giữ nguyên biểu thức công thức gốc.
 - Contact sheet 113 asset ở `out/odd-gym-assets-v2/contact-sheet.png`. Preview PNG/WAV nằm ngoài Git. Đợt này thực hiện trên CPU, không render MP4, upload media, dispatch Actions hoặc gọi API trả phí.
+
+## CP-LOT-A · Render 20 Shorts lô A và video tổng hợp
+
+Nhánh `studio/lot-a-render`, gốc `main` tại `09114eb`. Chủ kênh cho phép render 20 phim lô A và 1 video tổng hợp ở đợt này; các tập khác vẫn ở trạng thái kế hoạch. Chi tiết thay đổi: [LOT_A_CHANGES.md](../LOT_A_CHANGES.md).
+
+### Tính năng engine đã vá
+
+`engine/lot_a.py` đọc `beats/OG-xxx.json` (schema v2 + `production`) và dựng bằng rig hiện có; pilot runner không đổi. Tính năng thêm theo số beat lô A dùng: PARALLAX 4 lớp (60), PROP_RIG (35), SPAWN_SNAP (18), MESH_MORPH (10), OCCLUSION (8), SQUASH đạo cụ (6), FOOT_LOCK + chu kỳ walk/run (5), REFLECTION (3), cùng biểu cảm mặt theo beat. ROPE_SPLINE và LIQUID_MASK không có beat lô A nào cần nên chưa code. Unittest mới: `tests/test_lot_a.py`, `tests/test_lot_a_extras.py`, `tests/test_odd_gym_cast.py`.
+
+### Kết quả QA kỹ thuật (20/20 TECHNICAL_PASS)
+
+1080×1920, 30 fps, H.264 yuv420p, AAC 48 kHz, không chữ trên hình. Đo trên MP4 đã encode. Cột engine = khung ra ngoài khung hình / trượt chân (px) / khung chồng lấn. Cột cuối là đọc tự động bằng Claude API trên contact sheet, **không phải điểm người duyệt**.
+
+| Phim | Giây | LUFS | dBTP | Render (s) | Engine | Gag đọc được không cần tiếng (tự động) |
+|---|---:|---:|---:|---:|---|---|
+| OG-001 | 24 | -15.2 | -2.2 | 157.3 | 0 / 0.0 / 0 | không |
+| OG-002 | 28 | -15.1 | -2.2 | 151.4 | 0 / 0.0 / 0 | không |
+| OG-021 | 24 | -15.1 | -2.3 | 146.1 | 0 / 0.0 / 0 | có |
+| OG-022 | 25 | -15.0 | -1.8 | 149.8 | 0 / 0.0 / 0 | không |
+| OG-041 | 20 | -15.1 | -1.3 | 116.8 | 0 / 0.0 / 0 | có |
+| OG-042 | 23 | -15.0 | -2.1 | 128.0 | 0 / 0.0 / 0 | không |
+| OG-061 | 18 | -15.0 | -2.1 | 109.3 | 0 / 0.0 / 0 | không |
+| OG-062 | 24 | -15.1 | -2.1 | 132.5 | 0 / 0.0 / 0 | có |
+| OG-081 | 26 | -15.1 | -2.1 | 103.5 | 0 / 0.0 / 0 | không |
+| OG-082 | 29 | -15.2 | -2.0 | 124.1 | 0 / 0.0 / 0 | không |
+| OG-101 | 25 | -15.0 | -2.0 | 112.0 | 0 / 0.0 / 0 | có |
+| OG-102 | 28 | -15.1 | -2.2 | 136.2 | 0 / 0.0 / 0 | không |
+| OG-121 | 23 | -15.1 | -1.5 | 122.6 | 0 / 0.0 / 0 | có |
+| OG-122 | 26 | -15.0 | -2.0 | 135.9 | 0 / 0.0 / 0 | không |
+| OG-141 | 24 | -15.1 | -2.2 | 104.8 | 0 / 0.0 / 0 | không |
+| OG-142 | 26 | -15.2 | -2.2 | 132.7 | 0 / 0.0 / 0 | không |
+| OG-161 | 23 | -15.1 | -2.3 | 103.6 | 0 / 0.0 / 0 | không |
+| OG-162 | 25 | -15.1 | -2.2 | 120.3 | 0 / 0.0 / 0 | có |
+| OG-181 | 23 | -15.1 | -2.2 | 115.2 | 0 / 0.0 / 0 | không |
+| OG-182 | 27 | -15.2 | -2.3 | 115.9 | 0 / 0.0 / 0 | không |
+
+Tổng thời gian render 20 phim: 42.0 phút CPU wall-clock (tối đa 4 job, taskset 4 CPU).
+
+Video tổng hợp `out/lot-a/compilation/ODD_GYM_LOT_A_COMPILATION.mp4`: 1920×1080, 30 fps, 548,0 giây (9:08), −15,3 LUFS, −4,1 dBTP, TECHNICAL_PASS. Mỗi Short đặt giữa khung với nền procedural cùng phong cách hai bên; 19 đoạn nối 3 giây không chữ (A/B đi qua cửa sang phòng khác, một vai phụ đứng cạnh cửa) với nhạc gõ nguyên bản ở −24 LUFS. Kèm `chapters.txt`, 3 thumbnail 1280×720 không chữ và `seo.json` tiếng Anh (không có số liệu volume tự đặt).
+
+### Lỗi đã thấy và đã sửa
+
+- Bản thử dùng `loudnorm` tuyến tính chỉ đạt −18 LUFS → thay bằng gain + limiter 4× oversample lặp.
+- Đạo cụ mờ dần ở beat cuối → giữ nguyên tư thế cuối.
+- Đạo cụ nhỏ lơ lửng trên bóng → neo theo đáy thực của hình.
+- Gương bị cắt ở cảnh cận → camera giữ đạo cụ trọng tâm trong khung.
+- Sau batch đầu, OG-102 −16,6 LUFS và OG-121 −0,5 dBTP sau AAC → thêm `settle_audio` đo lại MP4 đã encode và lệnh `remix`.
+- Đọc tự động phát hiện đạo cụ hàng sau như lơ lửng ngang hông (OG-082, OG-141), bóng đổ như diều xám (OG-022), VFX-016 như bóng ma (OG-022) → thêm tỉ lệ chiều sâu, ép dẹt bóng đổ và VFX-016; render lại cả 20.
+
+### Còn tồn
+
+- Đọc tự động đánh dấu 14/20 phim có thể khó hiểu gag khi tắt tiếng (OG-001, 002, 022, 042, 061, 081, 082, 102, 122, 141, 142, 161, 181, 182). Ở OG-082 tấm ván vẫn nảy ở độ cao giữa khung. Cần người xem lại.
+- Cột QA_200 Mobile/mute, Hình và âm giữ "Chưa"; điểm người duyệt `UNSCORED`; kết luận vẫn "CHƯA NGHIỆM THU". Chưa có master được duyệt, nên chưa thể xem là sẵn sàng phát hành.
+- Ba vai phụ (`assets/odd_gym_cast`, Coach Juniper, Pip, Bolt-114) mới chỉ dùng trong đoạn nối của video tổng hợp.
+- Claude API: 42 lần gọi, tổng $1.02 (trần trong code $5, chủ kênh duyệt tới $50). Nhật ký: `qa/lot-a/claude_api_usage.json`.
+
+### Tái lập
+
+```sh
+python -m pipeline.lot_a render --jobs 4
+python -m pipeline.lot_a_compilation build
+python -m pipeline.lot_a_workbook   # --check chỉ kiểm tra
+python -m unittest discover -s tests
+```
+
+MP4, ZIP và media nằm ngoài Git (`out/` bị gitignore). Gói giao: `out/LOT_A_DELIVERY.zip`.
