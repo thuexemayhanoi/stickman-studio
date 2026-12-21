@@ -1,0 +1,838 @@
+{
+  "id": "02-sandbag",
+  "title": "Bao cát có lòng tự ái",
+  "english_title": "The Punching Bag Takes It Personally",
+  "description": "A stubborn punching bag and a sliding chair turn a quiet gym visit into a wordless workout comedy.",
+  "tags": [
+    "stickman animation",
+    "wordless comedy",
+    "funny punching bag",
+    "Odd Gym",
+    "animated short"
+  ],
+  "duration": 24,
+  "group": "Phòng tập",
+  "cover_at": 1.23,
+  "beats": [
+    {
+      "t": 0,
+      "summary": "The bag leans into the chair on contact; the arriving stickman sees it.",
+      "actors": [
+        [
+          118,
+          1,
+          "walk",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          305,
+          716,
+          1,
+          8.02,
+          1
+        ],
+        "chair": [
+          "chair",
+          353,
+          716,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "t": 0.34,
+      "summary": "The bag bumps the chair out of its place.",
+      "actors": [
+        [
+          130,
+          1,
+          "freeze",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          319,
+          716,
+          1,
+          13.18,
+          1
+        ],
+        "chair": [
+          "chair",
+          375,
+          716,
+          1,
+          6.3,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        357,
+        626
+      ],
+      "sfx": "thud"
+    },
+    {
+      "t": 1.18,
+      "summary": "The chair skids away while the bag snaps upright.",
+      "actors": [
+        [
+          138,
+          1,
+          "point",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          308,
+          716,
+          1,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          417,
+          716,
+          1,
+          -5.73,
+          1
+        ]
+      },
+      "fx": [
+        "pop",
+        406,
+        677
+      ],
+      "sfx": "clack"
+    },
+    {
+      "t": 1.95,
+      "summary": "The seat stops; the athlete stares at the empty spot.",
+      "actors": [
+        [
+          145,
+          1,
+          "think",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          308,
+          716,
+          1,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          416,
+          716,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "t": 3.9,
+      "summary": "The athlete walks around to drag the chair back.",
+      "actors": [
+        [
+          450,
+          -1,
+          "pull",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          308,
+          716,
+          1,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          400,
+          716,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "t": 5.55,
+      "summary": "The athlete pulls the chair toward its old spot, close to the bag.",
+      "actors": [
+        [
+          391,
+          -1,
+          "pull",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          308,
+          716,
+          1,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          338,
+          716,
+          1,
+          0,
+          1
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 6.25,
+      "summary": "The chair reaches the bag; it immediately leans away.",
+      "actors": [
+        [
+          380,
+          -1,
+          "freeze",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          285,
+          716,
+          1,
+          -13.75,
+          1
+        ],
+        "chair": [
+          "chair",
+          331,
+          716,
+          1,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "question",
+        355,
+        544
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "t": 6.95,
+      "summary": "The bag retreats farther and faster than the chair moves.",
+      "actors": [
+        [
+          359,
+          -1,
+          "pull",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          174,
+          716,
+          1,
+          -15.47,
+          1
+        ],
+        "chair": [
+          "chair",
+          311,
+          716,
+          1,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        229,
+        638
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "t": 7.75,
+      "summary": "The athlete stops pushing; the bag brakes at the opposite side.",
+      "actors": [
+        [
+          355,
+          -1,
+          "shrug",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          141,
+          716,
+          1,
+          5.73,
+          1
+        ],
+        "chair": [
+          "chair",
+          308,
+          716,
+          1,
+          0,
+          1
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 9.45,
+      "summary": "A long look passes between the bag and chair.",
+      "actors": [
+        [
+          382,
+          -1,
+          "think",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          141,
+          716,
+          1,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          308,
+          716,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "t": 10.4,
+      "summary": "The chair scoots back on its own; the bag glances toward it.",
+      "actors": [
+        [
+          402,
+          -1,
+          "freeze",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          141,
+          716,
+          1,
+          7.45,
+          1
+        ],
+        "chair": [
+          "chair",
+          246,
+          716,
+          1,
+          -4.01,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        259,
+        682
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "t": 12.25,
+      "summary": "The chair and bag settle side by side in the middle.",
+      "actors": [
+        [
+          446,
+          -1,
+          "rest",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          170,
+          716,
+          1,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          256,
+          716,
+          1,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "t": 13.4,
+      "summary": "The bag goes up as the chair rocks back: their first timed rep.",
+      "actors": [
+        [
+          444,
+          -1,
+          "think",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          171,
+          675,
+          1,
+          5.73,
+          1
+        ],
+        "chair": [
+          "chair",
+          257,
+          703,
+          1,
+          -12.03,
+          1
+        ]
+      },
+      "fx": [
+        "ring",
+        222,
+        690
+      ],
+      "sfx": "boing"
+    },
+    {
+      "t": 14.28,
+      "summary": "Both land on the same beat.",
+      "actors": [
+        [
+          444,
+          -1,
+          "freeze",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          174,
+          716,
+          1,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          254,
+          716,
+          1,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "pop",
+        222,
+        704
+      ],
+      "sfx": "thud"
+    },
+    {
+      "t": 15.7,
+      "summary": "The chair initiates the next rep; the bag copies.",
+      "actors": [
+        [
+          442,
+          -1,
+          "rest",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          182,
+          691,
+          1,
+          -6.88,
+          1
+        ],
+        "chair": [
+          "chair",
+          251,
+          681,
+          1,
+          8.02,
+          1
+        ]
+      },
+      "fx": [
+        "ring",
+        220,
+        689
+      ],
+      "sfx": "boing"
+    },
+    {
+      "t": 16.6,
+      "summary": "Both land neatly, without a shove.",
+      "actors": [
+        [
+          442,
+          -1,
+          "rest",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          183,
+          716,
+          1,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          251,
+          716,
+          1,
+          0,
+          1
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 18.1,
+      "summary": "Bag and chair jump in sync; the athlete sits and watches.",
+      "actors": [
+        [
+          437,
+          -1,
+          "sit",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          185,
+          667,
+          1,
+          4.58,
+          1
+        ],
+        "chair": [
+          "chair",
+          254,
+          683,
+          1,
+          -6.3,
+          1
+        ]
+      },
+      "fx": [
+        "ring",
+        225,
+        688
+      ],
+      "sfx": "boing"
+    },
+    {
+      "t": 19.08,
+      "summary": "They land as a team.",
+      "actors": [
+        [
+          437,
+          -1,
+          "sit",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          185,
+          716,
+          1,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          254,
+          716,
+          1,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "pop",
+        221,
+        704
+      ],
+      "sfx": "clack"
+    },
+    {
+      "t": 21.4,
+      "summary": "The athlete gives them a small clap, still seated to one side.",
+      "actors": [
+        [
+          437,
+          -1,
+          "clap",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          186,
+          703,
+          1,
+          4.58,
+          1
+        ],
+        "chair": [
+          "chair",
+          254,
+          704,
+          1,
+          -5.73,
+          1
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 22.5,
+      "summary": "Both props lean toward their teammate for the tag.",
+      "actors": [
+        [
+          437,
+          -1,
+          "sit",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          186,
+          716,
+          1,
+          7.45,
+          1
+        ],
+        "chair": [
+          "chair",
+          254,
+          716,
+          1,
+          -8.59,
+          1
+        ]
+      }
+    },
+    {
+      "t": 24,
+      "summary": "Hold the trio finale on a quiet gym floor.",
+      "actors": [
+        [
+          437,
+          -1,
+          "sit",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "bag": [
+          "bag",
+          186,
+          716,
+          1,
+          7.45,
+          1
+        ],
+        "chair": [
+          "chair",
+          254,
+          716,
+          1,
+          -8.59,
+          1
+        ]
+      }
+    }
+  ]
+}

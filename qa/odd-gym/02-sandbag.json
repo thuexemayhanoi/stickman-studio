@@ -1,0 +1,25 @@
+{
+  "id": "02-sandbag",
+  "sha256": "a1bb4581c01fbf937f0afb6bc4aadc7699fb55cbe170eeca08104bf99a528dec",
+  "fingerprint": "e779419a43691823effe7019d9b6d1f22dc2ff795970ce86eeea63f75be24eec",
+  "duration": 24.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 858728,
+  "peak_dbtp": -12.6,
+  "technical": "TECHNICAL_PASS",
+  "checks": {
+    "portrait": true,
+    "thirty_fps": true,
+    "duration": true,
+    "aac": true,
+    "decoded": true,
+    "peak": true
+  },
+  "visual": "MUTED_DECODED_FRAME_REVIEW",
+  "playback": "NO_HUMAN_PHONE_REVIEW",
+  "review_notes": "Checked push, opposing chase, and final person at rest while bag and chair occupy the center. Brief prop-on-prop overlap is an intentional push.",
+  "full_motion_human_signoff": "PENDING",
+  "published": false
+}

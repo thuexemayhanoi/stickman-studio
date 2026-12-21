@@ -1,0 +1,429 @@
+{
+  "id": "07-echo",
+  "title": "Cái hộp có tiếng vọng",
+  "english_title": "The Box That Knocks Back",
+  "description": "A box copies the gym buddies, then gives them a signal of its own.",
+  "tags": [
+    "wordless animation",
+    "stickman comedy",
+    "odd gym"
+  ],
+  "group": "Đồ vật lạ",
+  "duration": 30,
+  "cover_at": 23.2,
+  "beats": [
+    {
+      "t": 0,
+      "summary": "Chạm nắp hộp; tay kia chưa thấy gì.",
+      "actors": [
+        [
+          181,
+          1,
+          "reach",
+          0
+        ],
+        [
+          387,
+          -1,
+          "think",
+          0
+        ]
+      ],
+      "props": {
+        "box": [
+          "box",
+          270,
+          714,
+          1.1,
+          0,
+          1
+        ],
+        "hand": [
+          "hand",
+          270,
+          641,
+          0.82,
+          0,
+          0
+        ]
+      },
+      "fx": [
+        "lines",
+        247,
+        657
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 1.35,
+      "summary": "Một bàn tay bật lên khỏi nắp.",
+      "actors": [
+        [
+          176,
+          1,
+          "freeze",
+          0
+        ],
+        [
+          385,
+          -1,
+          "hop",
+          0
+        ]
+      ],
+      "props": {
+        "box": [
+          "box",
+          270,
+          714,
+          1.1,
+          0,
+          1
+        ],
+        "hand": [
+          "hand",
+          270,
+          551,
+          0.82,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "pop",
+        267,
+        531
+      ],
+      "sfx": "boing"
+    },
+    {
+      "t": 4.6,
+      "summary": "Người vẫy, tay hộp vẫy lại nghiêng cùng phía.",
+      "actors": [
+        [
+          169,
+          1,
+          "wave",
+          0
+        ],
+        [
+          400,
+          -1,
+          "point",
+          0
+        ]
+      ],
+      "props": {
+        "box": [
+          "box",
+          270,
+          714,
+          1.1,
+          0,
+          1
+        ],
+        "hand": [
+          "hand",
+          293,
+          552,
+          0.82,
+          29,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        294,
+        508
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "t": 8.2,
+      "summary": "Đổi phía, tay đáp lại sang phía đối diện.",
+      "actors": [
+        [
+          164,
+          1,
+          "point",
+          0
+        ],
+        [
+          398,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "box": [
+          "box",
+          270,
+          714,
+          1.1,
+          0,
+          1
+        ],
+        "hand": [
+          "hand",
+          241,
+          554,
+          0.82,
+          -32,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        243,
+        508
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 12.6,
+      "summary": "Hai lần gõ làm tay rụt vào.",
+      "actors": [
+        [
+          181,
+          1,
+          "clap",
+          0
+        ],
+        [
+          387,
+          -1,
+          "duck",
+          0
+        ]
+      ],
+      "props": {
+        "box": [
+          "box",
+          270,
+          714,
+          1.1,
+          0,
+          1
+        ],
+        "hand": [
+          "hand",
+          270,
+          636,
+          0.82,
+          0,
+          0.64
+        ]
+      },
+      "fx": [
+        "ring",
+        268,
+        637
+      ],
+      "sfx": "clack"
+    },
+    {
+      "t": 16.8,
+      "summary": "Cả hai chờ; tay lặng lẽ dựng lại.",
+      "actors": [
+        [
+          171,
+          1,
+          "think",
+          0
+        ],
+        [
+          395,
+          -1,
+          "think",
+          0
+        ]
+      ],
+      "props": {
+        "box": [
+          "box",
+          270,
+          714,
+          1.1,
+          0,
+          1
+        ],
+        "hand": [
+          "hand",
+          270,
+          549,
+          0.82,
+          9,
+          1
+        ]
+      },
+      "fx": [
+        "question",
+        301,
+        507
+      ]
+    },
+    {
+      "t": 21,
+      "summary": "Lần này tay hộp chủ động gõ nắp.",
+      "actors": [
+        [
+          172,
+          1,
+          "freeze",
+          0
+        ],
+        [
+          395,
+          -1,
+          "freeze",
+          0
+        ]
+      ],
+      "props": {
+        "box": [
+          "box",
+          270,
+          714,
+          1.1,
+          0,
+          1
+        ],
+        "hand": [
+          "hand",
+          271,
+          635,
+          0.82,
+          -31,
+          1
+        ]
+      },
+      "fx": [
+        "ring",
+        268,
+        651
+      ],
+      "sfx": "clack"
+    },
+    {
+      "t": 23.2,
+      "summary": "Tay giơ cao trước, cả hai người bắt chước.",
+      "actors": [
+        [
+          165,
+          1,
+          "up",
+          0
+        ],
+        [
+          405,
+          -1,
+          "up",
+          0
+        ]
+      ],
+      "props": {
+        "box": [
+          "box",
+          270,
+          714,
+          1.1,
+          0,
+          1
+        ],
+        "hand": [
+          "hand",
+          270,
+          528,
+          0.82,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "pop",
+        265,
+        503
+      ],
+      "sfx": "boing"
+    },
+    {
+      "t": 27,
+      "summary": "Tay đổi sang vẫy; cả hai lại làm theo.",
+      "actors": [
+        [
+          166,
+          1,
+          "wave",
+          0
+        ],
+        [
+          404,
+          -1,
+          "wave",
+          0
+        ]
+      ],
+      "props": {
+        "box": [
+          "box",
+          270,
+          714,
+          1.1,
+          0,
+          1
+        ],
+        "hand": [
+          "hand",
+          290,
+          544,
+          0.82,
+          31,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        293,
+        511
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "t": 30,
+      "summary": "Giữ hình tay hộp điều khiển.",
+      "actors": [
+        [
+          166,
+          1,
+          "wave",
+          0
+        ],
+        [
+          404,
+          -1,
+          "wave",
+          0
+        ]
+      ],
+      "props": {
+        "box": [
+          "box",
+          270,
+          714,
+          1.1,
+          0,
+          1
+        ],
+        "hand": [
+          "hand",
+          290,
+          544,
+          0.82,
+          31,
+          1
+        ]
+      }
+    }
+  ]
+}

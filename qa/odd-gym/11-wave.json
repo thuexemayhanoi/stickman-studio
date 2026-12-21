@@ -1,0 +1,25 @@
+{
+  "id": "11-wave",
+  "sha256": "ba094d0e7217e57461b5747aaa7cc43e9802d09f04eb053a9a0757aa375fef7f",
+  "fingerprint": "b88feec8fd8d56113d4e3e6c8262112db20d392e588eb9bd55ad19dcda3bc6a4",
+  "duration": 18.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 595922,
+  "peak_dbtp": -13.8,
+  "technical": "TECHNICAL_PASS",
+  "checks": {
+    "portrait": true,
+    "thirty_fps": true,
+    "duration": true,
+    "aac": true,
+    "decoded": true,
+    "peak": true
+  },
+  "visual": "MUTED_DECODED_FRAME_REVIEW",
+  "playback": "NO_HUMAN_PHONE_REVIEW",
+  "review_notes": "Moved returned props away from actor feet. Rechecked first wave, the visible pile and reciprocal wave with empty hands.",
+  "full_motion_human_signoff": "PENDING",
+  "published": false
+}

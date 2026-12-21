@@ -1,0 +1,593 @@
+{
+  "id": "12-pause",
+  "title": "Nút tạm dừng",
+  "english_title": "The Pause Button",
+  "description": "A button freezes one gym buddy but not the gym. They choose a different game.",
+  "tags": [
+    "wordless animation",
+    "stickman comedy",
+    "odd gym"
+  ],
+  "group": "Hai nhân vật",
+  "duration": 24,
+  "cover_at": 8.3,
+  "beats": [
+    {
+      "t": 0,
+      "summary": "Bóng bay, cả hai đang vui.",
+      "actors": [
+        [
+          167,
+          1,
+          "hop",
+          14
+        ],
+        [
+          356,
+          -1,
+          "hop",
+          21
+        ]
+      ],
+      "props": {
+        "ball": [
+          "ball",
+          263,
+          490,
+          0.65,
+          0,
+          1
+        ],
+        "button": [
+          "button",
+          97,
+          715,
+          0.57,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          420,
+          716,
+          0.58,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        265,
+        490
+      ],
+      "sfx": "boing"
+    },
+    {
+      "t": 1.6,
+      "summary": "Bóng nảy giữa sân; hai người cùng đón.",
+      "actors": [
+        [
+          166,
+          1,
+          "reach",
+          0
+        ],
+        [
+          354,
+          -1,
+          "reach",
+          0
+        ]
+      ],
+      "props": {
+        "ball": [
+          "ball",
+          294,
+          698,
+          0.65,
+          0,
+          1
+        ],
+        "button": [
+          "button",
+          97,
+          715,
+          0.57,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          420,
+          716,
+          0.58,
+          0,
+          1
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 3.4,
+      "summary": "Người thấp nhặt nút dừng để giữ khoảnh khắc.",
+      "actors": [
+        [
+          148,
+          -1,
+          "carry",
+          0
+        ],
+        [
+          353,
+          -1,
+          "up",
+          0
+        ]
+      ],
+      "props": {
+        "ball": [
+          "ball",
+          319,
+          527,
+          0.65,
+          0,
+          1
+        ],
+        "button": [
+          "button",
+          158,
+          637,
+          0.57,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          420,
+          716,
+          0.58,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "question",
+        156,
+        500
+      ]
+    },
+    {
+      "t": 5.9,
+      "summary": "Bấm nút; bạn cao đông cứng giữa cử chỉ.",
+      "actors": [
+        [
+          164,
+          1,
+          "point",
+          0
+        ],
+        [
+          351,
+          -1,
+          "freeze",
+          13
+        ]
+      ],
+      "props": {
+        "ball": [
+          "ball",
+          316,
+          556,
+          0.65,
+          0,
+          1
+        ],
+        "button": [
+          "button",
+          183,
+          629,
+          0.57,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          420,
+          716,
+          0.58,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "ring",
+        185,
+        598
+      ],
+      "sfx": "clack"
+    },
+    {
+      "t": 7.2,
+      "summary": "Bạn vẫn đứng trên không, bóng rơi xuống sàn.",
+      "actors": [
+        [
+          187,
+          1,
+          "think",
+          0
+        ],
+        [
+          351,
+          -1,
+          "freeze",
+          13
+        ]
+      ],
+      "props": {
+        "ball": [
+          "ball",
+          307,
+          715,
+          0.65,
+          0,
+          1
+        ],
+        "button": [
+          "button",
+          189,
+          629,
+          0.57,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          420,
+          716,
+          0.58,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        305,
+        686
+      ],
+      "sfx": "thud"
+    },
+    {
+      "t": 8.3,
+      "summary": "Bóng đẩy cọc văng ngang trong khi bạn không đổi tư thế.",
+      "actors": [
+        [
+          195,
+          1,
+          "point",
+          0
+        ],
+        [
+          351,
+          -1,
+          "freeze",
+          13
+        ]
+      ],
+      "props": {
+        "ball": [
+          "ball",
+          416,
+          647,
+          0.65,
+          0,
+          1
+        ],
+        "button": [
+          "button",
+          192,
+          629,
+          0.57,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          478,
+          716,
+          0.58,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "pop",
+        424,
+        679
+      ],
+      "sfx": "boing"
+    },
+    {
+      "t": 12.4,
+      "summary": "Người thấp nhìn nút rồi nhìn bạn đứng yên.",
+      "actors": [
+        [
+          194,
+          1,
+          "think",
+          0
+        ],
+        [
+          351,
+          -1,
+          "freeze",
+          13
+        ]
+      ],
+      "props": {
+        "ball": [
+          "ball",
+          434,
+          715,
+          0.65,
+          0,
+          1
+        ],
+        "button": [
+          "button",
+          196,
+          646,
+          0.57,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          478,
+          716,
+          0.58,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "t": 14,
+      "summary": "Bỏ nút ra khỏi sân.",
+      "actors": [
+        [
+          203,
+          -1,
+          "reach",
+          0
+        ],
+        [
+          351,
+          -1,
+          "freeze",
+          13
+        ]
+      ],
+      "props": {
+        "ball": [
+          "ball",
+          434,
+          715,
+          0.65,
+          0,
+          1
+        ],
+        "button": [
+          "button",
+          65,
+          563,
+          0.57,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          478,
+          716,
+          0.58,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        69,
+        562
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "t": 15.4,
+      "summary": "Nút biến mất, bạn cao cử động lại.",
+      "actors": [
+        [
+          209,
+          1,
+          "wave",
+          0
+        ],
+        [
+          351,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "ball": [
+          "ball",
+          434,
+          715,
+          0.65,
+          0,
+          1
+        ],
+        "button": [
+          "button",
+          -45,
+          719,
+          0.57,
+          0,
+          0
+        ],
+        "cone": [
+          "cone",
+          478,
+          716,
+          0.58,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "pop",
+        351,
+        557
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 18.3,
+      "summary": "Thay vì giữ hình, cả hai bắt đầu trò chuyền thấp.",
+      "actors": [
+        [
+          186,
+          1,
+          "carry",
+          0
+        ],
+        [
+          356,
+          -1,
+          "duck",
+          0
+        ]
+      ],
+      "props": {
+        "ball": [
+          "ball",
+          250,
+          653,
+          0.65,
+          0,
+          1
+        ],
+        "button": [
+          "button",
+          -45,
+          719,
+          0.57,
+          0,
+          0
+        ],
+        "cone": [
+          "cone",
+          478,
+          716,
+          0.58,
+          0,
+          1
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 21.8,
+      "summary": "Hai người đổi vai và bóng bay thấp sang bên kia.",
+      "actors": [
+        [
+          181,
+          1,
+          "duck",
+          0
+        ],
+        [
+          353,
+          -1,
+          "carry",
+          0
+        ]
+      ],
+      "props": {
+        "ball": [
+          "ball",
+          326,
+          637,
+          0.65,
+          0,
+          1
+        ],
+        "button": [
+          "button",
+          -45,
+          719,
+          0.57,
+          0,
+          0
+        ],
+        "cone": [
+          "cone",
+          478,
+          716,
+          0.58,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        320,
+        628
+      ],
+      "sfx": "boing"
+    },
+    {
+      "t": 24,
+      "summary": "Giữ nhịp trò mới.",
+      "actors": [
+        [
+          177,
+          1,
+          "rest",
+          0
+        ],
+        [
+          351,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "ball": [
+          "ball",
+          329,
+          660,
+          0.65,
+          0,
+          1
+        ],
+        "button": [
+          "button",
+          -45,
+          719,
+          0.57,
+          0,
+          0
+        ],
+        "cone": [
+          "cone",
+          478,
+          716,
+          0.58,
+          0,
+          1
+        ]
+      }
+    }
+  ]
+}

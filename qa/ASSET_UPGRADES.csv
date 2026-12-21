@@ -1,0 +1,270 @@
+asset_id,kind,name,version,batch,upgrade,preview,technical_status,visual_score,human_review,commercial_release
+CHAR-01,character,Copper,2,1,"accented silhouette, head shape and identity mark",batch-01/CHAR-01.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CHAR-02,character,Glacier,2,1,"accented silhouette, head shape and identity mark",batch-01/CHAR-02.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CHAR-03,character,Jade,2,1,"accented silhouette, head shape and identity mark",batch-01/CHAR-03.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CHAR-04,character,Orchid,2,1,"accented silhouette, head shape and identity mark",batch-01/CHAR-04.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CHAR-05,character,Scarlet,2,1,"accented silhouette, head shape and identity mark",batch-01/CHAR-05.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CHAR-06,character,Lemon,2,1,"accented silhouette, head shape and identity mark",batch-01/CHAR-06.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CHAR-07,character,Lilac,2,1,"accented silhouette, head shape and identity mark",batch-01/CHAR-07.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CHAR-08,character,Snow,2,1,"accented silhouette, head shape and identity mark",batch-01/CHAR-08.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CHAR-09,character,Mango,2,1,"accented silhouette, head shape and identity mark",batch-01/CHAR-09.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CHAR-10,character,Mint,2,1,"accented silhouette, head shape and identity mark",batch-01/CHAR-10.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CHAR-11,character,Petal,2,1,"accented silhouette, head shape and identity mark",batch-01/CHAR-11.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CHAR-12,character,Indigo,2,1,"accented silhouette, head shape and identity mark",batch-01/CHAR-12.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-01,basic_motion,Breathing arc: Amber syncopation,2,1,extra anticipation and recovery in executable track,batch-01/BASIC-01.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-02,basic_motion,Breathing arc: Mirror beat,2,1,extra anticipation and recovery in executable track,batch-01/BASIC-02.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-03,basic_motion,Stage sway: Amber syncopation,2,1,extra anticipation and recovery in executable track,batch-01/BASIC-03.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-04,basic_motion,Stage sway: Mirror beat,2,1,extra anticipation and recovery in executable track,batch-01/BASIC-04.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-05,basic_motion,Soft pulse: Amber syncopation,2,1,extra anticipation and recovery in executable track,batch-01/BASIC-05.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-06,basic_motion,Soft pulse: Mirror beat,2,1,extra anticipation and recovery in executable track,batch-01/BASIC-06.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-07,basic_motion,Spring return: Amber syncopation,2,1,extra anticipation and recovery in executable track,batch-01/BASIC-07.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-08,basic_motion,Spring return: Mirror beat,2,1,extra anticipation and recovery in executable track,batch-01/BASIC-08.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-09,basic_motion,Drift: Amber syncopation,2,1,extra anticipation and recovery in executable track,batch-01/BASIC-09.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-10,basic_motion,Drift: Mirror beat,2,1,extra anticipation and recovery in executable track,batch-01/BASIC-10.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-11,basic_motion,Scissor walk: Amber syncopation,2,1,extra anticipation and recovery in executable track,batch-01/BASIC-11.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-12,basic_motion,Scissor walk: Mirror beat,2,1,extra anticipation and recovery in executable track,batch-01/BASIC-12.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-13,basic_motion,Lantern reach: Amber syncopation,2,1,extra anticipation and recovery in executable track,batch-01/BASIC-13.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-14,basic_motion,Lantern reach: Mirror beat,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-14.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-15,basic_motion,Ribbon sweep: Amber syncopation,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-15.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-16,basic_motion,Ribbon sweep: Mirror beat,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-16.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-17,basic_motion,Abstract leg fan: Amber syncopation,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-17.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-18,basic_motion,Abstract leg fan: Mirror beat,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-18.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-19,basic_motion,Air arc: Amber syncopation,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-19.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-20,basic_motion,Air arc: Mirror beat,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-20.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-21,basic_motion,Low silhouette: Amber syncopation,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-21.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-22,basic_motion,Low silhouette: Mirror beat,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-22.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-23,basic_motion,Arch passage: Amber syncopation,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-23.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-24,basic_motion,Arch passage: Mirror beat,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-24.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-25,basic_motion,Floating beat: Amber syncopation,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-25.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-26,basic_motion,Floating beat: Mirror beat,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-26.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-27,basic_motion,Diagonal float: Amber syncopation,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-27.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-28,basic_motion,Diagonal float: Mirror beat,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-28.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-29,basic_motion,Stage pivot: Amber syncopation,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-29.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-30,basic_motion,Stage pivot: Mirror beat,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-30.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-31,basic_motion,Open spiral: Amber syncopation,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-31.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-32,basic_motion,Open spiral: Mirror beat,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-32.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-33,basic_motion,Picture-frame stance: Amber syncopation,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-33.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-34,basic_motion,Picture-frame stance: Mirror beat,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-34.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-35,basic_motion,Counterweight: Amber syncopation,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-35.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-36,basic_motion,Counterweight: Mirror beat,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-36.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-37,basic_motion,Ribbon salute: Amber syncopation,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-37.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-38,basic_motion,Ribbon salute: Mirror beat,2,2,extra anticipation and recovery in executable track,batch-02/BASIC-38.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-39,basic_motion,Curtain bow: Amber syncopation,2,3,extra anticipation and recovery in executable track,batch-03/BASIC-39.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BASIC-40,basic_motion,Curtain bow: Mirror beat,2,3,extra anticipation and recovery in executable track,batch-03/BASIC-40.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-01,sport_motion,Breathing arc: Amber syncopation,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-01.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-02,sport_motion,Breathing arc: Mirror beat,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-02.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-03,sport_motion,Breathing arc: Soft-focus reprise,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-03.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-04,sport_motion,Breathing arc: Late echo,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-04.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-05,sport_motion,Stage sway: Amber syncopation,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-05.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-06,sport_motion,Stage sway: Mirror beat,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-06.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-07,sport_motion,Stage sway: Soft-focus reprise,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-07.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-08,sport_motion,Stage sway: Late echo,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-08.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-09,sport_motion,Soft pulse: Amber syncopation,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-09.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-10,sport_motion,Soft pulse: Mirror beat,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-10.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-11,sport_motion,Soft pulse: Soft-focus reprise,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-11.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-12,sport_motion,Soft pulse: Late echo,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-12.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-13,sport_motion,Spring return: Amber syncopation,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-13.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-14,sport_motion,Spring return: Mirror beat,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-14.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-15,sport_motion,Spring return: Soft-focus reprise,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-15.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-16,sport_motion,Spring return: Late echo,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-16.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-17,sport_motion,Drift: Amber syncopation,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-17.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-18,sport_motion,Drift: Mirror beat,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-18.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-19,sport_motion,Drift: Soft-focus reprise,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-19.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-20,sport_motion,Drift: Late echo,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-20.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-21,sport_motion,Scissor walk: Amber syncopation,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-21.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-22,sport_motion,Scissor walk: Mirror beat,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-22.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-23,sport_motion,Scissor walk: Soft-focus reprise,2,3,staged anticipation and recovery in executable track,batch-03/SPORT-23.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-24,sport_motion,Scissor walk: Late echo,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-24.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-25,sport_motion,Lantern reach: Amber syncopation,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-25.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-26,sport_motion,Lantern reach: Mirror beat,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-26.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-27,sport_motion,Lantern reach: Soft-focus reprise,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-27.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-28,sport_motion,Lantern reach: Late echo,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-28.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-29,sport_motion,Ribbon sweep: Amber syncopation,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-29.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-30,sport_motion,Ribbon sweep: Mirror beat,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-30.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-31,sport_motion,Ribbon sweep: Soft-focus reprise,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-31.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-32,sport_motion,Ribbon sweep: Late echo,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-32.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-33,sport_motion,Abstract leg fan: Amber syncopation,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-33.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-34,sport_motion,Abstract leg fan: Mirror beat,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-34.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-35,sport_motion,Abstract leg fan: Soft-focus reprise,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-35.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-36,sport_motion,Abstract leg fan: Late echo,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-36.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-37,sport_motion,Air arc: Amber syncopation,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-37.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-38,sport_motion,Air arc: Mirror beat,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-38.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-39,sport_motion,Air arc: Soft-focus reprise,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-39.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-40,sport_motion,Air arc: Late echo,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-40.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-41,sport_motion,Low silhouette: Amber syncopation,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-41.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-42,sport_motion,Low silhouette: Mirror beat,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-42.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-43,sport_motion,Low silhouette: Soft-focus reprise,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-43.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-44,sport_motion,Low silhouette: Late echo,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-44.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-45,sport_motion,Arch passage: Amber syncopation,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-45.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-46,sport_motion,Arch passage: Mirror beat,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-46.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-47,sport_motion,Arch passage: Soft-focus reprise,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-47.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-48,sport_motion,Arch passage: Late echo,2,4,staged anticipation and recovery in executable track,batch-04/SPORT-48.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-49,sport_motion,Floating beat: Amber syncopation,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-49.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-50,sport_motion,Floating beat: Mirror beat,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-50.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-51,sport_motion,Floating beat: Soft-focus reprise,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-51.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-52,sport_motion,Floating beat: Late echo,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-52.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-53,sport_motion,Diagonal float: Amber syncopation,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-53.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-54,sport_motion,Diagonal float: Mirror beat,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-54.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-55,sport_motion,Diagonal float: Soft-focus reprise,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-55.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-56,sport_motion,Diagonal float: Late echo,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-56.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-57,sport_motion,Stage pivot: Amber syncopation,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-57.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-58,sport_motion,Stage pivot: Mirror beat,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-58.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-59,sport_motion,Stage pivot: Soft-focus reprise,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-59.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-60,sport_motion,Stage pivot: Late echo,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-60.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-61,sport_motion,Open spiral: Amber syncopation,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-61.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-62,sport_motion,Open spiral: Mirror beat,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-62.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-63,sport_motion,Open spiral: Soft-focus reprise,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-63.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-64,sport_motion,Open spiral: Late echo,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-64.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-65,sport_motion,Picture-frame stance: Amber syncopation,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-65.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-66,sport_motion,Picture-frame stance: Mirror beat,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-66.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-67,sport_motion,Picture-frame stance: Soft-focus reprise,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-67.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-68,sport_motion,Picture-frame stance: Late echo,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-68.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-69,sport_motion,Counterweight: Amber syncopation,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-69.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-70,sport_motion,Counterweight: Mirror beat,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-70.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-71,sport_motion,Counterweight: Soft-focus reprise,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-71.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-72,sport_motion,Counterweight: Late echo,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-72.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-73,sport_motion,Ribbon salute: Amber syncopation,2,5,staged anticipation and recovery in executable track,batch-05/SPORT-73.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-74,sport_motion,Ribbon salute: Mirror beat,2,6,staged anticipation and recovery in executable track,batch-06/SPORT-74.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-75,sport_motion,Ribbon salute: Soft-focus reprise,2,6,staged anticipation and recovery in executable track,batch-06/SPORT-75.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-76,sport_motion,Ribbon salute: Late echo,2,6,staged anticipation and recovery in executable track,batch-06/SPORT-76.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-77,sport_motion,Curtain bow: Amber syncopation,2,6,staged anticipation and recovery in executable track,batch-06/SPORT-77.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-78,sport_motion,Curtain bow: Mirror beat,2,6,staged anticipation and recovery in executable track,batch-06/SPORT-78.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-79,sport_motion,Curtain bow: Soft-focus reprise,2,6,staged anticipation and recovery in executable track,batch-06/SPORT-79.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SPORT-80,sport_motion,Curtain bow: Late echo,2,6,staged anticipation and recovery in executable track,batch-06/SPORT-80.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-01,combo,Echo: Rising,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-01.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-02,combo,Orbit: Rising,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-02.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-03,combo,Rally: Rising,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-03.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-04,combo,Parade: Rising,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-04.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-05,combo,Kite: Rising,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-05.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-06,combo,Prism: Rising,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-06.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-07,combo,Echo: Crossing,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-07.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-08,combo,Orbit: Crossing,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-08.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-09,combo,Rally: Crossing,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-09.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-10,combo,Parade: Crossing,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-10.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-11,combo,Kite: Crossing,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-11.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-12,combo,Prism: Crossing,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-12.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-13,combo,Echo: Quiet,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-13.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-14,combo,Orbit: Quiet,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-14.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-15,combo,Rally: Quiet,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-15.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-16,combo,Parade: Quiet,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-16.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-17,combo,Kite: Quiet,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-17.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-18,combo,Prism: Quiet,2,6,recompiled upgraded source poses and clip weights,batch-06/COMBO-18.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-19,combo,Echo: Reversed,2,7,recompiled upgraded source poses and clip weights,batch-07/COMBO-19.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-20,combo,Orbit: Reversed,2,7,recompiled upgraded source poses and clip weights,batch-07/COMBO-20.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-21,combo,Rally: Reversed,2,7,recompiled upgraded source poses and clip weights,batch-07/COMBO-21.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-22,combo,Parade: Reversed,2,7,recompiled upgraded source poses and clip weights,batch-07/COMBO-22.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-23,combo,Kite: Reversed,2,7,recompiled upgraded source poses and clip weights,batch-07/COMBO-23.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-24,combo,Prism: Reversed,2,7,recompiled upgraded source poses and clip weights,batch-07/COMBO-24.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-25,combo,Echo: Afterglow,2,7,recompiled upgraded source poses and clip weights,batch-07/COMBO-25.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-26,combo,Orbit: Afterglow,2,7,recompiled upgraded source poses and clip weights,batch-07/COMBO-26.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-27,combo,Rally: Afterglow,2,7,recompiled upgraded source poses and clip weights,batch-07/COMBO-27.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-28,combo,Parade: Afterglow,2,7,recompiled upgraded source poses and clip weights,batch-07/COMBO-28.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-29,combo,Kite: Afterglow,2,7,recompiled upgraded source poses and clip weights,batch-07/COMBO-29.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+COMBO-30,combo,Prism: Afterglow,2,7,recompiled upgraded source poses and clip weights,batch-07/COMBO-30.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BG-01,background,Copper gym,2,7,art-directed architectural accents and depth details,batch-07/BG-01.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BG-02,background,Mint aircourt,2,7,art-directed architectural accents and depth details,batch-07/BG-02.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BG-03,background,Night ring,2,7,art-directed architectural accents and depth details,batch-07/BG-03.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BG-04,background,Paper stage,2,7,art-directed architectural accents and depth details,batch-07/BG-04.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BG-05,background,Violet hall,2,7,art-directed architectural accents and depth details,batch-07/BG-05.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BG-06,background,Hall of lamps,2,7,art-directed architectural accents and depth details,batch-07/BG-06.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BG-07,background,Harbor boards,2,7,art-directed architectural accents and depth details,batch-07/BG-07.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BG-08,background,Circuit park,2,7,art-directed architectural accents and depth details,batch-07/BG-08.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BG-09,background,Indigo arena,2,7,art-directed architectural accents and depth details,batch-07/BG-09.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BG-10,background,Terracotta deck,2,7,art-directed architectural accents and depth details,batch-07/BG-10.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BG-11,background,Blue gallery,2,7,art-directed architectural accents and depth details,batch-07/BG-11.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+BG-12,background,Aurora dome,2,7,art-directed architectural accents and depth details,batch-07/BG-12.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CAM-01,camera,Establish,2,7,"framing/zoom, follow and settle curve",batch-07/CAM-01.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CAM-02,camera,Follow left,2,8,"framing/zoom, follow and settle curve",batch-08/CAM-02.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CAM-03,camera,Follow right,2,8,"framing/zoom, follow and settle curve",batch-08/CAM-03.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CAM-04,camera,Duo frame,2,8,"framing/zoom, follow and settle curve",batch-08/CAM-04.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CAM-05,camera,Intimate,2,8,"framing/zoom, follow and settle curve",batch-08/CAM-05.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CAM-06,camera,Close left,2,8,"framing/zoom, follow and settle curve",batch-08/CAM-06.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CAM-07,camera,Close right,2,8,"framing/zoom, follow and settle curve",batch-08/CAM-07.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CAM-08,camera,Lift,2,8,"framing/zoom, follow and settle curve",batch-08/CAM-08.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CAM-09,camera,Settle,2,8,"framing/zoom, follow and settle curve",batch-08/CAM-09.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+CAM-10,camera,Portrait safety,2,8,"framing/zoom, follow and settle curve",batch-08/CAM-10.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-01,vfx,Gold Contrail,2,8,"graded core, tapered silhouette and rim silhouette",batch-08/VFX-01.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-02,vfx,Ice Contrail,2,8,"graded core, tapered silhouette and rim silhouette",batch-08/VFX-02.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-03,vfx,Orchid Contrail,2,8,"graded core, tapered silhouette and rim silhouette",batch-08/VFX-03.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-04,vfx,Mint Contrail,2,8,"graded core, tapered silhouette and rim silhouette",batch-08/VFX-04.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-05,vfx,Moon Contrail,2,8,"graded core, tapered silhouette and rim silhouette",batch-08/VFX-05.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-06,vfx,Gold Accent,2,8,"graded core, tapered silhouette and rim silhouette",batch-08/VFX-06.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-07,vfx,Ice Accent,2,8,"graded core, tapered silhouette and rim silhouette",batch-08/VFX-07.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-08,vfx,Orchid Accent,2,8,"graded core, tapered silhouette and rim silhouette",batch-08/VFX-08.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-09,vfx,Mint Accent,2,8,"graded core, tapered silhouette and rim silhouette",batch-08/VFX-09.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-10,vfx,Moon Accent,2,8,"graded core, tapered silhouette and rim silhouette",batch-08/VFX-10.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-11,vfx,Gold Pulse,2,8,"graded core, tapered silhouette and rim silhouette",batch-08/VFX-11.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-12,vfx,Ice Pulse,2,8,"graded core, tapered silhouette and rim silhouette",batch-08/VFX-12.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-13,vfx,Orchid Pulse,2,8,"graded core, tapered silhouette and rim silhouette",batch-08/VFX-13.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-14,vfx,Mint Pulse,2,8,"graded core, tapered silhouette and rim silhouette",batch-08/VFX-14.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-15,vfx,Moon Pulse,2,8,"graded core, tapered silhouette and rim silhouette",batch-08/VFX-15.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-16,vfx,Gold Blink,2,8,"graded core, tapered silhouette and rim silhouette",batch-08/VFX-16.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-17,vfx,Ice Blink,2,9,"graded core, tapered silhouette and rim silhouette",batch-09/VFX-17.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-18,vfx,Orchid Blink,2,9,"graded core, tapered silhouette and rim silhouette",batch-09/VFX-18.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-19,vfx,Mint Blink,2,9,"graded core, tapered silhouette and rim silhouette",batch-09/VFX-19.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-20,vfx,Moon Blink,2,9,"graded core, tapered silhouette and rim silhouette",batch-09/VFX-20.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-21,vfx,Gold Confetti,2,9,"graded core, tapered silhouette and rim silhouette",batch-09/VFX-21.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-22,vfx,Ice Confetti,2,9,"graded core, tapered silhouette and rim silhouette",batch-09/VFX-22.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-23,vfx,Orchid Confetti,2,9,"graded core, tapered silhouette and rim silhouette",batch-09/VFX-23.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-24,vfx,Mint Confetti,2,9,"graded core, tapered silhouette and rim silhouette",batch-09/VFX-24.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+VFX-25,vfx,Moon Confetti,2,9,"graded core, tapered silhouette and rim silhouette",batch-09/VFX-25.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-01,sfx,Amber tap,2,9,"attack and decay, body and transient overtone",batch-09/SFX-01.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-02,sfx,Sea glass tap,2,9,"attack and decay, body and transient overtone",batch-09/SFX-02.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-03,sfx,Rose tap,2,9,"attack and decay, body and transient overtone",batch-09/SFX-03.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-04,sfx,Midnight tap,2,9,"attack and decay, body and transient overtone",batch-09/SFX-04.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-05,sfx,Pearl tap,2,9,"attack and decay, body and transient overtone",batch-09/SFX-05.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-06,sfx,Amber whoosh,2,9,"attack and decay, body and transient overtone",batch-09/SFX-06.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-07,sfx,Sea glass whoosh,2,9,"attack and decay, body and transient overtone",batch-09/SFX-07.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-08,sfx,Rose whoosh,2,9,"attack and decay, body and transient overtone",batch-09/SFX-08.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-09,sfx,Midnight whoosh,2,9,"attack and decay, body and transient overtone",batch-09/SFX-09.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-10,sfx,Pearl whoosh,2,9,"attack and decay, body and transient overtone",batch-09/SFX-10.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-11,sfx,Amber bell,2,9,"attack and decay, body and transient overtone",batch-09/SFX-11.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-12,sfx,Sea glass bell,2,9,"attack and decay, body and transient overtone",batch-09/SFX-12.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-13,sfx,Rose bell,2,9,"attack and decay, body and transient overtone",batch-09/SFX-13.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-14,sfx,Midnight bell,2,9,"attack and decay, body and transient overtone",batch-09/SFX-14.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-15,sfx,Pearl bell,2,9,"attack and decay, body and transient overtone",batch-09/SFX-15.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-16,sfx,Amber chime,2,9,"attack and decay, body and transient overtone",batch-09/SFX-16.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-17,sfx,Sea glass chime,2,10,"attack and decay, body and transient overtone",batch-10/SFX-17.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-18,sfx,Rose chime,2,10,"attack and decay, body and transient overtone",batch-10/SFX-18.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-19,sfx,Midnight chime,2,10,"attack and decay, body and transient overtone",batch-10/SFX-19.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-20,sfx,Pearl chime,2,10,"attack and decay, body and transient overtone",batch-10/SFX-20.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-21,sfx,Amber pulse,2,10,"attack and decay, body and transient overtone",batch-10/SFX-21.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-22,sfx,Sea glass pulse,2,10,"attack and decay, body and transient overtone",batch-10/SFX-22.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-23,sfx,Rose pulse,2,10,"attack and decay, body and transient overtone",batch-10/SFX-23.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-24,sfx,Midnight pulse,2,10,"attack and decay, body and transient overtone",batch-10/SFX-24.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-25,sfx,Pearl pulse,2,10,"attack and decay, body and transient overtone",batch-10/SFX-25.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-26,sfx,Amber brush,2,10,"attack and decay, body and transient overtone",batch-10/SFX-26.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-27,sfx,Sea glass brush,2,10,"attack and decay, body and transient overtone",batch-10/SFX-27.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-28,sfx,Rose brush,2,10,"attack and decay, body and transient overtone",batch-10/SFX-28.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-29,sfx,Midnight brush,2,10,"attack and decay, body and transient overtone",batch-10/SFX-29.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-30,sfx,Pearl brush,2,10,"attack and decay, body and transient overtone",batch-10/SFX-30.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-31,sfx,Amber tock,2,10,"attack and decay, body and transient overtone",batch-10/SFX-31.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-32,sfx,Sea glass tock,2,10,"attack and decay, body and transient overtone",batch-10/SFX-32.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-33,sfx,Rose tock,2,10,"attack and decay, body and transient overtone",batch-10/SFX-33.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-34,sfx,Midnight tock,2,10,"attack and decay, body and transient overtone",batch-10/SFX-34.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-35,sfx,Pearl tock,2,10,"attack and decay, body and transient overtone",batch-10/SFX-35.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-36,sfx,Amber step,2,10,"attack and decay, body and transient overtone",batch-10/SFX-36.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-37,sfx,Sea glass step,2,10,"attack and decay, body and transient overtone",batch-10/SFX-37.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-38,sfx,Rose step,2,10,"attack and decay, body and transient overtone",batch-10/SFX-38.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-39,sfx,Midnight step,2,10,"attack and decay, body and transient overtone",batch-10/SFX-39.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+SFX-40,sfx,Pearl step,2,10,"attack and decay, body and transient overtone",batch-10/SFX-40.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-01,prop,Floor marker,2,10,"shape-specific contour, staged material and trim",batch-10/PROP-01.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-02,prop,Bouncing foam cube,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-02.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-03,prop,Gym marker,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-03.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-04,prop,Step platform,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-04.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-05,prop,Foam rail,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-05.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-06,prop,Practice arch,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-06.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-07,prop,Circle mat,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-07.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-08,prop,Practice ribbon,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-08.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-09,prop,Starting gate,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-09.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-10,prop,Soft landing pad,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-10.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-11,prop,Clock token,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-11.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-12,prop,Foam hoop,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-12.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-13,prop,Distance marker,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-13.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-14,prop,Match lantern,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-14.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-15,prop,Spotlight puck,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-15.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-16,prop,Practice screen,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-16.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-17,prop,Foam balance marker,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-17.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-18,prop,Floor chevron,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-18.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-19,prop,Score flag,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-19.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED
+PROP-20,prop,Podium,2,11,"shape-specific contour, staged material and trim",batch-11/PROP-20.png,VERIFIED_ASSET_PROOF,,UNSCORED,NOT_REVIEWED

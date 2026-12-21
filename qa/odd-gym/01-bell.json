@@ -1,0 +1,25 @@
+{
+  "id": "01-bell",
+  "sha256": "1ba819a3dfb1284ca367c9dbaa43e6b089d4d767a5cba97c520818593b7db5c3",
+  "fingerprint": "73d30c3e282e4905def0fb7f5328af31d76be189985e039781db1d05812acb96",
+  "duration": 25.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 1335568,
+  "peak_dbtp": -10.9,
+  "technical": "TECHNICAL_PASS",
+  "checks": {
+    "portrait": true,
+    "thirty_fps": true,
+    "duration": true,
+    "aac": true,
+    "decoded": true,
+    "peak": true
+  },
+  "visual": "MUTED_DECODED_FRAME_REVIEW",
+  "playback": "NO_HUMAN_PHONE_REVIEW",
+  "review_notes": "Revised portrait crop shows outward gazes with ring, inward gaze with no ring, and the tired bell lying still. Tested 20 decoded beats without audio.",
+  "full_motion_human_signoff": "PENDING",
+  "published": false
+}

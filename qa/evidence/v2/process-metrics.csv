@@ -1,0 +1,4 @@
+case,seconds,peak_rss_kib_sampled,logical_cpu_affinity,exit_code
+MT01,34.52,1486536,4,0
+KB01,24.831,1493300,4,0
+MMA01,28.213,1467572,4,0

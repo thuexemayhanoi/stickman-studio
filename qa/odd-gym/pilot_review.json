@@ -1,0 +1,18 @@
+{
+  "sha256": "1ba819a3dfb1284ca367c9dbaa43e6b089d4d767a5cba97c520818593b7db5c3",
+  "silent_rule_clear": true,
+  "silent_twist_clear": true,
+  "method": "Assistant inspected decoded MP4 frames, sound excluded, revised tighter crop, not human-on-iPhone approval",
+  "timestamps": [
+    0.33,
+    1.27,
+    1.7,
+    4.93,
+    8.13,
+    10.53,
+    11.97,
+    17.53,
+    19.27,
+    24.93
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "status": "TECHNICAL_PASS",
+  "visual_review": "PENDING",
+  "bytes": 7638464,
+  "checks": {
+    "size_9x16": true,
+    "fps": true,
+    "duration": true,
+    "audio": true,
+    "true_peak": true,
+    "loudness": true,
+    "decoded": true
+  },
+  "width": 1080,
+  "height": 1920,
+  "fps": "30/1",
+  "duration": 46.0,
+  "peak_db": -2.0,
+  "integrated_lufs": -15.0,
+  "sha256": "21a7ecd5543f71449e9203f4b6d934c9862a137194d77a0851d3bf7f805b5501",
+  "asset_refs": [
+    {
+      "motion_id": "SPORT-53",
+      "camera_id": "CAM-04",
+      "effect_id": "VFX-10",
+      "sound_id": "SFX-25",
+      "prop_id": "PROP-17"
+    },
+    {
+      "motion_id": "SPORT-22",
+      "camera_id": "CAM-02",
+      "sound_id": "SFX-40",
+      "prop_id": "PROP-07"
+    },
+    {
+      "motion_id": "SPORT-47",
+      "camera_id": "CAM-07",
+      "sound_id": "SFX-30",
+      "prop_id": "PROP-17"
+    },
+    {
+      "motion_id": "SPORT-64",
+      "camera_id": "CAM-04",
+      "effect_id": "VFX-05",
+      "sound_id": "SFX-25",
+      "prop_id": "PROP-07"
+    },
+    {
+      "motion_id": "SPORT-65",
+      "camera_id": "CAM-06",
+      "prop_id": "PROP-17"
+    },
+    {
+      "motion_id": "SPORT-26",
+      "camera_id": "CAM-08",
+      "effect_id": "VFX-05",
+      "sound_id": "SFX-20",
+      "prop_id": "PROP-15"
+    },
+    {
+      "motion_id": "SPORT-75",
+      "camera_id": "CAM-09",
+      "effect_id": "VFX-15",
+      "sound_id": "SFX-20",
+      "prop_id": "PROP-15"
+    }
+  ],
+  "id": "MMA01",
+  "fingerprint": "d8b75a37e4c6c00e57aeb7f45145ad9e5243cb5624be7614903cdf039ce712ee",
+  "wall_seconds": 28.07
+}

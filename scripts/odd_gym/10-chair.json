@@ -1,0 +1,525 @@
+{
+  "id": "10-chair",
+  "title": "Cái ghế giữ chỗ",
+  "english_title": "The Chair That Saved a Seat",
+  "description": "The chair runs off after a towel arrives. One gym buddy thinks it wants company.",
+  "tags": [
+    "wordless animation",
+    "stickman comedy",
+    "odd gym"
+  ],
+  "group": "Hai nhân vật",
+  "duration": 25,
+  "cover_at": 6.5,
+  "beats": [
+    {
+      "t": 0,
+      "summary": "Khăn vừa được đặt lên ghế; ghế bắt đầu nghiêng.",
+      "actors": [
+        [
+          180,
+          1,
+          "reach",
+          0
+        ],
+        [
+          408,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "chair": [
+          "chair",
+          272,
+          711,
+          0.9,
+          -9,
+          1
+        ],
+        "towel": [
+          "towel",
+          275,
+          658,
+          0.55,
+          0,
+          1
+        ],
+        "mark": [
+          "mat",
+          271,
+          718,
+          0.75,
+          0,
+          1
+        ],
+        "cube": [
+          "cube",
+          272,
+          716,
+          0.54,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        288,
+        619
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 1.65,
+      "summary": "Ghế vụt đi, bỏ khăn rơi xuống vạch.",
+      "actors": [
+        [
+          191,
+          1,
+          "point",
+          0
+        ],
+        [
+          439,
+          -1,
+          "hop",
+          0
+        ]
+      ],
+      "props": {
+        "chair": [
+          "chair",
+          301,
+          687,
+          0.9,
+          13,
+          1
+        ],
+        "towel": [
+          "towel",
+          271,
+          716,
+          0.55,
+          0,
+          1
+        ],
+        "mark": [
+          "mat",
+          271,
+          718,
+          0.75,
+          0,
+          1
+        ],
+        "cube": [
+          "cube",
+          272,
+          716,
+          0.54,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        351,
+        675
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "t": 4.5,
+      "summary": "Ghế tới mời bạn cao đi dạo; người thấp bối rối.",
+      "actors": [
+        [
+          196,
+          1,
+          "think",
+          0
+        ],
+        [
+          348,
+          1,
+          "wave",
+          0
+        ]
+      ],
+      "props": {
+        "chair": [
+          "chair",
+          465,
+          713,
+          0.9,
+          10,
+          1
+        ],
+        "towel": [
+          "towel",
+          270,
+          715,
+          0.55,
+          0,
+          1
+        ],
+        "mark": [
+          "mat",
+          271,
+          718,
+          0.75,
+          0,
+          1
+        ],
+        "cube": [
+          "cube",
+          272,
+          716,
+          0.54,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "question",
+        196,
+        526
+      ]
+    },
+    {
+      "t": 6.5,
+      "summary": "Bạn cao và ghế bước cùng nhịp sang mép sàn.",
+      "actors": [
+        [
+          194,
+          1,
+          "point",
+          0
+        ],
+        [
+          362,
+          1,
+          "walk",
+          0
+        ]
+      ],
+      "props": {
+        "chair": [
+          "chair",
+          470,
+          693,
+          0.9,
+          12,
+          1
+        ],
+        "towel": [
+          "towel",
+          270,
+          715,
+          0.55,
+          0,
+          1
+        ],
+        "mark": [
+          "mat",
+          271,
+          718,
+          0.75,
+          0,
+          1
+        ],
+        "cube": [
+          "cube",
+          272,
+          716,
+          0.54,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        480,
+        672
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 10.3,
+      "summary": "Người thấp để ý khối hộp chắn vạch ghế.",
+      "actors": [
+        [
+          215,
+          1,
+          "point",
+          0
+        ],
+        [
+          341,
+          -1,
+          "think",
+          0
+        ]
+      ],
+      "props": {
+        "chair": [
+          "chair",
+          451,
+          716,
+          0.9,
+          0,
+          1
+        ],
+        "towel": [
+          "towel",
+          270,
+          715,
+          0.55,
+          0,
+          1
+        ],
+        "mark": [
+          "mat",
+          271,
+          718,
+          0.75,
+          0,
+          1
+        ],
+        "cube": [
+          "cube",
+          272,
+          716,
+          0.54,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "question",
+        258,
+        663
+      ]
+    },
+    {
+      "t": 13.8,
+      "summary": "Cùng dọn khối hộp sang trái, vạch trống.",
+      "actors": [
+        [
+          177,
+          -1,
+          "carry",
+          0
+        ],
+        [
+          340,
+          -1,
+          "point",
+          0
+        ]
+      ],
+      "props": {
+        "chair": [
+          "chair",
+          439,
+          716,
+          0.9,
+          0,
+          1
+        ],
+        "towel": [
+          "towel",
+          270,
+          715,
+          0.55,
+          0,
+          1
+        ],
+        "mark": [
+          "mat",
+          271,
+          718,
+          0.75,
+          0,
+          1
+        ],
+        "cube": [
+          "cube",
+          115,
+          716,
+          0.54,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "ring",
+        266,
+        698
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 17.8,
+      "summary": "Ghế tự quay lại đúng vạch.",
+      "actors": [
+        [
+          179,
+          1,
+          "clap",
+          0
+        ],
+        [
+          355,
+          -1,
+          "wave",
+          0
+        ]
+      ],
+      "props": {
+        "chair": [
+          "chair",
+          272,
+          716,
+          0.9,
+          0,
+          1
+        ],
+        "towel": [
+          "towel",
+          248,
+          715,
+          0.55,
+          0,
+          1
+        ],
+        "mark": [
+          "mat",
+          271,
+          718,
+          0.75,
+          0,
+          1
+        ],
+        "cube": [
+          "cube",
+          115,
+          716,
+          0.54,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "pop",
+        268,
+        672
+      ],
+      "sfx": "thud"
+    },
+    {
+      "t": 21.5,
+      "summary": "Đặt lại khăn; lần này ghế ở yên.",
+      "actors": [
+        [
+          211,
+          1,
+          "reach",
+          0
+        ],
+        [
+          356,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "chair": [
+          "chair",
+          272,
+          716,
+          0.9,
+          0,
+          1
+        ],
+        "towel": [
+          "towel",
+          272,
+          653,
+          0.55,
+          0,
+          1
+        ],
+        "mark": [
+          "mat",
+          271,
+          718,
+          0.75,
+          0,
+          1
+        ],
+        "cube": [
+          "cube",
+          115,
+          716,
+          0.54,
+          0,
+          1
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 25,
+      "summary": "Giữ đoạn kết.",
+      "actors": [
+        [
+          195,
+          1,
+          "rest",
+          0
+        ],
+        [
+          361,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "chair": [
+          "chair",
+          272,
+          716,
+          0.9,
+          0,
+          1
+        ],
+        "towel": [
+          "towel",
+          272,
+          653,
+          0.55,
+          0,
+          1
+        ],
+        "mark": [
+          "mat",
+          271,
+          718,
+          0.75,
+          0,
+          1
+        ],
+        "cube": [
+          "cube",
+          115,
+          716,
+          0.54,
+          0,
+          1
+        ]
+      }
+    }
+  ]
+}

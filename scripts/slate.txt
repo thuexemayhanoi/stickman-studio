@@ -1,0 +1,60 @@
+MT01|The Bell That Bounced|A loose bell rolls into the ring. The performers turn its bouncing rhythm into a synchronized exhibition.|bkhdsrg
+MT02|Lantern Afterimage|A passing lantern paints a long shadow. The pair exchange the light just before it disappears.|thbsrki
+MT03|The Octagon of Light|Each beat lights a new side of the ring. The final shared pose closes the octagon.|sbktgch
+MT04|Eight Beats Before Rain|Rain beyond the stage roof becomes a visual countdown. Both figures clear the last beat together.|kdbtrci
+MT05|Paper Moon Exhibition|A paper moon masks half the stage. One silhouette mirrors the other across the light.|rksdtbc
+MT06|When the Mat Hums|A landing makes a floor tile hum. The pair try different rhythms until they make the same note.|hbrskdi
+MT07|The Ribbon on the Rope|A bright ribbon falls across the ring. Both figures echo its arc and bow when it settles.|tkbdrsc
+MT08|A Quiet Corner|Only one corner of the stage stays lit. The final pose reveals it has been following both performers.|gshkrtc
+MT09|Wind Through the Arena|A gust flips a panel from dusk to dawn. The pair change tempo as the backdrop turns.|dksthbr
+MT10|The Two-Color Finale|Amber and teal split the arena. The last beat blends both lights into a circle.|ksbhtcd
+KB01|The Neon Countdown|A countdown skips a number. The performers trade flourishes while a halo marks the missing beat.|khstbrc
+KB02|Practice After Closing|A sleepy practice room dims one lamp at a time. Two silhouettes fit a final exchange into the shrinking light.|srkbtdi
+KB03|When Echoes Meet|Each pose leaves a delayed echo. The pair pause as the echoes cross, then restart in sync.|rbdhkci
+KB04|One Square, Two Shadows|A checkerboard stage reveals a bright square. Both shadows finally fit inside it.|hstgrkc
+KB05|Midnight Scoreboard|A scoreboard glitches into stars. Its final point becomes a spotlight.|bkdrtci
+KB06|The Tilted Horizon|The backdrop seems to tilt behind the pair. The pullback reveals a curtain drawn sideways.|dhtbsrc
+KB07|Blue Glass Gym|Reflections on a blue floor arrive early. The figures reset their timing until image and reflection align.|ksrbtgi
+KB08|The Spare Round|A rehearsal clock stalls. The pair fill the extra time with a slower shared finish.|bgshtkc
+KB09|Window Light Switch|A sunrise beam moves across the studio. The silhouettes meet in its center.|tdhrskc
+KB10|Five Floor Lamps|The floor lamps wake in reverse order. The last light reveals the empty entrance.|rkhbsit
+BX01|The Clockwork Ring|A clock counts down in jerky steps. A missing tick becomes a pause before the salute.|rbgdsct
+BX02|Spotlight Relay|A spotlight passes like a baton. Neither silhouette claims the light at the end.|sdbrhci
+BX03|The Empty Seat|A lone chair stays lit in a silent gym. The pair use its shadow as their center mark.|dbsrgtc
+BX04|Folded Ring|A paper arena gets smaller at each cut. The final stillness makes it unfold.|bhgrtsi
+BX05|Breakfast Bell|A bell wakes up a sleepy rehearsal. A second chime sends it straight back to stillness.|hrsbdic
+BX06|The Rope Reflection|A window reflection looks like another boundary. A camera slide reveals the open rehearsal floor.|grhsbtc
+BX07|Between Two Chimes|A pair has only the space between two chimes. Their shadows cross after both have stopped.|rshdbic
+BX08|The Corner That Moved|Painted floor markers slide by themselves. The performers follow them to an unexpected diagonal.|sgrhbct
+BX09|Polaroid Pause|The first pose leaves a printed outline. The final pose matches the opening snapshot.|tbgrsih
+BX10|A Tiny Victory Lap|A tiny banner drops at the edge of the mat. The pair turn the extra space into a synchronized exit.|hdsbgct
+MMA01|Round Zero: Shape Shift|Two silhouettes open a gala with different rhythms. Their projected shapes cross and finish facing one spotlight.|hdtsgrc
+MMA02|The Empty Tournament Bracket|A scoreboard starts with blank cells. The last colored cell becomes a team emblem.|thsbrgi
+MMA03|Low Light, High Arc|The stage lighting shifts halfway through. Low and high shapes meet in a shared pool of light.|dhrksci
+MMA04|One Stage, Three Speeds|Stillness turns into slow motion and brisk movement. The first tempo returns as the floor clock stops.|bdrhtgc
+MMA05|A Line Drawn in Chalk|Two paths complete a chalk circle. Both figures leave its center empty.|skrhdti
+MMA06|The Gallery Turns Its Head|Painted spectators turn toward the wrong corner. The pair reveal the real spotlight behind them.|trshgcb
+MMA07|After the Buzzer|The buzzer sounds too early. The performers turn the surprise into a silent duet.|gdsrhci
+MMA08|False Start, Bright Finish|An early spotlight illuminates an empty mat. Both figures appear elsewhere and guide it back.|sbdthcr
+MMA09|Mirror Without Glass|One shadow breaks the mirror pattern. The pair trade their opening silhouettes in the final shot.|rthdbgc
+MMA10|Festival Mat|Flags change from triangles into circles and squares. The silhouettes echo each pattern until the stars appear.|hbtkdsc
+KT01|The White-Line Waltz|A painted line forms across the dojo. Two figures trace the rhythm from opposite ends.|tkshgci
+KT02|Folded Fan Finale|A fan opens a little more at each cut. Its last panel fills the stage behind the pair.|rthkbsd
+KT03|Cold Floor, Warm Light|Amber light warms a blue stage. Each silhouette tests a different side of the color boundary.|kdbhrct
+KT04|The Practice Banner|A banner flips in a windless room. Both performers turn to reveal its second design.|ghrksci
+KT05|The Square Without Corners|One silhouette follows a circle and the other a square. Their paths agree at the last beat.|tkdgshc
+KT06|Two Steps to Sunrise|A layered backdrop rises from navy to gold. Each silhouette changes as a different layer crosses the middle.|htkbrci
+KT07|Paper Crane Rehearsal|A paper crane changes shape as it drifts. The pair echo its profile before a flock appears.|rbksthg
+KT08|The Long Shadow Test|Long shadows make a second stage. The pair align their shadows without meeting at center.|kdthscg
+KT09|Empty Dojo Matinee|A bell rings over an empty mat. After two contrasting entrances the figures leave it empty again.|skthgdi
+KT10|A Breath in Blue|The blue stage changes brightness. The last fade outlines both silhouettes side by side.|bdkhrcg
+VS01|Two Rhythms, Same Stage|A divided stage gives each performer a tempo. The two beats overlap once at center.|hkbrtsc
+VS02|Mirror Match in Amber|Two spotlights trace different arcs. The split-screen edge falls away when the final poses rhyme.|rskhbdc
+VS03|The Side-by-Side Switch|Two silhouette motifs swap their colors halfway through. The finale compares rhythm rather than declaring a winner.|btkgrhd
+VS04|Silent Shapes Test|Bent and straight outlines take turns on a white stage. The final wide shot fits both inside a circle.|gdkrhcs
+VS05|Floor Marks in Stereo|Stage edges flash at different rates. The last transition brings their markers to one tempo.|khsbtdc
+VS06|Fast Line, Slow Circle|A straight light and a curved light cross. Both performers stop at that one shared point.|sdtkbhi
+VS07|One Finale, Two Entrances|The duo enters from different backdrops. Their stage entrances become a single scene at the end.|hrgbsct
+VS08|Pattern Swap at Dusk|A painted sunset splits the stage. Each figure borrows the rhythm from the opposite side.|tbsdhkc
+VS09|The Borrowed Beat|A light hands one silhouette the wrong cue. A shared finish makes the apparent mistake deliberate.|kbhrsci
+VS10|The Last Two Notes|The pair carries different rhythms under the stars. The final chimes complete one another.|rhdgkbc

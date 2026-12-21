@@ -1,0 +1,25 @@
+{
+  "id": "09-umbrella",
+  "sha256": "9135292f84eff3ef71c57ce9e184f2325d26a5042a553574d6669aacd6b26d6b",
+  "fingerprint": "21ac1fe92b43f0f0815f8a222ffb80060fbea8e8e498f7066a1e8be4687fe741",
+  "duration": 25.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 1056559,
+  "peak_dbtp": -13.8,
+  "technical": "TECHNICAL_PASS",
+  "checks": {
+    "portrait": true,
+    "thirty_fps": true,
+    "duration": true,
+    "aac": true,
+    "decoded": true,
+    "peak": true
+  },
+  "visual": "MUTED_DECODED_FRAME_REVIEW",
+  "playback": "NO_HUMAN_PHONE_REVIEW",
+  "review_notes": "Increased gap between outlines at shelter setup. Checked shared drop, individual wet beat and the covered plant in the final frame.",
+  "full_motion_human_signoff": "PENDING",
+  "published": false
+}

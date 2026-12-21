@@ -1,0 +1,448 @@
+{
+  "id": "06-rewind",
+  "title": "Một bước lùi",
+  "english_title": "One Clap Back",
+  "description": "Every clap rewinds the props. The final clap takes the seat away.",
+  "tags": [
+    "wordless animation",
+    "stickman comedy",
+    "odd gym"
+  ],
+  "group": "Đồ vật lạ",
+  "duration": 20,
+  "cover_at": 16.6,
+  "beats": [
+    {
+      "t": 0,
+      "summary": "Hộp chao nghiêng, người thấp sắp vỗ tay.",
+      "actors": [
+        [
+          120,
+          1,
+          "clap",
+          0
+        ],
+        [
+          447,
+          -1,
+          "freeze",
+          0
+        ]
+      ],
+      "props": {
+        "cube": [
+          "cube",
+          241,
+          695,
+          0.58,
+          19,
+          1
+        ],
+        "cone": [
+          "cone",
+          305,
+          716,
+          0.63,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          375,
+          716,
+          0.85,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        240,
+        665
+      ]
+    },
+    {
+      "t": 1.05,
+      "summary": "Vỗ tay, hộp trở về dấu trên sàn.",
+      "actors": [
+        [
+          121,
+          1,
+          "clap",
+          0
+        ],
+        [
+          447,
+          -1,
+          "point",
+          0
+        ]
+      ],
+      "props": {
+        "cube": [
+          "cube",
+          174,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          305,
+          716,
+          0.63,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          375,
+          716,
+          0.85,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "ring",
+        150,
+        606
+      ],
+      "sfx": "clack"
+    },
+    {
+      "t": 4,
+      "summary": "Bạn thử đẩy cọc ra khỏi vị trí.",
+      "actors": [
+        [
+          122,
+          1,
+          "think",
+          0
+        ],
+        [
+          426,
+          -1,
+          "reach",
+          0
+        ]
+      ],
+      "props": {
+        "cube": [
+          "cube",
+          174,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          338,
+          716,
+          0.63,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          375,
+          716,
+          0.85,
+          0,
+          1
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 5.1,
+      "summary": "Vỗ lại, cọc quay về.",
+      "actors": [
+        [
+          122,
+          1,
+          "clap",
+          0
+        ],
+        [
+          426,
+          -1,
+          "freeze",
+          0
+        ]
+      ],
+      "props": {
+        "cube": [
+          "cube",
+          174,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          280,
+          716,
+          0.63,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          375,
+          716,
+          0.85,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "ring",
+        152,
+        610
+      ],
+      "sfx": "clack"
+    },
+    {
+      "t": 8.2,
+      "summary": "Vài nhịp vỗ kéo cả bộ đồ thành hàng thẳng.",
+      "actors": [
+        [
+          115,
+          1,
+          "clap",
+          0
+        ],
+        [
+          445,
+          -1,
+          "clap",
+          0
+        ]
+      ],
+      "props": {
+        "cube": [
+          "cube",
+          195,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          277,
+          716,
+          0.63,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          373,
+          716,
+          0.85,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "ring",
+        421,
+        604
+      ],
+      "sfx": "clack"
+    },
+    {
+      "t": 12.5,
+      "summary": "Bạn cao chuẩn bị ngồi đúng chỗ ghế.",
+      "actors": [
+        [
+          126,
+          1,
+          "rest",
+          0
+        ],
+        [
+          367,
+          -1,
+          "sit",
+          22
+        ]
+      ],
+      "props": {
+        "cube": [
+          "cube",
+          195,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          277,
+          716,
+          0.63,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          372,
+          716,
+          0.85,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "t": 14.9,
+      "summary": "Vỗ thêm một cái, ghế rời ngay lúc sắp ngồi.",
+      "actors": [
+        [
+          126,
+          1,
+          "clap",
+          0
+        ],
+        [
+          366,
+          -1,
+          "freeze",
+          20
+        ]
+      ],
+      "props": {
+        "cube": [
+          "cube",
+          195,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          277,
+          716,
+          0.63,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          457,
+          716,
+          0.85,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        422,
+        678
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "t": 17,
+      "summary": "Bạn ngồi bệt; người vỗ giấu hai bàn tay.",
+      "actors": [
+        [
+          126,
+          1,
+          "shrug",
+          0
+        ],
+        [
+          366,
+          -1,
+          "sit",
+          0
+        ]
+      ],
+      "props": {
+        "cube": [
+          "cube",
+          195,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          277,
+          716,
+          0.63,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          457,
+          716,
+          0.85,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "pop",
+        369,
+        690
+      ],
+      "sfx": "thud"
+    },
+    {
+      "t": 20,
+      "summary": "Giữ hình ghế yên bên ngoài.",
+      "actors": [
+        [
+          126,
+          1,
+          "rest",
+          0
+        ],
+        [
+          366,
+          -1,
+          "sit",
+          0
+        ]
+      ],
+      "props": {
+        "cube": [
+          "cube",
+          195,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          277,
+          716,
+          0.63,
+          0,
+          1
+        ],
+        "chair": [
+          "chair",
+          457,
+          716,
+          0.85,
+          0,
+          1
+        ]
+      }
+    }
+  ]
+}

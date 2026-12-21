@@ -1,0 +1,25 @@
+{
+  "id": "07-echo",
+  "sha256": "267d2545e506a41d58f949125e2cdf9ca32397940c5104abcda9c8702c623594",
+  "fingerprint": "a1f418871e4133509737f72e69a91cb9b044c5db86ab96352869a3de610da946",
+  "duration": 30.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 1138670,
+  "peak_dbtp": -13.7,
+  "technical": "TECHNICAL_PASS",
+  "checks": {
+    "portrait": true,
+    "thirty_fps": true,
+    "duration": true,
+    "aac": true,
+    "decoded": true,
+    "peak": true
+  },
+  "visual": "MUTED_DECODED_FRAME_REVIEW",
+  "playback": "NO_HUMAN_PHONE_REVIEW",
+  "review_notes": "Checked the hand above the box, copying, then humans mirroring its gesture. Hand meets lid intentionally during tap beat.",
+  "full_motion_human_signoff": "PENDING",
+  "published": false
+}

@@ -1,0 +1,593 @@
+{
+  "id": "05-gravity",
+  "title": "Công tắc trọng lực",
+  "english_title": "A Chair Falls Up",
+  "description": "A switch sends one chair floating. Turning it into a lift leaves nowhere to sit.",
+  "tags": [
+    "wordless animation",
+    "stickman comedy",
+    "odd gym"
+  ],
+  "group": "Đồ vật lạ",
+  "duration": 26,
+  "cover_at": 2.4,
+  "beats": [
+    {
+      "t": 0,
+      "summary": "Chạm công tắc, ghế vừa nhấc chân.",
+      "actors": [
+        [
+          125,
+          -1,
+          "reach",
+          0
+        ],
+        [
+          440,
+          -1,
+          "point",
+          0
+        ]
+      ],
+      "props": {
+        "switch": [
+          "switch",
+          93,
+          615,
+          0.65,
+          9,
+          1
+        ],
+        "chair": [
+          "chair",
+          265,
+          716,
+          0.85,
+          0,
+          1
+        ],
+        "shelf": [
+          "shelf",
+          397,
+          574,
+          0.82,
+          0,
+          1
+        ],
+        "seat": [
+          "chair",
+          397,
+          574,
+          0.78,
+          0,
+          0
+        ],
+        "cube": [
+          "cube",
+          175,
+          716,
+          0.5,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "pop",
+        97,
+        550
+      ],
+      "sfx": "clack"
+    },
+    {
+      "t": 1.35,
+      "summary": "Ghế bay lên, hộp và người vẫn ở sàn.",
+      "actors": [
+        [
+          135,
+          1,
+          "freeze",
+          0
+        ],
+        [
+          440,
+          -1,
+          "up",
+          0
+        ]
+      ],
+      "props": {
+        "switch": [
+          "switch",
+          93,
+          615,
+          0.65,
+          -12,
+          1
+        ],
+        "chair": [
+          "chair",
+          265,
+          479,
+          0.85,
+          -7,
+          1
+        ],
+        "shelf": [
+          "shelf",
+          397,
+          574,
+          0.82,
+          0,
+          1
+        ],
+        "seat": [
+          "chair",
+          397,
+          574,
+          0.78,
+          0,
+          0
+        ],
+        "cube": [
+          "cube",
+          175,
+          716,
+          0.5,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        269,
+        450
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "t": 4,
+      "summary": "Thử nhấc hộp rồi chỉ chiếc ghế lơ lửng.",
+      "actors": [
+        [
+          167,
+          1,
+          "carry",
+          0
+        ],
+        [
+          439,
+          -1,
+          "point",
+          0
+        ]
+      ],
+      "props": {
+        "switch": [
+          "switch",
+          93,
+          615,
+          0.65,
+          -12,
+          1
+        ],
+        "chair": [
+          "chair",
+          265,
+          487,
+          0.85,
+          -7,
+          1
+        ],
+        "shelf": [
+          "shelf",
+          397,
+          574,
+          0.82,
+          0,
+          1
+        ],
+        "seat": [
+          "chair",
+          397,
+          574,
+          0.78,
+          0,
+          0
+        ],
+        "cube": [
+          "cube",
+          173,
+          641,
+          0.5,
+          0,
+          1
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 8,
+      "summary": "Hạ ghế vừa đủ để đặt hộp lên làm thang nâng.",
+      "actors": [
+        [
+          208,
+          1,
+          "reach",
+          0
+        ],
+        [
+          435,
+          -1,
+          "up",
+          0
+        ]
+      ],
+      "props": {
+        "switch": [
+          "switch",
+          93,
+          615,
+          0.65,
+          -12,
+          1
+        ],
+        "chair": [
+          "chair",
+          265,
+          605,
+          0.85,
+          -7,
+          1
+        ],
+        "shelf": [
+          "shelf",
+          397,
+          574,
+          0.82,
+          0,
+          1
+        ],
+        "seat": [
+          "chair",
+          397,
+          574,
+          0.78,
+          0,
+          0
+        ],
+        "cube": [
+          "cube",
+          268,
+          551,
+          0.5,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "ring",
+        276,
+        541
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 12,
+      "summary": "Ghế bay lên đưa hộp tới tầng kệ.",
+      "actors": [
+        [
+          208,
+          1,
+          "up",
+          0
+        ],
+        [
+          435,
+          -1,
+          "point",
+          0
+        ]
+      ],
+      "props": {
+        "switch": [
+          "switch",
+          93,
+          615,
+          0.65,
+          -12,
+          1
+        ],
+        "chair": [
+          "chair",
+          350,
+          519,
+          0.85,
+          -7,
+          1
+        ],
+        "shelf": [
+          "shelf",
+          397,
+          574,
+          0.82,
+          0,
+          1
+        ],
+        "seat": [
+          "chair",
+          397,
+          574,
+          0.78,
+          0,
+          0
+        ],
+        "cube": [
+          "cube",
+          398,
+          532,
+          0.5,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        367,
+        481
+      ],
+      "sfx": "boing"
+    },
+    {
+      "t": 16.5,
+      "summary": "Kệ biến thành ghế thứ hai. Hộp vẫn ở trên cao.",
+      "actors": [
+        [
+          208,
+          1,
+          "freeze",
+          0
+        ],
+        [
+          436,
+          -1,
+          "freeze",
+          0
+        ]
+      ],
+      "props": {
+        "switch": [
+          "switch",
+          93,
+          615,
+          0.65,
+          -12,
+          1
+        ],
+        "chair": [
+          "chair",
+          338,
+          515,
+          0.85,
+          -7,
+          1
+        ],
+        "shelf": [
+          "shelf",
+          397,
+          574,
+          0.82,
+          0,
+          0
+        ],
+        "seat": [
+          "chair",
+          397,
+          574,
+          0.78,
+          0,
+          1
+        ],
+        "cube": [
+          "cube",
+          398,
+          524,
+          0.5,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "pop",
+        397,
+        510
+      ],
+      "sfx": "clack"
+    },
+    {
+      "t": 20.7,
+      "summary": "Cả hai với ghế, hụt tay và nhìn sàn.",
+      "actors": [
+        [
+          214,
+          1,
+          "shrug",
+          0
+        ],
+        [
+          420,
+          -1,
+          "think",
+          0
+        ]
+      ],
+      "props": {
+        "switch": [
+          "switch",
+          93,
+          615,
+          0.65,
+          -12,
+          1
+        ],
+        "chair": [
+          "chair",
+          338,
+          515,
+          0.85,
+          -7,
+          1
+        ],
+        "shelf": [
+          "shelf",
+          397,
+          574,
+          0.82,
+          0,
+          0
+        ],
+        "seat": [
+          "chair",
+          397,
+          574,
+          0.78,
+          0,
+          1
+        ],
+        "cube": [
+          "cube",
+          398,
+          524,
+          0.5,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "question",
+        374,
+        550
+      ]
+    },
+    {
+      "t": 24,
+      "summary": "Hai người ngồi bệt dưới hai ghế bay.",
+      "actors": [
+        [
+          197,
+          1,
+          "sit",
+          0
+        ],
+        [
+          410,
+          -1,
+          "sit",
+          0
+        ]
+      ],
+      "props": {
+        "switch": [
+          "switch",
+          93,
+          615,
+          0.65,
+          -12,
+          1
+        ],
+        "chair": [
+          "chair",
+          334,
+          513,
+          0.85,
+          -7,
+          1
+        ],
+        "shelf": [
+          "shelf",
+          397,
+          574,
+          0.82,
+          0,
+          0
+        ],
+        "seat": [
+          "chair",
+          397,
+          574,
+          0.78,
+          0,
+          1
+        ],
+        "cube": [
+          "cube",
+          397,
+          524,
+          0.5,
+          0,
+          1
+        ]
+      },
+      "sfx": "thud"
+    },
+    {
+      "t": 26,
+      "summary": "Giữ hình.",
+      "actors": [
+        [
+          197,
+          1,
+          "sit",
+          0
+        ],
+        [
+          410,
+          -1,
+          "sit",
+          0
+        ]
+      ],
+      "props": {
+        "switch": [
+          "switch",
+          93,
+          615,
+          0.65,
+          -12,
+          1
+        ],
+        "chair": [
+          "chair",
+          334,
+          513,
+          0.85,
+          -7,
+          1
+        ],
+        "shelf": [
+          "shelf",
+          397,
+          574,
+          0.82,
+          0,
+          0
+        ],
+        "seat": [
+          "chair",
+          397,
+          574,
+          0.78,
+          0,
+          1
+        ],
+        "cube": [
+          "cube",
+          397,
+          524,
+          0.5,
+          0,
+          1
+        ]
+      }
+    }
+  ]
+}

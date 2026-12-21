@@ -1,0 +1,25 @@
+{
+  "id": "10-chair",
+  "sha256": "f62fc5a186ad5ada16696abff589961a596e46c36aaa1c3a0f394ebe5a150060",
+  "fingerprint": "1ef1d7397f320327e8e7cb3f72b9444652d64b5e974aca853dd56e269e0ecafa",
+  "duration": 25.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 1048671,
+  "peak_dbtp": -12.6,
+  "technical": "TECHNICAL_PASS",
+  "checks": {
+    "portrait": true,
+    "thirty_fps": true,
+    "duration": true,
+    "aac": true,
+    "decoded": true,
+    "peak": true
+  },
+  "visual": "MUTED_DECODED_FRAME_REVIEW",
+  "playback": "NO_HUMAN_PHONE_REVIEW",
+  "review_notes": "Shifted the moving chair out of the leading leg silhouette. Rechecked departure, parallel stroll and settled chair/towel.",
+  "full_motion_human_signoff": "PENDING",
+  "published": false
+}
