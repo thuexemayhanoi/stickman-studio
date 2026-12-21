@@ -25,13 +25,19 @@ import anthropic
 from PIL import Image
 
 from engine import lot_a
-from pipeline.lot_a import LOT_A, ROOT, metadata, seo_rows
+import threading
+
+from pipeline.lot_a import LOT_A, LOT_BC, ROOT, metadata, seo_rows
 
 MODEL = 'claude-opus-5-5'
 PRICE_IN, PRICE_OUT, PRICE_CACHE_READ, PRICE_CACHE_WRITE = 4.0, 20.0, .20, 5.0   # $ per 1M tokens
 SPEND_CAP_USD = 5.0          # owner allowed up to $50; this run is capped far lower
 LEDGER = ROOT / 'qa/lot-a/claude_api_usage.json'
 OUT = ROOT / 'out/lot-a'
+LOCK = threading.Lock()
+# Lots B+C (python -m pipeline.lot_a_seo shorts --lot bc): own output folder and ledger, shared studio cap.
+LOTS = dict(a=(ROOT / 'out/lot-a', LEDGER, SPEND_CAP_USD, LOT_A),
+            bc=(ROOT / 'out/lot-bc', ROOT / 'qa/lot-bc/claude_api_usage.json', 30.0, LOT_BC))
 
 SYSTEM = """You write YouTube Shorts metadata for "Odd Gym", a wordless stick-figure comedy channel.
 The two characters are Copper (A) and Slate (B). Every film is a non-instructional, non-graphic visual gag
@@ -89,15 +95,17 @@ def image_block(path, width=720):
 
 
 def call(client, content, label, max_tokens=4000):
-    book = ledger()
-    if book['total_usd'] + .25 > SPEND_CAP_USD:
-        raise SystemExit(f'Spend cap ${SPEND_CAP_USD} reached (${book["total_usd"]:.4f}); stopping before {label}')
+    with LOCK:
+        if ledger()['total_usd'] + .25 > SPEND_CAP_USD:
+            raise SystemExit(f'Spend cap ${SPEND_CAP_USD} reached; stopping before {label}')
     response = client.beta.messages.create(
         model=MODEL, max_tokens=max_tokens,
         betas=['server-side-fallback-2026-07-01'], fallbacks='default',
         output_config={'effort': 'low', 'format': {'type': 'json_schema', 'schema': SCHEMA}},
         system=SYSTEM, messages=[{'role': 'user', 'content': content}])
     usd = cost(response.usage)
+    LOCK.acquire()
+    book = ledger()
     book['calls'].append(dict(label=label, model=response.model, stop_reason=response.stop_reason,
                               input_tokens=response.usage.input_tokens,
                               output_tokens=response.usage.output_tokens, usd=round(usd, 5),
@@ -105,6 +113,7 @@ def call(client, content, label, max_tokens=4000):
     book['total_usd'] = round(book['total_usd'] + usd, 5)
     LEDGER.parent.mkdir(parents=True, exist_ok=True)
     LEDGER.write_text(json.dumps(book, indent=2) + '\n')
+    LOCK.release()
     if response.stop_reason == 'refusal':
         return None, response.model
     text = next(b.text for b in response.content if b.type == 'text')
@@ -249,19 +258,30 @@ def compilation(client):
 
 
 def main():
+    global OUT, LEDGER, SPEND_CAP_USD
     p = argparse.ArgumentParser()
     p.add_argument('command', choices=['shorts', 'compilation'])
     p.add_argument('ids', nargs='*')
+    p.add_argument('--lot', choices=['a', 'bc'], default='a')
+    p.add_argument('--workers', type=int, default=1)
     a = p.parse_args()
-    client = anthropic.Anthropic(api_key=os.environ['CLAUDE_API_KEY'])
+    OUT, LEDGER, SPEND_CAP_USD, default_ids = LOTS[a.lot]
+    client = anthropic.Anthropic(api_key=os.environ['CLAUDE_API_KEY'], max_retries=4)
     if a.command == 'compilation':
         compilation(client)
         return
-    for code in a.ids or LOT_A:
+    todo = []
+    for code in a.ids or default_ids:
         if not (OUT / code / 'contact.jpg').exists():
             print(code, 'not rendered yet; skipped')
             continue
-        short(client, code)
+        meta = OUT / code / 'metadata.json'
+        if not a.ids and meta.exists() and 'auto_visual_qa' in json.loads(meta.read_text()):
+            continue
+        todo.append(code)
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=a.workers) as pool:
+        list(pool.map(lambda c: short(client, c), todo))
 
 
 if __name__ == '__main__':

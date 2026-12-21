@@ -1,0 +1,1402 @@
+{
+  "id": "OG-049",
+  "title": "Ngăn kéo giữ bí mật",
+  "english_title": "The Drawer That Keeps Secrets",
+  "description": "A drawer pops out small pieces and snaps shut whenever Copper comes close. Slate fits the pieces together until a missing handle completes the picture.",
+  "tags": [
+    "oddstick gym",
+    "wordless animation",
+    "stick figure comedy"
+  ],
+  "duration": 27,
+  "group": "Đồ vật có tính cách",
+  "cover_at": 23.0,
+  "beats": [
+    {
+      "t": 0.0,
+      "summary": "Ngăn kéo tự trượt ra, một mảnh bật lên khỏi lòng ngăn",
+      "actors": [
+        [
+          158,
+          1,
+          "OG-MOT-028",
+          0
+        ],
+        [
+          382,
+          -1,
+          "OG-MOT-028",
+          0
+        ]
+      ],
+      "props": {
+        "p1": [
+          "OG-PROP-071",
+          294,
+          666,
+          0.64,
+          7,
+          1
+        ],
+        "p2": [
+          "OG-PROP-111",
+          139,
+          646,
+          0.4,
+          7,
+          1
+        ],
+        "p3": [
+          "OG-PROP-013",
+          425,
+          688,
+          0.4,
+          0,
+          1
+        ],
+        "dress1": [
+          "OG-PROP-151",
+          49,
+          786,
+          0.28,
+          0,
+          1
+        ],
+        "dress2": [
+          "OG-PROP-164",
+          492,
+          786,
+          0.28,
+          0,
+          1
+        ]
+      },
+      "production": {
+        "start_frame": 0,
+        "end_frame": 20,
+        "purpose": "hook",
+        "camera": "MEDIUM_WIDE / eye-level prop",
+        "bg_id": "OG-BG-013",
+        "room_tone_id": "OG-SFX-066",
+        "faces": [
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-003"
+          },
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-013"
+          }
+        ],
+        "focus_props": [
+          "OG-PROP-071",
+          "OG-PROP-111"
+        ],
+        "sound_frame": null,
+        "screen_text": null
+      }
+    },
+    {
+      "t": 0.666667,
+      "summary": "Mảnh đáp xuống sàn trước mũi giày A",
+      "actors": [
+        [
+          158,
+          1,
+          "OG-MOT-034",
+          0
+        ],
+        [
+          382,
+          -1,
+          "OG-MOT-033",
+          0
+        ]
+      ],
+      "props": {
+        "p1": [
+          "OG-PROP-071",
+          294,
+          666,
+          0.64,
+          7,
+          1
+        ],
+        "p2": [
+          "OG-PROP-111",
+          139,
+          646,
+          0.4,
+          0,
+          1
+        ],
+        "p3": [
+          "OG-PROP-013",
+          425,
+          688,
+          0.4,
+          0,
+          1
+        ],
+        "dress1": [
+          "OG-PROP-151",
+          49,
+          786,
+          0.28,
+          0,
+          1
+        ],
+        "dress2": [
+          "OG-PROP-164",
+          492,
+          786,
+          0.28,
+          0,
+          1
+        ]
+      },
+      "production": {
+        "start_frame": 20,
+        "end_frame": 40,
+        "purpose": "hook",
+        "camera": "MEDIUM_WIDE / eye-level prop",
+        "bg_id": "OG-BG-013",
+        "room_tone_id": "OG-SFX-066",
+        "faces": [
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-003"
+          },
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-013"
+          }
+        ],
+        "focus_props": [
+          "OG-PROP-111"
+        ],
+        "sound_frame": 20,
+        "screen_text": null
+      },
+      "fx": [
+        "OG-VFX-014",
+        139,
+        620
+      ],
+      "sfx": "OG-SFX-019"
+    },
+    {
+      "t": 1.333333,
+      "summary": "Ngăn kéo trượt đóng lại; A giật mình nhìn",
+      "actors": [
+        [
+          158,
+          1,
+          "OG-MOT-004",
+          0
+        ],
+        [
+          382,
+          -1,
+          "OG-MOT-033",
+          0
+        ]
+      ],
+      "props": {
+        "p1": [
+          "OG-PROP-071",
+          348,
+          666,
+          0.64,
+          20,
+          1
+        ],
+        "p2": [
+          "OG-PROP-111",
+          139,
+          646,
+          0.4,
+          0,
+          1
+        ],
+        "p3": [
+          "OG-PROP-013",
+          425,
+          688,
+          0.4,
+          0,
+          1
+        ],
+        "dress1": [
+          "OG-PROP-151",
+          49,
+          786,
+          0.28,
+          0,
+          1
+        ],
+        "dress2": [
+          "OG-PROP-164",
+          492,
+          786,
+          0.28,
+          0,
+          1
+        ]
+      },
+      "production": {
+        "start_frame": 40,
+        "end_frame": 60,
+        "purpose": "hook",
+        "camera": "MEDIUM_WIDE / eye-level prop",
+        "bg_id": "OG-BG-013",
+        "room_tone_id": "OG-SFX-066",
+        "faces": [
+          {
+            "expression": "surprise",
+            "view": "front",
+            "character_id": "OG-CHAR-006"
+          },
+          {
+            "expression": "surprise",
+            "view": "front",
+            "character_id": "OG-CHAR-016"
+          }
+        ],
+        "focus_props": [
+          "OG-PROP-071"
+        ],
+        "sound_frame": null,
+        "screen_text": null
+      }
+    },
+    {
+      "t": 2.0,
+      "summary": "A cúi kéo ngăn kéo ra thật chậm",
+      "actors": [
+        [
+          174,
+          1,
+          "OG-MOT-004",
+          0
+        ],
+        [
+          366,
+          -1,
+          "OG-MOT-033",
+          0
+        ]
+      ],
+      "props": {
+        "p1": [
+          "OG-PROP-071",
+          348,
+          666,
+          0.64,
+          20,
+          1
+        ],
+        "p2": [
+          "OG-PROP-111",
+          139,
+          646,
+          0.4,
+          0,
+          1
+        ],
+        "p3": [
+          "OG-PROP-013",
+          425,
+          688,
+          0.4,
+          0,
+          1
+        ],
+        "dress1": [
+          "OG-PROP-151",
+          49,
+          786,
+          0.28,
+          0,
+          1
+        ],
+        "dress2": [
+          "OG-PROP-164",
+          492,
+          786,
+          0.28,
+          0,
+          1
+        ]
+      },
+      "production": {
+        "start_frame": 60,
+        "end_frame": 120,
+        "purpose": "thử",
+        "camera": "MEDIUM_3Q / feet + prop",
+        "bg_id": "OG-BG-013",
+        "room_tone_id": "OG-SFX-066",
+        "faces": [
+          {
+            "expression": "confused",
+            "view": "front",
+            "character_id": "OG-CHAR-007"
+          },
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-013"
+          }
+        ],
+        "focus_props": [
+          "OG-PROP-071"
+        ],
+        "sound_frame": null,
+        "screen_text": null
+      }
+    },
+    {
+      "t": 4.0,
+      "summary": "Ngăn kéo nhô ra một mảnh ghép rồi trượt đóng",
+      "actors": [
+        [
+          174,
+          1,
+          "OG-MOT-004",
+          0
+        ],
+        [
+          366,
+          -1,
+          "OG-MOT-004",
+          0
+        ]
+      ],
+      "props": {
+        "p1": [
+          "OG-PROP-071",
+          387,
+          624,
+          0.64,
+          27,
+          1
+        ],
+        "p2": [
+          "OG-PROP-111",
+          178,
+          604,
+          0.4,
+          7,
+          1
+        ],
+        "p3": [
+          "OG-PROP-013",
+          425,
+          688,
+          0.4,
+          0,
+          1
+        ],
+        "dress1": [
+          "OG-PROP-151",
+          49,
+          786,
+          0.28,
+          0,
+          1
+        ],
+        "dress2": [
+          "OG-PROP-164",
+          492,
+          786,
+          0.28,
+          0,
+          1
+        ]
+      },
+      "production": {
+        "start_frame": 120,
+        "end_frame": 180,
+        "purpose": "thử",
+        "camera": "MEDIUM_3Q / feet + prop",
+        "bg_id": "OG-BG-013",
+        "room_tone_id": "OG-SFX-066",
+        "faces": [
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-003"
+          },
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-013"
+          }
+        ],
+        "focus_props": [
+          "OG-PROP-071",
+          "OG-PROP-111"
+        ],
+        "sound_frame": 120,
+        "screen_text": null
+      },
+      "sfx": "OG-SFX-007"
+    },
+    {
+      "t": 6.0,
+      "summary": "B nhìn hai mảnh và đẩy chúng sát nhau",
+      "actors": [
+        [
+          174,
+          1,
+          "OG-MOT-033",
+          0
+        ],
+        [
+          366,
+          -1,
+          "OG-MOT-003",
+          0
+        ]
+      ],
+      "props": {
+        "p1": [
+          "OG-PROP-071",
+          387,
+          624,
+          0.64,
+          27,
+          1
+        ],
+        "p2": [
+          "OG-PROP-111",
+          178,
+          604,
+          0.4,
+          7,
+          1
+        ],
+        "p3": [
+          "OG-PROP-013",
+          425,
+          688,
+          0.4,
+          0,
+          1
+        ],
+        "dress1": [
+          "OG-PROP-151",
+          49,
+          786,
+          0.28,
+          0,
+          1
+        ],
+        "dress2": [
+          "OG-PROP-164",
+          492,
+          786,
+          0.28,
+          0,
+          1
+        ]
+      },
+      "production": {
+        "start_frame": 180,
+        "end_frame": 240,
+        "purpose": "thử",
+        "camera": "MEDIUM_3Q / feet + prop",
+        "bg_id": "OG-BG-013",
+        "room_tone_id": "OG-SFX-066",
+        "faces": [
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-003"
+          },
+          {
+            "expression": "confused",
+            "view": "front",
+            "character_id": "OG-CHAR-017"
+          }
+        ],
+        "focus_props": [
+          "OG-PROP-111"
+        ],
+        "sound_frame": null,
+        "screen_text": null
+      }
+    },
+    {
+      "t": 8.0,
+      "summary": "Hai mảnh ghép nghiêng khớp thành một góc hình",
+      "actors": [
+        [
+          174,
+          1,
+          "OG-MOT-024",
+          0
+        ],
+        [
+          366,
+          -1,
+          "OG-MOT-024",
+          0
+        ]
+      ],
+      "props": {
+        "p1": [
+          "OG-PROP-071",
+          387,
+          624,
+          0.64,
+          27,
+          1
+        ],
+        "p2": [
+          "OG-PROP-111",
+          178,
+          604,
+          0.4,
+          -9,
+          1
+        ],
+        "p3": [
+          "OG-PROP-013",
+          425,
+          688,
+          0.4,
+          0,
+          1
+        ],
+        "dress1": [
+          "OG-PROP-151",
+          49,
+          786,
+          0.28,
+          0,
+          1
+        ],
+        "dress2": [
+          "OG-PROP-164",
+          492,
+          786,
+          0.28,
+          0,
+          1
+        ]
+      },
+      "production": {
+        "start_frame": 240,
+        "end_frame": 300,
+        "purpose": "thử",
+        "camera": "MEDIUM_3Q / feet + prop",
+        "bg_id": "OG-BG-013",
+        "room_tone_id": "OG-SFX-066",
+        "faces": [
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-003"
+          },
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-013"
+          }
+        ],
+        "focus_props": [
+          "OG-PROP-111"
+        ],
+        "sound_frame": null,
+        "screen_text": null
+      }
+    },
+    {
+      "t": 10.0,
+      "summary": "A kéo ngăn kéo lần nữa; thêm một mảnh bật lên",
+      "actors": [
+        [
+          174,
+          1,
+          "OG-MOT-028",
+          0
+        ],
+        [
+          366,
+          -1,
+          "OG-MOT-033",
+          0
+        ]
+      ],
+      "props": {
+        "p1": [
+          "OG-PROP-071",
+          387,
+          582,
+          0.64,
+          21,
+          1
+        ],
+        "p2": [
+          "OG-PROP-111",
+          178,
+          562,
+          0.4,
+          -15,
+          1
+        ],
+        "p3": [
+          "OG-PROP-013",
+          425,
+          688,
+          0.4,
+          0,
+          1
+        ],
+        "dress1": [
+          "OG-PROP-151",
+          49,
+          786,
+          0.28,
+          0,
+          1
+        ],
+        "dress2": [
+          "OG-PROP-164",
+          492,
+          786,
+          0.28,
+          0,
+          1
+        ]
+      },
+      "production": {
+        "start_frame": 300,
+        "end_frame": 360,
+        "purpose": "leo thang",
+        "camera": "MEDIUM_3Q / feet + prop",
+        "bg_id": "OG-BG-013",
+        "room_tone_id": "OG-SFX-066",
+        "faces": [
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-003"
+          },
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-013"
+          }
+        ],
+        "focus_props": [
+          "OG-PROP-071",
+          "OG-PROP-111"
+        ],
+        "sound_frame": 300,
+        "screen_text": null
+      },
+      "sfx": "OG-SFX-007"
+    },
+    {
+      "t": 12.0,
+      "summary": "B đặt mảnh mới vào hình, dáng vật hiện dần",
+      "actors": [
+        [
+          174,
+          1,
+          "OG-MOT-033",
+          0
+        ],
+        [
+          366,
+          -1,
+          "OG-MOT-002",
+          0
+        ]
+      ],
+      "props": {
+        "p1": [
+          "OG-PROP-071",
+          387,
+          582,
+          0.64,
+          21,
+          1
+        ],
+        "p2": [
+          "OG-PROP-111",
+          178,
+          562,
+          0.4,
+          0,
+          1
+        ],
+        "p3": [
+          "OG-PROP-013",
+          425,
+          688,
+          0.4,
+          0,
+          1
+        ],
+        "dress1": [
+          "OG-PROP-151",
+          49,
+          786,
+          0.28,
+          0,
+          1
+        ],
+        "dress2": [
+          "OG-PROP-164",
+          492,
+          786,
+          0.28,
+          0,
+          1
+        ]
+      },
+      "production": {
+        "start_frame": 360,
+        "end_frame": 420,
+        "purpose": "leo thang",
+        "camera": "MEDIUM_3Q / feet + prop",
+        "bg_id": "OG-BG-013",
+        "room_tone_id": "OG-SFX-066",
+        "faces": [
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-003"
+          },
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-013"
+          }
+        ],
+        "focus_props": [
+          "OG-PROP-111"
+        ],
+        "sound_frame": null,
+        "screen_text": null
+      }
+    },
+    {
+      "t": 14.0,
+      "summary": "Ngăn kéo lệch ra một khe rồi đứng yên",
+      "actors": [
+        [
+          174,
+          1,
+          "OG-MOT-004",
+          0
+        ],
+        [
+          366,
+          -1,
+          "OG-MOT-004",
+          0
+        ]
+      ],
+      "props": {
+        "p1": [
+          "OG-PROP-071",
+          387,
+          582,
+          0.64,
+          0,
+          1
+        ],
+        "p2": [
+          "OG-PROP-111",
+          178,
+          562,
+          0.4,
+          0,
+          1
+        ],
+        "p3": [
+          "OG-PROP-013",
+          425,
+          688,
+          0.4,
+          0,
+          1
+        ],
+        "dress1": [
+          "OG-PROP-151",
+          49,
+          786,
+          0.28,
+          0,
+          1
+        ],
+        "dress2": [
+          "OG-PROP-164",
+          492,
+          786,
+          0.28,
+          0,
+          1
+        ]
+      },
+      "production": {
+        "start_frame": 420,
+        "end_frame": 480,
+        "purpose": "leo thang",
+        "camera": "MEDIUM_3Q / feet + prop",
+        "bg_id": "OG-BG-013",
+        "room_tone_id": "OG-SFX-066",
+        "faces": [
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-003"
+          },
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-013"
+          }
+        ],
+        "focus_props": [
+          "OG-PROP-071"
+        ],
+        "sound_frame": 420,
+        "screen_text": null
+      },
+      "sfx": "OG-SFX-007"
+    },
+    {
+      "t": 16.0,
+      "summary": "A nhíu mày chỉ vào chỗ hình còn trống",
+      "actors": [
+        [
+          174,
+          1,
+          "OG-MOT-001",
+          0
+        ],
+        [
+          366,
+          -1,
+          "OG-MOT-033",
+          0
+        ]
+      ],
+      "props": {
+        "p1": [
+          "OG-PROP-071",
+          387,
+          582,
+          0.64,
+          0,
+          1
+        ],
+        "p2": [
+          "OG-PROP-111",
+          178,
+          562,
+          0.4,
+          0,
+          1
+        ],
+        "p3": [
+          "OG-PROP-013",
+          425,
+          688,
+          0.4,
+          0,
+          1
+        ],
+        "dress1": [
+          "OG-PROP-151",
+          49,
+          786,
+          0.28,
+          0,
+          1
+        ],
+        "dress2": [
+          "OG-PROP-164",
+          492,
+          786,
+          0.28,
+          0,
+          1
+        ]
+      },
+      "production": {
+        "start_frame": 480,
+        "end_frame": 540,
+        "purpose": "leo thang",
+        "camera": "MEDIUM_3Q / feet + prop",
+        "bg_id": "OG-BG-013",
+        "room_tone_id": "OG-SFX-066",
+        "faces": [
+          {
+            "expression": "confused",
+            "view": "front",
+            "character_id": "OG-CHAR-007"
+          },
+          {
+            "expression": "confused",
+            "view": "front",
+            "character_id": "OG-CHAR-017"
+          }
+        ],
+        "focus_props": [
+          "OG-PROP-071"
+        ],
+        "sound_frame": null,
+        "screen_text": null
+      }
+    },
+    {
+      "t": 18.0,
+      "summary": "Ngăn kéo bật lên tay nắm, tay nắm lăn tới chân B",
+      "actors": [
+        [
+          166,
+          1,
+          "OG-MOT-033",
+          0
+        ],
+        [
+          374,
+          -1,
+          "OG-MOT-028",
+          0
+        ]
+      ],
+      "props": {
+        "p1": [
+          "OG-PROP-071",
+          411,
+          540,
+          0.64,
+          7,
+          1
+        ],
+        "p2": [
+          "OG-PROP-111",
+          178,
+          562,
+          0.4,
+          0,
+          1
+        ],
+        "p3": [
+          "OG-PROP-013",
+          449,
+          646,
+          0.4,
+          7,
+          1
+        ],
+        "dress1": [
+          "OG-PROP-151",
+          49,
+          786,
+          0.28,
+          0,
+          1
+        ],
+        "dress2": [
+          "OG-PROP-164",
+          492,
+          786,
+          0.28,
+          0,
+          1
+        ]
+      },
+      "production": {
+        "start_frame": 540,
+        "end_frame": 594,
+        "purpose": "lật",
+        "camera": "CLOSE_REVEAL / pull back",
+        "bg_id": "OG-BG-013",
+        "room_tone_id": "OG-SFX-066",
+        "faces": [
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-003"
+          },
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-013"
+          }
+        ],
+        "focus_props": [
+          "OG-PROP-071",
+          "OG-PROP-013"
+        ],
+        "sound_frame": null,
+        "screen_text": null
+      }
+    },
+    {
+      "t": 19.8,
+      "summary": "B đặt tay nắm vào chỗ trống; hình hoàn chỉnh",
+      "actors": [
+        [
+          166,
+          1,
+          "OG-MOT-033",
+          0
+        ],
+        [
+          374,
+          -1,
+          "OG-MOT-002",
+          0
+        ]
+      ],
+      "props": {
+        "p1": [
+          "OG-PROP-071",
+          411,
+          540,
+          0.64,
+          7,
+          1
+        ],
+        "p2": [
+          "OG-PROP-111",
+          178,
+          562,
+          0.4,
+          0,
+          1
+        ],
+        "p3": [
+          "OG-PROP-013",
+          449,
+          646,
+          0.4,
+          0,
+          1
+        ],
+        "dress1": [
+          "OG-PROP-151",
+          49,
+          786,
+          0.28,
+          0,
+          1
+        ],
+        "dress2": [
+          "OG-PROP-164",
+          492,
+          786,
+          0.28,
+          0,
+          1
+        ]
+      },
+      "production": {
+        "start_frame": 594,
+        "end_frame": 648,
+        "purpose": "lật",
+        "camera": "CLOSE_REVEAL / pull back",
+        "bg_id": "OG-BG-013",
+        "room_tone_id": "OG-SFX-066",
+        "faces": [
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-003"
+          },
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-013"
+          }
+        ],
+        "focus_props": [
+          "OG-PROP-013"
+        ],
+        "sound_frame": 594,
+        "screen_text": null
+      },
+      "sfx": "OG-SFX-008"
+    },
+    {
+      "t": 21.6,
+      "summary": "Ngăn kéo tự trượt mở hết cỡ như trưng bày",
+      "actors": [
+        [
+          166,
+          1,
+          "OG-MOT-004",
+          0
+        ],
+        [
+          374,
+          -1,
+          "OG-MOT-004",
+          0
+        ]
+      ],
+      "props": {
+        "p1": [
+          "OG-PROP-071",
+          455,
+          540,
+          0.64,
+          20,
+          1
+        ],
+        "p2": [
+          "OG-PROP-111",
+          178,
+          562,
+          0.4,
+          0,
+          1
+        ],
+        "p3": [
+          "OG-PROP-013",
+          449,
+          646,
+          0.4,
+          0,
+          1
+        ],
+        "dress1": [
+          "OG-PROP-151",
+          49,
+          786,
+          0.28,
+          0,
+          1
+        ],
+        "dress2": [
+          "OG-PROP-164",
+          492,
+          786,
+          0.28,
+          0,
+          1
+        ]
+      },
+      "production": {
+        "start_frame": 648,
+        "end_frame": 702,
+        "purpose": "lật",
+        "camera": "CLOSE_REVEAL / pull back",
+        "bg_id": "OG-BG-013",
+        "room_tone_id": "OG-SFX-066",
+        "faces": [
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-003"
+          },
+          {
+            "expression": "neutral",
+            "view": "front",
+            "character_id": "OG-CHAR-013"
+          }
+        ],
+        "focus_props": [
+          "OG-PROP-071"
+        ],
+        "sound_frame": null,
+        "screen_text": null
+      },
+      "fx": [
+        "OG-VFX-014",
+        455,
+        514
+      ]
+    },
+    {
+      "t": 23.4,
+      "summary": "A và B nhìn nhau rồi cười",
+      "actors": [
+        [
+          166,
+          1,
+          "OG-MOT-035",
+          0
+        ],
+        [
+          374,
+          -1,
+          "OG-MOT-035",
+          0
+        ]
+      ],
+      "props": {
+        "p1": [
+          "OG-PROP-071",
+          455,
+          540,
+          0.64,
+          20,
+          1
+        ],
+        "p2": [
+          "OG-PROP-111",
+          178,
+          562,
+          0.4,
+          0,
+          1
+        ],
+        "p3": [
+          "OG-PROP-013",
+          449,
+          646,
+          0.4,
+          0,
+          1
+        ],
+        "dress1": [
+          "OG-PROP-151",
+          49,
+          786,
+          0.28,
+          0,
+          1
+        ],
+        "dress2": [
+          "OG-PROP-164",
+          492,
+          786,
+          0.28,
+          0,
+          1
+        ]
+      },
+      "production": {
+        "start_frame": 702,
+        "end_frame": 756,
+        "purpose": "kết",
+        "camera": "CLOSE_REVEAL / pull back",
+        "bg_id": "OG-BG-013",
+        "room_tone_id": "OG-SFX-066",
+        "faces": [
+          {
+            "expression": "happy",
+            "view": "front",
+            "character_id": "OG-CHAR-004"
+          },
+          {
+            "expression": "happy",
+            "view": "front",
+            "character_id": "OG-CHAR-014"
+          }
+        ],
+        "focus_props": [
+          "OG-PROP-071"
+        ],
+        "sound_frame": 702,
+        "screen_text": null
+      },
+      "sfx": "OG-SFX-008"
+    },
+    {
+      "t": 25.2,
+      "summary": "Ngăn kéo trượt đóng, một mảnh lại nhô ra mép ngăn",
+      "actors": [
+        [
+          166,
+          1,
+          "OG-MOT-004",
+          0
+        ],
+        [
+          374,
+          -1,
+          "OG-MOT-004",
+          0
+        ]
+      ],
+      "props": {
+        "p1": [
+          "OG-PROP-071",
+          455,
+          520,
+          0.64,
+          27,
+          1
+        ],
+        "p2": [
+          "OG-PROP-111",
+          217,
+          520,
+          0.4,
+          7,
+          1
+        ],
+        "p3": [
+          "OG-PROP-013",
+          449,
+          646,
+          0.4,
+          0,
+          1
+        ],
+        "dress1": [
+          "OG-PROP-151",
+          49,
+          786,
+          0.28,
+          0,
+          1
+        ],
+        "dress2": [
+          "OG-PROP-164",
+          492,
+          786,
+          0.28,
+          0,
+          1
+        ]
+      },
+      "production": {
+        "start_frame": 756,
+        "end_frame": 810,
+        "purpose": "kết",
+        "camera": "MATCH CUT / opening composition",
+        "bg_id": "OG-BG-013",
+        "room_tone_id": "OG-SFX-066",
+        "faces": [
+          {
+            "expression": "happy",
+            "view": "front",
+            "character_id": "OG-CHAR-004"
+          },
+          {
+            "expression": "happy",
+            "view": "front",
+            "character_id": "OG-CHAR-014"
+          }
+        ],
+        "focus_props": [
+          "OG-PROP-071",
+          "OG-PROP-111"
+        ],
+        "sound_frame": null,
+        "screen_text": null
+      }
+    }
+  ],
+  "authoring": {
+    "plan_source": "scripts/odd_gym_matrix/lot_bc_plans.json",
+    "model": "claude-opus-5-5",
+    "review": "NOT_REVIEWED_BY_HUMAN"
+  }
+}

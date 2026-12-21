@@ -181,3 +181,24 @@ python -m unittest discover -s tests
 ```
 
 MP4, ZIP và media nằm ngoài Git (`out/` bị gitignore). Gói giao: `out/LOT_A_DELIVERY.zip`.
+
+## CP-LOT-BC · 180 Shorts lô B và C
+
+Nhánh `claude/affectionate-planck-2cyp7w`, gốc `main` tại `6f2562e`. Chủ kênh yêu cầu làm 180 phim còn lại giống 20 phim lô A, dùng Claude API, lưu mỗi phim kèm SRT, thumbnail JPG và JSON SEO lên Drive. Lô này không ghép video dài, chủ kênh sẽ tự ghép sau. Chi tiết: [LOT_BC_CHANGES.md](../LOT_BC_CHANGES.md).
+
+- **Kịch bản beat:** `scripts/odd_gym_matrix/lot_bc.py` gửi dòng matrix của từng phim cho Claude API. API trả về 3/8/5 câu beat, đạo cụ, mô tả và công thức chuyển động. Code kiểm tra từng kết quả trước khi dựng timeline bằng chính generator của lô A. Timeline nằm trong `beats/lot-bc/`, công thức trong `engine/lot_bc_recipes.json`. `beats/` vẫn chỉ chứa 20 phim lô A.
+- **Engine:** thêm `stretch` (thay cho ROPE_SPLINE) và `spill` (thay cho LIQUID_MASK). Thêm `clear_hero` để nhân vật không đứng xuyên đạo cụ chính và camera giữ đạo cụ trong khung. Thêm `wide_frame` cho 65 phim mà lần render đầu có nhân vật bị cắt mép. 65 phim này đã render lại, bây giờ 0 khung bị cắt. Lô A không đổi.
+- **QA kỹ thuật:** 180/180 `TECHNICAL_PASS`. Độ lớn âm −15,3 đến −14,9 LUFS, đỉnh ≤ −1,0 dBTP. Mỗi phim 19–30 giây, tổng 73,5 phút. Render tổng 371 phút ở 4 job song song.
+- **Kiểm tra hình tự động** (Claude API, chỉ để tham khảo): 49/180 phim được đánh giá là hiểu được khi tắt tiếng. Có 922 ghi chú, trong đó 309 mức nặng. Chưa có người duyệt: QA_200 giữ "Chưa"/`UNSCORED`, kết luận "CHƯA NGHIỆM THU".
+- **Workbook:** QA_200 ghi cột kỹ thuật cho 200 phim (20 lô A + 180 lô B/C). LibreOffice tính lại: 0 ô lỗi.
+- **Claude API:** 448 lần gọi, $12,16 (cộng lô A: $13,18). Nhật ký: `qa/lot-bc/claude_api_usage.json`.
+- **Drive:** thư mục "Odd Gym – Lô B+C (180 Shorts)", mỗi phim một thư mục con gồm MP4, SRT, `_thumbnail.jpg`, `_metadata.json`. Media không đưa vào Git.
+
+```sh
+python -m scripts.odd_gym_matrix.lot_bc author      # Claude API, lưu cache từng phim
+python -m scripts.odd_gym_matrix.lot_bc build
+python -m pipeline.lot_a render $(ls beats/lot-bc | sed 's/.json//') --out out/lot-bc --jobs 4
+python -m pipeline.lot_a_seo shorts --lot bc --workers 4
+python -m pipeline.lot_a_workbook
+python -m unittest discover -s tests
+```

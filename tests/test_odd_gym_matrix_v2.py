@@ -15,7 +15,9 @@ def read_json(path):
     return json.loads(path.read_text(encoding='utf8'))
 
 
-LOT_A_TECHNICAL={'F':'Đạt','I':'Đạt','K':'out/lot-a/{}/QA.json','P':'out/lot-a/{0}/{0}.mp4'}
+LOT_A_TECHNICAL={'F':'Đạt','I':'Đạt','K':'{1}/{0}/QA.json','P':'{1}/{0}/{0}.mp4'}
+TIMELINES={**{p.stem:'out/lot-a' for p in (ROOT/'beats').glob('OG-*.json')},
+           **{p.stem:'out/lot-bc' for p in (ROOT/'beats/lot-bc').glob('OG-*.json')}}
 
 
 def lot_a_technical_cells(ws):
@@ -23,11 +25,11 @@ def lot_a_technical_cells(ws):
     cells={}
     for row in range(7,ws.max_row+1):
         code=ws.cell(row,2).value
-        receipt=ROOT/'out/lot-a'/str(code)/'QA.json'
-        if not (code in {p.stem for p in (ROOT/'beats').glob('OG-*.json')} and ws[f'O{row}'].value):
+        if not (code in TIMELINES and ws[f'O{row}'].value):
             continue
+        receipt=ROOT/TIMELINES[code]/str(code)/'QA.json'
         for col,value in LOT_A_TECHNICAL.items():
-            cells[f'{col}{row}']=value.format(code)
+            cells[f'{col}{row}']=value.format(code,TIMELINES[code])
         cells[f'O{row}']=read_json(receipt)['sha256'] if receipt.exists() else ws[f'O{row}'].value
         cells[f'Q{row}']=ws[f'Q{row}'].value
     return cells
@@ -177,8 +179,8 @@ class OddGymMatrixV2Tests(unittest.TestCase):
         rendered=[r for r in updates if r[14]]
         self.assertTrue(all(r[4:10]==('Chưa',)*6 and r[14:19]==(None,)*5
                             and r[19]=='UNSCORED' for r in updates if not r[14]))
-        # CP-LOT-A rows: only Render, Kỹ thuật MP4 and the evidence/SHA/path/time cells are filled.
-        self.assertTrue(rendered and {r[1] for r in rendered}<=set(self.episodes))
+        # CP-LOT-A / CP-LOT-BC rows: only Render, Kỹ thuật MP4 and the evidence/SHA/path/time cells are filled.
+        self.assertTrue(rendered and {r[1] for r in rendered}<=set(TIMELINES))
         self.assertTrue(all(r[4:10]==('Chưa','Đạt','Chưa','Chưa','Đạt','Chưa') and r[10]
                             and r[15] and r[16] and r[17:19]==(None,)*2 and r[19]=='UNSCORED'
                             and r[12]=='CHƯA NGHIỆM THU' for r in rendered))

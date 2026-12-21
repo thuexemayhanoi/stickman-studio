@@ -18,7 +18,7 @@ import openpyxl
 from openpyxl.utils import get_column_letter
 from xml.sax.saxutils import escape
 
-from pipeline.lot_a import LOT_A, ROOT
+from pipeline.lot_a import FILMS, LOT_A, ROOT
 
 BOOK = ROOT / 'matrix/odd-gym/ODDSTICK_GYM_200_FILM_PRODUCTION_MATRIX_v2.xlsx'
 COLS = dict(render=6, mobile=7, av=8, mp4=9, evidence=11, sha=15, path=16, seconds=17, score=20)
@@ -59,15 +59,16 @@ def update():
     xml = dict((i.filename, d) for i, d in members)[sheet_file].decode('utf-8')
     prefix = 'ns0:' if '<ns0:worksheet' in xml else ''
     done = []
-    for code in LOT_A:
-        qa = ROOT / 'out/lot-a' / code / 'QA.json'
+    for code in FILMS:
+        lot = 'out/lot-a' if code in LOT_A else 'out/lot-bc'
+        qa = ROOT / lot / code / 'QA.json'
         if not qa.exists():
             continue
         rep = json.loads(qa.read_text())
         r = rows[code]
         ok = 'Đạt' if rep['technical'] == 'TECHNICAL_PASS' else 'Sửa'
-        values = {'render': 'Đạt', 'mp4': ok, 'evidence': f'out/lot-a/{code}/QA.json',
-                  'sha': rep['sha256'], 'path': f'out/lot-a/{code}/{code}.mp4', 'seconds': rep['render_seconds']}
+        values = {'render': 'Đạt', 'mp4': ok, 'evidence': f'{lot}/{code}/QA.json',
+                  'sha': rep['sha256'], 'path': f'{lot}/{code}/{code}.mp4', 'seconds': rep['render_seconds']}
         for key, value in values.items():
             xml = _set_cell(xml, prefix, f'{get_column_letter(COLS[key])}{r}', value)
         done.append(code)
@@ -93,7 +94,7 @@ def check():
                   in ('#REF', '#VALUE', '#NAME', '#DIV', '#N/A', '#NUM', '#NULL')]
         qa = wb['QA_200']
         verdicts = {qa.cell(r, 2).value: qa.cell(r, 13).value for r in range(7, qa.max_row + 1)
-                    if qa.cell(r, 2).value in LOT_A}
+                    if qa.cell(r, 2).value in FILMS}
     return errors, verdicts
 
 

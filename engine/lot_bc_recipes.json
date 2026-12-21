@@ -1,0 +1,4659 @@
+{
+ "OG-003": {
+  "props": {
+   "p1": {
+    "hook": "hop",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "wobble"
+   },
+   "p2": {
+    "hook": "bounce",
+    "thử": "grow",
+    "leo thang": "grow",
+    "lật": "shrink",
+    "kết": "shrink"
+   },
+   "p3": {
+    "lật": "hop",
+    "kết": "roll"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-004": {
+  "props": {
+   "p1": {
+    "hook": "stretch",
+    "thử": "stretch",
+    "leo thang": "stretch",
+    "lật": "sway",
+    "kết": "sway"
+   },
+   "p2": {
+    "hook": "wobble"
+   },
+   "p3": {
+    "hook": "grow",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "glow",
+    "kết": "tilt"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true
+ },
+ "OG-005": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "wobble",
+    "kết": "sway"
+   },
+   "p2": {
+    "hook": "ripple",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "fold",
+    "kết": "ripple"
+   },
+   "p3": {
+    "thử": "press",
+    "leo thang": "press"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-006": {
+  "props": {
+   "p1": {
+    "hook": "roll",
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "press"
+   },
+   "p2": {
+    "thử": "wobble",
+    "leo thang": "wobble"
+   },
+   "p3": {
+    "lật": "press"
+   }
+  },
+  "music": "OG-SFX-075",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-007": {
+  "props": {
+   "p1": {
+    "hook": "wobble",
+    "thử": "grow",
+    "leo thang": "grow",
+    "lật": "wobble",
+    "kết": "bounce"
+   },
+   "p2": {
+    "hook": "tilt",
+    "thử": "tilt",
+    "leo thang": "tilt"
+   },
+   "p3": {
+    "thử": "sway",
+    "leo thang": "sway",
+    "lật": "grow",
+    "kết": "sway"
+   },
+   "p4": {
+    "hook": "bounce",
+    "thử": "bounce",
+    "leo thang": "bounce",
+    "lật": "float",
+    "kết": "float"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true
+ },
+ "OG-008": {
+  "props": {
+   "p1": {
+    "hook": "wobble",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "press"
+   },
+   "p2": {
+    "hook": "tilt",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "slide",
+    "kết": "tilt"
+   },
+   "p3": {
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "ripple",
+    "kết": "ripple"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-009": {
+  "props": {
+   "p1": {
+    "hook": "stretch",
+    "thử": "stretch",
+    "leo thang": "stretch",
+    "lật": "shrink",
+    "kết": "wobble"
+   },
+   "p2": {
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "wobble"
+   },
+   "p3": {
+    "lật": "hop",
+    "kết": "press"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-010": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "spin",
+    "kết": "tilt"
+   },
+   "p2": {
+    "thử": "roll",
+    "leo thang": "roll"
+   },
+   "p3": {
+    "lật": "slide"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-011": {
+  "props": {
+   "p1": {
+    "hook": "roll",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop",
+    "kết": "roll"
+   },
+   "p2": {
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "press"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-012": {
+  "props": {
+   "p1": {
+    "hook": "float",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "float",
+    "kết": "shrink"
+   },
+   "p2": {
+    "thử": "sway",
+    "leo thang": "sway",
+    "lật": "tilt"
+   },
+   "p3": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow",
+    "kết": "shrink"
+   },
+   "p4": {
+    "lật": "hop",
+    "kết": "press"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-013": {
+  "props": {
+   "p1": {
+    "hook": "spin",
+    "thử": "spin",
+    "leo thang": "spin",
+    "lật": "wobble",
+    "kết": "spin"
+   },
+   "p2": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "slide"
+   },
+   "p3": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "slide"
+   },
+   "p4": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "sway"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-014": {
+  "props": {
+   "p1": {
+    "hook": "hop",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "wobble",
+    "kết": "tilt"
+   },
+   "p2": {
+    "hook": "bounce",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "shrink",
+    "kết": "hop"
+   },
+   "p3": {
+    "thử": "stretch",
+    "leo thang": "stretch",
+    "lật": "ripple"
+   },
+   "p4": {
+    "lật": "wobble"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true
+ },
+ "OG-015": {
+  "props": {
+   "p1": {
+    "hook": "float",
+    "thử": "float",
+    "leo thang": "float",
+    "lật": "spill",
+    "kết": "float"
+   },
+   "p2": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "wobble",
+    "kết": "slide"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "snap": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-016": {
+  "props": {
+   "p1": {
+    "hook": "roll",
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "hop",
+    "kết": "wobble"
+   },
+   "p2": {
+    "hook": "tilt"
+   },
+   "p3": {
+    "lật": "glow",
+    "kết": "press"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-017": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "spin",
+    "leo thang": "spin",
+    "lật": "bow",
+    "kết": "sway"
+   },
+   "p2": {
+    "hook": "ripple",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "float",
+    "kết": "ripple"
+   },
+   "p3": {
+    "lật": "sway",
+    "kết": "ripple"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true
+ },
+ "OG-018": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "bounce",
+    "kết": "tilt"
+   },
+   "p2": {
+    "kết": "sway"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-019": {
+  "props": {
+   "p1": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "wobble",
+    "kết": "tilt"
+   },
+   "p2": {
+    "hook": "glow",
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "cast_shadow": [
+   "p1",
+   "p2"
+  ]
+ },
+ "OG-020": {
+  "props": {
+   "p1": {
+    "hook": "ripple",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "ripple",
+    "kết": "ripple"
+   },
+   "p2": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "stretch",
+    "kết": "slide"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true
+ },
+ "OG-023": {
+  "props": {
+   "p1": {
+    "hook": "bounce",
+    "thử": "bounce",
+    "leo thang": "bounce",
+    "lật": "bounce",
+    "kết": "bounce"
+   },
+   "p2": {
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "hop",
+    "kết": "tilt"
+   },
+   "p3": {
+    "lật": "press"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true
+ },
+ "OG-024": {
+  "props": {
+   "p1": {
+    "hook": "float",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "fold",
+    "kết": "float"
+   },
+   "p2": {
+    "lật": "glow",
+    "kết": "tilt"
+   },
+   "p3": {
+    "thử": "float",
+    "leo thang": "float",
+    "lật": "float",
+    "kết": "float"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "cast_shadow": [
+   "p1",
+   "p2"
+  ]
+ },
+ "OG-025": {
+  "props": {
+   "p1": {
+    "hook": "press",
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "float",
+    "kết": "bounce"
+   },
+   "p2": {
+    "hook": "tilt",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "tilt",
+    "kết": "wobble"
+   },
+   "p3": {
+    "lật": "slide",
+    "kết": "glow"
+   },
+   "p4": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-026": {
+  "props": {
+   "p1": {
+    "hook": "press",
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "press",
+    "kết": "press"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "ripple",
+    "kết": "ripple"
+   },
+   "p3": {
+    "thử": "bounce",
+    "leo thang": "bounce"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-027": {
+  "props": {
+   "p1": {
+    "hook": "float",
+    "thử": "spin",
+    "leo thang": "spin",
+    "lật": "slide",
+    "kết": "float"
+   },
+   "p2": {
+    "lật": "tilt",
+    "kết": "wobble"
+   },
+   "p3": {
+    "thử": "float",
+    "leo thang": "float",
+    "lật": "slide"
+   },
+   "p4": {
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "slide"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true
+ },
+ "OG-028": {
+  "props": {
+   "p1": {
+    "hook": "roll",
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "bounce",
+    "kết": "roll"
+   },
+   "p2": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow"
+   },
+   "p3": {
+    "lật": "wobble",
+    "kết": "wobble"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true
+ },
+ "OG-029": {
+  "props": {
+   "p1": {
+    "hook": "stretch",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "bounce"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-030": {
+  "props": {
+   "p1": {
+    "hook": "float",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "spill",
+    "kết": "spill"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide"
+   },
+   "p3": {
+    "lật": "slide",
+    "kết": "grow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "cast_shadow": [
+   "p1",
+   "p2"
+  ]
+ },
+ "OG-031": {
+  "props": {
+   "p1": {
+    "hook": "press",
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "ripple",
+    "kết": "bounce"
+   },
+   "p2": {
+    "hook": "press",
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "grow",
+    "kết": "glow"
+   },
+   "p3": {
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "bounce",
+    "kết": "hop"
+   },
+   "p4": {
+    "hook": "hop",
+    "kết": "press"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-032": {
+  "props": {
+   "p1": {
+    "hook": "stretch",
+    "thử": "stretch",
+    "leo thang": "stretch",
+    "lật": "stretch",
+    "kết": "press"
+   },
+   "p2": {
+    "hook": "wobble",
+    "thử": "wobble",
+    "leo thang": "wobble"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "ripple"
+   },
+   "p4": {
+    "lật": "press"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true,
+  "cast_shadow": [
+   "p1",
+   "p2"
+  ]
+ },
+ "OG-033": {
+  "props": {
+   "p1": {
+    "hook": "grow",
+    "thử": "stretch",
+    "leo thang": "stretch",
+    "lật": "stretch",
+    "kết": "grow"
+   },
+   "p2": {
+    "hook": "bounce",
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "roll",
+    "kết": "hop"
+   },
+   "p4": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-034": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "glow",
+    "kết": "float"
+   },
+   "p2": {
+    "hook": "hop",
+    "lật": "hop",
+    "kết": "slide"
+   },
+   "p3": {
+    "thử": "roll",
+    "leo thang": "roll",
+    "kết": "roll"
+   },
+   "p4": {
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "spin",
+    "kết": "float"
+   },
+   "p5": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "spin",
+    "kết": "float"
+   },
+   "p6": {
+    "lật": "wobble"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-035": {
+  "props": {
+   "p1": {
+    "hook": "roll",
+    "thử": "bounce",
+    "leo thang": "bounce",
+    "lật": "roll"
+   },
+   "p2": {
+    "hook": "wobble",
+    "thử": "wobble",
+    "leo thang": "wobble"
+   },
+   "p3": {
+    "hook": "glow",
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "slide",
+    "kết": "glow"
+   },
+   "p4": {
+    "thử": "glow",
+    "leo thang": "glow"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true
+ },
+ "OG-036": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "kết": "slide"
+   },
+   "p2": {
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "ripple",
+    "kết": "ripple"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-037": {
+  "props": {
+   "p1": {
+    "hook": "float",
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "float",
+    "kết": "slide"
+   },
+   "p2": {
+    "thử": "glow",
+    "leo thang": "glow"
+   },
+   "p3": {
+    "kết": "wobble"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "cast_shadow": [
+   "p1",
+   "p2"
+  ]
+ },
+ "OG-038": {
+  "props": {
+   "p1": {
+    "hook": "fold",
+    "thử": "fold",
+    "leo thang": "fold",
+    "lật": "fold",
+    "kết": "fold"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "hit"
+   },
+   "p3": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-039": {
+  "props": {
+   "p1": {
+    "hook": "roll",
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "spin",
+    "kết": "roll"
+   },
+   "p2": {
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "spin"
+   },
+   "p3": {
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "press"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-040": {
+  "props": {
+   "p1": {
+    "hook": "press",
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "bounce",
+    "kết": "press"
+   },
+   "p2": {
+    "thử": "bounce",
+    "leo thang": "bounce",
+    "lật": "bounce",
+    "kết": "bounce"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "wobble",
+    "kết": "wobble"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-043": {
+  "props": {
+   "p1": {
+    "hook": "spin",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "spin",
+    "kết": "bounce"
+   },
+   "p2": {
+    "thử": "ripple",
+    "leo thang": "ripple"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true
+ },
+ "OG-044": {
+  "props": {
+   "p1": {
+    "hook": "bounce",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "stretch",
+    "kết": "press"
+   },
+   "p2": {
+    "hook": "roll",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop",
+    "kết": "tilt"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-045": {
+  "props": {
+   "p1": {
+    "hook": "press",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "bounce",
+    "kết": "wobble"
+   },
+   "p2": {
+    "hook": "shrink",
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow",
+    "kết": "roll"
+   },
+   "p3": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "slide",
+    "kết": "tilt"
+   },
+   "p4": {
+    "thử": "ripple",
+    "leo thang": "ripple"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-046": {
+  "props": {
+   "p1": {
+    "hook": "hop",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "hop",
+    "kết": "bounce"
+   },
+   "p2": {
+    "thử": "tilt",
+    "leo thang": "tilt"
+   },
+   "p3": {
+    "lật": "slide",
+    "kết": "hop"
+   },
+   "p4": {
+    "thử": "ripple",
+    "leo thang": "ripple"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true
+ },
+ "OG-047": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "tilt"
+   },
+   "p2": {
+    "hook": "tilt",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "tilt",
+    "kết": "tilt"
+   },
+   "p3": {
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "cast_shadow": [
+   "p1",
+   "p2"
+  ]
+ },
+ "OG-048": {
+  "props": {
+   "p1": {
+    "hook": "wobble",
+    "thử": "bounce",
+    "leo thang": "bounce",
+    "lật": "tilt",
+    "kết": "hop"
+   },
+   "p2": {
+    "lật": "grow",
+    "kết": "grow"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-049": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "slide"
+   },
+   "p2": {
+    "hook": "hop",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "bounce",
+    "kết": "hop"
+   },
+   "p3": {
+    "lật": "roll",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-050": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "bounce",
+    "kết": "glow"
+   },
+   "p2": {
+    "hook": "ripple",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "ripple",
+    "kết": "ripple"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide"
+   },
+   "p4": {
+    "thử": "slide",
+    "leo thang": "slide"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-051": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "tilt",
+    "kết": "bounce"
+   },
+   "p2": {
+    "hook": "stretch",
+    "thử": "stretch",
+    "leo thang": "stretch",
+    "lật": "stretch",
+    "kết": "shrink"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide"
+   },
+   "p4": {
+    "lật": "float",
+    "kết": "press"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-052": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop",
+    "kết": "bow"
+   },
+   "p2": {
+    "hook": "grow",
+    "thử": "grow",
+    "leo thang": "grow",
+    "lật": "roll",
+    "kết": "bounce"
+   },
+   "p3": {
+    "hook": "shrink",
+    "thử": "shrink",
+    "leo thang": "shrink",
+    "kết": "glow"
+   },
+   "p4": {
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "tilt"
+   },
+   "p5": {
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "kết": "tilt"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-053": {
+  "props": {
+   "p1": {
+    "hook": "sway",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "slide",
+    "kết": "sway"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide"
+   },
+   "p3": {
+    "lật": "wobble"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true
+ },
+ "OG-054": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "hop"
+   },
+   "p2": {
+    "thử": "press",
+    "leo thang": "press",
+    "kết": "press"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "wide_frame": true,
+  "cast_shadow": [
+   "p1",
+   "p2"
+  ]
+ },
+ "OG-055": {
+  "props": {
+   "p1": {
+    "hook": "fold",
+    "thử": "fold",
+    "leo thang": "fold",
+    "lật": "tilt"
+   },
+   "p2": {
+    "hook": "press",
+    "thử": "slide",
+    "leo thang": "slide",
+    "kết": "press"
+   },
+   "p3": {
+    "lật": "grow",
+    "kết": "glow"
+   },
+   "p4": {
+    "lật": "tilt"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-056": {
+  "props": {
+   "p1": {
+    "hook": "spin",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "wobble",
+    "kết": "tilt"
+   },
+   "p2": {
+    "hook": "sway",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "sway"
+   },
+   "p3": {
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "fold",
+    "kết": "ripple"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true
+ },
+ "OG-057": {
+  "props": {
+   "p1": {
+    "hook": "shrink",
+    "thử": "shrink",
+    "leo thang": "shrink",
+    "lật": "stretch",
+    "kết": "shrink"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "press"
+   },
+   "p3": {
+    "thử": "roll",
+    "leo thang": "roll"
+   },
+   "p4": {
+    "thử": "stretch",
+    "leo thang": "stretch",
+    "lật": "ripple",
+    "kết": "slide"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-058": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "bow",
+    "kết": "tilt"
+   },
+   "p2": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "glow",
+    "kết": "slide"
+   },
+   "p3": {
+    "lật": "press",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true
+ },
+ "OG-059": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "tilt",
+    "kết": "bow"
+   },
+   "p2": {
+    "hook": "ripple",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "glow",
+    "kết": "ripple"
+   },
+   "p3": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide"
+   },
+   "p4": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow",
+    "kết": "glow"
+   },
+   "p5": {
+    "thử": "slide",
+    "leo thang": "slide"
+   },
+   "p6": {
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-060": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop",
+    "kết": "wobble"
+   },
+   "p2": {
+    "hook": "bounce",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "bounce"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-063": {
+  "props": {
+   "p1": {
+    "hook": "stretch",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "press",
+    "kết": "glow"
+   },
+   "p2": {
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "press"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-064": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "tilt",
+    "kết": "glow"
+   },
+   "p2": {
+    "lật": "slide",
+    "kết": "bounce"
+   },
+   "p3": {
+    "thử": "roll",
+    "leo thang": "roll"
+   },
+   "p4": {
+    "thử": "wobble",
+    "leo thang": "wobble"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-065": {
+  "props": {
+   "p1": {
+    "hook": "bounce",
+    "thử": "spin",
+    "leo thang": "spin",
+    "kết": "tilt"
+   },
+   "p2": {
+    "hook": "glow",
+    "lật": "glow"
+   },
+   "p3": {
+    "kết": "press"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "snap": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-066": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "glow",
+    "kết": "wobble"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-067": {
+  "props": {
+   "p1": {
+    "hook": "hop",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "sway",
+    "kết": "glow"
+   },
+   "p2": {
+    "hook": "press",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "press"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-068": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "stretch",
+    "kết": "slide"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-069": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop",
+    "kết": "wobble"
+   },
+   "p2": {
+    "lật": "grow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-070": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "slide"
+   },
+   "p2": {
+    "hook": "wobble",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "tilt"
+   },
+   "p3": {
+    "hook": "sway",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "glow",
+    "kết": "sway"
+   },
+   "p4": {
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-071": {
+  "props": {
+   "p1": {
+    "hook": "glow",
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow",
+    "kết": "glow"
+   },
+   "p2": {
+    "hook": "tilt",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "sway",
+    "kết": "tilt"
+   },
+   "p3": {
+    "thử": "bow",
+    "leo thang": "bow",
+    "lật": "ripple",
+    "kết": "ripple"
+   }
+  },
+  "music": "OG-SFX-080",
+  "clear_hero": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-072": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "press",
+    "kết": "grow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-073": {
+  "props": {
+   "p1": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "press"
+   },
+   "p2": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "tilt",
+    "kết": "slide"
+   },
+   "p3": {
+    "hook": "wobble",
+    "thử": "slide",
+    "leo thang": "slide",
+    "kết": "wobble"
+   },
+   "p4": {
+    "hook": "ripple",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "ripple"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-074": {
+  "props": {
+   "p1": {
+    "hook": "wobble",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "hop",
+    "kết": "bounce"
+   },
+   "p2": {
+    "hook": "fold",
+    "thử": "fold",
+    "leo thang": "fold",
+    "lật": "fold",
+    "kết": "ripple"
+   },
+   "p3": {
+    "lật": "grow",
+    "kết": "wobble"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-075": {
+  "props": {
+   "p1": {
+    "hook": "bounce",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "float",
+    "kết": "bounce"
+   },
+   "p2": {
+    "hook": "wobble"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "wide_frame": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-076": {
+  "props": {
+   "p1": {
+    "hook": "roll",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "hop",
+    "kết": "glow"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "tilt"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-077": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "glow",
+    "kết": "tilt"
+   },
+   "p2": {
+    "lật": "tilt",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true,
+  "approach": [
+   "kết",
+   100
+  ],
+  "cast_shadow": [
+   "p1",
+   "p2"
+  ]
+ },
+ "OG-078": {
+  "props": {
+   "p1": {
+    "hook": "hop",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop",
+    "kết": "bounce"
+   },
+   "p2": {
+    "hook": "glow",
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-079": {
+  "props": {
+   "p1": {
+    "hook": "fold",
+    "thử": "fold",
+    "leo thang": "fold",
+    "lật": "bounce",
+    "kết": "fold"
+   },
+   "p2": {
+    "hook": "slide",
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "tilt"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-080": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "kết": "slide"
+   },
+   "p2": {
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "hop"
+   },
+   "p3": {
+    "hook": "sway",
+    "thử": "sway",
+    "leo thang": "sway",
+    "kết": "sway"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-083": {
+  "props": {
+   "p1": {
+    "hook": "spin",
+    "thử": "spin",
+    "leo thang": "spin",
+    "lật": "press",
+    "kết": "spin"
+   },
+   "p2": {
+    "hook": "tilt",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "slide",
+    "kết": "slide"
+   },
+   "p3": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "grow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-084": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "stretch",
+    "kết": "ripple"
+   },
+   "p2": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "kết": "sway"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "approach": [
+   "kết",
+   110
+  ]
+ },
+ "OG-085": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "tilt",
+    "kết": "tilt"
+   },
+   "p2": {
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "slide",
+    "kết": "press"
+   },
+   "p3": {
+    "thử": "bounce",
+    "leo thang": "bounce",
+    "lật": "roll",
+    "kết": "roll"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true
+ },
+ "OG-086": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "slide"
+   },
+   "p2": {
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "roll"
+   },
+   "p3": {
+    "hook": "glow",
+    "lật": "press",
+    "kết": "glow"
+   },
+   "p4": {
+    "lật": "tilt",
+    "kết": "tilt"
+   },
+   "p5": {
+    "thử": "glow",
+    "leo thang": "glow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-087": {
+  "props": {
+   "p1": {
+    "hook": "fold",
+    "thử": "fold",
+    "leo thang": "fold",
+    "lật": "spin",
+    "kết": "tilt"
+   },
+   "p2": {
+    "thử": "spin",
+    "leo thang": "spin",
+    "lật": "slide",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true
+ },
+ "OG-088": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop",
+    "kết": "tilt"
+   },
+   "p2": {
+    "hook": "tilt",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "press",
+    "kết": "tilt"
+   },
+   "p3": {
+    "hook": "sway",
+    "thử": "sway",
+    "leo thang": "sway",
+    "lật": "sway",
+    "kết": "sway"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-089": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "wobble",
+    "kết": "slide"
+   },
+   "p2": {
+    "hook": "roll",
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "hit",
+    "kết": "roll"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-090": {
+  "props": {
+   "p1": {
+    "hook": "press",
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "glow",
+    "kết": "press"
+   },
+   "p2": {
+    "hook": "glow",
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow",
+    "kết": "glow"
+   },
+   "p3": {
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "hop",
+    "kết": "bounce"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "snap": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-091": {
+  "props": {
+   "p1": {
+    "hook": "wobble",
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "sway",
+    "kết": "bounce"
+   },
+   "p2": {
+    "kết": "glow"
+   },
+   "p3": {
+    "lật": "sway",
+    "kết": "ripple"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true
+ },
+ "OG-092": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "tilt",
+    "kết": "slide"
+   },
+   "p2": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop",
+    "kết": "slide"
+   },
+   "p3": {
+    "hook": "glow",
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "press",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-093": {
+  "props": {
+   "p1": {
+    "hook": "spin",
+    "thử": "spin",
+    "leo thang": "spin",
+    "lật": "press",
+    "kết": "spin"
+   },
+   "p2": {
+    "hook": "float",
+    "thử": "float",
+    "leo thang": "float",
+    "lật": "float",
+    "kết": "float"
+   },
+   "p3": {
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "bounce"
+   },
+   "p4": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "press",
+    "kết": "wobble"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true
+ },
+ "OG-094": {
+  "props": {
+   "p1": {
+    "hook": "ripple",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "ripple",
+    "kết": "ripple"
+   },
+   "p2": {
+    "hook": "spin",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "spin",
+    "kết": "spin"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "bounce"
+   },
+   "p4": {
+    "lật": "wobble"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true
+ },
+ "OG-095": {
+  "props": {
+   "p1": {
+    "hook": "spin",
+    "thử": "spin",
+    "leo thang": "spin",
+    "lật": "spin",
+    "kết": "spin"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "tilt"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "hit"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "approach": [
+   "kết",
+   110
+  ]
+ },
+ "OG-096": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "fold",
+    "kết": "bounce"
+   },
+   "p2": {
+    "hook": "sway",
+    "thử": "sway",
+    "leo thang": "sway",
+    "lật": "sway",
+    "kết": "ripple"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-097": {
+  "props": {
+   "p1": {
+    "hook": "hop",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "tilt",
+    "kết": "hop"
+   },
+   "p3": {
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "roll",
+    "kết": "roll"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-098": {
+  "props": {
+   "p1": {
+    "hook": "bow",
+    "thử": "sway",
+    "leo thang": "sway",
+    "lật": "grow",
+    "kết": "bow"
+   },
+   "p2": {
+    "hook": "roll",
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "bounce",
+    "kết": "slide"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "wobble",
+    "kết": "tilt"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-099": {
+  "props": {
+   "p1": {
+    "hook": "spin",
+    "thử": "spin",
+    "leo thang": "spin",
+    "lật": "spin",
+    "kết": "spin"
+   },
+   "p2": {
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "glow",
+    "kết": "press"
+   },
+   "p3": {
+    "hook": "sway",
+    "thử": "sway",
+    "leo thang": "sway",
+    "lật": "slide",
+    "kết": "ripple"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true
+ },
+ "OG-100": {
+  "props": {
+   "p1": {
+    "hook": "wobble",
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "glow"
+   },
+   "p2": {
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "slide"
+   },
+   "p3": {
+    "hook": "roll",
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "roll",
+    "kết": "roll"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-103": {
+  "props": {
+   "p1": {
+    "hook": "bow",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "bow",
+    "kết": "bow"
+   },
+   "p2": {
+    "hook": "bounce",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "fold",
+    "kết": "ripple"
+   },
+   "p3": {
+    "hook": "press",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "glow",
+    "kết": "press"
+   },
+   "p4": {
+    "thử": "slide",
+    "leo thang": "slide"
+   },
+   "p5": {
+    "thử": "roll",
+    "leo thang": "roll"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true
+ },
+ "OG-104": {
+  "props": {
+   "p1": {
+    "hook": "press",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "press",
+    "kết": "press"
+   },
+   "p2": {
+    "hook": "float",
+    "thử": "float",
+    "leo thang": "float",
+    "lật": "slide",
+    "kết": "fold"
+   },
+   "p3": {
+    "lật": "spin",
+    "kết": "spin"
+   },
+   "p4": {
+    "lật": "slide",
+    "kết": "slide"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-105": {
+  "props": {
+   "p1": {
+    "hook": "hop",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "slide",
+    "kết": "bounce"
+   },
+   "p2": {
+    "hook": "ripple",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "ripple",
+    "kết": "ripple"
+   },
+   "p3": {
+    "hook": "wobble",
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "press"
+   },
+   "p4": {
+    "lật": "glow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-106": {
+  "props": {
+   "p1": {
+    "hook": "hop",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "press",
+    "kết": "hop"
+   },
+   "p2": {
+    "hook": "tilt",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "glow",
+    "kết": "glow"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "stretch",
+    "kết": "sway"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true
+ },
+ "OG-107": {
+  "props": {
+   "p1": {
+    "hook": "bow",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "bow",
+    "kết": "bow"
+   },
+   "p2": {
+    "hook": "press",
+    "thử": "press",
+    "leo thang": "press",
+    "kết": "press"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true
+ },
+ "OG-108": {
+  "props": {
+   "p1": {
+    "hook": "wobble",
+    "thử": "spin",
+    "leo thang": "spin",
+    "lật": "spin",
+    "kết": "spin"
+   },
+   "p2": {
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "press"
+   },
+   "p3": {
+    "lật": "spin",
+    "kết": "sway"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-109": {
+  "props": {
+   "p1": {
+    "hook": "bow",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "spin",
+    "kết": "fold"
+   },
+   "p2": {
+    "hook": "stretch",
+    "thử": "stretch",
+    "leo thang": "stretch",
+    "lật": "stretch",
+    "kết": "shrink"
+   },
+   "p3": {
+    "hook": "wobble",
+    "thử": "float",
+    "leo thang": "float",
+    "lật": "slide",
+    "kết": "hop"
+   },
+   "p4": {
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "press"
+   },
+   "p5": {
+    "lật": "hit",
+    "kết": "wobble"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true
+ },
+ "OG-110": {
+  "props": {
+   "p1": {
+    "hook": "spin",
+    "thử": "spin",
+    "leo thang": "spin",
+    "lật": "spin",
+    "kết": "spin"
+   },
+   "p2": {
+    "hook": "spin",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "glow",
+    "kết": "float"
+   },
+   "p3": {
+    "hook": "roll",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "tilt"
+   },
+   "p4": {
+    "hook": "spill",
+    "thử": "spill",
+    "leo thang": "spill",
+    "lật": "grow",
+    "kết": "glow"
+   },
+   "p5": {
+    "lật": "slide",
+    "kết": "press"
+   },
+   "p6": {
+    "kết": "press"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true
+ },
+ "OG-111": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "slide",
+    "kết": "bounce"
+   },
+   "p2": {
+    "hook": "press",
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "glow",
+    "kết": "press"
+   },
+   "p3": {
+    "hook": "wobble",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "glow",
+    "kết": "wobble"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-112": {
+  "props": {
+   "p1": {
+    "hook": "fold",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop",
+    "kết": "fold"
+   },
+   "p2": {
+    "hook": "slide",
+    "thử": "fold",
+    "leo thang": "fold",
+    "lật": "slide"
+   },
+   "p3": {
+    "lật": "wobble"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-113": {
+  "props": {
+   "p1": {
+    "hook": "roll",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "roll",
+    "kết": "bounce"
+   },
+   "p2": {
+    "hook": "wobble",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "slide"
+   },
+   "p3": {
+    "lật": "grow",
+    "kết": "glow"
+   },
+   "p4": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-114": {
+  "props": {
+   "p1": {
+    "hook": "press",
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "bow",
+    "kết": "press"
+   },
+   "p2": {
+    "hook": "ripple",
+    "thử": "spin",
+    "leo thang": "spin",
+    "lật": "slide",
+    "kết": "ripple"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "glow"
+   },
+   "p4": {
+    "lật": "wobble"
+   },
+   "p5": {
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-115": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "sway",
+    "leo thang": "sway",
+    "lật": "spin",
+    "kết": "tilt"
+   },
+   "p2": {
+    "hook": "spin",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "spin",
+    "kết": "spin"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "wobble"
+   },
+   "p4": {
+    "lật": "glow"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true
+ },
+ "OG-116": {
+  "props": {
+   "p1": {
+    "hook": "bounce",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "float",
+    "kết": "slide"
+   },
+   "p2": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop",
+    "kết": "tilt"
+   },
+   "p3": {
+    "hook": "wobble",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "kết": "glow"
+   },
+   "p4": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-117": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "slide",
+    "kết": "bow"
+   },
+   "p2": {
+    "hook": "spin",
+    "thử": "spin",
+    "leo thang": "spin",
+    "lật": "spin",
+    "kết": "wobble"
+   },
+   "p3": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow"
+   },
+   "p4": {
+    "lật": "wobble"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-118": {
+  "props": {
+   "p1": {
+    "hook": "roll",
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "roll",
+    "kết": "roll"
+   },
+   "p2": {
+    "hook": "hop",
+    "thử": "bounce",
+    "leo thang": "bounce",
+    "lật": "spin",
+    "kết": "hop"
+   },
+   "p3": {
+    "lật": "press",
+    "kết": "press"
+   },
+   "p4": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow"
+   },
+   "p5": {
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-119": {
+  "props": {
+   "p1": {
+    "hook": "wobble",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "wobble"
+   },
+   "p2": {
+    "hook": "roll",
+    "thử": "bounce",
+    "leo thang": "bounce",
+    "lật": "roll",
+    "kết": "hop"
+   },
+   "p3": {
+    "hook": "wobble",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "press"
+   },
+   "p4": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "tilt"
+   },
+   "p5": {
+    "hook": "glow",
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "shrink"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-120": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "hop",
+    "kết": "slide"
+   },
+   "p2": {
+    "hook": "tilt",
+    "thử": "bow",
+    "leo thang": "bow",
+    "lật": "press",
+    "kết": "wobble"
+   },
+   "p3": {
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "ripple",
+    "kết": "ripple"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-123": {
+  "props": {
+   "p1": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow"
+   },
+   "p2": {
+    "hook": "slide",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "hop"
+   },
+   "p3": {
+    "thử": "roll",
+    "leo thang": "roll"
+   },
+   "p4": {
+    "thử": "slide",
+    "leo thang": "slide"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true
+ },
+ "OG-124": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "tilt",
+    "kết": "tilt"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "cast_shadow": [
+   "p1",
+   "p2"
+  ]
+ },
+ "OG-125": {
+  "props": {
+   "p1": {
+    "hook": "glow",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "fold"
+   },
+   "p2": {
+    "hook": "grow",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "press",
+    "kết": "grow"
+   },
+   "p3": {
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "slide",
+    "kết": "float"
+   },
+   "p4": {
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "fold",
+    "kết": "tilt"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-126": {
+  "props": {
+   "p1": {
+    "hook": "spin",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "glow",
+    "kết": "spin"
+   },
+   "p2": {
+    "hook": "slide",
+    "thử": "stretch",
+    "leo thang": "stretch",
+    "lật": "stretch"
+   },
+   "p3": {
+    "lật": "hop",
+    "kết": "slide"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-127": {
+  "props": {
+   "p1": {
+    "hook": "spin",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "spin",
+    "kết": "hop"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide"
+   },
+   "p3": {
+    "lật": "slide",
+    "kết": "press"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true
+ },
+ "OG-128": {
+  "props": {
+   "p1": {
+    "hook": "glow",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "tilt",
+    "kết": "tilt"
+   },
+   "p2": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide"
+   },
+   "p3": {
+    "hook": "wobble",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "glow",
+    "kết": "wobble"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-129": {
+  "props": {
+   "p1": {
+    "hook": "glow",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "glow",
+    "kết": "glow"
+   },
+   "p2": {
+    "lật": "bounce",
+    "kết": "tilt"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true
+ },
+ "OG-130": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "slide"
+   },
+   "p2": {
+    "lật": "glow",
+    "kết": "hop"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true,
+  "snap": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-131": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "slide",
+    "kết": "hop"
+   },
+   "p2": {
+    "hook": "press",
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "glow"
+   },
+   "p3": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-132": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop",
+    "kết": "slide"
+   },
+   "p3": {
+    "lật": "glow"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-133": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "slide",
+    "kết": "tilt"
+   },
+   "p2": {
+    "lật": "hop",
+    "kết": "bounce"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-134": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "slide"
+   },
+   "p2": {
+    "hook": "glow",
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow",
+    "kết": "glow"
+   },
+   "p3": {
+    "lật": "tilt",
+    "kết": "tilt"
+   },
+   "p4": {
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-135": {
+  "props": {
+   "p1": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "glow"
+   },
+   "p2": {
+    "hook": "roll",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "roll",
+    "kết": "roll"
+   },
+   "p3": {
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-136": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "spin",
+    "kết": "slide"
+   },
+   "p2": {
+    "lật": "glow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-137": {
+  "props": {
+   "p1": {
+    "hook": "fold",
+    "thử": "fold",
+    "leo thang": "fold",
+    "lật": "fold",
+    "kết": "fold"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "glow"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true
+ },
+ "OG-138": {
+  "props": {
+   "p1": {
+    "hook": "glow",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "glow",
+    "kết": "slide"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "float",
+    "kết": "glow"
+   },
+   "p3": {
+    "lật": "sway"
+   }
+  },
+  "music": "OG-SFX-080",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-139": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "slide",
+    "kết": "glow"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true
+ },
+ "OG-140": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop"
+   },
+   "p2": {
+    "hook": "glow",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "glow",
+    "kết": "glow"
+   },
+   "p3": {
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "hop"
+   },
+   "p4": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "snap": true,
+  "cast_shadow": [
+   "p1",
+   "p2"
+  ]
+ },
+ "OG-143": {
+  "props": {
+   "p1": {
+    "hook": "ripple",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "ripple",
+    "kết": "ripple"
+   },
+   "p2": {
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "glow"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true
+ },
+ "OG-144": {
+  "props": {
+   "p1": {
+    "hook": "wobble",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "wobble",
+    "kết": "wobble"
+   },
+   "p2": {
+    "hook": "grow",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "grow",
+    "kết": "grow"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide"
+   },
+   "p4": {
+    "thử": "roll",
+    "leo thang": "roll"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-145": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "tilt",
+    "kết": "tilt"
+   },
+   "p2": {
+    "thử": "bounce",
+    "leo thang": "bounce",
+    "lật": "bounce",
+    "kết": "bounce"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true
+ },
+ "OG-146": {
+  "props": {
+   "p1": {
+    "hook": "press",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "press",
+    "kết": "press"
+   },
+   "p2": {
+    "hook": "bounce",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "glow",
+    "kết": "bounce"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-147": {
+  "props": {
+   "p1": {
+    "hook": "press",
+    "thử": "fold",
+    "leo thang": "fold",
+    "lật": "bounce",
+    "kết": "sway"
+   },
+   "p2": {
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "press"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true
+ },
+ "OG-148": {
+  "props": {
+   "p1": {
+    "hook": "wobble",
+    "thử": "sway",
+    "leo thang": "sway",
+    "lật": "sway",
+    "kết": "glow"
+   },
+   "p2": {
+    "hook": "sway",
+    "thử": "stretch",
+    "leo thang": "stretch",
+    "lật": "sway",
+    "kết": "sway"
+   },
+   "p3": {
+    "thử": "glow",
+    "leo thang": "glow"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true
+ },
+ "OG-149": {
+  "props": {
+   "p1": {
+    "hook": "ripple",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "ripple",
+    "kết": "ripple"
+   },
+   "p2": {
+    "thử": "bounce",
+    "leo thang": "bounce",
+    "lật": "hop"
+   },
+   "p3": {
+    "thử": "tilt",
+    "leo thang": "tilt"
+   },
+   "p4": {
+    "thử": "bounce",
+    "leo thang": "bounce",
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true
+ },
+ "OG-150": {
+  "props": {
+   "p1": {
+    "hook": "glow",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "hop",
+    "kết": "glow"
+   },
+   "p2": {
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "tilt",
+    "kết": "wobble"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-151": {
+  "props": {
+   "p1": {
+    "hook": "bounce",
+    "thử": "bounce",
+    "leo thang": "bounce",
+    "lật": "glow",
+    "kết": "float"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "tilt",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-152": {
+  "props": {
+   "p1": {
+    "hook": "stretch",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "ripple",
+    "kết": "stretch"
+   },
+   "p2": {
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "kết": "bounce"
+   },
+   "p3": {
+    "thử": "sway",
+    "leo thang": "sway",
+    "lật": "tilt",
+    "kết": "ripple"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true
+ },
+ "OG-153": {
+  "props": {
+   "p1": {
+    "hook": "glow",
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow",
+    "kết": "glow"
+   },
+   "p2": {
+    "hook": "tilt",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "kết": "tilt"
+   },
+   "p3": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-154": {
+  "props": {
+   "p1": {
+    "hook": "hop",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "glow",
+    "kết": "hop"
+   },
+   "p2": {
+    "hook": "press",
+    "kết": "press"
+   },
+   "p3": {
+    "hook": "tilt",
+    "thử": "tilt",
+    "leo thang": "tilt"
+   },
+   "p4": {
+    "lật": "sway",
+    "kết": "sway"
+   },
+   "p5": {
+    "thử": "press",
+    "leo thang": "press"
+   },
+   "p6": {
+    "thử": "wobble",
+    "leo thang": "wobble"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true
+ },
+ "OG-155": {
+  "props": {
+   "p1": {
+    "hook": "fold",
+    "thử": "fold",
+    "leo thang": "fold",
+    "lật": "sway",
+    "kết": "fold"
+   },
+   "p2": {
+    "lật": "grow",
+    "kết": "glow"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "glow"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-156": {
+  "props": {
+   "p1": {
+    "hook": "spin",
+    "thử": "spin",
+    "leo thang": "spin",
+    "lật": "spin",
+    "kết": "sway"
+   },
+   "p2": {
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "tilt",
+    "kết": "tilt"
+   },
+   "p3": {
+    "thử": "spin",
+    "leo thang": "spin",
+    "lật": "spin"
+   },
+   "p4": {
+    "hook": "bounce",
+    "thử": "bounce",
+    "leo thang": "bounce",
+    "lật": "hop",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-157": {
+  "props": {
+   "p1": {
+    "hook": "wobble",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "tilt",
+    "kết": "wobble"
+   },
+   "p2": {
+    "hook": "ripple",
+    "thử": "grow",
+    "leo thang": "grow",
+    "lật": "ripple",
+    "kết": "ripple"
+   },
+   "p3": {
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "bounce",
+    "kết": "bounce"
+   },
+   "p4": {
+    "thử": "wobble",
+    "leo thang": "wobble"
+   },
+   "p5": {
+    "thử": "sway",
+    "leo thang": "sway"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-158": {
+  "props": {
+   "p1": {
+    "hook": "bounce",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "roll"
+   },
+   "p2": {
+    "hook": "press",
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "press",
+    "kết": "press"
+   },
+   "p3": {
+    "lật": "hop",
+    "kết": "wobble"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-159": {
+  "props": {
+   "p1": {
+    "hook": "bounce",
+    "thử": "bounce",
+    "leo thang": "bounce",
+    "lật": "hop",
+    "kết": "glow"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "tilt"
+   },
+   "p3": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-160": {
+  "props": {
+   "p1": {
+    "hook": "wobble",
+    "thử": "sway",
+    "leo thang": "sway",
+    "kết": "grow"
+   },
+   "p2": {
+    "hook": "press",
+    "thử": "press",
+    "leo thang": "press"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true
+ },
+ "OG-163": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "tilt",
+    "kết": "slide"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-164": {
+  "props": {
+   "p1": {
+    "hook": "spin",
+    "thử": "stretch",
+    "leo thang": "stretch",
+    "lật": "fold",
+    "kết": "glow"
+   },
+   "p2": {
+    "hook": "tilt",
+    "thử": "slide",
+    "leo thang": "slide",
+    "kết": "press"
+   },
+   "p3": {
+    "lật": "glow",
+    "kết": "sway"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-165": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "tilt"
+   },
+   "p2": {
+    "thử": "stretch",
+    "leo thang": "stretch",
+    "lật": "stretch"
+   },
+   "p3": {
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-166": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "press",
+    "kết": "glow"
+   },
+   "p2": {
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "kết": "tilt"
+   },
+   "p3": {
+    "thử": "fold",
+    "leo thang": "fold",
+    "lật": "slide"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true
+ },
+ "OG-167": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "slide",
+    "kết": "tilt"
+   },
+   "p2": {
+    "lật": "glow"
+   },
+   "p3": {
+    "thử": "fold",
+    "leo thang": "fold",
+    "lật": "ripple",
+    "kết": "ripple"
+   },
+   "p4": {
+    "lật": "hop",
+    "kết": "sway"
+   }
+  },
+  "music": "OG-SFX-080",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-168": {
+  "props": {
+   "p1": {
+    "hook": "ripple",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "glow",
+    "kết": "ripple"
+   },
+   "p2": {
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "hop"
+   },
+   "p3": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "tilt"
+   },
+   "p4": {
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "press"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-169": {
+  "props": {
+   "p1": {
+    "hook": "float",
+    "thử": "float",
+    "leo thang": "float",
+    "lật": "press",
+    "kết": "float"
+   },
+   "p2": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow"
+   }
+  },
+  "music": "OG-SFX-076",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-170": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "tilt",
+    "kết": "tilt"
+   },
+   "p2": {
+    "hook": "ripple",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "glow",
+    "kết": "ripple"
+   },
+   "p3": {
+    "hook": "roll",
+    "thử": "roll",
+    "leo thang": "roll"
+   },
+   "p4": {
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "slide"
+   },
+   "p5": {
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-171": {
+  "props": {
+   "p1": {
+    "hook": "stretch",
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "roll",
+    "kết": "stretch"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "glow",
+    "kết": "wobble"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-172": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "stretch",
+    "kết": "ripple"
+   },
+   "p2": {
+    "hook": "tilt",
+    "thử": "bow",
+    "leo thang": "bow",
+    "lật": "slide",
+    "kết": "sway"
+   },
+   "p3": {
+    "lật": "wobble"
+   },
+   "p4": {
+    "hook": "sway",
+    "kết": "sway"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true
+ },
+ "OG-173": {
+  "props": {
+   "p1": {
+    "hook": "fold",
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "fold",
+    "kết": "wobble"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "tilt"
+   },
+   "p3": {
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-080",
+  "clear_hero": true
+ },
+ "OG-174": {
+  "props": {
+   "p1": {
+    "hook": "hop",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "slide",
+    "kết": "float"
+   },
+   "p2": {
+    "hook": "wobble",
+    "lật": "slide",
+    "kết": "glow"
+   },
+   "p3": {
+    "hook": "press",
+    "thử": "tilt",
+    "leo thang": "tilt"
+   },
+   "p4": {
+    "thử": "wobble",
+    "leo thang": "wobble"
+   },
+   "p5": {
+    "thử": "tilt",
+    "leo thang": "tilt"
+   },
+   "p6": {
+    "thử": "press",
+    "leo thang": "press"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-175": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "stretch",
+    "leo thang": "stretch",
+    "lật": "fold",
+    "kết": "wobble"
+   },
+   "p2": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "hop"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide"
+   },
+   "p4": {
+    "kết": "tilt"
+   }
+  },
+  "music": "OG-SFX-080",
+  "clear_hero": true
+ },
+ "OG-176": {
+  "props": {
+   "p1": {
+    "hook": "ripple",
+    "thử": "stretch",
+    "leo thang": "stretch",
+    "lật": "spin",
+    "kết": "grow"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "bounce",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-081",
+  "clear_hero": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-177": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "tilt",
+    "kết": "tilt"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "fold",
+    "kết": "ripple"
+   },
+   "p3": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-178": {
+  "props": {
+   "p1": {
+    "hook": "spin",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "spin",
+    "kết": "bounce"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-179": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "slide",
+    "kết": "glow"
+   },
+   "p2": {
+    "hook": "wobble",
+    "kết": "wobble"
+   },
+   "p3": {
+    "thử": "tilt",
+    "leo thang": "tilt"
+   },
+   "p4": {
+    "thử": "tilt",
+    "leo thang": "tilt"
+   },
+   "p5": {
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-180": {
+  "props": {
+   "p1": {
+    "hook": "bounce",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "float",
+    "kết": "glow"
+   },
+   "p2": {
+    "hook": "tilt",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "kết": "tilt"
+   },
+   "p3": {
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-080",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-183": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "glow",
+    "kết": "shrink"
+   },
+   "p2": {
+    "thử": "ripple",
+    "leo thang": "ripple",
+    "lật": "glow"
+   },
+   "p3": {
+    "thử": "grow",
+    "leo thang": "grow",
+    "lật": "glow",
+    "kết": "shrink"
+   }
+  },
+  "music": "OG-SFX-081",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-184": {
+  "props": {
+   "p1": {
+    "hook": "float",
+    "thử": "float",
+    "leo thang": "float",
+    "lật": "bounce",
+    "kết": "hop"
+   },
+   "p2": {
+    "hook": "sway",
+    "thử": "stretch",
+    "leo thang": "stretch",
+    "lật": "stretch",
+    "kết": "sway"
+   },
+   "p3": {
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "tilt"
+   },
+   "p4": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide"
+   },
+   "p5": {
+    "thử": "press",
+    "leo thang": "press"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-185": {
+  "props": {
+   "p1": {
+    "hook": "hop",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "glow",
+    "kết": "shrink"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "grow"
+   }
+  },
+  "music": "OG-SFX-081",
+  "clear_hero": true
+ },
+ "OG-186": {
+  "props": {
+   "p1": {
+    "hook": "float",
+    "thử": "float",
+    "leo thang": "float",
+    "lật": "float",
+    "kết": "tilt"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "press"
+   },
+   "p3": {
+    "lật": "float",
+    "kết": "tilt"
+   }
+  },
+  "music": "OG-SFX-081",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-187": {
+  "props": {
+   "p1": {
+    "hook": "grow",
+    "thử": "grow",
+    "leo thang": "grow",
+    "lật": "bounce",
+    "kết": "press"
+   },
+   "p2": {
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "hop",
+    "kết": "wobble"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide"
+   }
+  },
+  "music": "OG-SFX-080",
+  "clear_hero": true
+ },
+ "OG-188": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "slide",
+    "kết": "slide"
+   },
+   "p2": {
+    "hook": "hop",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "hop",
+    "kết": "glow"
+   },
+   "p3": {
+    "thử": "fold",
+    "leo thang": "fold",
+    "lật": "fold",
+    "kết": "ripple"
+   }
+  },
+  "music": "OG-SFX-080",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-189": {
+  "props": {
+   "p1": {
+    "hook": "roll",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "kết": "roll"
+   },
+   "p2": {
+    "hook": "hop",
+    "thử": "bounce",
+    "leo thang": "bounce",
+    "lật": "slide",
+    "kết": "press"
+   },
+   "p3": {
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "hop",
+    "kết": "bounce"
+   },
+   "p4": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "fold"
+   },
+   "p5": {
+    "thử": "tilt",
+    "leo thang": "tilt"
+   }
+  },
+  "music": "OG-SFX-077",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-190": {
+  "props": {
+   "p1": {
+    "hook": "fold",
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "kết": "fold"
+   },
+   "p2": {
+    "thử": "hop",
+    "leo thang": "hop",
+    "lật": "float",
+    "kết": "sway"
+   },
+   "p3": {
+    "thử": "spin",
+    "leo thang": "spin",
+    "lật": "spin"
+   },
+   "p4": {
+    "lật": "glow"
+   }
+  },
+  "music": "OG-SFX-080",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-191": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "bow",
+    "leo thang": "bow",
+    "lật": "grow",
+    "kết": "sway"
+   },
+   "p2": {
+    "thử": "tilt",
+    "leo thang": "tilt"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide"
+   },
+   "p4": {
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-081",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-192": {
+  "props": {
+   "p1": {
+    "hook": "glow",
+    "thử": "glow",
+    "leo thang": "glow",
+    "lật": "glow",
+    "kết": "glow"
+   },
+   "p2": {
+    "thử": "float",
+    "leo thang": "float",
+    "lật": "glow",
+    "kết": "glow"
+   },
+   "p3": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "tilt",
+    "kết": "tilt"
+   },
+   "p4": {
+    "lật": "glow"
+   }
+  },
+  "music": "OG-SFX-081",
+  "clear_hero": true,
+  "wide_frame": true
+ },
+ "OG-193": {
+  "props": {
+   "p1": {
+    "lật": "glow"
+   },
+   "p2": {
+    "hook": "stretch",
+    "thử": "shrink",
+    "leo thang": "shrink",
+    "lật": "grow",
+    "kết": "stretch"
+   },
+   "p3": {
+    "hook": "tilt",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop",
+    "kết": "tilt"
+   },
+   "p4": {
+    "lật": "grow",
+    "kết": "wobble"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-194": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "tilt",
+    "kết": "sway"
+   },
+   "p2": {
+    "hook": "hop",
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "slide",
+    "kết": "glow"
+   },
+   "p3": {
+    "thử": "tilt",
+    "leo thang": "tilt",
+    "lật": "press"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true,
+  "snap": true
+ },
+ "OG-195": {
+  "props": {
+   "p1": {
+    "hook": "slide",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "glow",
+    "kết": "slide"
+   },
+   "p2": {
+    "thử": "spill",
+    "leo thang": "spill"
+   },
+   "p3": {
+    "lật": "glow"
+   },
+   "p4": {
+    "lật": "glow",
+    "kết": "tilt"
+   }
+  },
+  "music": "OG-SFX-081",
+  "clear_hero": true,
+  "snap": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-196": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "glow",
+    "kết": "glow"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop"
+   }
+  },
+  "music": "OG-SFX-078",
+  "clear_hero": true,
+  "approach": [
+   "kết",
+   100
+  ]
+ },
+ "OG-197": {
+  "props": {
+   "p1": {
+    "hook": "hop",
+    "thử": "wobble",
+    "leo thang": "wobble",
+    "lật": "grow",
+    "kết": "glow"
+   },
+   "p2": {
+    "thử": "roll",
+    "leo thang": "roll",
+    "lật": "glow"
+   }
+  },
+  "music": "OG-SFX-081",
+  "clear_hero": true
+ },
+ "OG-198": {
+  "props": {
+   "p1": {
+    "hook": "fold",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "hop"
+   },
+   "p2": {
+    "hook": "tilt",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "press"
+   }
+  },
+  "music": "OG-SFX-079",
+  "clear_hero": true,
+  "wide_frame": true,
+  "snap": true
+ },
+ "OG-199": {
+  "props": {
+   "p1": {
+    "hook": "tilt",
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "glow",
+    "kết": "tilt"
+   },
+   "p2": {
+    "lật": "glow",
+    "kết": "glow"
+   }
+  },
+  "music": "OG-SFX-081",
+  "clear_hero": true,
+  "wide_frame": true,
+  "approach": [
+   "kết",
+   100
+  ],
+  "cast_shadow": [
+   "p1",
+   "p2"
+  ]
+ },
+ "OG-200": {
+  "props": {
+   "p1": {
+    "hook": "press",
+    "thử": "press",
+    "leo thang": "press",
+    "lật": "glow"
+   },
+   "p2": {
+    "thử": "slide",
+    "leo thang": "slide",
+    "lật": "tilt",
+    "kết": "tilt"
+   }
+  },
+  "music": "OG-SFX-081",
+  "clear_hero": true
+ }
+}

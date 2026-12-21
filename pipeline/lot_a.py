@@ -30,6 +30,8 @@ ROOT = Path(__file__).resolve().parents[1]
 LOT_A = ('OG-001', 'OG-002', 'OG-021', 'OG-022', 'OG-041', 'OG-042', 'OG-061', 'OG-062',
          'OG-081', 'OG-082', 'OG-101', 'OG-102', 'OG-121', 'OG-122', 'OG-141', 'OG-142',
          'OG-161', 'OG-162', 'OG-181', 'OG-182')
+LOT_BC = tuple(sorted(p.stem for p in (ROOT / 'beats/lot-bc').glob('OG-*.json')))
+FILMS = LOT_A + LOT_BC
 SR = 48000
 TARGET_LUFS = -15.0
 TARGET_TP = -1.5
@@ -365,6 +367,7 @@ def fingerprint(ep):
     h = hashlib.sha256(json.dumps(ep, sort_keys=True).encode())
     for p in ('engine/lot_a.py', 'engine/lot_a_recipes.py', 'engine/rig.py', 'pipeline/lot_a.py'):
         h.update((ROOT / p).read_bytes())
+    h.update(json.dumps(lot_a.RECIPES.get(ep['id'], {}), sort_keys=True).encode())
     return h.hexdigest()
 
 
@@ -446,13 +449,13 @@ def main():
     p.add_argument('--jobs', type=int, default=1, choices=[1, 2, 3, 4])
     a = p.parse_args()
     ids = a.ids or list(LOT_A)
-    bad = [i for i in ids if i not in LOT_A]
+    bad = [i for i in ids if i not in FILMS]
     if bad:
-        raise SystemExit(f'Not authorised for Lot A: {bad}')
+        raise SystemExit(f'No timeline for: {bad}')
     if a.command == 'validate':
         for code in ids:
             lot_a.Timeline(lot_a.load(code))
-        print(len(ids), 'Lot A timelines validated')
+        print(len(ids), 'timelines validated')
         return
     if a.command == 'metadata':
         for code in ids:

@@ -19,9 +19,12 @@ from assets.odd_gym_250 import polish
 from assets.odd_gym_v2 import art, motion as v2motion
 from assets.odd_gym_250 import _ScaledDraw
 from .rig import solve
-from .lot_a_recipes import RECIPES
+from .lot_a_recipes import RECIPES as LOT_A_RECIPES
 
 ROOT = Path(__file__).resolve().parents[1]
+BEAT_DIRS = (ROOT / 'beats', ROOT / 'beats' / 'lot-bc')   # Lot A (hand-authored), Lots B+C (Claude-authored)
+_BC = ROOT / 'engine' / 'lot_bc_recipes.json'
+RECIPES = {**(json.loads(_BC.read_text()) if _BC.exists() else {}), **LOT_A_RECIPES}
 W, H = 1080, 1920          # output pixels
 S = 2.0                    # output px per logical unit (logical stage 540x960)
 FLOOR = 716                # logical floor line for performers
@@ -66,8 +69,15 @@ def is_v2(asset_id):
 
 
 # ---------------------------------------------------------------- loading
+def beat_path(code):
+    for d in BEAT_DIRS:
+        if (d / f'{code}.json').exists():
+            return d / f'{code}.json'
+    raise FileNotFoundError(f'no beat file for {code}')
+
+
 def load(code):
-    ep = json.loads((ROOT / 'beats' / f'{code}.json').read_text())
+    ep = json.loads(beat_path(code).read_text())
     if ep['id'] != code:
         raise ValueError(f'identity mismatch {code}')
     beats = ep['beats']
@@ -122,6 +132,7 @@ class Timeline:
         self.ends = self.times[1:] + [self.duration]
         self._clear_props()
         self._apply_approach()
+        self._clear_hero()
         self.gaits = [plan_gaits(self, i) for i in range(2)]
         self.cameras = [camera_key(self, k) for k in range(len(self.beats))]
         self.metrics = dict(out_of_frame=0, foot_slide=0., overlap_frames=0, frames=0)
@@ -161,6 +172,53 @@ class Timeline:
             actors[1][0] = mid + gap / 2
             actors[0][1], actors[1][1] = 1, -1
             b['actors'] = actors
+
+    def _clear_hero(self):
+        """Recipe 'clear_hero' (Lots B+C): performers keep out of the hero prop's footprint.
+
+        The hero prop stays where the plan puts it; a performer standing inside its span (plus the
+        sideways travel of its behaviours) steps out to the near side, so limbs no longer pass through it.
+        Beats in an 'approach' ending keep the authored meeting point."""
+        if not self.recipe.get('clear_hero'):
+            return
+        hero = self.recipe.get('hero', 'p1')
+        names = set(self.recipe.get('props', {}).get(hero, {}).values())
+        travel = 46 if names & {'roll', 'slide'} else 24 if names & {'bounce', 'hide'} else 8
+        approach = (self.recipe.get('approach') or [None])[0]
+        self.cleared = 0
+        for b in self.beats:
+            if b['production']['purpose'] == approach or hero not in b['props']:
+                continue
+            hx, scale = b['props'][hero][1], b['props'][hero][3]
+            reach = 60 * scale + travel + 45
+            actors = [list(a) for a in b['actors']]
+            for i, a in enumerate(actors):
+                if abs(a[0] - hx) < reach:
+                    side = -1 if (a[0] < hx or (a[0] == hx and i == 0)) else 1
+                    a[0] = min(500., max(40., hx + side * reach))
+                    self.cleared += 1
+            if abs(actors[0][0] - actors[1][0]) < 70:      # both on one side: keep them apart
+                first, second = sorted(actors, key=lambda a: abs(a[0] - hx))
+                other = hx - reach if first[0] > hx else hx + reach      # the free side of the hero
+                if 40. <= other <= 500.:
+                    second[0] = other
+                else:                                                   # step further from the hero
+                    away = 1 if first[0] > hx else -1
+                    second[0] = min(500., max(40., first[0] + away * 70))
+            if self.recipe.get('wide_frame'):
+                self._fit_stage(actors, hx)
+            b['actors'] = actors
+
+    @staticmethod
+    def _fit_stage(actors, hx):
+        """Recipe 'wide_frame': keep both performers inside the widest frame (x 80-460, at most 370 apart)."""
+        for a in actors:
+            a[0] = min(460., max(80., a[0]))
+        lo, hi = sorted(actors, key=lambda a: a[0])
+        if hi[0] - lo[0] > 370:
+            far = hi if abs(hi[0] - hx) > abs(lo[0] - hx) else lo
+            near = lo if far is hi else hi
+            far[0] = near[0] + (370 if far is hi else -370)
 
     def index(self, t):
         return max(0, bisect_right(self.times, t) - 1)
@@ -419,6 +477,20 @@ def behaviour(name, local, span, ctx):
         rot = 9 * sin(tau * local / 1.9)
     elif name == 'wobble':
         rot = 7 * sin(tau * local / .45) * max(0., 1 - local / 1.4)
+    elif name == 'stretch':
+        # ROPE_SPLINE stand-in: the prop pulls long like a band, waves, and springs back
+        g = sin(pi * clamp(local / min(span, 1.6)))
+        sx = 1 + .38 * g
+        sy = 1 - .12 * g
+        morph = ('wave', local * .6)
+    elif name == 'spill':
+        # LIQUID_MASK stand-in: the prop tips, then settles flat and wide like a puddle
+        tipping = ease(local / .5)
+        flat = ease((local - .45) / .6)
+        rot = 22 * tipping * (1 - flat)
+        sy = 1 - .42 * flat
+        sx = 1 + .3 * flat
+        morph = ('wave', local) if flat > 0 else None
     return dx, dy, rot, sx, sy, morph
 
 
@@ -528,17 +600,18 @@ def camera_key(tl, k):
     return dict(kind=cam, z=z, cx=cx, cy=cy)
 
 
-def frame_limits(z, cx, cy, actors_x, spans=()):
+def frame_limits(z, cx, cy, actors_x, spans=(), allow=.85, cap=None, margin=58):
     """Clamp so the whole stage window stays in the 540x960 world and both performers stay in.
 
     `spans` are (lo, hi) extents of focus props: kept in frame too when that costs at most
     15% of the zoom, so a hero prop is not cut by the frame edge on close shots.
     """
     vw, vh = 540 / z, 960 / z
-    lo, hi = min(actors_x) - 58, max(actors_x) + 58
+    lo, hi = min(actors_x) - margin, max(actors_x) + margin
     if spans:
         slo, shi = min(lo, *(a for a, _ in spans)), max(hi, *(b for _, b in spans))
-        if shi - slo <= 540 / (z * .85) - 10:
+        limit = 540 / (z * allow) if cap is None else min(540 / (z * allow), cap)
+        if shi - slo <= limit - 10:
             lo, hi = slo, shi
     if hi - lo > vw - 10:
         z = max(1., 540 / (hi - lo + 10))
@@ -567,14 +640,18 @@ def camera(tl, t):
     ax = [actor_x(tl, i, t) for i in range(2)]
     b = tl.beats[k]
     spans = []
+    keep_hero = tl.recipe.get('clear_hero') and tl.recipe.get('hero', 'p1')   # Lots B+C: hero always framed
     for slot, v in b['props'].items():
-        if slot.startswith('dress') or v[0] not in b['production'].get('focus_props', []):
+        if slot.startswith('dress') or (v[0] not in b['production'].get('focus_props', []) and slot != keep_hero):
             continue
         st = prop_state(tl, slot, t)
         if st and st[5] > .2:
             half = 85 * st[3] + 8
             spans.append((st[1] - half, st[1] + half))
-    return frame_limits(z, cx, cy, ax, spans)
+    # Lots B+C: the hero span is only added when the performers still fit at the widest zoom
+    if keep_hero and tl.recipe.get('wide_frame'):          # wider margin for wide arm poses
+        return frame_limits(z, cx, cy, ax, spans, allow=.6, cap=530, margin=76)
+    return frame_limits(z, cx, cy, ax, spans, allow=.6) if keep_hero else frame_limits(z, cx, cy, ax, spans)
 
 
 # ---------------------------------------------------------------- backgrounds
