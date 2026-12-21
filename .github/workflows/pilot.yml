@@ -1,0 +1,31 @@
+name: Pilot CPU render
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stickman-pilots-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  pilot:
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        id: [MT01, KB01, MMA01]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests
+      - run: python -m pipeline.studio render "${{ matrix.id }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pilot-${{ matrix.id }}
+          path: out/
+          retention-days: 3

@@ -1,0 +1,63 @@
+# Shot boards
+
+Original visual directions, not a record of renders.
+- [MT01](MT01.md) · The Bell That Bounced
+- [MT02](MT02.md) · Lantern Afterimage
+- [MT03](MT03.md) · The Octagon of Light
+- [MT04](MT04.md) · Eight Beats Before Rain
+- [MT05](MT05.md) · Paper Moon Exhibition
+- [MT06](MT06.md) · When the Mat Hums
+- [MT07](MT07.md) · The Ribbon on the Rope
+- [MT08](MT08.md) · A Quiet Corner
+- [MT09](MT09.md) · Wind Through the Arena
+- [MT10](MT10.md) · The Two-Color Finale
+- [KB01](KB01.md) · The Neon Countdown
+- [KB02](KB02.md) · Practice After Closing
+- [KB03](KB03.md) · When Echoes Meet
+- [KB04](KB04.md) · One Square, Two Shadows
+- [KB05](KB05.md) · Midnight Scoreboard
+- [KB06](KB06.md) · The Tilted Horizon
+- [KB07](KB07.md) · Blue Glass Gym
+- [KB08](KB08.md) · The Spare Round
+- [KB09](KB09.md) · Window Light Switch
+- [KB10](KB10.md) · Five Floor Lamps
+- [BX01](BX01.md) · The Clockwork Ring
+- [BX02](BX02.md) · Spotlight Relay
+- [BX03](BX03.md) · The Empty Seat
+- [BX04](BX04.md) · Folded Ring
+- [BX05](BX05.md) · Breakfast Bell
+- [BX06](BX06.md) · The Rope Reflection
+- [BX07](BX07.md) · Between Two Chimes
+- [BX08](BX08.md) · The Corner That Moved
+- [BX09](BX09.md) · Polaroid Pause
+- [BX10](BX10.md) · A Tiny Victory Lap
+- [MMA01](MMA01.md) · Round Zero: Shape Shift
+- [MMA02](MMA02.md) · The Empty Tournament Bracket
+- [MMA03](MMA03.md) · Low Light, High Arc
+- [MMA04](MMA04.md) · One Stage, Three Speeds
+- [MMA05](MMA05.md) · A Line Drawn in Chalk
+- [MMA06](MMA06.md) · The Gallery Turns Its Head
+- [MMA07](MMA07.md) · After the Buzzer
+- [MMA08](MMA08.md) · False Start, Bright Finish
+- [MMA09](MMA09.md) · Mirror Without Glass
+- [MMA10](MMA10.md) · Festival Mat
+- [KT01](KT01.md) · The White-Line Waltz
+- [KT02](KT02.md) · Folded Fan Finale
+- [KT03](KT03.md) · Cold Floor, Warm Light
+- [KT04](KT04.md) · The Practice Banner
+- [KT05](KT05.md) · The Square Without Corners
+- [KT06](KT06.md) · Two Steps to Sunrise
+- [KT07](KT07.md) · Paper Crane Rehearsal
+- [KT08](KT08.md) · The Long Shadow Test
+- [KT09](KT09.md) · Empty Dojo Matinee
+- [KT10](KT10.md) · A Breath in Blue
+- [VS01](VS01.md) · Two Rhythms, Same Stage
+- [VS02](VS02.md) · Mirror Match in Amber
+- [VS03](VS03.md) · The Side-by-Side Switch
+- [VS04](VS04.md) · Silent Shapes Test
+- [VS05](VS05.md) · Floor Marks in Stereo
+- [VS06](VS06.md) · Fast Line, Slow Circle
+- [VS07](VS07.md) · One Finale, Two Entrances
+- [VS08](VS08.md) · Pattern Swap at Dusk
+- [VS09](VS09.md) · The Borrowed Beat
+- [VS10](VS10.md) · The Last Two Notes

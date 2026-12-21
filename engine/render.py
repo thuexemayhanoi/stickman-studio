@@ -1,0 +1,148 @@
+"""Procedural CPU vector renderer with shot-local camera and an anchored 2D rig."""
+from bisect import bisect_right
+from functools import lru_cache
+from math import sin,cos,tau,hypot
+from pathlib import Path
+from PIL import Image, ImageDraw, ImageFont
+from .rig import ease,pose,action_tempo
+from assets.library import load_catalog
+import json,re
+W,H=1080,1920
+FLOOR=1310
+THEMES={
+ 'MT':('#150d21','#452344','#ffb550','#8ffce5'),
+ 'KB':('#0c1527','#204371','#ff809a','#79deff'),
+ 'MMA':('#111928','#284b44','#b7ef77','#fdb9fb'),
+ 'BX':('#210e24','#542f57','#ffd35c','#a6b7ff'),
+ 'KT':('#171b32','#44365e','#ffa96d','#7df5ff'),
+}
+def rgb(h): return tuple(bytes.fromhex(h.lstrip('#')))
+def mix(a,b,k): return tuple(round(i+(j-i)*k) for i,j in zip(a,b))
+@lru_cache(maxsize=32)
+def font(size):
+    try:return ImageFont.truetype('DejaVuSans-Bold.ttf',size)
+    except OSError:return ImageFont.load_default(size=size)
+@lru_cache(maxsize=1)
+def catalog():
+    p=Path(__file__).resolve().parents[1]/'assets/catalog.json'
+    return json.loads(p.read_text())['assets'] if p.exists() else []
+@lru_cache(maxsize=8)
+def plate(w,h,pal):
+    base,stage,left,right=map(rgb,pal)
+    im=Image.new('RGB',(w,h));d=ImageDraw.Draw(im)
+    sx,sy=w/W,h/H
+    def pts(p):return [(round(x*sx),round(y*sy)) for x,y in p]
+    for y in range(h):
+        d.line((0,y,w,y),fill=mix(base,stage,max(0,.74-abs(.56-y/h)*1.4)))
+    for x,c in ((235,left),(845,right)):
+        d.polygon(pts([(x-58,420),(x+58,420),(x+180,1112),(x-180,1112)]),fill=mix(stage,c,.09))
+        d.rounded_rectangle((int((x-56)*sx),int(409*sy),int((x+56)*sx),int(426*sy)),radius=5,fill=mix(stage,c,.68))
+    for x in range(45,1080,110):
+        d.line(pts([(x,880),(540+(x-540)*.83,1190)]),width=max(1,round(2*sx)),fill=mix(stage,right,.18))
+    for y in (1012,1084,1145):
+        d.line(pts([(0,y),(1080,y)]),width=max(1,round(6*sx)),fill=mix(stage,left,.24))
+    d.polygon(pts([(85,1170),(995,1170),(1120,1492),(-40,1492)]),fill=mix(base,stage,.82))
+    for x in range(-130,1210,155):
+        d.line(pts([(x,1492),(540+(x-540)*.59,1170)]),width=max(1,round(2*sx)),fill=mix(stage,right,.21))
+    for y in (1200,1231,1269,1310,1363,1425,1491):
+        d.line(pts([(0,y),(1080,y)]),width=max(1,round(2*sx)),fill=mix(stage,left,.24))
+    d.line(pts([(0,1492),(1080,1492)]),width=max(1,round(7*sx)),fill=mix(stage,left,.45))
+    return im
+
+def frame_image(ep,w,h,t,layout=None):
+    shots=ep['shots']
+    i=max(0,bisect_right([s['start'] for s in shots],t)-1)
+    s=shots[i]; local=t-s['start']; dur=s['end']-s['start']; p=local/dur
+    first=ep['id']; prefix=re.match(r'[A-Z]+',first).group()
+    pal=THEMES.get(prefix,('#111429','#3d3b65','#ffcb71','#a5ddff'))
+    base,stage,left,right=map(rgb,pal)
+    lib=load_catalog()
+    bg=lib.get(ep.get('background_id'),{}).get('params',{})
+    chars=[lib.get(key,{}).get('params',{}) for key in ep.get('character_ids',[])]
+    if len(chars)==2:
+        pal=(bg.get('top',pal[0]),bg.get('ground',pal[1]),chars[0].get('color',pal[2]),chars[1].get('color',pal[3]))
+    base,stage,left,right=map(rgb,pal)
+    im=plate(w,h,pal).copy(); d=ImageDraw.Draw(im)
+    sx,sy=w/W,h/H
+    direction=1 if i%2==0 else -1
+    z=1+{'close':.20,'track':.085,'wide':.025}.get(s['camera'],.02)*sin(p*tau/2)**2
+    pan=direction*22*sin(tau*p/2)**2
+    def f(pt):return (round(pt[0]*sx),round(pt[1]*sy))
+    def v(pt):return f((540+(pt[0]-540)*z+pan,(FLOOR-7)+(pt[1]-(FLOOR-7))*z))
+    def line(pts,c,size=5):d.line([v(q) for q in pts],fill=c,width=max(1,round(size*sx*z)),joint='curve')
+    def disk(q,r,c,outline=None,width=1):
+        x,y=v(q);rx=r*sx*z;ry=r*sy*z
+        d.ellipse((x-rx,y-ry,x+rx,y+ry),fill=c,outline=outline,width=max(1,round(width*sx*z)))
+    def bar(q,c):d.rectangle(f(q[:2])+f(q[2:]),fill=c)
+    def label(q,txt,size,c,anchor='lt'):d.text(f(q),txt,font=font(max(9,round(size*sx))),fill=c,anchor=anchor)
+
+    # Animated episode-specific motif; readability does not depend on color alone.
+    if first=='MT01':
+        x=540+58*sin(tau*t*.64); y=1270-126*abs(sin(tau*t*.64))
+        disk((x,y),20,left,base,4);disk((x,y-22),7,left)
+    elif first=='KB01':
+        n=max(1,len(shots)-i);disk((540,692),103,None,mix(stage,right,.53),6)
+        label((540,692),str(n) if n!=4 else '·',77,right,'mm')
+    elif first=='MMA01':
+        for j,c in enumerate((left,right)):
+            x=540+(-1 if j else 1)*173*cos(tau*(i+p)/max(1,len(shots)))
+            y=740+21*sin(tau*p+j)
+            points=[v((x+71*cos(k*tau/(3+j)+p),y+52*sin(k*tau/(3+j)+p))) for k in range(3+j)]
+            d.polygon(points,outline=mix(stage,c,.71),width=max(1,round(5*sx)))
+
+    amp=ease((local+(.17 if i==0 else 0))/.3)*ease((dur-local)/.36)
+    action=s['action']; poses=[]
+    for cx,side,c in ((300,1,left),(780,-1,right)):
+        leader=direction==side
+        act=action if leader else ('guard' if action in ('kick','reach') else 'bounce')
+        speed=action_tempo(s)
+        b=pose(cx,FLOOR-7,side,act,local+(.09 if leader else .3),amp*(1 if leader else .44),speed)
+        poses.append((b,c,side,leader))
+    # Correct visual masking only: keep stage-zone bounds and emphasize distinct silhouettes.
+    for b,c,side,leader in sorted(poses,key=lambda p:p[-1]):
+        hip,neck,head=b['hip'],b['neck'],b['head']
+        darker=mix(stage,c,.60)
+        pale=mix(c,(255,255,255),.47)
+        center=hip[0]
+        u,vv=v((center-95,FLOOR-4)),v((center+95,FLOOR+22))
+        d.ellipse(u+vv,fill=mix(base,stage,.44))
+        for origin,pair in ((hip,b['knees'][1]),(neck,b['arms'][1])):
+            line((origin,*pair),darker,24);disk(pair[1],13,darker)
+        line((hip,neck),c,36);disk(hip,19,c)
+        for origin,pair in ((hip,b['knees'][0]),(neck,b['arms'][0])):
+            line((origin,*pair),c,26);disk(pair[0],10,pale);disk(pair[1],14,c)
+        for _,foot in b['knees']:
+            line([foot,(foot[0]+side*25,foot[1])],c,14)
+        disk(head,46,c,base,6)
+        line(((head[0]-34,head[1]-7),(head[0]+34,head[1]-7)),base,8)
+        disk((head[0]+side*16,head[1]-8),4,pale)
+        q=local%1.2
+        if leader and amp>.15 and .10<q<.50 and s['effect']!='none':
+            q=(q-.10)/.40; anchor=b['knees'][0][1] if action=='kick' else b['arms'][0][1]
+            col=mix(c,stage,.65*q)
+            if s['effect']=='ring': disk(anchor,27+62*q,None,col,5)
+            elif s['effect']=='trail':
+                x,y=anchor;line([(x-side*(30+58*q),y+24),(x-side*34,y+10),anchor],col,7)
+            elif s['effect']=='spark':
+                x,y=anchor
+                for k in range(7):
+                    a=k*tau/7;xx,yy=cos(a),sin(a)
+                    line([(x+xx*(20+42*q),y+yy*(20+42*q)),(x+xx*(35+55*q),y+yy*(35+55*q))],col,6)
+    c=left if direction==1 else right
+    label((73,145),'STICKMAN STUDIO',33,mix(c,(255,255,255),.44))
+    label((1000,147),first,28,(228,233,244),'rt')
+    bar((74,222,1004,228),mix(stage,right,.37))
+    if t>0:bar((74,222,74+930*t/ep['duration'],228),c)
+    title=ep['title']; words=title.split()
+    if len(title)>28 and len(words)>1:
+        k=min(range(1,len(words)),key=lambda k:abs(len(' '.join(words[:k]))-len(' '.join(words[k:]))))
+        title=' '.join(words[:k])+'\n'+' '.join(words[k:])
+    for j,row in enumerate(title.splitlines()):label((74,287+j*65),row,54,(246,244,252))
+    label((74,1583),ep['style'].upper(),32,(228,233,244))
+    label((998,1583),f'{i+1:02d}/{len(shots):02d}',29,c,'rt')
+    return im
+
+def frames(episode_dict,width,height,fps):
+    if width<16 or height<16 or fps<=0:raise ValueError('invalid video settings')
+    for n in range(round(episode_dict['duration']*fps)):
+        yield frame_image(episode_dict,width,height,n/fps).tobytes()

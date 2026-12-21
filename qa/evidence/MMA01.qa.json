@@ -1,0 +1,23 @@
+{
+  "status": "TECHNICAL_PASS",
+  "visual_review": "PENDING",
+  "checks": {
+    "size_9x16": true,
+    "fps": true,
+    "duration": true,
+    "audio": true,
+    "true_peak": true,
+    "loudness": true,
+    "decoded": true
+  },
+  "width": 1080,
+  "height": 1920,
+  "fps": "30/1",
+  "duration": 46.0,
+  "peak_db": -1.7,
+  "integrated_lufs": -17.4,
+  "sha256": "cf76d0750dde1d83c5252caa4093964d9249672e14daf95d45bd489194c188c7",
+  "id": "MMA01",
+  "fingerprint": "e023837b63cb973ed1dcb29b7c953de89eb1ca22960025434cfa96b61d06e73c",
+  "wall_seconds": 27.07
+}

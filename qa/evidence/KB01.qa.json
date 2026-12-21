@@ -1,0 +1,23 @@
+{
+  "status": "TECHNICAL_PASS",
+  "visual_review": "PENDING",
+  "checks": {
+    "size_9x16": true,
+    "fps": true,
+    "duration": true,
+    "audio": true,
+    "true_peak": true,
+    "loudness": true,
+    "decoded": true
+  },
+  "width": 1080,
+  "height": 1920,
+  "fps": "30/1",
+  "duration": 44.0,
+  "peak_db": -1.8,
+  "integrated_lufs": -17.8,
+  "sha256": "6e3d4a17feb90af7599b20e13788debd790d89297a363e4df972bb522deae1aa",
+  "id": "KB01",
+  "fingerprint": "1b2eb13fcfc19c7588164baacfc927943fe69b5844c5ac766556d9f2b4f44add",
+  "wall_seconds": 31.98
+}

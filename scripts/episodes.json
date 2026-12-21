@@ -1,0 +1,6242 @@
+[
+  {
+    "id": "MT01",
+    "style": "Muay Thai",
+    "title": "The Bell That Bounced",
+    "search_title": "The Bell That Bounced | Muay Thai Stickman Short",
+    "description": "A loose bell rolls into the ring. The performers turn its bouncing rhythm into a synchronized exhibition. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "muay thai",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the bell that bounced"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MuayThai"
+    ],
+    "duration": 43,
+    "background_id": "BG-01",
+    "character_ids": [
+      "CHAR-01",
+      "CHAR-07"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A loose bell rolls into the ring. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Change silhouette height.",
+        "action": "duck",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 29,
+        "end": 37,
+        "beat": "Let the silhouettes answer each other. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 37,
+        "end": 43,
+        "beat": "The performers turn its bouncing rhythm into a synchronized exhibition. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.02,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MT02",
+    "style": "Muay Thai",
+    "title": "Lantern Afterimage",
+    "search_title": "Lantern Afterimage | Muay Thai Stickman Short",
+    "description": "A passing lantern paints a long shadow. The pair exchange the light just before it disappears. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "muay thai",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "lantern afterimage"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MuayThai"
+    ],
+    "duration": 44,
+    "background_id": "BG-02",
+    "character_ids": [
+      "CHAR-01",
+      "CHAR-07"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A passing lantern paints a long shadow. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Leave space for the landing.",
+        "action": "hop",
+        "camera": "wide",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "close",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 29,
+        "end": 38,
+        "beat": "Let the silhouettes answer each other. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 38,
+        "end": 44,
+        "beat": "The pair exchange the light just before it disappears. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.11,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MT03",
+    "style": "Muay Thai",
+    "title": "The Octagon of Light",
+    "search_title": "The Octagon of Light | Muay Thai Stickman Short",
+    "description": "Each beat lights a new side of the ring. The final shared pose closes the octagon. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "muay thai",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the octagon of light"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MuayThai"
+    ],
+    "duration": 45,
+    "background_id": "BG-03",
+    "character_ids": [
+      "CHAR-01",
+      "CHAR-07"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Each beat lights a new side of the ring. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "beat": "Change the spotlight or shift the rhythm. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 25,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.02,
+        "slow_motion": true
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 39,
+        "end": 45,
+        "beat": "The final shared pose closes the octagon. Leave space for the landing.",
+        "action": "hop",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.2,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MT04",
+    "style": "Muay Thai",
+    "title": "Eight Beats Before Rain",
+    "search_title": "Eight Beats Before Rain | Muay Thai Stickman Short",
+    "description": "Rain beyond the stage roof becomes a visual countdown. Both figures clear the last beat together. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "muay thai",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "eight beats before rain"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MuayThai"
+    ],
+    "duration": 46,
+    "background_id": "BG-04",
+    "character_ids": [
+      "CHAR-01",
+      "CHAR-07"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Rain beyond the stage roof becomes a visual countdown. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "close",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Change silhouette height.",
+        "action": "duck",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 22,
+        "beat": "Change the spotlight or shift the rhythm. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 22,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Echo an open arc.",
+        "action": "reach",
+        "camera": "close",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 29,
+        "end": 40,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 40,
+        "end": 46,
+        "beat": "Both figures clear the last beat together. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.84,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MT05",
+    "style": "Muay Thai",
+    "title": "Paper Moon Exhibition",
+    "search_title": "Paper Moon Exhibition | Muay Thai Stickman Short",
+    "description": "A paper moon masks half the stage. One silhouette mirrors the other across the light. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "muay thai",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "paper moon exhibition"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MuayThai"
+    ],
+    "duration": 47,
+    "background_id": "BG-05",
+    "character_ids": [
+      "CHAR-01",
+      "CHAR-07"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A paper moon masks half the stage. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Change silhouette height.",
+        "action": "duck",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 29,
+        "end": 36,
+        "beat": "Let the silhouettes answer each other. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 36,
+        "end": 47,
+        "beat": "One silhouette mirrors the other across the light. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.93,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MT06",
+    "style": "Muay Thai",
+    "title": "When the Mat Hums",
+    "search_title": "When the Mat Hums | Muay Thai Stickman Short",
+    "description": "A landing makes a floor tile hum. The pair try different rhythms until they make the same note. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "muay thai",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "when the mat hums"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MuayThai"
+    ],
+    "duration": 48,
+    "background_id": "BG-06",
+    "character_ids": [
+      "CHAR-01",
+      "CHAR-07"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A landing makes a floor tile hum. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Echo an open arc.",
+        "action": "reach",
+        "camera": "close",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": true
+      },
+      {
+        "start": 29,
+        "end": 37,
+        "beat": "Let the silhouettes answer each other. Change silhouette height.",
+        "action": "duck",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 37,
+        "end": 48,
+        "beat": "The pair try different rhythms until they make the same note. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.02,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MT07",
+    "style": "Muay Thai",
+    "title": "The Ribbon on the Rope",
+    "search_title": "The Ribbon on the Rope | Muay Thai Stickman Short",
+    "description": "A bright ribbon falls across the ring. Both figures echo its arc and bow when it settles. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "muay thai",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the ribbon on the rope"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MuayThai"
+    ],
+    "duration": 49,
+    "background_id": "BG-07",
+    "character_ids": [
+      "CHAR-01",
+      "CHAR-07"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A bright ribbon falls across the ring. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "beat": "Change the spotlight or shift the rhythm. Change silhouette height.",
+        "action": "duck",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 25,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 29,
+        "end": 38,
+        "beat": "Let the silhouettes answer each other. Cross a floor mark.",
+        "action": "step",
+        "camera": "close",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 38,
+        "end": 49,
+        "beat": "Both figures echo its arc and bow when it settles. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.11,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MT08",
+    "style": "Muay Thai",
+    "title": "A Quiet Corner",
+    "search_title": "A Quiet Corner | Muay Thai Stickman Short",
+    "description": "Only one corner of the stage stays lit. The final pose reveals it has been following both performers. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "muay thai",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "a quiet corner"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MuayThai"
+    ],
+    "duration": 50,
+    "background_id": "BG-08",
+    "character_ids": [
+      "CHAR-01",
+      "CHAR-07"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Only one corner of the stage stays lit. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "close",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Cross a floor mark.",
+        "action": "step",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 22,
+        "beat": "Change the spotlight or shift the rhythm. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 22,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Echo an open arc.",
+        "action": "reach",
+        "camera": "close",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "beat": "Let the silhouettes answer each other. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 39,
+        "end": 50,
+        "beat": "The final pose reveals it has been following both performers. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.2,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MT09",
+    "style": "Muay Thai",
+    "title": "Wind Through the Arena",
+    "search_title": "Wind Through the Arena | Muay Thai Stickman Short",
+    "description": "A gust flips a panel from dusk to dawn. The pair change tempo as the backdrop turns. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "muay thai",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "wind through the arena"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MuayThai"
+    ],
+    "duration": 51,
+    "background_id": "BG-09",
+    "character_ids": [
+      "CHAR-01",
+      "CHAR-07"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A gust flips a panel from dusk to dawn. Change silhouette height.",
+        "action": "duck",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "close",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": true
+      },
+      {
+        "start": 29,
+        "end": 40,
+        "beat": "Let the silhouettes answer each other. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 40,
+        "end": 51,
+        "beat": "The pair change tempo as the backdrop turns. Echo an open arc.",
+        "action": "reach",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.84,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MT10",
+    "style": "Muay Thai",
+    "title": "The Two-Color Finale",
+    "search_title": "The Two-Color Finale | Muay Thai Stickman Short",
+    "description": "Amber and teal split the arena. The last beat blends both lights into a circle. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "muay thai",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the two-color finale"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MuayThai"
+    ],
+    "duration": 52,
+    "background_id": "BG-10",
+    "character_ids": [
+      "CHAR-01",
+      "CHAR-07"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Amber and teal split the arena. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Cross a floor mark.",
+        "action": "step",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "close",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 29,
+        "end": 36,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 36,
+        "end": 52,
+        "beat": "The last beat blends both lights into a circle. Change silhouette height.",
+        "action": "duck",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.93,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KB01",
+    "style": "Kickboxing",
+    "title": "The Neon Countdown",
+    "search_title": "The Neon Countdown | Kickboxing Stickman Short",
+    "description": "A countdown skips a number. The performers trade flourishes while a halo marks the missing beat. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "kickboxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the neon countdown"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Kickboxing"
+    ],
+    "duration": 44,
+    "background_id": "BG-03",
+    "character_ids": [
+      "CHAR-02",
+      "CHAR-08"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A countdown skips a number. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Leave space for the landing.",
+        "action": "hop",
+        "camera": "wide",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Cross a floor mark.",
+        "action": "step",
+        "camera": "close",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 30,
+        "end": 37,
+        "beat": "Let the silhouettes answer each other. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 37,
+        "end": 44,
+        "beat": "The performers trade flourishes while a halo marks the missing beat. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.11,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KB02",
+    "style": "Kickboxing",
+    "title": "Practice After Closing",
+    "search_title": "Practice After Closing | Kickboxing Stickman Short",
+    "description": "A sleepy practice room dims one lamp at a time. Two silhouettes fit a final exchange into the shrinking light. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "kickboxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "practice after closing"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Kickboxing"
+    ],
+    "duration": 45,
+    "background_id": "BG-04",
+    "character_ids": [
+      "CHAR-02",
+      "CHAR-08"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A sleepy practice room dims one lamp at a time. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Echo an open arc.",
+        "action": "reach",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 30,
+        "end": 38,
+        "beat": "Let the silhouettes answer each other. Change silhouette height.",
+        "action": "duck",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 38,
+        "end": 45,
+        "beat": "Two silhouettes fit a final exchange into the shrinking light. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.2,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KB03",
+    "style": "Kickboxing",
+    "title": "When Echoes Meet",
+    "search_title": "When Echoes Meet | Kickboxing Stickman Short",
+    "description": "Each pose leaves a delayed echo. The pair pause as the echoes cross, then restart in sync. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "kickboxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "when echoes meet"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Kickboxing"
+    ],
+    "duration": 46,
+    "background_id": "BG-05",
+    "character_ids": [
+      "CHAR-02",
+      "CHAR-08"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Each pose leaves a delayed echo. Echo an open arc.",
+        "action": "reach",
+        "camera": "close",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Change silhouette height.",
+        "action": "duck",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "beat": "Change the spotlight or shift the rhythm. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 25,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "close",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": true
+      },
+      {
+        "start": 30,
+        "end": 39,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 39,
+        "end": 46,
+        "beat": "The pair pause as the echoes cross, then restart in sync. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.84,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KB04",
+    "style": "Kickboxing",
+    "title": "One Square, Two Shadows",
+    "search_title": "One Square, Two Shadows | Kickboxing Stickman Short",
+    "description": "A checkerboard stage reveals a bright square. Both shadows finally fit inside it. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "kickboxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "one square, two shadows"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Kickboxing"
+    ],
+    "duration": 47,
+    "background_id": "BG-06",
+    "character_ids": [
+      "CHAR-02",
+      "CHAR-08"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A checkerboard stage reveals a bright square. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Cross a floor mark.",
+        "action": "step",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "beat": "Change the spotlight or shift the rhythm. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 30,
+        "end": 40,
+        "beat": "Let the silhouettes answer each other. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 40,
+        "end": 47,
+        "beat": "Both shadows finally fit inside it. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.93,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KB05",
+    "style": "Kickboxing",
+    "title": "Midnight Scoreboard",
+    "search_title": "Midnight Scoreboard | Kickboxing Stickman Short",
+    "description": "A scoreboard glitches into stars. Its final point becomes a spotlight. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "kickboxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "midnight scoreboard"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Kickboxing"
+    ],
+    "duration": 48,
+    "background_id": "BG-07",
+    "character_ids": [
+      "CHAR-02",
+      "CHAR-08"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A scoreboard glitches into stars. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Change silhouette height.",
+        "action": "duck",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 36,
+        "end": 48,
+        "beat": "Its final point becomes a spotlight. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.02,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KB06",
+    "style": "Kickboxing",
+    "title": "The Tilted Horizon",
+    "search_title": "The Tilted Horizon | Kickboxing Stickman Short",
+    "description": "The backdrop seems to tilt behind the pair. The pullback reveals a curtain drawn sideways. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "kickboxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the tilted horizon"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Kickboxing"
+    ],
+    "duration": 49,
+    "background_id": "BG-08",
+    "character_ids": [
+      "CHAR-02",
+      "CHAR-08"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "The backdrop seems to tilt behind the pair. Change silhouette height.",
+        "action": "duck",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Leave space for the landing.",
+        "action": "hop",
+        "camera": "wide",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": true
+      },
+      {
+        "start": 30,
+        "end": 37,
+        "beat": "Let the silhouettes answer each other. Echo an open arc.",
+        "action": "reach",
+        "camera": "close",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 37,
+        "end": 49,
+        "beat": "The pullback reveals a curtain drawn sideways. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.11,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KB07",
+    "style": "Kickboxing",
+    "title": "Blue Glass Gym",
+    "search_title": "Blue Glass Gym | Kickboxing Stickman Short",
+    "description": "Reflections on a blue floor arrive early. The figures reset their timing until image and reflection align. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "kickboxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "blue glass gym"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Kickboxing"
+    ],
+    "duration": 50,
+    "background_id": "BG-09",
+    "character_ids": [
+      "CHAR-02",
+      "CHAR-08"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Reflections on a blue floor arrive early. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "close",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Cross a floor mark.",
+        "action": "step",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "beat": "Change the spotlight or shift the rhythm. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 25,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "close",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 30,
+        "end": 38,
+        "beat": "Let the silhouettes answer each other. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 38,
+        "end": 50,
+        "beat": "The figures reset their timing until image and reflection align. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.2,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KB08",
+    "style": "Kickboxing",
+    "title": "The Spare Round",
+    "search_title": "The Spare Round | Kickboxing Stickman Short",
+    "description": "A rehearsal clock stalls. The pair fill the extra time with a slower shared finish. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "kickboxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the spare round"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Kickboxing"
+    ],
+    "duration": 51,
+    "background_id": "BG-10",
+    "character_ids": [
+      "CHAR-02",
+      "CHAR-08"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A rehearsal clock stalls. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "beat": "Change the spotlight or shift the rhythm. Leave space for the landing.",
+        "action": "hop",
+        "camera": "close",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 30,
+        "end": 39,
+        "beat": "Let the silhouettes answer each other. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 39,
+        "end": 51,
+        "beat": "The pair fill the extra time with a slower shared finish. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.84,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KB09",
+    "style": "Kickboxing",
+    "title": "Window Light Switch",
+    "search_title": "Window Light Switch | Kickboxing Stickman Short",
+    "description": "A sunrise beam moves across the studio. The silhouettes meet in its center. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "kickboxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "window light switch"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Kickboxing"
+    ],
+    "duration": 52,
+    "background_id": "BG-11",
+    "character_ids": [
+      "CHAR-02",
+      "CHAR-08"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A sunrise beam moves across the studio. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Change silhouette height.",
+        "action": "duck",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Leave space for the landing.",
+        "action": "hop",
+        "camera": "close",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": true
+      },
+      {
+        "start": 30,
+        "end": 40,
+        "beat": "Let the silhouettes answer each other. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 40,
+        "end": 52,
+        "beat": "The silhouettes meet in its center. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.93,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KB10",
+    "style": "Kickboxing",
+    "title": "Five Floor Lamps",
+    "search_title": "Five Floor Lamps | Kickboxing Stickman Short",
+    "description": "The floor lamps wake in reverse order. The last light reveals the empty entrance. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "kickboxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "five floor lamps"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Kickboxing"
+    ],
+    "duration": 42,
+    "background_id": "BG-12",
+    "character_ids": [
+      "CHAR-02",
+      "CHAR-08"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "The floor lamps wake in reverse order. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "beat": "Let the silhouettes answer each other. Hold the silhouette.",
+        "action": "idle",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 36,
+        "end": 42,
+        "beat": "The last light reveals the empty entrance. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.02,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "BX01",
+    "style": "Boxing",
+    "title": "The Clockwork Ring",
+    "search_title": "The Clockwork Ring | Boxing Stickman Short",
+    "description": "A clock counts down in jerky steps. A missing tick becomes a pause before the salute. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "boxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the clockwork ring"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Boxing"
+    ],
+    "duration": 45,
+    "background_id": "BG-05",
+    "character_ids": [
+      "CHAR-03",
+      "CHAR-09"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A clock counts down in jerky steps. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Change silhouette height.",
+        "action": "duck",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 31,
+        "beat": "Use the staging motif for a second variation. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 31,
+        "end": 37,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 37,
+        "end": 45,
+        "beat": "A missing tick becomes a pause before the salute. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.2,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "BX02",
+    "style": "Boxing",
+    "title": "Spotlight Relay",
+    "search_title": "Spotlight Relay | Boxing Stickman Short",
+    "description": "A spotlight passes like a baton. Neither silhouette claims the light at the end. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "boxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "spotlight relay"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Boxing"
+    ],
+    "duration": 46,
+    "background_id": "BG-06",
+    "character_ids": [
+      "CHAR-03",
+      "CHAR-09"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A spotlight passes like a baton. Cross a floor mark.",
+        "action": "step",
+        "camera": "close",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Change silhouette height.",
+        "action": "duck",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 31,
+        "beat": "Use the staging motif for a second variation. Leave space for the landing.",
+        "action": "hop",
+        "camera": "close",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 31,
+        "end": 38,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 38,
+        "end": 46,
+        "beat": "Neither silhouette claims the light at the end. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.84,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "BX03",
+    "style": "Boxing",
+    "title": "The Empty Seat",
+    "search_title": "The Empty Seat | Boxing Stickman Short",
+    "description": "A lone chair stays lit in a silent gym. The pair use its shadow as their center mark. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "boxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the empty seat"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Boxing"
+    ],
+    "duration": 47,
+    "background_id": "BG-07",
+    "character_ids": [
+      "CHAR-03",
+      "CHAR-09"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A lone chair stays lit in a silent gym. Change silhouette height.",
+        "action": "duck",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 25,
+        "beat": "Change the spotlight or shift the rhythm. Echo an open arc.",
+        "action": "reach",
+        "camera": "close",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 25,
+        "end": 31,
+        "beat": "Use the staging motif for a second variation. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.2,
+        "slow_motion": true
+      },
+      {
+        "start": 31,
+        "end": 39,
+        "beat": "Let the silhouettes answer each other. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 39,
+        "end": 47,
+        "beat": "The pair use its shadow as their center mark. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.93,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "BX04",
+    "style": "Boxing",
+    "title": "Folded Ring",
+    "search_title": "Folded Ring | Boxing Stickman Short",
+    "description": "A paper arena gets smaller at each cut. The final stillness makes it unfold. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "boxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "folded ring"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Boxing"
+    ],
+    "duration": 48,
+    "background_id": "BG-08",
+    "character_ids": [
+      "CHAR-03",
+      "CHAR-09"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A paper arena gets smaller at each cut. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Leave space for the landing.",
+        "action": "hop",
+        "camera": "wide",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 22,
+        "beat": "Change the spotlight or shift the rhythm. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 22,
+        "end": 31,
+        "beat": "Use the staging motif for a second variation. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 31,
+        "end": 40,
+        "beat": "Let the silhouettes answer each other. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 40,
+        "end": 48,
+        "beat": "The final stillness makes it unfold. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.02,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "BX05",
+    "style": "Boxing",
+    "title": "Breakfast Bell",
+    "search_title": "Breakfast Bell | Boxing Stickman Short",
+    "description": "A bell wakes up a sleepy rehearsal. A second chime sends it straight back to stillness. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "boxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "breakfast bell"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Boxing"
+    ],
+    "duration": 49,
+    "background_id": "BG-09",
+    "character_ids": [
+      "CHAR-03",
+      "CHAR-09"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A bell wakes up a sleepy rehearsal. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Echo an open arc.",
+        "action": "reach",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 31,
+        "beat": "Use the staging motif for a second variation. Change silhouette height.",
+        "action": "duck",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "beat": "Let the silhouettes answer each other. Hold the silhouette.",
+        "action": "idle",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 36,
+        "end": 49,
+        "beat": "A second chime sends it straight back to stillness. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.11,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "BX06",
+    "style": "Boxing",
+    "title": "The Rope Reflection",
+    "search_title": "The Rope Reflection | Boxing Stickman Short",
+    "description": "A window reflection looks like another boundary. A camera slide reveals the open rehearsal floor. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "boxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the rope reflection"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Boxing"
+    ],
+    "duration": 50,
+    "background_id": "BG-10",
+    "character_ids": [
+      "CHAR-03",
+      "CHAR-09"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A window reflection looks like another boundary. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "close",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Echo an open arc.",
+        "action": "reach",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 31,
+        "beat": "Use the staging motif for a second variation. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "close",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": true
+      },
+      {
+        "start": 31,
+        "end": 37,
+        "beat": "Let the silhouettes answer each other. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 37,
+        "end": 50,
+        "beat": "A camera slide reveals the open rehearsal floor. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.2,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "BX07",
+    "style": "Boxing",
+    "title": "Between Two Chimes",
+    "search_title": "Between Two Chimes | Boxing Stickman Short",
+    "description": "A pair has only the space between two chimes. Their shadows cross after both have stopped. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "boxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "between two chimes"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Boxing"
+    ],
+    "duration": 51,
+    "background_id": "BG-11",
+    "character_ids": [
+      "CHAR-03",
+      "CHAR-09"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A pair has only the space between two chimes. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Cross a floor mark.",
+        "action": "step",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 25,
+        "beat": "Change the spotlight or shift the rhythm. Change silhouette height.",
+        "action": "duck",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 25,
+        "end": 31,
+        "beat": "Use the staging motif for a second variation. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 31,
+        "end": 38,
+        "beat": "Let the silhouettes answer each other. Hold the silhouette.",
+        "action": "idle",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 38,
+        "end": 51,
+        "beat": "Their shadows cross after both have stopped. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.84,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "BX08",
+    "style": "Boxing",
+    "title": "The Corner That Moved",
+    "search_title": "The Corner That Moved | Boxing Stickman Short",
+    "description": "Painted floor markers slide by themselves. The performers follow them to an unexpected diagonal. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "boxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the corner that moved"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Boxing"
+    ],
+    "duration": 52,
+    "background_id": "BG-12",
+    "character_ids": [
+      "CHAR-03",
+      "CHAR-09"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Painted floor markers slide by themselves. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Echo an open arc.",
+        "action": "reach",
+        "camera": "close",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 22,
+        "beat": "Change the spotlight or shift the rhythm. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 22,
+        "end": 31,
+        "beat": "Use the staging motif for a second variation. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 31,
+        "end": 39,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 39,
+        "end": 52,
+        "beat": "The performers follow them to an unexpected diagonal. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.93,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "BX09",
+    "style": "Boxing",
+    "title": "Polaroid Pause",
+    "search_title": "Polaroid Pause | Boxing Stickman Short",
+    "description": "The first pose leaves a printed outline. The final pose matches the opening snapshot. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "boxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "polaroid pause"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Boxing"
+    ],
+    "duration": 42,
+    "background_id": "BG-01",
+    "character_ids": [
+      "CHAR-03",
+      "CHAR-09"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "The first pose leaves a printed outline. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 31,
+        "beat": "Use the staging motif for a second variation. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": true
+      },
+      {
+        "start": 31,
+        "end": 40,
+        "beat": "Let the silhouettes answer each other. Hold the silhouette.",
+        "action": "idle",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 40,
+        "end": 42,
+        "beat": "The final pose matches the opening snapshot. Leave space for the landing.",
+        "action": "hop",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.02,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "BX10",
+    "style": "Boxing",
+    "title": "A Tiny Victory Lap",
+    "search_title": "A Tiny Victory Lap | Boxing Stickman Short",
+    "description": "A tiny banner drops at the edge of the mat. The pair turn the extra space into a synchronized exit. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "boxing",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "a tiny victory lap"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Boxing"
+    ],
+    "duration": 43,
+    "background_id": "BG-02",
+    "character_ids": [
+      "CHAR-03",
+      "CHAR-09"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A tiny banner drops at the edge of the mat. Leave space for the landing.",
+        "action": "hop",
+        "camera": "close",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Change silhouette height.",
+        "action": "duck",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 31,
+        "beat": "Use the staging motif for a second variation. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 31,
+        "end": 36,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 36,
+        "end": 43,
+        "beat": "The pair turn the extra space into a synchronized exit. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.11,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MMA01",
+    "style": "MMA",
+    "title": "Round Zero: Shape Shift",
+    "search_title": "Round Zero: Shape Shift | MMA Stickman Short",
+    "description": "Two silhouettes open a gala with different rhythms. Their projected shapes cross and finish facing one spotlight. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "mma",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "round zero: shape shift"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MMA"
+    ],
+    "duration": 46,
+    "background_id": "BG-07",
+    "character_ids": [
+      "CHAR-04",
+      "CHAR-10"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Two silhouettes open a gala with different rhythms. Leave space for the landing.",
+        "action": "hop",
+        "camera": "close",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Change silhouette height.",
+        "action": "duck",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 32,
+        "beat": "Use the staging motif for a second variation. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 32,
+        "end": 37,
+        "beat": "Let the silhouettes answer each other. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 37,
+        "end": 46,
+        "beat": "Their projected shapes cross and finish facing one spotlight. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.84,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MMA02",
+    "style": "MMA",
+    "title": "The Empty Tournament Bracket",
+    "search_title": "The Empty Tournament Bracket | MMA Stickman Short",
+    "description": "A scoreboard starts with blank cells. The last colored cell becomes a team emblem. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "mma",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the empty tournament bracket"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MMA"
+    ],
+    "duration": 47,
+    "background_id": "BG-08",
+    "character_ids": [
+      "CHAR-04",
+      "CHAR-10"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A scoreboard starts with blank cells. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Leave space for the landing.",
+        "action": "hop",
+        "camera": "wide",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "close",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 32,
+        "beat": "Use the staging motif for a second variation. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 32,
+        "end": 38,
+        "beat": "Let the silhouettes answer each other. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 38,
+        "end": 47,
+        "beat": "The last colored cell becomes a team emblem. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.93,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MMA03",
+    "style": "MMA",
+    "title": "Low Light, High Arc",
+    "search_title": "Low Light, High Arc | MMA Stickman Short",
+    "description": "The stage lighting shifts halfway through. Low and high shapes meet in a shared pool of light. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "mma",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "low light, high arc"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MMA"
+    ],
+    "duration": 48,
+    "background_id": "BG-09",
+    "character_ids": [
+      "CHAR-04",
+      "CHAR-10"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "The stage lighting shifts halfway through. Change silhouette height.",
+        "action": "duck",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Leave space for the landing.",
+        "action": "hop",
+        "camera": "wide",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Echo an open arc.",
+        "action": "reach",
+        "camera": "close",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "beat": "Change the spotlight or shift the rhythm. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 25,
+        "end": 32,
+        "beat": "Use the staging motif for a second variation. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": true
+      },
+      {
+        "start": 32,
+        "end": 39,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 39,
+        "end": 48,
+        "beat": "Low and high shapes meet in a shared pool of light. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.02,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MMA04",
+    "style": "MMA",
+    "title": "One Stage, Three Speeds",
+    "search_title": "One Stage, Three Speeds | MMA Stickman Short",
+    "description": "Stillness turns into slow motion and brisk movement. The first tempo returns as the floor clock stops. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "mma",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "one stage, three speeds"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MMA"
+    ],
+    "duration": 49,
+    "background_id": "BG-10",
+    "character_ids": [
+      "CHAR-04",
+      "CHAR-10"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Stillness turns into slow motion and brisk movement. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Change silhouette height.",
+        "action": "duck",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 22,
+        "beat": "Change the spotlight or shift the rhythm. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 22,
+        "end": 32,
+        "beat": "Use the staging motif for a second variation. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 32,
+        "end": 40,
+        "beat": "Let the silhouettes answer each other. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 40,
+        "end": 49,
+        "beat": "The first tempo returns as the floor clock stops. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.11,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MMA05",
+    "style": "MMA",
+    "title": "A Line Drawn in Chalk",
+    "search_title": "A Line Drawn in Chalk | MMA Stickman Short",
+    "description": "Two paths complete a chalk circle. Both figures leave its center empty. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "mma",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "a line drawn in chalk"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MMA"
+    ],
+    "duration": 50,
+    "background_id": "BG-11",
+    "character_ids": [
+      "CHAR-04",
+      "CHAR-10"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Two paths complete a chalk circle. Cross a floor mark.",
+        "action": "step",
+        "camera": "close",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 32,
+        "beat": "Use the staging motif for a second variation. Change silhouette height.",
+        "action": "duck",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 32,
+        "end": 36,
+        "beat": "Let the silhouettes answer each other. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 36,
+        "end": 50,
+        "beat": "Both figures leave its center empty. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.2,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MMA06",
+    "style": "MMA",
+    "title": "The Gallery Turns Its Head",
+    "search_title": "The Gallery Turns Its Head | MMA Stickman Short",
+    "description": "Painted spectators turn toward the wrong corner. The pair reveal the real spotlight behind them. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "mma",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the gallery turns its head"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MMA"
+    ],
+    "duration": 51,
+    "background_id": "BG-12",
+    "character_ids": [
+      "CHAR-04",
+      "CHAR-10"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Painted spectators turn toward the wrong corner. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Echo an open arc.",
+        "action": "reach",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Leave space for the landing.",
+        "action": "hop",
+        "camera": "close",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 32,
+        "beat": "Use the staging motif for a second variation. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": true
+      },
+      {
+        "start": 32,
+        "end": 37,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 37,
+        "end": 51,
+        "beat": "The pair reveal the real spotlight behind them. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.84,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MMA07",
+    "style": "MMA",
+    "title": "After the Buzzer",
+    "search_title": "After the Buzzer | MMA Stickman Short",
+    "description": "The buzzer sounds too early. The performers turn the surprise into a silent duet. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "mma",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "after the buzzer"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MMA"
+    ],
+    "duration": 52,
+    "background_id": "BG-01",
+    "character_ids": [
+      "CHAR-04",
+      "CHAR-10"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "The buzzer sounds too early. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Change silhouette height.",
+        "action": "duck",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Cross a floor mark.",
+        "action": "step",
+        "camera": "close",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 25,
+        "beat": "Change the spotlight or shift the rhythm. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 25,
+        "end": 32,
+        "beat": "Use the staging motif for a second variation. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 32,
+        "end": 38,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 38,
+        "end": 52,
+        "beat": "The performers turn the surprise into a silent duet. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.93,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MMA08",
+    "style": "MMA",
+    "title": "False Start, Bright Finish",
+    "search_title": "False Start, Bright Finish | MMA Stickman Short",
+    "description": "An early spotlight illuminates an empty mat. Both figures appear elsewhere and guide it back. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "mma",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "false start, bright finish"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MMA"
+    ],
+    "duration": 42,
+    "background_id": "BG-02",
+    "character_ids": [
+      "CHAR-04",
+      "CHAR-10"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "An early spotlight illuminates an empty mat. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Change silhouette height.",
+        "action": "duck",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 22,
+        "beat": "Change the spotlight or shift the rhythm. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 22,
+        "end": 32,
+        "beat": "Use the staging motif for a second variation. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 32,
+        "end": 39,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 39,
+        "end": 42,
+        "beat": "Both figures appear elsewhere and guide it back. Echo an open arc.",
+        "action": "reach",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.02,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MMA09",
+    "style": "MMA",
+    "title": "Mirror Without Glass",
+    "search_title": "Mirror Without Glass | MMA Stickman Short",
+    "description": "One shadow breaks the mirror pattern. The pair trade their opening silhouettes in the final shot. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "mma",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "mirror without glass"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MMA"
+    ],
+    "duration": 43,
+    "background_id": "BG-03",
+    "character_ids": [
+      "CHAR-04",
+      "CHAR-10"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "One shadow breaks the mirror pattern. Echo an open arc.",
+        "action": "reach",
+        "camera": "close",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Change silhouette height.",
+        "action": "duck",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 32,
+        "beat": "Use the staging motif for a second variation. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "close",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": true
+      },
+      {
+        "start": 32,
+        "end": 40,
+        "beat": "Let the silhouettes answer each other. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 40,
+        "end": 43,
+        "beat": "The pair trade their opening silhouettes in the final shot. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.11,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "MMA10",
+    "style": "MMA",
+    "title": "Festival Mat",
+    "search_title": "Festival Mat | MMA Stickman Short",
+    "description": "Flags change from triangles into circles and squares. The silhouettes echo each pattern until the stars appear. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "mma",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "festival mat"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MMA"
+    ],
+    "duration": 44,
+    "background_id": "BG-04",
+    "character_ids": [
+      "CHAR-04",
+      "CHAR-10"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Flags change from triangles into circles and squares. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 15,
+        "beat": "Contrast motion and stillness. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 15,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "close",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 32,
+        "beat": "Use the staging motif for a second variation. Change silhouette height.",
+        "action": "duck",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 32,
+        "end": 36,
+        "beat": "Let the silhouettes answer each other. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 36,
+        "end": 44,
+        "beat": "The silhouettes echo each pattern until the stars appear. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.2,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KT01",
+    "style": "Karate & Taekwondo",
+    "title": "The White-Line Waltz",
+    "search_title": "The White-Line Waltz | Karate Stickman Short",
+    "description": "A painted line forms across the dojo. Two figures trace the rhythm from opposite ends. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "karate",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the white-line waltz"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Karate"
+    ],
+    "duration": 47,
+    "background_id": "BG-09",
+    "character_ids": [
+      "CHAR-05",
+      "CHAR-11"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A painted line forms across the dojo. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Leave space for the landing.",
+        "action": "hop",
+        "camera": "close",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 29,
+        "end": 37,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 37,
+        "end": 47,
+        "beat": "Two figures trace the rhythm from opposite ends. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.93,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KT02",
+    "style": "Karate & Taekwondo",
+    "title": "Folded Fan Finale",
+    "search_title": "Folded Fan Finale | Taekwondo Stickman Short",
+    "description": "A fan opens a little more at each cut. Its last panel fills the stage behind the pair. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "taekwondo",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "folded fan finale"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Taekwondo"
+    ],
+    "duration": 48,
+    "background_id": "BG-10",
+    "character_ids": [
+      "CHAR-05",
+      "CHAR-11"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A fan opens a little more at each cut. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Leave space for the landing.",
+        "action": "hop",
+        "camera": "close",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 29,
+        "end": 38,
+        "beat": "Let the silhouettes answer each other. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 38,
+        "end": 48,
+        "beat": "Its last panel fills the stage behind the pair. Change silhouette height.",
+        "action": "duck",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.02,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KT03",
+    "style": "Karate & Taekwondo",
+    "title": "Cold Floor, Warm Light",
+    "search_title": "Cold Floor, Warm Light | Karate Stickman Short",
+    "description": "Amber light warms a blue stage. Each silhouette tests a different side of the color boundary. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "karate",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "cold floor, warm light"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Karate"
+    ],
+    "duration": 49,
+    "background_id": "BG-11",
+    "character_ids": [
+      "CHAR-05",
+      "CHAR-11"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Amber light warms a blue stage. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Change silhouette height.",
+        "action": "duck",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "beat": "Change the spotlight or shift the rhythm. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 25,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": true
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 39,
+        "end": 49,
+        "beat": "Each silhouette tests a different side of the color boundary. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.11,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KT04",
+    "style": "Karate & Taekwondo",
+    "title": "The Practice Banner",
+    "search_title": "The Practice Banner | Taekwondo Stickman Short",
+    "description": "A banner flips in a windless room. Both performers turn to reveal its second design. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "taekwondo",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the practice banner"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Taekwondo"
+    ],
+    "duration": 50,
+    "background_id": "BG-12",
+    "character_ids": [
+      "CHAR-05",
+      "CHAR-11"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A banner flips in a windless room. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "close",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Leave space for the landing.",
+        "action": "hop",
+        "camera": "wide",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "beat": "Change the spotlight or shift the rhythm. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 22,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Cross a floor mark.",
+        "action": "step",
+        "camera": "close",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 29,
+        "end": 40,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 40,
+        "end": 50,
+        "beat": "Both performers turn to reveal its second design. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.2,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KT05",
+    "style": "Karate & Taekwondo",
+    "title": "The Square Without Corners",
+    "search_title": "The Square Without Corners | Karate Stickman Short",
+    "description": "One silhouette follows a circle and the other a square. Their paths agree at the last beat. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "karate",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the square without corners"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Karate"
+    ],
+    "duration": 51,
+    "background_id": "BG-01",
+    "character_ids": [
+      "CHAR-05",
+      "CHAR-11"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "One silhouette follows a circle and the other a square. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Change silhouette height.",
+        "action": "duck",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 29,
+        "end": 36,
+        "beat": "Let the silhouettes answer each other. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 36,
+        "end": 51,
+        "beat": "Their paths agree at the last beat. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.84,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KT06",
+    "style": "Karate & Taekwondo",
+    "title": "Two Steps to Sunrise",
+    "search_title": "Two Steps to Sunrise | Taekwondo Stickman Short",
+    "description": "A layered backdrop rises from navy to gold. Each silhouette changes as a different layer crosses the middle. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "taekwondo",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "two steps to sunrise"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Taekwondo"
+    ],
+    "duration": 52,
+    "background_id": "BG-02",
+    "character_ids": [
+      "CHAR-05",
+      "CHAR-11"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A layered backdrop rises from navy to gold. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "close",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": true
+      },
+      {
+        "start": 29,
+        "end": 37,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 37,
+        "end": 52,
+        "beat": "Each silhouette changes as a different layer crosses the middle. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.93,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KT07",
+    "style": "Karate & Taekwondo",
+    "title": "Paper Crane Rehearsal",
+    "search_title": "Paper Crane Rehearsal | Karate Stickman Short",
+    "description": "A paper crane changes shape as it drifts. The pair echo its profile before a flock appears. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "karate",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "paper crane rehearsal"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Karate"
+    ],
+    "duration": 42,
+    "background_id": "BG-03",
+    "character_ids": [
+      "CHAR-05",
+      "CHAR-11"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A paper crane changes shape as it drifts. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 25,
+        "beat": "Change the spotlight or shift the rhythm. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 25,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 29,
+        "end": 38,
+        "beat": "Let the silhouettes answer each other. Leave space for the landing.",
+        "action": "hop",
+        "camera": "close",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 38,
+        "end": 42,
+        "beat": "The pair echo its profile before a flock appears. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.02,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KT08",
+    "style": "Karate & Taekwondo",
+    "title": "The Long Shadow Test",
+    "search_title": "The Long Shadow Test | Taekwondo Stickman Short",
+    "description": "Long shadows make a second stage. The pair align their shadows without meeting at center. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "taekwondo",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the long shadow test"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Taekwondo"
+    ],
+    "duration": 43,
+    "background_id": "BG-04",
+    "character_ids": [
+      "CHAR-05",
+      "CHAR-11"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Long shadows make a second stage. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "close",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Change silhouette height.",
+        "action": "duck",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 22,
+        "beat": "Change the spotlight or shift the rhythm. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 22,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Cross a floor mark.",
+        "action": "step",
+        "camera": "close",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 29,
+        "end": 39,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 39,
+        "end": 43,
+        "beat": "The pair align their shadows without meeting at center. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.11,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KT09",
+    "style": "Karate & Taekwondo",
+    "title": "Empty Dojo Matinee",
+    "search_title": "Empty Dojo Matinee | Karate Stickman Short",
+    "description": "A bell rings over an empty mat. After two contrasting entrances the figures leave it empty again. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "karate",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "empty dojo matinee"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Karate"
+    ],
+    "duration": 44,
+    "background_id": "BG-05",
+    "character_ids": [
+      "CHAR-05",
+      "CHAR-11"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A bell rings over an empty mat. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Leave space for the landing.",
+        "action": "hop",
+        "camera": "close",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.02,
+        "slow_motion": true
+      },
+      {
+        "start": 29,
+        "end": 40,
+        "beat": "Let the silhouettes answer each other. Change silhouette height.",
+        "action": "duck",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 40,
+        "end": 44,
+        "beat": "After two contrasting entrances the figures leave it empty again. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.2,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "KT10",
+    "style": "Karate & Taekwondo",
+    "title": "A Breath in Blue",
+    "search_title": "A Breath in Blue | Taekwondo Stickman Short",
+    "description": "The blue stage changes brightness. The last fade outlines both silhouettes side by side. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "taekwondo",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "a breath in blue"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#Taekwondo"
+    ],
+    "duration": 45,
+    "background_id": "BG-06",
+    "character_ids": [
+      "CHAR-05",
+      "CHAR-11"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "The blue stage changes brightness. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Change silhouette height.",
+        "action": "duck",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 16,
+        "beat": "Contrast motion and stillness. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "close",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 16,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 29,
+        "beat": "Use the staging motif for a second variation. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 29,
+        "end": 36,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 36,
+        "end": 45,
+        "beat": "The last fade outlines both silhouettes side by side. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.84,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "VS01",
+    "style": "Martial Arts Comparison",
+    "title": "Two Rhythms, Same Stage",
+    "search_title": "Two Rhythms, Same Stage | Martial Arts Comparison Stickman Short",
+    "description": "A divided stage gives each performer a tempo. The two beats overlap once at center. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "martial arts comparison",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "two rhythms, same stage"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MartialArtsComparison"
+    ],
+    "duration": 48,
+    "background_id": "BG-11",
+    "character_ids": [
+      "CHAR-06",
+      "CHAR-12"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A divided stage gives each performer a tempo. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "close",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 30,
+        "end": 37,
+        "beat": "Let the silhouettes answer each other. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 37,
+        "end": 48,
+        "beat": "The two beats overlap once at center. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.02,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "VS02",
+    "style": "Martial Arts Comparison",
+    "title": "Mirror Match in Amber",
+    "search_title": "Mirror Match in Amber | Martial Arts Comparison Stickman Short",
+    "description": "Two spotlights trace different arcs. The split-screen edge falls away when the final poses rhyme. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "martial arts comparison",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "mirror match in amber"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MartialArtsComparison"
+    ],
+    "duration": 49,
+    "background_id": "BG-12",
+    "character_ids": [
+      "CHAR-06",
+      "CHAR-12"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Two spotlights trace different arcs. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Cross a floor mark.",
+        "action": "step",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 30,
+        "end": 38,
+        "beat": "Let the silhouettes answer each other. Change silhouette height.",
+        "action": "duck",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 38,
+        "end": 49,
+        "beat": "The split-screen edge falls away when the final poses rhyme. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.11,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "VS03",
+    "style": "Martial Arts Comparison",
+    "title": "The Side-by-Side Switch",
+    "search_title": "The Side-by-Side Switch | Martial Arts Comparison Stickman Short",
+    "description": "Two silhouette motifs swap their colors halfway through. The finale compares rhythm rather than declaring a winner. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "martial arts comparison",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the side-by-side switch"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MartialArtsComparison"
+    ],
+    "duration": 50,
+    "background_id": "BG-01",
+    "character_ids": [
+      "CHAR-06",
+      "CHAR-12"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Two silhouette motifs swap their colors halfway through. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "close",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 25,
+        "beat": "Change the spotlight or shift the rhythm. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 25,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Echo an open arc.",
+        "action": "reach",
+        "camera": "close",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": true
+      },
+      {
+        "start": 30,
+        "end": 39,
+        "beat": "Let the silhouettes answer each other. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 39,
+        "end": 50,
+        "beat": "The finale compares rhythm rather than declaring a winner. Change silhouette height.",
+        "action": "duck",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.2,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "VS04",
+    "style": "Martial Arts Comparison",
+    "title": "Silent Shapes Test",
+    "search_title": "Silent Shapes Test | Martial Arts Comparison Stickman Short",
+    "description": "Bent and straight outlines take turns on a white stage. The final wide shot fits both inside a circle. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "martial arts comparison",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "silent shapes test"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MartialArtsComparison"
+    ],
+    "duration": 51,
+    "background_id": "BG-02",
+    "character_ids": [
+      "CHAR-06",
+      "CHAR-12"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Bent and straight outlines take turns on a white stage. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Change silhouette height.",
+        "action": "duck",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 22,
+        "beat": "Change the spotlight or shift the rhythm. Echo an open arc.",
+        "action": "reach",
+        "camera": "close",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 30,
+        "end": 40,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 40,
+        "end": 51,
+        "beat": "The final wide shot fits both inside a circle. Cross a floor mark.",
+        "action": "step",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.84,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "VS05",
+    "style": "Martial Arts Comparison",
+    "title": "Floor Marks in Stereo",
+    "search_title": "Floor Marks in Stereo | Martial Arts Comparison Stickman Short",
+    "description": "Stage edges flash at different rates. The last transition brings their markers to one tempo. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "martial arts comparison",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "floor marks in stereo"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MartialArtsComparison"
+    ],
+    "duration": 52,
+    "background_id": "BG-03",
+    "character_ids": [
+      "CHAR-06",
+      "CHAR-12"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "Stage edges flash at different rates. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Leave space for the landing.",
+        "action": "hop",
+        "camera": "wide",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Cross a floor mark.",
+        "action": "step",
+        "camera": "close",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "beat": "Let the silhouettes answer each other. Change silhouette height.",
+        "action": "duck",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 36,
+        "end": 52,
+        "beat": "The last transition brings their markers to one tempo. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.93,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "VS06",
+    "style": "Martial Arts Comparison",
+    "title": "Fast Line, Slow Circle",
+    "search_title": "Fast Line, Slow Circle | Martial Arts Comparison Stickman Short",
+    "description": "A straight light and a curved light cross. Both performers stop at that one shared point. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "martial arts comparison",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "fast line, slow circle"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MartialArtsComparison"
+    ],
+    "duration": 42,
+    "background_id": "BG-04",
+    "character_ids": [
+      "CHAR-06",
+      "CHAR-12"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A straight light and a curved light cross. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Change silhouette height.",
+        "action": "duck",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": true
+      },
+      {
+        "start": 30,
+        "end": 37,
+        "beat": "Let the silhouettes answer each other. Leave space for the landing.",
+        "action": "hop",
+        "camera": "close",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 37,
+        "end": 42,
+        "beat": "Both performers stop at that one shared point. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.02,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "VS07",
+    "style": "Martial Arts Comparison",
+    "title": "One Finale, Two Entrances",
+    "search_title": "One Finale, Two Entrances | Martial Arts Comparison Stickman Short",
+    "description": "The duo enters from different backdrops. Their stage entrances become a single scene at the end. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "martial arts comparison",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "one finale, two entrances"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MartialArtsComparison"
+    ],
+    "duration": 43,
+    "background_id": "BG-05",
+    "character_ids": [
+      "CHAR-06",
+      "CHAR-12"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "The duo enters from different backdrops. Leave space for the landing.",
+        "action": "hop",
+        "camera": "close",
+        "effect": "ring",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Echo an open arc.",
+        "action": "reach",
+        "camera": "wide",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 25,
+        "beat": "Change the spotlight or shift the rhythm. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 25,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Cross a floor mark.",
+        "action": "step",
+        "camera": "close",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 30,
+        "end": 38,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 38,
+        "end": 43,
+        "beat": "Their stage entrances become a single scene at the end. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.11,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "VS08",
+    "style": "Martial Arts Comparison",
+    "title": "Pattern Swap at Dusk",
+    "search_title": "Pattern Swap at Dusk | Martial Arts Comparison Stickman Short",
+    "description": "A painted sunset splits the stage. Each figure borrows the rhythm from the opposite side. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "martial arts comparison",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "pattern swap at dusk"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MartialArtsComparison"
+    ],
+    "duration": 44,
+    "background_id": "BG-06",
+    "character_ids": [
+      "CHAR-06",
+      "CHAR-12"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A painted sunset splits the stage. Reverse the silhouette.",
+        "action": "turn",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 9,
+        "beat": "Reveal both silhouettes and the stage geography. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 9,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 22,
+        "beat": "Change the spotlight or shift the rhythm. Change silhouette height.",
+        "action": "duck",
+        "camera": "close",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 22,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Leave space for the landing.",
+        "action": "hop",
+        "camera": "track",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 30,
+        "end": 39,
+        "beat": "Let the silhouettes answer each other. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 39,
+        "end": 44,
+        "beat": "Each figure borrows the rhythm from the opposite side. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 1.2,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "VS09",
+    "style": "Martial Arts Comparison",
+    "title": "The Borrowed Beat",
+    "search_title": "The Borrowed Beat | Martial Arts Comparison Stickman Short",
+    "description": "A light hands one silhouette the wrong cue. A shared finish makes the apparent mistake deliberate. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "martial arts comparison",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the borrowed beat"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MartialArtsComparison"
+    ],
+    "duration": 45,
+    "background_id": "BG-07",
+    "character_ids": [
+      "CHAR-06",
+      "CHAR-12"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "A light hands one silhouette the wrong cue. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 7,
+        "beat": "Reveal both silhouettes and the stage geography. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "wide",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 7,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Leave space for the landing.",
+        "action": "hop",
+        "camera": "close",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 23,
+        "beat": "Change the spotlight or shift the rhythm. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 23,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Cross a floor mark.",
+        "action": "step",
+        "camera": "track",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 1.11,
+        "slow_motion": true
+      },
+      {
+        "start": 30,
+        "end": 40,
+        "beat": "Let the silhouettes answer each other. Release into the finale.",
+        "action": "celebrate",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 40,
+        "end": 45,
+        "beat": "A shared finish makes the apparent mistake deliberate. Hold the silhouette.",
+        "action": "idle",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.84,
+        "slow_motion": false
+      }
+    ]
+  },
+  {
+    "id": "VS10",
+    "style": "Martial Arts Comparison",
+    "title": "The Last Two Notes",
+    "search_title": "The Last Two Notes | Martial Arts Comparison Stickman Short",
+    "description": "The pair carries different rhythms under the stars. The final chimes complete one another. A dialogue-free original 2D sporting exhibition.",
+    "tags": [
+      "martial arts comparison",
+      "stick figure animation",
+      "silent animation",
+      "sports choreography",
+      "the last two notes"
+    ],
+    "hashtags": [
+      "#Shorts",
+      "#StickmanAnimation",
+      "#MartialArtsComparison"
+    ],
+    "duration": 46,
+    "background_id": "BG-08",
+    "character_ids": [
+      "CHAR-06",
+      "CHAR-12"
+    ],
+    "shots": [
+      {
+        "start": 0,
+        "end": 2,
+        "beat": "The pair carries different rhythms under the stars. Echo an open arc.",
+        "action": "reach",
+        "camera": "track",
+        "effect": "ring",
+        "sound": "whoosh",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 2,
+        "end": 8,
+        "beat": "Reveal both silhouettes and the stage geography. Leave space for the landing.",
+        "action": "hop",
+        "camera": "wide",
+        "effect": "spark",
+        "sound": "tap",
+        "tempo": 0.93,
+        "slow_motion": false
+      },
+      {
+        "start": 8,
+        "end": 17,
+        "beat": "Contrast motion and stillness. Change silhouette height.",
+        "action": "duck",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.02,
+        "slow_motion": false
+      },
+      {
+        "start": 17,
+        "end": 24,
+        "beat": "Change the spotlight or shift the rhythm. Hold a compact stage pose.",
+        "action": "guard",
+        "camera": "track",
+        "effect": "none",
+        "sound": "none",
+        "tempo": 1.11,
+        "slow_motion": false
+      },
+      {
+        "start": 24,
+        "end": 30,
+        "beat": "Use the staging motif for a second variation. Make an air flourish without contact.",
+        "action": "kick",
+        "camera": "track",
+        "effect": "trail",
+        "sound": "whoosh",
+        "tempo": 1.2,
+        "slow_motion": false
+      },
+      {
+        "start": 30,
+        "end": 36,
+        "beat": "Let the silhouettes answer each other. Establish the rhythm.",
+        "action": "bounce",
+        "camera": "close",
+        "effect": "none",
+        "sound": "tap",
+        "tempo": 0.84,
+        "slow_motion": false
+      },
+      {
+        "start": 36,
+        "end": 46,
+        "beat": "The final chimes complete one another. Release into the finale.",
+        "action": "celebrate",
+        "camera": "wide",
+        "effect": "ring",
+        "sound": "bell",
+        "tempo": 0.93,
+        "slow_motion": false
+      }
+    ]
+  }
+]
