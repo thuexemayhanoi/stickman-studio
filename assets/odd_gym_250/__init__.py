@@ -2,14 +2,14 @@
 from pathlib import Path
 from math import sin,cos,pi,tau,sqrt
 import json, random, wave, struct
-from PIL import Image,ImageDraw,ImageColor
+from PIL import Image,ImageDraw,ImageColor,ImageChops,ImageFilter,ImageOps
 ROOT=Path(__file__).parent
 INK='#302b38';CREAM='#fff3d9';MINT='#77a8a2';GOLD='#e5a246';RED='#b76461';BLUE='#719bb0';TAN='#c98760';DARK='#604357'
 PALETTE=[MINT,GOLD,RED,BLUE,TAN,'#a99aa8','#66917c','#a58cc3']
 def catalog():
     rows=[]
     def add(id,kind,name,params,aliases=()):
-        rows.append(dict(id=id,kind=kind,name=name,params=params,aliases=list(aliases),license='LicenseRef-StudioOriginal',source='Odd Gym original procedural asset pack'))
+        rows.append(dict(id=id,kind=kind,name=name,params=params,aliases=list(aliases),license='LicenseRef-StudioOriginal',source='Odd Gym original procedural asset pack',revision='v2-polished'))
     add('OG-CHAR-001','character','A / Copper',dict(body='#a14645',accent='#f7a07e',skin='#f7d8a8',head='round',height=1.0),['nhân vật','cơ thể a/b','hai nhân vật','tay'])
     add('OG-CHAR-002','character','B / Slate',dict(body='#315162',accent='#80a4a6',skin='#e9d292',head='rounded-square',height=1.08))
     rooms=[
@@ -79,8 +79,22 @@ def catalog():
         add(f'OG-SFX-{i:03d}','sfx',name,dict(frequency=a,end_frequency=z,duration=d,wave=w,gain=.19,seed=27001+i))
     return rows
 
-def _drawing(im):
-    d=ImageDraw.Draw(im)
+class _ScaledDraw:
+    """Draw in logical coordinates on a genuine high-resolution canvas."""
+    def __init__(self, im, scale=1):
+        self.draw=ImageDraw.Draw(im);self.scale=scale
+    def coords(self,v):
+        return [self.coords(x) if isinstance(x,(list,tuple)) else round(x*self.scale) for x in v]
+    def __getattr__(self,name):
+        fn=getattr(self.draw,name)
+        def call(xy,*args,**kw):
+            for k in ('width','radius'):
+                if k in kw:kw[k]=round(kw[k]*self.scale)
+            return fn(self.coords(xy),*args,**kw)
+        return call
+
+def _drawing(im,scale=1):
+    d=_ScaledDraw(im,scale)
     def rect(b,c,r=5):d.rounded_rectangle(b,radius=r,fill=c,outline=INK,width=3)
     def ell(b,c):d.ellipse(b,fill=c,outline=INK,width=3)
     def poly(points,c):d.polygon(points,fill=c,outline=INK,width=3)
@@ -88,9 +102,24 @@ def _drawing(im):
     def arc(b,start,end,col=INK,w=5):d.arc(b,start,end,fill=col,width=w)
     return d,rect,ell,poly,line,arc
 
+def _finish_prop(im,size):
+    # Directional material shading, soft inner bevel; don't extend silhouette.
+    alpha=im.getchannel('A');rgb=im.convert('RGB')
+    w,h=im.size
+    ramp=Image.linear_gradient('L').resize((w,h))
+    light=ImageOps.invert(ramp).point(lambda p:round(p*.14))
+    shade=ramp.point(lambda p:round(p*.16))
+    rgb=Image.composite(Image.new('RGB',im.size,'#fff2d7'),rgb,light)
+    rgb=Image.composite(Image.new('RGB',im.size,'#312841'),rgb,shade)
+    # Slight rim highlights around the inside of solid shapes, with preserved transparent holes.
+    rim=ImageChops.subtract(alpha,ImageChops.offset(alpha,4,6)).point(lambda p:round(p*.34))
+    rgb=Image.composite(Image.new('RGB',im.size,'#fff5dd'),rgb,rim)
+    rgb.putalpha(alpha)
+    return rgb.resize((size,size),Image.Resampling.LANCZOS)
+
 def prop(asset,size=256):
     p=asset['params'];k=p['shape'];v=p['variant'];c=p['color']
-    im=Image.new('RGBA',(200,200));d,r,e,g,l,a=_drawing(im)
+    im=Image.new('RGBA',(600,600));d,r,e,g,l,a=_drawing(im,3)
     # Each recipe draws semantic silhouettes; variant switches change actual parts, not solely palette.
     if k=='dumbbell':
         l([(28,101),(172,101)],INK,12)
@@ -353,102 +382,10 @@ def prop(asset,size=256):
             t=n*tau/6;l([(100+16*cos(t),100+16*sin(t)),(100+48*cos(t),100+48*sin(t))],INK,3)
     if k=='book':
         for y in (82,102,122,142):l([(115,y),(155,y-10)],TAN,2)
-    return im.resize((size,size),Image.Resampling.LANCZOS)
+    return _finish_prop(im,size)
 
-def background(asset,size=(270,480)):
-    p=asset['params'];w,h=size
-    im=Image.new('RGB',(270,480),p['wall']);d=ImageDraw.Draw(im)
-    d.rectangle((0,298,270,480),fill=p['floor']);d.rectangle((0,284,270,298),fill=p['trim'])
-    d.polygon([(0,0),(142,0),(270,274),(122,274)],fill='#fff9ec')
-    layout=p['layout']
-    if layout in ('gym','hall','rest'):
-        for x in (20,112,204):d.rounded_rectangle((x,62,x+48,209),18,outline=p['trim'],width=3)
-    elif layout in ('lab','workshop','craft','shelf'):
-        for y in (92,177,252):
-            d.rectangle((12,y,258,y+7),fill=p['trim'])
-            for x in range(25,245,44):d.rectangle((x,y-26,x+28,y-5),outline=p['trim'],width=2)
-    elif layout in ('course','puzzle'):
-        for y in (76,135,194,253):
-            for x in range(22,260,49):d.rectangle((x,y-35,x+33,y),outline=p['trim'],width=2)
-    else:
-        for i in range(6):d.arc((24+i*12,67+i*10,248-i*12,252-i*10),200,344,fill=p['trim'],width=3)
-    d.polygon([(54,310),(216,310),(249,414),(20,414)],fill=p['wall'],outline=p['trim'],width=3)
-    for x in range(-100,500,80):d.line((x,480,135+(x-135)*.35,299),fill=p['trim'],width=1)
-    return im.resize(size,Image.Resampling.LANCZOS)
-
-def pose(asset,t):
-    ks=asset['params']['tracks'];t=min(1,max(0,t))
-    if t==0:return list(ks[0][1])
-    if t==1:return list(ks[-1][1])
-    for (a,u),(b,v) in zip(ks,ks[1:]):
-        if t<=b:
-            q=(t-a)/(b-a);q=q*q*(3-2*q);return [x+(y-x)*q for x,y in zip(u,v)]
-    return ks[-1][1]
-def character(asset,channels=None,size=256):
-    p=asset['params'];ch=channels or [0,0,0,-30,5,30,5,-22,0,22,0]
-    dx,dy,lean,lhx,lhy,rhx,rhy,lfx,lfy,rfx,rfy=ch
-    im=Image.new('RGBA',(256,256));d,r,e,g,l,a=_drawing(im);body=p['body'];accent=p['accent'];skin=p['skin']
-    # Rig points in a stable neutral coordinate system; elbow/knee midpoint bend.
-    hx=128+dx;hip=(hx,146+dy);chest=(hx+lean,146+dy-57*p['height']);head=(chest[0],chest[1]-24)
-    feet=[(128+lfx,205+lfy),(128+rfx,205+rfy)]
-    hands=[(chest[0]+lhx,chest[1]+lhy+12),(chest[0]+rhx,chest[1]+rhy+12)]
-    for end,side in zip(feet,(-1,1)):
-        knee=((hip[0]+end[0])/2+side*8,(hip[1]+end[1])/2);l([hip,knee,end],body,9);l([end,(end[0]+side*12,end[1])],skin,7)
-    for end,side in zip(hands,(-1,1)):
-        elbow=((chest[0]+end[0])/2+side*7,(chest[1]+end[1])/2+7);l([chest,elbow,end],body,9);e((end[0]-4,end[1]-4,end[0]+4,end[1]+4),skin)
-    l([hip,chest],body,16);l([(hip[0]-9,hip[1]-4),(hip[0]+9,hip[1]-4)],accent,5)
-    x,y=head;bb=(x-19,y-20,x+19,y+20)
-    if p['head']=='round':e(bb,body)
-    else:r(bb,body,10)
-    l([(x-11,y-12),(x+9,y-12)],accent,4);e((x+5,y-4,x+15,y+7),skin);e((x+10,y-1,x+14,y+3),INK)
-    return im.resize((size,size),Image.Resampling.LANCZOS)
-
-def vfx(asset,t,size=256):
-    p=asset['params'];effect=p['effect'];c=p['color'];n=p['count'];t=min(1,max(0,t))
-    im=Image.new('RGBA',(200,200));d,r,e,g,l,a=_drawing(im)
-    radius=20+55*t
-    if effect in ('ring','ripple','pulse','glow','focus'):
-        count={'ring':2,'ripple':3,'pulse':1,'glow':4,'focus':2}[effect]
-        for j in range(count):
-            rad=radius-j*10
-            if rad>3:a((100-rad,100-rad,100+rad,100+rad),0 if effect!='focus' else 35,360 if effect!='focus' else 325,c,4 if effect!='glow' else 8)
-    elif effect in ('spark','dust','splash','pop','confetti','drip'):
-        for i in range(n):
-            q=i*tau/n;rad=radius*(.5+.5*(i%3)/2);x=100+rad*cos(q);y=100+rad*sin(q)+(28*t if effect in ('splash','drip') else 0)
-            if effect=='spark':l([(x-7,y),(x+7,y)],c,3);l([(x,y-7),(x,y+7)],GOLD,3)
-            elif effect=='confetti':g([(x-4,y-7),(x+6,y-4),(x+4,y+7),(x-6,y+4)],PALETTE[i%8])
-            elif effect=='dust':e((x-8,y-5,x+8,y+5),CREAM)
-            elif effect in ('splash','drip'):g([(x,y-10),(x-5,y),(x,y+8),(x+5,y)],BLUE)
-            else:e((x-4,y-4,x+4,y+4),c)
-    elif effect in ('speed-lines','trail','air-flow','stretch','wipe'):
-        for i in range(n):
-            y=35+i*125/max(1,n-1);x=28+int(30*t)+i%3*12
-            if effect=='air-flow':l([(x,y),(x+35,y-8),(x+85,y+8),(x+120,y)],c,3)
-            elif effect=='wipe':r((x,y,x+55+int(t*45),y+8),c,4)
-            elif effect=='stretch':l([(x,y),(x+30,y+8),(x+90,y)],c,4)
-            else:l([(x,y),(x+55+int(t*30),y)],c,3+i%3)
-    elif effect in ('swirl','wave'):
-        for i in range(n):
-            q=i*tau/n+t*tau;x=100+radius*cos(q);y=100+radius*sin(q)
-            if effect=='swirl':a((x-17,y-17,x+17,y+17),0,270,c,4)
-            else:l([(25+i*145/n,100+sin(q)*25),(25+(i+1)*145/n,100+sin(q+tau/n)*25)],c,5)
-    elif effect=='freeze':
-        for i in range(6):
-            q=i*tau/6;u=(100+radius*cos(q),100+radius*sin(q));l([(100,100),u],BLUE,4)
-    elif effect=='shadow':
-        dx=round(-12+24*t);e((45+dx,85,155+dx,135),DARK);e((79+dx,28,121+dx,68),DARK);l([(100+dx,65),(100+dx,121),(67+dx,163)],DARK,9);l([(100+dx,121),(134+dx,163)],DARK,9)
-    else:raise ValueError(effect)
-    return im.resize((size,size),Image.Resampling.LANCZOS)
-def synth(asset,sr=48000):
-    p=asset['params'];n=round(p['duration']*sr);rng=random.Random(p['seed']);out=[];last=0.0
-    for i in range(n):
-        t=i/sr;u=i/max(1,n-1);phase=tau*(p['frequency']*t+(p['end_frequency']-p['frequency'])*t*t/(2*p['duration']))
-        if p['wave']=='noise':
-            last=.62*last+.38*rng.uniform(-1,1);s=last
-        elif p['wave']=='triangle':s=2/pi*__import__('math').asin(sin(phase))
-        else:s=sin(phase)+.17*sin(1.51*phase);s/=1.17
-        env=min(1,t/.007)*(1-u)**1.65;out.append(round(32767*p['gain']*env*s))
-    return out
+# V2 presentation and synthesis. Public API remains stable.
+from .polish import background, pose, character, vfx, synth
 
 def render(asset,t=.53,size=256):
     k=asset['kind']

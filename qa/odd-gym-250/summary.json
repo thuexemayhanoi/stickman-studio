@@ -11,10 +11,16 @@
   "pass": 250,
   "fail": 0,
   "minimum_technical_score": 10,
+  "minimum_quality_proxy_score": 9,
+  "quality_proxy_at_least_7": 250,
+  "quality_proxy_histogram": {
+    "10": 244,
+    "9": 6
+  },
   "human_visual_score": "UNSCORED",
   "episode_rows": 200,
   "exact_prop_alias_mentions": 476,
   "total_prop_mentions": 510,
   "episodes_with_prop_review": 32,
-  "note": "Technical proof only; no episode integration, aesthetic acceptance, semantic audio listening or final video rendering."
+  "note": "V2 measurable quality proxy is not human aesthetic QA; no episode integration, semantic listening or final video rendering."
 }

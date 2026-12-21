@@ -49,3 +49,13 @@ The 12 approved slate slots are immutable by the CLI; batches cannot exceed
 four. Output folder `out/odd-gym/<id>/` contains MP4, cover JPG, metadata JSON,
 short storyboard, silent contact sheet decoded from the MP4, and QA receipt.
 Release status and remaining caveats are in [Odd Gym checkpoint](docs/ODD_GYM.md).
+
+## Odd Gym — 200-film planning and asset pack V2
+
+The [production matrix](matrix/odd-gym/ODDSTICK_GYM_200_FILM_PRODUCTION_MATRIX.xlsx)
+and [250-asset pack](assets/odd_gym_250/README.md) are independent of the pilot
+renderer. Rebuild 512px asset previews and WAVs with
+`python -m assets.odd_gym_250.qa --out out/odd-gym-assets-250-v2`.
+Review the [per-asset QA ledger](qa/odd-gym-250/ASSET_QA.csv).
+Machine quality proxies are not aesthetic or human scores; new scripts are
+not authorized to render or publish from the pack.
