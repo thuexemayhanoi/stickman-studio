@@ -1,0 +1,3037 @@
+[
+  {
+    "id": "OG-CHAR-003",
+    "kind": "character",
+    "name": "Copper / front / neutral",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-003.png": "7bdb038ae8fb13027c11fe8ff8b932974f67ff2bd3d441c29d77e794bb300c9e"
+    }
+  },
+  {
+    "id": "OG-CHAR-004",
+    "kind": "character",
+    "name": "Copper / front / happy",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-004.png": "9358d0f5dfb463f1489d9f34411dd5ddbd4c9abfe6c1edae257227c717d2b93f"
+    }
+  },
+  {
+    "id": "OG-CHAR-005",
+    "kind": "character",
+    "name": "Copper / front / laugh",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-005.png": "45e29aacb58be7fc9875cac0f1ae2140e30005a2944c3a8e42a303a4a8cdd1ee"
+    }
+  },
+  {
+    "id": "OG-CHAR-006",
+    "kind": "character",
+    "name": "Copper / front / surprise",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-006.png": "35fb91638ac25a6b7d290f4a01f98ada57b6aec9790e22b740c059875856172a"
+    }
+  },
+  {
+    "id": "OG-CHAR-007",
+    "kind": "character",
+    "name": "Copper / front / confused",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-007.png": "666279a22c6943962f522b34376cbf01b3d2c6f7fa318893f99baae8c11c659c"
+    }
+  },
+  {
+    "id": "OG-CHAR-008",
+    "kind": "character",
+    "name": "Copper / front / sad",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-008.png": "e13eccdaf1dbd5950dda89863eee68265a61da9dcbda59558c7c933c8df7d939"
+    }
+  },
+  {
+    "id": "OG-CHAR-009",
+    "kind": "character",
+    "name": "Copper / front / angry",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-009.png": "0d3c43a7bc965e7d0764ae22f0e328d5409ffac061b45cca4ca25e9aec95505e"
+    }
+  },
+  {
+    "id": "OG-CHAR-010",
+    "kind": "character",
+    "name": "Copper / front / tired",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-010.png": "c7e3a4d6ae90742b5f04924aa9e5331d5fc3974f99566fc31ae7b0b2fa9c11a4"
+    }
+  },
+  {
+    "id": "OG-CHAR-011",
+    "kind": "character",
+    "name": "Copper / side / neutral",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-011.png": "5a85173b23c8bc417352352c3663852d9bc7c83e0501cc422431ba3d1c152ef0"
+    }
+  },
+  {
+    "id": "OG-CHAR-012",
+    "kind": "character",
+    "name": "Copper / back / neutral",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-012.png": "b208aded5450f8f37d4c1f9dd57b0ae921d405d422b10bfb0a521d04b4dcf38d"
+    }
+  },
+  {
+    "id": "OG-CHAR-013",
+    "kind": "character",
+    "name": "Slate / front / neutral",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-013.png": "94008cf7506ebf3f0143be64114fb13ede6d18bcf38121d370211baad4ee4490"
+    }
+  },
+  {
+    "id": "OG-CHAR-014",
+    "kind": "character",
+    "name": "Slate / front / happy",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-014.png": "a2e3d68ef5cba99d6ae5599c8de5301e165b7dbee3d29a831d49e658895ecc1c"
+    }
+  },
+  {
+    "id": "OG-CHAR-015",
+    "kind": "character",
+    "name": "Slate / front / laugh",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-015.png": "195bb4687b108761c232113f9f9d755b782a4fca5304f1af2bedb081d77c7a05"
+    }
+  },
+  {
+    "id": "OG-CHAR-016",
+    "kind": "character",
+    "name": "Slate / front / surprise",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-016.png": "e4be1f95564049ed4f6441af940bb7b44ec776fcb04e2740acb754069632a6ce"
+    }
+  },
+  {
+    "id": "OG-CHAR-017",
+    "kind": "character",
+    "name": "Slate / front / confused",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-017.png": "02bd838d1eba1f9c6039ff8786b03ce69069299ba4fb87ec0567d8b2a56f31ed"
+    }
+  },
+  {
+    "id": "OG-CHAR-018",
+    "kind": "character",
+    "name": "Slate / front / sad",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-018.png": "55b23642cfc616c399bf554ad6fc4819b15979a258bc5dc7e1e3c12be49378b8"
+    }
+  },
+  {
+    "id": "OG-CHAR-019",
+    "kind": "character",
+    "name": "Slate / front / angry",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-019.png": "bf4cce6cf8b6fd5a256d4c78651d466c5232ae311443cba54e53b1d00704db7a"
+    }
+  },
+  {
+    "id": "OG-CHAR-020",
+    "kind": "character",
+    "name": "Slate / front / tired",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-020.png": "5a7f9170d808bce5f92c5abc3d2443f81e4262fe87979088f7bbdd8d32f2d6c9"
+    }
+  },
+  {
+    "id": "OG-CHAR-021",
+    "kind": "character",
+    "name": "Slate / side / neutral",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-021.png": "f84e22d9e66b169cf6c7a9d618e99f949c502c3615917bb093e9a6811e28109d"
+    }
+  },
+  {
+    "id": "OG-CHAR-022",
+    "kind": "character",
+    "name": "Slate / back / neutral",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-CHAR-022.png": "2de085008e1557d25ffe8f67ef4cf79f97c7f20b676ada166cdca063a6767cc1"
+    }
+  },
+  {
+    "id": "OG-BG-011",
+    "kind": "background",
+    "name": "Phòng tập / parallax",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "layer_completeness": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-BG-011.png": "d7d6895c94d1aa1370f8faa9c2516d3291e438f3e691e62a459e6f74ce73d7cb",
+      "OG-BG-011-back.png": "a43d92b3b3be19c022d60e522db8be00d7932b7a148f7cfa543d6291d7692d0f",
+      "OG-BG-011-mid.png": "99cd7e9b1007fe592535a26a5b41315886ac98bf2fa4836b4a0dd5334c04fd32",
+      "OG-BG-011-floor.png": "a2bef37214b16defe65433010e4cfb8b155d697a376009013817003eddbf028f",
+      "OG-BG-011-foreground.png": "6403c9a5ded609033425a962e31a9a5d2c3058ba1b17d8c656712b20c091b1bd"
+    }
+  },
+  {
+    "id": "OG-BG-012",
+    "kind": "background",
+    "name": "Phòng thí nghiệm đồ chơi / parallax",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "layer_completeness": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-BG-012.png": "629c627de357a528a74e78f59e960bb61303e6ea109173ae1fca692417e3f03f",
+      "OG-BG-012-back.png": "fb507463905d44430c7a9ed655c54e7273ca5ecf2b80335e8cdd88446d6ab6d1",
+      "OG-BG-012-mid.png": "3906f79be4d5dbab8c784e1b79d698414acbb5f6749ae3395e52544d0cffa0be",
+      "OG-BG-012-floor.png": "02cb1a654a0d57b52d2f87021f6fcabe6cd5cdf0f417727c7d0096f975c9c4f1",
+      "OG-BG-012-foreground.png": "74025afa40f7b1027a5fd532b12a30aa4dd3f8d067072a6976484ee2e6ba9c2b"
+    }
+  },
+  {
+    "id": "OG-BG-013",
+    "kind": "background",
+    "name": "Góc đồ dùng / parallax",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "layer_completeness": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-BG-013.png": "e31d61dc25e93e1346daaf357fe963d5459f5470380574d5ec52ceaaf389ff44",
+      "OG-BG-013-back.png": "4ecba11886ccccfba469d8effcf104dee85ba93b79faa53faacc4430c874dadf",
+      "OG-BG-013-mid.png": "90ae8a59bedfaeeab6539d55780ab746dba00cb09ea3ec38779b553684ddef25",
+      "OG-BG-013-floor.png": "efd748c192e4ec3e91efe1f23757f248fb42d389532b656ff36b3d5fb008c12b",
+      "OG-BG-013-foreground.png": "07be4c4a4719804073be177c23ea727ff0aed2a7930a54829a2eb2ace28fed9d"
+    }
+  },
+  {
+    "id": "OG-BG-014",
+    "kind": "background",
+    "name": "Sảnh sinh hoạt / parallax",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "layer_completeness": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-BG-014.png": "3a75a84713cf215e8471b2d9b106f7a754f6e8e756628c9194d8b0adc4615be3",
+      "OG-BG-014-back.png": "388d4654e95edf31f64349fdb9c25183c23412accc0d99bfdce41b3d88089fc7",
+      "OG-BG-014-mid.png": "e2502c50907b4b45a1908d2c73db8738cf082fa7a8cc1673572cad0f2577393f",
+      "OG-BG-014-floor.png": "867932dc3f733aad9b31a8074e629719934f367cd659341fb5296a69ae29d3f1",
+      "OG-BG-014-foreground.png": "b6888b44e44e52bf4bf3f85a72cf0d219a3a86349ba0f2affac47bf226ac02ed"
+    }
+  },
+  {
+    "id": "OG-BG-015",
+    "kind": "background",
+    "name": "Sân thử thách mô hình / parallax",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "layer_completeness": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-BG-015.png": "a2d098a234e1d32b87299724ef78160158aaff8515d19e4f838613428347007f",
+      "OG-BG-015-back.png": "291ea038512ffcd57c49dbbcf2988c23fb50681f3a1a1987dbb5ded42b11fa2f",
+      "OG-BG-015-mid.png": "5af9293be7d59a1314c5d77c732a9c846106bb193f896ad5a5f25111502aad3f",
+      "OG-BG-015-floor.png": "ae352241ee149e37f858d07ffc0fec4906bc2417dcc2e52e446477f00a424155",
+      "OG-BG-015-foreground.png": "0cfd32763689e759566c36f305b8f35a4d725ffce77d9f7bb66b1addc0718ea4"
+    }
+  },
+  {
+    "id": "OG-BG-016",
+    "kind": "background",
+    "name": "Xưởng đồ chơi / parallax",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "layer_completeness": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-BG-016.png": "547412dffd3d86f71b188892c811086557653a2e2e07b6c9b9fae1346c46f825",
+      "OG-BG-016-back.png": "1ec35871c0d71427f0799cdc3e8db7338632fe6e8102deba26afee05093c326d",
+      "OG-BG-016-mid.png": "f0a3971072513cdacb14a9bcae1c2c8dfdc7920e33fff5bb6bf140437e8e284a",
+      "OG-BG-016-floor.png": "13cf48a737f446960a0cd5dd47e291874111fc9498736f85d4584bc24d1e32a9",
+      "OG-BG-016-foreground.png": "99a6b79ccfc075c381f5695c3d4fa675aaf49a6d3a0f31114603188c1850467d"
+    }
+  },
+  {
+    "id": "OG-BG-017",
+    "kind": "background",
+    "name": "Bàn giải đố / parallax",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "layer_completeness": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-BG-017.png": "1e7f72e514ced0215bd978366eca058a9100552aa05b99cce6b97ca3d0ac0933",
+      "OG-BG-017-back.png": "f54976c71157b6fddbf1e580a395b3ff252325011cdc841f99fcb5906a7da6ce",
+      "OG-BG-017-mid.png": "4738c061f31c3ed7f76ec8e4e981e9b160f04c4ae8748132462638320bcd944d",
+      "OG-BG-017-floor.png": "b1bfed3670e87e5fb7266dd71221c6e82b11b2ff538a717dad38ee36b1ec4cb6",
+      "OG-BG-017-foreground.png": "001f01839c9c73454ff0512036a2cc3f9ac9d547e35974d4a5ed406108a77151"
+    }
+  },
+  {
+    "id": "OG-BG-018",
+    "kind": "background",
+    "name": "Phòng nhịp điệu / parallax",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "layer_completeness": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-BG-018.png": "04675a142360e4b08b138a4d3a411765453b1649f5b07f0fea4ac932f34eca4d",
+      "OG-BG-018-back.png": "d7e2204ab0a966a2c7149da053322f7f15b7da77bfa23a6e75fad4d14ce91103",
+      "OG-BG-018-mid.png": "0d225a6e98df4aa5bb7a558e3dbc93d3eda057e26a372c4c067b123a09742dfb",
+      "OG-BG-018-floor.png": "1614682a13acad621511d1887b36fee0971eb7f9502e2bce0972f8722e5249ef",
+      "OG-BG-018-foreground.png": "4c87d5719a4fe04cb99f68f46e514cc4be363634610b60e708a2ea4c0ecdfe6a"
+    }
+  },
+  {
+    "id": "OG-BG-019",
+    "kind": "background",
+    "name": "Góc sáng tạo / parallax",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "layer_completeness": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-BG-019.png": "d00ddf907122cce2811f4f22a2f78b6382cc77dcebe563e4cee38e2c99b13376",
+      "OG-BG-019-back.png": "7352538ed88929ae933c6a865ca60dfab6d6cc0a482e660d25bdab7204b91325",
+      "OG-BG-019-mid.png": "e728ede11542cd8c0f8b4518164a3a055b536971a1ed54996005d3c91b704e47",
+      "OG-BG-019-floor.png": "5c6bb1b9dfd89bb7e8b707915a0dba5b833d887b7b5d2b2590761e0e6c7ca771",
+      "OG-BG-019-foreground.png": "ef17d251b8bea26701798e8f883a5014e458de21c30e1f5cafb3be02de5aa644"
+    }
+  },
+  {
+    "id": "OG-BG-020",
+    "kind": "background",
+    "name": "Góc nghỉ và trưng bày / parallax",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "layer_completeness": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-BG-020.png": "e8e67c18c46fe3c6465831c5fce50bc8fa6a92ea6888024cfe31f165b4539114",
+      "OG-BG-020-back.png": "3a0e8dfa097657132770f04327ee17822bcbf35418ed5d4580d61df118361b1e",
+      "OG-BG-020-mid.png": "4c0113aa8f80c6facd8f7c7cf8047244e2b91835c395b851e143ee9fec084fe4",
+      "OG-BG-020-floor.png": "df08f89d3721d7bb402c5a5eeb0d7ad2680e06c94cffe71277b8ee48da1c4aab",
+      "OG-BG-020-foreground.png": "646638d3e98f8f5d61e50e5affc684fd77a11289193a67e50e4da9ba8ae781e5"
+    }
+  },
+  {
+    "id": "OG-PROP-151",
+    "kind": "prop",
+    "name": "peg rail 1",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-151.png": "aed5d8586274728512e5a10961ae61711bcd85f532de7f9899355d86ebaab7f1"
+    }
+  },
+  {
+    "id": "OG-PROP-152",
+    "kind": "prop",
+    "name": "peg rail 2",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-152.png": "79673314af44a54d292fe31959742908a3afae31f6b19ee91f8b1a028f0dcb20"
+    }
+  },
+  {
+    "id": "OG-PROP-153",
+    "kind": "prop",
+    "name": "stacked trays 1",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-153.png": "85be00cf2e7690a4c393fc2faf87f368274b738d2231a8f67c9a5dac2d176d8e"
+    }
+  },
+  {
+    "id": "OG-PROP-154",
+    "kind": "prop",
+    "name": "stacked trays 2",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-154.png": "87b1ebb6c41a6eefd656e63cfa3111a168b94dd8d87c1ac2bcc5c0d78f5992f7"
+    }
+  },
+  {
+    "id": "OG-PROP-155",
+    "kind": "prop",
+    "name": "small pennant 1",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-155.png": "4020c8494f313ffb0ceca18691c6cfaaaf4b18ef6ec7139d7e4d5f80c87d2a0c"
+    }
+  },
+  {
+    "id": "OG-PROP-156",
+    "kind": "prop",
+    "name": "small pennant 2",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-156.png": "58edb9a0fdc735d116881d4f39cf3e65b606f156538f1d57f6108a0aaa006b43"
+    }
+  },
+  {
+    "id": "OG-PROP-157",
+    "kind": "prop",
+    "name": "bolt tin 1",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-157.png": "129edc1eee8d0337f3b0092a43aab2035bae5ee9ee44b8db92dfceb2cd49b2b7"
+    }
+  },
+  {
+    "id": "OG-PROP-158",
+    "kind": "prop",
+    "name": "bolt tin 2",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-158.png": "70201eaf9a2cfd1097817164cc9ef1570d631808bc026b5d5ee59e29ea691684"
+    }
+  },
+  {
+    "id": "OG-PROP-159",
+    "kind": "prop",
+    "name": "padded block 1",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-159.png": "aa3427f30eab533f426da07c3a6c755dcf38ecfab5034da9a98d808ab3060d05"
+    }
+  },
+  {
+    "id": "OG-PROP-160",
+    "kind": "prop",
+    "name": "padded block 2",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-160.png": "0857b570a758650d15b76180274ff6764b4595032e38c5a54e2f7f84f8c8bfae"
+    }
+  },
+  {
+    "id": "OG-PROP-161",
+    "kind": "prop",
+    "name": "paper rosette 1",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-161.png": "2aa6d8a30cbe8463f05ea19da3993cc916108d1826a39afd9a21a3043c942a60"
+    }
+  },
+  {
+    "id": "OG-PROP-162",
+    "kind": "prop",
+    "name": "paper rosette 2",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-162.png": "01c5de4451fbf9626994dd494c151f9f719f1faff81297866e09d90b8343e65c"
+    }
+  },
+  {
+    "id": "OG-PROP-163",
+    "kind": "prop",
+    "name": "floor cones 1",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-163.png": "55fd6141fea2ed1cab237af0b13c6d2ffb6fe521296ec2b59a173ef09ce376e8"
+    }
+  },
+  {
+    "id": "OG-PROP-164",
+    "kind": "prop",
+    "name": "floor cones 2",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-164.png": "de288a7899851eb6957c48792700e12a938ad78d20be769d5807ae3a69dcd143"
+    }
+  },
+  {
+    "id": "OG-PROP-165",
+    "kind": "prop",
+    "name": "thread spool 1",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-165.png": "df1df2845d1facc48fbd01d1315e9042811a4f6909212f8ec6bb448a4eacc9de"
+    }
+  },
+  {
+    "id": "OG-PROP-166",
+    "kind": "prop",
+    "name": "thread spool 2",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-166.png": "1c3957b02ebcb1fde6fd2fc555c28bc4f045c8f74dfaa3601a5fc2a7179d4075"
+    }
+  },
+  {
+    "id": "OG-PROP-167",
+    "kind": "prop",
+    "name": "bunting 1",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-167.png": "827450a16b5a8094c7798e863c00c6d2b072078d7795562030dbcc8a635c45db"
+    }
+  },
+  {
+    "id": "OG-PROP-168",
+    "kind": "prop",
+    "name": "bunting 2",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-168.png": "e74b47ea5fb5aba57ec4e87bf93b059fc250294b0f2411f5a686abcd9f4a1249"
+    }
+  },
+  {
+    "id": "OG-PROP-169",
+    "kind": "prop",
+    "name": "reed jar 1",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-169.png": "e6b82b7b12dd2cf827ee208c19b7f2ab655811de3ab5da21adb2df1854a1973f"
+    }
+  },
+  {
+    "id": "OG-PROP-170",
+    "kind": "prop",
+    "name": "reed jar 2",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-170.png": "40f64f492956c8b1cdcdc6a4bbdd8f04794da91dbd1853a3c8eb910115a0412d"
+    }
+  },
+  {
+    "id": "OG-PROP-171",
+    "kind": "prop",
+    "name": "peg rack 1",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-171.png": "0e54f28a79fe7a153aab87f127f8b0c50daef0339d3bb211db3ccc5396411840"
+    }
+  },
+  {
+    "id": "OG-PROP-172",
+    "kind": "prop",
+    "name": "peg rack 2",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-172.png": "79ab75f79d1e0c7b0cd27b8795c67f10ebe2df264c16c7e964bdb3341e347f1f"
+    }
+  },
+  {
+    "id": "OG-PROP-173",
+    "kind": "prop",
+    "name": "nested bowls 1",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-173.png": "e1906971863e39cc682e091922c6ba6d04c9ec9a7650a8e038ac04032be63865"
+    }
+  },
+  {
+    "id": "OG-PROP-174",
+    "kind": "prop",
+    "name": "nested bowls 2",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-174.png": "ad037db173d6f95103eaba7f85132a5cd380ed4513f47588f7084f0c8404b04a"
+    }
+  },
+  {
+    "id": "OG-PROP-175",
+    "kind": "prop",
+    "name": "pull sled",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-175.png": "1ee1bbd671bfa8e690c28c4818478187944cd2668d92ba0d0628a5fb6ec6d18d"
+    }
+  },
+  {
+    "id": "OG-PROP-176",
+    "kind": "prop",
+    "name": "fabric strip",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-176.png": "7cef2a42812a79b382f446e78da5d5afaa3e51ead7f95c21a48aec6a25ba3f72"
+    }
+  },
+  {
+    "id": "OG-PROP-177",
+    "kind": "prop",
+    "name": "folded paper",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-177.png": "25a50d5379fccf6b780659c34ca700a36b1a918c88575d106a4a8d87a925608c"
+    }
+  },
+  {
+    "id": "OG-PROP-178",
+    "kind": "prop",
+    "name": "missing-corner tile",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-PROP-178.png": "8337ace7f043386aaca146d8d4aefce8732c1b22f5ebce4e3ef5185083b408f4"
+    }
+  },
+  {
+    "id": "OG-MOT-026",
+    "kind": "motion",
+    "name": "walk-cycle",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "cycle_closure": true,
+      "planted_feet": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-MOT-026.png": "52f40b349ed4d6f8112059fa1ccea379afe36c83cf8e428c5cd72f3c0b87e3d5",
+      "OG-MOT-026-t0.png": "24842fbfe8d7db1a536476d003cda8de3144e51cd3e7d94ce4b42acb8bb7fdf7",
+      "OG-MOT-026-t1.png": "52f40b349ed4d6f8112059fa1ccea379afe36c83cf8e428c5cd72f3c0b87e3d5",
+      "OG-MOT-026-t2.png": "0b258c6f27f2334744b9ac147d6ba535eeb9a45c485c73c13efda31e22a4bbe6"
+    }
+  },
+  {
+    "id": "OG-MOT-027",
+    "kind": "motion",
+    "name": "run-cycle",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "cycle_closure": true,
+      "planted_feet": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-MOT-027.png": "7d3b94e7bddb824b5b67bc3fe9d3eb54b85eb09119d307bb1512c1ff13b29ec2",
+      "OG-MOT-027-t0.png": "822588317fcf24fa4d3eda4fd56c9be1d408c4229947e202ae8517305c035bb8",
+      "OG-MOT-027-t1.png": "7d3b94e7bddb824b5b67bc3fe9d3eb54b85eb09119d307bb1512c1ff13b29ec2",
+      "OG-MOT-027-t2.png": "214dc6e68c595f69e8ec7217053c39d3ce4b89e65aa95febbb55abc6868a3e86"
+    }
+  },
+  {
+    "id": "OG-MOT-028",
+    "kind": "motion",
+    "name": "jump",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "cycle_closure": true,
+      "planted_feet": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-MOT-028.png": "d9d8fdcbf06b5bccedb00622f271066144faf9413df422c7cad376eab69cc627",
+      "OG-MOT-028-t0.png": "ed7a4f0505667676a7f644132754b87c5ce62f3722bad7a8bd11db87deff23c7",
+      "OG-MOT-028-t1.png": "d9d8fdcbf06b5bccedb00622f271066144faf9413df422c7cad376eab69cc627",
+      "OG-MOT-028-t2.png": "e53989475051d46bb10f0cc60eccb8d2e23d8bb2cefd4f5ff628ac14dddb73bd"
+    }
+  },
+  {
+    "id": "OG-MOT-029",
+    "kind": "motion",
+    "name": "fall-land",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "cycle_closure": true,
+      "planted_feet": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-MOT-029.png": "8f72a8a20d83eff51e3f583443ee050c00b4d21055d91089a8a86ebeab7c1e64",
+      "OG-MOT-029-t0.png": "82f33ca7ce60724a2f254ccbfaa4905892daa0d6a7874c39032054501e92eed3",
+      "OG-MOT-029-t1.png": "8f72a8a20d83eff51e3f583443ee050c00b4d21055d91089a8a86ebeab7c1e64",
+      "OG-MOT-029-t2.png": "a310907e63f07ef6a1668c6076976399ba71e323ac0cfcb40a18603bb3d8f34e"
+    }
+  },
+  {
+    "id": "OG-MOT-030",
+    "kind": "motion",
+    "name": "throw",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "cycle_closure": true,
+      "planted_feet": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-MOT-030.png": "8b6c8427f9cdf447eb54bfba03517a85ea87897b98a1baea8cb360d004187769",
+      "OG-MOT-030-t0.png": "9687d60e481dbe626347d73a61c41908614f9f6b83cbb6c10bb1f5555dc628a7",
+      "OG-MOT-030-t1.png": "8b6c8427f9cdf447eb54bfba03517a85ea87897b98a1baea8cb360d004187769",
+      "OG-MOT-030-t2.png": "2acdd333ed55babd6e22dddc0acccbc65cc370e8bf88bf76202d9e69f2152a3c"
+    }
+  },
+  {
+    "id": "OG-MOT-031",
+    "kind": "motion",
+    "name": "catch",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "cycle_closure": true,
+      "planted_feet": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-MOT-031.png": "e1666e21db5b4984ec68be2c0d302f2b21c768a0c1f0558d95260d3be5df5213",
+      "OG-MOT-031-t0.png": "f61b0226d4565aba9710289104f5f848a5a8495f467b13f123ee89fca96224ce",
+      "OG-MOT-031-t1.png": "e1666e21db5b4984ec68be2c0d302f2b21c768a0c1f0558d95260d3be5df5213",
+      "OG-MOT-031-t2.png": "55c6e9d9cf7215bcb1accad3f0b55f4aecc32f70559b7de343d33cc556e8d74c"
+    }
+  },
+  {
+    "id": "OG-MOT-032",
+    "kind": "motion",
+    "name": "turn-around",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "cycle_closure": true,
+      "planted_feet": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-MOT-032.png": "66328682adc0332d9cc61e0bea47c9e55510b52b2afe2bb3b090ee4e724612e3",
+      "OG-MOT-032-t0.png": "478645243f6b83112fa9727f1bd36ffcb6664286d37fa6f1cc5236ffa4ecb692",
+      "OG-MOT-032-t1.png": "66328682adc0332d9cc61e0bea47c9e55510b52b2afe2bb3b090ee4e724612e3",
+      "OG-MOT-032-t2.png": "912c7edfa13d31d49ee0ab55b77ece5133e893893f46c954e03e13f472b99958"
+    }
+  },
+  {
+    "id": "OG-MOT-033",
+    "kind": "motion",
+    "name": "idle-breathe",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "cycle_closure": true,
+      "planted_feet": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-MOT-033.png": "8a09eca0934b882705b721eabcbe85dd69e1c974ca5744258887666f83e1fa00",
+      "OG-MOT-033-t0.png": "d6bd13647b9b4f4235ad21c8f96098f970325036912429374272dc994a8921a7",
+      "OG-MOT-033-t1.png": "8a09eca0934b882705b721eabcbe85dd69e1c974ca5744258887666f83e1fa00",
+      "OG-MOT-033-t2.png": "0fcfb4f7c332f3ceee0ac6effc04b189c84a16fa49fb7c11eba8bb2ea4f60422"
+    }
+  },
+  {
+    "id": "OG-MOT-034",
+    "kind": "motion",
+    "name": "look-around",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "cycle_closure": true,
+      "planted_feet": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-MOT-034.png": "67a026777ba3201cb14cfa3f4d02e9161b86177ab940615a88a6b4761b982187",
+      "OG-MOT-034-t0.png": "f2ef06fed9d577c6ee5ee998f581bc43385574fd073f1a6522fe64dbb7ff8725",
+      "OG-MOT-034-t1.png": "67a026777ba3201cb14cfa3f4d02e9161b86177ab940615a88a6b4761b982187",
+      "OG-MOT-034-t2.png": "f696448b98338c4c9c75283979e40ffd73a9d5363b7b55de4a4d3e4460664843"
+    }
+  },
+  {
+    "id": "OG-MOT-035",
+    "kind": "motion",
+    "name": "laugh",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "cycle_closure": true,
+      "planted_feet": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-MOT-035.png": "9f11f13f3eaa531d7ae39f616e76fcf80e8eee4453f3cec60ab0a757783c408b",
+      "OG-MOT-035-t0.png": "0d826e5e208f8ef363b0aab4305497f019445e1168124691f5cfe90674de61d6",
+      "OG-MOT-035-t1.png": "9f11f13f3eaa531d7ae39f616e76fcf80e8eee4453f3cec60ab0a757783c408b",
+      "OG-MOT-035-t2.png": "5b8c0e24d77a9786165d51465c52aba1fdad7af45bb2587b3b2a5013a58afe1c"
+    }
+  },
+  {
+    "id": "OG-MOT-036",
+    "kind": "motion",
+    "name": "sad",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "cycle_closure": true,
+      "planted_feet": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-MOT-036.png": "c3e8624386c43cfa75b7773996aa9cb6c87d513be5a3a1e97ddd172f981db778",
+      "OG-MOT-036-t0.png": "1bba92e8e664a8adc53dce5fd8e96d2fdb5a656d7c03b517c786aa8cfe0180e6",
+      "OG-MOT-036-t1.png": "c3e8624386c43cfa75b7773996aa9cb6c87d513be5a3a1e97ddd172f981db778",
+      "OG-MOT-036-t2.png": "5cd5f3089847f84c18377d9946719a6716b7c57cb6876795d7350b6cce38a224"
+    }
+  },
+  {
+    "id": "OG-MOT-037",
+    "kind": "motion",
+    "name": "tired-pant",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "cycle_closure": true,
+      "planted_feet": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-MOT-037.png": "48f66e12862a0b4bc1c67876c88ff1b5e5d8a4bdab5346cbe7a3e6940019c060",
+      "OG-MOT-037-t0.png": "7e45a1081dc44de7ac66829ed37279f0b1c928188eb11550cc4fc841b14707f9",
+      "OG-MOT-037-t1.png": "48f66e12862a0b4bc1c67876c88ff1b5e5d8a4bdab5346cbe7a3e6940019c060",
+      "OG-MOT-037-t2.png": "d0f1bf1cdbf6fcb2aed92d625041f8b12252e1fd8567ea47c7afcf5b1a9caf18"
+    }
+  },
+  {
+    "id": "OG-MOT-038",
+    "kind": "motion",
+    "name": "chase",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "cycle_closure": true,
+      "planted_feet": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-MOT-038.png": "d1eb4c2fc6eb03935b917a0f7a62ddd71e046a1dbfe099f104224d96e8850c40",
+      "OG-MOT-038-t0.png": "8be18bcfd820ae19c8afc4a3e3a1222d721118914523ac95e635446efe9a6017",
+      "OG-MOT-038-t1.png": "d1eb4c2fc6eb03935b917a0f7a62ddd71e046a1dbfe099f104224d96e8850c40",
+      "OG-MOT-038-t2.png": "5c6cf14d3bd385539176ddc7b71352294f1725797bd11e3429ec77bf078337e9"
+    }
+  },
+  {
+    "id": "OG-MOT-039",
+    "kind": "motion",
+    "name": "push-heavy",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "cycle_closure": true,
+      "planted_feet": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-MOT-039.png": "ad1a2fdc3ba381b9bbd385502c603c427a04005d9eb2addaca1589f11d6d1a36",
+      "OG-MOT-039-t0.png": "dd7091fe52c8acdc5d6df26268e03158bd0f88934fb0e1acc8fd111bf5412edc",
+      "OG-MOT-039-t1.png": "ad1a2fdc3ba381b9bbd385502c603c427a04005d9eb2addaca1589f11d6d1a36",
+      "OG-MOT-039-t2.png": "f3a7aea52a4238fec6f7a0036082bb8e0ebdb0026a10c77ccf74390d063a7ef2"
+    }
+  },
+  {
+    "id": "OG-VFX-021",
+    "kind": "vfx",
+    "name": "particle-burst",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-VFX-021.png": "32650725ac4e5d7946dbad905ed034205e558ef4db71253fc1a5be651bc49af8",
+      "OG-VFX-021-t0.png": "86832d5201dfddc44b85c5ad9c8c2a9e2a4aefbcff387d9e0106d135b797fa81",
+      "OG-VFX-021-t1.png": "32650725ac4e5d7946dbad905ed034205e558ef4db71253fc1a5be651bc49af8",
+      "OG-VFX-021-t2.png": "f9ede4a98eae3851dccda7a6717216344c3172fbd96e7710642fa4ee77f7a212"
+    }
+  },
+  {
+    "id": "OG-VFX-022",
+    "kind": "vfx",
+    "name": "liquid-puddle",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-VFX-022.png": "a2752bcd9cf1cf91b63dd67bd709c21518d3a580a0d4ac11451ed6664e1b40d1",
+      "OG-VFX-022-t0.png": "2c061c73fcb1adb4c8f835ba9514c3d29aa1b78594d0c51991b4747bd7a1bb47",
+      "OG-VFX-022-t1.png": "a2752bcd9cf1cf91b63dd67bd709c21518d3a580a0d4ac11451ed6664e1b40d1",
+      "OG-VFX-022-t2.png": "ab0edf4f03ff256cdfab418890593862560cb477f40fb13f0533cc7eb1259b7d"
+    }
+  },
+  {
+    "id": "OG-VFX-023",
+    "kind": "vfx",
+    "name": "rope-spline",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-VFX-023.png": "6f3626bcb4985a67188caf8aaab794fb78ce4c6c18d585dd3ef1db6f1875284d",
+      "OG-VFX-023-t0.png": "aeceb79887c3fdc62277fc6ab8a1715cca2e6dab3972a7f312d89a63e3fbfd71",
+      "OG-VFX-023-t1.png": "6f3626bcb4985a67188caf8aaab794fb78ce4c6c18d585dd3ef1db6f1875284d",
+      "OG-VFX-023-t2.png": "4967669c254985e68255c666d35c62a006643c1aa7c037384233a111d23eb2b6"
+    }
+  },
+  {
+    "id": "OG-SFX-044",
+    "kind": "sfx",
+    "name": "mirror-metal-roll",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-044.png": "d0a37a6a0784c7de006916fedb5d0f1c48befd8544324babc3702b9df184f26c",
+      "OG-SFX-044.wav": "c1f58542b286f32eae20fabfdaa385db4ee2f20ca013562946669193e23f78d3"
+    },
+    "peak_dbfs": -5.72,
+    "duration_s": 0.4
+  },
+  {
+    "id": "OG-SFX-045",
+    "kind": "sfx",
+    "name": "mat-soft-fold",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-045.png": "eee419476eccdd373fb5bbef101981a19c69371daeab818222b2582677075c75",
+      "OG-SFX-045.wav": "6bc6adc86a197165268a384533a4b6c5c8a6290a794244f3e764f49e2beea090"
+    },
+    "peak_dbfs": -6.0,
+    "duration_s": 0.33
+  },
+  {
+    "id": "OG-SFX-046",
+    "kind": "sfx",
+    "name": "corner-boing",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-046.png": "96cea12372c484828007f0ccc9f0f084cca880fb65f88b70797f580ef1df607e",
+      "OG-SFX-046.wav": "a66da6a6b853665c7d9c1cf3e94a863371836dd3cd031c4e43337d2853a1847c"
+    },
+    "peak_dbfs": -6.86,
+    "duration_s": 0.32
+  },
+  {
+    "id": "OG-SFX-047",
+    "kind": "sfx",
+    "name": "scale-balance-chime",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-047.png": "e631beebcb979efc53f01350d0a9fa690c6b2c491017cc9b846ae06e3708e63d",
+      "OG-SFX-047.wav": "c9813d130049e12f7e4bca187ce5cfa7adc60c50ee98670c6bc8c3cefc1178e5"
+    },
+    "peak_dbfs": -6.92,
+    "duration_s": 0.38
+  },
+  {
+    "id": "OG-SFX-048",
+    "kind": "sfx",
+    "name": "broom-brush",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-048.png": "1137db07c08df89c3c61b07fe387d5b805e4df931581797a2085881915fc3bc1",
+      "OG-SFX-048.wav": "26e2d58d6d69d6a62c69584c610125dfed5eb585d2df67319611500379c71382"
+    },
+    "peak_dbfs": -4.87,
+    "duration_s": 0.27
+  },
+  {
+    "id": "OG-SFX-049",
+    "kind": "sfx",
+    "name": "paper-fold",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-049.png": "ed094e2634903b3fba0b45bf48bd5ea18786c0bce4c58656d1f379d9e1b5409e",
+      "OG-SFX-049.wav": "79f99c0b1fdae2e4ddd8d63fd599d7b11b385126db997cfd860e4ef143dae1be"
+    },
+    "peak_dbfs": -5.21,
+    "duration_s": 0.23
+  },
+  {
+    "id": "OG-SFX-050",
+    "kind": "sfx",
+    "name": "box-latch",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-050.png": "83588dddb398e6974db5eb6fd9fc1b1360269c3d8a2b12e30dd3849c362612e2",
+      "OG-SFX-050.wav": "087aad9ca195cf8a0842f2bdc566fe7b34b4e3dcb38c1733d82c3c25e244d9b7"
+    },
+    "peak_dbfs": -6.37,
+    "duration_s": 0.17
+  },
+  {
+    "id": "OG-SFX-051",
+    "kind": "sfx",
+    "name": "toy-wheel-snap",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-051.png": "3e56dbc7652417af06f5c45a927901b5be3e3cc52f97aba0942455370bea8afd",
+      "OG-SFX-051.wav": "46ba357eeba3fe0d30d5c5cd393ffdb2082ccfb30f30c66599512480c57aa7f0"
+    },
+    "peak_dbfs": -5.77,
+    "duration_s": 0.23
+  },
+  {
+    "id": "OG-SFX-052",
+    "kind": "sfx",
+    "name": "drum-deform-tap",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-052.png": "199a28722f342d81676092d7555b2d18793145a8dd612617c2659602bf41e785",
+      "OG-SFX-052.wav": "41c40ef8d958c8148119dfb6f5a4733f2acb8fe9d9f167af4680f0de29ca4783"
+    },
+    "peak_dbfs": -6.98,
+    "duration_s": 0.24
+  },
+  {
+    "id": "OG-SFX-053",
+    "kind": "sfx",
+    "name": "water-leaf-tap",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {},
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-053.png": "1e0aa3597433dc86a25d336f5365a9777cec444d5d739b51d7dd45ca2f34ad93",
+      "OG-SFX-053.wav": "4fe62aadd61eba9f4f9b0969866ea9e2bd28aa0a9c9bc2471fe922a101b4a701"
+    },
+    "peak_dbfs": -6.02,
+    "duration_s": 0.22
+  },
+  {
+    "id": "OG-SFX-054",
+    "kind": "sfx",
+    "name": "motor-hum",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-054.png": "1589916d295c0e32822971ff602160ae702e9b653d984c2c960276d404ba8e8e",
+      "OG-SFX-054.wav": "e3b13d522f27b8df289841f9e11e27467cd6c0af6bfe77a63b9621c761cc439c"
+    },
+    "peak_dbfs": -12.52,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-055",
+    "kind": "sfx",
+    "name": "running-water",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-055.png": "8ab45959f7e34f57c99c64649c030693c427b4961244d467648788528374bef2",
+      "OG-SFX-055.wav": "a5a8462014d0316cb1e973d9367bdd60e2ef3cc27fb3d514bf8c57fba4a37362"
+    },
+    "peak_dbfs": -12.05,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-056",
+    "kind": "sfx",
+    "name": "wind-draft",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-056.png": "564d25018b668a2f6a080ef79858292f3a5e38c578d4724af43a83b0cefb77b3",
+      "OG-SFX-056.wav": "1c8b968fcd19f9028b7d5f581c8fda847cc91360def6895a7034951d4f864312"
+    },
+    "peak_dbfs": -11.7,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-057",
+    "kind": "sfx",
+    "name": "treadmill-belt",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-057.png": "e91991b6083c7f0690459eb4225344ff4a0269f0c4f1a3c13c648c0504f75a2e",
+      "OG-SFX-057.wav": "1e67ca26653700d600c3f067139824f62b2047baf60cc774ea64324286f2e1bc"
+    },
+    "peak_dbfs": -12.67,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-058",
+    "kind": "sfx",
+    "name": "fan-whirr",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-058.png": "4341fb8e9411d1d4056faa542ce94e296500ed12b52b69ce141d9ff1fc839a50",
+      "OG-SFX-058.wav": "ec950464ce32ad96b1ccfcf72328cb8e459de835369ba5e51da187705dcc1ad7"
+    },
+    "peak_dbfs": -12.82,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-059",
+    "kind": "sfx",
+    "name": "gear-train",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-059.png": "96acf6ce361859732fcd04c35d32b4a99aeb9eff6f6316b65dd1084f7c68de75",
+      "OG-SFX-059.wav": "0dd74673a1742d8024ae4ca1d403060ad0e8b16fde0b56e66612f22b23a9dc1e"
+    },
+    "peak_dbfs": -12.96,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-060",
+    "kind": "sfx",
+    "name": "pump-cycle",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-060.png": "1aed27c8f7908aaf27543ead14f72d96e27eea94493ddce1aaceec061b2ca0b2",
+      "OG-SFX-060.wav": "5e590344bf05f93f5ab72a5af524d2dbaa75f7727d1d4a9b412c913397bcfcea"
+    },
+    "peak_dbfs": -13.26,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-061",
+    "kind": "sfx",
+    "name": "pulley-rotation",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-061.png": "d6bd8b324c58e4142e334378d2e4808cb81855a42db6cad97dba48ac3990247f",
+      "OG-SFX-061.wav": "69277d00d96a1b45dfc0c2a51b00eb16c2428cfd35e39e8ea3a57a9a9b9350b9"
+    },
+    "peak_dbfs": -12.41,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-062",
+    "kind": "sfx",
+    "name": "rolling-bearings",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-062.png": "895a486e447abd8a489fee220e80eb8a612e0bbe10314ccc66b6ed6e550d9cee",
+      "OG-SFX-062.wav": "b545f0ac354381427ac96084e65c9114c39bc31dfd562074587fa7cc57ae2cb5"
+    },
+    "peak_dbfs": -12.62,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-063",
+    "kind": "sfx",
+    "name": "bubble-stream",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-063.png": "309e073b02e260c0cd43ffa04e9e82d8c4027f4f0b00a74a6c8b2cb6ed69ea76",
+      "OG-SFX-063.wav": "7a3276aac075de390c061c7aad1c9db6da8cdf3b745274fd06d76b1061cab0cc"
+    },
+    "peak_dbfs": -13.21,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-064",
+    "kind": "sfx",
+    "name": "room-tone-01",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-064.png": "79d80668b4428501fc6b2055262d934f9e700bcb3a73dc1c993b1fbef2d3a36b",
+      "OG-SFX-064.wav": "8fa0650ac0ed074b23f7abfdabab07e11368ef40c6e715a9ae1b9e0653fdcba8"
+    },
+    "peak_dbfs": -21.86,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-065",
+    "kind": "sfx",
+    "name": "room-tone-02",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-065.png": "c445e4f4b7e9d22da79ed1455694dabab00cd6ef7a9d8d34d27407eee86b7cd5",
+      "OG-SFX-065.wav": "72d408b7d2f6dbbd29ceaeced10e27871e3cf19d536a557cca472513145d0264"
+    },
+    "peak_dbfs": -21.44,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-066",
+    "kind": "sfx",
+    "name": "room-tone-03",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-066.png": "8dbdb4e41b2c5fda7533c76fff5d5d54428d8184a180cfca2f14552d15a687bb",
+      "OG-SFX-066.wav": "5d2ccea3df5f08ba0a48a3c07d81b03f06cced24321019d6da1495002d255b8b"
+    },
+    "peak_dbfs": -21.28,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-067",
+    "kind": "sfx",
+    "name": "room-tone-04",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-067.png": "2c0ceafb6b2321eedc2c2c6e8a5df3de7a5e060e794a72ee897f827b15d00508",
+      "OG-SFX-067.wav": "dc7d2bf7072b4d6b99ee3e0b16c9de4cc9261dbcad1dde9c4d985fee4b799128"
+    },
+    "peak_dbfs": -21.78,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-068",
+    "kind": "sfx",
+    "name": "room-tone-05",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-068.png": "7174817ea8e5fb2e613061dae93b8d754e1ee7740ec585c6097031f772c42152",
+      "OG-SFX-068.wav": "c6e1e66cb7bc66f93071c4174c00afcbc7c21d0fafab51f0c4b7a3bd0f56407b"
+    },
+    "peak_dbfs": -21.48,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-069",
+    "kind": "sfx",
+    "name": "room-tone-06",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-069.png": "c0d72dc52fbed933460592094321fd812d783c8e227af75356c7078fb51b373c",
+      "OG-SFX-069.wav": "0aafa41ac2a6f5b2dfa4c74feb3925b1b21c075b9bb35fae45f09989ffcf942c"
+    },
+    "peak_dbfs": -21.8,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-070",
+    "kind": "sfx",
+    "name": "room-tone-07",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-070.png": "1a06acc890e4b2965c2475471805af58f1a54ccf734c36d276ee9f211b63c3d3",
+      "OG-SFX-070.wav": "0657f196eade3944ddb33eb194f1bd59a232b603d7b1b92c3b79863fde72d281"
+    },
+    "peak_dbfs": -21.41,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-071",
+    "kind": "sfx",
+    "name": "room-tone-08",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-071.png": "53918b473874ce5468dd6b20fff9f7364440ce3f5659594f8fea1240a2940d3c",
+      "OG-SFX-071.wav": "102e7c0a979fb52ff7a0332329c037950e086b642286e66d162ad5f25e99c17a"
+    },
+    "peak_dbfs": -21.82,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-072",
+    "kind": "sfx",
+    "name": "room-tone-09",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-072.png": "dec17d849d569581e0f362a458036182c02402cb757344876aff70a923b98db2",
+      "OG-SFX-072.wav": "5fa6635442909590f4f5d245734c8d13349bc8f12d4a036843963c886bfe10ca"
+    },
+    "peak_dbfs": -21.99,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-073",
+    "kind": "sfx",
+    "name": "room-tone-10",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-073.png": "6e3f51d5d0a80c953566e1a75e43f6f3dfb81e199ab94f9f92712e9e0154eae4",
+      "OG-SFX-073.wav": "c55280eeb55f798c2f74c790dd07da06f550dcb6eed098d2fbf62d5eaf98d09f"
+    },
+    "peak_dbfs": -21.74,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-074",
+    "kind": "sfx",
+    "name": "wood-call",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-074.png": "ea5bf1135d5ed44c2c61cdfa5cb1bec32cb992e162beef65883e33723927aff7",
+      "OG-SFX-074.wav": "b0d85c1eb305d93364b3162e59f555475e848ed7b611d07ca72431df3d8639a2"
+    },
+    "peak_dbfs": -5.56,
+    "duration_s": 2.4
+  },
+  {
+    "id": "OG-SFX-075",
+    "kind": "sfx",
+    "name": "drum-answer",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-075.png": "6ec558d70088d70120857a0d31a0c093b5c71e479bbd8b9f02ad3a6984059055",
+      "OG-SFX-075.wav": "903c4c390de6384d47133c7f21261f5aba383ca6dd7a344ff6fb6459d940096d"
+    },
+    "peak_dbfs": -6.14,
+    "duration_s": 2.5
+  },
+  {
+    "id": "OG-SFX-076",
+    "kind": "sfx",
+    "name": "bench-four",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-076.png": "8c6c8d7b19aaf950fd3a0dc6671c4e7ae384bcc1549af1b89c9b9eda481b2d6e",
+      "OG-SFX-076.wav": "9031fcab8a857221e2abb75b40ebd07491e4f259432d25813454110322a2b297"
+    },
+    "peak_dbfs": -5.92,
+    "duration_s": 2.2222291666666667
+  },
+  {
+    "id": "OG-SFX-077",
+    "kind": "sfx",
+    "name": "glass-triples",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-077.png": "9dd4d9212e6a96461897b540bedee8bcf46b56f42f7ba5ea5cd83ff089a86d9b",
+      "OG-SFX-077.wav": "bac1d457bc1a8cfe07205145bbf0af7dcdee670916cad3b13b72e4e193358ba0"
+    },
+    "peak_dbfs": -6.14,
+    "duration_s": 4.0
+  },
+  {
+    "id": "OG-SFX-078",
+    "kind": "sfx",
+    "name": "offbeat-clap",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-078.png": "8923106170bb326bcad5e06c81349aa28e95cc947b2f474f7f8f1620a19a0a71",
+      "OG-SFX-078.wav": "a26f979a8c9fbb9f082bdd0ab878b65fdc213af69c9a2210a98af9d083775959"
+    },
+    "peak_dbfs": -5.53,
+    "duration_s": 2.1428541666666665
+  },
+  {
+    "id": "OG-SFX-079",
+    "kind": "sfx",
+    "name": "brush-swing",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-079.png": "05ada1c05ce2b518217b7831a26e0a4a10187c8656783bd55403161fdf4c3aac",
+      "OG-SFX-079.wav": "65c2da2ddb6b5e44977686092d2d3d4c669d197296f777ee9277809a6505a473"
+    },
+    "peak_dbfs": -5.5,
+    "duration_s": 4.090916666666667
+  },
+  {
+    "id": "OG-SFX-080",
+    "kind": "sfx",
+    "name": "gear-syncopation",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-080.png": "5f5df7066e96be0bdc61990891cc55243f9556f0b77c9fc68c9e043314766fe0",
+      "OG-SFX-080.wav": "96e0e04e1f9ad311225cc854078c1198c93848da69923bc1161b28eb950c19b1"
+    },
+    "peak_dbfs": -5.92,
+    "duration_s": 2.0
+  },
+  {
+    "id": "OG-SFX-081",
+    "kind": "sfx",
+    "name": "quiet-finale",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "additional_checks": {
+      "loop_seam": true
+    },
+    "status": "PASS",
+    "technical_score_10": 10,
+    "human_visual_score": "UNSCORED",
+    "sha256": {
+      "OG-SFX-081.png": "6feded247d6368e33658b213a4b90df0769947d3339438080a4c534e30c2077d",
+      "OG-SFX-081.wav": "78c476519f29579433b696d1cca8ad73d81d526b37e8b30f336477cc097782c4"
+    },
+    "peak_dbfs": -5.76,
+    "duration_s": 3.0
+  }
+]
