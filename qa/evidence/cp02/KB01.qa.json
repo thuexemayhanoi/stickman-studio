@@ -16,7 +16,7 @@
   "duration": 44.0,
   "peak_db": -2.0,
   "integrated_lufs": -16.1,
-  "sha256": "13bb44856f9b3852a48a5e017f6e52232c9e902cb1de7a23b65f51e652633bb0",
+  "sha256": "d5b15d04cfa53f72df528e49eeb893753b5c84496578d75bdc06f44104e39f0d",
   "asset_refs": [
     {
       "motion_id": "SPORT-36",
@@ -67,6 +67,6 @@
     }
   ],
   "id": "KB01",
-  "fingerprint": "ee8995da8a9a70901fffae149a1148815779bcac35de29f49d198db5fa2614fb",
-  "wall_seconds": 34.88
+  "fingerprint": "e894b56d80133d012660f42559754a9e46732976a4e696be6bf0262250547417",
+  "wall_seconds": 34.87
 }

@@ -98,7 +98,7 @@ def frame_image(ep,w,h,t,layout=None):
         disk((x,y),20,left,base,4);disk((x,y-22),7,left)
     elif first=='KB01':
         n=max(1,len(shots)-i);disk((540,692),103,None,mix(stage,right,.53),6)
-        label((540,692),str(n) if n!=4 else '·',77,right,'mm')
+        d.text(v((540,692)),str(n) if n!=4 else '·',font=font(max(9,round(77*sx*z))),fill=right,anchor='mm')
     elif first=='MMA01':
         for j,c in enumerate((left,right)):
             x=540+(-1 if j else 1)*173*cos(tau*(i+p)/max(1,len(shots)))
