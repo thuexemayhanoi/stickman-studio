@@ -1,0 +1,20 @@
+{
+  "total": 250,
+  "counts": {
+    "character": 2,
+    "background": 10,
+    "prop": 150,
+    "motion": 25,
+    "vfx": 20,
+    "sfx": 43
+  },
+  "pass": 250,
+  "fail": 0,
+  "minimum_technical_score": 10,
+  "human_visual_score": "UNSCORED",
+  "episode_rows": 200,
+  "exact_prop_alias_mentions": 476,
+  "total_prop_mentions": 510,
+  "episodes_with_prop_review": 32,
+  "note": "Technical proof only; no episode integration, aesthetic acceptance, semantic audio listening or final video rendering."
+}

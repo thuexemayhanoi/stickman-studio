@@ -1,0 +1,150 @@
+dumbbell|tạ tay|dumbbell|0|tạ tay
+barbell|thanh tạ|dumbbell|1|thanh tạ;thanh
+plate|đĩa tạ|disc|0|đĩa;hai đĩa
+pillar|cột|column|0|cột
+mirror|gương|frame|0|gương
+chair|ghế|seat|0|ghế;hai ghế;ghế thiếu đế
+bench|ghế tập|seat|1|ghế tập
+treadmill|máy chạy|machine|0|máy chạy
+conveyor|băng chuyền|machine|1|conveyor;dải băng
+mat|thảm|sheet|0|thảm;sàn mềm
+model|mô hình nhỏ|toy|0|mô hình nhỏ;đồ chơi lắp ráp;đồ chơi;đồ chơi dài;hai mảnh đồ chơi;miếng đồ chơi
+jump-rope|dây nhảy|rope|0|dây nhảy
+hook|móc|hook|0|móc;tay nắm
+bow|nơ|rope|1|nơ
+towel|khăn|sheet|1|khăn;vải;vải lau
+weight|đối trọng|weight|0|đối trọng;đối trọng hình
+exercise-ball|bóng tập|sphere|0|bóng tập;bóng mềm
+cone|cọc tiêu|cone|0|cọc;cọc nhiều cỡ;cọc mềm
+cushion|đệm|cushion|0|đệm;miếng đệm;khối mềm
+bottle|bình|bottle|0|bình
+cup|cốc|vessel|0|cốc;hai cốc;cốc nhiều cỡ
+plant|chậu cây|plant|0|chậu cây;chậu mầm;cây non;mầm
+locker|tủ|cabinet|0|tủ
+door|cửa|door|0|cửa;hai cánh cửa;cửa co;cửa đồ chơi
+elastic-band|dây đàn hồi|rope|2|dây đàn hồi;ba dây đàn hồi
+tool-set|dụng cụ đồ chơi|tool|0|dụng cụ
+clock|đồng hồ|clock|0|đồng hồ
+test-block|khối thử|block|0|vật thử;đồ thử;vật mốc;đồ
+shoe|giày|shoe|0|giày;ba giày;giày dấu riêng
+chalk|phấn|chalk|0|bột phấn;phấn;hộp phấn
+fan|quạt|fan|0|quạt
+exercise-bike|xe đạp tập|bike|0|xe đạp tập
+glove|găng|glove|0|găng;hai găng
+grip|tay cầm|grip|0|tay cầm
+cord|dây|rope|3|dây;dây treo;dây giày
+shelf|kệ|cabinet|1|kệ;giá;giá đựng
+drop|giọt nước|drop|0|giọt nước;giọt mưa
+axle|trục|axle|0|trục
+flag|cờ|flag|0|cờ;dây đích
+board|bảng|board|0|bảng hình;bảng;bảng vẽ
+mark|vạch và dấu|mark|0|vạch;hai vạch sàn;vạch sàn;dấu;dấu màu;bốn dấu;các dấu tròn;nét;nét vẽ
+basket|giỏ|basket|0|giỏ;hai giỏ
+feather|lông vũ|feather|0|lông vũ
+balance|cân|balance|0|cân
+box|hộp|box|0|hộp;hộp nhiều cỡ;hộp lớn;hộp chung;ba hộp;bốn hộp;hộp xốp;kiện
+tile|ô sàn|tile|0|ô sàn;hai ô;ô màu;ô quay;ô lớn;ô gỗ
+elastic-wall|tường đàn hồi|wall|0|tường đàn hồi;tường;tường ô hình;góc
+paper|giấy|paper|0|giấy;mảnh giấy;tờ giấy;giấy mềm;mẩu giấy;dải giấy;ba giấy màu
+funnel|phễu|funnel|0|phễu
+ball|bóng|sphere|1|bóng;hai quả cầu;hai cầu;quả cầu;bóng hai màu
+pot|chậu|vessel|1|chậu
+footprint|dấu chân|footprint|0|dấu chân;dấu bước
+bubble|bong bóng|sphere|2|bong bóng
+pingpong|bóng bàn|sphere|3|bóng bàn
+magnet|nam châm|magnet|0|nam châm
+cube|hình khối|block|1|hình khối;khối hai mặt
+marble|bi|sphere|4|bi
+vibrator|máy rung|machine|2|máy rung
+map|bản đồ giấy|paper|1|bản đồ giấy;bản đồ
+triangle|tam giác|polygon|0|tam giác;nửa hình
+circle|hình tròn|disc|1|tròn;hình tròn;vòng tròn
+foam-ball|bóng xốp|sphere|5|bóng xốp
+broom|chổi|broom|0|chổi
+hat|mũ|hat|0|mũ;hai mũ
+pencil|bút chì|pencil|0|bút chì
+backpack|ba lô|bag|0|ba lô;túi
+sponge|bọt biển|cushion|1|bọt biển
+dye-drop|giọt màu|drop|1|giọt màu;màu
+sock|tất|sock|0|tất
+wedge|cục chặn|wedge|0|cục chặn;khối nghiêng
+drawer|ngăn kéo|cabinet|2|ngăn kéo
+tape|hộp băng|tape|0|hộp băng
+eraser|tẩy|block|2|tẩy
+pen|bút|pencil|1|bút
+jar|lọ|bottle|1|lọ;nắp
+calendar|lịch|calendar|0|lịch
+coat|áo|coat|0|áo;vật có khóa
+ruler|thước|ruler|0|thước nhỏ/lớn
+picture|bức vẽ|frame|1|bức vẽ;tranh;hình vẽ;hình
+flashlight|đèn pin|light|0|đèn pin
+switch|công tắc|button|0|công tắc
+brush|cọ|brush|0|cọ
+medal|huy hiệu|medal|0|huy hiệu;huy hiệu nhỏ
+frame|khung tranh|frame|2|khung tranh;khung ảnh;khung;hai khung
+sticker|nhãn|paper|2|nhãn;hai nhãn;nhãn hình tay;ghi chú
+trophy|cúp|trophy|0|cúp
+podium|bục|podium|0|bục
+hand-mark|dấu tay|hand|0|dấu tay
+gift|hộp quà|box|1|hộp quà;quà;hai vật quà
+soft-rod|gậy mềm|axle|1|gậy mềm;que
+strap|quai màu|rope|4|quai màu
+horn|kèn|horn|0|kèn
+mini-light|đèn nhỏ|light|1|đèn nhỏ
+tissue|khăn giấy|paper|3|khăn giấy
+table|bàn|seat|2|bàn
+ring|vòng nhỏ|ring|0|vòng nhỏ;vòng lớn
+lamp|đèn|light|2|đèn;hai đèn;đèn bàn;nguồn sáng
+reflector|màn phản sáng|frame|3|màn phản sáng;phản sáng
+plank|ván|plank|0|ba ván
+shore|bờ mô hình|platform|0|hai bờ;đảo;bến
+step|bậc|podium|1|bậc
+foam-block|khối xốp|block|3|khối xốp
+push-button|nút|button|1|nút;hai nút
+gate|cổng|door|1|cổng;khung cửa
+arrow|mũi tên|arrow|0|mũi tên;ba đoạn mũi tên
+ramp|dốc|wedge|1|dốc;dốc vòng
+key|chìa|key|0|chìa;hai chìa;khóa mô hình
+socket|ổ đồ chơi|button|2|ổ;hai ổ;ba phích đồ chơi
+roller|con lăn|axle|2|con lăn
+tunnel|hầm cong|door|2|hầm cong;khe;ba khe
+piece|mảnh ghép|puzzle|0|mảnh;mảnh đồ;mảnh ghép;mảnh puzzle;vuông khuyết
+control-panel|bảng điều khiển|board|1|bảng điều khiển
+generic-machine|máy|machine|3|máy;máy gấp;máy dấu
+robot|robot|robot|0|robot
+ball-bin|ngăn bóng|basket|1|ngăn bóng
+snack-box|hộp snack mô hình|box|2|hộp snack mô hình
+gear|bánh răng|gear|0|bánh răng
+paper-crane|cẩu giấy|origami|0|cẩu giấy
+turntable|đĩa quay|disc|2|đĩa quay
+cart|xe đẩy|vehicle|0|xe;xe đẩy
+tube|ống giấy|axle|3|ống giấy
+elevator|thang đồ chơi|cabinet|3|thang đồ chơi
+wheel|bánh|wheel|0|bánh
+symbol|biểu tượng|polygon|1|biểu tượng;dãy hình màu;hai hình;hai hình đen
+cardboard|bìa|paper|4|bìa;ba bìa lỗ
+house|hình nhà|house|0|hình nhà
+grid|lưới|board|2|lưới;bảng ô sáng
+drum|trống nhỏ|drum|0|trống nhỏ;bộ gõ
+pendulum|con lắc|pendulum|0|con lắc
+music-note|dấu nốt|note|0|dấu nốt;bảng nốt
+triangle-chime|tam giác gõ|triangle|0|tam giác gõ
+paper-fan|quạt giấy|fan|1|hai quạt giấy
+music-box|hộp nhạc|box|3|hộp nhạc đồ chơi
+coin|xu đồ chơi|disc|3|xu đồ chơi
+piggy-bank|heo đất|pig|0|heo đất
+paper-animal|giấy hình động vật|origami|1|hai giấy hình động vật
+sandwich|bánh mô hình|sandwich|0|bánh mô hình
+earbuds|tai nghe mô hình|earbuds|0|tai nghe mô hình
+paper-boat|thuyền giấy|origami|2|thuyền giấy
+book|sách|book|0|sách;hai sách;hình gáy
+glasses|kính|glasses|0|kính
+label-roll|cuộn nhãn|tape|1|cuộn nhãn
+crumpled-paper|giấy nhăn|paper|5|giấy nhăn
+ribbon|ruy băng|rope|5|ruy băng
+paper-star|sao giấy|star|0|sao giấy;sao đất nặn
+paper-bird|chim giấy|origami|3|chim giấy
+toy-bus|xe buýt mô hình|vehicle|1|xe buýt mô hình
+envelope|phong thư|paper|6|phong thư
+kite|diều giấy|kite|0|diều giấy
+paper-lamp|đèn giấy|light|3|đèn giấy

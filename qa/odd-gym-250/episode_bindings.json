@@ -1,0 +1,2954 @@
+[
+  {
+    "episode": "001",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-001",
+      "OG-PROP-004",
+      "OG-PROP-005",
+      "OG-PROP-006"
+    ],
+    "prop_mentions": 4,
+    "exact_aliases": 4,
+    "needs_review": [],
+    "vfx_intent": "Tạ lăn và tự nhấc bằng rig xoay; gương nghiêng có phản chiếu đơn giản",
+    "sfx_intent": "Lăn kim loại mềm; trượt ghế; ting tạo dáng"
+  },
+  {
+    "episode": "002",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-008",
+      "OG-PROP-009",
+      "OG-PROP-010"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Dải băng mesh cuộn, đường cong phân nhánh; thu về thảm",
+    "sfx_intent": "Motor khẽ; whoosh từng nhánh; thảm phập"
+  },
+  {
+    "episode": "003",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-002",
+      "OG-PROP-003",
+      "OG-PROP-011"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Spawn đĩa theo lần nâng; scale đĩa đồng thời",
+    "sfx_intent": "Cạch nâng; pop tăng tầng; plink thu nhỏ"
+  },
+  {
+    "episode": "004",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-012",
+      "OG-PROP-013",
+      "OG-PROP-014"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Spline dây uốn qua chân, kết nơ không cắt xuyên",
+    "sfx_intent": "Sột dây; vút đàn hồi; chuông nhỏ"
+  },
+  {
+    "episode": "005",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-007",
+      "OG-PROP-015",
+      "OG-PROP-016"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Pivot ghế quanh tâm và cân bằng khi khăn chia đôi",
+    "sfx_intent": "Cót két; cộp từng vật; boing nhịp"
+  },
+  {
+    "episode": "006",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-017",
+      "OG-PROP-018",
+      "OG-PROP-019"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Roll chỉ khi B quay lưng; squash nhẹ khi làm đệm",
+    "sfx_intent": "Lục cục; lăn cao su; bụp êm"
+  },
+  {
+    "episode": "007",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-020",
+      "OG-PROP-021",
+      "OG-PROP-022"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Mask chất lỏng, giọt phân lớp và dòng nước vòng về bình",
+    "sfx_intent": "Glug; tí tách; tiếng nước phun"
+  },
+  {
+    "episode": "008",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-015",
+      "OG-PROP-023",
+      "OG-PROP-024"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Rig bản lề và teleport props sau cửa bằng occlusion",
+    "sfx_intent": "Click khóa; sột khăn; đóng cửa êm"
+  },
+  {
+    "episode": "009",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-013",
+      "OG-PROP-025",
+      "OG-PROP-026"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Spline morph dây thành thang rồi bó gọn",
+    "sfx_intent": "Twong; lách tách móc; phựt mềm"
+  },
+  {
+    "episode": "010",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-006",
+      "OG-PROP-027",
+      "OG-PROP-028"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Kim chạy theo trạng thái; nhịp tick dừng/tiếp tục",
+    "sfx_intent": "Tick rời; tick tăng; ding"
+  },
+  {
+    "episode": "011",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-006",
+      "OG-PROP-029"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Trượt giày theo path; khớp chính xác chân ghế",
+    "sfx_intent": "Lộp cộp; tiếng kéo đế; cạch vừa"
+  },
+  {
+    "episode": "012",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-030",
+      "OG-PROP-031"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Particles dạng hình khối, vệt guide sàn có dissolve",
+    "sfx_intent": "Phụt; gió nhẹ; nắp hộp"
+  },
+  {
+    "episode": "013",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-032",
+      "OG-VFX-006"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 1,
+    "needs_review": [
+      "cảnh trượt (VFX approximation)"
+    ],
+    "vfx_intent": "Bánh quay, background parallax cục bộ; camera giữ xe cố định",
+    "sfx_intent": "Véo bánh; bước chạy; quay nhanh"
+  },
+  {
+    "episode": "014",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-033",
+      "OG-PROP-034",
+      "OG-PROP-035",
+      "OG-PROP-036"
+    ],
+    "prop_mentions": 4,
+    "exact_aliases": 4,
+    "needs_review": [],
+    "vfx_intent": "Constraint tay cầm vào găng; tháo đúng điểm móc",
+    "sfx_intent": "Dính chụp; kéo dây; tách pop"
+  },
+  {
+    "episode": "015",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-021",
+      "OG-PROP-037"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Freeze giọt theo tọa độ thế giới; cốc chạy dưới giọt",
+    "sfx_intent": "Róc rách ngắt; tách giọt; cốc chạm"
+  },
+  {
+    "episode": "016",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-002",
+      "OG-PROP-003",
+      "OG-PROP-038"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Roll trái/phải, snap vào trục đồng thời",
+    "sfx_intent": "Lăn kép; ma sát; cạch đồng bộ"
+  },
+  {
+    "episode": "017",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-015",
+      "OG-PROP-031",
+      "OG-PROP-035"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Luồng gió theo spline tới khăn; cuối mở cone gió",
+    "sfx_intent": "Ù nhỏ; phấp phới; gió dịu"
+  },
+  {
+    "episode": "018",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-018",
+      "OG-PROP-039"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Magnet attraction stylized; snap thành tháp",
+    "sfx_intent": "Cộc nhỏ; pop liên tiếp; phất cờ"
+  },
+  {
+    "episode": "019",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-040",
+      "OG-VFX-016"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 1,
+    "needs_review": [
+      "bóng người (VFX approximation)"
+    ],
+    "vfx_intent": "Shadow rig lệch tạo pose đối lập rồi đồng bộ",
+    "sfx_intent": "Vút tay; tap chân; cúi chào"
+  },
+  {
+    "episode": "020",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-015",
+      "OG-VFX-020"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 1,
+    "needs_review": [
+      "vệt sạch (VFX approximation)"
+    ],
+    "vfx_intent": "Mask sàn chạy theo path; wipe đồng bộ cuối",
+    "sfx_intent": "Soạt; trượt; swoosh sạch"
+  },
+  {
+    "episode": "021",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-017",
+      "OG-PROP-042",
+      "OG-PROP-047"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Quỹ đạo đổi góc và squash tại va chạm",
+    "sfx_intent": "Boing; bật góc; lọt giỏ"
+  },
+  {
+    "episode": "022",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-043",
+      "OG-PROP-044",
+      "OG-PROP-045"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Pivot cân với trọng số giả tưởng; shadow mask trong hộp",
+    "sfx_intent": "Phập lông; cộp cân; chuông cân bằng"
+  },
+  {
+    "episode": "023",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-021",
+      "OG-PROP-036",
+      "OG-PROP-046"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Ô sàn spring nối tiếp; giữ chất lỏng trong cốc ổn định",
+    "sfx_intent": "Boing nhẹ; cốc rung; chạm kệ"
+  },
+  {
+    "episode": "024",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-015",
+      "OG-VFX-017"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 1,
+    "needs_review": [
+      "vùng không khí (VFX approximation)"
+    ],
+    "vfx_intent": "Freeze props; mesh vùng khí gấp thành kệ",
+    "sfx_intent": "Vút ngắt; soạt gấp; đặt khăn"
+  },
+  {
+    "episode": "025",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-044",
+      "OG-PROP-050"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 2,
+    "needs_review": [
+      "vật kéo"
+    ],
+    "vfx_intent": "Swap mass biểu thị bằng màu/độ võng; pivot cân",
+    "sfx_intent": "Cộc; rền nhẹ; click cân"
+  },
+  {
+    "episode": "026",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-015",
+      "OG-PROP-028",
+      "OG-PROP-047"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Morph tường lõm và bật; vải đỡ đúng biên",
+    "sfx_intent": "Thụp; boing; vải căng"
+  },
+  {
+    "episode": "027",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-048",
+      "OG-PROP-049",
+      "OG-VFX-009"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 2,
+    "needs_review": [
+      "Xoáy (VFX approximation)"
+    ],
+    "vfx_intent": "Particles orbit theo cỡ; mask hình chổi",
+    "sfx_intent": "Vù; giấy lạo xạo; soạt gom"
+  },
+  {
+    "episode": "028",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-041",
+      "OG-PROP-042",
+      "OG-PROP-050"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Spline cung tròn; đi qua vạch thẳng bằng turn rõ",
+    "sfx_intent": "Lăn; phấn quẹt; lọt giỏ"
+  },
+  {
+    "episode": "029",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-041"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Scale khoảng cách sàn tách riêng rig A/B",
+    "sfx_intent": "Bước chân; kéo dãn; pop về"
+  },
+  {
+    "episode": "030",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-021",
+      "OG-PROP-051",
+      "OG-VFX-004"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 2,
+    "needs_review": [
+      "Vũng nước (VFX approximation)"
+    ],
+    "vfx_intent": "Mask nước đĩa nâng, mesh uốn; hạt mưa rơi",
+    "sfx_intent": "Bọt nước; lướt ướt; mưa nhỏ"
+  },
+  {
+    "episode": "031",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-010",
+      "OG-PROP-052"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 2,
+    "needs_review": [
+      "đồ nhỏ"
+    ],
+    "vfx_intent": "Deform dấu chân; đảo extrusion nổi thành họa tiết",
+    "sfx_intent": "Bụp; cộc; plop hàng loạt"
+  },
+  {
+    "episode": "032",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-015",
+      "OG-PROP-030",
+      "OG-PROP-110"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Spline nét vẽ tách mặt sàn thành dây 3D giả",
+    "sfx_intent": "Sột phấn; dây vút; khăn kéo"
+  },
+  {
+    "episode": "033",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-053",
+      "OG-PROP-054"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Bong bóng co giãn, giữ bóng bằng constraint giả",
+    "sfx_intent": "Phồng; squeak; pop nhẹ"
+  },
+  {
+    "episode": "034",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-036",
+      "OG-PROP-055",
+      "OG-PROP-056"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Chỉ hút khi silhouette tam giác hợp lệ",
+    "sfx_intent": "Click nam châm; lách cách ghép; snap"
+  },
+  {
+    "episode": "035",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-057",
+      "OG-PROP-058",
+      "OG-VFX-013"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 2,
+    "needs_review": [
+      "Vùng câm (VFX approximation)"
+    ],
+    "vfx_intent": "Mask freeze chuyển động; fade âm cục bộ",
+    "sfx_intent": "Clap ngắt; bi lăn; im dịu"
+  },
+  {
+    "episode": "036",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-028",
+      "OG-PROP-041"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 2,
+    "needs_review": [
+      "dải"
+    ],
+    "vfx_intent": "Texture scrolling; dải tách thành belt loop",
+    "sfx_intent": "Rè; trượt; cộc đồ"
+  },
+  {
+    "episode": "037",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045"
+    ],
+    "prop_mentions": 1,
+    "exact_aliases": 1,
+    "needs_review": [],
+    "vfx_intent": "Scale trọng lực theo số hộp; easing lift",
+    "sfx_intent": "Cộp hộp; thụp nặng; whoosh nhẹ"
+  },
+  {
+    "episode": "038",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-021",
+      "OG-PROP-059"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Nếp gấp giấy điều khiển khoảng cách world",
+    "sfx_intent": "Soạt gấp; kéo giãn; cốc chạm"
+  },
+  {
+    "episode": "039",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-019",
+      "OG-PROP-060",
+      "OG-PROP-061"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Roll tam giác bằng arc từng cạnh; snap bánh",
+    "sfx_intent": "Lộc cộc; click lắp; lăn êm"
+  },
+  {
+    "episode": "040",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-019",
+      "OG-PROP-042",
+      "OG-PROP-062"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Squash đệm lưu lực; release bóng nhẹ theo arc",
+    "sfx_intent": "Bụp nén; pop; bóng lọt"
+  },
+  {
+    "episode": "041",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-063",
+      "OG-VFX-003"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 1,
+    "needs_review": [
+      "bụi (VFX approximation)"
+    ],
+    "vfx_intent": "Chổi pivot cúi và spline chữ S; bụi particles",
+    "sfx_intent": "Soạt; quét nhịp; vỗ nhỏ"
+  },
+  {
+    "episode": "042",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-022",
+      "OG-PROP-036",
+      "OG-PROP-064"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Mũ hop theo path; dựng như mái nhỏ",
+    "sfx_intent": "Vút; cộp khay; lá xào xạc"
+  },
+  {
+    "episode": "043",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-048",
+      "OG-PROP-065"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Stroke reveal xoáy, bút pivot theo tangent",
+    "sfx_intent": "Sột bút; xoáy nhanh; nét cuối"
+  },
+  {
+    "episode": "044",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-066"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 1,
+    "needs_review": [
+      "Ba đồ"
+    ],
+    "vfx_intent": "Occlusion trong túi; order đồ và quai morph",
+    "sfx_intent": "Vải cọ; lục cục; kéo khóa"
+  },
+  {
+    "episode": "045",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-040",
+      "OG-PROP-067",
+      "OG-PROP-068"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Mask hấp thụ và stamp dấu hình",
+    "sfx_intent": "Sụt; nước rửa; chấm dấu"
+  },
+  {
+    "episode": "046",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-033",
+      "OG-PROP-069"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 2,
+    "needs_review": [
+      "mẫu"
+    ],
+    "vfx_intent": "Tất hop tránh; motif match rõ",
+    "sfx_intent": "Phập vải; lướt; chạm mềm"
+  },
+  {
+    "episode": "047",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-024",
+      "OG-PROP-070",
+      "OG-VFX-008"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 2,
+    "needs_review": [
+      "ánh sáng (VFX approximation)"
+    ],
+    "vfx_intent": "Chặn trượt đến từng cửa; light wedge cuối",
+    "sfx_intent": "Cót cửa; cộc; mở êm"
+  },
+  {
+    "episode": "048",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-022",
+      "OG-PROP-027"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Rung nhanh giảm dần; growth keyframes",
+    "sfx_intent": "Rè; tick chậm; plink"
+  },
+  {
+    "episode": "049",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-013",
+      "OG-PROP-071",
+      "OG-PROP-111"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Slide drawer; ghép từng mảnh silhouette",
+    "sfx_intent": "Rít gỗ; cạch ghép; mở nhẹ"
+  },
+  {
+    "episode": "050",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-005",
+      "OG-PROP-015"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Reflection layer cố định khăn rồi fade sang phản chiếu A/B",
+    "sfx_intent": "Sột khăn; phủ phập; ting"
+  },
+  {
+    "episode": "051",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045",
+      "OG-PROP-048",
+      "OG-PROP-072"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Dải giấy dài theo spline; ghép đầu mút",
+    "sfx_intent": "Rẹt; sột dán; click"
+  },
+  {
+    "episode": "052",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-073",
+      "OG-PROP-074",
+      "OG-PROP-079"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Stroke dissolve vào viên tròn; viên lớn dần",
+    "sfx_intent": "Xoẹt; lục cục; pop bóng"
+  },
+  {
+    "episode": "053",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-033",
+      "OG-PROP-045",
+      "OG-PROP-075"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Găng rig ngón vẫy; tìm qua che khuất",
+    "sfx_intent": "Phập vải; vẫy; cốc lọ"
+  },
+  {
+    "episode": "054",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-003",
+      "OG-PROP-021",
+      "OG-VFX-016"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 2,
+    "needs_review": [
+      "bóng đổ (VFX approximation)"
+    ],
+    "vfx_intent": "Cốc dịch khi ánh nhìn đổi; shadow đọc rõ",
+    "sfx_intent": "Cốc trượt; đĩa chạm; cổ vũ"
+  },
+  {
+    "episode": "055",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-041",
+      "OG-PROP-076",
+      "OG-PROP-079"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Flip trang chỉ tại mark; giữ hình ngày trống",
+    "sfx_intent": "Phạch giấy; lật nhanh; bút sột"
+  },
+  {
+    "episode": "056",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-013",
+      "OG-PROP-015",
+      "OG-PROP-077"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Pivot móc cân bằng trọng số hai bên",
+    "sfx_intent": "Kẽo kẹt; vải soạt; click cân"
+  },
+  {
+    "episode": "057",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-078",
+      "OG-PROP-079"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Stretch thước liên tục; line scale giữ dấu",
+    "sfx_intent": "Vút co; thước trượt; chạm"
+  },
+  {
+    "episode": "058",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-080",
+      "OG-PROP-081",
+      "OG-VFX-008"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 2,
+    "needs_review": [
+      "đốm (VFX approximation)"
+    ],
+    "vfx_intent": "Light spot path, vùng tối vừa phải",
+    "sfx_intent": "Click; bước nhẹ; bật sáng"
+  },
+  {
+    "episode": "059",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-068",
+      "OG-PROP-082",
+      "OG-PROP-083"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Màu đổi theo prop cạnh; stroke reveal",
+    "sfx_intent": "Nhúng bì bõm; quệt cọ; plink"
+  },
+  {
+    "episode": "060",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-042"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 1,
+    "needs_review": [
+      "đồ nhỏ"
+    ],
+    "vfx_intent": "Giỏ trượt phản ứng; nesting snap",
+    "sfx_intent": "Cộc giỏ; thả đồ; khớp"
+  },
+  {
+    "episode": "061",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-015",
+      "OG-PROP-021"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Pose high-five bị hiểu nhầm; hand contact cuối",
+    "sfx_intent": "Vút tay; cốc chạm; clap"
+  },
+  {
+    "episode": "062",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-036",
+      "OG-PROP-084"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Pivot khung hai hướng; hai tay sửa đồng bộ",
+    "sfx_intent": "Cạch; cọ tường; clap nhẹ"
+  },
+  {
+    "episode": "063",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045",
+      "OG-PROP-085"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Sticker stretch giữa ngón; dán phẳng",
+    "sfx_intent": "Dính; kéo nhẹ; phập"
+  },
+  {
+    "episode": "064",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-068",
+      "OG-PROP-084"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Reveal ô trống; stroke chấm cuối",
+    "sfx_intent": "Giấy cọ; tìm đồ; chấm bút"
+  },
+  {
+    "episode": "065",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-011",
+      "OG-PROP-083"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Mảnh rơi bằng arc; rotate snap",
+    "sfx_intent": "Lộc cộc; click; ting"
+  },
+  {
+    "episode": "066",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-006",
+      "OG-PROP-086",
+      "OG-PROP-087"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "B đứng cô lập; A kéo ghế đặt gần",
+    "sfx_intent": "Bước đơn; kéo ghế; vỗ tay"
+  },
+  {
+    "episode": "067",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-088"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Pose sai nhịp rồi mirror động tác",
+    "sfx_intent": "Vút tay; tap chân; clap"
+  },
+  {
+    "episode": "068",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-041"
+    ],
+    "prop_mentions": 1,
+    "exact_aliases": 1,
+    "needs_review": [],
+    "vfx_intent": "Walk cycle nhường chỗ; vạch morph thành lối đôi",
+    "sfx_intent": "Bước ngắt; trượt; bước đôi"
+  },
+  {
+    "episode": "069",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-085",
+      "OG-PROP-089"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Slide hộp qua lại; reveal nhãn đối xứng",
+    "sfx_intent": "Sột hộp; nắp pop; ting đôi"
+  },
+  {
+    "episode": "070",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-036",
+      "OG-PROP-090",
+      "OG-PROP-091"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Swap prop nút màu; icon nhận dạng không chữ",
+    "sfx_intent": "Cộc giá; bước đảo; click"
+  },
+  {
+    "episode": "071",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-039",
+      "OG-PROP-092",
+      "OG-PROP-093"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Cử chỉ nén; glow tăng giảm chậm, không chớp nhanh",
+    "sfx_intent": "Tiếng hít; vải phất; chime"
+  },
+  {
+    "episode": "072",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-087"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Pose mirror rõ silhoutte; chuyển đối xứng",
+    "sfx_intent": "Vút tay; tap; cười không lời"
+  },
+  {
+    "episode": "073",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-006"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 1,
+    "needs_review": [
+      "đồ trên ghế"
+    ],
+    "vfx_intent": "Slide props, reposition ghế; pose ngồi",
+    "sfx_intent": "Cộp đồ; kéo ghế; phập ngồi"
+  },
+  {
+    "episode": "074",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-048",
+      "OG-PROP-089"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Fold shape; nesting props trước gói",
+    "sfx_intent": "Soạt giấy; lách cạch; nơ"
+  },
+  {
+    "episode": "075",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-094",
+      "OG-PROP-095"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Anticipation hắt hơi bằng pose, giấy theo arc",
+    "sfx_intent": "Hít nhẹ; phất giấy; thở phào"
+  },
+  {
+    "episode": "076",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-013",
+      "OG-PROP-096",
+      "OG-PROP-110"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Móc đi đúng khe; vòng được nâng ở đầu móc",
+    "sfx_intent": "Lăn vòng; click móc; ting"
+  },
+  {
+    "episode": "077",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-097",
+      "OG-PROP-098"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Spotmask đi theo A/B; vùng sáng mở rộng",
+    "sfx_intent": "Bước; soạt màn; chime"
+  },
+  {
+    "episode": "078",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-029"
+    ],
+    "prop_mentions": 1,
+    "exact_aliases": 1,
+    "needs_review": [],
+    "vfx_intent": "Footprint decal; swap hai giày cùng nhịp",
+    "sfx_intent": "Bước lỗi; lộp cộp; chạm"
+  },
+  {
+    "episode": "079",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-048",
+      "OG-PROP-074"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Fold crease thành bố cục bốn ô; nét hợp",
+    "sfx_intent": "Soạt gấp; sột bút; phập mở"
+  },
+  {
+    "episode": "080",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-018",
+      "OG-PROP-035"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Walk stop; cọc chỉ mốc, B quay lại",
+    "sfx_intent": "Bước; dây lạo xạo; cộc cọc"
+  },
+  {
+    "episode": "081",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-018",
+      "OG-PROP-024",
+      "OG-PROP-046"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Scale khung cửa; cọc giữ lối mở tượng trưng",
+    "sfx_intent": "Vút co; cộc cọc; mở"
+  },
+  {
+    "episode": "082",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-099",
+      "OG-PROP-100"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Swap tiles theo nhịp; cuối snap cầu",
+    "sfx_intent": "Cộc bước; ván trượt; chạm bờ"
+  },
+  {
+    "episode": "083",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-041",
+      "OG-PROP-059"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Rotate maze corners, overlay map khớp sàn",
+    "sfx_intent": "Click góc; bút chấm; ting đường"
+  },
+  {
+    "episode": "084",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-039",
+      "OG-PROP-083"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Dây dịch khi khoảng cách giảm; khóa khi hai cùng đến",
+    "sfx_intent": "Vút dây; bước chậm; chuông"
+  },
+  {
+    "episode": "085",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-050",
+      "OG-PROP-101",
+      "OG-PROP-102"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Translate stairs; morph thành ramp",
+    "sfx_intent": "Cộc bậc; khối bụp; bóng lăn"
+  },
+  {
+    "episode": "086",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-018",
+      "OG-PROP-050",
+      "OG-PROP-103",
+      "OG-PROP-104"
+    ],
+    "prop_mentions": 4,
+    "exact_aliases": 4,
+    "needs_review": [],
+    "vfx_intent": "Cọc trượt, bóng path qua khe; nút press",
+    "sfx_intent": "Cộc cọc; lăn; click mở"
+  },
+  {
+    "episode": "087",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-047",
+      "OG-PROP-105"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Hinge panel; path gấp ziczac chuyển thẳng",
+    "sfx_intent": "Rít bản lề; cạch; swoosh"
+  },
+  {
+    "episode": "088",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-046",
+      "OG-PROP-106"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Pivot tile theo màu; swap hai ô",
+    "sfx_intent": "Click ô; trượt; bước"
+  },
+  {
+    "episode": "089",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-050",
+      "OG-PROP-104"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Constraint cửa vào bóng; dừng khi gặp cầu",
+    "sfx_intent": "Lăn; cộc chạm; dừng"
+  },
+  {
+    "episode": "090",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045",
+      "OG-PROP-101",
+      "OG-VFX-008"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 2,
+    "needs_review": [
+      "chấm sáng (VFX approximation)"
+    ],
+    "vfx_intent": "Glow mỗi chạm tay; hai điểm đồng thời mở hộp",
+    "sfx_intent": "Tap; ping; pop"
+  },
+  {
+    "episode": "091",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-041",
+      "OG-PROP-062"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Bóng cân trên đầu dùng constraint mềm; bước đều",
+    "sfx_intent": "Bước nhanh; bóng bụp; ting"
+  },
+  {
+    "episode": "092",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-024",
+      "OG-PROP-107",
+      "OG-PROP-108"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Shape match; đồng thời turn key",
+    "sfx_intent": "Cạch khóa; cửa half-open; click đôi"
+  },
+  {
+    "episode": "093",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045",
+      "OG-PROP-046",
+      "OG-PROP-050",
+      "OG-PROP-100"
+    ],
+    "prop_mentions": 4,
+    "exact_aliases": 4,
+    "needs_review": [],
+    "vfx_intent": "Rotate tiles, bridge bằng khối mềm",
+    "sfx_intent": "Rè xoay; cộc; bước nhẹ"
+  },
+  {
+    "episode": "094",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-010",
+      "OG-PROP-028",
+      "OG-PROP-109"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Belt loop; đổi hướng roller; chuyển đúng kệ",
+    "sfx_intent": "Motor nhẹ; click; cộc"
+  },
+  {
+    "episode": "095",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045",
+      "OG-PROP-096",
+      "OG-PROP-105"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Pivot vòng theo nhìn; path hộp xuyên tâm",
+    "sfx_intent": "Vù vòng; bước; hộp chạm"
+  },
+  {
+    "episode": "096",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-019"
+    ],
+    "prop_mentions": 1,
+    "exact_aliases": 1,
+    "needs_review": [],
+    "vfx_intent": "Khối mirror hướng A, cuối mở gap chữ V",
+    "sfx_intent": "Bụp bước; trượt; boing"
+  },
+  {
+    "episode": "097",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045",
+      "OG-PROP-050",
+      "OG-PROP-110"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Snap cao độ hộp; bóng thử đường ramp",
+    "sfx_intent": "Cộp từng hộp; lăn; chạm"
+  },
+  {
+    "episode": "098",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-018",
+      "OG-PROP-019",
+      "OG-PROP-106"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Loop spline, split route; landing êm",
+    "sfx_intent": "Whoosh; cộc cọc; bụp"
+  },
+  {
+    "episode": "099",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-046",
+      "OG-PROP-052"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Rotation quanh tâm; A/B đứng đối diện",
+    "sfx_intent": "Rè; tap dấu; click cuối"
+  },
+  {
+    "episode": "100",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-050",
+      "OG-PROP-110",
+      "OG-PROP-111"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Snap hầm; bóng lăn trong path che khuất",
+    "sfx_intent": "Cạch thử; khớp; lăn trong hầm"
+  },
+  {
+    "episode": "101",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-097",
+      "OG-PROP-103",
+      "OG-PROP-112"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Spawn nút theo nhấn; snap bảng",
+    "sfx_intent": "Click; pop; ping đèn"
+  },
+  {
+    "episode": "102",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045",
+      "OG-PROP-113"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 2,
+    "needs_review": [
+      "đồ nhỏ"
+    ],
+    "vfx_intent": "Scale duplicate qua cổng; xếp mô hình",
+    "sfx_intent": "Rè motor; pop bản sao; cộc"
+  },
+  {
+    "episode": "103",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-015",
+      "OG-PROP-114",
+      "OG-PROP-115"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Gripper pick/place; silhouette match",
+    "sfx_intent": "Servo; cộc ngăn; ting"
+  },
+  {
+    "episode": "104",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-031",
+      "OG-PROP-048",
+      "OG-PROP-113"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Crease rig; eject plane ngược rồi fan",
+    "sfx_intent": "Soạt gấp; vút bay; gió nhỏ"
+  },
+  {
+    "episode": "105",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-009",
+      "OG-PROP-116"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Belt translate; stack hộp thành mẫu",
+    "sfx_intent": "Belt rì; cộp; snap"
+  },
+  {
+    "episode": "106",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-040",
+      "OG-PROP-108"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Only shape match, glow bảng cuối",
+    "sfx_intent": "Cạch thử; cạch đúng; ping"
+  },
+  {
+    "episode": "107",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-010",
+      "OG-PROP-114"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Pivot torso, pose học từng nhịp",
+    "sfx_intent": "Servo; bụp mềm; chime"
+  },
+  {
+    "episode": "108",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-019",
+      "OG-PROP-039",
+      "OG-PROP-117"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Sync gears, notch fill bằng snap",
+    "sfx_intent": "Lạch cạch; click; gear hum"
+  },
+  {
+    "episode": "109",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-035",
+      "OG-PROP-045",
+      "OG-PROP-118"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Rig mô hình dây/tải, tự gấp cuối",
+    "sfx_intent": "Rít giấy; nâng rì; cộc kệ"
+  },
+  {
+    "episode": "110",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-048",
+      "OG-PROP-074",
+      "OG-PROP-119"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Rotate canvas, stroke radial; hình hoa thị",
+    "sfx_intent": "Rè quay; bút sột; cạch khung"
+  },
+  {
+    "episode": "111",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-011",
+      "OG-PROP-103"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Dispense hai phần, snap đồng nhịp",
+    "sfx_intent": "Click trái/phải; cộc; ting"
+  },
+  {
+    "episode": "112",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045",
+      "OG-PROP-048"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Origami hinge; fold thu giấy",
+    "sfx_intent": "Soạt; phập nếp; click nắp"
+  },
+  {
+    "episode": "113",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045",
+      "OG-PROP-120",
+      "OG-PROP-124"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Wheel path, stop marker, return",
+    "sfx_intent": "Bánh lăn; cộp; chuông xe"
+  },
+  {
+    "episode": "114",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-048",
+      "OG-PROP-113"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Stamp half-circle, xoay giấy ghép",
+    "sfx_intent": "Thụp; giấy xoay; stamp"
+  },
+  {
+    "episode": "115",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-031",
+      "OG-PROP-039",
+      "OG-PROP-121"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "VFX luồng gió, pivot flag",
+    "sfx_intent": "Ù; sột ống; phấp phới"
+  },
+  {
+    "episode": "116",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-036",
+      "OG-PROP-045",
+      "OG-PROP-122"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Elevator vertical with stop symbols",
+    "sfx_intent": "Rè; ding sai; ding đúng"
+  },
+  {
+    "episode": "117",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-011",
+      "OG-PROP-041",
+      "OG-PROP-107"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Wind-up key rotation, path về kệ",
+    "sfx_intent": "Lách cách; bước; tạch nghỉ"
+  },
+  {
+    "episode": "118",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-019",
+      "OG-PROP-120",
+      "OG-PROP-123"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Wheel phase marker; thay sound per revolution",
+    "sfx_intent": "Két; cạch đệm; chuông"
+  },
+  {
+    "episode": "119",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-021",
+      "OG-PROP-049",
+      "OG-PROP-050"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Gravity path split; guide collider giả",
+    "sfx_intent": "Lăn; cộc; hai plop"
+  },
+  {
+    "episode": "120",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-016",
+      "OG-PROP-039",
+      "OG-PROP-113"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Pulley giả tưởng; lift nấc theo cân",
+    "sfx_intent": "Cộc vật; ròng rọc; phất cờ"
+  },
+  {
+    "episode": "121",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-028",
+      "OG-PROP-111"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Silhouette compare; snap negative fit",
+    "sfx_intent": "Cạch thử; trượt; click đúng"
+  },
+  {
+    "episode": "122",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045",
+      "OG-PROP-097",
+      "OG-PROP-107",
+      "OG-PROP-108"
+    ],
+    "prop_mentions": 4,
+    "exact_aliases": 4,
+    "needs_review": [],
+    "vfx_intent": "Shadow mask khớp keyhole, mở hộp",
+    "sfx_intent": "Click sai; xoay; click mở"
+  },
+  {
+    "episode": "123",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-060",
+      "OG-PROP-124"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Pattern reveal; nửa hình hợp vào hai ô",
+    "sfx_intent": "Tap; click thử; ping"
+  },
+  {
+    "episode": "124",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045"
+    ],
+    "prop_mentions": 1,
+    "exact_aliases": 1,
+    "needs_review": [],
+    "vfx_intent": "Forced perspective bằng camera 2 góc; reveal khoảng cách",
+    "sfx_intent": "Cộp; whoosh góc; chime"
+  },
+  {
+    "episode": "125",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-013",
+      "OG-PROP-048",
+      "OG-PROP-079"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Handle protrude, hinge frame, reveal giấy",
+    "sfx_intent": "Cạch; khung mở; soạt giấy"
+  },
+  {
+    "episode": "126",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-035",
+      "OG-PROP-061",
+      "OG-PROP-083"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Draw diameters; intersection snap",
+    "sfx_intent": "Dây rẹt; chạm; ting"
+  },
+  {
+    "episode": "127",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-041",
+      "OG-PROP-045",
+      "OG-PROP-056"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Rotate 3D giả; camera đối phía",
+    "sfx_intent": "Cộc; vút xoay; snap"
+  },
+  {
+    "episode": "128",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-005",
+      "OG-PROP-125",
+      "OG-PROP-126"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Reflection transform; align outlines",
+    "sfx_intent": "Sột bìa; gương xoay; ping"
+  },
+  {
+    "episode": "129",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-036",
+      "OG-PROP-127"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Grid slide cells; trace glow line",
+    "sfx_intent": "Click ô; ping chuỗi; mở"
+  },
+  {
+    "episode": "130",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-124"
+    ],
+    "prop_mentions": 1,
+    "exact_aliases": 1,
+    "needs_review": [],
+    "vfx_intent": "Negative space silhouette; shift shapes rõ cạnh",
+    "sfx_intent": "Trượt; chạm; ting"
+  },
+  {
+    "episode": "131",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-110",
+      "OG-PROP-124"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Rotate thử; fit silhouette và fall",
+    "sfx_intent": "Cạch sai; click xoay; cộc"
+  },
+  {
+    "episode": "132",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-111"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 1,
+    "needs_review": [
+      "nền trắng"
+    ],
+    "vfx_intent": "Arrange negative space; reveal animal outline",
+    "sfx_intent": "Cạch; trượt; chime"
+  },
+  {
+    "episode": "133",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045",
+      "OG-PROP-052"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Rotate footprint sprites, route trace",
+    "sfx_intent": "Tap; click xoay; pop"
+  },
+  {
+    "episode": "134",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-024",
+      "OG-PROP-097",
+      "OG-PROP-125"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Align hole masks; light ray đến đích",
+    "sfx_intent": "Soạt bìa; click; ping"
+  },
+  {
+    "episode": "135",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-050",
+      "OG-PROP-127"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Slide row/column; ball follows grid",
+    "sfx_intent": "Cạch ô; lăn; ting"
+  },
+  {
+    "episode": "136",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-105"
+    ],
+    "prop_mentions": 1,
+    "exact_aliases": 1,
+    "needs_review": [],
+    "vfx_intent": "Rotate segments, snap, reveal empty space",
+    "sfx_intent": "Cạch; xoẹt; ping"
+  },
+  {
+    "episode": "137",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-041"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 1,
+    "needs_review": [
+      "Giấy gấp"
+    ],
+    "vfx_intent": "Fold reveal theo nếp; line match",
+    "sfx_intent": "Soạt; nếp phập; chime"
+  },
+  {
+    "episode": "138",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-048",
+      "OG-PROP-084"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Blend intersection màu; layer reorder",
+    "sfx_intent": "Soạt; dịch khung; ping"
+  },
+  {
+    "episode": "139",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-041",
+      "OG-PROP-084"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Dot path qua cột; đặt tâm mới",
+    "sfx_intent": "Pop; tap; ding"
+  },
+  {
+    "episode": "140",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-VFX-014"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 0,
+    "needs_review": [
+      "Viền (VFX approximation)",
+      "hai đạo cụ"
+    ],
+    "vfx_intent": "Profile compare; combine props thành silhouette",
+    "sfx_intent": "Cạch thử; snap; ting"
+  },
+  {
+    "episode": "141",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-128",
+      "OG-VFX-010"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 1,
+    "needs_review": [
+      "vòng sóng (VFX approximation)"
+    ],
+    "vfx_intent": "Hit deform drum; vòng visual theo nhịp",
+    "sfx_intent": "Gõ 1; đáp 2/3; accent cuối"
+  },
+  {
+    "episode": "142",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-006",
+      "OG-PROP-041"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Slide theo ô; mỗi contact hiện ký hiệu",
+    "sfx_intent": "Bốn âm gõ tự tạo; nhịp; chord ngắn"
+  },
+  {
+    "episode": "143",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-048",
+      "OG-VFX-010"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 2,
+    "needs_review": [
+      "sóng (VFX approximation)"
+    ],
+    "vfx_intent": "Wave shapes theo clap/steps; đồng bộ visual",
+    "sfx_intent": "Clap mềm; bước/giấy; vỗ cuối"
+  },
+  {
+    "episode": "144",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-021",
+      "OG-VFX-010"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 1,
+    "needs_review": [
+      "vòng sóng (VFX approximation)",
+      "hai vật"
+    ],
+    "vfx_intent": "Radial rings khác kích cỡ; hợp hình cười",
+    "sfx_intent": "Cốc ping; echo; chime"
+  },
+  {
+    "episode": "145",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-050",
+      "OG-PROP-129"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Beat miss, bounce thay nhịp; sync cuối",
+    "sfx_intent": "Tick ngắt; boing; tick đồng bộ"
+  },
+  {
+    "episode": "146",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-046",
+      "OG-PROP-130"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Footstep marks; path tạo nốt",
+    "sfx_intent": "Tap gỗ; nhịp chéo; gõ cuối"
+  },
+  {
+    "episode": "147",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-136"
+    ],
+    "prop_mentions": 1,
+    "exact_aliases": 1,
+    "needs_review": [],
+    "vfx_intent": "Origami folds; squash nhịp tay",
+    "sfx_intent": "Sột giấy; tap; rustle đồng bộ"
+  },
+  {
+    "episode": "148",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-035",
+      "OG-PROP-131"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Swing hit, damping rồi resonance",
+    "sfx_intent": "Ting ngắt; cạch; ting ngân"
+  },
+  {
+    "episode": "149",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-077"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Zipper slide; wave theo chiều dài",
+    "sfx_intent": "Rẹt dài; rẹt ngắn; nhịp"
+  },
+  {
+    "episode": "150",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-018",
+      "OG-PROP-052"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Anticipation footsteps visual trước contact",
+    "sfx_intent": "Tap sớm; bước thật; im rồi cười"
+  },
+  {
+    "episode": "151",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-048",
+      "OG-PROP-068"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Drop timed, move canvas, dấu hoa",
+    "sfx_intent": "Tách giọt; nhịp rơi; chime"
+  },
+  {
+    "episode": "152",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-025",
+      "OG-PROP-039"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Vibration spline, frequency visual khác",
+    "sfx_intent": "Twong 3 cao độ; nhịp; cờ phất"
+  },
+  {
+    "episode": "153",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-081",
+      "OG-PROP-097",
+      "OG-VFX-008"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 2,
+    "needs_review": [
+      "vùng sáng (VFX approximation)"
+    ],
+    "vfx_intent": "Glow mềm theo clap, không chớp gắt",
+    "sfx_intent": "Clap; đối đáp; hush"
+  },
+  {
+    "episode": "154",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-021",
+      "OG-PROP-036",
+      "OG-PROP-051",
+      "OG-VFX-008"
+    ],
+    "prop_mentions": 4,
+    "exact_aliases": 3,
+    "needs_review": [
+      "đốm (VFX approximation)"
+    ],
+    "vfx_intent": "Light dot hop; lá rung theo beat",
+    "sfx_intent": "Ping cốc; hop tone; lá xào xạc"
+  },
+  {
+    "episode": "155",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-132"
+    ],
+    "prop_mentions": 1,
+    "exact_aliases": 1,
+    "needs_review": [],
+    "vfx_intent": "Fold rig mở/gấp; nơ morph",
+    "sfx_intent": "Soạt mở; phạch gấp; nhịp đôi"
+  },
+  {
+    "episode": "156",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-003",
+      "OG-PROP-133"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Spin rate chậm dần; dải biểu tượng beat",
+    "sfx_intent": "Âm tự tạo nhanh; chậm; kết nhẹ"
+  },
+  {
+    "episode": "157",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-075",
+      "OG-VFX-010"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 2,
+    "needs_review": [
+      "vòng sóng (VFX approximation)"
+    ],
+    "vfx_intent": "Wave trong lọ; mở và merge rings",
+    "sfx_intent": "Ping kín; nắp pop; bộ gõ"
+  },
+  {
+    "episode": "158",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-095",
+      "OG-PROP-134",
+      "OG-PROP-135"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Vibrate theo beat; roll vào khe",
+    "sfx_intent": "Tap kim loại; gõ ba; clink"
+  },
+  {
+    "episode": "159",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045",
+      "OG-PROP-130"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Note icon fall; catch then snap",
+    "sfx_intent": "Ping rơi; cộc hộp; chime"
+  },
+  {
+    "episode": "160",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-022",
+      "OG-PROP-128"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Giảm nhịp; chuyển pose tay im lặng",
+    "sfx_intent": "Gõ nhỏ; fade; lá yên"
+  },
+  {
+    "episode": "161",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-048",
+      "OG-PROP-064",
+      "OG-PROP-095"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Fold và morph mũ thành thuyền",
+    "sfx_intent": "Soạt gấp; phập; lướt giấy"
+  },
+  {
+    "episode": "162",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-022",
+      "OG-PROP-048",
+      "OG-PROP-051"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Growth rig lá; rotate pot towards light",
+    "sfx_intent": "Giọt; giấy cọ; lá nhẹ"
+  },
+  {
+    "episode": "163",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-011",
+      "OG-PROP-137"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Slide layers, snap nhà",
+    "sfx_intent": "Bụp; cộc; khớp"
+  },
+  {
+    "episode": "164",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045",
+      "OG-PROP-138"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Spline dây xoắn rồi tháo từ một đầu",
+    "sfx_intent": "Lạo xạo; vút dây; click gọn"
+  },
+  {
+    "episode": "165",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-035",
+      "OG-PROP-079",
+      "OG-PROP-084"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Slide frame along guide; reveal hình",
+    "sfx_intent": "Cạch; trượt; cộp treo"
+  },
+  {
+    "episode": "166",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045",
+      "OG-PROP-048",
+      "OG-PROP-085"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Sticker slide, surface mask tăng dính",
+    "sfx_intent": "Rẹt; giấy sột; phập"
+  },
+  {
+    "episode": "167",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-039",
+      "OG-PROP-100",
+      "OG-PROP-139"
+    ],
+    "prop_mentions": 4,
+    "exact_aliases": 3,
+    "needs_review": [
+      "dòng"
+    ],
+    "vfx_intent": "Spline nước mô hình; thuyền đổi path",
+    "sfx_intent": "Róc rách; giấy lướt; cờ phất"
+  },
+  {
+    "episode": "168",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-010",
+      "OG-PROP-029",
+      "OG-PROP-041"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Footprint stamps, hợp thành pattern",
+    "sfx_intent": "Sột thảm; tap; chime"
+  },
+  {
+    "episode": "169",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-140"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Float book khi sai; xếp đúng thứ tự",
+    "sfx_intent": "Phạch; cộp; snap"
+  },
+  {
+    "episode": "170",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-041",
+      "OG-PROP-074",
+      "OG-PROP-141"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Warp lines qua lens; merge curves",
+    "sfx_intent": "Vút; nét bút; click"
+  },
+  {
+    "episode": "171",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-051",
+      "OG-PROP-142"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Unroll spline; sticker self-stick rồi vòng",
+    "sfx_intent": "Rẹt; dính pop; phập"
+  },
+  {
+    "episode": "172",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-015",
+      "OG-PROP-036",
+      "OG-PROP-090"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Cloth drape; kéo căng thành cờ",
+    "sfx_intent": "Vải soạt; kéo nhẹ; phất cờ"
+  },
+  {
+    "episode": "173",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-074",
+      "OG-PROP-143"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Uncrumple mesh; stroke theo crease",
+    "sfx_intent": "Lạo xạo; bút sột; chime"
+  },
+  {
+    "episode": "174",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-028",
+      "OG-PROP-040",
+      "OG-PROP-085"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Sticker path giữa props; map arrange",
+    "sfx_intent": "Rẹt; tap từng giấy; phập"
+  },
+  {
+    "episode": "175",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-011",
+      "OG-PROP-045"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Extend origami crease; fold khít",
+    "sfx_intent": "Soạt; gấp; click"
+  },
+  {
+    "episode": "176",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-089",
+      "OG-PROP-144"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Spline cuộn, mở vòng thành hoa",
+    "sfx_intent": "Vút vải; soạt; ting"
+  },
+  {
+    "episode": "177",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-024",
+      "OG-PROP-048",
+      "OG-PROP-074"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Hinge arc trace; fan shape stroke",
+    "sfx_intent": "Két mềm; bút quẹt; cộp"
+  },
+  {
+    "episode": "178",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-021"
+    ],
+    "prop_mentions": 1,
+    "exact_aliases": 1,
+    "needs_review": [],
+    "vfx_intent": "Orbit cup around stack; spiral snap",
+    "sfx_intent": "Cộc cốc; xoay; chạm"
+  },
+  {
+    "episode": "179",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045",
+      "OG-PROP-084",
+      "OG-PROP-111"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Fit thử; snap khung mới",
+    "sfx_intent": "Cạch sai; cạch đúng; ting"
+  },
+  {
+    "episode": "180",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-047",
+      "OG-PROP-066",
+      "OG-PROP-145"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Particle paper fall; xếp sao pattern",
+    "sfx_intent": "Sột túi; mưa giấy; chime"
+  },
+  {
+    "episode": "181",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-019",
+      "OG-PROP-039",
+      "OG-PROP-070"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Pivot hill, padding stabilize",
+    "sfx_intent": "Cộc; bụp đệm; phất"
+  },
+  {
+    "episode": "182",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-011",
+      "OG-PROP-111",
+      "OG-PROP-123"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Wheel detaches; snap bánh lớn; roll",
+    "sfx_intent": "Cạch rơi; khớp; lăn"
+  },
+  {
+    "episode": "183",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-037",
+      "OG-PROP-041",
+      "OG-PROP-141"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Droplet spline; hai đường hợp tim, fade",
+    "sfx_intent": "Mưa nhẹ; ngón chạm; tan"
+  },
+  {
+    "episode": "184",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-006",
+      "OG-PROP-013",
+      "OG-PROP-035",
+      "OG-PROP-062"
+    ],
+    "prop_mentions": 4,
+    "exact_aliases": 4,
+    "needs_review": [],
+    "vfx_intent": "Ball tether, reach, cuối xuống thấp",
+    "sfx_intent": "Dây kéo; móc click; bụp mềm"
+  },
+  {
+    "episode": "185",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-040",
+      "OG-PROP-083",
+      "OG-PROP-084"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Scale view via frame; reveal biểu tượng",
+    "sfx_intent": "Tap; swoosh phóng; ting"
+  },
+  {
+    "episode": "186",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-048",
+      "OG-PROP-100",
+      "OG-PROP-146"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Wind spline; bird flap nhẹ, đáp",
+    "sfx_intent": "Gió; giấy phấp; chạm"
+  },
+  {
+    "episode": "187",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-006",
+      "OG-PROP-087"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 2,
+    "needs_review": [
+      "đồ làm khán giả"
+    ],
+    "vfx_intent": "Props stage silhouettes; A pose, B clap",
+    "sfx_intent": "Bước đơn; rèm mềm; vỗ tay"
+  },
+  {
+    "episode": "188",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-045",
+      "OG-PROP-048",
+      "OG-PROP-071"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Drawer reveal; fold trang trí; return box",
+    "sfx_intent": "Rít ngăn; soạt; click"
+  },
+  {
+    "episode": "189",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-006",
+      "OG-PROP-011",
+      "OG-PROP-147"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Fit small shapes; seat snap",
+    "sfx_intent": "Cộc ghế; lộc cộc; click"
+  },
+  {
+    "episode": "190",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-148",
+      "OG-PROP-149"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Fold into kite; airflow path",
+    "sfx_intent": "Soạt; gió; giấy rung"
+  },
+  {
+    "episode": "191",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-022",
+      "OG-PROP-051",
+      "OG-PROP-083",
+      "OG-PROP-090"
+    ],
+    "prop_mentions": 4,
+    "exact_aliases": 4,
+    "needs_review": [],
+    "vfx_intent": "Support stem; growth 2 lá; ánh sáng",
+    "sfx_intent": "Đất cọ; lá nhẹ; ting"
+  },
+  {
+    "episode": "192",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-097",
+      "OG-PROP-098",
+      "OG-PROP-150"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Glow fade rồi bổ sung vùng sáng",
+    "sfx_intent": "Click nhỏ; soạt giấy; chime"
+  },
+  {
+    "episode": "193",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-040",
+      "OG-PROP-074"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Stroke shrink; merge outlines animal",
+    "sfx_intent": "Sột nét; bút nối; ting"
+  },
+  {
+    "episode": "194",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-077",
+      "OG-PROP-103",
+      "OG-PROP-125"
+    ],
+    "prop_mentions": 3,
+    "exact_aliases": 3,
+    "needs_review": [],
+    "vfx_intent": "Circle trim; snap nút khác màu",
+    "sfx_intent": "Vải soạt; cạch; chạm"
+  },
+  {
+    "episode": "195",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-021",
+      "OG-PROP-068",
+      "OG-PROP-095",
+      "OG-PROP-150"
+    ],
+    "prop_mentions": 4,
+    "exact_aliases": 4,
+    "needs_review": [],
+    "vfx_intent": "Light intensity ổn định; path reveal",
+    "sfx_intent": "Giấy sột; chime chuỗi; cốc chạm"
+  },
+  {
+    "episode": "196",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-085",
+      "OG-PROP-086"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Sticker arrange; two icons share space",
+    "sfx_intent": "Cộc cúp; dính nhãn; ting"
+  },
+  {
+    "episode": "197",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-061",
+      "OG-PROP-145"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Crack morph to decorative line; reshape",
+    "sfx_intent": "Bụp mềm; vuốt; chime"
+  },
+  {
+    "episode": "198",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-048",
+      "OG-PROP-140"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Fold split branch; snap vào hai trang",
+    "sfx_intent": "Phạch trang; gấp; khép nhẹ"
+  },
+  {
+    "episode": "199",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-097",
+      "OG-VFX-016"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 1,
+    "needs_review": [
+      "bóng tay (VFX approximation)"
+    ],
+    "vfx_intent": "Shadow overlap tạo lá; light balance",
+    "sfx_intent": "Click đèn; trượt; hush"
+  },
+  {
+    "episode": "200",
+    "suggested_assets": [
+      "OG-CHAR-001",
+      "OG-CHAR-002",
+      "OG-PROP-047",
+      "OG-PROP-124"
+    ],
+    "prop_mentions": 2,
+    "exact_aliases": 2,
+    "needs_review": [],
+    "vfx_intent": "Scale/combine thử; leave frame và pose A/B",
+    "sfx_intent": "Cộc hình; chuyển; nhịp kết êm"
+  }
+]

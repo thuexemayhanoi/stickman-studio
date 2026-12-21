@@ -1,0 +1,200 @@
+001|Tạ tay, cột, gương, ghế|Tạ lăn và tự nhấc bằng rig xoay; gương nghiêng có phản chiếu đơn giản|Lăn kim loại mềm; trượt ghế; ting tạo dáng
+002|Máy chạy, dải băng, thảm|Dải băng mesh cuộn, đường cong phân nhánh; thu về thảm|Motor khẽ; whoosh từng nhánh; thảm phập
+003|Thanh tạ, đĩa, mô hình nhỏ|Spawn đĩa theo lần nâng; scale đĩa đồng thời|Cạch nâng; pop tăng tầng; plink thu nhỏ
+004|Dây nhảy, móc, nơ|Spline dây uốn qua chân, kết nơ không cắt xuyên|Sột dây; vút đàn hồi; chuông nhỏ
+005|Ghế tập, khăn, đối trọng|Pivot ghế quanh tâm và cân bằng khi khăn chia đôi|Cót két; cộp từng vật; boing nhịp
+006|Bóng tập, cọc, đệm|Roll chỉ khi B quay lưng; squash nhẹ khi làm đệm|Lục cục; lăn cao su; bụp êm
+007|Bình, cốc, chậu cây|Mask chất lỏng, giọt phân lớp và dòng nước vòng về bình|Glug; tí tách; tiếng nước phun
+008|Tủ, hai cánh cửa, khăn|Rig bản lề và teleport props sau cửa bằng occlusion|Click khóa; sột khăn; đóng cửa êm
+009|Dây đàn hồi, móc, dụng cụ|Spline morph dây thành thang rồi bó gọn|Twong; lách tách móc; phựt mềm
+010|Đồng hồ, vật thử, ghế|Kim chạy theo trạng thái; nhịp tick dừng/tiếp tục|Tick rời; tick tăng; ding
+011|Ba giày, ghế thiếu đế|Trượt giày theo path; khớp chính xác chân ghế|Lộp cộp; tiếng kéo đế; cạch vừa
+012|Bột phấn, quạt, hộp phấn|Particles dạng hình khối, vệt guide sàn có dissolve|Phụt; gió nhẹ; nắp hộp
+013|Xe đạp tập, cảnh trượt|Bánh quay, background parallax cục bộ; camera giữ xe cố định|Véo bánh; bước chạy; quay nhanh
+014|Găng, tay cầm, dây, kệ|Constraint tay cầm vào găng; tháo đúng điểm móc|Dính chụp; kéo dây; tách pop
+015|Hai cốc, giọt nước|Freeze giọt theo tọa độ thế giới; cốc chạy dưới giọt|Róc rách ngắt; tách giọt; cốc chạm
+016|Thanh, hai đĩa, trục|Roll trái/phải, snap vào trục đồng thời|Lăn kép; ma sát; cạch đồng bộ
+017|Quạt, khăn, dây treo|Luồng gió theo spline tới khăn; cuối mở cone gió|Ù nhỏ; phấp phới; gió dịu
+018|Cọc nhiều cỡ, cờ|Magnet attraction stylized; snap thành tháp|Cộc nhỏ; pop liên tiếp; phất cờ
+019|Bảng hình, bóng người|Shadow rig lệch tạo pose đối lập rồi đồng bộ|Vút tay; tap chân; cúi chào
+020|Vải lau, vệt sạch|Mask sàn chạy theo path; wipe đồng bộ cuối|Soạt; trượt; swoosh sạch
+021|Bóng mềm, góc, giỏ|Quỹ đạo đổi góc và squash tại va chạm|Boing; bật góc; lọt giỏ
+022|Lông vũ, cân, hộp|Pivot cân với trọng số giả tưởng; shadow mask trong hộp|Phập lông; cộp cân; chuông cân bằng
+023|Ô sàn, cốc, kệ|Ô sàn spring nối tiếp; giữ chất lỏng trong cốc ổn định|Boing nhẹ; cốc rung; chạm kệ
+024|Khăn, vùng không khí|Freeze props; mesh vùng khí gấp thành kệ|Vút ngắt; soạt gấp; đặt khăn
+025|Hai quả cầu, cân, vật kéo|Swap mass biểu thị bằng màu/độ võng; pivot cân|Cộc; rền nhẹ; click cân
+026|Tường đàn hồi, vải, đồ thử|Morph tường lõm và bật; vải đỡ đúng biên|Thụp; boing; vải căng
+027|Xoáy, giấy, phễu|Particles orbit theo cỡ; mask hình chổi|Vù; giấy lạo xạo; soạt gom
+028|Bóng, vạch, giỏ|Spline cung tròn; đi qua vạch thẳng bằng turn rõ|Lăn; phấn quẹt; lọt giỏ
+029|Hai vạch sàn, nhân vật|Scale khoảng cách sàn tách riêng rig A/B|Bước chân; kéo dãn; pop về
+030|Vũng nước, cốc, chậu|Mask nước đĩa nâng, mesh uốn; hạt mưa rơi|Bọt nước; lướt ướt; mưa nhỏ
+031|Sàn mềm, dấu chân, đồ nhỏ|Deform dấu chân; đảo extrusion nổi thành họa tiết|Bụp; cộc; plop hàng loạt
+032|Phấn, vải, khe|Spline nét vẽ tách mặt sàn thành dây 3D giả|Sột phấn; dây vút; khăn kéo
+033|Bong bóng, bóng bàn|Bong bóng co giãn, giữ bóng bằng constraint giả|Phồng; squeak; pop nhẹ
+034|Nam châm, hình khối, kệ|Chỉ hút khi silhouette tam giác hợp lệ|Click nam châm; lách cách ghép; snap
+035|Vùng câm, bi, máy rung|Mask freeze chuyển động; fade âm cục bộ|Clap ngắt; bi lăn; im dịu
+036|Vạch sàn, dải, đồ|Texture scrolling; dải tách thành belt loop|Rè; trượt; cộc đồ
+037|Hộp nhiều cỡ|Scale trọng lực theo số hộp; easing lift|Cộp hộp; thụp nặng; whoosh nhẹ
+038|Bản đồ giấy, hai cốc|Nếp gấp giấy điều khiển khoảng cách world|Soạt gấp; kéo giãn; cốc chạm
+039|Tam giác, tròn, đệm|Roll tam giác bằng arc từng cạnh; snap bánh|Lộc cộc; click lắp; lăn êm
+040|Đệm, bóng xốp, giỏ|Squash đệm lưu lực; release bóng nhẹ theo arc|Bụp nén; pop; bóng lọt
+041|Chổi, bụi|Chổi pivot cúi và spline chữ S; bụi particles|Soạt; quét nhịp; vỗ nhỏ
+042|Mũ, kệ, chậu cây|Mũ hop theo path; dựng như mái nhỏ|Vút; cộp khay; lá xào xạc
+043|Bút chì, giấy|Stroke reveal xoáy, bút pivot theo tangent|Sột bút; xoáy nhanh; nét cuối
+044|Ba đồ, ba lô|Occlusion trong túi; order đồ và quai morph|Vải cọ; lục cục; kéo khóa
+045|Bọt biển, giọt màu, bảng|Mask hấp thụ và stamp dấu hình|Sụt; nước rửa; chấm dấu
+046|Tất, mẫu, găng|Tất hop tránh; motif match rõ|Phập vải; lướt; chạm mềm
+047|Cục chặn, cửa, ánh sáng|Chặn trượt đến từng cửa; light wedge cuối|Cót cửa; cộc; mở êm
+048|Đồng hồ, chậu mầm|Rung nhanh giảm dần; growth keyframes|Rè; tick chậm; plink
+049|Ngăn kéo, mảnh đồ, tay nắm|Slide drawer; ghép từng mảnh silhouette|Rít gỗ; cạch ghép; mở nhẹ
+050|Gương, khăn|Reflection layer cố định khăn rồi fade sang phản chiếu A/B|Sột khăn; phủ phập; ting
+051|Hộp băng, giấy, hộp lớn|Dải giấy dài theo spline; ghép đầu mút|Rẹt; sột dán; click
+052|Tẩy, bút, hình vẽ|Stroke dissolve vào viên tròn; viên lớn dần|Xoẹt; lục cục; pop bóng
+053|Hai găng, hộp, lọ|Găng rig ngón vẫy; tìm qua che khuất|Phập vải; vẫy; cốc lọ
+054|Cốc, đĩa, bóng đổ|Cốc dịch khi ánh nhìn đổi; shadow đọc rõ|Cốc trượt; đĩa chạm; cổ vũ
+055|Lịch, dấu, hình vẽ|Flip trang chỉ tại mark; giữ hình ngày trống|Phạch giấy; lật nhanh; bút sột
+056|Móc, áo, khăn|Pivot móc cân bằng trọng số hai bên|Kẽo kẹt; vải soạt; click cân
+057|Thước nhỏ/lớn, bức vẽ|Stretch thước liên tục; line scale giữ dấu|Vút co; thước trượt; chạm
+058|Đèn pin, đốm, công tắc|Light spot path, vùng tối vừa phải|Click; bước nhẹ; bật sáng
+059|Cọ, màu, huy hiệu|Màu đổi theo prop cạnh; stroke reveal|Nhúng bì bõm; quệt cọ; plink
+060|Hai giỏ, đồ nhỏ|Giỏ trượt phản ứng; nesting snap|Cộc giỏ; thả đồ; khớp
+061|Khăn, cốc, tay|Pose high-five bị hiểu nhầm; hand contact cuối|Vút tay; cốc chạm; clap
+062|Khung tranh, giá|Pivot khung hai hướng; hai tay sửa đồng bộ|Cạch; cọ tường; clap nhẹ
+063|Nhãn, hộp chung|Sticker stretch giữa ngón; dán phẳng|Dính; kéo nhẹ; phập
+064|Khung tranh, màu|Reveal ô trống; stroke chấm cuối|Giấy cọ; tìm đồ; chấm bút
+065|Đồ chơi lắp ráp, huy hiệu|Mảnh rơi bằng arc; rotate snap|Lộc cộc; click; ting
+066|Cúp, bục, hai ghế|B đứng cô lập; A kéo ghế đặt gần|Bước đơn; kéo ghế; vỗ tay
+067|Cơ thể A/B, dấu tay|Pose sai nhịp rồi mirror động tác|Vút tay; tap chân; clap
+068|Vạch sàn|Walk cycle nhường chỗ; vạch morph thành lối đôi|Bước ngắt; trượt; bước đôi
+069|Hộp quà, hai nhãn|Slide hộp qua lại; reveal nhãn đối xứng|Sột hộp; nắp pop; ting đôi
+070|Giá đựng, gậy mềm, quai màu|Swap prop nút màu; icon nhận dạng không chữ|Cộc giá; bước đảo; click
+071|Kèn, cờ, đèn nhỏ|Cử chỉ nén; glow tăng giảm chậm, không chớp nhanh|Tiếng hít; vải phất; chime
+072|Hai nhân vật, bục|Pose mirror rõ silhoutte; chuyển đối xứng|Vút tay; tap; cười không lời
+073|Ghế, đồ trên ghế|Slide props, reposition ghế; pose ngồi|Cộp đồ; kéo ghế; phập ngồi
+074|Giấy, hai vật quà|Fold shape; nesting props trước gói|Soạt giấy; lách cạch; nơ
+075|Khăn giấy, bàn|Anticipation hắt hơi bằng pose, giấy theo arc|Hít nhẹ; phất giấy; thở phào
+076|Vòng nhỏ, khe, móc|Móc đi đúng khe; vòng được nâng ở đầu móc|Lăn vòng; click móc; ting
+077|Đèn, màn phản sáng|Spotmask đi theo A/B; vùng sáng mở rộng|Bước; soạt màn; chime
+078|Giày dấu riêng|Footprint decal; swap hai giày cùng nhịp|Bước lỗi; lộp cộp; chạm
+079|Giấy, bút|Fold crease thành bố cục bốn ô; nét hợp|Soạt gấp; sột bút; phập mở
+080|Dây giày, cọc|Walk stop; cọc chỉ mốc, B quay lại|Bước; dây lạo xạo; cộc cọc
+081|Cửa co, cọc, hai ô|Scale khung cửa; cọc giữ lối mở tượng trưng|Vút co; cộc cọc; mở
+082|Ba ván, hai bờ|Swap tiles theo nhịp; cuối snap cầu|Cộc bước; ván trượt; chạm bờ
+083|Bản đồ, dấu màu|Rotate maze corners, overlay map khớp sàn|Click góc; bút chấm; ting đường
+084|Dây đích, huy hiệu|Dây dịch khi khoảng cách giảm; khóa khi hai cùng đến|Vút dây; bước chậm; chuông
+085|Bậc, khối xốp, bóng|Translate stairs; morph thành ramp|Cộc bậc; khối bụp; bóng lăn
+086|Cọc, bóng, nút, cổng|Cọc trượt, bóng path qua khe; nút press|Cộc cọc; lăn; click mở
+087|Tường, mũi tên|Hinge panel; path gấp ziczac chuyển thẳng|Rít bản lề; cạch; swoosh
+088|Ô màu, dốc|Pivot tile theo màu; swap hai ô|Click ô; trượt; bước
+089|Khung cửa, hai cầu|Constraint cửa vào bóng; dừng khi gặp cầu|Lăn; cộc chạm; dừng
+090|Bậc, chấm sáng, hộp|Glow mỗi chạm tay; hai điểm đồng thời mở hộp|Tap; ping; pop
+091|Vạch, bóng xốp|Bóng cân trên đầu dùng constraint mềm; bước đều|Bước nhanh; bóng bụp; ting
+092|Hai chìa, hai ổ, cửa|Shape match; đồng thời turn key|Cạch khóa; cửa half-open; click đôi
+093|Ô quay, đảo, bóng, hộp|Rotate tiles, bridge bằng khối mềm|Rè xoay; cộc; bước nhẹ
+094|Thảm, con lăn, vật mốc|Belt loop; đổi hướng roller; chuyển đúng kệ|Motor nhẹ; click; cộc
+095|Vòng lớn, mũi tên, hộp|Pivot vòng theo nhìn; path hộp xuyên tâm|Vù vòng; bước; hộp chạm
+096|Khối mềm|Khối mirror hướng A, cuối mở gap chữ V|Bụp bước; trượt; boing
+097|Bốn hộp, khe, bóng|Snap cao độ hộp; bóng thử đường ramp|Cộp từng hộp; lăn; chạm
+098|Dốc vòng, cọc, đệm|Loop spline, split route; landing êm|Whoosh; cộc cọc; bụp
+099|Ô lớn, dấu chân|Rotation quanh tâm; A/B đứng đối diện|Rè; tap dấu; click cuối
+100|Hầm cong, mảnh, bóng|Snap hầm; bóng lăn trong path che khuất|Cạch thử; khớp; lăn trong hầm
+101|Nút, bảng điều khiển, đèn|Spawn nút theo nhấn; snap bảng|Click; pop; ping đèn
+102|Máy, hộp, đồ nhỏ|Scale duplicate qua cổng; xếp mô hình|Rè motor; pop bản sao; cộc
+103|Robot, khăn, ngăn bóng|Gripper pick/place; silhouette match|Servo; cộc ngăn; ting
+104|Máy gấp, giấy, quạt|Crease rig; eject plane ngược rồi fan|Soạt gấp; vút bay; gió nhỏ
+105|Conveyor, hộp snack mô hình|Belt translate; stack hộp thành mẫu|Belt rì; cộp; snap
+106|Ba phích đồ chơi, bảng|Only shape match, glow bảng cuối|Cạch thử; cạch đúng; ping
+107|Robot, sàn mềm|Pivot torso, pose học từng nhịp|Servo; bụp mềm; chime
+108|Bánh răng, miếng đệm, cờ|Sync gears, notch fill bằng snap|Lạch cạch; click; gear hum
+109|Cẩu giấy, dây, hộp xốp|Rig mô hình dây/tải, tự gấp cuối|Rít giấy; nâng rì; cộc kệ
+110|Đĩa quay, giấy, bút|Rotate canvas, stroke radial; hình hoa thị|Rè quay; bút sột; cạch khung
+111|Hai nút, hai mảnh đồ chơi|Dispense hai phần, snap đồng nhịp|Click trái/phải; cộc; ting
+112|Hộp, mảnh giấy|Origami hinge; fold thu giấy|Soạt; phập nếp; click nắp
+113|Xe, kiện, biểu tượng|Wheel path, stop marker, return|Bánh lăn; cộp; chuông xe
+114|Máy dấu, giấy|Stamp half-circle, xoay giấy ghép|Thụp; giấy xoay; stamp
+115|Quạt, ống giấy, cờ|VFX luồng gió, pivot flag|Ù; sột ống; phấp phới
+116|Thang đồ chơi, ba hộp, kệ|Elevator vertical with stop symbols|Rè; ding sai; ding đúng
+117|Đồ chơi, khóa mô hình, dấu|Wind-up key rotation, path về kệ|Lách cách; bước; tạch nghỉ
+118|Xe đẩy, bánh, đệm|Wheel phase marker; thay sound per revolution|Két; cạch đệm; chuông
+119|Phễu, bóng hai màu, cốc|Gravity path split; guide collider giả|Lăn; cộc; hai plop
+120|Cờ, đối trọng hình, máy|Pulley giả tưởng; lift nấc theo cân|Cộc vật; ròng rọc; phất cờ
+121|Vuông khuyết, mảnh ghép, đồ|Silhouette compare; snap negative fit|Cạch thử; trượt; click đúng
+122|Chìa, ổ, đèn, hộp|Shadow mask khớp keyhole, mở hộp|Click sai; xoay; click mở
+123|Dãy hình màu, nửa hình|Pattern reveal; nửa hình hợp vào hai ô|Tap; click thử; ping
+124|Ba hộp|Forced perspective bằng camera 2 góc; reveal khoảng cách|Cộp; whoosh góc; chime
+125|Tranh, tay nắm, tờ giấy|Handle protrude, hinge frame, reveal giấy|Cạch; khung mở; soạt giấy
+126|Vòng tròn, dây, huy hiệu|Draw diameters; intersection snap|Dây rẹt; chạm; ting
+127|Khối hai mặt, dấu, hộp|Rotate 3D giả; camera đối phía|Cộc; vút xoay; snap
+128|Gương, bìa, hình nhà|Reflection transform; align outlines|Sột bìa; gương xoay; ping
+129|Bảng ô sáng, kệ|Grid slide cells; trace glow line|Click ô; ping chuỗi; mở
+130|Hai hình đen|Negative space silhouette; shift shapes rõ cạnh|Trượt; chạm; ting
+131|Biểu tượng, ba khe|Rotate thử; fit silhouette và fall|Cạch sai; click xoay; cộc
+132|Mảnh puzzle, nền trắng|Arrange negative space; reveal animal outline|Cạch; trượt; chime
+133|Dấu chân, hộp|Rotate footprint sprites, route trace|Tap; click xoay; pop
+134|Ba bìa lỗ, nguồn sáng, cửa|Align hole masks; light ray đến đích|Soạt bìa; click; ping
+135|Lưới, quả cầu|Slide row/column; ball follows grid|Cạch ô; lăn; ting
+136|Ba đoạn mũi tên|Rotate segments, snap, reveal empty space|Cạch; xoẹt; ping
+137|Giấy gấp, nét vẽ|Fold reveal theo nếp; line match|Soạt; nếp phập; chime
+138|Ba giấy màu, khung|Blend intersection màu; layer reorder|Soạt; dịch khung; ping
+139|Các dấu tròn, khung|Dot path qua cột; đặt tâm mới|Pop; tap; ding
+140|Viền, hai đạo cụ|Profile compare; combine props thành silhouette|Cạch thử; snap; ting
+141|Trống nhỏ, vòng sóng|Hit deform drum; vòng visual theo nhịp|Gõ 1; đáp 2/3; accent cuối
+142|Ghế, bốn dấu|Slide theo ô; mỗi contact hiện ký hiệu|Bốn âm gõ tự tạo; nhịp; chord ngắn
+143|Tay, giấy, sóng|Wave shapes theo clap/steps; đồng bộ visual|Clap mềm; bước/giấy; vỗ cuối
+144|Cốc, vòng sóng, hai vật|Radial rings khác kích cỡ; hợp hình cười|Cốc ping; echo; chime
+145|Con lắc, bóng|Beat miss, bounce thay nhịp; sync cuối|Tick ngắt; boing; tick đồng bộ
+146|Ô gỗ, dấu nốt|Footstep marks; path tạo nốt|Tap gỗ; nhịp chéo; gõ cuối
+147|Hai giấy hình động vật|Origami folds; squash nhịp tay|Sột giấy; tap; rustle đồng bộ
+148|Tam giác gõ, dây treo|Swing hit, damping rồi resonance|Ting ngắt; cạch; ting ngân
+149|Áo, vật có khóa|Zipper slide; wave theo chiều dài|Rẹt dài; rẹt ngắn; nhịp
+150|Cọc mềm, dấu bước|Anticipation footsteps visual trước contact|Tap sớm; bước thật; im rồi cười
+151|Giọt màu, giấy|Drop timed, move canvas, dấu hoa|Tách giọt; nhịp rơi; chime
+152|Ba dây đàn hồi, cờ|Vibration spline, frequency visual khác|Twong 3 cao độ; nhịp; cờ phất
+153|Đèn, công tắc, vùng sáng|Glow mềm theo clap, không chớp gắt|Clap; đối đáp; hush
+154|Cốc, kệ, chậu, đốm|Light dot hop; lá rung theo beat|Ping cốc; hop tone; lá xào xạc
+155|Hai quạt giấy|Fold rig mở/gấp; nơ morph|Soạt mở; phạch gấp; nhịp đôi
+156|Hộp nhạc đồ chơi, đĩa|Spin rate chậm dần; dải biểu tượng beat|Âm tự tạo nhanh; chậm; kết nhẹ
+157|Lọ, nắp, vòng sóng|Wave trong lọ; mở và merge rings|Ping kín; nắp pop; bộ gõ
+158|Xu đồ chơi, bàn, heo đất|Vibrate theo beat; roll vào khe|Tap kim loại; gõ ba; clink
+159|Bảng nốt, hộp|Note icon fall; catch then snap|Ping rơi; cộc hộp; chime
+160|Bộ gõ, cây non|Giảm nhịp; chuyển pose tay im lặng|Gõ nhỏ; fade; lá yên
+161|Giấy, hai mũ, bàn|Fold và morph mũ thành thuyền|Soạt gấp; phập; lướt giấy
+162|Chậu, mầm, giấy mềm|Growth rig lá; rotate pot towards light|Giọt; giấy cọ; lá nhẹ
+163|Bánh mô hình, miếng đồ chơi|Slide layers, snap nhà|Bụp; cộc; khớp
+164|Tai nghe mô hình, hộp|Spline dây xoắn rồi tháo từ một đầu|Lạo xạo; vút dây; click gọn
+165|Khung ảnh, dây, hình|Slide frame along guide; reveal hình|Cạch; trượt; cộp treo
+166|Nhãn, hộp, giấy|Sticker slide, surface mask tăng dính|Rẹt; giấy sột; phập
+167|Thuyền giấy, dòng, bến, cờ|Spline nước mô hình; thuyền đổi path|Róc rách; giấy lướt; cờ phất
+168|Thảm, giày, dấu|Footprint stamps, hợp thành pattern|Sột thảm; tap; chime
+169|Sách, hình gáy|Float book khi sai; xếp đúng thứ tự|Phạch; cộp; snap
+170|Kính, vạch, bút|Warp lines qua lens; merge curves|Vút; nét bút; click
+171|Cuộn nhãn, chậu|Unroll spline; sticker self-stick rồi vòng|Rẹt; dính pop; phập
+172|Khăn, gậy mềm, kệ|Cloth drape; kéo căng thành cờ|Vải soạt; kéo nhẹ; phất cờ
+173|Giấy nhăn, bút|Uncrumple mesh; stroke theo crease|Lạo xạo; bút sột; chime
+174|Ghi chú, bảng, đồ|Sticker path giữa props; map arrange|Rẹt; tap từng giấy; phập
+175|Hộp, đồ chơi dài|Extend origami crease; fold khít|Soạt; gấp; click
+176|Ruy băng, quà|Spline cuộn, mở vòng thành hoa|Vút vải; soạt; ting
+177|Cửa đồ chơi, giấy, bút|Hinge arc trace; fan shape stroke|Két mềm; bút quẹt; cộp
+178|Cốc nhiều cỡ|Orbit cup around stack; spiral snap|Cộc cốc; xoay; chạm
+179|Mảnh ghép, hộp, hai khung|Fit thử; snap khung mới|Cạch sai; cạch đúng; ting
+180|Sao giấy, túi, tường|Particle paper fall; xếp sao pattern|Sột túi; mưa giấy; chime
+181|Cờ, khối nghiêng, đệm|Pivot hill, padding stabilize|Cộc; bụp đệm; phất
+182|Đồ chơi, bánh, mảnh ghép|Wheel detaches; snap bánh lớn; roll|Cạch rơi; khớp; lăn
+183|Kính, giọt mưa, nét|Droplet spline; hai đường hợp tim, fade|Mưa nhẹ; ngón chạm; tan
+184|Bóng xốp, dây, móc, ghế|Ball tether, reach, cuối xuống thấp|Dây kéo; móc click; bụp mềm
+185|Huy hiệu nhỏ, bảng, khung|Scale view via frame; reveal biểu tượng|Tap; swoosh phóng; ting
+186|Chim giấy, bến, mẩu giấy|Wind spline; bird flap nhẹ, đáp|Gió; giấy phấp; chạm
+187|Bục, đồ làm khán giả, ghế|Props stage silhouettes; A pose, B clap|Bước đơn; rèm mềm; vỗ tay
+188|Ngăn kéo, hộp, giấy|Drawer reveal; fold trang trí; return box|Rít ngăn; soạt; click
+189|Xe buýt mô hình, ghế, đồ chơi|Fit small shapes; seat snap|Cộc ghế; lộc cộc; click
+190|Phong thư, diều giấy|Fold into kite; airflow path|Soạt; gió; giấy rung
+191|Cây non, que, chậu, huy hiệu|Support stem; growth 2 lá; ánh sáng|Đất cọ; lá nhẹ; ting
+192|Đèn bàn, đèn giấy, phản sáng|Glow fade rồi bổ sung vùng sáng|Click nhỏ; soạt giấy; chime
+193|Bảng vẽ, bút|Stroke shrink; merge outlines animal|Sột nét; bút nối; ting
+194|Áo, nút, bìa|Circle trim; snap nút khác màu|Vải soạt; cạch; chạm
+195|Đèn giấy, màu, bàn, cốc|Light intensity ổn định; path reveal|Giấy sột; chime chuỗi; cốc chạm
+196|Cúp, nhãn hình tay|Sticker arrange; two icons share space|Cộc cúp; dính nhãn; ting
+197|Sao đất nặn, hình tròn|Crack morph to decorative line; reshape|Bụp mềm; vuốt; chime
+198|Hai sách, dải giấy|Fold split branch; snap vào hai trang|Phạch trang; gấp; khép nhẹ
+199|Hai đèn, bóng tay|Shadow overlap tạo lá; light balance|Click đèn; trượt; hush
+200|Tường ô hình, hai hình|Scale/combine thử; leave frame và pose A/B|Cộc hình; chuyển; nhịp kết êm

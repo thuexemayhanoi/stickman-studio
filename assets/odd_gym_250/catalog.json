@@ -1,0 +1,6008 @@
+[
+  {
+    "id": "OG-CHAR-001",
+    "kind": "character",
+    "name": "A / Copper",
+    "params": {
+      "body": "#a14645",
+      "accent": "#f7a07e",
+      "skin": "#f7d8a8",
+      "head": "round",
+      "height": 1.0
+    },
+    "aliases": [
+      "nhân vật",
+      "cơ thể a/b",
+      "hai nhân vật",
+      "tay"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-CHAR-002",
+    "kind": "character",
+    "name": "B / Slate",
+    "params": {
+      "body": "#315162",
+      "accent": "#80a4a6",
+      "skin": "#e9d292",
+      "head": "rounded-square",
+      "height": 1.08
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-001",
+    "kind": "background",
+    "name": "Phòng tập",
+    "params": {
+      "wall": "#f4e6cb",
+      "trim": "#d99b81",
+      "floor": "#b7a697",
+      "layout": "gym"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-002",
+    "kind": "background",
+    "name": "Phòng thí nghiệm đồ chơi",
+    "params": {
+      "wall": "#e6ebe4",
+      "trim": "#7da5a4",
+      "floor": "#b4c3bd",
+      "layout": "lab"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-003",
+    "kind": "background",
+    "name": "Góc đồ dùng",
+    "params": {
+      "wall": "#f0e4dc",
+      "trim": "#a58271",
+      "floor": "#d1baab",
+      "layout": "shelf"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-004",
+    "kind": "background",
+    "name": "Sảnh sinh hoạt",
+    "params": {
+      "wall": "#e9e1ec",
+      "trim": "#bca9bd",
+      "floor": "#b7b5ca",
+      "layout": "hall"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-005",
+    "kind": "background",
+    "name": "Sân thử thách mô hình",
+    "params": {
+      "wall": "#dce8e3",
+      "trim": "#8eb4a4",
+      "floor": "#a6bbb0",
+      "layout": "course"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-006",
+    "kind": "background",
+    "name": "Xưởng đồ chơi",
+    "params": {
+      "wall": "#f2e3c7",
+      "trim": "#b98854",
+      "floor": "#c2a788",
+      "layout": "workshop"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-007",
+    "kind": "background",
+    "name": "Bàn giải đố",
+    "params": {
+      "wall": "#e6e7ed",
+      "trim": "#929ab8",
+      "floor": "#b5bccb",
+      "layout": "puzzle"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-008",
+    "kind": "background",
+    "name": "Phòng nhịp điệu",
+    "params": {
+      "wall": "#ede0dc",
+      "trim": "#bc8686",
+      "floor": "#baacb3",
+      "layout": "rhythm"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-009",
+    "kind": "background",
+    "name": "Góc sáng tạo",
+    "params": {
+      "wall": "#faf0dd",
+      "trim": "#c19d69",
+      "floor": "#d4bea1",
+      "layout": "craft"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-BG-010",
+    "kind": "background",
+    "name": "Góc nghỉ và trưng bày",
+    "params": {
+      "wall": "#dbe7df",
+      "trim": "#85a39a",
+      "floor": "#b4c0ae",
+      "layout": "rest"
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-001",
+    "kind": "prop",
+    "name": "tạ tay",
+    "params": {
+      "slug": "dumbbell",
+      "shape": "dumbbell",
+      "variant": 0,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "tạ tay"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-002",
+    "kind": "prop",
+    "name": "thanh tạ",
+    "params": {
+      "slug": "barbell",
+      "shape": "dumbbell",
+      "variant": 1,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "thanh tạ",
+      "thanh"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-003",
+    "kind": "prop",
+    "name": "đĩa tạ",
+    "params": {
+      "slug": "plate",
+      "shape": "disc",
+      "variant": 0,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "đĩa",
+      "hai đĩa"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-004",
+    "kind": "prop",
+    "name": "cột",
+    "params": {
+      "slug": "pillar",
+      "shape": "column",
+      "variant": 0,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "cột"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-005",
+    "kind": "prop",
+    "name": "gương",
+    "params": {
+      "slug": "mirror",
+      "shape": "frame",
+      "variant": 0,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "gương"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-006",
+    "kind": "prop",
+    "name": "ghế",
+    "params": {
+      "slug": "chair",
+      "shape": "seat",
+      "variant": 0,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "ghế",
+      "hai ghế",
+      "ghế thiếu đế"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-007",
+    "kind": "prop",
+    "name": "ghế tập",
+    "params": {
+      "slug": "bench",
+      "shape": "seat",
+      "variant": 1,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "ghế tập"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-008",
+    "kind": "prop",
+    "name": "máy chạy",
+    "params": {
+      "slug": "treadmill",
+      "shape": "machine",
+      "variant": 0,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "máy chạy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-009",
+    "kind": "prop",
+    "name": "băng chuyền",
+    "params": {
+      "slug": "conveyor",
+      "shape": "machine",
+      "variant": 1,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "conveyor",
+      "dải băng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-010",
+    "kind": "prop",
+    "name": "thảm",
+    "params": {
+      "slug": "mat",
+      "shape": "sheet",
+      "variant": 0,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "thảm",
+      "sàn mềm"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-011",
+    "kind": "prop",
+    "name": "mô hình nhỏ",
+    "params": {
+      "slug": "model",
+      "shape": "toy",
+      "variant": 0,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "mô hình nhỏ",
+      "đồ chơi lắp ráp",
+      "đồ chơi",
+      "đồ chơi dài",
+      "hai mảnh đồ chơi",
+      "miếng đồ chơi"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-012",
+    "kind": "prop",
+    "name": "dây nhảy",
+    "params": {
+      "slug": "jump-rope",
+      "shape": "rope",
+      "variant": 0,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "dây nhảy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-013",
+    "kind": "prop",
+    "name": "móc",
+    "params": {
+      "slug": "hook",
+      "shape": "hook",
+      "variant": 0,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "móc",
+      "tay nắm"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-014",
+    "kind": "prop",
+    "name": "nơ",
+    "params": {
+      "slug": "bow",
+      "shape": "rope",
+      "variant": 1,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "nơ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-015",
+    "kind": "prop",
+    "name": "khăn",
+    "params": {
+      "slug": "towel",
+      "shape": "sheet",
+      "variant": 1,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "khăn",
+      "vải",
+      "vải lau"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-016",
+    "kind": "prop",
+    "name": "đối trọng",
+    "params": {
+      "slug": "weight",
+      "shape": "weight",
+      "variant": 0,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "đối trọng",
+      "đối trọng hình"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-017",
+    "kind": "prop",
+    "name": "bóng tập",
+    "params": {
+      "slug": "exercise-ball",
+      "shape": "sphere",
+      "variant": 0,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "bóng tập",
+      "bóng mềm"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-018",
+    "kind": "prop",
+    "name": "cọc tiêu",
+    "params": {
+      "slug": "cone",
+      "shape": "cone",
+      "variant": 0,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "cọc",
+      "cọc nhiều cỡ",
+      "cọc mềm"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-019",
+    "kind": "prop",
+    "name": "đệm",
+    "params": {
+      "slug": "cushion",
+      "shape": "cushion",
+      "variant": 0,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "đệm",
+      "miếng đệm",
+      "khối mềm"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-020",
+    "kind": "prop",
+    "name": "bình",
+    "params": {
+      "slug": "bottle",
+      "shape": "bottle",
+      "variant": 0,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "bình"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-021",
+    "kind": "prop",
+    "name": "cốc",
+    "params": {
+      "slug": "cup",
+      "shape": "vessel",
+      "variant": 0,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "cốc",
+      "hai cốc",
+      "cốc nhiều cỡ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-022",
+    "kind": "prop",
+    "name": "chậu cây",
+    "params": {
+      "slug": "plant",
+      "shape": "plant",
+      "variant": 0,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "chậu cây",
+      "chậu mầm",
+      "cây non",
+      "mầm"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-023",
+    "kind": "prop",
+    "name": "tủ",
+    "params": {
+      "slug": "locker",
+      "shape": "cabinet",
+      "variant": 0,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "tủ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-024",
+    "kind": "prop",
+    "name": "cửa",
+    "params": {
+      "slug": "door",
+      "shape": "door",
+      "variant": 0,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "cửa",
+      "hai cánh cửa",
+      "cửa co",
+      "cửa đồ chơi"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-025",
+    "kind": "prop",
+    "name": "dây đàn hồi",
+    "params": {
+      "slug": "elastic-band",
+      "shape": "rope",
+      "variant": 2,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "dây đàn hồi",
+      "ba dây đàn hồi"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-026",
+    "kind": "prop",
+    "name": "dụng cụ đồ chơi",
+    "params": {
+      "slug": "tool-set",
+      "shape": "tool",
+      "variant": 0,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "dụng cụ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-027",
+    "kind": "prop",
+    "name": "đồng hồ",
+    "params": {
+      "slug": "clock",
+      "shape": "clock",
+      "variant": 0,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "đồng hồ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-028",
+    "kind": "prop",
+    "name": "khối thử",
+    "params": {
+      "slug": "test-block",
+      "shape": "block",
+      "variant": 0,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "vật thử",
+      "đồ thử",
+      "vật mốc",
+      "đồ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-029",
+    "kind": "prop",
+    "name": "giày",
+    "params": {
+      "slug": "shoe",
+      "shape": "shoe",
+      "variant": 0,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "giày",
+      "ba giày",
+      "giày dấu riêng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-030",
+    "kind": "prop",
+    "name": "phấn",
+    "params": {
+      "slug": "chalk",
+      "shape": "chalk",
+      "variant": 0,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "bột phấn",
+      "phấn",
+      "hộp phấn"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-031",
+    "kind": "prop",
+    "name": "quạt",
+    "params": {
+      "slug": "fan",
+      "shape": "fan",
+      "variant": 0,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "quạt"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-032",
+    "kind": "prop",
+    "name": "xe đạp tập",
+    "params": {
+      "slug": "exercise-bike",
+      "shape": "bike",
+      "variant": 0,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "xe đạp tập"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-033",
+    "kind": "prop",
+    "name": "găng",
+    "params": {
+      "slug": "glove",
+      "shape": "glove",
+      "variant": 0,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "găng",
+      "hai găng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-034",
+    "kind": "prop",
+    "name": "tay cầm",
+    "params": {
+      "slug": "grip",
+      "shape": "grip",
+      "variant": 0,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "tay cầm"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-035",
+    "kind": "prop",
+    "name": "dây",
+    "params": {
+      "slug": "cord",
+      "shape": "rope",
+      "variant": 3,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "dây",
+      "dây treo",
+      "dây giày"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-036",
+    "kind": "prop",
+    "name": "kệ",
+    "params": {
+      "slug": "shelf",
+      "shape": "cabinet",
+      "variant": 1,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "kệ",
+      "giá",
+      "giá đựng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-037",
+    "kind": "prop",
+    "name": "giọt nước",
+    "params": {
+      "slug": "drop",
+      "shape": "drop",
+      "variant": 0,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "giọt nước",
+      "giọt mưa"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-038",
+    "kind": "prop",
+    "name": "trục",
+    "params": {
+      "slug": "axle",
+      "shape": "axle",
+      "variant": 0,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "trục"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-039",
+    "kind": "prop",
+    "name": "cờ",
+    "params": {
+      "slug": "flag",
+      "shape": "flag",
+      "variant": 0,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "cờ",
+      "dây đích"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-040",
+    "kind": "prop",
+    "name": "bảng",
+    "params": {
+      "slug": "board",
+      "shape": "board",
+      "variant": 0,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "bảng hình",
+      "bảng",
+      "bảng vẽ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-041",
+    "kind": "prop",
+    "name": "vạch và dấu",
+    "params": {
+      "slug": "mark",
+      "shape": "mark",
+      "variant": 0,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "vạch",
+      "hai vạch sàn",
+      "vạch sàn",
+      "dấu",
+      "dấu màu",
+      "bốn dấu",
+      "các dấu tròn",
+      "nét",
+      "nét vẽ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-042",
+    "kind": "prop",
+    "name": "giỏ",
+    "params": {
+      "slug": "basket",
+      "shape": "basket",
+      "variant": 0,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "giỏ",
+      "hai giỏ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-043",
+    "kind": "prop",
+    "name": "lông vũ",
+    "params": {
+      "slug": "feather",
+      "shape": "feather",
+      "variant": 0,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "lông vũ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-044",
+    "kind": "prop",
+    "name": "cân",
+    "params": {
+      "slug": "balance",
+      "shape": "balance",
+      "variant": 0,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "cân"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-045",
+    "kind": "prop",
+    "name": "hộp",
+    "params": {
+      "slug": "box",
+      "shape": "box",
+      "variant": 0,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "hộp",
+      "hộp nhiều cỡ",
+      "hộp lớn",
+      "hộp chung",
+      "ba hộp",
+      "bốn hộp",
+      "hộp xốp",
+      "kiện"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-046",
+    "kind": "prop",
+    "name": "ô sàn",
+    "params": {
+      "slug": "tile",
+      "shape": "tile",
+      "variant": 0,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "ô sàn",
+      "hai ô",
+      "ô màu",
+      "ô quay",
+      "ô lớn",
+      "ô gỗ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-047",
+    "kind": "prop",
+    "name": "tường đàn hồi",
+    "params": {
+      "slug": "elastic-wall",
+      "shape": "wall",
+      "variant": 0,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "tường đàn hồi",
+      "tường",
+      "tường ô hình",
+      "góc"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-048",
+    "kind": "prop",
+    "name": "giấy",
+    "params": {
+      "slug": "paper",
+      "shape": "paper",
+      "variant": 0,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "giấy",
+      "mảnh giấy",
+      "tờ giấy",
+      "giấy mềm",
+      "mẩu giấy",
+      "dải giấy",
+      "ba giấy màu"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-049",
+    "kind": "prop",
+    "name": "phễu",
+    "params": {
+      "slug": "funnel",
+      "shape": "funnel",
+      "variant": 0,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "phễu"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-050",
+    "kind": "prop",
+    "name": "bóng",
+    "params": {
+      "slug": "ball",
+      "shape": "sphere",
+      "variant": 1,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "bóng",
+      "hai quả cầu",
+      "hai cầu",
+      "quả cầu",
+      "bóng hai màu"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-051",
+    "kind": "prop",
+    "name": "chậu",
+    "params": {
+      "slug": "pot",
+      "shape": "vessel",
+      "variant": 1,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "chậu"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-052",
+    "kind": "prop",
+    "name": "dấu chân",
+    "params": {
+      "slug": "footprint",
+      "shape": "footprint",
+      "variant": 0,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "dấu chân",
+      "dấu bước"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-053",
+    "kind": "prop",
+    "name": "bong bóng",
+    "params": {
+      "slug": "bubble",
+      "shape": "sphere",
+      "variant": 2,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "bong bóng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-054",
+    "kind": "prop",
+    "name": "bóng bàn",
+    "params": {
+      "slug": "pingpong",
+      "shape": "sphere",
+      "variant": 3,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "bóng bàn"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-055",
+    "kind": "prop",
+    "name": "nam châm",
+    "params": {
+      "slug": "magnet",
+      "shape": "magnet",
+      "variant": 0,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "nam châm"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-056",
+    "kind": "prop",
+    "name": "hình khối",
+    "params": {
+      "slug": "cube",
+      "shape": "block",
+      "variant": 1,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "hình khối",
+      "khối hai mặt"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-057",
+    "kind": "prop",
+    "name": "bi",
+    "params": {
+      "slug": "marble",
+      "shape": "sphere",
+      "variant": 4,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "bi"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-058",
+    "kind": "prop",
+    "name": "máy rung",
+    "params": {
+      "slug": "vibrator",
+      "shape": "machine",
+      "variant": 2,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "máy rung"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-059",
+    "kind": "prop",
+    "name": "bản đồ giấy",
+    "params": {
+      "slug": "map",
+      "shape": "paper",
+      "variant": 1,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "bản đồ giấy",
+      "bản đồ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-060",
+    "kind": "prop",
+    "name": "tam giác",
+    "params": {
+      "slug": "triangle",
+      "shape": "polygon",
+      "variant": 0,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "tam giác",
+      "nửa hình"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-061",
+    "kind": "prop",
+    "name": "hình tròn",
+    "params": {
+      "slug": "circle",
+      "shape": "disc",
+      "variant": 1,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "tròn",
+      "hình tròn",
+      "vòng tròn"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-062",
+    "kind": "prop",
+    "name": "bóng xốp",
+    "params": {
+      "slug": "foam-ball",
+      "shape": "sphere",
+      "variant": 5,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "bóng xốp"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-063",
+    "kind": "prop",
+    "name": "chổi",
+    "params": {
+      "slug": "broom",
+      "shape": "broom",
+      "variant": 0,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "chổi"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-064",
+    "kind": "prop",
+    "name": "mũ",
+    "params": {
+      "slug": "hat",
+      "shape": "hat",
+      "variant": 0,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "mũ",
+      "hai mũ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-065",
+    "kind": "prop",
+    "name": "bút chì",
+    "params": {
+      "slug": "pencil",
+      "shape": "pencil",
+      "variant": 0,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "bút chì"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-066",
+    "kind": "prop",
+    "name": "ba lô",
+    "params": {
+      "slug": "backpack",
+      "shape": "bag",
+      "variant": 0,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "ba lô",
+      "túi"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-067",
+    "kind": "prop",
+    "name": "bọt biển",
+    "params": {
+      "slug": "sponge",
+      "shape": "cushion",
+      "variant": 1,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "bọt biển"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-068",
+    "kind": "prop",
+    "name": "giọt màu",
+    "params": {
+      "slug": "dye-drop",
+      "shape": "drop",
+      "variant": 1,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "giọt màu",
+      "màu"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-069",
+    "kind": "prop",
+    "name": "tất",
+    "params": {
+      "slug": "sock",
+      "shape": "sock",
+      "variant": 0,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "tất"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-070",
+    "kind": "prop",
+    "name": "cục chặn",
+    "params": {
+      "slug": "wedge",
+      "shape": "wedge",
+      "variant": 0,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "cục chặn",
+      "khối nghiêng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-071",
+    "kind": "prop",
+    "name": "ngăn kéo",
+    "params": {
+      "slug": "drawer",
+      "shape": "cabinet",
+      "variant": 2,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "ngăn kéo"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-072",
+    "kind": "prop",
+    "name": "hộp băng",
+    "params": {
+      "slug": "tape",
+      "shape": "tape",
+      "variant": 0,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "hộp băng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-073",
+    "kind": "prop",
+    "name": "tẩy",
+    "params": {
+      "slug": "eraser",
+      "shape": "block",
+      "variant": 2,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "tẩy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-074",
+    "kind": "prop",
+    "name": "bút",
+    "params": {
+      "slug": "pen",
+      "shape": "pencil",
+      "variant": 1,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "bút"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-075",
+    "kind": "prop",
+    "name": "lọ",
+    "params": {
+      "slug": "jar",
+      "shape": "bottle",
+      "variant": 1,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "lọ",
+      "nắp"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-076",
+    "kind": "prop",
+    "name": "lịch",
+    "params": {
+      "slug": "calendar",
+      "shape": "calendar",
+      "variant": 0,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "lịch"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-077",
+    "kind": "prop",
+    "name": "áo",
+    "params": {
+      "slug": "coat",
+      "shape": "coat",
+      "variant": 0,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "áo",
+      "vật có khóa"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-078",
+    "kind": "prop",
+    "name": "thước",
+    "params": {
+      "slug": "ruler",
+      "shape": "ruler",
+      "variant": 0,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "thước nhỏ/lớn"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-079",
+    "kind": "prop",
+    "name": "bức vẽ",
+    "params": {
+      "slug": "picture",
+      "shape": "frame",
+      "variant": 1,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "bức vẽ",
+      "tranh",
+      "hình vẽ",
+      "hình"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-080",
+    "kind": "prop",
+    "name": "đèn pin",
+    "params": {
+      "slug": "flashlight",
+      "shape": "light",
+      "variant": 0,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "đèn pin"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-081",
+    "kind": "prop",
+    "name": "công tắc",
+    "params": {
+      "slug": "switch",
+      "shape": "button",
+      "variant": 0,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "công tắc"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-082",
+    "kind": "prop",
+    "name": "cọ",
+    "params": {
+      "slug": "brush",
+      "shape": "brush",
+      "variant": 0,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "cọ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-083",
+    "kind": "prop",
+    "name": "huy hiệu",
+    "params": {
+      "slug": "medal",
+      "shape": "medal",
+      "variant": 0,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "huy hiệu",
+      "huy hiệu nhỏ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-084",
+    "kind": "prop",
+    "name": "khung tranh",
+    "params": {
+      "slug": "frame",
+      "shape": "frame",
+      "variant": 2,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "khung tranh",
+      "khung ảnh",
+      "khung",
+      "hai khung"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-085",
+    "kind": "prop",
+    "name": "nhãn",
+    "params": {
+      "slug": "sticker",
+      "shape": "paper",
+      "variant": 2,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "nhãn",
+      "hai nhãn",
+      "nhãn hình tay",
+      "ghi chú"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-086",
+    "kind": "prop",
+    "name": "cúp",
+    "params": {
+      "slug": "trophy",
+      "shape": "trophy",
+      "variant": 0,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "cúp"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-087",
+    "kind": "prop",
+    "name": "bục",
+    "params": {
+      "slug": "podium",
+      "shape": "podium",
+      "variant": 0,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "bục"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-088",
+    "kind": "prop",
+    "name": "dấu tay",
+    "params": {
+      "slug": "hand-mark",
+      "shape": "hand",
+      "variant": 0,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "dấu tay"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-089",
+    "kind": "prop",
+    "name": "hộp quà",
+    "params": {
+      "slug": "gift",
+      "shape": "box",
+      "variant": 1,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "hộp quà",
+      "quà",
+      "hai vật quà"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-090",
+    "kind": "prop",
+    "name": "gậy mềm",
+    "params": {
+      "slug": "soft-rod",
+      "shape": "axle",
+      "variant": 1,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "gậy mềm",
+      "que"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-091",
+    "kind": "prop",
+    "name": "quai màu",
+    "params": {
+      "slug": "strap",
+      "shape": "rope",
+      "variant": 4,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "quai màu"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-092",
+    "kind": "prop",
+    "name": "kèn",
+    "params": {
+      "slug": "horn",
+      "shape": "horn",
+      "variant": 0,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "kèn"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-093",
+    "kind": "prop",
+    "name": "đèn nhỏ",
+    "params": {
+      "slug": "mini-light",
+      "shape": "light",
+      "variant": 1,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "đèn nhỏ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-094",
+    "kind": "prop",
+    "name": "khăn giấy",
+    "params": {
+      "slug": "tissue",
+      "shape": "paper",
+      "variant": 3,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "khăn giấy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-095",
+    "kind": "prop",
+    "name": "bàn",
+    "params": {
+      "slug": "table",
+      "shape": "seat",
+      "variant": 2,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "bàn"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-096",
+    "kind": "prop",
+    "name": "vòng nhỏ",
+    "params": {
+      "slug": "ring",
+      "shape": "ring",
+      "variant": 0,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "vòng nhỏ",
+      "vòng lớn"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-097",
+    "kind": "prop",
+    "name": "đèn",
+    "params": {
+      "slug": "lamp",
+      "shape": "light",
+      "variant": 2,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "đèn",
+      "hai đèn",
+      "đèn bàn",
+      "nguồn sáng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-098",
+    "kind": "prop",
+    "name": "màn phản sáng",
+    "params": {
+      "slug": "reflector",
+      "shape": "frame",
+      "variant": 3,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "màn phản sáng",
+      "phản sáng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-099",
+    "kind": "prop",
+    "name": "ván",
+    "params": {
+      "slug": "plank",
+      "shape": "plank",
+      "variant": 0,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "ba ván"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-100",
+    "kind": "prop",
+    "name": "bờ mô hình",
+    "params": {
+      "slug": "shore",
+      "shape": "platform",
+      "variant": 0,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "hai bờ",
+      "đảo",
+      "bến"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-101",
+    "kind": "prop",
+    "name": "bậc",
+    "params": {
+      "slug": "step",
+      "shape": "podium",
+      "variant": 1,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "bậc"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-102",
+    "kind": "prop",
+    "name": "khối xốp",
+    "params": {
+      "slug": "foam-block",
+      "shape": "block",
+      "variant": 3,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "khối xốp"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-103",
+    "kind": "prop",
+    "name": "nút",
+    "params": {
+      "slug": "push-button",
+      "shape": "button",
+      "variant": 1,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "nút",
+      "hai nút"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-104",
+    "kind": "prop",
+    "name": "cổng",
+    "params": {
+      "slug": "gate",
+      "shape": "door",
+      "variant": 1,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "cổng",
+      "khung cửa"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-105",
+    "kind": "prop",
+    "name": "mũi tên",
+    "params": {
+      "slug": "arrow",
+      "shape": "arrow",
+      "variant": 0,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "mũi tên",
+      "ba đoạn mũi tên"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-106",
+    "kind": "prop",
+    "name": "dốc",
+    "params": {
+      "slug": "ramp",
+      "shape": "wedge",
+      "variant": 1,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "dốc",
+      "dốc vòng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-107",
+    "kind": "prop",
+    "name": "chìa",
+    "params": {
+      "slug": "key",
+      "shape": "key",
+      "variant": 0,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "chìa",
+      "hai chìa",
+      "khóa mô hình"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-108",
+    "kind": "prop",
+    "name": "ổ đồ chơi",
+    "params": {
+      "slug": "socket",
+      "shape": "button",
+      "variant": 2,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "ổ",
+      "hai ổ",
+      "ba phích đồ chơi"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-109",
+    "kind": "prop",
+    "name": "con lăn",
+    "params": {
+      "slug": "roller",
+      "shape": "axle",
+      "variant": 2,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "con lăn"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-110",
+    "kind": "prop",
+    "name": "hầm cong",
+    "params": {
+      "slug": "tunnel",
+      "shape": "door",
+      "variant": 2,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "hầm cong",
+      "khe",
+      "ba khe"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-111",
+    "kind": "prop",
+    "name": "mảnh ghép",
+    "params": {
+      "slug": "piece",
+      "shape": "puzzle",
+      "variant": 0,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "mảnh",
+      "mảnh đồ",
+      "mảnh ghép",
+      "mảnh puzzle",
+      "vuông khuyết"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-112",
+    "kind": "prop",
+    "name": "bảng điều khiển",
+    "params": {
+      "slug": "control-panel",
+      "shape": "board",
+      "variant": 1,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "bảng điều khiển"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-113",
+    "kind": "prop",
+    "name": "máy",
+    "params": {
+      "slug": "generic-machine",
+      "shape": "machine",
+      "variant": 3,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "máy",
+      "máy gấp",
+      "máy dấu"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-114",
+    "kind": "prop",
+    "name": "robot",
+    "params": {
+      "slug": "robot",
+      "shape": "robot",
+      "variant": 0,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "robot"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-115",
+    "kind": "prop",
+    "name": "ngăn bóng",
+    "params": {
+      "slug": "ball-bin",
+      "shape": "basket",
+      "variant": 1,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "ngăn bóng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-116",
+    "kind": "prop",
+    "name": "hộp snack mô hình",
+    "params": {
+      "slug": "snack-box",
+      "shape": "box",
+      "variant": 2,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "hộp snack mô hình"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-117",
+    "kind": "prop",
+    "name": "bánh răng",
+    "params": {
+      "slug": "gear",
+      "shape": "gear",
+      "variant": 0,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "bánh răng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-118",
+    "kind": "prop",
+    "name": "cẩu giấy",
+    "params": {
+      "slug": "paper-crane",
+      "shape": "origami",
+      "variant": 0,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "cẩu giấy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-119",
+    "kind": "prop",
+    "name": "đĩa quay",
+    "params": {
+      "slug": "turntable",
+      "shape": "disc",
+      "variant": 2,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "đĩa quay"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-120",
+    "kind": "prop",
+    "name": "xe đẩy",
+    "params": {
+      "slug": "cart",
+      "shape": "vehicle",
+      "variant": 0,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "xe",
+      "xe đẩy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-121",
+    "kind": "prop",
+    "name": "ống giấy",
+    "params": {
+      "slug": "tube",
+      "shape": "axle",
+      "variant": 3,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "ống giấy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-122",
+    "kind": "prop",
+    "name": "thang đồ chơi",
+    "params": {
+      "slug": "elevator",
+      "shape": "cabinet",
+      "variant": 3,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "thang đồ chơi"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-123",
+    "kind": "prop",
+    "name": "bánh",
+    "params": {
+      "slug": "wheel",
+      "shape": "wheel",
+      "variant": 0,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "bánh"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-124",
+    "kind": "prop",
+    "name": "biểu tượng",
+    "params": {
+      "slug": "symbol",
+      "shape": "polygon",
+      "variant": 1,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "biểu tượng",
+      "dãy hình màu",
+      "hai hình",
+      "hai hình đen"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-125",
+    "kind": "prop",
+    "name": "bìa",
+    "params": {
+      "slug": "cardboard",
+      "shape": "paper",
+      "variant": 4,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "bìa",
+      "ba bìa lỗ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-126",
+    "kind": "prop",
+    "name": "hình nhà",
+    "params": {
+      "slug": "house",
+      "shape": "house",
+      "variant": 0,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "hình nhà"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-127",
+    "kind": "prop",
+    "name": "lưới",
+    "params": {
+      "slug": "grid",
+      "shape": "board",
+      "variant": 2,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "lưới",
+      "bảng ô sáng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-128",
+    "kind": "prop",
+    "name": "trống nhỏ",
+    "params": {
+      "slug": "drum",
+      "shape": "drum",
+      "variant": 0,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "trống nhỏ",
+      "bộ gõ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-129",
+    "kind": "prop",
+    "name": "con lắc",
+    "params": {
+      "slug": "pendulum",
+      "shape": "pendulum",
+      "variant": 0,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "con lắc"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-130",
+    "kind": "prop",
+    "name": "dấu nốt",
+    "params": {
+      "slug": "music-note",
+      "shape": "note",
+      "variant": 0,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "dấu nốt",
+      "bảng nốt"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-131",
+    "kind": "prop",
+    "name": "tam giác gõ",
+    "params": {
+      "slug": "triangle-chime",
+      "shape": "triangle",
+      "variant": 0,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "tam giác gõ"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-132",
+    "kind": "prop",
+    "name": "quạt giấy",
+    "params": {
+      "slug": "paper-fan",
+      "shape": "fan",
+      "variant": 1,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "hai quạt giấy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-133",
+    "kind": "prop",
+    "name": "hộp nhạc",
+    "params": {
+      "slug": "music-box",
+      "shape": "box",
+      "variant": 3,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "hộp nhạc đồ chơi"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-134",
+    "kind": "prop",
+    "name": "xu đồ chơi",
+    "params": {
+      "slug": "coin",
+      "shape": "disc",
+      "variant": 3,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "xu đồ chơi"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-135",
+    "kind": "prop",
+    "name": "heo đất",
+    "params": {
+      "slug": "piggy-bank",
+      "shape": "pig",
+      "variant": 0,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "heo đất"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-136",
+    "kind": "prop",
+    "name": "giấy hình động vật",
+    "params": {
+      "slug": "paper-animal",
+      "shape": "origami",
+      "variant": 1,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "hai giấy hình động vật"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-137",
+    "kind": "prop",
+    "name": "bánh mô hình",
+    "params": {
+      "slug": "sandwich",
+      "shape": "sandwich",
+      "variant": 0,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "bánh mô hình"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-138",
+    "kind": "prop",
+    "name": "tai nghe mô hình",
+    "params": {
+      "slug": "earbuds",
+      "shape": "earbuds",
+      "variant": 0,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "tai nghe mô hình"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-139",
+    "kind": "prop",
+    "name": "thuyền giấy",
+    "params": {
+      "slug": "paper-boat",
+      "shape": "origami",
+      "variant": 2,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "thuyền giấy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-140",
+    "kind": "prop",
+    "name": "sách",
+    "params": {
+      "slug": "book",
+      "shape": "book",
+      "variant": 0,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "sách",
+      "hai sách",
+      "hình gáy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-141",
+    "kind": "prop",
+    "name": "kính",
+    "params": {
+      "slug": "glasses",
+      "shape": "glasses",
+      "variant": 0,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "kính"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-142",
+    "kind": "prop",
+    "name": "cuộn nhãn",
+    "params": {
+      "slug": "label-roll",
+      "shape": "tape",
+      "variant": 1,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "cuộn nhãn"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-143",
+    "kind": "prop",
+    "name": "giấy nhăn",
+    "params": {
+      "slug": "crumpled-paper",
+      "shape": "paper",
+      "variant": 5,
+      "color": "#66917c"
+    },
+    "aliases": [
+      "giấy nhăn"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-144",
+    "kind": "prop",
+    "name": "ruy băng",
+    "params": {
+      "slug": "ribbon",
+      "shape": "rope",
+      "variant": 5,
+      "color": "#a58cc3"
+    },
+    "aliases": [
+      "ruy băng"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-145",
+    "kind": "prop",
+    "name": "sao giấy",
+    "params": {
+      "slug": "paper-star",
+      "shape": "star",
+      "variant": 0,
+      "color": "#77a8a2"
+    },
+    "aliases": [
+      "sao giấy",
+      "sao đất nặn"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-146",
+    "kind": "prop",
+    "name": "chim giấy",
+    "params": {
+      "slug": "paper-bird",
+      "shape": "origami",
+      "variant": 3,
+      "color": "#e5a246"
+    },
+    "aliases": [
+      "chim giấy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-147",
+    "kind": "prop",
+    "name": "xe buýt mô hình",
+    "params": {
+      "slug": "toy-bus",
+      "shape": "vehicle",
+      "variant": 1,
+      "color": "#b76461"
+    },
+    "aliases": [
+      "xe buýt mô hình"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-148",
+    "kind": "prop",
+    "name": "phong thư",
+    "params": {
+      "slug": "envelope",
+      "shape": "paper",
+      "variant": 6,
+      "color": "#719bb0"
+    },
+    "aliases": [
+      "phong thư"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-149",
+    "kind": "prop",
+    "name": "diều giấy",
+    "params": {
+      "slug": "kite",
+      "shape": "kite",
+      "variant": 0,
+      "color": "#c98760"
+    },
+    "aliases": [
+      "diều giấy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-PROP-150",
+    "kind": "prop",
+    "name": "đèn giấy",
+    "params": {
+      "slug": "paper-lamp",
+      "shape": "light",
+      "variant": 3,
+      "color": "#a99aa8"
+    },
+    "aliases": [
+      "đèn giấy"
+    ],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-001",
+    "kind": "motion",
+    "name": "point",
+    "params": {
+      "duration": 0.87,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -33.6,
+            4.2,
+            23.2,
+            9.2,
+            -22.4,
+            0.0,
+            21.4,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            0,
+            5,
+            -12,
+            9,
+            64,
+            -16,
+            -20,
+            0,
+            25,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            0.0,
+            0.8,
+            -27.12,
+            5.64,
+            35.44,
+            1.64,
+            -21.68,
+            0.0,
+            22.48,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-002",
+    "kind": "motion",
+    "name": "reach",
+    "params": {
+      "duration": 1.04,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            -1.6,
+            -0.2,
+            -2.4,
+            -35.0,
+            3.4,
+            22.8,
+            6.0,
+            -21.4,
+            0.0,
+            20.4,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            8,
+            1,
+            12,
+            -5,
+            13,
+            66,
+            0,
+            -25,
+            0,
+            30,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            1.28,
+            0.16,
+            1.92,
+            -26.0,
+            6.28,
+            35.76,
+            4.2,
+            -22.48,
+            0.0,
+            23.28,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-003",
+    "kind": "motion",
+    "name": "push",
+    "params": {
+      "duration": 1.21,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            -2.0,
+            -1.6,
+            -4.0,
+            -43.0,
+            8.4,
+            23.6,
+            8.0,
+            -20.0,
+            0.0,
+            19.2,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            10,
+            8,
+            20,
+            35,
+            -12,
+            62,
+            -10,
+            -32,
+            0,
+            36,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            1.6,
+            1.28,
+            3.2,
+            -19.6,
+            2.28,
+            35.12,
+            2.6,
+            -23.6,
+            0.0,
+            24.24,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-004",
+    "kind": "motion",
+    "name": "pull",
+    "params": {
+      "duration": 1.38,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            2.4,
+            -1.6,
+            4.0,
+            -24.8,
+            5.8,
+            41.0,
+            4.4,
+            -19.6,
+            0.0,
+            18.8,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            -12,
+            8,
+            -20,
+            -56,
+            1,
+            -25,
+            8,
+            -34,
+            0,
+            38,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            -1.92,
+            1.28,
+            -3.2,
+            -34.16,
+            4.36,
+            21.2,
+            5.48,
+            -23.92,
+            0.0,
+            24.56,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-005",
+    "kind": "motion",
+    "name": "lift",
+    "params": {
+      "duration": 0.7,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            -2.0,
+            0.0,
+            -29.2,
+            13.8,
+            29.0,
+            13.8,
+            -20.4,
+            0.0,
+            20.4,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            10,
+            0,
+            -34,
+            -39,
+            35,
+            -39,
+            -30,
+            0,
+            30,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            1.6,
+            0.0,
+            -30.64,
+            -2.04,
+            30.8,
+            -2.04,
+            -23.28,
+            0.0,
+            23.28,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-006",
+    "kind": "motion",
+    "name": "carry",
+    "params": {
+      "duration": 0.87,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            -0.6,
+            0.0,
+            -0.8,
+            -28.8,
+            3.0,
+            29.0,
+            3.0,
+            -21.4,
+            0.0,
+            21.4,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            3,
+            0,
+            4,
+            -36,
+            15,
+            35,
+            15,
+            -25,
+            0,
+            25,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.48,
+            0.0,
+            0.64,
+            -30.96,
+            6.6,
+            30.8,
+            6.6,
+            -22.48,
+            0.0,
+            22.48,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-007",
+    "kind": "motion",
+    "name": "shrug",
+    "params": {
+      "duration": 1.04,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            0.0,
+            0.0,
+            -24.4,
+            10.0,
+            24.4,
+            10.0,
+            -21.8,
+            0.0,
+            21.8,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            0,
+            0,
+            -58,
+            -20,
+            58,
+            -20,
+            -23,
+            0,
+            23,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            0.0,
+            0.0,
+            -34.48,
+            1.0,
+            34.48,
+            1.0,
+            -22.16,
+            0.0,
+            22.16,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-008",
+    "kind": "motion",
+    "name": "wave",
+    "params": {
+      "duration": 1.21,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            0.0,
+            -1.0,
+            -32.0,
+            3.6,
+            26.4,
+            17.2,
+            -22.0,
+            0.0,
+            22.0,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            0,
+            5,
+            -20,
+            12,
+            48,
+            -56,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            0.0,
+            0.8,
+            -28.4,
+            6.12,
+            32.88,
+            -4.76,
+            -22.0,
+            0.0,
+            22.0,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-009",
+    "kind": "motion",
+    "name": "bow",
+    "params": {
+      "duration": 1.38,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            -1.6,
+            -5.6,
+            -32.0,
+            3.2,
+            32.0,
+            2.8,
+            -22.0,
+            0.0,
+            22.0,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            8,
+            28,
+            -20,
+            14,
+            20,
+            16,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            1.28,
+            4.48,
+            -28.4,
+            6.44,
+            28.4,
+            6.76,
+            -22.0,
+            0.0,
+            22.0,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-010",
+    "kind": "motion",
+    "name": "sit",
+    "params": {
+      "duration": 0.7,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            -6.0,
+            1.8,
+            -32.0,
+            0.8,
+            32.0,
+            0.8,
+            -17.4,
+            0.0,
+            16.8,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            30,
+            -9,
+            -20,
+            26,
+            20,
+            26,
+            -45,
+            0,
+            48,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            4.8,
+            -1.44,
+            -28.4,
+            8.36,
+            28.4,
+            8.36,
+            -25.68,
+            0.0,
+            26.16,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-011",
+    "kind": "motion",
+    "name": "squat",
+    "params": {
+      "duration": 0.87,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            -5.4,
+            -3.0,
+            -29.0,
+            7.2,
+            29.0,
+            7.2,
+            -19.4,
+            0.0,
+            19.4,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            27,
+            15,
+            -35,
+            -6,
+            35,
+            -6,
+            -35,
+            0,
+            35,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            4.32,
+            2.4,
+            -30.8,
+            3.24,
+            30.8,
+            3.24,
+            -24.08,
+            0.0,
+            24.08,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-012",
+    "kind": "motion",
+    "name": "hop",
+    "params": {
+      "duration": 1.04,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            5.6,
+            0.0,
+            -28.6,
+            9.6,
+            28.6,
+            9.6,
+            -23.0,
+            5.2,
+            23.0,
+            5.2
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            -28,
+            0,
+            -37,
+            -18,
+            37,
+            -18,
+            -17,
+            -26,
+            17,
+            -26
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            -4.48,
+            0.0,
+            -31.12,
+            1.32,
+            31.12,
+            1.32,
+            -21.2,
+            -4.16,
+            21.2,
+            -4.16
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-013",
+    "kind": "motion",
+    "name": "step-left",
+    "params": {
+      "duration": 1.21,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            3.6,
+            0.0,
+            1.2,
+            -28.8,
+            5.2,
+            30.0,
+            5.2,
+            -18.4,
+            1.8,
+            25.8,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            -18,
+            0,
+            -6,
+            -36,
+            4,
+            30,
+            4,
+            -40,
+            -9,
+            3,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            -2.88,
+            0.0,
+            -0.96,
+            -30.96,
+            4.84,
+            30.0,
+            4.84,
+            -24.88,
+            -1.44,
+            18.96,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-014",
+    "kind": "motion",
+    "name": "step-right",
+    "params": {
+      "duration": 1.38,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            -3.6,
+            0.0,
+            -1.2,
+            -30.0,
+            5.2,
+            28.8,
+            5.2,
+            -25.8,
+            0.0,
+            18.4,
+            1.8
+          ]
+        ],
+        [
+          0.53,
+          [
+            18,
+            0,
+            6,
+            -30,
+            4,
+            36,
+            4,
+            -3,
+            0,
+            40,
+            -9
+          ]
+        ],
+        [
+          0.8,
+          [
+            2.88,
+            0.0,
+            0.96,
+            -30.0,
+            4.84,
+            30.96,
+            4.84,
+            -18.96,
+            0.0,
+            24.88,
+            -1.44
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-015",
+    "kind": "motion",
+    "name": "tiptoe",
+    "params": {
+      "duration": 0.7,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            1.6,
+            -1.4,
+            -30.2,
+            6.8,
+            30.2,
+            6.8,
+            -23.4,
+            1.4,
+            23.4,
+            1.4
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            -8,
+            7,
+            -29,
+            -4,
+            29,
+            -4,
+            -15,
+            -7,
+            15,
+            -7
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            -1.28,
+            1.12,
+            -29.84,
+            3.56,
+            29.84,
+            3.56,
+            -20.88,
+            -1.12,
+            20.88,
+            -1.12
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-016",
+    "kind": "motion",
+    "name": "stumble",
+    "params": {
+      "duration": 0.87,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            -2.8,
+            -1.0,
+            -5.0,
+            -26.0,
+            11.6,
+            26.0,
+            10.0,
+            -20.4,
+            0.0,
+            18.0,
+            2.6
+          ]
+        ],
+        [
+          0.53,
+          [
+            14,
+            5,
+            25,
+            -50,
+            -28,
+            50,
+            -20,
+            -30,
+            0,
+            42,
+            -13
+          ]
+        ],
+        [
+          0.8,
+          [
+            2.24,
+            0.8,
+            4.0,
+            -33.2,
+            -0.28,
+            33.2,
+            1.0,
+            -23.28,
+            0.0,
+            25.2,
+            -2.08
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-017",
+    "kind": "motion",
+    "name": "clap",
+    "params": {
+      "duration": 1.04,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            0.0,
+            -0.2,
+            -35.6,
+            7.8,
+            35.6,
+            7.8,
+            -22.0,
+            0.0,
+            22.0,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            0,
+            1,
+            -2,
+            -9,
+            2,
+            -9,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            0.0,
+            0.16,
+            -25.52,
+            2.76,
+            25.52,
+            2.76,
+            -22.0,
+            0.0,
+            22.0,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-018",
+    "kind": "motion",
+    "name": "high-five",
+    "params": {
+      "duration": 1.21,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            -0.6,
+            0.0,
+            -1.4,
+            -30.0,
+            3.0,
+            26.6,
+            16.6,
+            -22.0,
+            0.0,
+            21.4,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            3,
+            0,
+            7,
+            -30,
+            15,
+            47,
+            -53,
+            -22,
+            0,
+            25,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.48,
+            0.0,
+            1.12,
+            -30.0,
+            6.6,
+            32.72,
+            -4.28,
+            -22.0,
+            0.0,
+            22.48,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-019",
+    "kind": "motion",
+    "name": "look-down",
+    "params": {
+      "duration": 1.38,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            -0.4,
+            -2.6,
+            -31.6,
+            2.2,
+            31.2,
+            2.8,
+            -22.0,
+            0.0,
+            22.0,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            2,
+            13,
+            -22,
+            19,
+            24,
+            16,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            0.32,
+            2.08,
+            -28.72,
+            7.24,
+            29.04,
+            6.76,
+            -22.0,
+            0.0,
+            22.0,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-020",
+    "kind": "motion",
+    "name": "think",
+    "params": {
+      "duration": 0.7,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            0.0,
+            0.8,
+            -28.8,
+            3.6,
+            33.6,
+            15.2,
+            -22.6,
+            0.0,
+            22.6,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            0,
+            -4,
+            -36,
+            12,
+            12,
+            -46,
+            -19,
+            0,
+            19,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            0.0,
+            -0.64,
+            -30.96,
+            6.12,
+            27.12,
+            -3.16,
+            -21.52,
+            0.0,
+            21.52,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-021",
+    "kind": "motion",
+    "name": "surprise",
+    "params": {
+      "duration": 0.87,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            1.0,
+            1.8,
+            -24.8,
+            13.6,
+            24.8,
+            13.6,
+            -20.4,
+            0.0,
+            20.4,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            -5,
+            -9,
+            -56,
+            -38,
+            56,
+            -38,
+            -30,
+            0,
+            30,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            -0.8,
+            -1.44,
+            -34.16,
+            -1.88,
+            34.16,
+            -1.88,
+            -23.28,
+            0.0,
+            23.28,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-022",
+    "kind": "motion",
+    "name": "duck",
+    "params": {
+      "duration": 1.04,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            -4.8,
+            -3.2,
+            -32.8,
+            12.0,
+            32.8,
+            12.0,
+            -20.6,
+            0.0,
+            20.6,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            24,
+            16,
+            -16,
+            -30,
+            16,
+            -30,
+            -29,
+            0,
+            29,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            3.84,
+            2.56,
+            -27.76,
+            -0.6,
+            27.76,
+            -0.6,
+            -23.12,
+            0.0,
+            23.12,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-023",
+    "kind": "motion",
+    "name": "balance",
+    "params": {
+      "duration": 1.21,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            0.0,
+            1.2,
+            -23.0,
+            6.6,
+            23.0,
+            6.6,
+            -20.8,
+            0.0,
+            20.2,
+            2.8
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            0,
+            -6,
+            -65,
+            -3,
+            65,
+            -3,
+            -28,
+            0,
+            31,
+            -14
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            0.0,
+            -0.96,
+            -35.6,
+            3.72,
+            35.6,
+            3.72,
+            -22.96,
+            0.0,
+            23.44,
+            -2.24
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-024",
+    "kind": "motion",
+    "name": "twist",
+    "params": {
+      "duration": 1.38,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            -1.0,
+            -3.6,
+            -27.6,
+            9.0,
+            32.0,
+            2.4,
+            -20.8,
+            0.0,
+            20.8,
+            0.0
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            5,
+            18,
+            -42,
+            -15,
+            20,
+            18,
+            -28,
+            0,
+            28,
+            0
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            0.8,
+            2.88,
+            -31.92,
+            1.8,
+            28.4,
+            7.08,
+            -22.96,
+            0.0,
+            22.96,
+            0.0
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-MOT-025",
+    "kind": "motion",
+    "name": "celebrate",
+    "params": {
+      "duration": 0.7,
+      "tracks": [
+        [
+          0,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ],
+        [
+          0.2,
+          [
+            0.0,
+            2.2,
+            0.0,
+            -26.4,
+            17.4,
+            26.4,
+            17.4,
+            -21.6,
+            2.2,
+            21.6,
+            2.2
+          ]
+        ],
+        [
+          0.53,
+          [
+            0,
+            -11,
+            0,
+            -48,
+            -57,
+            48,
+            -57,
+            -24,
+            -11,
+            24,
+            -11
+          ]
+        ],
+        [
+          0.8,
+          [
+            0.0,
+            -1.76,
+            0.0,
+            -32.88,
+            -4.92,
+            32.88,
+            -4.92,
+            -22.32,
+            -1.76,
+            22.32,
+            -1.76
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            0,
+            0,
+            -30,
+            5,
+            30,
+            5,
+            -22,
+            0,
+            22,
+            0
+          ]
+        ]
+      ]
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-001",
+    "kind": "vfx",
+    "name": "ring",
+    "params": {
+      "effect": "ring",
+      "color": "#719bb0",
+      "duration": 0.42,
+      "count": 5
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-002",
+    "kind": "vfx",
+    "name": "spark",
+    "params": {
+      "effect": "spark",
+      "color": "#c98760",
+      "duration": 0.54,
+      "count": 6
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-003",
+    "kind": "vfx",
+    "name": "dust",
+    "params": {
+      "effect": "dust",
+      "color": "#a99aa8",
+      "duration": 0.66,
+      "count": 7
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-004",
+    "kind": "vfx",
+    "name": "splash",
+    "params": {
+      "effect": "splash",
+      "color": "#66917c",
+      "duration": 0.3,
+      "count": 8
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-005",
+    "kind": "vfx",
+    "name": "speed-lines",
+    "params": {
+      "effect": "speed-lines",
+      "color": "#a58cc3",
+      "duration": 0.42,
+      "count": 9
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-006",
+    "kind": "vfx",
+    "name": "trail",
+    "params": {
+      "effect": "trail",
+      "color": "#77a8a2",
+      "duration": 0.54,
+      "count": 4
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-007",
+    "kind": "vfx",
+    "name": "pop",
+    "params": {
+      "effect": "pop",
+      "color": "#e5a246",
+      "duration": 0.66,
+      "count": 5
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-008",
+    "kind": "vfx",
+    "name": "glow",
+    "params": {
+      "effect": "glow",
+      "color": "#b76461",
+      "duration": 0.3,
+      "count": 6
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-009",
+    "kind": "vfx",
+    "name": "swirl",
+    "params": {
+      "effect": "swirl",
+      "color": "#719bb0",
+      "duration": 0.42,
+      "count": 7
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-010",
+    "kind": "vfx",
+    "name": "wave",
+    "params": {
+      "effect": "wave",
+      "color": "#c98760",
+      "duration": 0.54,
+      "count": 8
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-011",
+    "kind": "vfx",
+    "name": "drip",
+    "params": {
+      "effect": "drip",
+      "color": "#a99aa8",
+      "duration": 0.66,
+      "count": 9
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-012",
+    "kind": "vfx",
+    "name": "ripple",
+    "params": {
+      "effect": "ripple",
+      "color": "#66917c",
+      "duration": 0.3,
+      "count": 4
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-013",
+    "kind": "vfx",
+    "name": "freeze",
+    "params": {
+      "effect": "freeze",
+      "color": "#a58cc3",
+      "duration": 0.42,
+      "count": 5
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-014",
+    "kind": "vfx",
+    "name": "focus",
+    "params": {
+      "effect": "focus",
+      "color": "#77a8a2",
+      "duration": 0.54,
+      "count": 6
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-015",
+    "kind": "vfx",
+    "name": "confetti",
+    "params": {
+      "effect": "confetti",
+      "color": "#e5a246",
+      "duration": 0.66,
+      "count": 7
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-016",
+    "kind": "vfx",
+    "name": "shadow",
+    "params": {
+      "effect": "shadow",
+      "color": "#b76461",
+      "duration": 0.3,
+      "count": 8
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-017",
+    "kind": "vfx",
+    "name": "air-flow",
+    "params": {
+      "effect": "air-flow",
+      "color": "#719bb0",
+      "duration": 0.42,
+      "count": 9
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-018",
+    "kind": "vfx",
+    "name": "stretch",
+    "params": {
+      "effect": "stretch",
+      "color": "#c98760",
+      "duration": 0.54,
+      "count": 4
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-019",
+    "kind": "vfx",
+    "name": "pulse",
+    "params": {
+      "effect": "pulse",
+      "color": "#a99aa8",
+      "duration": 0.66,
+      "count": 5
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-VFX-020",
+    "kind": "vfx",
+    "name": "wipe",
+    "params": {
+      "effect": "wipe",
+      "color": "#66917c",
+      "duration": 0.3,
+      "count": 6
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-001",
+    "kind": "sfx",
+    "name": "tap-wood",
+    "params": {
+      "frequency": 390,
+      "end_frequency": 170,
+      "duration": 0.11,
+      "wave": "triangle",
+      "gain": 0.19,
+      "seed": 27002
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-002",
+    "kind": "sfx",
+    "name": "tap-metal",
+    "params": {
+      "frequency": 1230,
+      "end_frequency": 850,
+      "duration": 0.16,
+      "wave": "sine",
+      "gain": 0.19,
+      "seed": 27003
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-003",
+    "kind": "sfx",
+    "name": "tap-glass",
+    "params": {
+      "frequency": 1900,
+      "end_frequency": 1000,
+      "duration": 0.2,
+      "wave": "sine",
+      "gain": 0.19,
+      "seed": 27004
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-004",
+    "kind": "sfx",
+    "name": "tap-plastic",
+    "params": {
+      "frequency": 550,
+      "end_frequency": 230,
+      "duration": 0.09,
+      "wave": "triangle",
+      "gain": 0.19,
+      "seed": 27005
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-005",
+    "kind": "sfx",
+    "name": "thud-soft",
+    "params": {
+      "frequency": 135,
+      "end_frequency": 55,
+      "duration": 0.16,
+      "wave": "sine",
+      "gain": 0.19,
+      "seed": 27006
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-006",
+    "kind": "sfx",
+    "name": "thud-heavy",
+    "params": {
+      "frequency": 90,
+      "end_frequency": 40,
+      "duration": 0.27,
+      "wave": "triangle",
+      "gain": 0.19,
+      "seed": 27007
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-007",
+    "kind": "sfx",
+    "name": "clack",
+    "params": {
+      "frequency": 780,
+      "end_frequency": 220,
+      "duration": 0.08,
+      "wave": "triangle",
+      "gain": 0.19,
+      "seed": 27008
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-008",
+    "kind": "sfx",
+    "name": "click",
+    "params": {
+      "frequency": 1500,
+      "end_frequency": 420,
+      "duration": 0.055,
+      "wave": "triangle",
+      "gain": 0.19,
+      "seed": 27009
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-009",
+    "kind": "sfx",
+    "name": "pop",
+    "params": {
+      "frequency": 510,
+      "end_frequency": 95,
+      "duration": 0.11,
+      "wave": "sine",
+      "gain": 0.19,
+      "seed": 27010
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-010",
+    "kind": "sfx",
+    "name": "boing",
+    "params": {
+      "frequency": 660,
+      "end_frequency": 115,
+      "duration": 0.32,
+      "wave": "sine",
+      "gain": 0.19,
+      "seed": 27011
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-011",
+    "kind": "sfx",
+    "name": "spring",
+    "params": {
+      "frequency": 370,
+      "end_frequency": 180,
+      "duration": 0.27,
+      "wave": "triangle",
+      "gain": 0.19,
+      "seed": 27012
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-012",
+    "kind": "sfx",
+    "name": "whoosh",
+    "params": {
+      "frequency": 700,
+      "end_frequency": 130,
+      "duration": 0.25,
+      "wave": "noise",
+      "gain": 0.19,
+      "seed": 27013
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-013",
+    "kind": "sfx",
+    "name": "swipe",
+    "params": {
+      "frequency": 1600,
+      "end_frequency": 280,
+      "duration": 0.15,
+      "wave": "noise",
+      "gain": 0.19,
+      "seed": 27014
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-014",
+    "kind": "sfx",
+    "name": "paper-rustle",
+    "params": {
+      "frequency": 2500,
+      "end_frequency": 650,
+      "duration": 0.21,
+      "wave": "noise",
+      "gain": 0.19,
+      "seed": 27015
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-015",
+    "kind": "sfx",
+    "name": "fabric-rustle",
+    "params": {
+      "frequency": 900,
+      "end_frequency": 350,
+      "duration": 0.2,
+      "wave": "noise",
+      "gain": 0.19,
+      "seed": 27016
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-016",
+    "kind": "sfx",
+    "name": "footstep",
+    "params": {
+      "frequency": 220,
+      "end_frequency": 85,
+      "duration": 0.12,
+      "wave": "noise",
+      "gain": 0.19,
+      "seed": 27017
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-017",
+    "kind": "sfx",
+    "name": "slide",
+    "params": {
+      "frequency": 820,
+      "end_frequency": 180,
+      "duration": 0.25,
+      "wave": "noise",
+      "gain": 0.19,
+      "seed": 27018
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-018",
+    "kind": "sfx",
+    "name": "roll",
+    "params": {
+      "frequency": 330,
+      "end_frequency": 110,
+      "duration": 0.31,
+      "wave": "triangle",
+      "gain": 0.19,
+      "seed": 27019
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-019",
+    "kind": "sfx",
+    "name": "squeak",
+    "params": {
+      "frequency": 980,
+      "end_frequency": 1920,
+      "duration": 0.17,
+      "wave": "sine",
+      "gain": 0.19,
+      "seed": 27020
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-020",
+    "kind": "sfx",
+    "name": "creak",
+    "params": {
+      "frequency": 210,
+      "end_frequency": 480,
+      "duration": 0.24,
+      "wave": "triangle",
+      "gain": 0.19,
+      "seed": 27021
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-021",
+    "kind": "sfx",
+    "name": "motor",
+    "params": {
+      "frequency": 125,
+      "end_frequency": 160,
+      "duration": 0.44,
+      "wave": "triangle",
+      "gain": 0.19,
+      "seed": 27022
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-022",
+    "kind": "sfx",
+    "name": "gear",
+    "params": {
+      "frequency": 170,
+      "end_frequency": 260,
+      "duration": 0.3,
+      "wave": "noise",
+      "gain": 0.19,
+      "seed": 27023
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-023",
+    "kind": "sfx",
+    "name": "water-drop",
+    "params": {
+      "frequency": 930,
+      "end_frequency": 380,
+      "duration": 0.14,
+      "wave": "sine",
+      "gain": 0.19,
+      "seed": 27024
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-024",
+    "kind": "sfx",
+    "name": "water-splash",
+    "params": {
+      "frequency": 2300,
+      "end_frequency": 300,
+      "duration": 0.24,
+      "wave": "noise",
+      "gain": 0.19,
+      "seed": 27025
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-025",
+    "kind": "sfx",
+    "name": "bubble",
+    "params": {
+      "frequency": 670,
+      "end_frequency": 125,
+      "duration": 0.12,
+      "wave": "sine",
+      "gain": 0.19,
+      "seed": 27026
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-026",
+    "kind": "sfx",
+    "name": "chime",
+    "params": {
+      "frequency": 1320,
+      "end_frequency": 990,
+      "duration": 0.41,
+      "wave": "sine",
+      "gain": 0.19,
+      "seed": 27027
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-027",
+    "kind": "sfx",
+    "name": "bell",
+    "params": {
+      "frequency": 980,
+      "end_frequency": 795,
+      "duration": 0.38,
+      "wave": "triangle",
+      "gain": 0.19,
+      "seed": 27028
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-028",
+    "kind": "sfx",
+    "name": "ping",
+    "params": {
+      "frequency": 1560,
+      "end_frequency": 1260,
+      "duration": 0.19,
+      "wave": "sine",
+      "gain": 0.19,
+      "seed": 27029
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-029",
+    "kind": "sfx",
+    "name": "ding",
+    "params": {
+      "frequency": 880,
+      "end_frequency": 660,
+      "duration": 0.25,
+      "wave": "sine",
+      "gain": 0.19,
+      "seed": 27030
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-030",
+    "kind": "sfx",
+    "name": "plink",
+    "params": {
+      "frequency": 1760,
+      "end_frequency": 570,
+      "duration": 0.17,
+      "wave": "sine",
+      "gain": 0.19,
+      "seed": 27031
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-031",
+    "kind": "sfx",
+    "name": "clap",
+    "params": {
+      "frequency": 1400,
+      "end_frequency": 410,
+      "duration": 0.07,
+      "wave": "noise",
+      "gain": 0.19,
+      "seed": 27032
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-032",
+    "kind": "sfx",
+    "name": "snap",
+    "params": {
+      "frequency": 2800,
+      "end_frequency": 1000,
+      "duration": 0.045,
+      "wave": "noise",
+      "gain": 0.19,
+      "seed": 27033
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-033",
+    "kind": "sfx",
+    "name": "drum-low",
+    "params": {
+      "frequency": 116,
+      "end_frequency": 61,
+      "duration": 0.22,
+      "wave": "sine",
+      "gain": 0.19,
+      "seed": 27034
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-034",
+    "kind": "sfx",
+    "name": "drum-high",
+    "params": {
+      "frequency": 255,
+      "end_frequency": 107,
+      "duration": 0.18,
+      "wave": "triangle",
+      "gain": 0.19,
+      "seed": 27035
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-035",
+    "kind": "sfx",
+    "name": "tick",
+    "params": {
+      "frequency": 950,
+      "end_frequency": 650,
+      "duration": 0.045,
+      "wave": "triangle",
+      "gain": 0.19,
+      "seed": 27036
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-036",
+    "kind": "sfx",
+    "name": "zip",
+    "params": {
+      "frequency": 1740,
+      "end_frequency": 350,
+      "duration": 0.19,
+      "wave": "noise",
+      "gain": 0.19,
+      "seed": 27037
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-037",
+    "kind": "sfx",
+    "name": "unzip",
+    "params": {
+      "frequency": 350,
+      "end_frequency": 1520,
+      "duration": 0.25,
+      "wave": "noise",
+      "gain": 0.19,
+      "seed": 27038
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-038",
+    "kind": "sfx",
+    "name": "pluck",
+    "params": {
+      "frequency": 450,
+      "end_frequency": 345,
+      "duration": 0.2,
+      "wave": "triangle",
+      "gain": 0.19,
+      "seed": 27039
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-039",
+    "kind": "sfx",
+    "name": "rubber",
+    "params": {
+      "frequency": 310,
+      "end_frequency": 110,
+      "duration": 0.18,
+      "wave": "sine",
+      "gain": 0.19,
+      "seed": 27040
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-040",
+    "kind": "sfx",
+    "name": "bump",
+    "params": {
+      "frequency": 180,
+      "end_frequency": 60,
+      "duration": 0.11,
+      "wave": "triangle",
+      "gain": 0.19,
+      "seed": 27041
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-041",
+    "kind": "sfx",
+    "name": "air",
+    "params": {
+      "frequency": 730,
+      "end_frequency": 250,
+      "duration": 0.34,
+      "wave": "noise",
+      "gain": 0.19,
+      "seed": 27042
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-042",
+    "kind": "sfx",
+    "name": "reveal",
+    "params": {
+      "frequency": 550,
+      "end_frequency": 1100,
+      "duration": 0.32,
+      "wave": "sine",
+      "gain": 0.19,
+      "seed": 27043
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  },
+  {
+    "id": "OG-SFX-043",
+    "kind": "sfx",
+    "name": "settle",
+    "params": {
+      "frequency": 240,
+      "end_frequency": 100,
+      "duration": 0.17,
+      "wave": "sine",
+      "gain": 0.19,
+      "seed": 27044
+    },
+    "aliases": [],
+    "license": "LicenseRef-StudioOriginal",
+    "source": "Odd Gym original procedural asset pack"
+  }
+]

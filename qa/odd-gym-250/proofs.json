@@ -1,0 +1,6016 @@
+[
+  {
+    "id": "OG-CHAR-001",
+    "kind": "character",
+    "name": "A / Copper",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-CHAR-001.png": "56b2892763d9ba2c62f2f388d467227c62af815ab29bbe3a76dc8067c0035635"
+    }
+  },
+  {
+    "id": "OG-CHAR-002",
+    "kind": "character",
+    "name": "B / Slate",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-CHAR-002.png": "cea2de373fe91adb6f9a10a08c6c4c596b2fea1882fde9807dc669e05aac32bc"
+    }
+  },
+  {
+    "id": "OG-BG-001",
+    "kind": "background",
+    "name": "Phòng tập",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-BG-001.png": "422d6b960a2447fede99e3a5bef2d100ae9299a31798df75977cf2a675f1175d"
+    }
+  },
+  {
+    "id": "OG-BG-002",
+    "kind": "background",
+    "name": "Phòng thí nghiệm đồ chơi",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-BG-002.png": "f865913cc05e121f264d3c4684255ac7bb69ee8d1ac3cc7dbfa5e18dbc76a030"
+    }
+  },
+  {
+    "id": "OG-BG-003",
+    "kind": "background",
+    "name": "Góc đồ dùng",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-BG-003.png": "43c60c1cfbda16cc6ab3d8085639ebf54d7fa78cb3a5209e44cf8d3b70d55998"
+    }
+  },
+  {
+    "id": "OG-BG-004",
+    "kind": "background",
+    "name": "Sảnh sinh hoạt",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-BG-004.png": "f4cea63c684fde0f736876fcfb91245b1826756e354fc4944ee94f4cb7afa638"
+    }
+  },
+  {
+    "id": "OG-BG-005",
+    "kind": "background",
+    "name": "Sân thử thách mô hình",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-BG-005.png": "273a355e11b2a4ef57cd49d42634683c6079dea30574eb264190142a22282356"
+    }
+  },
+  {
+    "id": "OG-BG-006",
+    "kind": "background",
+    "name": "Xưởng đồ chơi",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-BG-006.png": "4f41e11c0638d07ebac99ed6988545c5fce6b039186819932a7ab662f8aaf17c"
+    }
+  },
+  {
+    "id": "OG-BG-007",
+    "kind": "background",
+    "name": "Bàn giải đố",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-BG-007.png": "e7633a4f8f6fbd3deeb021d7116546d236884680e2169c161b393f528430484e"
+    }
+  },
+  {
+    "id": "OG-BG-008",
+    "kind": "background",
+    "name": "Phòng nhịp điệu",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-BG-008.png": "e26885d26d63a7191c5926def6bf3957ec5d37044bed86162d6eb98fd954d154"
+    }
+  },
+  {
+    "id": "OG-BG-009",
+    "kind": "background",
+    "name": "Góc sáng tạo",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-BG-009.png": "80522503ed5843d8949d19a96f4db4d571fbec20b2879e1f443b1261ad56b867"
+    }
+  },
+  {
+    "id": "OG-BG-010",
+    "kind": "background",
+    "name": "Góc nghỉ và trưng bày",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-BG-010.png": "b9316835447288ff6fbd848491ee07ce77c6d0cc28cd7ebfee6b585816bd88f1"
+    }
+  },
+  {
+    "id": "OG-PROP-001",
+    "kind": "prop",
+    "name": "tạ tay",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-001.png": "b32489f56c8b6a7eba70603cc5482dc8ee4b1538aff388c1c739cb0d7a84ea3d"
+    }
+  },
+  {
+    "id": "OG-PROP-002",
+    "kind": "prop",
+    "name": "thanh tạ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-002.png": "e6565eda01a61a35dbf1a1984e8c143e0ae173177d6037daf74ca973c0dc9424"
+    }
+  },
+  {
+    "id": "OG-PROP-003",
+    "kind": "prop",
+    "name": "đĩa tạ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-003.png": "180ac531ba13c2f5844814ac59e52d37d7a33f0b1b9ffa7d51ec24bd7be92179"
+    }
+  },
+  {
+    "id": "OG-PROP-004",
+    "kind": "prop",
+    "name": "cột",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-004.png": "bf8c666fb202de6f7f4f80e652a5aa28ad5090cc225e885529da482767314bf9"
+    }
+  },
+  {
+    "id": "OG-PROP-005",
+    "kind": "prop",
+    "name": "gương",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-005.png": "862d28504048b62e194f64be7b5292824441b3b483c12e9914589fe7e620ddde"
+    }
+  },
+  {
+    "id": "OG-PROP-006",
+    "kind": "prop",
+    "name": "ghế",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-006.png": "54787471631032e15b37a4f2beca1b0a344e6f4d89708b721c17d0505c9e6a15"
+    }
+  },
+  {
+    "id": "OG-PROP-007",
+    "kind": "prop",
+    "name": "ghế tập",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-007.png": "c6620ff37a200707b605c4bbbba2373f4d059090c3449ced0fc9a9fa4bd18833"
+    }
+  },
+  {
+    "id": "OG-PROP-008",
+    "kind": "prop",
+    "name": "máy chạy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-008.png": "ba4c38a78d757e3598f6bf8dce350a0ca34e31504d162f4c4a960d1f7b439e97"
+    }
+  },
+  {
+    "id": "OG-PROP-009",
+    "kind": "prop",
+    "name": "băng chuyền",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-009.png": "1cde9e3619f7277b8ecb7ac88032bfd0a8ec2e570d97359f88d9cc31bbc17438"
+    }
+  },
+  {
+    "id": "OG-PROP-010",
+    "kind": "prop",
+    "name": "thảm",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-010.png": "2a955c8fb5f08540c0aea8157c32d483b091d47f2d7cb9e1ac0e1b66453c1dc5"
+    }
+  },
+  {
+    "id": "OG-PROP-011",
+    "kind": "prop",
+    "name": "mô hình nhỏ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-011.png": "824045df92ac60d428cb1ae596425430994f9f91989f81ad4241e8edb7fe0f0e"
+    }
+  },
+  {
+    "id": "OG-PROP-012",
+    "kind": "prop",
+    "name": "dây nhảy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-012.png": "bf187a0baf943ccfeb0609536b44932c94af62497aab5306198227f766ae97f0"
+    }
+  },
+  {
+    "id": "OG-PROP-013",
+    "kind": "prop",
+    "name": "móc",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-013.png": "d32e3249987d8a7d7f690d62657f82a368246581d1a7f165e882ceda49f50908"
+    }
+  },
+  {
+    "id": "OG-PROP-014",
+    "kind": "prop",
+    "name": "nơ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-014.png": "c0be541bf840937f80ccf68a07630a76cbac8347e10951fc45270b15cde55025"
+    }
+  },
+  {
+    "id": "OG-PROP-015",
+    "kind": "prop",
+    "name": "khăn",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-015.png": "8d2899245e5f5af5c1363b6a49f1f9a4130f97f92e2db7ba423af1787587f46a"
+    }
+  },
+  {
+    "id": "OG-PROP-016",
+    "kind": "prop",
+    "name": "đối trọng",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-016.png": "a00459f8b06033bad63454b1b0f3620aaf679f9c82260d088cdc96b44b2c7422"
+    }
+  },
+  {
+    "id": "OG-PROP-017",
+    "kind": "prop",
+    "name": "bóng tập",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-017.png": "039748c9849feb4defdbef1bd7207d64506ea0edd055ae36854d90391b249aa7"
+    }
+  },
+  {
+    "id": "OG-PROP-018",
+    "kind": "prop",
+    "name": "cọc tiêu",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-018.png": "0684f4a84175f77f93616e8d33b63e6ab21661024b28e4eefe84fd3c8883488b"
+    }
+  },
+  {
+    "id": "OG-PROP-019",
+    "kind": "prop",
+    "name": "đệm",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-019.png": "8acbf5531c8855e810e72b95e41147a4fdb6a26eaec36fdef939dd3998187e9c"
+    }
+  },
+  {
+    "id": "OG-PROP-020",
+    "kind": "prop",
+    "name": "bình",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-020.png": "5733f79d618573d6c9a663127ecd8fea8c015c77134d0b54555224171bc676c1"
+    }
+  },
+  {
+    "id": "OG-PROP-021",
+    "kind": "prop",
+    "name": "cốc",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-021.png": "5dcc947070736ee2cb7982319327619fb51cdf74c01ac67fdf152cb6bd2f4202"
+    }
+  },
+  {
+    "id": "OG-PROP-022",
+    "kind": "prop",
+    "name": "chậu cây",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-022.png": "e01c2d7d71c84faec80ef7630ee30cabff49666ee6d825d326896bda94aab91e"
+    }
+  },
+  {
+    "id": "OG-PROP-023",
+    "kind": "prop",
+    "name": "tủ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-023.png": "309ef8414909c149ab16dc8e1bf8cc2c2b4b53e57bee882b5d5277915e19c7de"
+    }
+  },
+  {
+    "id": "OG-PROP-024",
+    "kind": "prop",
+    "name": "cửa",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-024.png": "25f7e1a51bd7fc6f04ba476ed3e187e648558f47082d42d050aab2f797161b91"
+    }
+  },
+  {
+    "id": "OG-PROP-025",
+    "kind": "prop",
+    "name": "dây đàn hồi",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-025.png": "5aee2a9810c0f528e0d5acab1d99346682dc01ba24a66ba5dbc8283f6ba9686a"
+    }
+  },
+  {
+    "id": "OG-PROP-026",
+    "kind": "prop",
+    "name": "dụng cụ đồ chơi",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-026.png": "ae24473f7b0fdf51f62e4a7a5e9ce03ec63e5edc202c9f62c3db8f7b8555efde"
+    }
+  },
+  {
+    "id": "OG-PROP-027",
+    "kind": "prop",
+    "name": "đồng hồ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-027.png": "ccb9910e261e53916f2541a00f52e5ad74982fad1150328294415a13659e1210"
+    }
+  },
+  {
+    "id": "OG-PROP-028",
+    "kind": "prop",
+    "name": "khối thử",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-028.png": "7f0d535f3ab27acc6efa0f2fb265de170014c580a875410df6c648c8b01bf43d"
+    }
+  },
+  {
+    "id": "OG-PROP-029",
+    "kind": "prop",
+    "name": "giày",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-029.png": "b3a807174199d6f3d4b8e275bd53f3bb4c88ea88d820098449055ff95d416615"
+    }
+  },
+  {
+    "id": "OG-PROP-030",
+    "kind": "prop",
+    "name": "phấn",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-030.png": "e3ad394ed2deef37eaabe219d161200ee724d77617ac73c87b34d38229686ad6"
+    }
+  },
+  {
+    "id": "OG-PROP-031",
+    "kind": "prop",
+    "name": "quạt",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-031.png": "80a63bc585d1fba1c2fc81cd65cc50ec0b2950a1c4d435187ecd21e38b378e59"
+    }
+  },
+  {
+    "id": "OG-PROP-032",
+    "kind": "prop",
+    "name": "xe đạp tập",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-032.png": "3fd39bbe562d27eed42a48f98eac10fa72753d528e3023d1ff34bb471fc35e70"
+    }
+  },
+  {
+    "id": "OG-PROP-033",
+    "kind": "prop",
+    "name": "găng",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-033.png": "ab221ce75d49e4d5ae4ef1210e785a2e30ffd2332d2ea0a707a8d2445aaa9734"
+    }
+  },
+  {
+    "id": "OG-PROP-034",
+    "kind": "prop",
+    "name": "tay cầm",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-034.png": "f8082dc1739d949efc7c071cf7500376384196fa6c5ccc6ba2d0093e50e3b57c"
+    }
+  },
+  {
+    "id": "OG-PROP-035",
+    "kind": "prop",
+    "name": "dây",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-035.png": "7ed16ed0f67ed2b45ce606dca50803fc64e9221b417d663c9bb210c5542e4870"
+    }
+  },
+  {
+    "id": "OG-PROP-036",
+    "kind": "prop",
+    "name": "kệ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-036.png": "28cef8b8b11e3eb35948aabc398d950505fbaaebddb8ed6191fe750ff815b17e"
+    }
+  },
+  {
+    "id": "OG-PROP-037",
+    "kind": "prop",
+    "name": "giọt nước",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-037.png": "c3fb158e8b181f01fc8717e80c1a4665a1476477c3596f2c514c98a2a31329a3"
+    }
+  },
+  {
+    "id": "OG-PROP-038",
+    "kind": "prop",
+    "name": "trục",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-038.png": "393a8ba117cc1b97058581d0545234d245d6f485046057b152e48abecfee3b36"
+    }
+  },
+  {
+    "id": "OG-PROP-039",
+    "kind": "prop",
+    "name": "cờ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-039.png": "351afee04f21c5ef56587da60246bc1ad7207ff657290297bc0fb9af4a991eb6"
+    }
+  },
+  {
+    "id": "OG-PROP-040",
+    "kind": "prop",
+    "name": "bảng",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-040.png": "fbad6d8d8bc1271711d19daeb447ccddee7f42fe3e08edb3769fd663eb48f99e"
+    }
+  },
+  {
+    "id": "OG-PROP-041",
+    "kind": "prop",
+    "name": "vạch và dấu",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-041.png": "4deb0917c8e59406c7b63bebd20c73d7d64483added2baa627b09a892e19dbab"
+    }
+  },
+  {
+    "id": "OG-PROP-042",
+    "kind": "prop",
+    "name": "giỏ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-042.png": "79cad29bf268ad23089d3f641edeeb963ee233dc8ee2345abe8dd773d4e6c987"
+    }
+  },
+  {
+    "id": "OG-PROP-043",
+    "kind": "prop",
+    "name": "lông vũ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-043.png": "da1108870e8d3d18cb90887dc8c7566192f89ac40344573e0237830d15a6fca6"
+    }
+  },
+  {
+    "id": "OG-PROP-044",
+    "kind": "prop",
+    "name": "cân",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-044.png": "2d46db58cba48bf3c0ff03d000c74e6bd0024205211c49bf7602ca7e21e4d81e"
+    }
+  },
+  {
+    "id": "OG-PROP-045",
+    "kind": "prop",
+    "name": "hộp",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-045.png": "abee0b63f687a4d23173ad9eb43d171bf7f374962d25274d3ee1a63bad8b625b"
+    }
+  },
+  {
+    "id": "OG-PROP-046",
+    "kind": "prop",
+    "name": "ô sàn",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-046.png": "775c07c4bd3bb627f2e1ba171469172784541623515f7d6454621576078a7285"
+    }
+  },
+  {
+    "id": "OG-PROP-047",
+    "kind": "prop",
+    "name": "tường đàn hồi",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-047.png": "af91904c81a8f22b44277ed5ffe4f607c6f1ecc1443340560bd92b2bcf97940a"
+    }
+  },
+  {
+    "id": "OG-PROP-048",
+    "kind": "prop",
+    "name": "giấy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-048.png": "d0ac923f2626cd21fb1be8b94d9500f4c7343f6276cf4bd1c2d31ab7914d69fe"
+    }
+  },
+  {
+    "id": "OG-PROP-049",
+    "kind": "prop",
+    "name": "phễu",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-049.png": "de756849a17f5e90bb1fc95a6d95eba63c34abbd035109a62fdeb1438db0628c"
+    }
+  },
+  {
+    "id": "OG-PROP-050",
+    "kind": "prop",
+    "name": "bóng",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-050.png": "b99cf7a95cafb732fa8acd9dbad2a1355812a8640e3c6b43d25df3a08389aae6"
+    }
+  },
+  {
+    "id": "OG-PROP-051",
+    "kind": "prop",
+    "name": "chậu",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-051.png": "f1f2dcb8f840f0ffdfdfbb71b0dde5a86d1f669a50a3317346913566329888f9"
+    }
+  },
+  {
+    "id": "OG-PROP-052",
+    "kind": "prop",
+    "name": "dấu chân",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-052.png": "74781bb9d2875a8d0a1f7a305852cd32e33d6a74801446155f257d3e7d1d9a72"
+    }
+  },
+  {
+    "id": "OG-PROP-053",
+    "kind": "prop",
+    "name": "bong bóng",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-053.png": "cd40c1f5301904af907420175ff9e11585b81ffc929234089f769561046cac2d"
+    }
+  },
+  {
+    "id": "OG-PROP-054",
+    "kind": "prop",
+    "name": "bóng bàn",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-054.png": "9fcc27bc88aa4f1092fc4143caa4dc0b2c8b625b3ad13b166f2c1de7fd951e65"
+    }
+  },
+  {
+    "id": "OG-PROP-055",
+    "kind": "prop",
+    "name": "nam châm",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-055.png": "37d6cee618285d572ef70248122b2ee47ca34f513787fcfd557adf1391f24fbf"
+    }
+  },
+  {
+    "id": "OG-PROP-056",
+    "kind": "prop",
+    "name": "hình khối",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-056.png": "6955fc300ae75a3cb01e6cedacabf37d190a7b230fdc75d38e667c42b2cd1376"
+    }
+  },
+  {
+    "id": "OG-PROP-057",
+    "kind": "prop",
+    "name": "bi",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-057.png": "2dd3c1c83b5985576bec0ebef1a775730c2b22b0fe0db5e139b3245ff4ca857b"
+    }
+  },
+  {
+    "id": "OG-PROP-058",
+    "kind": "prop",
+    "name": "máy rung",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-058.png": "d3300686235218c98ff99ee5d29580eafbd5f76ee4acce2629dfb233699c6f0a"
+    }
+  },
+  {
+    "id": "OG-PROP-059",
+    "kind": "prop",
+    "name": "bản đồ giấy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-059.png": "e5a47ba0bee1a6ff52b792a46de3a39440b54689d5f6824a9089e91a79a9ef28"
+    }
+  },
+  {
+    "id": "OG-PROP-060",
+    "kind": "prop",
+    "name": "tam giác",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-060.png": "65ad25060fbde40f03fb913e8be941adddf1f96b04d6a58aa873d5afbf039954"
+    }
+  },
+  {
+    "id": "OG-PROP-061",
+    "kind": "prop",
+    "name": "hình tròn",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-061.png": "f91475c579a4ab48fa7814135cab214e439346417e44de5c20306d5678e07b95"
+    }
+  },
+  {
+    "id": "OG-PROP-062",
+    "kind": "prop",
+    "name": "bóng xốp",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-062.png": "5c10924c3756fb330e593d89afc7773d7b1feaab9fca7583f21bf4916bfb8cf1"
+    }
+  },
+  {
+    "id": "OG-PROP-063",
+    "kind": "prop",
+    "name": "chổi",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-063.png": "4f2d7a819193362b6be3786e1b939f5d4abcf578336541163af97f4a7b7ccd3a"
+    }
+  },
+  {
+    "id": "OG-PROP-064",
+    "kind": "prop",
+    "name": "mũ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-064.png": "817afd84bebf259418441ac048e69158ed2f26a04b2419a23d2716a60aa97a1d"
+    }
+  },
+  {
+    "id": "OG-PROP-065",
+    "kind": "prop",
+    "name": "bút chì",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-065.png": "efbde2376af5f390f74678f03ed4b7cbda2a4967bd83910e454777d32248e373"
+    }
+  },
+  {
+    "id": "OG-PROP-066",
+    "kind": "prop",
+    "name": "ba lô",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-066.png": "157368ba2dc668c7589c3d4b537553152c0e0270d12418e82c75a515c205bdb5"
+    }
+  },
+  {
+    "id": "OG-PROP-067",
+    "kind": "prop",
+    "name": "bọt biển",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-067.png": "c22fd7cdfc846ed53e0ae50d2356ac2ff4366eaa686c2f6208ed543abb05918c"
+    }
+  },
+  {
+    "id": "OG-PROP-068",
+    "kind": "prop",
+    "name": "giọt màu",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-068.png": "9263ffef5fd0f9e21a4976e79bf0b88835dee325e8c9523d0417c180a505c967"
+    }
+  },
+  {
+    "id": "OG-PROP-069",
+    "kind": "prop",
+    "name": "tất",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-069.png": "76cc011845ab5d7fda99e907fc9c71472a04f12de725a59a4dfbc355df735a9d"
+    }
+  },
+  {
+    "id": "OG-PROP-070",
+    "kind": "prop",
+    "name": "cục chặn",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-070.png": "2d1a78aa62e6097ed3e01ae32caf2353e2dd2ca9e39f5227f1cf50d667e0cf14"
+    }
+  },
+  {
+    "id": "OG-PROP-071",
+    "kind": "prop",
+    "name": "ngăn kéo",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-071.png": "6b0e4b700fe48b21f57ec0a48aecad9c86d2dde7a9ee0ba72dafe420e7372725"
+    }
+  },
+  {
+    "id": "OG-PROP-072",
+    "kind": "prop",
+    "name": "hộp băng",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-072.png": "80a26892ff4d8c4db40ee4ecc597ea227882c4146846cbcb0fb6a1b164cbc621"
+    }
+  },
+  {
+    "id": "OG-PROP-073",
+    "kind": "prop",
+    "name": "tẩy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-073.png": "e6b0a1729f849b01bed98aced5fb3677f9459d1d2599217931011d2bf1314ff2"
+    }
+  },
+  {
+    "id": "OG-PROP-074",
+    "kind": "prop",
+    "name": "bút",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-074.png": "2f77a9306d8155390dd83df36c5bb4e7b40d20ee9135e708455025808eaa7814"
+    }
+  },
+  {
+    "id": "OG-PROP-075",
+    "kind": "prop",
+    "name": "lọ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-075.png": "e8310c5ab73da27b1df9b368cf205f20a1e5742bef74b33090f5a7c9c0e7680e"
+    }
+  },
+  {
+    "id": "OG-PROP-076",
+    "kind": "prop",
+    "name": "lịch",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-076.png": "4242f248b46bb4753c7a10ecff7fed79620d1dc19feb5cdaaf2f115d1e61d15b"
+    }
+  },
+  {
+    "id": "OG-PROP-077",
+    "kind": "prop",
+    "name": "áo",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-077.png": "a9276c0f450a2ffd8aff1717bdbe42945bdc549ffc6a4d7cb85b2b7bac98df57"
+    }
+  },
+  {
+    "id": "OG-PROP-078",
+    "kind": "prop",
+    "name": "thước",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-078.png": "dea30b07c544ff4a33fe1c343a5a7c392a90d1beeb06563da08e542a05d57ca2"
+    }
+  },
+  {
+    "id": "OG-PROP-079",
+    "kind": "prop",
+    "name": "bức vẽ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-079.png": "3ffb3d127feaa76bd11ea657c83d45fbe7dd6329e73aefd39f398080d910cd1d"
+    }
+  },
+  {
+    "id": "OG-PROP-080",
+    "kind": "prop",
+    "name": "đèn pin",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-080.png": "c7df41dadf5dd6cfe33d65cfb62d53f6671d7501c1e86a10cff8c598f3740787"
+    }
+  },
+  {
+    "id": "OG-PROP-081",
+    "kind": "prop",
+    "name": "công tắc",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-081.png": "af0ece5d6ce20b6736241ab517b4f7c43e86fe81b9041e9c78b5e22270fd3eb2"
+    }
+  },
+  {
+    "id": "OG-PROP-082",
+    "kind": "prop",
+    "name": "cọ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-082.png": "310bd71a191db4afd0aca3cc25eec47f79821248733a6f042d669c0874687c01"
+    }
+  },
+  {
+    "id": "OG-PROP-083",
+    "kind": "prop",
+    "name": "huy hiệu",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-083.png": "920ae2d12f65c0c76ac91ac4d6b76f1140ae0b1ee923e79c0948af0460966943"
+    }
+  },
+  {
+    "id": "OG-PROP-084",
+    "kind": "prop",
+    "name": "khung tranh",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-084.png": "fea4460293199e7b0f3553e07eb7ef1ee1dfe237e0d5cb25f0de8da49bd8a42b"
+    }
+  },
+  {
+    "id": "OG-PROP-085",
+    "kind": "prop",
+    "name": "nhãn",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-085.png": "573640a6a31265a07f706b4d4325dcaf1d81b8509d129d23adfc2e8e6ace3aec"
+    }
+  },
+  {
+    "id": "OG-PROP-086",
+    "kind": "prop",
+    "name": "cúp",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-086.png": "ec4f286b5023dee1ed2774f47d79225e78c7be8c57720d056ab365fec0f40752"
+    }
+  },
+  {
+    "id": "OG-PROP-087",
+    "kind": "prop",
+    "name": "bục",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-087.png": "1cadec50bd37ac4a152671f2145db503955a7c419893cbf361477943e2273ac4"
+    }
+  },
+  {
+    "id": "OG-PROP-088",
+    "kind": "prop",
+    "name": "dấu tay",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-088.png": "dc7da0b858205652eb6ecf0264dc7b68bbda627a767170dd519fc9cec83d27f5"
+    }
+  },
+  {
+    "id": "OG-PROP-089",
+    "kind": "prop",
+    "name": "hộp quà",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-089.png": "15c8d35f43abc6ed2dd11359f0f667815612a515ee2a267abffdadeea5302787"
+    }
+  },
+  {
+    "id": "OG-PROP-090",
+    "kind": "prop",
+    "name": "gậy mềm",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-090.png": "0e427b1219c00810b320c1fc303f26da284cd1caeded3bb02e3dbcbd2a86280c"
+    }
+  },
+  {
+    "id": "OG-PROP-091",
+    "kind": "prop",
+    "name": "quai màu",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-091.png": "3e827982638d4404eb6d0ecac9984a4aecb9c33e89fe4c9ed4b4cdd1d8901a6a"
+    }
+  },
+  {
+    "id": "OG-PROP-092",
+    "kind": "prop",
+    "name": "kèn",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-092.png": "fdd7586b006a9995ad48afc16c670bc5de71acdc1860640f8f850ab04e02c9af"
+    }
+  },
+  {
+    "id": "OG-PROP-093",
+    "kind": "prop",
+    "name": "đèn nhỏ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-093.png": "4d6c89c3209825762023bbc00698da5a3b105303f20bf5b83b83530064430ef6"
+    }
+  },
+  {
+    "id": "OG-PROP-094",
+    "kind": "prop",
+    "name": "khăn giấy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-094.png": "2976f2a90f0be2cf3b364bb0589637045770740169146c18271de9fbde1655f5"
+    }
+  },
+  {
+    "id": "OG-PROP-095",
+    "kind": "prop",
+    "name": "bàn",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-095.png": "44539e269c7c2ade3c4003bd4c20e51892ca499113a8fdc0b107121123cdb053"
+    }
+  },
+  {
+    "id": "OG-PROP-096",
+    "kind": "prop",
+    "name": "vòng nhỏ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-096.png": "461ac1f6d524a548e65358f81d4c9398522d9910183752a1008811fdc7077b30"
+    }
+  },
+  {
+    "id": "OG-PROP-097",
+    "kind": "prop",
+    "name": "đèn",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-097.png": "60f0833d6c7b31157c14d90018b9c197e0ae384bf7d23b4db1576d653f32d2ac"
+    }
+  },
+  {
+    "id": "OG-PROP-098",
+    "kind": "prop",
+    "name": "màn phản sáng",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-098.png": "5dc17d24dfa67bdd2929559b58ec729fe7d9375fda927592fa08f0d50e221f42"
+    }
+  },
+  {
+    "id": "OG-PROP-099",
+    "kind": "prop",
+    "name": "ván",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-099.png": "2e2d164243bf13687a65d34c63d11bb38d64fc25c6fe2d2809834811cfe52857"
+    }
+  },
+  {
+    "id": "OG-PROP-100",
+    "kind": "prop",
+    "name": "bờ mô hình",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-100.png": "2f579866147160588f7f0c7b418f799f539ee9b76ea49c7ff77aac34627a8c87"
+    }
+  },
+  {
+    "id": "OG-PROP-101",
+    "kind": "prop",
+    "name": "bậc",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-101.png": "9a8076336c41d50d80254a3ce76e37a8d19f83c97776a0f75f011e366d7d527f"
+    }
+  },
+  {
+    "id": "OG-PROP-102",
+    "kind": "prop",
+    "name": "khối xốp",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-102.png": "05568b18cc917e01e4cb85d0e11d9e7ebb38dd2f9ee6ad86f4cbaf8624fc3cba"
+    }
+  },
+  {
+    "id": "OG-PROP-103",
+    "kind": "prop",
+    "name": "nút",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-103.png": "d4ed828d2960e337572d6590cb87e3c68c6a673a8e6a3a2eb725cc5c6efc0bcf"
+    }
+  },
+  {
+    "id": "OG-PROP-104",
+    "kind": "prop",
+    "name": "cổng",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-104.png": "e388539a1ecd4e25c05ebd1cb736990601b223d804e6fb2cb61e850662604c3b"
+    }
+  },
+  {
+    "id": "OG-PROP-105",
+    "kind": "prop",
+    "name": "mũi tên",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-105.png": "4c6aa02a2764df95918accc41404cac94ee777f330dd82511e3a8e617813ab07"
+    }
+  },
+  {
+    "id": "OG-PROP-106",
+    "kind": "prop",
+    "name": "dốc",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-106.png": "8acb41a8a3a6e4629371527477929b1f104ed0e28c244059c25f64dba3bd9c58"
+    }
+  },
+  {
+    "id": "OG-PROP-107",
+    "kind": "prop",
+    "name": "chìa",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-107.png": "50256503b593a37a5c7bad4f2dc2fb35d9b91968f5ac1b8b17cae355a0fa4265"
+    }
+  },
+  {
+    "id": "OG-PROP-108",
+    "kind": "prop",
+    "name": "ổ đồ chơi",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-108.png": "060725404ed5e5b9698ed4cf2a6511d100cd9e34b55aa8cb726ad29eb1ab1e66"
+    }
+  },
+  {
+    "id": "OG-PROP-109",
+    "kind": "prop",
+    "name": "con lăn",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-109.png": "713d78e83f5d52075aad89fcd3d31aefea5bce4efabffca58e9f9166b54b395a"
+    }
+  },
+  {
+    "id": "OG-PROP-110",
+    "kind": "prop",
+    "name": "hầm cong",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-110.png": "37cf0f5184cf278f75460b00cb0951f1d85e17de6054dff6f79c0bf806e511fc"
+    }
+  },
+  {
+    "id": "OG-PROP-111",
+    "kind": "prop",
+    "name": "mảnh ghép",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-111.png": "e2265e7e58c2fa9c255b55628c467801acef84058bec3165f6f06f680f2f65fc"
+    }
+  },
+  {
+    "id": "OG-PROP-112",
+    "kind": "prop",
+    "name": "bảng điều khiển",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-112.png": "c423b9d18637b14cf02c2557d7922e6ef4d3fb925b9745341ce48f6071ff6c3b"
+    }
+  },
+  {
+    "id": "OG-PROP-113",
+    "kind": "prop",
+    "name": "máy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-113.png": "652fa79ab438f788e792f035a8a3932a7f8d89a65e18d47b7ba37fc829116b3b"
+    }
+  },
+  {
+    "id": "OG-PROP-114",
+    "kind": "prop",
+    "name": "robot",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-114.png": "45a3b9d7689d320fb4fe349172ef70c085f8cfd96b79e5ab47710d2fa1889759"
+    }
+  },
+  {
+    "id": "OG-PROP-115",
+    "kind": "prop",
+    "name": "ngăn bóng",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-115.png": "18162d7e5e457c086fd7316811f25daaff7db181f92d283fc5c06f8cbdb342d7"
+    }
+  },
+  {
+    "id": "OG-PROP-116",
+    "kind": "prop",
+    "name": "hộp snack mô hình",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-116.png": "b01caf39dcab81f9c6ea83f7cdb4a0dcfa9c6985039042c1b79b114f542c2c59"
+    }
+  },
+  {
+    "id": "OG-PROP-117",
+    "kind": "prop",
+    "name": "bánh răng",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-117.png": "9a631c8ca739fb009c7c90694024c1ee6d0c827c98bce64931c602426870b402"
+    }
+  },
+  {
+    "id": "OG-PROP-118",
+    "kind": "prop",
+    "name": "cẩu giấy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-118.png": "71844f33ecd5fa9039bf0313e8073c70e93e69a09f7799cddc3a8aab2f1f0a31"
+    }
+  },
+  {
+    "id": "OG-PROP-119",
+    "kind": "prop",
+    "name": "đĩa quay",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-119.png": "bc1173bb84c40252d756f80e75f382678c76c265799c18ba500a5b79851c73d7"
+    }
+  },
+  {
+    "id": "OG-PROP-120",
+    "kind": "prop",
+    "name": "xe đẩy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-120.png": "30e4d5296974462245498b44a38460f44a6d9550336cad02a361f28f6409ebed"
+    }
+  },
+  {
+    "id": "OG-PROP-121",
+    "kind": "prop",
+    "name": "ống giấy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-121.png": "06f7fb0fd6542232020ab1da8b4fa0a9bc5597f0beaf108988d7a835c84cba09"
+    }
+  },
+  {
+    "id": "OG-PROP-122",
+    "kind": "prop",
+    "name": "thang đồ chơi",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-122.png": "826bc63b4cc17e8a1b0d6514cb9946c88102f31c2dcd2231656718e52128f01e"
+    }
+  },
+  {
+    "id": "OG-PROP-123",
+    "kind": "prop",
+    "name": "bánh",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-123.png": "d82a75ce2babce3105e9c78be34cf8db18591d27ef2fc4f9c379f83f05bf5c11"
+    }
+  },
+  {
+    "id": "OG-PROP-124",
+    "kind": "prop",
+    "name": "biểu tượng",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-124.png": "83c5099713f87d9c924f54ce5c3adf8f7215f081678aaea1edf760ab40b1ff33"
+    }
+  },
+  {
+    "id": "OG-PROP-125",
+    "kind": "prop",
+    "name": "bìa",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-125.png": "ff577c1f940f39ff256bd1fa2ddbb704ac004cfd633b3d3a3aac9deacdf4f20b"
+    }
+  },
+  {
+    "id": "OG-PROP-126",
+    "kind": "prop",
+    "name": "hình nhà",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-126.png": "2a995c319ed86ff42df2a386c3b404ee458b08aaa8f4c06cdedfbc5e4a745011"
+    }
+  },
+  {
+    "id": "OG-PROP-127",
+    "kind": "prop",
+    "name": "lưới",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-127.png": "d91ec0f2499418245a4a237ab4a08086f1eac403cbd093f4f5eed9fa0f0106ce"
+    }
+  },
+  {
+    "id": "OG-PROP-128",
+    "kind": "prop",
+    "name": "trống nhỏ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-128.png": "bc2384b062f27732335178f35583d18202fbae16714e291d7c9749588e280ea2"
+    }
+  },
+  {
+    "id": "OG-PROP-129",
+    "kind": "prop",
+    "name": "con lắc",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-129.png": "2fe5fe7293ce95631ac72b04432540917562b51cf27c4d421a5f9a8070f2629c"
+    }
+  },
+  {
+    "id": "OG-PROP-130",
+    "kind": "prop",
+    "name": "dấu nốt",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-130.png": "95866879f1911f0c9fead7174b52fcc082404f9a7d9c37fe1cffe149c00575d2"
+    }
+  },
+  {
+    "id": "OG-PROP-131",
+    "kind": "prop",
+    "name": "tam giác gõ",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-131.png": "b9a26f5e3268fb42a5edc2557e8d75c83f52684c80f6d768e4cf75ba821b23d5"
+    }
+  },
+  {
+    "id": "OG-PROP-132",
+    "kind": "prop",
+    "name": "quạt giấy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-132.png": "498ab833af9a65772dae60d3226465fdf282f5b648d17a971e37143ba56f9925"
+    }
+  },
+  {
+    "id": "OG-PROP-133",
+    "kind": "prop",
+    "name": "hộp nhạc",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-133.png": "43c9ebf91ac50322bb18e18a6a29b05162507e9927addd2965c8fcce88f1a931"
+    }
+  },
+  {
+    "id": "OG-PROP-134",
+    "kind": "prop",
+    "name": "xu đồ chơi",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-134.png": "211a1da637fd6b732a85bcdb00420374d054d8a739cc967f430020ac075842b8"
+    }
+  },
+  {
+    "id": "OG-PROP-135",
+    "kind": "prop",
+    "name": "heo đất",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-135.png": "f215c55af0b4c1ea0513e6caaa37ecec2e419e5feaa9f51c04c8ec24199e3932"
+    }
+  },
+  {
+    "id": "OG-PROP-136",
+    "kind": "prop",
+    "name": "giấy hình động vật",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-136.png": "517fb08139355371ecb67698b995430ca4a8707e621d173bc1c61f8cf632c15d"
+    }
+  },
+  {
+    "id": "OG-PROP-137",
+    "kind": "prop",
+    "name": "bánh mô hình",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-137.png": "b67150385edad264cc0cb5268724034a5ecab0d5558bf327594b7013bb420b7f"
+    }
+  },
+  {
+    "id": "OG-PROP-138",
+    "kind": "prop",
+    "name": "tai nghe mô hình",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-138.png": "8b3d333bea7541888423dc660ec2f11ccf7730f61e477c255d693219f055634a"
+    }
+  },
+  {
+    "id": "OG-PROP-139",
+    "kind": "prop",
+    "name": "thuyền giấy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-139.png": "5ef0002e99c037acc8fd00313ee11f4e6a3c80c2091cf553d2ae2e35ee571f80"
+    }
+  },
+  {
+    "id": "OG-PROP-140",
+    "kind": "prop",
+    "name": "sách",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-140.png": "b9cdcaeb11d1e308988dbe96190ef45749ab572dc1825f44995e7a8f3b63242b"
+    }
+  },
+  {
+    "id": "OG-PROP-141",
+    "kind": "prop",
+    "name": "kính",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-141.png": "c587d80276c342852b32cee1bb577b080a94031c844522059891e12ca624d8ea"
+    }
+  },
+  {
+    "id": "OG-PROP-142",
+    "kind": "prop",
+    "name": "cuộn nhãn",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-142.png": "57e97fc19acea1fe64ed610e62f855d899ae80779532a4dfdeee720376c73b2a"
+    }
+  },
+  {
+    "id": "OG-PROP-143",
+    "kind": "prop",
+    "name": "giấy nhăn",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-143.png": "f83e187cdb508a7f9821ae382c393a7093ac6bb1aa87faec8884485076966d2f"
+    }
+  },
+  {
+    "id": "OG-PROP-144",
+    "kind": "prop",
+    "name": "ruy băng",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-144.png": "0098905ef3d6f64c6b74424906862548439f188252c58cdd0696b71f21a257e0"
+    }
+  },
+  {
+    "id": "OG-PROP-145",
+    "kind": "prop",
+    "name": "sao giấy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-145.png": "a05d938349e3aecbcf62be4ad716b98b106d0b83f2ba9053753dae7f2cafec0d"
+    }
+  },
+  {
+    "id": "OG-PROP-146",
+    "kind": "prop",
+    "name": "chim giấy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-146.png": "e6d7574a96ce217e31cf003208a58d8ce464c44499232e63660c9f32ee6b69eb"
+    }
+  },
+  {
+    "id": "OG-PROP-147",
+    "kind": "prop",
+    "name": "xe buýt mô hình",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-147.png": "a98dc06798270be718f4d263d890bca1ffb14f8393dc36903352e04f5fff6239"
+    }
+  },
+  {
+    "id": "OG-PROP-148",
+    "kind": "prop",
+    "name": "phong thư",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-148.png": "efbb390fd41a5adb38898e3eaa03e4c10da6dc448b8279c80d3a0a595392cf65"
+    }
+  },
+  {
+    "id": "OG-PROP-149",
+    "kind": "prop",
+    "name": "diều giấy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-149.png": "1c30597fe9a0e26c85488c8b0b228b7f937fd5b39507f43f7fb00c8d5c8c136f"
+    }
+  },
+  {
+    "id": "OG-PROP-150",
+    "kind": "prop",
+    "name": "đèn giấy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-PROP-150.png": "d42cc0e329a46ad13c24dd222c56d209bd7e9d1a0b017bdc35f6d3ddebecca1f"
+    }
+  },
+  {
+    "id": "OG-MOT-001",
+    "kind": "motion",
+    "name": "point",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-001.png": "3b2330219782cda5592aa19d122527a28afb0883db118021be1c29a15c9c10d7",
+      "OG-MOT-001-t0.png": "f17c2c92d80fbe9eab9c85054ce7dc12861f24999f5dcc9295c03ac5345fef25",
+      "OG-MOT-001-t1.png": "3b2330219782cda5592aa19d122527a28afb0883db118021be1c29a15c9c10d7",
+      "OG-MOT-001-t2.png": "a3dcb0217ea006445e0e303656228ff1053b41ff0e692334038e79d358b65077"
+    }
+  },
+  {
+    "id": "OG-MOT-002",
+    "kind": "motion",
+    "name": "reach",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-002.png": "8a278def856ae2041e8488d127f19403755191987c5639d84656d7804c450c20",
+      "OG-MOT-002-t0.png": "f5d3e0aa1f2965d3baeec2e057cb8181ec4dbd471d6e6656d029cb70de22c7f5",
+      "OG-MOT-002-t1.png": "8a278def856ae2041e8488d127f19403755191987c5639d84656d7804c450c20",
+      "OG-MOT-002-t2.png": "ed7ba36571d56f3b0158ac6db285b0f133a689b6834700d168bc00581158c17e"
+    }
+  },
+  {
+    "id": "OG-MOT-003",
+    "kind": "motion",
+    "name": "push",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-003.png": "b71e60f9fc227c5e43edd9031e93fba441d87466c47ab4b6e34e8731be5846f3",
+      "OG-MOT-003-t0.png": "fcc012e79fb83e7faead60c617f0ff5d133677cbf2182cda0256e5c4137b2e47",
+      "OG-MOT-003-t1.png": "b71e60f9fc227c5e43edd9031e93fba441d87466c47ab4b6e34e8731be5846f3",
+      "OG-MOT-003-t2.png": "c2e029a14521430b6c003e1cbd5ea3b9bfbf7608832b35022c6a9cec9edb95c7"
+    }
+  },
+  {
+    "id": "OG-MOT-004",
+    "kind": "motion",
+    "name": "pull",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-004.png": "90a3dc2b7f63d41ae0b8a948e7d2c5537c947c9ee106ef4940d5b2a979d34dde",
+      "OG-MOT-004-t0.png": "2381989a1a1d190ad253b74a6dd699acb7d5e3b53ed14ed2ca6dc2bc91c57619",
+      "OG-MOT-004-t1.png": "90a3dc2b7f63d41ae0b8a948e7d2c5537c947c9ee106ef4940d5b2a979d34dde",
+      "OG-MOT-004-t2.png": "66cc64d51de2947392aa3f391e1865e48077d6d219c241d85d5cf080aae0dae2"
+    }
+  },
+  {
+    "id": "OG-MOT-005",
+    "kind": "motion",
+    "name": "lift",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-005.png": "2c7e3d2a68520791559fc0729b244d48f70725710d60a55a9ea80d9b9767f705",
+      "OG-MOT-005-t0.png": "b69a522fa2c745b4ffb299a918a14e01f247a9c1ba2ca7637f2496a5e5033139",
+      "OG-MOT-005-t1.png": "2c7e3d2a68520791559fc0729b244d48f70725710d60a55a9ea80d9b9767f705",
+      "OG-MOT-005-t2.png": "f6877b3dd842042049eaf3b89a81c7661b3b44127c7e69e6b2e4b4fb2d07f1b4"
+    }
+  },
+  {
+    "id": "OG-MOT-006",
+    "kind": "motion",
+    "name": "carry",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-006.png": "3cc6e5947fea7d71e3a30aad1324c0a089c1bdc27f5a0e2e058b1d08ae72c7ba",
+      "OG-MOT-006-t0.png": "ac4ff2de3fa1cd591d5daedd9dfcc4b506f89508dfdd702b3b139111a6326ed4",
+      "OG-MOT-006-t1.png": "3cc6e5947fea7d71e3a30aad1324c0a089c1bdc27f5a0e2e058b1d08ae72c7ba",
+      "OG-MOT-006-t2.png": "30ec36479757b0f6de12e540f8ac068ca5b0f1d4fc442678103163035132176d"
+    }
+  },
+  {
+    "id": "OG-MOT-007",
+    "kind": "motion",
+    "name": "shrug",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-007.png": "447d974ad53b8acbee663751f3d8a04ed3bf39788943c5a763fe74c27ed5648d",
+      "OG-MOT-007-t0.png": "db40590dea2eb31ca75251f063058376aa8a7971e045f34e823b5fa76d8f1781",
+      "OG-MOT-007-t1.png": "447d974ad53b8acbee663751f3d8a04ed3bf39788943c5a763fe74c27ed5648d",
+      "OG-MOT-007-t2.png": "720530ff997267b74bd17a1bfa73d0a68ded6a8b02dc20e44bdaecda78835011"
+    }
+  },
+  {
+    "id": "OG-MOT-008",
+    "kind": "motion",
+    "name": "wave",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-008.png": "1b3f448250aaebd54a44616d8ddbd3f201683dd8ae629464b308277ce83ac169",
+      "OG-MOT-008-t0.png": "ff4affebc9c7486019ff5e127fb215980bc80f3f095c2bc0ad67cc9d0773e98e",
+      "OG-MOT-008-t1.png": "1b3f448250aaebd54a44616d8ddbd3f201683dd8ae629464b308277ce83ac169",
+      "OG-MOT-008-t2.png": "d41a997c9fe85ff3ea6f805d65a571a0f4939f168dd503ad2f187d2cd918a350"
+    }
+  },
+  {
+    "id": "OG-MOT-009",
+    "kind": "motion",
+    "name": "bow",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-009.png": "b24aac02181c87621596d0c7c15a65a430709f9252467062e43cbcf0cfde777b",
+      "OG-MOT-009-t0.png": "ab2f57060bd26a95ab3540965fae87636f584dc1b9670bb8e00e273b741c114a",
+      "OG-MOT-009-t1.png": "b24aac02181c87621596d0c7c15a65a430709f9252467062e43cbcf0cfde777b",
+      "OG-MOT-009-t2.png": "b48131b3359c8827fea760912367bc95060efe585ace6efeffbc96b00be9787f"
+    }
+  },
+  {
+    "id": "OG-MOT-010",
+    "kind": "motion",
+    "name": "sit",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-010.png": "2e5e26b3d67e5b47fcd594607c011d8ee291b7c4dae8cc7dc1a543a15d1ae084",
+      "OG-MOT-010-t0.png": "2e786aa67a048a05f5d772cd32496990c2dbe4786595b89fdcdca708d8713178",
+      "OG-MOT-010-t1.png": "2e5e26b3d67e5b47fcd594607c011d8ee291b7c4dae8cc7dc1a543a15d1ae084",
+      "OG-MOT-010-t2.png": "3d24879f50f5016e0dc182d78fb0d0765f17dbd8f1cf6ccb2ec9ce04cae3b0ab"
+    }
+  },
+  {
+    "id": "OG-MOT-011",
+    "kind": "motion",
+    "name": "squat",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-011.png": "0fa7c5ef9eb12bb0932dcdd3f684c35d4811c1de661391019714d701f9a935a0",
+      "OG-MOT-011-t0.png": "fab0a05d4367a5dd4c44527e82f9b4200d1622e02bbb67f5c6377f25e42adbac",
+      "OG-MOT-011-t1.png": "0fa7c5ef9eb12bb0932dcdd3f684c35d4811c1de661391019714d701f9a935a0",
+      "OG-MOT-011-t2.png": "9895f3a8f67f0549da80a95959cdcc5ae0285d222fd1747aa01d092ef7216e55"
+    }
+  },
+  {
+    "id": "OG-MOT-012",
+    "kind": "motion",
+    "name": "hop",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-012.png": "6b75902cfe71fc76a55ff2a22767ab77b134c5532a5699a64ba17ff0630759e6",
+      "OG-MOT-012-t0.png": "de3ef926c3bfdc937c97c014b345063c862c327ee000a6fed4b12ad8a869a9a3",
+      "OG-MOT-012-t1.png": "6b75902cfe71fc76a55ff2a22767ab77b134c5532a5699a64ba17ff0630759e6",
+      "OG-MOT-012-t2.png": "8b0bdea10555a8c051bcf38e0febc4e3f38656b0dc372d2cd17f25dc25f8dfb7"
+    }
+  },
+  {
+    "id": "OG-MOT-013",
+    "kind": "motion",
+    "name": "step-left",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-013.png": "82067a4db942bc8a7cbe24cf05f92c9ff1548b7eba82352f4b7ce3e172a94a62",
+      "OG-MOT-013-t0.png": "6ded60fe25ac81c082387a3101a56b80d9e4cca00dc56f74feb32636a153236a",
+      "OG-MOT-013-t1.png": "82067a4db942bc8a7cbe24cf05f92c9ff1548b7eba82352f4b7ce3e172a94a62",
+      "OG-MOT-013-t2.png": "7ebddc75389b37b7bd205f01a36abc129f22d75b5ccf01085bd66a576a5f8fcc"
+    }
+  },
+  {
+    "id": "OG-MOT-014",
+    "kind": "motion",
+    "name": "step-right",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-014.png": "a69bd79c540020d6f0cac33ec12e4f0710da0763509d272846bcfaafbe684098",
+      "OG-MOT-014-t0.png": "a290377ab8317be323231b5a23106e5e8617e9fb11162af40cacddab940debf6",
+      "OG-MOT-014-t1.png": "a69bd79c540020d6f0cac33ec12e4f0710da0763509d272846bcfaafbe684098",
+      "OG-MOT-014-t2.png": "28b75282f4fe33386f10652ce7b6857ff28157b6461e018e9febc3fbe5ce5d19"
+    }
+  },
+  {
+    "id": "OG-MOT-015",
+    "kind": "motion",
+    "name": "tiptoe",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-015.png": "a2328ba474f3cc202395460df818e7e16f5e82b1400c50784e1512d7f5ea13bf",
+      "OG-MOT-015-t0.png": "ef1b28a6d694566a129d902957a5e8e7b663798cf14c22501a624404cc232f57",
+      "OG-MOT-015-t1.png": "a2328ba474f3cc202395460df818e7e16f5e82b1400c50784e1512d7f5ea13bf",
+      "OG-MOT-015-t2.png": "06bceb3df845e8432402f4e0653eab0ac6db7ab836c74cbe00085464ac43d502"
+    }
+  },
+  {
+    "id": "OG-MOT-016",
+    "kind": "motion",
+    "name": "stumble",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-016.png": "f0dd573e7fd65c3ec541da98e2eab42c08e09fd7eded5cfb4131ea86daf5229e",
+      "OG-MOT-016-t0.png": "b862d972231b70013ae5ff3f19a5c2e233d051132e5f4796f69900aa8861039e",
+      "OG-MOT-016-t1.png": "f0dd573e7fd65c3ec541da98e2eab42c08e09fd7eded5cfb4131ea86daf5229e",
+      "OG-MOT-016-t2.png": "3d09f8c5c390a89c60bc043ca634943f98f108fb101f02a871d81d8262d66c73"
+    }
+  },
+  {
+    "id": "OG-MOT-017",
+    "kind": "motion",
+    "name": "clap",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-017.png": "b31b88443f45613934a900df72e60454141b35272fd936791de1efb46603d729",
+      "OG-MOT-017-t0.png": "430586302601787d9d1ee40ae620eca3baa847d3323f5b7fd704c8ca593d6ccc",
+      "OG-MOT-017-t1.png": "b31b88443f45613934a900df72e60454141b35272fd936791de1efb46603d729",
+      "OG-MOT-017-t2.png": "6a8766ff4fe9f557322a3ca27939750cc2d90528d9186dbd331e0cfbac3ed73f"
+    }
+  },
+  {
+    "id": "OG-MOT-018",
+    "kind": "motion",
+    "name": "high-five",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-018.png": "21cebcf2afed27bb7b5a26033f59998aa9a6d819eb98d8dde04815bda29a676e",
+      "OG-MOT-018-t0.png": "4aa2f25fca54c31d79dfa0b6b53ef6b249decc6f81e5bcdcfcfccca89b18bc02",
+      "OG-MOT-018-t1.png": "21cebcf2afed27bb7b5a26033f59998aa9a6d819eb98d8dde04815bda29a676e",
+      "OG-MOT-018-t2.png": "f19721ef93bd987190c672e0a29a4b42a158e0fee90e3d2cc1650fa2827605cf"
+    }
+  },
+  {
+    "id": "OG-MOT-019",
+    "kind": "motion",
+    "name": "look-down",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-019.png": "da31aa683ed1a6058006f9f84e67761973fbbc002183bdc1620e22b9990531c0",
+      "OG-MOT-019-t0.png": "366aea89f93f4d16b1fa3cf9d489cc729c65de6ef92ed00a24db6362a217660e",
+      "OG-MOT-019-t1.png": "da31aa683ed1a6058006f9f84e67761973fbbc002183bdc1620e22b9990531c0",
+      "OG-MOT-019-t2.png": "d0f8feeeb8bedb621e09c573b07e03999e5b2dffed87dea60b69c4b359891d0f"
+    }
+  },
+  {
+    "id": "OG-MOT-020",
+    "kind": "motion",
+    "name": "think",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-020.png": "4e568cb090afd47e115ece16e08a0b8255cf04fab700cb6bffbe79640f85e2bd",
+      "OG-MOT-020-t0.png": "f27e20352147b43ff4cce7c9f4f68e4247a64f49dfd8a5b802cef90e5149915f",
+      "OG-MOT-020-t1.png": "4e568cb090afd47e115ece16e08a0b8255cf04fab700cb6bffbe79640f85e2bd",
+      "OG-MOT-020-t2.png": "633fa5a4ad01d882ae5fc4c381047fe78a84c167a53904fd53cc2e9dcaa96bd5"
+    }
+  },
+  {
+    "id": "OG-MOT-021",
+    "kind": "motion",
+    "name": "surprise",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-021.png": "1c37aabc4d717babb995f4e5bbb7db5eebdaec1540b75efe45da8dde7b4831b7",
+      "OG-MOT-021-t0.png": "61989b120faa0db1c63dcc8fba403c738697ddef9fe900a5ab59500b8c038b00",
+      "OG-MOT-021-t1.png": "1c37aabc4d717babb995f4e5bbb7db5eebdaec1540b75efe45da8dde7b4831b7",
+      "OG-MOT-021-t2.png": "f906e1771cebfdf885771cd75f33b598823a47de845e0badc11ff5963c426327"
+    }
+  },
+  {
+    "id": "OG-MOT-022",
+    "kind": "motion",
+    "name": "duck",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-022.png": "00e84a454b46d846a5bbfb7387c96979bac58227ab645510d1a2fb5b5a0350ab",
+      "OG-MOT-022-t0.png": "97c38dc7c6b57ac5be99a2988ea837c8e96333b2c0638e2c4ae2074fd3077726",
+      "OG-MOT-022-t1.png": "00e84a454b46d846a5bbfb7387c96979bac58227ab645510d1a2fb5b5a0350ab",
+      "OG-MOT-022-t2.png": "983b40c204585bf53c9535191df18c7d081823a30ee856481798d52dca8d9d12"
+    }
+  },
+  {
+    "id": "OG-MOT-023",
+    "kind": "motion",
+    "name": "balance",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-023.png": "bde63a3777165f0e0c500668a4ecb659568c3446b6fe7c42b68a4025a244236c",
+      "OG-MOT-023-t0.png": "1028ddad4853fc223139187fed085acc07dc58be0c1f13497cee26cf87408847",
+      "OG-MOT-023-t1.png": "bde63a3777165f0e0c500668a4ecb659568c3446b6fe7c42b68a4025a244236c",
+      "OG-MOT-023-t2.png": "130532fbb823608f14fb940f999da4d9c4d0189a33b614ded49aae8db2b8d030"
+    }
+  },
+  {
+    "id": "OG-MOT-024",
+    "kind": "motion",
+    "name": "twist",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-024.png": "fe1ab9b48f687cc201af9a1d2394a2235cea240bd1cb83132221ae2462e589d5",
+      "OG-MOT-024-t0.png": "e7905a14d03832435465b7699a6deb243de16b0e0b2336775db297c9f09ae2d6",
+      "OG-MOT-024-t1.png": "fe1ab9b48f687cc201af9a1d2394a2235cea240bd1cb83132221ae2462e589d5",
+      "OG-MOT-024-t2.png": "160a2369a7598e8dfb75a4b28b0fc7772ae58224d9750ea0caf5e4eabf5c024d"
+    }
+  },
+  {
+    "id": "OG-MOT-025",
+    "kind": "motion",
+    "name": "celebrate",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-MOT-025.png": "f6261bd0842fb2af7e59b6cc2a5bd33de7cfaf6b98f7d15d6d008368723091eb",
+      "OG-MOT-025-t0.png": "ac2549c3c709f3bf1308616a075ca42c9a72c71fbcba4565e872740176d26bb3",
+      "OG-MOT-025-t1.png": "f6261bd0842fb2af7e59b6cc2a5bd33de7cfaf6b98f7d15d6d008368723091eb",
+      "OG-MOT-025-t2.png": "98556cb604f4e0c4c3fb9c62ede5c7318ab24d864904c12185d7ed7227c1d637"
+    }
+  },
+  {
+    "id": "OG-VFX-001",
+    "kind": "vfx",
+    "name": "ring",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-001.png": "7a618fe1e08426f5c2367ebf407bd9c39e5994a6a9a584163fd579b99b7e9723",
+      "OG-VFX-001-t0.png": "37c924f1ade848cadd8d7a77e4166e2429377e7e927d5b38d638288c0c1c54ca",
+      "OG-VFX-001-t1.png": "7a618fe1e08426f5c2367ebf407bd9c39e5994a6a9a584163fd579b99b7e9723",
+      "OG-VFX-001-t2.png": "5fdd85510ba143c1175358926beeb9481a2e0912a53606d0ed6b6882f7e1c2d2"
+    }
+  },
+  {
+    "id": "OG-VFX-002",
+    "kind": "vfx",
+    "name": "spark",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-002.png": "5e5017f6bf5132c19039f66a269ff540678175323579459598963c10fa778537",
+      "OG-VFX-002-t0.png": "f7d1f15f11c4a5d7b3e9598e795e329c3f3d49b358ed300788df9336f188cc0c",
+      "OG-VFX-002-t1.png": "5e5017f6bf5132c19039f66a269ff540678175323579459598963c10fa778537",
+      "OG-VFX-002-t2.png": "039a4c71b67b43222e944cf5e50fb884e7e425bb623f4dbd4c7812f7e4ba173c"
+    }
+  },
+  {
+    "id": "OG-VFX-003",
+    "kind": "vfx",
+    "name": "dust",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-003.png": "96d37843baa346c8c4c6a8e5800190a0857e75eca6eed01cb2005bd137718f54",
+      "OG-VFX-003-t0.png": "e44f53ea113c69a55caad611fddc7ccfc97fd886cb1808e9cdc0ca6cd4ed1eed",
+      "OG-VFX-003-t1.png": "96d37843baa346c8c4c6a8e5800190a0857e75eca6eed01cb2005bd137718f54",
+      "OG-VFX-003-t2.png": "5167ebca75a1f5098050cf9971c757a3dea3741bb98897809df67807f4223ffe"
+    }
+  },
+  {
+    "id": "OG-VFX-004",
+    "kind": "vfx",
+    "name": "splash",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-004.png": "62a342d935a2fef45f4c9d442fbf20df572087567c382a95608b06fbbb8fe9c3",
+      "OG-VFX-004-t0.png": "17b316b56b5f2baa67ccc0dd87bbd763b425f0cbba42f66df906be600c1f2eca",
+      "OG-VFX-004-t1.png": "62a342d935a2fef45f4c9d442fbf20df572087567c382a95608b06fbbb8fe9c3",
+      "OG-VFX-004-t2.png": "561d2e5159fce019153d660cc0960c37a0dd37138821801b8e1f4b197ba99a50"
+    }
+  },
+  {
+    "id": "OG-VFX-005",
+    "kind": "vfx",
+    "name": "speed-lines",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-005.png": "c41351294c0e97672615ea96d1df9135ee3b454356fa44a32e51547f925f6047",
+      "OG-VFX-005-t0.png": "0688660620639fab0cea195b472bfbe4bb13507dd1df20cb4330fb86db8b337e",
+      "OG-VFX-005-t1.png": "c41351294c0e97672615ea96d1df9135ee3b454356fa44a32e51547f925f6047",
+      "OG-VFX-005-t2.png": "b8651dbf83cfa02815fe59cafbc3d851a3e9666222a456598517446da15065f8"
+    }
+  },
+  {
+    "id": "OG-VFX-006",
+    "kind": "vfx",
+    "name": "trail",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-006.png": "a88dd3ae1bae99a5cd9b4bdd82e4963d286df252ed5789eece62a959af33eafa",
+      "OG-VFX-006-t0.png": "144f5b2fd4f0585d41a3ec3b51fb9ae3944fab8244f43c52ef77f2d00e41e960",
+      "OG-VFX-006-t1.png": "a88dd3ae1bae99a5cd9b4bdd82e4963d286df252ed5789eece62a959af33eafa",
+      "OG-VFX-006-t2.png": "8a95e571d0e1e6eb31e0bab1763d9b861f13387e53a79b59386be4dfff29ee85"
+    }
+  },
+  {
+    "id": "OG-VFX-007",
+    "kind": "vfx",
+    "name": "pop",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-007.png": "3309249bed756ad845d2ab7b1684749bfb8732719f540d392c255d0fbd7718e0",
+      "OG-VFX-007-t0.png": "123de3c830121d468b2bab82cdeb8a26586fd124f0c4e6dd46ea80c0036d28e2",
+      "OG-VFX-007-t1.png": "3309249bed756ad845d2ab7b1684749bfb8732719f540d392c255d0fbd7718e0",
+      "OG-VFX-007-t2.png": "ac6089278541d122f7e5583bf8b362bccd4df87c3136df41ba4e344ca4073f6b"
+    }
+  },
+  {
+    "id": "OG-VFX-008",
+    "kind": "vfx",
+    "name": "glow",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-008.png": "633879c3783d29e9bd384fa970390b2c4f41876ef621e3c265450e8357ccc407",
+      "OG-VFX-008-t0.png": "dc3e8aa2df5f69cda88c702d468daea14cd2092f745b9b827f0a5b95695a6e5a",
+      "OG-VFX-008-t1.png": "633879c3783d29e9bd384fa970390b2c4f41876ef621e3c265450e8357ccc407",
+      "OG-VFX-008-t2.png": "52b75c897ec8d88b0d0205e6129eda823032887bc439f5bd6f7d1379db0dbf2a"
+    }
+  },
+  {
+    "id": "OG-VFX-009",
+    "kind": "vfx",
+    "name": "swirl",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-009.png": "238c60e9602223ed59b169c1467147dc063c341866216cc804b3459a33d2d81d",
+      "OG-VFX-009-t0.png": "2ec77878cee553754f45dd7c87826c5d254d9c314a90889d64b1e6e6d8f8bf5a",
+      "OG-VFX-009-t1.png": "238c60e9602223ed59b169c1467147dc063c341866216cc804b3459a33d2d81d",
+      "OG-VFX-009-t2.png": "a34a5732268a29fc2ccdc3665677ab39dd267a231a5bbbd826f3fac911fe4c85"
+    }
+  },
+  {
+    "id": "OG-VFX-010",
+    "kind": "vfx",
+    "name": "wave",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-010.png": "7beb6a8667a1e69337495b29a373de891dc32405eac16593ca9ceec69bfc1046",
+      "OG-VFX-010-t0.png": "cdfbb567aa88a70a4f9dd1de4feb40fe3c657a9bf2c5a1cee7a62f93558a0b2c",
+      "OG-VFX-010-t1.png": "7beb6a8667a1e69337495b29a373de891dc32405eac16593ca9ceec69bfc1046",
+      "OG-VFX-010-t2.png": "9f7b50fb3378afb9636e5be6573779df771437fa8112718c3d8394836abbfcd1"
+    }
+  },
+  {
+    "id": "OG-VFX-011",
+    "kind": "vfx",
+    "name": "drip",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-011.png": "9236d21aa90039dd1a46025d4c766f7a6d52dab77da427802d7da78d435d9435",
+      "OG-VFX-011-t0.png": "c13f0550cb7ba9ce0577015b7559eaab6a754cd3a727ae05bd2256ed462e96e9",
+      "OG-VFX-011-t1.png": "9236d21aa90039dd1a46025d4c766f7a6d52dab77da427802d7da78d435d9435",
+      "OG-VFX-011-t2.png": "e99bfa8582faebcd6cc6e95543fd27fa2f4b4ead7f51409ee564c1d3bf561461"
+    }
+  },
+  {
+    "id": "OG-VFX-012",
+    "kind": "vfx",
+    "name": "ripple",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-012.png": "e8f4a2b9f59a42ba4e149a9d69860b407a2489dc7bd9dc3aaffbf1e696384053",
+      "OG-VFX-012-t0.png": "db317c946ce4340d123465e864ff3585c14e06fd860b9255a77dec9c59c08c1f",
+      "OG-VFX-012-t1.png": "e8f4a2b9f59a42ba4e149a9d69860b407a2489dc7bd9dc3aaffbf1e696384053",
+      "OG-VFX-012-t2.png": "e42afc3623294ced5f60237600e6227996d32b495b909fd8e24accfd173a87be"
+    }
+  },
+  {
+    "id": "OG-VFX-013",
+    "kind": "vfx",
+    "name": "freeze",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-013.png": "bf9bc80ac9a9feb08d2259586ba11579931963156eea706ab03f7f14d348c1b4",
+      "OG-VFX-013-t0.png": "d854ffaa5e64e503282e6ca3b79c4e2e35ea2665eb4d4aa646ee18cfbc05e8cd",
+      "OG-VFX-013-t1.png": "bf9bc80ac9a9feb08d2259586ba11579931963156eea706ab03f7f14d348c1b4",
+      "OG-VFX-013-t2.png": "01b50f4beb2ec8caa0ab3edbd089b444eea4002d77cad6a898a1e697d87218be"
+    }
+  },
+  {
+    "id": "OG-VFX-014",
+    "kind": "vfx",
+    "name": "focus",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-014.png": "3f2854ba7804c2b3d54ca7345e7cdf7bc74c45bab8598e625d328a923408af91",
+      "OG-VFX-014-t0.png": "b3bf3e46da3fcb25c42c43dba4b664c2bb329d8cbd12fb6cfb5b162859b76bd1",
+      "OG-VFX-014-t1.png": "3f2854ba7804c2b3d54ca7345e7cdf7bc74c45bab8598e625d328a923408af91",
+      "OG-VFX-014-t2.png": "d3f645511d1c20e4f308d3f06339a93e3aafd0f4bc42fad968363e8295b85500"
+    }
+  },
+  {
+    "id": "OG-VFX-015",
+    "kind": "vfx",
+    "name": "confetti",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-015.png": "a752ad0b3db3220703ad2b7c545c22fde02a9c8b3226c272fce2c7cce5fb1f62",
+      "OG-VFX-015-t0.png": "6f1443bcbcf28e2a3ec579b834a109c08989380069b75ae0c6b166d0eaefb7c5",
+      "OG-VFX-015-t1.png": "a752ad0b3db3220703ad2b7c545c22fde02a9c8b3226c272fce2c7cce5fb1f62",
+      "OG-VFX-015-t2.png": "8b8c52899f075ddaaa4e4fe86d262b7fa56ec7bb3c4ec56b93fa25a580a501db"
+    }
+  },
+  {
+    "id": "OG-VFX-016",
+    "kind": "vfx",
+    "name": "shadow",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-016.png": "2d0916226eafe5f5a14bb0854260ea8a48a2c6d91255a315bbae114ec356266c",
+      "OG-VFX-016-t0.png": "94b06cbad1275996046eacd28ba956f63e2918eb93a7955650870fee1283590b",
+      "OG-VFX-016-t1.png": "2d0916226eafe5f5a14bb0854260ea8a48a2c6d91255a315bbae114ec356266c",
+      "OG-VFX-016-t2.png": "d82450b1733a69f0bffe758667a325e9b0e85493b5e0d7988181345994ae3958"
+    }
+  },
+  {
+    "id": "OG-VFX-017",
+    "kind": "vfx",
+    "name": "air-flow",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-017.png": "a6b30d77d719590ba7452174e3da34742ee5a383996a98147a6f52c5f95d7350",
+      "OG-VFX-017-t0.png": "6b3106c352def9b4b522f6aeab424ed7f8ce44d8044c2cddb38de4ade8107597",
+      "OG-VFX-017-t1.png": "a6b30d77d719590ba7452174e3da34742ee5a383996a98147a6f52c5f95d7350",
+      "OG-VFX-017-t2.png": "329bc0e49b2bef8e625527ae429f79a4e06e8fdedbbb6c6fb0668c146bc7ff98"
+    }
+  },
+  {
+    "id": "OG-VFX-018",
+    "kind": "vfx",
+    "name": "stretch",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-018.png": "6a5167de69a2f2e1bd9ba4b4c5660ddc8929dedae034633c28e6fd8c8143b080",
+      "OG-VFX-018-t0.png": "a218bbc9e9c337b9070d2c794c136a064cc30aa7b134a79f20ab1966a1de0cb7",
+      "OG-VFX-018-t1.png": "6a5167de69a2f2e1bd9ba4b4c5660ddc8929dedae034633c28e6fd8c8143b080",
+      "OG-VFX-018-t2.png": "0a6465f2b4614179ed48a29bfe55ff473f64051276e0bfbb5d3bb21d35e01d66"
+    }
+  },
+  {
+    "id": "OG-VFX-019",
+    "kind": "vfx",
+    "name": "pulse",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-019.png": "fc61beebe898af04e0bf4a5ddd2b5868981251e282e37f7dcf080fc421fc9020",
+      "OG-VFX-019-t0.png": "49d88780b7330aa55d5e037874ef5a64de89620214bb9575a78bb97c1ab01c15",
+      "OG-VFX-019-t1.png": "fc61beebe898af04e0bf4a5ddd2b5868981251e282e37f7dcf080fc421fc9020",
+      "OG-VFX-019-t2.png": "cf402030f87f3360daa54b61abbd3018d2ca2bf97455375219f5a2d5c80edd00"
+    }
+  },
+  {
+    "id": "OG-VFX-020",
+    "kind": "vfx",
+    "name": "wipe",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-VFX-020.png": "315418cb1b58cd784518f93f19c3b74d24c6b17ff2f50bb2017ec191d3665f31",
+      "OG-VFX-020-t0.png": "4737c60b2859a71a0bd93f4378b95bbada80edf9f3e788f064086c9982dc117c",
+      "OG-VFX-020-t1.png": "315418cb1b58cd784518f93f19c3b74d24c6b17ff2f50bb2017ec191d3665f31",
+      "OG-VFX-020-t2.png": "7e5358675ebe9c76fc483cf16d34dd83e42b90907557fd6d06cf8f797e768b4f"
+    }
+  },
+  {
+    "id": "OG-SFX-001",
+    "kind": "sfx",
+    "name": "tap-wood",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-001.png": "447d6d00313d95c09d85ceb1515239ff0bb6b3df72542f503d5497b9c4f25086",
+      "OG-SFX-001.wav": "18054a78e182ed12064076d502a5305700cd268f71e8e102dfd3da5a6905b6af"
+    },
+    "peak_dbfs": -15.45,
+    "duration_s": 0.11
+  },
+  {
+    "id": "OG-SFX-002",
+    "kind": "sfx",
+    "name": "tap-metal",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-002.png": "b8b0079efef01e41a4c2ec5c91ceef56d6ba7f70b7876671e9a8cc1f6ba43971",
+      "OG-SFX-002.wav": "a79793d768c28bbe693e7faabf0555ff6bed9715bcbf6ffc5f7d3cc1439ac1bf"
+    },
+    "peak_dbfs": -15.19,
+    "duration_s": 0.16
+  },
+  {
+    "id": "OG-SFX-003",
+    "kind": "sfx",
+    "name": "tap-glass",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-003.png": "020269f270aa743cd8e47daeec6132dd6f78c9368d1b8c8f737e0b59c4a1274a",
+      "OG-SFX-003.wav": "d5785be36f740978a71890964f573ef75f2e31173f3c4c32f8ed1df33cc0b3cf"
+    },
+    "peak_dbfs": -15.0,
+    "duration_s": 0.2
+  },
+  {
+    "id": "OG-SFX-004",
+    "kind": "sfx",
+    "name": "tap-plastic",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-004.png": "7468b1d2cf3956eefeb4c059c8d0b536e24121e0ff69cfb676a0f59e56e0a20e",
+      "OG-SFX-004.wav": "8adb8184445873a585203db6f8df2b1d247a8d7a38d05d4ce0fa0db74d586e66"
+    },
+    "peak_dbfs": -15.68,
+    "duration_s": 0.09
+  },
+  {
+    "id": "OG-SFX-005",
+    "kind": "sfx",
+    "name": "thud-soft",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-005.png": "9989f48cb287e0887d2f9d6d845cd265889f30f16515384ec2f2ed5afed5c7eb",
+      "OG-SFX-005.wav": "e812bb45200de18e4d04757a43ab77b72497ca913140d41999bdf906a18198cd"
+    },
+    "peak_dbfs": -15.89,
+    "duration_s": 0.16
+  },
+  {
+    "id": "OG-SFX-006",
+    "kind": "sfx",
+    "name": "thud-heavy",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-006.png": "548324033689cddf34e624307e1677b1fbaf4de985c8e351e06c392328bbfbf8",
+      "OG-SFX-006.wav": "571739d921888e7c22cacbddc31cb815d4641ed195087569f239f9cb55c40ed2"
+    },
+    "peak_dbfs": -14.91,
+    "duration_s": 0.27
+  },
+  {
+    "id": "OG-SFX-007",
+    "kind": "sfx",
+    "name": "clack",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-007.png": "78928edb4d321d7e1710cb6a67876cac7e65f4e646eeda713a3d49446877df8e",
+      "OG-SFX-007.wav": "c09ef0987ed304527d25e6a707311e6ad0c73acc34fba99dde749e93819aa86f"
+    },
+    "peak_dbfs": -16.06,
+    "duration_s": 0.08
+  },
+  {
+    "id": "OG-SFX-008",
+    "kind": "sfx",
+    "name": "click",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-008.png": "8508cf96e3f125501c3fb103b41bf2e17cb06dd33bd104655bad395fda6f72aa",
+      "OG-SFX-008.wav": "93c9210ba210bb9abf8b9f64906a8cb33c7ae9eee90f95de4085441eefa3a0f2"
+    },
+    "peak_dbfs": -16.58,
+    "duration_s": 0.055
+  },
+  {
+    "id": "OG-SFX-009",
+    "kind": "sfx",
+    "name": "pop",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-009.png": "9e461b3523ffffc5b25bd7b8169446f765ffbe866bf3f5d6c36ff23b8601d63d",
+      "OG-SFX-009.wav": "b23e4aff9a04bb269de1d86bede842d231977776947b534e09641a9d12e88f0a"
+    },
+    "peak_dbfs": -15.59,
+    "duration_s": 0.11
+  },
+  {
+    "id": "OG-SFX-010",
+    "kind": "sfx",
+    "name": "boing",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-010.png": "2ce259511ef154f406c33246ac261d021763e81716ea7cebe09ed52b0ca6a8d8",
+      "OG-SFX-010.wav": "ef722991d12c681eaa5375deee23b0a61ee7fbff54f2499701ddfbb4c3f2a6e8"
+    },
+    "peak_dbfs": -14.91,
+    "duration_s": 0.32
+  },
+  {
+    "id": "OG-SFX-011",
+    "kind": "sfx",
+    "name": "spring",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-011.png": "9062f94b42ad26efe5b72f24c577ede090fd7486cebe15693929f9af42d5946a",
+      "OG-SFX-011.wav": "649b31d3b7ebc26606d0027a9c697b15030b50d5d7f372dd3a9f5c6eaea09265"
+    },
+    "peak_dbfs": -14.91,
+    "duration_s": 0.27
+  },
+  {
+    "id": "OG-SFX-012",
+    "kind": "sfx",
+    "name": "whoosh",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-012.png": "636ba008e26fc90f9418454f77e162b9d81116e36fdabd3ce8cbba8b61293a8d",
+      "OG-SFX-012.wav": "4d066d52099c9c26f26161211476feef972b9dc68ab4a5a6a948657268ff6343"
+    },
+    "peak_dbfs": -18.28,
+    "duration_s": 0.25
+  },
+  {
+    "id": "OG-SFX-013",
+    "kind": "sfx",
+    "name": "swipe",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-013.png": "252ac79506a3213bec099413dcc865bd3fad4876c3f9ddc4f7b5423b3b31e9a6",
+      "OG-SFX-013.wav": "e0694f48b25092da1376116560de53aa7a26355936ad396534eae94177abd2dd"
+    },
+    "peak_dbfs": -18.2,
+    "duration_s": 0.15
+  },
+  {
+    "id": "OG-SFX-014",
+    "kind": "sfx",
+    "name": "paper-rustle",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-014.png": "031c9df5c4fa739a08cc6f17c3ddc93d5635bc69ef517ef5441efe50e5d0a29b",
+      "OG-SFX-014.wav": "2dbe36563f1613c5e9bca3ab6269c3faae7aa7c0daa2b9a6a3a4429405a41e16"
+    },
+    "peak_dbfs": -17.64,
+    "duration_s": 0.21
+  },
+  {
+    "id": "OG-SFX-015",
+    "kind": "sfx",
+    "name": "fabric-rustle",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-015.png": "9bdedfa6bf0112ba566928599c6c071dff27f069b54601dc195d8ec43b715727",
+      "OG-SFX-015.wav": "a32759ce0e8e282354a694263dab60eeea4e5c3760930aacb4a77d16a15baf22"
+    },
+    "peak_dbfs": -18.21,
+    "duration_s": 0.2
+  },
+  {
+    "id": "OG-SFX-016",
+    "kind": "sfx",
+    "name": "footstep",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-016.png": "ea4739ae4eb2cf86e9b99d8bc2f31eb86cc4bac1195819e71775522bfc118d8f",
+      "OG-SFX-016.wav": "83d4effbf0c13cd9859281b7fa745ee2f2d2c7fd2eae3bc7d598d82a9d76456e"
+    },
+    "peak_dbfs": -18.94,
+    "duration_s": 0.12
+  },
+  {
+    "id": "OG-SFX-017",
+    "kind": "sfx",
+    "name": "slide",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-017.png": "62f4f15f4ef335d55b8bf4786b349eee99a9928bc389b830976ea5060be4a0db",
+      "OG-SFX-017.wav": "de398907c2fa76f80a916e13a7b1df113d9bd03ead55d276969ac9e67e62e096"
+    },
+    "peak_dbfs": -18.57,
+    "duration_s": 0.25
+  },
+  {
+    "id": "OG-SFX-018",
+    "kind": "sfx",
+    "name": "roll",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-018.png": "88a5cd3953382a0b214f023e3de7f5d6eea5c830457b7e49b3298d424635163f",
+      "OG-SFX-018.wav": "9d3e197e61b14c33f7df20bb807ff0bc79b00a78079c7a6c363a422ae26ff18a"
+    },
+    "peak_dbfs": -14.9,
+    "duration_s": 0.31
+  },
+  {
+    "id": "OG-SFX-019",
+    "kind": "sfx",
+    "name": "squeak",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-019.png": "1f75d7631959d3014d2317bebaa709f1f457e67e57cfc403216b4cc0e08a1884",
+      "OG-SFX-019.wav": "3e7dd9d4b6811b0932ce26c147c34f6f9e82a0a8961cf4b648f22e167f86bfb5"
+    },
+    "peak_dbfs": -15.14,
+    "duration_s": 0.17
+  },
+  {
+    "id": "OG-SFX-020",
+    "kind": "sfx",
+    "name": "creak",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-020.png": "a386e734775e5455f9bb9b0fe905c7841790200b2f6a6a01d96d8553e0a99ee9",
+      "OG-SFX-020.wav": "9dbe03257429bce5f165423af65dd8bef073e4ecb809640079d61cc05b2447a9"
+    },
+    "peak_dbfs": -14.99,
+    "duration_s": 0.24
+  },
+  {
+    "id": "OG-SFX-021",
+    "kind": "sfx",
+    "name": "motor",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-021.png": "7f27d9c617d11ceebe2cfb4adf62ceb5e2a0057697f9667dd181b06d6d90a95b",
+      "OG-SFX-021.wav": "315faf5b8ccf21b8da8df8f6ca0faafd422495a9254812ebf63ee787609ff8fd"
+    },
+    "peak_dbfs": -14.8,
+    "duration_s": 0.44
+  },
+  {
+    "id": "OG-SFX-022",
+    "kind": "sfx",
+    "name": "gear",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-022.png": "de0313d1c67816c6b40f844865261902e335a52d4206d933ae56255892e7e9a1",
+      "OG-SFX-022.wav": "9880b4e4cfe2d63287108e79e58f8be2500419f7ff1fc80868df8cda9599fa3c"
+    },
+    "peak_dbfs": -17.99,
+    "duration_s": 0.3
+  },
+  {
+    "id": "OG-SFX-023",
+    "kind": "sfx",
+    "name": "water-drop",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-023.png": "dcfad9c6fee93a5a2c2edaf663c69b6202c79567f1800fca5c63c21e74e3ecc6",
+      "OG-SFX-023.wav": "6cc3559fe9f871eb9a4eb6d38eae26dd1cb393836d199b3996a506e9161676b6"
+    },
+    "peak_dbfs": -15.37,
+    "duration_s": 0.14
+  },
+  {
+    "id": "OG-SFX-024",
+    "kind": "sfx",
+    "name": "water-splash",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-024.png": "712b5f22c255560bfaff6412abe29a4bfafdcc7fef0814f028722935bbb4ee76",
+      "OG-SFX-024.wav": "8565e2a4f569f1371eec2eb904c0ca7473491b18cdd7d92375f4b1270c6c3e07"
+    },
+    "peak_dbfs": -18.32,
+    "duration_s": 0.24
+  },
+  {
+    "id": "OG-SFX-025",
+    "kind": "sfx",
+    "name": "bubble",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-025.png": "3a5d07b1b54500552f7652a28e7450fc412558c7330efe9b3a1866c5e5bcfdaa",
+      "OG-SFX-025.wav": "eab51d1cc5b4a32a6db1457dd2c155e0c1b2ad11d73ce76b1c3c4f0deb76b143"
+    },
+    "peak_dbfs": -15.61,
+    "duration_s": 0.12
+  },
+  {
+    "id": "OG-SFX-026",
+    "kind": "sfx",
+    "name": "chime",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-026.png": "db1ee8dc4ecb715a87f2b4288280f07bf459da0ecbd5d5cce34806561c3bd8de",
+      "OG-SFX-026.wav": "ff9c36817afce564c9fd914fb01cb3f19cc4f5057c71ccf35b068bcf14808012"
+    },
+    "peak_dbfs": -14.73,
+    "duration_s": 0.41
+  },
+  {
+    "id": "OG-SFX-027",
+    "kind": "sfx",
+    "name": "bell",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-027.png": "f677a3635140808ef170634d267e6a9c58728279dde5e60830df1b51f41eee3d",
+      "OG-SFX-027.wav": "361afd0599c65636c54291685e3d51ec588c15c7de92cd5a2ca90f4c3a4c4149"
+    },
+    "peak_dbfs": -14.8,
+    "duration_s": 0.38
+  },
+  {
+    "id": "OG-SFX-028",
+    "kind": "sfx",
+    "name": "ping",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-028.png": "f4aebb46c672145c0ef222e339c6a1ac6d3061c59deb574cf732d7acec6fd2ef",
+      "OG-SFX-028.wav": "2befaeaee1d6e70c34e28c3e4d3501c90df23e29d6588bc9d90bba9f55aa6459"
+    },
+    "peak_dbfs": -15.01,
+    "duration_s": 0.19
+  },
+  {
+    "id": "OG-SFX-029",
+    "kind": "sfx",
+    "name": "ding",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-029.png": "260d546532719d294b5e9170293fb8f03735979b5be46fe6d743a792f61d42f0",
+      "OG-SFX-029.wav": "6fc7f23b6232ea50fe2a9a2c5a3c4379187e3255aee35006dc1971ecbd9b0bef"
+    },
+    "peak_dbfs": -14.98,
+    "duration_s": 0.25
+  },
+  {
+    "id": "OG-SFX-030",
+    "kind": "sfx",
+    "name": "plink",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-030.png": "3de206add61a88108484390b888c2c5d5db46ad1420f321d3360a3dca7139938",
+      "OG-SFX-030.wav": "e92027a32c32a071db51128e87e369e7229e826287226d064e59645489fb7a73"
+    },
+    "peak_dbfs": -15.11,
+    "duration_s": 0.17
+  },
+  {
+    "id": "OG-SFX-031",
+    "kind": "sfx",
+    "name": "clap",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-031.png": "5dc9d8fc9ca135e7e2afaa298a54ac226a93a7e7af10d271d0545a0f5d827bd5",
+      "OG-SFX-031.wav": "6b0a5b886f770079eaf30264172953f2655017fdd0bcc7937bb1070ae926cad6"
+    },
+    "peak_dbfs": -18.19,
+    "duration_s": 0.07
+  },
+  {
+    "id": "OG-SFX-032",
+    "kind": "sfx",
+    "name": "snap",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-032.png": "ed65e7f6dfc323c6e0eb2c6efddca56d65bc52ce505d507104632430d65d5db6",
+      "OG-SFX-032.wav": "447e143e81783f9f2ede2b0fb983b90183d0a401fb25f404b21d444a49bcf2f3"
+    },
+    "peak_dbfs": -21.29,
+    "duration_s": 0.045
+  },
+  {
+    "id": "OG-SFX-033",
+    "kind": "sfx",
+    "name": "drum-low",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-033.png": "2553ac7bda41be9b79e68abb7adedbc2449b68ff74351950fea7782dfd08b413",
+      "OG-SFX-033.wav": "19bedea1e6b108170ad7be1fc6e615315ee7265556d7e328b7f4fa80d79f364e"
+    },
+    "peak_dbfs": -15.68,
+    "duration_s": 0.22
+  },
+  {
+    "id": "OG-SFX-034",
+    "kind": "sfx",
+    "name": "drum-high",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-034.png": "d7a86b9b5c11ac4ed0ead41a247e50eb7e7d6607ea892b0c9e77afe8b4820803",
+      "OG-SFX-034.wav": "624bbbd85ab5caa7279cdf9d75142fd6abbc12925172571a9f4280bdd4fdfd30"
+    },
+    "peak_dbfs": -15.09,
+    "duration_s": 0.18
+  },
+  {
+    "id": "OG-SFX-035",
+    "kind": "sfx",
+    "name": "tick",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-035.png": "75edf1bf3c0050a564ef2ceb5e618420e231e1ffc4e484555497c897684b0503",
+      "OG-SFX-035.wav": "09ff8faa188ef3574c77edee9769829d4fdf9dad5b81ce0be961b5a644a65746"
+    },
+    "peak_dbfs": -16.97,
+    "duration_s": 0.045
+  },
+  {
+    "id": "OG-SFX-036",
+    "kind": "sfx",
+    "name": "zip",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-036.png": "051576c39ccbe03c26186bd5f5dd096a01090335e45570a3f5cbc309755367ed",
+      "OG-SFX-036.wav": "9b656da7c0fed7739274eda98ae7556cb29c4f95cfd7e676d438c4a69c30fb1d"
+    },
+    "peak_dbfs": -17.49,
+    "duration_s": 0.19
+  },
+  {
+    "id": "OG-SFX-037",
+    "kind": "sfx",
+    "name": "unzip",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-037.png": "a5c98bca9e0cf31ee0b2d9fb15f2c1defbc587b24b03cb3cc9ffe39549a47656",
+      "OG-SFX-037.wav": "0ec0254b91032df3cc85c2ca07c27332bde5c6737677758a955ff6b40d9f66f7"
+    },
+    "peak_dbfs": -17.72,
+    "duration_s": 0.25
+  },
+  {
+    "id": "OG-SFX-038",
+    "kind": "sfx",
+    "name": "pluck",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-038.png": "76a74b0d7468ecdec6a51bbbf57e647a6ca47ee5b6fcf5cc2e89f65f3bcfc939",
+      "OG-SFX-038.wav": "8a0ba103efef59547b30727116a7de8346d7966100c9e468898ce677ade6c9f2"
+    },
+    "peak_dbfs": -15.0,
+    "duration_s": 0.2
+  },
+  {
+    "id": "OG-SFX-039",
+    "kind": "sfx",
+    "name": "rubber",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-039.png": "1ee05571cb494ac664fbf8bd148cde8c5a56f0c29a4d6bd0964df7324306ff00",
+      "OG-SFX-039.wav": "1cd4a5de73c3cb3b9656373eaa82475bb3515d257f63af189ab4027880f4f807"
+    },
+    "peak_dbfs": -15.4,
+    "duration_s": 0.18
+  },
+  {
+    "id": "OG-SFX-040",
+    "kind": "sfx",
+    "name": "bump",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-040.png": "6c403d4d7ebb47890a0bfc95c975edb40fd33a42c473ea4414d938d44e5d63b2",
+      "OG-SFX-040.wav": "6079b22a36f460926adb2c38c8320461cf6d516c622971cfa056e0ea2e5efc11"
+    },
+    "peak_dbfs": -15.42,
+    "duration_s": 0.11
+  },
+  {
+    "id": "OG-SFX-041",
+    "kind": "sfx",
+    "name": "air",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-041.png": "2ac0f79a5f7d3d072511f1501f20f1129c7e95624ea14e422dde9c2c6892829e",
+      "OG-SFX-041.wav": "c55e69c75efc199309fd0852f696a81fcc14ce4a14e3929ee3a81a21cacf24c9"
+    },
+    "peak_dbfs": -16.34,
+    "duration_s": 0.34
+  },
+  {
+    "id": "OG-SFX-042",
+    "kind": "sfx",
+    "name": "reveal",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-042.png": "0934cc03bf7c7b58ff3f0d64529c4302499409a283120b21e7dec4d9f7216cb2",
+      "OG-SFX-042.wav": "64eb45f3af96135845bb8b34383ed6d290a12e53133fae055d37901dbfdcbde6"
+    },
+    "peak_dbfs": -14.98,
+    "duration_s": 0.32
+  },
+  {
+    "id": "OG-SFX-043",
+    "kind": "sfx",
+    "name": "settle",
+    "technical_score_10": 10,
+    "status": "PASS",
+    "human_visual_score": "UNSCORED",
+    "checks": {
+      "unique_id": true,
+      "metadata": true,
+      "schema": true,
+      "decode": true,
+      "dimensions": true,
+      "deterministic": true,
+      "visible": true,
+      "safe_bounds": true,
+      "type_specific": true,
+      "distinct_output": true
+    },
+    "sha256": {
+      "OG-SFX-043.png": "5741f1a9df570c1d9695e177965c823bf1f104848b96e234b308b1fc176fc828",
+      "OG-SFX-043.wav": "d81d11b440e669c60ff007ebe0cf9801e473a72c7b1d95d989c8202fcaea0391"
+    },
+    "peak_dbfs": -15.28,
+    "duration_s": 0.17
+  }
+]
