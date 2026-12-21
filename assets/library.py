@@ -5,7 +5,7 @@ from bisect import bisect_right
 from collections import Counter
 from functools import lru_cache
 import json
-from math import cos, isfinite, pi, sin
+from math import cos, isfinite, pi, sin, tau
 from pathlib import Path
 from random import Random
 
@@ -102,11 +102,14 @@ def synthesize(asset, sample_rate=48000):
     count = round(payload["duration"]*sample_rate)
     recent = 0.
     phase = 0.
+    body_phase = 0.
+    attack_seconds = payload.get("attack", .007)
     result = []
     for i in range(count):
         u = i/max(count-1,1)
         frequency = payload["frequency"]*(1-u)+payload["end_frequency"]*u
         phase = (phase + frequency/sample_rate) % 1
+        body_phase = (body_phase + min(130.,frequency*.57)/sample_rate) % 1
         wave = payload["wave"]
         if wave == "triangle":
             sample = 1-4*abs(phase-.5)
@@ -119,6 +122,14 @@ def synthesize(asset, sample_rate=48000):
             sample = .8*(sin(phase*2*pi)+sin(phase*6*pi)/3+sin(phase*10*pi)/5)
         else:
             sample = sin(phase*2*pi)
-        attack = min(1., i/max(1, .007*sample_rate))
+        attack = eased(min(1.,i/max(1,attack_seconds*sample_rate)),"smooth")
+        body = payload.get("body_mix",0.)
+        overtone = payload.get("overtone",0.)
+        if payload.get("transient",0.) > 0:
+            emphasis = max(0.,1-i/(sample_rate*payload["transient"]))
+        else:
+            emphasis = 0.
+        sample = sample*(1-body-overtone) + body*sin(tau*body_phase)*(1-u)**2
+        sample += overtone*(sin(tau*phase*2)+emphasis*sin(tau*phase*3))*.5
         result.append(sample*attack*(1-u)**payload["decay"]*payload["gain"])
     return result

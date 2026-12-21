@@ -7,6 +7,8 @@ from PIL import Image, ImageDraw, ImageFont
 from .rig import ease,pose,action_tempo
 from assets.library import load_catalog
 from .scene import resolve,track,overlap
+from .cinema import prop_position,camera_fade,light_positions
+from assets import presentation as art
 import json,re
 W,H=1080,1920
 FLOOR=1310
@@ -50,6 +52,13 @@ def plate(w,h,pal):
     d.line(pts([(0,1492),(1080,1492)]),width=max(1,round(7*sx)),fill=mix(stage,left,.45))
     return im
 
+@lru_cache(maxsize=10)
+def stage_plate(w,h,pal,bg_id):
+    canvas=plate(w,h,pal).copy()
+    bg=load_catalog().get(bg_id,{}).get('params',{})
+    if bg: art.decorate_stage(canvas,bg,round(1310*h/H))
+    return canvas
+
 def frame_image(ep,w,h,t,layout=None):
     shots=ep['shots']
     i=max(0,bisect_right([s['start'] for s in shots],t)-1)
@@ -59,20 +68,23 @@ def frame_image(ep,w,h,t,layout=None):
     pal=THEMES.get(prefix,('#111429','#3d3b65','#ffcb71','#a5ddff'))
     base,stage,left,right=map(rgb,pal)
     lib=load_catalog()
-    bg=lib.get(ep.get('background_id'),{}).get('params',{})
+    bg_id=s.get('background_id',ep.get('background_id'))
+    bg=lib.get(bg_id,{}).get('params',{})
     chars=[lib.get(key,{}).get('params',{}) for key in ep.get('character_ids',[])]
     if len(chars)==2:
         pal=(bg.get('top',pal[0]),bg.get('ground',pal[1]),chars[0].get('color',pal[2]),chars[1].get('color',pal[3]))
     base,stage,left,right=map(rgb,pal)
-    im=plate(w,h,pal).copy(); d=ImageDraw.Draw(im)
+    im=stage_plate(w,h,pal,bg_id).copy(); d=ImageDraw.Draw(im)
     sx,sy=w/W,h/H
-    direction=1 if i%2==0 else -1
-    z=1+{'close':.20,'track':.085,'wide':.025}.get(s['camera'],.02)*sin(p*tau/2)**2
+    featured=s.get('featured','left' if i%2==0 else 'right')
+    direction=1 if featured=='left' or (featured=='duo' and i%2==0) else -1
+    z=1.03+{'close':.22,'track':.10,'wide':.025}.get(s['camera'],.02)*sin(p*tau/2)**2
     cam=slots['camera_id']['params'] if slots['camera_id'] else {}
     z+=min(.14,max(0,cam.get('zoom',1)-1))*sin(tau*p/2)**2
-    pan=(direction*22+cam.get('pan_x',0)*.10)*sin(tau*p/2)**2
+    pan=(direction*38+cam.get('pan_x',0)*160)*sin(tau*p/2)**2
+    tilt=cam.get('pan_y',0)*120*sin(tau*p/2)**2
     def f(pt):return (round(pt[0]*sx),round(pt[1]*sy))
-    def v(pt):return f((540+(pt[0]-540)*z+pan,(FLOOR-7)+(pt[1]-(FLOOR-7))*z))
+    def v(pt):return f((540+(pt[0]-540)*z+pan,(FLOOR-7)+(pt[1]-(FLOOR-7))*z+tilt))
     def line(pts,c,size=5):d.line([v(q) for q in pts],fill=c,width=max(1,round(size*sx*z)),joint='curve')
     def disk(q,r,c,outline=None,width=1):
         x,y=v(q);rx=r*sx*z;ry=r*sy*z
@@ -80,18 +92,18 @@ def frame_image(ep,w,h,t,layout=None):
     def bar(q,c):d.rectangle(f(q[:2])+f(q[2:]),fill=c)
     def label(q,txt,size,c,anchor='lt'):d.text(f(q),txt,font=font(max(9,round(size*sx))),fill=c,anchor=anchor)
 
+    # Restrained evolving light and perspective planes; keep floor contact readable.
+    for j,(x,color) in enumerate(zip(light_positions(t,i),(left,right))):
+        density=.10+.06*sin(t*.85+j*1.8)**2
+        poly=[v((x-5,548)),v((x+11,548)),v((x+158,1178)),v((x-154,1178))]
+        d.polygon(poly,outline=mix(stage,color,density+.10),width=max(1,round(2*sx)))
     prop=slots['prop_id']['params'] if slots['prop_id'] else None
+    mode=s.get('prop_motion','still')
     if prop:
-        tone=mix(stage,rgb(prop['color']),.42)
-        rx=max(8,prop['width']*60); ry=max(10,prop['height']*62)
-        for x in (110,970):
-            y=1112
-            if prop['shape']=='circle':
-                disk((x,y-ry),rx,tone)
-            elif prop['shape']=='triangle':
-                d.polygon([v((x-rx,y)),v((x,y-2*ry)),v((x+rx,y))],fill=tone)
-            else:
-                d.rounded_rectangle(v((x-rx,y-2*ry))+v((x+rx,y)),radius=max(1,round(5*sx)),fill=tone)
+        rx=max(10,prop['width']*70);ry=max(14,prop['height']*76)
+        x,y=prop_position(mode,local,p,540,1185,direction)
+        box=v((x-rx,y-2*ry))+v((x+rx,y))
+        art.draw_prop(d,box,base,prop)
     # Animated episode-specific motif; readability does not depend on color alone.
     if first=='MT01':
         x=540+58*sin(tau*t*.64); y=1270-126*abs(sin(tau*t*.64))
@@ -109,12 +121,15 @@ def frame_image(ep,w,h,t,layout=None):
     amp=ease((local+(.17 if i==0 else 0))/.3)*ease((dur-local)/.36)
     action=s['action']; poses=[]
     for cx,side,c in ((300,1,left),(780,-1,right)):
-        leader=direction==side
-        act=action if leader else ('guard' if action in ('kick','reach') else 'bounce')
+        leader=direction==side or featured=='duo'
+        companion={'MT':'step','KB':'turn','MMA':'duck','BX':'guard','KT':'idle','VS':'bounce'}.get(prefix,'guard')
+        act=action if leader else companion
         speed=action_tempo(s)
         motion=track(slots['motion_id'],max(0,local)*speed) if leader else None
         args=(cx,FLOOR-7,side,act,local+(.09 if leader else .3),amp*(1 if leader else .44),speed)
-        b=pose(*args,keyframe=motion)
+        b=pose(*args,keyframe=motion,style=ep['style'],variant=i,
+               stride=24 if leader and action=='step' else 0,
+               profile=chars[0 if side==1 else 1] if len(chars)==2 else None)
         poses.append((b,c,side,leader))
     if overlap(poses[0][0],poses[1][0]):
         # Preserve planted coordinates: reduce gesture amplitude, not actor location.
@@ -126,33 +141,30 @@ def frame_image(ep,w,h,t,layout=None):
     for b,c,side,leader in sorted(poses,key=lambda p:p[-1]):
         hip,neck,head=b['hip'],b['neck'],b['head']
         darker=mix(stage,c,.60)
-        pale=mix(c,(255,255,255),.47)
+        char=chars[0 if side==1 else 1] if len(chars)==2 else {}
+        pale=rgb(char['accent']) if char.get('accent') else mix(c,(255,255,255),.47)
         center=hip[0]
         u,vv=v((center-95,FLOOR-4)),v((center+95,FLOOR+22))
         d.ellipse(u+vv,fill=mix(base,stage,.44))
-        for origin,pair in ((hip,b['knees'][1]),(neck,b['arms'][1])):
+        line((hip,(center-70,FLOOR+52)),mix(stage,base,.34),20)
+        for a0 in (b['arms'][0][1],b['knees'][0][1]):
+            if leader and s['effect']=='trail' and amp>.40:
+                x,y=a0
+                for tail in (15,27,41):
+                    disk((x-side*tail,y+tail*.33),max(2,10-tail*.13),mix(stage,c,.22))
+        for origin,pair in ((hip,b['knees'][1]),(b['shoulders'][1],b['arms'][1])):
             line((origin,*pair),darker,24);disk(pair[1],13,darker)
         line((hip,neck),c,36);disk(hip,19,c)
-        for origin,pair in ((hip,b['knees'][0]),(neck,b['arms'][0])):
+        for origin,pair in ((hip,b['knees'][0]),(b['shoulders'][0],b['arms'][0])):
             line((origin,*pair),c,26);disk(pair[0],10,pale);disk(pair[1],14,c)
         for _,foot in b['knees']:
             line([foot,(foot[0]+side*25,foot[1])],c,14)
-        disk(head,46,c,base,6)
-        line(((head[0]-34,head[1]-7),(head[0]+34,head[1]-7)),base,8)
-        disk((head[0]+side*16,head[1]-8),4,pale)
-        q=local%1.2
-        if leader and amp>.15 and .10<q<.50 and s['effect']!='none':
-            q=(q-.10)/.40; anchor=b['knees'][0][1] if action=='kick' else b['arms'][0][1]
-            fx=slots['effect_id']['params'] if slots['effect_id'] else {}
-            col=mix(rgb(fx['color']) if 'color' in fx else c,stage,.65*q)
-            if s['effect']=='ring': disk(anchor,27+62*q,None,col,5)
-            elif s['effect']=='trail':
-                x,y=anchor;line([(x-side*(30+58*q),y+24),(x-side*34,y+10),anchor],col,7)
-            elif s['effect']=='spark':
-                x,y=anchor
-                for k in range(min(9,max(3,fx.get('particles',7)))):
-                    a=k*tau/min(9,max(3,fx.get('particles',7)));xx,yy=cos(a),sin(a)
-                    line([(x+xx*(20+42*q),y+yy*(20+42*q)),(x+xx*(35+55*q),y+yy*(35+55*q))],col,6)
+        hr=46*float(char.get('scale',1))
+        art.draw_head(d,v(head),hr*sx*z,c,base,pale,side,char)
+        q=(local*action_tempo(s))%1
+        if leader and amp>.15 and .12<q<.60 and slots['effect_id']:
+            anchor=b['knees'][0][1] if action=='kick' else b['arms'][0][1]
+            art.draw_vfx(d,v(anchor),(q-.12)/.48,c,side,slots['effect_id']['params'],sx*z)
     c=left if direction==1 else right
     label((73,145),'STICKMAN STUDIO',33,mix(c,(255,255,255),.44))
     label((1000,147),first,28,(228,233,244),'rt')
@@ -163,7 +175,7 @@ def frame_image(ep,w,h,t,layout=None):
         k=min(range(1,len(words)),key=lambda k:abs(len(' '.join(words[:k]))-len(' '.join(words[k:]))))
         title=' '.join(words[:k])+'\n'+' '.join(words[k:])
     for j,row in enumerate(title.splitlines()):label((74,287+j*65),row,54,(246,244,252))
-    label((74,1583),ep['style'].upper(),32,(228,233,244))
+    label((74,1583),ep['style'].upper(),30,(228,233,244))
     label((998,1583),f'{i+1:02d}/{len(shots):02d}',29,c,'rt')
     return im
 

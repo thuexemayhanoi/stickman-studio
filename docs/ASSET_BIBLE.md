@@ -43,3 +43,35 @@ definitions suitable for project use without sourcing third-party assets; it
 does not grant third parties a separate license or replace human clearance
 of any later imported asset. If adding external material, record its exact
 license, source URL, revision and required attribution before use.
+
+## V2 art pass and evidence
+
+All IDs retain their V1 names and roles. The V2 generator applies extra face
+markers and rim detail, scene-specific background ornaments, camera motion
+parameters, editable prop materials, graded effect core/pulse curves, and
+short synth attacks with timbre envelopes. Motion profiles add an
+anticipation and a settle key while preserving neutral endpoints; combo
+tracks are rebuilt from the revised source clips, in the same order and with
+their existing weights. The renderer's grounded foot and collision policies
+still apply; a keyframe is not a real-world sporting recommendation.
+
+```sh
+python -m assets.build_catalog
+python -m assets.preview                         # render/check every asset
+python -m assets.preview --batch 8                # one numbered batch
+```
+
+Default output is `out/asset-review/batch-01` through `batch-11`
+(25 proofs per batch except the last with 19). Each asset has one PNG proof
+card. Motion and camera cards show three timestamps, visual effects show
+three lifetime samples, and sound cards have a waveform and matching
+16 kHz mono WAV. Preview cards use the same pose, effect, prop, head, stage,
+and synth primitives as production; they are diagnostic samples, not finished
+characters, release clips, audio mix masters, or proof all assets appear in
+the three pilots. Media is generated locally and excluded from Git.
+
+`qa/ASSET_UPGRADES.csv` tracks each asset's change, proof location and
+review state; `qa/asset_proofs.json` records PNG/WAV hashes and applicable
+sample counts or peaks. `VERIFIED_ASSET_PROOF` means files rendered and
+passed the technical file checks. Human art, movement, sports and mix
+quality scores remain **UNSCORED** until a person reviews them.

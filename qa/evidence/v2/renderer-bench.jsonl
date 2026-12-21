@@ -1,0 +1,3 @@
+{"source": "540x960", "fps": 30, "wall_seconds": 1.161, "output_bytes": 410580, "max_rss_kib": 395340}
+{"source": "1080x1920", "fps": 30, "wall_seconds": 1.508, "output_bytes": 468561, "max_rss_kib": 430268}
+{"source": "1080x1920", "fps": 60, "wall_seconds": 2.389, "output_bytes": 540222, "max_rss_kib": 537080}

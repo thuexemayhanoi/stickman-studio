@@ -1,6 +1,6 @@
-# Shot boards
+# V2 storyboards
 
-Original visual directions, not a record of renders.
+All 60 plans; 420 explicit shot timelines.
 - [MT01](MT01.md) · The Bell That Bounced
 - [MT02](MT02.md) · Lantern Afterimage
 - [MT03](MT03.md) · The Octagon of Light

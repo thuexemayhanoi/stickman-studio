@@ -14,7 +14,7 @@ jobs:
       matrix:
         id: [MT01, KB01, MMA01]
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,9 +23,17 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg
       - run: pip install -r requirements.txt
       - run: python -m unittest discover -s tests
-      - run: python -m pipeline.studio render "${{ matrix.id }}"
+      - run: python -m pipeline.studio validate
+      - name: Render and record machine QA
+        env:
+          PILOT_ID: ${{ matrix.id }}
+        run: |
+          mkdir -p out
+          python -m pipeline.measure --csv out/process-metrics.csv --label "$PILOT_ID" -- python -m pipeline.studio render "$PILOT_ID"
+          python -m pipeline.studio qa "$PILOT_ID"
       - uses: actions/upload-artifact@v4
         with:
           name: pilot-${{ matrix.id }}
           path: out/
           retention-days: 3
+          if-no-files-found: error

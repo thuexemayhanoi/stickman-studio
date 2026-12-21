@@ -19,3 +19,9 @@ python -m pipeline.studio qa MT01 KB01 MMA01
 For a fresh review cut without replacing a previous local preview:
 `python -m pipeline.studio batch MT01 KB01 MMA01 --out out/cp02 --jobs 2`.
 Use the [review form](qa/REVIEW_TEMPLATE.json) and `python -m qa.review REVIEW.json TECHNICAL.qa.json` for the separate human rubric.
+
+## Animation Upgrade V2
+Refresh the V2 storyboard metadata with `python scripts/upgrade_storyboards.py`.
+Regenerate asset QA proofs with `python -m assets.preview`. This renders preview
+cards and synthesizes cue WAVs only, not any of the 57 held episodes. See the
+[asset upgrade log](qa/ASSET_UPGRADES.csv) and [measured pilots](docs/PROGRESS.md#cp03--animation-upgrade-v2--2026-12-21).

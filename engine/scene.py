@@ -52,10 +52,12 @@ def colliders(body):
     hip,neck,head=body['hip'],body['neck'],body['head']
     yield head,head,46
     yield hip,neck,18
-    for start,pairs in ((neck,body['arms']),(hip,body['knees'])):
-        for joint,end in pairs:
-            yield start,joint,14
-            yield joint,end,13
+    for i,(joint,end) in enumerate(body['arms']):
+        yield body.get('shoulders',(neck,neck))[i],joint,14
+        yield joint,end,13
+    for joint,end in body['knees']:
+        yield hip,joint,14
+        yield joint,end,13
 
 def overlap(a,b):
     c1,c2=list(colliders(a)),list(colliders(b))

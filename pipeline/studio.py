@@ -39,7 +39,8 @@ def fingerprint(row):
     return h.hexdigest()
 
 def audio(path, row):
-    from engine.rig import action_tempo
+    from engine.rig import action_cue_time
+    from engine.cinema import score_pattern
     from engine.scene import resolve
     from assets.library import synthesize
     sr=48000
@@ -47,28 +48,39 @@ def audio(path, row):
     effects=[]
     for index,shot in enumerate(row['shots']):
         cue=CUES.get(shot['sound'])
-        if cue:
-            crest=.25/action_tempo(shot)-.09
+        if shot['sound']!='none':
+            cue=cue or CUES['tap']
+            crest=action_cue_time(shot)
             asset=resolve(row,index)['sound_id']
             pcm=synthesize(asset,sr) if asset else []
             center=len(pcm)/(2*sr) if pcm else cue[2]/2
             start=round((shot['start']+max(0,crest-center))*sr)
             effects.append((start,cue,pcm))
     samples=bytearray(n*2)
+    bpm, theme, shift=score_pattern(row['id'])
+    beat=60/bpm
+    chordlen=beat*2
+    bases=tuple(110*2**((x+shift)/12) for x in theme)
+    melody=tuple(220*2**((x+shift)/12) for x in theme[::-1])
     for i in range(n):
         t=i/sr
-        # Original procedural underscore, no imported recordings.
-        phase=t%(.5)
-        note=(110,130.81,146.83,98)[int(t/2)%4]
-        fade=min(1,t/.08,(n-i)/sr/.35)
-        s=.085*math.sin(2*math.pi*note*t)*math.exp(-7*phase)*min(1,phase/.024)
-        s+=.039*math.sin(2*math.pi*51*t)*math.exp(-19*(t%1))
+        if t<.18: fade=t/.18
+        else: fade=min(1,(n-i)/sr/.55)
+        slot=int(t/chordlen); hold=t%chordlen
+        phrase=t%(beat/2)
+        bass=bases[slot%len(bases)]
+        top=melody[int(t/(beat/2))%len(melody)]
+        swell=min(1,hold/.085,(chordlen-hold)/.14)
+        s=.039*swell*(math.sin(2*math.pi*bass*hold)+.31*math.sin(2*math.pi*bass*2*hold))
+        s+=.050*math.sin(2*math.pi*top*phrase)*math.exp(-9*phrase)*min(1,phrase/.026)
+        pulse=t%beat
+        s+=.069*math.sin(2*math.pi*62*pulse)*math.exp(-26*pulse)
         for start,(f0,f1,d,g),pcm in effects:
             if pcm and start<=i<start+len(pcm):
-                s+=pcm[i-start]*.72
-            if not pcm and start<=i<start+round(d*sr):
+                s=s*.72+pcm[i-start]*1.03
+            elif not pcm and start<=i<start+round(d*sr):
                 q=(i-start)/sr
-                s+=g*math.sin(2*math.pi*(f0*q+(f1-f0)*q*q/(2*d)))*math.sin(math.pi*q/d)**1.4
+                s=s*.72+g*math.sin(2*math.pi*(f0*q+(f1-f0)*q*q/(2*d)))*math.sin(math.pi*q/d)**1.4
         struct.pack_into('<h',samples,i*2,round(max(-.9,min(.9,s*fade))*32767))
     with wave.open(str(path),'wb') as f:
         f.setparams((1,2,sr,n,'NONE','not compressed'))
@@ -85,10 +97,10 @@ def probe(path,duration):
     checks=dict(size_9x16=(video['width'],video['height'])==(W,H), fps=video['avg_frame_rate']==f'{FPS}/1',
         duration=abs(float(video['duration'])-duration)<=.08, audio=len(a)==1 and a[0]['codec_name']=='aac',
         true_peak=db is not None and db<=-1 and db>-30,
-        loudness=bool(lufs) and -24<=float(lufs[-1])<=-11, decoded=True)
+        loudness=bool(lufs) and -16.3<=float(lufs[-1])<=-13.7, decoded=True)
     subprocess.run(['ffmpeg','-v','error','-xerror','-i',str(path),'-f','null','-'],check=True)
     return dict(status='TECHNICAL_PASS' if all(checks.values()) else 'TECHNICAL_FAIL',
-        visual_review='PENDING', checks=checks, width=video['width'],height=video['height'],
+        visual_review='PENDING', bytes=path.stat().st_size, checks=checks, width=video['width'],height=video['height'],
         fps=video['avg_frame_rate'], duration=float(video['duration']), peak_db=db,
         integrated_lufs=float(lufs[-1]) if lufs else None, sha256=digest(path))
 
@@ -99,7 +111,7 @@ def encode(row,dest,audiofile,width=W,height=H,fps=FPS,scale=False,seconds=None)
     command=['ffmpeg','-hide_banner','-loglevel','error','-y','-f','rawvideo','-pix_fmt','rgb24',
        '-s',f'{width}x{height}','-r',str(fps),'-i','pipe:0','-i',str(audiofile),
        *vf,'-c:v','libx264','-preset','veryfast','-threads','2','-crf','19','-pix_fmt','yuv420p',
-       '-af','loudnorm=I=-16:TP=-2:LRA=7','-c:a','aac','-b:a','128k','-ar','48000','-movflags','+faststart','-shortest',str(dest)]
+       '-af','loudnorm=I=-15:TP=-2:LRA=7','-c:a','aac','-b:a','128k','-ar','48000','-movflags','+faststart','-shortest',str(dest)]
     with subprocess.Popen(command,stdin=subprocess.PIPE) as p:
         try:
             for f in itertools.islice(frames(row,width,height,fps),round((seconds or row['duration'])*fps)):

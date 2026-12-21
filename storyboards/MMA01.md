@@ -2,12 +2,14 @@
 
 Two silhouettes open a gala with different rhythms. Their projected shapes cross and finish facing one spotlight. A dialogue-free original 2D sporting exhibition.
 
-| Seconds | Direction | Motion | Camera | FX | Audio |
-|---|---|---|---|---|---|
-| 0–2 | Two silhouettes open a gala with different rhythms. Leave space for the landing. | hop | close | ring | tap |
-| 2–8 | Reveal both silhouettes and the stage geography. Change silhouette height. | duck | wide | none | none |
-| 8–15 | Contrast motion and stillness. Reverse the silhouette. | turn | track | trail | whoosh |
-| 15–23 | Change the spotlight or shift the rhythm. Cross a floor mark. | step | track | none | tap |
-| 23–32 | Use the staging motif for a second variation. Hold a compact stage pose. | guard | close | none | none |
-| 32–37 | Let the silhouettes answer each other. Echo an open arc. | reach | track | trail | whoosh |
-| 37–46 | Their projected shapes cross and finish facing one spotlight. Release into the finale. | celebrate | wide | ring | bell |
+BG-12 · CHAR-04 / CHAR-10 · Alternating levels, projected shapes and a shared spotlight.
+
+| Time | Beat | Motion | Camera / lead | Effect | Sound | Prop |
+|---|---|---|---|---|---|---|
+| 0–2 | Two overhead shapes cross as the figures rebound. | SPORT-53 | CAM-04 / duo | VFX-10 | SFX-25 | PROP-17 / hop |
+| 2–8 | Let the triangle establish one half of the set. | SPORT-22 | CAM-02 / left | none | SFX-40 | PROP-07 / slide |
+| 8–15 | Contrast a low silhouette with a suspended square. | SPORT-47 | CAM-07 / right | none | SFX-30 | PROP-17 / still |
+| 15–23 | Projected shapes trade sides; neither performer crosses the floor seam. | SPORT-64 | CAM-04 / duo | VFX-05 | SFX-25 | PROP-07 / orbit |
+| 23–32 | Break the cycle with a quiet held posture. | SPORT-65 | CAM-06 / left | none | none | PROP-17 / fade |
+| 32–37 | Two open gestures point toward a shared light without touching. | SPORT-26 | CAM-08 / duo | VFX-05 | SFX-20 | PROP-15 / slide |
+| 37–46 | Triangle and square frame the same final silhouette pair. | SPORT-75 | CAM-09 / duo | VFX-15 | SFX-20 | PROP-15 / still |

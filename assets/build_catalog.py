@@ -4,6 +4,11 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+try:
+    from .upgrade import upgrade_catalog
+except ImportError:
+    from upgrade import upgrade_catalog
+
 OUT = Path(__file__).with_name("catalog.json")
 SCHEMA_VERSION = 1
 JOINTS = ("root_x", "root_y", "lean", "arm_l", "arm_r", "leg_l", "leg_r")
@@ -192,6 +197,7 @@ def main():
     visual_assets()
     motions()
     sounds()
+    upgrade_catalog(ASSETS)
     assert len(ASSETS) == 269 == len({a["id"] for a in ASSETS})
     OUT.write_text(json.dumps({"schema_version": SCHEMA_VERSION, "assets": ASSETS},
                               ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

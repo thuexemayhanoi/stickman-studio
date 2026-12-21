@@ -4,8 +4,10 @@ import argparse,json,math
 from pathlib import Path
 from statistics import mean
 
-CRITERIA=("character_design","motion_naturalness","sport_presentation","physics_contact",
-          "camera_composition","visual_effects","sound","pacing","phone_legibility","originality")
+MINIMUM = {"character_design":8, "motion_naturalness":8, "choreography":8,
+           "physics_balance":7.5, "camera":8, "lighting_composition":8,
+           "visual_effects":7.5, "sound":8, "pacing":8, "phone_legibility":8, "originality":8}
+CRITERIA=tuple(MINIMUM)
 
 def evaluate(review,technical):
     if technical.get('status')!='TECHNICAL_PASS' or review.get('sha256')!=technical.get('sha256'):
@@ -23,7 +25,7 @@ def evaluate(review,technical):
             raise ValueError(f'{criterion}: requires a finite 0–10 score and reason')
         vals.append(val)
     avg=mean(vals)
-    return {'scope':'HUMAN_REVIEW', 'status':'MEETS_RUBRIC' if avg>=7.5 and min(vals)>=6 else 'NEEDS_REVISION',
+    return {'scope':'HUMAN_REVIEW', 'status':'MEETS_RUBRIC' if all(scores[k]['score']>=minimum for k,minimum in MINIMUM.items()) else 'NEEDS_REVISION',
             'average':avg,'minimum':min(vals),'sha256':review['sha256'],'owner_approval':False}
 
 def main():
