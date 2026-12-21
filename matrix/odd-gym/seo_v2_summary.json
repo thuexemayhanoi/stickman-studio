@@ -1,0 +1,17 @@
+{
+  "films": 200,
+  "unique_before": {
+    "primary": 19,
+    "secondary": 7,
+    "hashtags": 14,
+    "hashtag_sets": 10
+  },
+  "unique_after": {
+    "primary": 200,
+    "secondary": 200,
+    "hashtags": 600,
+    "hashtag_sets": 200
+  },
+  "measured_long_tails": 16,
+  "unmeasured_long_tails": 184
+}
