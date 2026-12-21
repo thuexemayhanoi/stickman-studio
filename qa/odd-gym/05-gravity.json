@@ -1,0 +1,25 @@
+{
+  "id": "05-gravity",
+  "sha256": "fef5301547793df3c2d3b1191826001a578acb423ed942bca38027b96984d927",
+  "fingerprint": "24a10e450f3069c6259bbf3f8aebba10b85fe5ce19a30544b5806ef1b9715e3a",
+  "duration": 26.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 978371,
+  "peak_dbtp": -10.4,
+  "technical": "TECHNICAL_PASS",
+  "checks": {
+    "portrait": true,
+    "thirty_fps": true,
+    "duration": true,
+    "aac": true,
+    "decoded": true,
+    "peak": true
+  },
+  "visual": "MUTED_DECODED_FRAME_REVIEW",
+  "playback": "NO_HUMAN_PHONE_REVIEW",
+  "review_notes": "Checked chair high with cube grounded, cube raised toward shelf, and both seated below the transformed furniture.",
+  "full_motion_human_signoff": "PENDING",
+  "published": false
+}

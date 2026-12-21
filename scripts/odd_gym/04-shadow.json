@@ -1,0 +1,626 @@
+{
+  "id": "04-shadow",
+  "title": "Cái bóng đi tập thay",
+  "english_title": "My Shadow Arrives Early",
+  "description": "An eager shadow starts the gym routine before its owner is ready. A silent short about learning to move together.",
+  "tags": [
+    "shadow animation",
+    "silent comedy",
+    "stickman animation",
+    "gym comedy",
+    "Odd Gym"
+  ],
+  "duration": 28,
+  "group": "Phòng tập",
+  "cover_at": 1.38,
+  "beats": [
+    {
+      "t": 0,
+      "summary": "The owner stands sleepy on the left while the shadow is already warming up.",
+      "actors": [
+        [
+          158,
+          1,
+          "rest",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          350,
+          716,
+          1.05,
+          -10.89,
+          0.96
+        ]
+      }
+    },
+    {
+      "t": 0.58,
+      "summary": "The shadow stretches up alone; the owner does not move.",
+      "actors": [
+        [
+          158,
+          1,
+          "rest",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          352,
+          716,
+          1.22,
+          8.59,
+          0.96
+        ]
+      },
+      "fx": [
+        "lines",
+        351,
+        565
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "t": 1.38,
+      "summary": "The shadow springs right; the owner notices the impossible distance.",
+      "actors": [
+        [
+          158,
+          1,
+          "think",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          385,
+          679,
+          1.07,
+          -15.47,
+          0.97
+        ]
+      },
+      "fx": [
+        "question",
+        188,
+        531
+      ],
+      "sfx": "boing"
+    },
+    {
+      "t": 2.2,
+      "summary": "The shadow makes a quiet landing and beckons from the floor.",
+      "actors": [
+        [
+          162,
+          1,
+          "point",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          381,
+          716,
+          1.06,
+          10.31,
+          0.97
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 4.3,
+      "summary": "The owner hurries midway; the shadow is already on the next beat.",
+      "actors": [
+        [
+          229,
+          1,
+          "walk",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          383,
+          707,
+          1.14,
+          -11.46,
+          0.97
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 5.55,
+      "summary": "They attempt a matching hop, but the shadow lands early.",
+      "actors": [
+        [
+          254,
+          1,
+          "hop",
+          36
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          349,
+          716,
+          1.02,
+          -6.3,
+          0.97
+        ]
+      },
+      "fx": [
+        "pop",
+        348,
+        704
+      ],
+      "sfx": "boing"
+    },
+    {
+      "t": 6.4,
+      "summary": "The owner lands late, awkwardly ducking on the opposite beat.",
+      "actors": [
+        [
+          243,
+          1,
+          "duck",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          365,
+          695,
+          1.17,
+          11.46,
+          0.97
+        ]
+      },
+      "fx": [
+        "lines",
+        229,
+        679
+      ],
+      "sfx": "thud"
+    },
+    {
+      "t": 7.38,
+      "summary": "A second try is visibly out of time.",
+      "actors": [
+        [
+          246,
+          1,
+          "up",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          349,
+          716,
+          1.02,
+          -10.31,
+          0.97
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 8.55,
+      "summary": "The swing finishes; the owner looks defeated.",
+      "actors": [
+        [
+          251,
+          1,
+          "shrug",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          368,
+          716,
+          1.13,
+          10.31,
+          0.97
+        ]
+      }
+    },
+    {
+      "t": 10.3,
+      "summary": "The shadow notices and slows down.",
+      "actors": [
+        [
+          252,
+          1,
+          "think",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          347,
+          716,
+          0.94,
+          0,
+          0.97
+        ]
+      }
+    },
+    {
+      "t": 12.25,
+      "summary": "The shadow waits without moving; the owner lowers their arms.",
+      "actors": [
+        [
+          259,
+          1,
+          "rest",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          347,
+          716,
+          0.94,
+          0,
+          0.97
+        ]
+      }
+    },
+    {
+      "t": 14.55,
+      "summary": "The owner offers a tiny counted pose; the shadow mirrors slowly.",
+      "actors": [
+        [
+          272,
+          1,
+          "up",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          343,
+          716,
+          1.06,
+          6.3,
+          0.97
+        ]
+      },
+      "fx": [
+        "ring",
+        297,
+        687
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 16.55,
+      "summary": "Both return down together for the first time.",
+      "actors": [
+        [
+          282,
+          1,
+          "rest",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          342,
+          716,
+          0.97,
+          0,
+          0.97
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 18.4,
+      "summary": "A second mirrored stretch closes the distance without rushing.",
+      "actors": [
+        [
+          290,
+          1,
+          "up",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          342,
+          716,
+          1.11,
+          5.73,
+          0.94
+        ]
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "t": 20.3,
+      "summary": "They relax and hold the same beat.",
+      "actors": [
+        [
+          295,
+          1,
+          "rest",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          343,
+          716,
+          0.99,
+          0,
+          0.94
+        ]
+      }
+    },
+    {
+      "t": 21.88,
+      "summary": "The owner hops and now the shadow lifts at exactly the same time.",
+      "actors": [
+        [
+          298,
+          1,
+          "hop",
+          30
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          344,
+          686,
+          1.09,
+          3.44,
+          0.93
+        ]
+      },
+      "fx": [
+        "ring",
+        324,
+        686
+      ],
+      "sfx": "boing"
+    },
+    {
+      "t": 22.75,
+      "summary": "Both land together, with one soft floor sound.",
+      "actors": [
+        [
+          299,
+          1,
+          "rest",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          347,
+          716,
+          1,
+          0,
+          0.93
+        ]
+      },
+      "fx": [
+        "pop",
+        323,
+        702
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 24.55,
+      "summary": "A final gentle shared salute, framed with a clear gap.",
+      "actors": [
+        [
+          303,
+          1,
+          "wave",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          349,
+          716,
+          1.13,
+          7.45,
+          0.9
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 26.0,
+      "summary": "The shadow slides toward the owner’s side without disappearing.",
+      "actors": [
+        [
+          303,
+          1,
+          "rest",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          342,
+          716,
+          1,
+          0,
+          0.86
+        ]
+      }
+    },
+    {
+      "t": 28,
+      "summary": "Hold both silhouettes at rest in perfect time.",
+      "actors": [
+        [
+          303,
+          1,
+          "rest",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "shadow": [
+          "shadow",
+          342,
+          716,
+          1,
+          0,
+          0.86
+        ]
+      }
+    }
+  ]
+}

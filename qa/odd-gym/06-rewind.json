@@ -1,0 +1,25 @@
+{
+  "id": "06-rewind",
+  "sha256": "a6074c384265cf63315b84f0c4c6f99b65345e6b138f9013dfc4d7083dd9604f",
+  "fingerprint": "04a4f26fb6ddadb44ab213a64663c2ea630f38067dd8b775190631d0df781d3a",
+  "duration": 20.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 1014801,
+  "peak_dbtp": -12.6,
+  "technical": "TECHNICAL_PASS",
+  "checks": {
+    "portrait": true,
+    "thirty_fps": true,
+    "duration": true,
+    "aac": true,
+    "decoded": true,
+    "peak": true
+  },
+  "visual": "MUTED_DECODED_FRAME_REVIEW",
+  "playback": "NO_HUMAN_PHONE_REVIEW",
+  "review_notes": "Checked clap and returned placement, then seat displaced from under the sitter. Prop jumps are intentionally impossible.",
+  "full_motion_human_signoff": "PENDING",
+  "published": false
+}

@@ -1,0 +1,492 @@
+{
+  "id": "09-umbrella",
+  "title": "Chiếc ô hơi nhỏ",
+  "english_title": "The Umbrella Is a Little Small",
+  "description": "A tiny umbrella covers only one gym buddy, until both find a new use for it.",
+  "tags": [
+    "wordless animation",
+    "stickman comedy",
+    "odd gym"
+  ],
+  "group": "Hai nhân vật",
+  "duration": 25,
+  "cover_at": 17,
+  "beats": [
+    {
+      "t": 0,
+      "summary": "Cùng né một giọt đang rơi giữa hai người.",
+      "actors": [
+        [
+          195,
+          1,
+          "up",
+          0
+        ],
+        [
+          313,
+          -1,
+          "up",
+          0
+        ]
+      ],
+      "props": {
+        "umbrella": [
+          "umbrella",
+          256,
+          551,
+          0.76,
+          0,
+          1
+        ],
+        "plant": [
+          "plant",
+          414,
+          716,
+          0.74,
+          0,
+          1
+        ],
+        "drop": [
+          "drop",
+          248,
+          450,
+          0.61,
+          0,
+          1
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 1.05,
+      "summary": "Hai người rụt đầu cùng lúc; ô chỉ đủ một chỗ.",
+      "actors": [
+        [
+          196,
+          1,
+          "duck",
+          0
+        ],
+        [
+          310,
+          -1,
+          "duck",
+          0
+        ]
+      ],
+      "props": {
+        "umbrella": [
+          "umbrella",
+          256,
+          551,
+          0.76,
+          0,
+          1
+        ],
+        "plant": [
+          "plant",
+          414,
+          716,
+          0.74,
+          0,
+          1
+        ],
+        "drop": [
+          "drop",
+          252,
+          619,
+          0.61,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "water",
+        250,
+        616
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 4,
+      "summary": "Người thấp nhường ô sang phải, bị giọt nước ghé thăm.",
+      "actors": [
+        [
+          170,
+          1,
+          "hop",
+          0
+        ],
+        [
+          340,
+          -1,
+          "up",
+          0
+        ]
+      ],
+      "props": {
+        "umbrella": [
+          "umbrella",
+          342,
+          551,
+          0.76,
+          0,
+          1
+        ],
+        "plant": [
+          "plant",
+          414,
+          716,
+          0.74,
+          0,
+          1
+        ],
+        "drop": [
+          "drop",
+          173,
+          565,
+          0.61,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "water",
+        173,
+        557
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 7.5,
+      "summary": "Bạn cao nhường lại; giờ người kia bị ướt.",
+      "actors": [
+        [
+          173,
+          1,
+          "up",
+          0
+        ],
+        [
+          340,
+          -1,
+          "hop",
+          0
+        ]
+      ],
+      "props": {
+        "umbrella": [
+          "umbrella",
+          175,
+          551,
+          0.76,
+          0,
+          1
+        ],
+        "plant": [
+          "plant",
+          414,
+          716,
+          0.74,
+          0,
+          1
+        ],
+        "drop": [
+          "drop",
+          343,
+          555,
+          0.61,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "water",
+        343,
+        554
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 11,
+      "summary": "Cả hai nhận ra chậu cây sắp hứng giọt.",
+      "actors": [
+        [
+          215,
+          1,
+          "point",
+          0
+        ],
+        [
+          342,
+          1,
+          "point",
+          0
+        ]
+      ],
+      "props": {
+        "umbrella": [
+          "umbrella",
+          240,
+          551,
+          0.76,
+          0,
+          1
+        ],
+        "plant": [
+          "plant",
+          414,
+          716,
+          0.74,
+          0,
+          1
+        ],
+        "drop": [
+          "drop",
+          416,
+          476,
+          0.61,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "question",
+        391,
+        519
+      ]
+    },
+    {
+      "t": 14,
+      "summary": "Hạ và gập ô thành mái thấp cho cây.",
+      "actors": [
+        [
+          258,
+          1,
+          "carry",
+          0
+        ],
+        [
+          370,
+          1,
+          "reach",
+          0
+        ]
+      ],
+      "props": {
+        "umbrella": [
+          "umbrella",
+          413,
+          666,
+          0.61,
+          47,
+          1
+        ],
+        "plant": [
+          "plant",
+          414,
+          716,
+          0.74,
+          0,
+          1
+        ],
+        "drop": [
+          "drop",
+          415,
+          617,
+          0.61,
+          0,
+          1
+        ]
+      },
+      "sfx": "clack"
+    },
+    {
+      "t": 17,
+      "summary": "Giọt trượt khỏi mép ô, cây ở dưới mái.",
+      "actors": [
+        [
+          254,
+          1,
+          "point",
+          0
+        ],
+        [
+          354,
+          1,
+          "clap",
+          0
+        ]
+      ],
+      "props": {
+        "umbrella": [
+          "umbrella",
+          412,
+          674,
+          0.59,
+          41,
+          1
+        ],
+        "plant": [
+          "plant",
+          414,
+          716,
+          0.74,
+          0,
+          1
+        ],
+        "drop": [
+          "drop",
+          462,
+          673,
+          0.61,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "water",
+        466,
+        675
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 20,
+      "summary": "Hai người bỏ ý định chen ô. Tiến lại đứng cạnh nhau.",
+      "actors": [
+        [
+          234,
+          1,
+          "walk",
+          0
+        ],
+        [
+          312,
+          -1,
+          "walk",
+          0
+        ]
+      ],
+      "props": {
+        "umbrella": [
+          "umbrella",
+          412,
+          674,
+          0.59,
+          41,
+          1
+        ],
+        "plant": [
+          "plant",
+          414,
+          716,
+          0.74,
+          0,
+          1
+        ],
+        "drop": [
+          "drop",
+          469,
+          714,
+          0.61,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "t": 23,
+      "summary": "Hai người đứng cùng nhau; mái vẫn ở trên cây.",
+      "actors": [
+        [
+          237,
+          1,
+          "shrug",
+          0
+        ],
+        [
+          315,
+          -1,
+          "shrug",
+          0
+        ]
+      ],
+      "props": {
+        "umbrella": [
+          "umbrella",
+          412,
+          674,
+          0.59,
+          41,
+          1
+        ],
+        "plant": [
+          "plant",
+          414,
+          716,
+          0.74,
+          0,
+          1
+        ],
+        "drop": [
+          "drop",
+          161,
+          650,
+          0.61,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "water",
+        161,
+        650
+      ]
+    },
+    {
+      "t": 25,
+      "summary": "Giữ kết thúc.",
+      "actors": [
+        [
+          237,
+          1,
+          "rest",
+          0
+        ],
+        [
+          315,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "umbrella": [
+          "umbrella",
+          412,
+          674,
+          0.59,
+          41,
+          1
+        ],
+        "plant": [
+          "plant",
+          414,
+          716,
+          0.74,
+          0,
+          1
+        ],
+        "drop": [
+          "drop",
+          161,
+          716,
+          0.61,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

@@ -25,3 +25,27 @@ Refresh the V2 storyboard metadata with `python scripts/upgrade_storyboards.py`.
 Regenerate asset QA proofs with `python -m assets.preview`. This renders preview
 cards and synthesizes cue WAVs only, not any of the 57 held episodes. See the
 [asset upgrade log](qa/ASSET_UPGRADES.csv) and [measured pilots](docs/PROGRESS.md#cp03--animation-upgrade-v2--2026-12-21).
+
+## Odd Gym: 12 original wordless comedy trials
+
+Separate experiment in `studio/odd-gym-pilot`, preserving the sports slate and
+the V2 animation CLI. This branch adds original vector performers, separately
+composited props, per-beat direction and locally synthesized sound accents.
+No text, narration, music, scraping or paid API is needed for an export.
+
+```sh
+python -m pipeline.odd_gym validate
+python -m unittest discover -s tests
+taskset -c 0-3 python -m pipeline.odd_gym render 01-bell
+# After reviewing that exact muted MP4 to verify the rule and reversal:
+# create out/odd-gym/pilot_review.json (see qa/odd-gym/pilot_review.json).
+# Do not copy approval to an export with a different hash.
+taskset -c 0-3 python -m pipeline.odd_gym render 02-sandbag 03-mat 04-shadow 05-gravity --jobs 2
+taskset -c 0-3 python -m pipeline.odd_gym render 06-rewind 07-echo 08-tape 09-umbrella --jobs 2
+taskset -c 0-3 python -m pipeline.odd_gym render 10-chair 11-wave 12-pause --jobs 2
+```
+
+The 12 approved slate slots are immutable by the CLI; batches cannot exceed
+four. Output folder `out/odd-gym/<id>/` contains MP4, cover JPG, metadata JSON,
+short storyboard, silent contact sheet decoded from the MP4, and QA receipt.
+Release status and remaining caveats are in [Odd Gym checkpoint](docs/ODD_GYM.md).

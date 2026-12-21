@@ -1,0 +1,482 @@
+{
+  "id": "11-wave",
+  "title": "Trả lại một cái vẫy tay",
+  "english_title": "A Wave in Return",
+  "description": "One hello is mistaken for three different requests. It takes a wave to answer it.",
+  "tags": [
+    "wordless animation",
+    "stickman comedy",
+    "odd gym"
+  ],
+  "group": "Hai nhân vật",
+  "duration": 18,
+  "cover_at": 13.5,
+  "beats": [
+    {
+      "t": 0,
+      "summary": "Người thấp vẫy chào.",
+      "actors": [
+        [
+          179,
+          1,
+          "wave",
+          0
+        ],
+        [
+          369,
+          -1,
+          "think",
+          0
+        ]
+      ],
+      "props": {
+        "towel": [
+          "towel",
+          585,
+          716,
+          0.58,
+          0,
+          0
+        ],
+        "cone": [
+          "cone",
+          585,
+          716,
+          0.58,
+          0,
+          0
+        ],
+        "ball": [
+          "ball",
+          585,
+          716,
+          0.58,
+          0,
+          0
+        ]
+      },
+      "fx": [
+        "lines",
+        216,
+        526
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 1.5,
+      "summary": "Bạn cao tưởng được gọi giúp.",
+      "actors": [
+        [
+          179,
+          1,
+          "rest",
+          0
+        ],
+        [
+          361,
+          -1,
+          "point",
+          0
+        ]
+      ],
+      "props": {
+        "towel": [
+          "towel",
+          585,
+          716,
+          0.58,
+          0,
+          0
+        ],
+        "cone": [
+          "cone",
+          585,
+          716,
+          0.58,
+          0,
+          0
+        ],
+        "ball": [
+          "ball",
+          585,
+          716,
+          0.58,
+          0,
+          0
+        ]
+      },
+      "fx": [
+        "question",
+        366,
+        512
+      ]
+    },
+    {
+      "t": 2.7,
+      "summary": "Đưa khăn. Người thấp lại vẫy.",
+      "actors": [
+        [
+          183,
+          1,
+          "wave",
+          0
+        ],
+        [
+          323,
+          -1,
+          "carry",
+          0
+        ]
+      ],
+      "props": {
+        "towel": [
+          "towel",
+          263,
+          636,
+          0.58,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          585,
+          716,
+          0.58,
+          0,
+          0
+        ],
+        "ball": [
+          "ball",
+          585,
+          716,
+          0.58,
+          0,
+          0
+        ]
+      },
+      "sfx": "whoosh"
+    },
+    {
+      "t": 4.2,
+      "summary": "Khăn để dưới chân, bạn cao đi lấy cọc.",
+      "actors": [
+        [
+          176,
+          1,
+          "duck",
+          0
+        ],
+        [
+          355,
+          1,
+          "walk",
+          0
+        ]
+      ],
+      "props": {
+        "towel": [
+          "towel",
+          75,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          585,
+          716,
+          0.58,
+          0,
+          0
+        ],
+        "ball": [
+          "ball",
+          585,
+          716,
+          0.58,
+          0,
+          0
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 6.0,
+      "summary": "Bạn cao đưa cọc, vẫn không đúng.",
+      "actors": [
+        [
+          180,
+          1,
+          "shrug",
+          0
+        ],
+        [
+          321,
+          -1,
+          "carry",
+          0
+        ]
+      ],
+      "props": {
+        "towel": [
+          "towel",
+          75,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          260,
+          646,
+          0.58,
+          0,
+          1
+        ],
+        "ball": [
+          "ball",
+          585,
+          716,
+          0.58,
+          0,
+          0
+        ]
+      },
+      "sfx": "clack"
+    },
+    {
+      "t": 8.1,
+      "summary": "Bạn cao thử lăn bóng vào tay.",
+      "actors": [
+        [
+          183,
+          1,
+          "wave",
+          0
+        ],
+        [
+          328,
+          -1,
+          "reach",
+          0
+        ]
+      ],
+      "props": {
+        "towel": [
+          "towel",
+          75,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          103,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "ball": [
+          "ball",
+          259,
+          711,
+          0.58,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        263,
+        698
+      ],
+      "sfx": "boing"
+    },
+    {
+      "t": 10.1,
+      "summary": "Người thấp để cả ba đồ sang bên và giơ tay rỗng.",
+      "actors": [
+        [
+          205,
+          1,
+          "shrug",
+          0
+        ],
+        [
+          337,
+          -1,
+          "think",
+          0
+        ]
+      ],
+      "props": {
+        "towel": [
+          "towel",
+          75,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          103,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "ball": [
+          "ball",
+          129,
+          716,
+          0.58,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "t": 12.5,
+      "summary": "Bạn cao hiểu ra và vẫy lại.",
+      "actors": [
+        [
+          205,
+          1,
+          "rest",
+          0
+        ],
+        [
+          339,
+          -1,
+          "wave",
+          0
+        ]
+      ],
+      "props": {
+        "towel": [
+          "towel",
+          75,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          103,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "ball": [
+          "ball",
+          129,
+          716,
+          0.58,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "pop",
+        313,
+        523
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 15,
+      "summary": "Cả hai vẫy nhau; đồ không cần thiết vẫn còn nguyên.",
+      "actors": [
+        [
+          205,
+          1,
+          "wave",
+          0
+        ],
+        [
+          336,
+          -1,
+          "wave",
+          0
+        ]
+      ],
+      "props": {
+        "towel": [
+          "towel",
+          75,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          103,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "ball": [
+          "ball",
+          129,
+          716,
+          0.58,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "t": 18,
+      "summary": "Giữ cái vẫy tay.",
+      "actors": [
+        [
+          205,
+          1,
+          "wave",
+          0
+        ],
+        [
+          336,
+          -1,
+          "wave",
+          0
+        ]
+      ],
+      "props": {
+        "towel": [
+          "towel",
+          75,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          103,
+          716,
+          0.58,
+          0,
+          1
+        ],
+        "ball": [
+          "ball",
+          129,
+          716,
+          0.58,
+          0,
+          1
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "03-mat",
+  "sha256": "d92cf8dcbae9dc1168f6d01dd6332ce52588c6b5648dfa6b13211f12d05f6e1e",
+  "fingerprint": "ba54baa2fbc257138b3685a6b382e4b8df393d25e3338adbee5f9e9e67bf34af",
+  "duration": 25.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 1096473,
+  "peak_dbtp": -13.7,
+  "technical": "TECHNICAL_PASS",
+  "checks": {
+    "portrait": true,
+    "thirty_fps": true,
+    "duration": true,
+    "aac": true,
+    "decoded": true,
+    "peak": true
+  },
+  "visual": "MUTED_DECODED_FRAME_REVIEW",
+  "playback": "NO_HUMAN_PHONE_REVIEW",
+  "review_notes": "Checked first slide, three lateral mats, then pair sharing center. Actor B waits offscreen intentionally until the entry beat.",
+  "full_motion_human_signoff": "PENDING",
+  "published": false
+}

@@ -1,0 +1,21 @@
+{
+  "id":"01-bell","title":"Chuông nghỉ nói dối","english_title":"The Break Bell That Lies","description":"A stubborn break bell makes two gym buddies rethink how to take a break. An original wordless stick-figure comedy.","tags":["stick figure comedy","wordless animation","odd gym"],"group":"Phòng tập","duration":25,"cover_at":11.2,
+  "beats":[
+    {"t":0,"summary":"Cả hai nhìn ra ngoài. Chuông rung; kim đồng hồ lùi.","actors":[[150,-1,"rest",0],[390,1,"rest",0]],"props":{"seat":["table",270,722,0.76,0,1],"bell":["bell",270,677,0.83,0,1],"clock":["clock",270,434,0.69,85,1]},"fx":["ring",270,635],"sfx":"ring"},
+    {"t":0.9,"summary":"Kim lùi ngược, hai người giật mình.","actors":[[150,-1,"hop",0],[390,1,"hop",0]],"props":{"seat":["table",270,722,0.76,0,1],"bell":["bell",270,677,0.83,0,1],"clock":["clock",270,434,0.69,-62,1]},"fx":["ring",270,635]},
+    {"t":1.55,"summary":"Vừa quay nhìn, chuông im bặt.","actors":[[150,1,"point",0],[390,-1,"point",0]],"sfx":"tap"},
+    {"t":3,"summary":"Cả hai đợi mà không thấy gì.","actors":[[150,1,"think",0],[390,-1,"think",0]]},
+    {"t":4.8,"summary":"Người thấp thử với tay chạm đỉnh chuông.","actors":[[190,1,"reach",0],[386,-1,"duck",0]],"sfx":"clack"},
+    {"t":6.4,"summary":"Ấn cũng không reo. Hai người nhún vai.","actors":[[172,1,"shrug",0],[388,-1,"shrug",0]],"fx":["question",270,531]},
+    {"t":8,"summary":"Một người quay lưng, người còn lại nhìn. Chuông vẫn im.","actors":[[156,-1,"rest",0],[383,-1,"think",0]]},
+    {"t":10.4,"summary":"Người thứ hai cũng quay lưng, chuông reo ngay.","actors":[[156,-1,"hop",0],[384,1,"hop",0]],"fx":["ring",270,635],"sfx":"ring"},
+    {"t":11.8,"summary":"Cả hai ngoái vào, chuông tắt ngay.","actors":[[156,1,"point",0],[384,-1,"point",0]],"sfx":"tap"},
+    {"t":13.7,"summary":"Hiểu ra. Hai người ra dấu bằng tay, rồi giả bộ không để ý.","actors":[[155,1,"wave",0],[384,-1,"wave",0]]},
+    {"t":15.15,"summary":"Họ quay lưng, khoanh tay nhẫn nại khi chuông lại reo.","actors":[[151,-1,"rest",0],[389,1,"rest",0]],"fx":["ring",270,635],"sfx":"ring"},
+    {"t":17.4,"summary":"Hai người ngồi xuống quay lưng lâu hơn. Chuông rung yếu dần.","actors":[[151,-1,"sit",0],[389,1,"sit",0]],"fx":["ring",270,635],"sfx":"ring"},
+    {"t":19.1,"summary":"Không ai ngoái lại. Chuông lịm xuống mặt đệm.","actors":[[151,-1,"sit",0],[389,1,"sit",0]],"props":{"seat":["table",270,722,0.76,0,1],"bell":["bell",270,688,0.82,78,1],"clock":["clock",270,434,0.69,-62,1]},"sfx":"thud"},
+    {"t":21,"summary":"Chuông nằm nghiêng và im. Kim đồng hồ tiến lại.","actors":[[151,1,"sit",0],[389,-1,"sit",0]],"props":{"seat":["table",270,722,0.76,0,1],"bell":["bell",270,688,0.82,78,1],"clock":["clock",270,434,0.69,-4,1]}},
+    {"t":23,"summary":"Họ chạm tay vào ngực thở phào, nghỉ yên hai bên chuông.","actors":[[151,1,"sit",0],[389,-1,"sit",0]],"props":{"seat":["table",270,722,0.76,0,1],"bell":["bell",270,688,0.82,78,1],"clock":["clock",270,434,0.69,28,1]}},
+    {"t":25,"summary":"Giữ hình tĩnh kết thúc.","actors":[[151,1,"sit",0],[389,-1,"sit",0]]}
+  ]
+}

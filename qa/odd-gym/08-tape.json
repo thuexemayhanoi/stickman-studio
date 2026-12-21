@@ -1,0 +1,25 @@
+{
+  "id": "08-tape",
+  "sha256": "cb26f20942bebc6b66df81e31c2eced86f3d85048c6a9176be840b86c1930923",
+  "fingerprint": "7dc9816664882bad35a1e2145fedcfd8e77652f3f65d2aaae28ed9a16a23308c",
+  "duration": 30.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 1314111,
+  "peak_dbtp": -12.6,
+  "technical": "TECHNICAL_PASS",
+  "checks": {
+    "portrait": true,
+    "thirty_fps": true,
+    "duration": true,
+    "aac": true,
+    "decoded": true,
+    "peak": true
+  },
+  "visual": "MUTED_DECODED_FRAME_REVIEW",
+  "playback": "NO_HUMAN_PHONE_REVIEW",
+  "review_notes": "Checked left pull, counter-movement and final floor fold. The fold is readable as an object; whether it reads immediately as a seat is a review risk.",
+  "full_motion_human_signoff": "PENDING",
+  "published": false
+}

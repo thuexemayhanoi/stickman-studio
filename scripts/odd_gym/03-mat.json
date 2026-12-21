@@ -1,0 +1,815 @@
+{
+  "id": "03-mat",
+  "title": "Miếng thảm biết dời",
+  "english_title": "The Workout Mat Won’t Sit Still",
+  "description": "A runaway exercise mat summons two teammates, but a tiny act of sharing changes the whole routine. No dialogue.",
+  "tags": [
+    "animated comedy",
+    "exercise mat",
+    "stickman short",
+    "wordless animation",
+    "Odd Gym"
+  ],
+  "duration": 25,
+  "group": "Phòng tập",
+  "cover_at": 12.6,
+  "beats": [
+    {
+      "t": 0,
+      "summary": "Open on a raised foot about to settle onto the mat.",
+      "actors": [
+        [
+          224,
+          1,
+          "walk",
+          16
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          252,
+          716,
+          1,
+          0,
+          1
+        ],
+        "second": [
+          "mat",
+          -85,
+          716,
+          0.84,
+          0,
+          0
+        ],
+        "third": [
+          "mat",
+          625,
+          716,
+          0.84,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "t": 0.32,
+      "summary": "The first mat slides away just before the foot lands.",
+      "actors": [
+        [
+          233,
+          1,
+          "freeze",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          313,
+          716,
+          1,
+          -3.44,
+          1
+        ],
+        "second": [
+          "mat",
+          -85,
+          716,
+          0.84,
+          0,
+          0
+        ],
+        "third": [
+          "mat",
+          625,
+          716,
+          0.84,
+          0,
+          0
+        ]
+      },
+      "fx": [
+        "lines",
+        275,
+        697
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "t": 1.2,
+      "summary": "The lead foot lands on the bare stage; the mat waits farther right.",
+      "actors": [
+        [
+          236,
+          1,
+          "think",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          366,
+          716,
+          1,
+          0,
+          1
+        ],
+        "second": [
+          "mat",
+          -85,
+          716,
+          0.84,
+          0,
+          0
+        ],
+        "third": [
+          "mat",
+          625,
+          716,
+          0.84,
+          0,
+          0
+        ]
+      },
+      "fx": [
+        "question",
+        259,
+        542
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 2.2,
+      "summary": "A long double take between the mat and athlete.",
+      "actors": [
+        [
+          237,
+          1,
+          "point",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          366,
+          716,
+          1,
+          0,
+          1
+        ],
+        "second": [
+          "mat",
+          -85,
+          716,
+          0.84,
+          0,
+          0
+        ],
+        "third": [
+          "mat",
+          625,
+          716,
+          0.84,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "t": 4.45,
+      "summary": "They approach from the right with another careful footfall.",
+      "actors": [
+        [
+          332,
+          1,
+          "walk",
+          18
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          362,
+          716,
+          1,
+          0,
+          1
+        ],
+        "second": [
+          "mat",
+          -85,
+          716,
+          0.84,
+          0,
+          0
+        ],
+        "third": [
+          "mat",
+          625,
+          716,
+          0.84,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "t": 5.1,
+      "summary": "The mat sweeps left under the airborne heel and stops out of reach.",
+      "actors": [
+        [
+          340,
+          1,
+          "freeze",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          202,
+          716,
+          1,
+          5.16,
+          1
+        ],
+        "second": [
+          "mat",
+          -85,
+          716,
+          0.84,
+          0,
+          0
+        ],
+        "third": [
+          "mat",
+          625,
+          716,
+          0.84,
+          0,
+          0
+        ]
+      },
+      "fx": [
+        "lines",
+        280,
+        698
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "t": 6.5,
+      "summary": "The athlete folds hands as if asking the mat to settle.",
+      "actors": [
+        [
+          329,
+          -1,
+          "shrug",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          204,
+          716,
+          1,
+          0,
+          1
+        ],
+        "second": [
+          "mat",
+          -85,
+          716,
+          0.84,
+          0,
+          0
+        ],
+        "third": [
+          "mat",
+          625,
+          716,
+          0.84,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "t": 8.1,
+      "summary": "Mat one pulses; two new mat corners appear from opposite wings.",
+      "actors": [
+        [
+          324,
+          -1,
+          "think",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          239,
+          716,
+          1,
+          -1.72,
+          1
+        ],
+        "second": [
+          "mat",
+          48,
+          712,
+          0.86,
+          0,
+          0.56
+        ],
+        "third": [
+          "mat",
+          490,
+          712,
+          0.86,
+          0,
+          0.56
+        ]
+      },
+      "fx": [
+        "ring",
+        240,
+        688
+      ],
+      "sfx": "boing"
+    },
+    {
+      "t": 10.3,
+      "summary": "The two mats slide in, deliberately leaving a gap.",
+      "actors": [
+        [
+          342,
+          -1,
+          "freeze",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          267,
+          688,
+          0.96,
+          0,
+          1
+        ],
+        "second": [
+          "mat",
+          128,
+          716,
+          0.86,
+          -6.88,
+          1
+        ],
+        "third": [
+          "mat",
+          410,
+          716,
+          0.86,
+          6.88,
+          1
+        ]
+      },
+      "fx": [
+        "lines",
+        408,
+        697
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "t": 12.6,
+      "summary": "Three mats strike a clear triangular formation; the athlete keeps back.",
+      "actors": [
+        [
+          424,
+          -1,
+          "point",
+          0
+        ],
+        [
+          635,
+          -1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          270,
+          679,
+          0.93,
+          0,
+          1
+        ],
+        "second": [
+          "mat",
+          139,
+          716,
+          0.83,
+          -7.45,
+          1
+        ],
+        "third": [
+          "mat",
+          407,
+          716,
+          0.83,
+          7.45,
+          1
+        ]
+      },
+      "fx": [
+        "pop",
+        270,
+        690
+      ],
+      "sfx": "clack"
+    },
+    {
+      "t": 14.15,
+      "summary": "The first athlete waits rather than chasing; a partner appears at left.",
+      "actors": [
+        [
+          409,
+          -1,
+          "rest",
+          0
+        ],
+        [
+          85,
+          1,
+          "walk",
+          0
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          270,
+          679,
+          0.93,
+          0,
+          1
+        ],
+        "second": [
+          "mat",
+          139,
+          716,
+          0.83,
+          -7.45,
+          1
+        ],
+        "third": [
+          "mat",
+          407,
+          716,
+          0.83,
+          7.45,
+          1
+        ]
+      }
+    },
+    {
+      "t": 16.5,
+      "summary": "The other athlete waves hello instead of racing to a mat.",
+      "actors": [
+        [
+          399,
+          -1,
+          "think",
+          0
+        ],
+        [
+          120,
+          1,
+          "wave",
+          0
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          270,
+          679,
+          0.95,
+          0,
+          1
+        ],
+        "second": [
+          "mat",
+          144,
+          716,
+          0.83,
+          -5.73,
+          1
+        ],
+        "third": [
+          "mat",
+          397,
+          716,
+          0.83,
+          5.73,
+          1
+        ]
+      }
+    },
+    {
+      "t": 18.4,
+      "summary": "A gentle open-palm gesture invites both onto the same mat.",
+      "actors": [
+        [
+          350,
+          -1,
+          "point",
+          0
+        ],
+        [
+          186,
+          1,
+          "point",
+          0
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          270,
+          709,
+          1.35,
+          0,
+          1
+        ],
+        "second": [
+          "mat",
+          113,
+          716,
+          0.79,
+          0,
+          1
+        ],
+        "third": [
+          "mat",
+          429,
+          716,
+          0.79,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "ring",
+        270,
+        697
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 19.65,
+      "summary": "They step toward the center together; the mat does not slide.",
+      "actors": [
+        [
+          325,
+          -1,
+          "walk",
+          12
+        ],
+        [
+          214,
+          1,
+          "walk",
+          12
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          270,
+          716,
+          1.55,
+          0,
+          1
+        ],
+        "second": [
+          "mat",
+          106,
+          716,
+          0.76,
+          0,
+          1
+        ],
+        "third": [
+          "mat",
+          434,
+          716,
+          0.76,
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "t": 20.62,
+      "summary": "They land at two ends of the same mat; both side mats settle too.",
+      "actors": [
+        [
+          326,
+          -1,
+          "rest",
+          0
+        ],
+        [
+          214,
+          1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          270,
+          716,
+          1.55,
+          0,
+          1
+        ],
+        "second": [
+          "mat",
+          101,
+          716,
+          0.76,
+          0,
+          1
+        ],
+        "third": [
+          "mat",
+          439,
+          716,
+          0.76,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "ring",
+        269,
+        699
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 22.7,
+      "summary": "Both mirror a little stretch, keeping the middle mat shared.",
+      "actors": [
+        [
+          326,
+          -1,
+          "up",
+          0
+        ],
+        [
+          214,
+          1,
+          "up",
+          0
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          270,
+          716,
+          1.55,
+          0,
+          1
+        ],
+        "second": [
+          "mat",
+          101,
+          716,
+          0.76,
+          0,
+          1
+        ],
+        "third": [
+          "mat",
+          439,
+          716,
+          0.76,
+          0,
+          1
+        ]
+      },
+      "sfx": "tap"
+    },
+    {
+      "t": 25,
+      "summary": "Hold the balanced pair and three still mats.",
+      "actors": [
+        [
+          326,
+          -1,
+          "rest",
+          0
+        ],
+        [
+          214,
+          1,
+          "rest",
+          0
+        ]
+      ],
+      "props": {
+        "first": [
+          "mat",
+          270,
+          716,
+          1.55,
+          0,
+          1
+        ],
+        "second": [
+          "mat",
+          101,
+          716,
+          0.76,
+          0,
+          1
+        ],
+        "third": [
+          "mat",
+          439,
+          716,
+          0.76,
+          0,
+          1
+        ]
+      }
+    }
+  ]
+}

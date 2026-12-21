@@ -1,0 +1,25 @@
+{
+  "id": "12-pause",
+  "sha256": "aba45da2159fcb5380f04e661a69242573a22b41d08ad1a6261e7bfe889a1e5a",
+  "fingerprint": "538139ab3fff6655474fab464890a45687b2eeb02d3515487eb74726f42d1e90",
+  "duration": 24.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 901386,
+  "peak_dbtp": -12.6,
+  "technical": "TECHNICAL_PASS",
+  "checks": {
+    "portrait": true,
+    "thirty_fps": true,
+    "duration": true,
+    "aac": true,
+    "decoded": true,
+    "peak": true
+  },
+  "visual": "MUTED_DECODED_FRAME_REVIEW",
+  "playback": "NO_HUMAN_PHONE_REVIEW",
+  "review_notes": "Checked same frozen actor pose while props travel and release into new game. Distinguish magical stillness from a playback failure by the ball and cone.",
+  "full_motion_human_signoff": "PENDING",
+  "published": false
+}

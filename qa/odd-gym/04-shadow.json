@@ -1,0 +1,25 @@
+{
+  "id": "04-shadow",
+  "sha256": "c7258b796d96dd076c780f0b87f5f91af90b5ebbab28ed0b7d54a19bac3375a6",
+  "fingerprint": "c4448c8c23c6c4c6f04bb737bcc4a48e98621ec34bea43b6ff3900f54bf91f7f",
+  "duration": 28.0,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "bytes": 1012784,
+  "peak_dbtp": -12.6,
+  "technical": "TECHNICAL_PASS",
+  "checks": {
+    "portrait": true,
+    "thirty_fps": true,
+    "duration": true,
+    "aac": true,
+    "decoded": true,
+    "peak": true
+  },
+  "visual": "MUTED_DECODED_FRAME_REVIEW",
+  "playback": "NO_HUMAN_PHONE_REVIEW",
+  "review_notes": "Checked shadow already animated at opening, asynchronous middle, and intentional rejoin with owner. The shadow reads as a separate cutout before it rejoins.",
+  "full_motion_human_signoff": "PENDING",
+  "published": false
+}

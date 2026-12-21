@@ -1,0 +1,592 @@
+{
+  "id": "08-tape",
+  "title": "Cuộn băng hai chiều",
+  "english_title": "The Tape That Pulls the Floor",
+  "description": "A tape roll drags the gym floor. Pulling together reveals a seat.",
+  "tags": [
+    "wordless animation",
+    "stickman comedy",
+    "odd gym"
+  ],
+  "group": "Đồ vật lạ",
+  "duration": 30,
+  "cover_at": 24.5,
+  "beats": [
+    {
+      "t": 0,
+      "summary": "Băng dính mắc vào mép thảm sàn.",
+      "actors": [
+        [
+          172,
+          1,
+          "reach",
+          0
+        ],
+        [
+          413,
+          -1,
+          "think",
+          0
+        ]
+      ],
+      "props": {
+        "tape": [
+          "tape",
+          269,
+          697,
+          0.78,
+          0,
+          1
+        ],
+        "table": [
+          "table",
+          396,
+          717,
+          0.86,
+          0,
+          1
+        ],
+        "marks": [
+          "mat",
+          267,
+          716,
+          1.6,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          173,
+          715,
+          0.48,
+          0,
+          1
+        ],
+        "seat": [
+          "fold",
+          272,
+          717,
+          1.7,
+          0,
+          0
+        ]
+      },
+      "fx": [
+        "lines",
+        275,
+        672
+      ],
+      "sfx": "tap"
+    },
+    {
+      "t": 1.6,
+      "summary": "Kéo trái; cả sọc sàn và cọc chạy sang trái.",
+      "actors": [
+        [
+          126,
+          1,
+          "pull",
+          0
+        ],
+        [
+          413,
+          -1,
+          "freeze",
+          0
+        ]
+      ],
+      "props": {
+        "tape": [
+          "tape",
+          210,
+          697,
+          0.78,
+          -22,
+          1
+        ],
+        "table": [
+          "table",
+          396,
+          717,
+          0.86,
+          0,
+          1
+        ],
+        "marks": [
+          "mat",
+          200,
+          716,
+          1.6,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          106,
+          715,
+          0.48,
+          0,
+          1
+        ],
+        "seat": [
+          "fold",
+          272,
+          717,
+          1.7,
+          0,
+          0
+        ]
+      },
+      "fx": [
+        "lines",
+        209,
+        682
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "t": 5.4,
+      "summary": "Hai người nhìn vạch sàn bị dời. Bạn kia tìm đầu băng.",
+      "actors": [
+        [
+          123,
+          1,
+          "think",
+          0
+        ],
+        [
+          386,
+          -1,
+          "reach",
+          0
+        ]
+      ],
+      "props": {
+        "tape": [
+          "tape",
+          253,
+          697,
+          0.78,
+          0,
+          1
+        ],
+        "table": [
+          "table",
+          396,
+          717,
+          0.86,
+          0,
+          1
+        ],
+        "marks": [
+          "mat",
+          200,
+          716,
+          1.6,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          106,
+          715,
+          0.48,
+          0,
+          1
+        ],
+        "seat": [
+          "fold",
+          272,
+          717,
+          1.7,
+          0,
+          0
+        ]
+      },
+      "fx": [
+        "question",
+        384,
+        515
+      ]
+    },
+    {
+      "t": 9.2,
+      "summary": "Kéo phải để trả chỗ; bàn chạy ngược sang trái.",
+      "actors": [
+        [
+          128,
+          1,
+          "freeze",
+          0
+        ],
+        [
+          424,
+          -1,
+          "pull",
+          0
+        ]
+      ],
+      "props": {
+        "tape": [
+          "tape",
+          344,
+          697,
+          0.78,
+          24,
+          1
+        ],
+        "table": [
+          "table",
+          318,
+          717,
+          0.86,
+          0,
+          1
+        ],
+        "marks": [
+          "mat",
+          200,
+          716,
+          1.6,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          106,
+          715,
+          0.48,
+          0,
+          1
+        ],
+        "seat": [
+          "fold",
+          272,
+          717,
+          1.7,
+          0,
+          0
+        ]
+      },
+      "fx": [
+        "lines",
+        326,
+        639
+      ],
+      "sfx": "whoosh"
+    },
+    {
+      "t": 13.9,
+      "summary": "Mỗi người cầm một đầu, nhìn nhau để thử cùng lúc.",
+      "actors": [
+        [
+          149,
+          1,
+          "reach",
+          0
+        ],
+        [
+          401,
+          -1,
+          "reach",
+          0
+        ]
+      ],
+      "props": {
+        "tape": [
+          "tape",
+          271,
+          697,
+          0.78,
+          0,
+          1
+        ],
+        "table": [
+          "table",
+          318,
+          717,
+          0.86,
+          0,
+          1
+        ],
+        "marks": [
+          "mat",
+          229,
+          716,
+          1.6,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          135,
+          715,
+          0.48,
+          0,
+          1
+        ],
+        "seat": [
+          "fold",
+          272,
+          717,
+          1.7,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "t": 17.6,
+      "summary": "Kéo cùng nhịp, nếp sàn nhô lên giữa hai người.",
+      "actors": [
+        [
+          124,
+          1,
+          "pull",
+          0
+        ],
+        [
+          425,
+          -1,
+          "pull",
+          0
+        ]
+      ],
+      "props": {
+        "tape": [
+          "tape",
+          267,
+          697,
+          0.78,
+          0,
+          1
+        ],
+        "table": [
+          "table",
+          323,
+          717,
+          0.86,
+          0,
+          1
+        ],
+        "marks": [
+          "mat",
+          250,
+          716,
+          1.6,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          156,
+          715,
+          0.48,
+          0,
+          1
+        ],
+        "seat": [
+          "fold",
+          272,
+          717,
+          1.7,
+          0,
+          0.59
+        ]
+      },
+      "fx": [
+        "ring",
+        273,
+        687
+      ],
+      "sfx": "clack"
+    },
+    {
+      "t": 21.1,
+      "summary": "Nếp gấp thành băng ghế thấp; hai người bật ngạc nhiên.",
+      "actors": [
+        [
+          169,
+          1,
+          "hop",
+          0
+        ],
+        [
+          382,
+          -1,
+          "hop",
+          0
+        ]
+      ],
+      "props": {
+        "tape": [
+          "tape",
+          267,
+          697,
+          0.78,
+          0,
+          1
+        ],
+        "table": [
+          "table",
+          364,
+          717,
+          0.86,
+          0,
+          1
+        ],
+        "marks": [
+          "mat",
+          267,
+          716,
+          1.6,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          173,
+          715,
+          0.48,
+          0,
+          1
+        ],
+        "seat": [
+          "fold",
+          272,
+          717,
+          1.7,
+          0,
+          1
+        ]
+      },
+      "fx": [
+        "pop",
+        274,
+        657
+      ],
+      "sfx": "boing"
+    },
+    {
+      "t": 24.5,
+      "summary": "Hai người ngồi thử ở hai mép nếp gấp.",
+      "actors": [
+        [
+          198,
+          1,
+          "sit",
+          13
+        ],
+        [
+          347,
+          -1,
+          "sit",
+          13
+        ]
+      ],
+      "props": {
+        "tape": [
+          "tape",
+          271,
+          697,
+          0.78,
+          0,
+          1
+        ],
+        "table": [
+          "table",
+          471,
+          717,
+          0.86,
+          0,
+          1
+        ],
+        "marks": [
+          "mat",
+          267,
+          716,
+          1.6,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          173,
+          715,
+          0.48,
+          0,
+          1
+        ],
+        "seat": [
+          "fold",
+          272,
+          717,
+          1.7,
+          0,
+          1
+        ]
+      },
+      "sfx": "thud"
+    },
+    {
+      "t": 30,
+      "summary": "Giữ nếp gấp và hai người ngồi.",
+      "actors": [
+        [
+          198,
+          1,
+          "sit",
+          13
+        ],
+        [
+          347,
+          -1,
+          "sit",
+          13
+        ]
+      ],
+      "props": {
+        "tape": [
+          "tape",
+          271,
+          697,
+          0.78,
+          0,
+          1
+        ],
+        "table": [
+          "table",
+          471,
+          717,
+          0.86,
+          0,
+          1
+        ],
+        "marks": [
+          "mat",
+          267,
+          716,
+          1.6,
+          0,
+          1
+        ],
+        "cone": [
+          "cone",
+          173,
+          715,
+          0.48,
+          0,
+          1
+        ],
+        "seat": [
+          "fold",
+          272,
+          717,
+          1.7,
+          0,
+          1
+        ]
+      }
+    }
+  ]
+}
