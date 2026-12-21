@@ -15,6 +15,24 @@ def read_json(path):
     return json.loads(path.read_text(encoding='utf8'))
 
 
+LOT_A_TECHNICAL={'F':'Đạt','I':'Đạt','K':'out/lot-a/{}/QA.json','P':'out/lot-a/{0}/{0}.mp4'}
+
+
+def lot_a_technical_cells(ws):
+    """Expected QA_200 render cells for each Lot A film that has a render receipt (CP-LOT-A)."""
+    cells={}
+    for row in range(7,ws.max_row+1):
+        code=ws.cell(row,2).value
+        receipt=ROOT/'out/lot-a'/str(code)/'QA.json'
+        if not (code in {p.stem for p in (ROOT/'beats').glob('OG-*.json')} and ws[f'O{row}'].value):
+            continue
+        for col,value in LOT_A_TECHNICAL.items():
+            cells[f'{col}{row}']=value.format(code)
+        cells[f'O{row}']=read_json(receipt)['sha256'] if receipt.exists() else ws[f'O{row}'].value
+        cells[f'Q{row}']=ws[f'Q{row}'].value
+    return cells
+
+
 class OddGymMatrixV2Tests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -134,7 +152,14 @@ class OddGymMatrixV2Tests(unittest.TestCase):
             for sheet in old:
                 with self.subTest(sheet=sheet.title):
                     original={c.coordinate:c.value for row in sheet for c in row if c.value is not None}
-                    self.assertEqual({coord:new[sheet.title][coord].value for coord in original},original)
+                    # CP-LOT-A: QA_200 technical columns of the 20 rendered Lot A films may hold their
+                    # render results; every other cell, including the human-review columns, must not change.
+                    lot_a=lot_a_technical_cells(new[sheet.title]) if file==PRODUCTION and sheet.title=='QA_200' else {}
+                    for coord,value in lot_a.items():
+                        self.assertIn(original.get(coord),('Chưa',None))
+                        self.assertEqual(new[sheet.title][coord].value,value)
+                    kept={coord:v for coord,v in original.items() if coord not in lot_a}
+                    self.assertEqual({coord:new[sheet.title][coord].value for coord in kept},kept)
         self.assertEqual(self.production['Tong_quan']['C11'].value,0)
         shots=records(self.production['Phan_canh_600'])
         self.assertEqual(len(shots),600)
@@ -149,8 +174,14 @@ class OddGymMatrixV2Tests(unittest.TestCase):
                     if id:
                         self.check_id(id,kind)
         updates=records(self.production['QA_200'])
+        rendered=[r for r in updates if r[14]]
         self.assertTrue(all(r[4:10]==('Chưa',)*6 and r[14:19]==(None,)*5
-                            and r[19]=='UNSCORED' for r in updates))
+                            and r[19]=='UNSCORED' for r in updates if not r[14]))
+        # CP-LOT-A rows: only Render, Kỹ thuật MP4 and the evidence/SHA/path/time cells are filled.
+        self.assertTrue(rendered and {r[1] for r in rendered}<=set(self.episodes))
+        self.assertTrue(all(r[4:10]==('Chưa','Đạt','Chưa','Chưa','Đạt','Chưa') and r[10]
+                            and r[15] and r[16] and r[17:19]==(None,)*2 and r[19]=='UNSCORED'
+                            and r[12]=='CHƯA NGHIỆM THU' for r in rendered))
 
     def test_seo_provenance_tags_and_blank_kpis(self):
         sources={r[1]:r for r in records(self.seo['Tu_khoa'])}
