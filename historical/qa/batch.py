@@ -123,6 +123,8 @@ def scene_for(a):
         frame = 'MCU' if clip['kind'] == 'face' else 'AT'
         cue = [] if clip['kind'] == 'base' else [(.0, 'a', 'emo' if clip['kind'] == 'face' else 'gesture', a.id)]
         cue += [(t, 'a', *lenh) for t, *lenh in a.meta.get('kem', ())]      # lệnh đạo diễn luôn đi kèm mã này: kem=((giây, 'face', -1),)
+        for v, dx, dy, t0, t1 in a.meta.get('vfx', ()):      # hiệu ứng luôn đi kèm: (mã, lệch x, lệch y so với gót chân, từ giây, tới giây)
+            s.vfx(v, 960 + dx, 880 + dy, t0=t0, t1=t1)
         s.shot(frame, on='a', at=(960, 720, 2.3), dur=max(1.2, d) + .4, do=cue)
         return s, [d * q + .02 for q in (.12, .38, .62, .88)] if clip['kind'] != 'face' else [.05, .3, .7, 1.1]
     if k == 'BG':
