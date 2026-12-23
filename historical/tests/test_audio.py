@@ -64,8 +64,13 @@ class Contract(unittest.TestCase):
     def test_voices(self):
         got = {i: a for i, a in registry.load_all().items() if a.kind == 'VOX'}
         self.assertGreaterEqual(len(got), 14)
-        base = [a()['voice'] for a in got.values()]
-        self.assertEqual(len(set(base)), len(base), 'mỗi hồ sơ một giọng gốc')
+        goc = {a()['voice']: a() for i, a in got.items() if i < 'HC-VOX-025'}
+        self.assertEqual(len(goc), sum(i < 'HC-VOX-025' for i in got), '001 đến 024: mỗi hồ sơ một giọng gốc')
+        lai = {i: a() for i, a in got.items() if i >= 'HC-VOX-025'}         # chủ dự án duyệt 13 giọng dùng lại giọng gốc
+        self.assertEqual(len({v['voice'] for v in lai.values()}), len(lai), 'mỗi giọng gốc chỉ được dùng lại một lần')
+        for i, v in lai.items():
+            u = goc[v['voice']]
+            self.assertGreaterEqual(max(abs(v['pitch'] - u['pitch']), abs(v['formant'] - u['formant'])), 1.4, f'{i} đổi quá ít so với giọng gốc')
         for a in got.values():
             self.assertLessEqual({'voice', 'speed', 'pitch', 'eq', 'space', 'desc'}, set(a()))
             self.assertIn(a()['space'], (*dsp.SPACES, *dsp.BAND_SPACES))

@@ -26,5 +26,6 @@ Lành: lời thoại
 KỂ: lời người kể
 ```
 
+TTS chỉ đọc phần sau dấu hai chấm. Không viết tên MC, tên người kể hay tên giọng TTS vào lời đọc, không có câu tự giới thiệu.
 Người nói phải khai báo bằng `@char`, hoặc là `KỂ`, `ĐÁM ĐÔNG`, `KHÔNG THOẠI`.
 Dòng `//` là ghi chú. Dấu `|` chỉ dùng để ngăn trường.
