@@ -149,7 +149,9 @@ def dau_kia():
     s.text('Một làng ven sông, Thái Bình', .8, 'S1-.3', x=110, y=880, size=58, align='left', c='#fff3da', plate=.4)
     s.shot('MCU', on='GAM', lines=[('TRAM', 'Lại thư cho anh Thìn à cô?', dict(take=4, wait=.6)), ('GAM', 'Vâng.', dict(take=1, wait=.5)), ('GAM', 'Bên ấy vẫn còn người viết.', dict(wait=.5))],
            do=[(0, 'GAM', 'gesture', 'HC-MOT-031'), ('L0e', 'GAM', 'look', 'TRAM'), ('L2', 'GAM', 'emo', 'HC-MOT-062')], cam='HC-CAM-001', post=1.)
-    s.shot('MS', on='GAM', dur=5.4, do=[(.2, 'GAM', 'gesture', 'HC-MOT-035')], sfx=[(.5, S['giay'], -1)])
+    s.shot('MS', on='GAM', dur=5.4, dx=-110, sfx=[(.5, S['giay'], -1), (1.6, S['giay'], -3)],
+           do=[(.9, 'GAM', 'set', dict(fw=1., fx=.215, fy=.02, hf='hold', head=12., looky=-.6, lookx=.35), dict(dur=2.6, fade=1.5)),
+               (2.6, 'GAM', 'drop', 'f'), (3.7, 'GAM', 'look', 'TRAM')])
     s.shot('WS', on='GAM', cam='HC-CAM-002', lines=[('KE', 'Hai người viết thuê, hai đầu biển. Chẳng ai biết mặt ai. Nhưng lá thư nào cũng có người đọc.', dict(wait=.8))], post=4.2)
     s.text('Hết đoạn thử · Người viết thư thuê', 'E-3.4', 'E', y=930, size=50, c='#f4ead6', plate=.45)
     s.amb(A['chim_som'], 1)
