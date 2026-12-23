@@ -108,15 +108,17 @@ def dung_but():
                   (3.4, dict(head=0., neck=6., bend=3., ny=0., nx=0., roll=0., brow=0., lid=1., n2=16.)), fade=.20, add=True)
 
 
-@asset('HC-MOT-033', 'Khắc thẻ tre, nhát ngắn lặp lại', era='ALL', who='HC-CHR-016', base='HC-MOT-006', hit=.22, basis='động tác cạo khắc chữ trên thẻ tre bằng dao nhỏ của người chép việc')
+@asset('HC-MOT-033', 'Khắc thẻ tre, nhát ngắn lặp lại', era='ALL', who='HC-CHR-016', base='HC-MOT-006', hit=.42, basis='động tác cạo khắc chữ trên thẻ tre bằng dao nhỏ của người chép việc')
 def khac():
-    keys = [(0., dict(nx=0., ny=0., n2=16., hn='hold', head=2., neck=7., bend=4., shrug=0., looky=-.45, lid=.92))]
-    for i, t in enumerate((.10, .56, 1.12, 1.56)):                  # tì dao, đẩy nhát, bật dăm; sau hai nhát dừng ngó
-        x = .005 * i
-        keys += [(t, dict(nx=x - .016, ny=.012, shrug=.16, bend=5.)), (t + .12, dict(nx=x - .022, ny=-.004, shrug=.34, bend=6.)),
-                 (t + .30, dict(nx=x + .020, ny=-.010, shrug=.10, bend=7.5, n2=26., head=4., lid=.80)), (t + .37, dict(nx=x + .026, ny=.018, shrug=.04, n2=18., head=2.5, lid=.92))]
-    keys += [(1.02, dict(head=.5, bend=4.5, roll=.12)), (1.20, dict(roll=0.))]
-    return cu_chi(2.3, *sorted(keys, key=lambda q: q[0]), (2.3, dict(nx=0., ny=0., n2=16., shrug=0., bend=4., head=2.)), fade=.14, add=True)
+    """Tay phải nhấc khỏi gối, đưa mũi dao đặt lên mép trên của thẻ (thẻ ở tay kia, đặt kênh fx=.232, fy=.335), đẩy từng nhát ngắn theo thớ."""
+    X, Y = .132, .100                                               # từ chỗ tay nghỉ tới chỗ tì dao
+    keys = [(0., dict(nx=X, ny=Y, n2=16., hn='hold', head=2., neck=7., bend=4., shrug=0., looky=-.45, lid=.92))]
+    for i, t in enumerate((.30, .74, 1.24, 1.68)):                  # tì dao, đẩy nhát, bật dăm; sau hai nhát dừng ngó
+        x = X + .004 * i
+        keys += [(t, dict(nx=x - .012, ny=Y + .014, shrug=.16, bend=5.)), (t + .12, dict(nx=x - .014, ny=Y + .002, shrug=.34, bend=6.)),
+                 (t + .28, dict(nx=x + .012, ny=Y - .014, shrug=.10, bend=7.5, n2=26., head=4., lid=.80)), (t + .36, dict(nx=x + .020, ny=Y + .024, shrug=.04, n2=18., head=2.5, lid=.92))]
+    keys += [(1.18, dict(head=.5, bend=4.5, roll=.12)), (1.36, dict(roll=0.))]
+    return cu_chi(2.4, *sorted(keys, key=lambda q: q[0]), (2.4, dict(nx=X, ny=Y, n2=16., shrug=0., bend=4., head=2.)), fade=.30, add=True)
 
 
 @asset('HC-MOT-034', 'Đưa thẻ lên thổi bụi', era='ALL', who='HC-CHR-016', base='HC-MOT-006', basis='thổi mạt tre sau khi khắc: hít vào, chúm môi, phủi bằng ngón cái')

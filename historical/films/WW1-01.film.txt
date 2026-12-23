@@ -55,7 +55,7 @@ Hình: Thìn đi qua đi lại giữa hai dãy giường, tay múa như diễn c
 Âm: Gió lùa khe ván, có người ho ở cuối lán.
 Shot: MS Thìn diễn trước vách; CU đôi giày há mõm; MCU Lành ngước lên
 Cả Thìn: Viết là con ăn ngày ba bữa, có thịt.
-Lành: Thịt hôm nào?
+Lành: Có thịt hôm nào?
 Cả Thìn: Hôm nào mẹ hỏi thì hôm ấy có.
 Cả Thìn: Viết thêm: chăn ấm lắm, con phải đạp ra.
 ### 3 | Cái đèn chụp xanh | Phòng kiểm duyệt, Marseille | đêm | 80s | dấu mực đen tràn kín khung
@@ -113,7 +113,7 @@ Hình: Lành ngồi sau chồng thư, tay cứng. Thìn khoác áo của mình l
 Âm: Còi gọi ca, cửa gỗ sập, sau đó im hẳn mười giây.
 Shot: MCU Lành ngập trong thư; MS Thìn khoác áo cho bạn; WS bóng Thìn tan vào tuyết
 Cả Thìn: Viết đi. Mười mấy bà mẹ đang đợi, tôi thì chỉ có một.
-Lành: Áo đâu?
+Lành: Thế còn áo của anh?
 Cả Thìn: Tôi đạp chăn quen rồi.
 ## HỒI 2 | Thư người đã khuất | Lành thành Thìn, và bắt đầu mong thư của một người mẹ không phải của mình
 ### 10 | Giường gấp chăn | Lán số 7 | sáng, cuối tháng Tư 1917 | 90s | máy lùi rất chậm
@@ -146,7 +146,7 @@ Hình: Danh sách bên trái, thư bên phải, cùng một tên. Ông tháo kí
 Âm: Đồng hồ to dần. Tiếng dấu xuống nhẹ hơn mọi lần.
 Shot: OTS hai tờ giấy đặt cạnh nhau; ECU ngón tay dò tên; MCU ông nhìn lên ngọn đèn
 Viên kiểm duyệt: Chết ngày hai mươi tư. Viết thư ngày hai mươi chín.
-Viên kiểm duyệt: Không lộ bí mật quân sự. Không chê bai nhà nước. Cho qua.
+Viên kiểm duyệt: Không lộ bí mật quân sự. Không chê bai nhà nước. Vậy thì cho qua.
 ### 14 | Con viết khác đi | Lán số 7 | đêm hè 1917 | 100s | giọng bà cụ dìu sang cảnh sau
 Ý: Mẹ khen con dạo này biết nghĩ, Lành sợ và sung sướng cùng một lúc.
 Hình: Lành đọc một mình dưới chăn. Lại bậc cửa, bà cụ vẫn quay lưng, lần này đang xâu kim rất nhanh.

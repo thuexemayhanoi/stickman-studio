@@ -31,10 +31,13 @@ def _oil_lamp(g, x, y, s=1., glass='#ffe2a0', body='#6f6a58'):
 
 
 @asset('HC-BG-001', 'Lán gỗ lính thợ ban đêm', era='WW1', basis='lán gỗ tháo lắp cho lao động thuộc địa ở Pháp 1916–1918, dựng khái quát', look='ww1_lan_dem')
-def lan_dem(b, den=True, giuong=True, troi='dem'):
+def lan_dem(b, den=True, giuong=True, troi='dem', cua=None, treo=0):
     """Nhìn ngang lán: dãy giường sau quay chân ra lối đi, dãy trước chìm trong tối ở tiền cảnh.
     den=False bỏ đèn treo (khi đã có PRP-001); giuong=False bỏ chiếc giường ngang ở mặt diễn (khi dùng PRP-012);
-    troi: 'dem' | 'ngay' | 'tuyet' là màu ngoài cửa sổ."""
+    troi: 'dem' | 'ngay' | 'tuyet' là màu ngoài cửa sổ.
+    cua: (giây bắt đầu mở, giây sập kín) cánh cửa hồi mở ra ngoài rồi sập lại, trời tuyết hắt sáng xanh vào sàn; vách hồi khi ấy nằm ở mặt diễn,
+    người đi trên vạch y=862 (cỡ .95) qua cửa ở x 1611..1787 rồi khuất sau khung cửa gần.
+    treo: số px kéo ngọn đèn treo lên cao, để đèn không nằm ngay trên đầu người đứng ở x≈1076."""
     b.floor = 890
     b.mark('ban', 980)
     b.mark('giuong', 420)
@@ -151,6 +154,57 @@ def lan_dem(b, den=True, giuong=True, troi='dem'):
         g.ellipse(*P(right, 140, .77), 6, 8, '#b9b4a4', outline=False)
         shade_room(g, .82)
 
+    FAR, NEAR, LEAF = .74, .94, 1 / .74 - 1 / .94       # hai khung cửa theo độ sâu, bề rộng cánh cửa
+
+    def swing(t):
+        """0 đóng .. 1 mở; sập nhanh, kín đúng giây cua[1], nảy nhẹ."""
+        u = clamp((t - cua[0]) / .8)
+        k = u * u * (3 - 2 * u) if t < cua[1] - .32 else 1 - clamp((t - cua[1] + .32) / .32) ** 2
+        return max(k, .05 * math.sin(math.pi * clamp((t - cua[1]) / .16)) if t >= cua[1] else 0.)
+
+    def side_open(g):
+        """Vách hồi ở mặt diễn, cửa đang mở: ngoài trời tuyết, cánh cửa quay ra ngoài quanh khung gần."""
+        k = swing(g.t)
+        if k > .02:                                     # vệt sáng lạnh đổ vào sàn
+            fill(g, L([P(right, 0, FAR), P(right, 0, NEAR), P(right - 760, 0, 1.0), P(right - 700, 0, .80)]), [('#9fc0f2', .50 * k), ('#9fc0f2', 0)], P(right, 0, .84), P(right - 700, 0, .9))
+        g.c.save()
+        g.c.clipPath(L([P(right, 0, S0), P(right, 480, S0), P(right, 980, 1.7), P(right, 0, 1.7)]), skia.ClipOp.kIntersect, True)
+        side(g)
+        g.c.restore()
+        if k <= .004:
+            return
+        d = P.quad(right, right, 2, 298, FAR + .004, NEAR - .004)
+        with g.clip(L(d)):
+            (x0, _), (x1, _) = P(right, 0, FAR), P(right, 0, NEAR)
+            g.vgrad(x0 - 10, 380, x1 - x0 + 40, 520, ['#223358', '#5876a8', '#a9bfe0'])
+            fill(g, S([(x0 - 20, 742), (x0 + 60, 726), (x1 - 40, 738), (x1 + 30, 728), (x1 + 30, 960), (x0 - 20, 960)]), ['#e6eefb', '#a9bedf'])
+            g.poly([(x0 - 10, 742), (x0 - 10, 640), (x0 + 46, 612), (x0 + 104, 640), (x0 + 104, 736)], '#1f2c49', outline=False, shade_k=0)         # lán bên kia sân
+            for e in ([(x0 - 14, 642), (x0 + 47, 611)], [(x0 + 45, 611), (x0 + 108, 642)]):
+                snow_line(g, e, 9, key='mái lán kia', a=.95)
+            rnd = g.rng('tuyết cửa')
+            for i in range(46):                         # tuyết bay ngoài cửa
+                x, y, v = rnd.uniform(x0 - 30, x1 + 40), rnd.uniform(0, 560), rnd.uniform(60, 120)
+                g.ellipse(x0 - 20 + (x - x0 - g.t * v * .9) % (x1 - x0 + 60), 360 + (y + g.t * v) % 560, *(2 * [rnd.uniform(1.8, 4.2)]), '#ffffff', outline=False, shade_k=0, alpha=.9)
+            a = math.radians(84 * k)                    # cánh cửa quay ra ngoài
+            sf, Xf = 1 / (1 / NEAR + LEAF * math.cos(a)), right + LEAF * 900 * math.sin(a)
+            leaf = [P(right, 0, NEAR), P(Xf, 0, sf), P(Xf, 300, sf), P(right, 300, NEAR)]
+            fill(g, L(leaf), [shade('#8a7358', -.1 - .3 * k), shade('#6a553f', -.2 - .3 * k)])
+            for u in (.25, .5, .75):
+                g.line([(lerp(leaf[0][0], leaf[1][0], u), lerp(leaf[0][1], leaf[1][1], u)), (lerp(leaf[3][0], leaf[2][0], u), lerp(leaf[3][1], leaf[2][1], u))], 2.4, '#2a1f18', .7)
+            g.line([leaf[1], leaf[2]], 5, '#c8d8f4', .8)
+        rnd = g.rng('gió tuyết')
+        for i in range(34):                             # gió đẩy bông tuyết qua ngưỡng cửa
+            u = (rnd.random() + g.t * rnd.uniform(.35, .6)) % 1.
+            x, y = 1700 - 420 * u, rnd.uniform(600, 820) + 70 * u + 10 * math.sin(g.t * 3 + i)
+            g.ellipse(x, y, *(2 * [rnd.uniform(1.6, 3.4)]), '#eef4ff', outline=False, shade_k=0, alpha=.85 * k * (1 - u))
+
+    def side_near(g):
+        """Phần vách phía máy che người đã bước ra ngoài; bù lại độ tối mà khung hình dành cho tiền cảnh."""
+        g.c.saveLayer(None, skia.Paint(ColorFilter=skia.ColorFilters.Matrix([1 / .55, 0, 0, 0, 0, 0, 1 / .55, 0, 0, 0, 0, 0, 1 / .55, 0, 0, 0, 0, 0, 1, 0])))
+        g.c.clipPath(L([P(right, 0, NEAR - .006), P(right, 700, NEAR - .006), P(right, 980, 1.7), P(right, 0, 1.7)]), skia.ClipOp.kIntersect, True)
+        side(g)
+        g.c.restore()
+
     def roof(g):
         """Mái dốc từ đầu vách ngả về phía máy: đòn tay, cầu phong, ván lợp."""
         a, c = P(0, 420, S0)[1], P(0, 860, 1.25)[1]
@@ -183,8 +237,8 @@ def lan_dem(b, den=True, giuong=True, troi='dem'):
         x, y = P(60, 520, .86)
         r = 1.6 * math.sin(g.t * .9)
         with g.at(x + 74, y + 8, rot=r):
-            g.line([(0, 0), (0, 86)], 2.4, '#8f8a78')
-            _oil_lamp(g, 0, 136, 1.15)
+            g.line([(0, 0), (0, 86 - treo)], 2.4, '#8f8a78')
+            _oil_lamp(g, 0, 136 - treo, 1.15)
 
     def floor(g):
         floor_planks(g, 812, 1390, 960, 500, '#7c644a', step=104)
@@ -214,15 +268,19 @@ def lan_dem(b, den=True, giuong=True, troi='dem'):
     b.layer(.3, outside)
     b.layer(S0, wall)
     b.layer(.72, beds)
-    b.layer(.82, side)
+    if not cua:
+        b.layer(.82, side)
     b.layer(.84, roof)
     b.layer(.86, frames)
     if den:
         b.layer(.87, lamp, live=True)
-        b.light(1076, 420, 520, '#ffb25e', .62, flicker=.22, depth=.87)
+        b.light(1076, 420 - treo, 520, '#ffb25e', .62, flicker=.22, depth=.87)
         b.light(1076, 700, 760, '#ff9f45', .20, flicker=.18)
     b.light(1650, 760, 260, '#8fb0e8', .20)
     b.layer(1., floor)
+    if cua:
+        b.layer(1., side_open, live=True)
+        b.layer(1.0005, side_near)
     b.layer(1.45, near, blur=7)
 
 
@@ -2065,18 +2123,27 @@ def gian_khac(b, den=True, ong=True, ghe=True):
         for _ in range(110):
             x, y = rnd.gauss(LX + 60, 170), rnd.uniform(868, 966)
             g.curve([(x, y), (x + rnd.uniform(-8, 8), y - rnd.uniform(1, 7)), (x + rnd.uniform(-14, 14), y + rnd.uniform(-3, 3))], 2.2, rnd.choice(('#e6cf92', '#cdb06c')), .85)
-        if ghe:                                                                  # khúc gỗ kê ngồi
-            contact(g, LX - 4, 890, 58, 8, .6)
-            fill(g, S([(LX - 50, 886), (LX - 47, 804), (LX + 40, 804), (LX + 44, 886), (LX, 894)]), ['#9a7852', '#5d442e'], (LX - 50, 0), (LX + 44, 0))
-            tex(g, R(LX - 50, 804, 94, 88), 'go', 1., .4, 'Overlay')
-            g.ellipse(LX - 4, 804, 44, 9, '#c4a274', outline=False)
-            for r in (30, 18, 8):
-                g.c.drawPath(O(LX - 4, 804, r, r * .2), g.stroke_paint('#8a6a45', 1.8, .7))
         if den:
             falloff(g, LX, 880, 1050, '#0b0813', .82, inner=.10, sy=.5)
             pool(g, LX, 900, 620, 100, '#ffb25a', .60)
         else:
             falloff(g, LX, 880, 1300, '#0b0813', .6, sy=.5)
+
+    def stump(g):
+        """Khúc gỗ kê ngồi: vẽ sau lớp tối, có viền như đạo cụ để không chìm vào nền; ngọn đèn hắt sáng cạnh phải."""
+        x, ink = LX + 2, '#1c120c'
+        contact(g, x, 891, 66, 10, .7)
+        body = L([(x - 48, 803), (x - 50, 836), (x - 54, 884), (x - 36, 891), (x, 894), (x + 38, 891), (x + 56, 884), (x + 51, 836), (x + 48, 803)])
+        fill(g, body, ['#4e3826', '#8a6442', '#c08a55'] if den else ['#4e3826', '#7a5a3e'], (x - 53, 0), (x + 55, 0))
+        tex(g, body, 'go', 1., .5, 'Overlay')
+        for k in (-34, -14, 9, 31):
+            g.curve([(x + k, 822), (x + k * 1.06 + 2, 850), (x + k * 1.1, 884)], 2.2, '#2e1f14', .6)
+        g.c.drawPath(body, g.stroke_paint(ink, 3.4))
+        top = O(x, 804, 48, 10)
+        fill(g, top, ['#a67f55', '#dcb47e'] if den else '#a58460', (x - 48, 0), (x + 48, 0))
+        for r in (34, 21, 9):
+            g.c.drawPath(O(x, 804, r, r * .2), g.stroke_paint('#7d5c3a', 1.8, .8))
+        g.c.drawPath(top, g.stroke_paint(ink, 3.))
 
     def near(g):
         timber(g, [(2130, -300), (2130, 1400)], 130, c='#9a7452')
@@ -2090,6 +2157,8 @@ def gian_khac(b, den=True, ong=True, ghe=True):
     b.layer(.90, beams)
     b.layer(.92, strings, live=True)
     b.layer(1., floor)
+    if ghe:
+        b.layer(1., stump)
     b.layer(1.6, near, blur=9)
     if den:
         b.light(LX, LY + 20, 480, '#ffb04e', .52, flicker=.26, depth=.9)
@@ -2129,7 +2198,7 @@ def _tower(g, wood, dem):
 
 @asset('HC-BG-013', 'Phố phường ban đêm, tuyết thưa, tường đất', era='CQ', basis='phường có tường đất và cổng phường kiểu Chiến Quốc–Hán; cửa sau kho phường Đông hư cấu', look='cq_dem_vay')
 def pho_dem(b, den=True, tuyet=True, mo=.16):
-    """Ngã phố: con phố lùi sâu bên trái tới cổng phường đóng kín; bên phải là lưng kho, cửa sau hé sáng dưới mái che và bó đuốc.
+    """Ngã phố: con phố lùi sâu bên trái tới cổng phường đóng kín; bên phải là lưng kho, cửa sau hé sáng dưới mái che, đuốc dựng trên cọc cạnh cửa.
     Phố trước mặt rộng cho đám đông x −120..1000. mo: 0..1 độ hé cửa; den=False: tắt đuốc; tuyet: tuyết đọng."""
     b.floor = 890
     b.mark('goc', 400)
@@ -2244,8 +2313,6 @@ def pho_dem(b, den=True, tuyet=True, mo=.16):
         thatch(g, [(1130, 420), (1350, 420), (1424, 520), (1056, 520)], '#b6a47c', 'mái che', 4, 34)
         if tuyet:
             fill(g, S([(1126, 414), (1354, 414), (1384, 462), (1320, 450), (1240, 474), (1160, 452), (1100, 470)]), ['#f3f5fa', '#c9d2e0'])
-        g.limb([(TX + 2, 640), (TX - 2, TY + 6)], 9, 12, '#6b5038', outline=False)     # đuốc trong vòng sắt
-        g.c.drawPath(O(TX, 622, 14, 6), g.stroke_paint('#4b443e', 5))
         contact(g, 1500, 894, 60, 9, .5)                                           # chum và chồng rổ cạnh cửa
         fill(g, S([(1470, 892), (1444, 850), (1448, 806), (1470, 780), (1526, 780), (1548, 806), (1552, 850), (1528, 892)]), ['#9b8f80', '#554b42'], (1444, 0), (1552, 0))
         g.ellipse(1498, 780, 30, 7, '#3a322c', outline=False, shade_k=0)
@@ -2255,6 +2322,36 @@ def pho_dem(b, den=True, tuyet=True, mo=.16):
         if den:
             warm(g, TX, 620, 430, '#ff9a48', .72)
             falloff(g, 1330, 690, 1150, '#0a0c20', .76, inner=.16)
+
+    def stand(g):
+        """Giá đuốc dựng trên đất: cọc gỗ sẫm chạy suốt từ chậu sắt xuống bệ đá, vẽ sau lớp ánh sáng nên viền còn nguyên trong tối; cắt khung ở đâu cũng thấy lửa cắm trên cọc."""
+        ink, c, lit = '#0e0908', '#4a3122', '#f0a050'
+        contact(g, TX + 4, 896, 74, 11, .7)
+        for x, w, h in ((TX - 30, 44, 26), (TX + 30, 48, 24), (TX, 46, 34)):       # đá chèn chân cọc
+            ob_ = S([(x - w / 2, 898), (x - w * .46, 898 - h * .7), (x - w * .1, 898 - h), (x + w * .34, 898 - h * .86), (x + w / 2, 898)])
+            fill(g, ob_, ['#7d6f64', '#3a322f'])
+            g.c.drawPath(ob_, g.stroke_paint(ink, 3.4))
+        g.line([(TX, 880), (TX, TY + 34)], 22, ink, cap='butt')
+        g.line([(TX, 880), (TX, TY + 34)], 15, c, cap='butt')
+        if den:
+            fill(g, R(TX - 7.5, TY + 40, 5, 300), [(lit, .9), (lit, .12)])
+        for y in (TY + 96, TY + 210):                                              # dây lạt quấn cọc
+            g.line([(TX - 10, y), (TX + 10, y - 4)], 9, ink)
+            g.line([(TX - 8, y), (TX + 8, y - 4)], 4.5, '#b98a52')
+        for k in (-1, 1):                                                          # tay đỡ chậu
+            g.line([(TX + k * 2, TY + 74), (TX + k * 24, TY + 36)], 10, ink)
+            g.line([(TX + k * 2, TY + 74), (TX + k * 24, TY + 36)], 4.5, '#5a4a40')
+        for x, y, r in ((-19, -2, -16), (-7, -10, -5), (7, -9, 6), (19, -1, 15)):   # bó củi tẩm mỡ trong chậu
+            with g.at(TX + x, TY + 16, rot=r):
+                g.line([(0, 8), (0, y - 6)], 11, ink)
+                g.line([(0, 8), (0, y - 6)], 6, '#6a452c')
+        bowl = S([(TX - 36, TY + 8), (TX - 31, TY + 28), (TX - 14, TY + 42), (TX + 14, TY + 42), (TX + 31, TY + 28), (TX + 36, TY + 8)])
+        fill(g, bowl, ['#4a3a34', '#1d1614'])
+        g.c.drawPath(bowl, g.stroke_paint(ink, 4.4))
+        for k in (-18, 0, 18):                                                     # nan sắt
+            g.line([(TX + k * 1.4, TY + 10), (TX + k * .7, TY + 38)], 3, '#8a5c3a', .8)
+        g.line([(TX - 38, TY + 8), (TX + 38, TY + 8)], 10, ink)
+        g.line([(TX - 36, TY + 7), (TX + 36, TY + 7)], 4.6, lit if den else '#6a5a50')
 
     def fire(g):
         flame(g, TX - 6, TY + 12, 44, phase=2.)
@@ -2293,6 +2390,7 @@ def pho_dem(b, den=True, tuyet=True, mo=.16):
     b.layer(.97, street)
     b.layer(1., floor)
     b.layer(1., store)
+    b.layer(1., stand)
     if den:
         b.layer(1., fire, live=True)
         b.light(TX, TY - 26, 210, '#ffb25a', .80, flicker=.30)

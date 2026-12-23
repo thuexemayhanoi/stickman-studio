@@ -35,11 +35,11 @@ def thin():
        basis='áo khoác thợ dài cũ, mũ len và tẩu gỗ phổ biến trong khu lán thợ ở Pháp; nghề thổi kèn đám là chi tiết hư cấu')
 def tu_ken():
     c = '#6d5a48'
-    return dict(build=dict(h=.95, head=.118, neck=.046, torso=.262, shoulder=.060, hunch=23, arm_w=.030, leg_w=.034, age=1., long=1.10, wide=.94, jaw=.70, eye=.84, nose=1.7, brow_w=1.35, lip=.85),
+    return dict(build=dict(h=.95, head=.118, neck=.046, torso=.262, shoulder=.060, hunch=23, arm_w=.030, leg_w=.034, age=1., long=1.10, wide=.94, jaw=.70, eye=.84, nose=1.7, brow_w=1.6, lip=.85), brow_c='#e6dfd2',
                 skin='#cf9f70', sleeve=c, trouser='#4a4339', shoe='#2c241d', hair_c='#a59d92', cuff=1.15, gait='HC-MOT-019', hide_ear=True,
                 wear=[('trunk', P.torso, dict(c=c, chest=.062, waist=.056, hip=.060)), ('skirt', P.skirt, dict(c=c, length=.215, top=.058, flare=.060, folds=2)), ('skirt', P.patch, dict(c='#8c7a5e', u=-.18, v=-.020, s=.020)),
                       ('trunk', P.buttons, dict(c='#3b3026', n=3, v=.012)), ('collar', P.scarf, dict(c='#7f8a7c', tail=0)), ('face', P.moustache, dict(c='#b5ada1', w=1.15, droop=.9)),
-                      ('face', P.pipe, {}), ('hat', P.beanie, dict(c='#4e6157', slump=.30))])
+                      ('face', P.pipe, {}), ('hat', P.beanie, dict(c='#4e6157', slump=.30, line=50, ear=-4))])   # vành mũ cao để thấy đôi mày bạc
 
 
 @asset('HC-CHR-004', 'Jeanne: nữ thợ nhà máy', era='WW1', base='HC-MOT-016',

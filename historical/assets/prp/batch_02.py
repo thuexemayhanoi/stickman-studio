@@ -591,9 +591,61 @@ def chum_nuoc(g, nuoc=.85, nap=True, gao=True):
                 fill(g, O(11, -2.6, 12, 5, 6), ['#5b828c', '#93b4b4'])
 
 
-@asset('HC-PRP-022', 'Nồi cháo lớn trên kiềng ba chân', era='CQ', basis='nồi đồng đáy tròn (phủ) đặt trên kiềng ba chân, bếp củi phát cháo; dựng khái quát', w=330, h=290)
-def noi_chao(g, lua=1., day=.85, muoi=True, bat=4):
-    """Miệng nồi cao 184. lua: 0 tắt … 1 cháy to; day: 0 cạn đáy … 1 đầy; muoi: muôi gỗ cắm trong nồi; bat: số bát gốm xếp chờ bên phải."""
+def _bat_gom(g, x, y, up=True, c='#a87f58', chao=.8, z=1.):
+    """Bát gốm thô nhà nghèo: đáy phẳng, vai phồng, không chân đế, men không có. Gốc ở đáy bát, rộng 60; up=False: bát úp, trôn lên trên."""
+    ink = '#2a1a10'
+    with g.at(x, y, scale=z):
+        if not up:
+            q = S([(-31, -1), (-29.5, -9), (-24, -20), (-15, -27), (15, -27), (24, -20), (29.5, -9), (31, -1), (0, 2.4)])
+            ob(g, q, [shade(c, .30), shade(c, -.10), shade(c, -.48)], 2.6, (-22, -26), (26, 0), ink=ink)
+            with g.clip(q):
+                g.curve([(-33, -5.5), (0, -2), (33, -5.5)], 1.6, shade(c, -.5), .8)                # vành miệng
+                for i, yy in enumerate((-11, -15)):
+                    g.curve([(-30, yy), (0, yy + 3.6), (30, yy)], 1.1, shade(c, -.42), .6)              # ngấn vuốt
+                for i in range(26):
+                    g.ellipse(-28 + (i * 37) % 57, -3 - (i * 23) % 22, 1., .7, shade(c, -.5 if i % 2 else .4), outline=False, shade_k=0, alpha=.45)
+                g.curve([(-21, -9), (-17, -17), (-10, -22)], 2.6, '#ffe9c2', .55)
+            ob(g, O(0, -26.6, 15, 3.6), [shade(c, .34), shade(c, -.02)], 1.8, ink=ink)
+            g.c.drawPath(O(0, -26.4, 9.5, 2), g.stroke_paint(shade(c, -.4), 1.1, .7))
+            return
+        q = S([(-31, -27), (-29.5, -18), (-24, -7), (-15, 0), (15, 0), (24, -7), (29.5, -18), (31, -27)])
+        ob(g, q, [shade(c, .22), shade(c, -.08), shade(c, -.46)], 2.6, (-26, -20), (26, 0), ink=ink)
+        with g.clip(q):
+            for yy in (-13, -9):
+                g.curve([(-30, yy), (0, yy + 4), (30, yy)], 1.1, shade(c, -.42), .6)
+            g.curve([(-24, -17), (-19, -8), (-12, -4)], 2.4, '#ffe9c2', .4)
+        ob(g, O(0, -27, 31, 6.4), [shade(c, .34), shade(c, .06)], 2.4, ink=ink)
+        ob(g, O(0, -26.6, 26.5, 4.8), ['#2e1e14', '#4a3222'], 1.4, ink=ink)
+        if chao:
+            with g.clip(O(0, -26.6, 26, 4.5)):
+                fill(g, O(0, lerp(-22, -25.6, clamp(chao)), 25.5, 4.2), ['#f3dfa6', '#d8b86c'])           # cháo kê loãng
+                for i in range(11):
+                    g.ellipse(-20 + (i * 17) % 41, -26.6 + (i * 5) % 4, 1.5, .8, '#fff3cc' if i % 2 else '#b98f45', outline=False, shade_k=0, alpha=.85)
+
+
+@asset('HC-PRP-022', 'Nồi cháo lớn trên kiềng ba chân', era='CQ', basis='nồi đồng đáy tròn (phủ) đặt trên kiềng ba chân, bếp củi phát cháo; mâm gỗ thấp và bát gốm thô; dựng khái quát', w=330, h=290)
+def noi_chao(g, lua=1., day=.85, muoi=True, bat=4, kieu='noi'):
+    """Miệng nồi cao 184. lua: 0 tắt … 1 cháy to; day: 0 cạn đáy … 1 đầy; muoi: muôi gỗ cắm trong nồi; bat: số bát gốm xếp chờ bên phải.
+    kieu='mam': mâm gỗ thấp dùng ở nhà, rộng 190, mặt mâm ở y=−38: hai bát cháo kê loãng còn bốc hơi, ở giữa phía trong là một bát úp."""
+    if kieu == 'mam':
+        contact(g, 0, 0, 94, 8, .6)
+        for k in (-72, 58):
+            ob(g, S([(k, -30), (k + 15, -30), (k + 17, -2), (k - 3, -2)]), ['#7d5236', '#452e21'], 2.4)
+        ob(g, S([(-94, -38), (94, -38), (88, -25), (-88, -25)]), ['#a8734b', '#5e3f2b'], 2.6)
+        ob(g, O(0, -38, 95, 12.5), ['#b9835a', '#8f5f3e'], 2.6)
+        g.c.drawPath(O(0, -38, 85, 9.4), g.stroke_paint('#6d452b', 1.6, .7))
+        for y in (-42, -37, -32.5):
+            g.line([(-62, y), (66, y + .6)], 1., '#6d452b', .4)
+        soft(g, O(4, -39, 33, 4.5), '#1a0f08', .6, 3)
+        _bat_gom(g, 2, -42, up=False)
+        for x in (-54, 58):
+            soft(g, O(x + 2, -33, 25, 4), '#1a0f08', .6, 3)
+            _bat_gom(g, x, -33, c='#9c7450' if x < 0 else '#ad845c')
+            steam(g, x, -62, 46, 20, '#f3e6d2', .24, 4, .22, f'hơi bát{x}', 7.)
+        for y0, y1, c in ((-34, -36, '#7a5a34'), (-30.5, -32, '#a07c50')):                        # đũa
+            g.line([(-24, y0), (30, y1)], 4., '#2a1a10')
+            g.line([(-24, y0), (30, y1)], 2.4, c)
+        return
     k, n = clamp(lua), clamp(day)
     f = 1 + .10 * math.sin(g.t * 8.3) + .06 * math.sin(g.t * 14.1 + 2)
     contact(g, 0, 0, 118, 10, .34)
@@ -1082,12 +1134,74 @@ def _nhay(t, k=1.):
     return 1 - k * (.05 + .05 * math.sin(t * 7.1) + .55 * dip * (.5 + .5 * math.sin(t * 31)))
 
 
+def giac_day(g, giac):
+    """Chỗ nối dây bên trái máy: 1 đang nối, 0 rời; 'cho' phích đang trong tay; 'rut' và 'cam' diễn theo g.t (rút ra rồi rơi, chờ rồi cắm). Trả về mức đang nối 0..1.
+    Điểm tay cầm phích so với gốc: nối (-150, 84); vừa rút, chờ cắm (-184, 104)."""
+    home, out, rest = (-150., 84.), (-184., 104.), (-196., 168.)
+    t = g.t
+    if giac == 'cho':
+        x, y, on, rot = out[0] + 2 * math.sin(t * 5), out[1] + 1.5 * math.sin(t * 7), 0., -8.
+    elif giac == 'rut':
+        q, fall = ease(t / .16), clamp((t - .75) / .34)
+        x, y = lerp(home[0], out[0], q), lerp(home[1], out[1], q)
+        x, y, on, rot = lerp(x, rest[0], fall), lerp(y, rest[1], fall * fall), 1. - q, -8 * q - 62 * fall + (14 * math.sin((t - 1.09) * 7) * math.exp(-(t - 1.09) * 2.2) if t > 1.09 else 0)
+    elif giac == 'cam':
+        q = ease((t - .9) / .28)
+        x, y, on, rot = lerp(out[0], home[0], q) + (2 * math.sin(t * 9) if t < .9 else 0), lerp(out[1], home[1], q), q, -8 * (1 - q)
+    else:
+        on = clamp(giac)
+        x, y, rot = (home[0], home[1], 0.) if on > .5 else (rest[0], rest[1], -70 + 2 * math.sin(t * 1.7))
+    ink, vo = '#1b1613', '#d9742c'
+    clip = (-262., 40.)
+    a = math.radians(rot)
+    tail = x - 20 * math.cos(a), y - 20 * math.sin(a)
+    for w, col in ((9., ink), (5.6, '#c8b27a')):                                                 # dây từ tủ sang, qua kẹp tường, tới phích
+        g.c.drawPath(S([(-430, -520), (-442, -300), (-424, -60), (-376, 44), (-304, 34), clip], False), g.stroke_paint(col, w))
+        g.c.drawPath(S([clip, ((clip[0] + tail[0]) / 2 - 6, max(clip[1], tail[1]) + 26 * (1 - .5 * on)), tail], False), g.stroke_paint(col, w))
+        g.c.drawPath(S([(-96, 84), (-70, 92), (-52, 104), (-34, 88)], False), g.stroke_paint(col, w))
+    ob(g, R(clip[0] - 8, clip[1] - 9, 16, 18, 3), ['#8d9599', '#4d5659'], 2.)
+    ob(g, R(-128, 71, 34, 26, 5), [shade(vo, .16), shade(vo, -.24)], 2.6)                         # ổ cắm, dính về phía máy
+    g.rect(-128, 75, 5, 18, '#2a2420', width=1.2, r=1)
+    with g.at(x, y, rot=rot):
+        for yy in (-5, 5):
+            g.rect(18, yy - 2, 14, 4, '#e6dfc6', width=1.2, r=1)                               # hai chân phích
+        ob(g, R(-20, -12, 38, 24, 5), [shade('#efe4c4', .1), shade('#efe4c4', -.24)], 2.6)
+        g.line([(-10, -7), (-10, 7)], 2., '#8d8060')
+        g.line([(-3, -7), (-3, 7)], 2., '#8d8060')
+    if giac in ('rut', 'cam'):                                                                   # lóe rất ngắn lúc rời hoặc chạm
+        s = t - (.05 if giac == 'rut' else 1.12)
+        if 0 < s < .16:
+            g.glow(-126, 84, 74, '#bfe6ff', .8 * (1 - s / .16))
+            for i in range(5):
+                r = math.radians(200 + i * 38)
+                g.line([(-126 + 9 * math.cos(r), 84 + 9 * math.sin(r)), (-126 + 27 * math.cos(r), 84 + 27 * math.sin(r))], 2.4, '#eaf7ff', 1 - s / .16)
+    return on
+
+
+def can_dien(g, can, x=100., y=25.):
+    """Cần gạt dãy đèn trên vách cạnh máy: 1 gạt lên (giữ cho dãy đèn sáng), 0 hạ xuống; 'ha' hạ dần theo g.t. Điểm tay nắm: (x, y - 34 * mức)."""
+    v = 1 - 2 * ease((g.t - .2) / .9) if can == 'ha' else 2 * clamp(can) - 1
+    ob(g, R(x - 21, y - 50, 42, 100, 5), ['#6d777a', '#3b4447'], 2.6)
+    ob(g, R(x - 6, y - 40, 12, 80, 4), ['#171c1e', '#2a3235'], 1.6)
+    tip = x, y - 34 * v
+    g.limb([(x, y), tip], 9, 8, '#aab3b4')
+    g.ellipse(tip[0], tip[1], 11, 9, '#c0432f', width=2.4)
+    g.ellipse(x, y - 58, 4.6, 4.6, '#ffcf73' if v > 0 else '#4a4030', outline='#1d2426', width=1.6, shade_k=0)
+    if v > 0:
+        g.glow(x, y - 58, 26, '#ffc66b', .5 * v)
+
+
 @asset('HC-PRP-025', 'Máy thoại bảo trì quay số gắn tường', era='WW3', basis='hư cấu: máy thoại nội bộ đường hầm kiểu cũ, cùng hình học với bối cảnh HC-BG-020/022', w=196, h=262)
-def may_thoai(g, ong=True, rung=0., lat=False, quay=0., day=True, c='#3c464a', cao=None):
+def may_thoai(g, ong=True, rung=0., lat=False, quay=0., day=True, c='#3c464a', cao=None, giac=None, can=None):
     """GỐC Ở TÂM MÁY (thân 116x176, treo ngang ngực: đặt y ≈ sàn - 215). Trùng khít máy vẽ sẵn trong HC-BG-020/022 (mark 'ong'), dùng khi tắt máy của phông hoặc cho vách khác.
     ong: ống nghe còn treo (False: đã nhấc, dây do HC-PRP-026 lo); rung: 0..1 máy đang reo (rung và đèn nháy theo t);
-    lat: ống nghe treo bên phải; quay: 0..1 đĩa số quay tới chốt; day: dây xoắn; cao: tự vẽ cột đứng cao chừng này nếu không có vách."""
+    lat: ống nghe treo bên phải; quay: 0..1 đĩa số quay tới chốt; day: dây xoắn; cao: tự vẽ cột đứng cao chừng này nếu không có vách;
+    giac: chỗ nối dây bên trái máy (xem giac_day); can: cần gạt dãy đèn bên phải máy (xem can_dien)."""
     k = clamp(rung)
+    if giac is not None:
+        giac_day(g, giac)
+    if can is not None:
+        can_dien(g, can)
     ring = k * (1. if g.t % 3. < 1.4 else 0.)                                          # reo từng hồi
     if cao:
         contact(g, 0, cao, 46, 6, .34)

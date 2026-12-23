@@ -624,7 +624,7 @@ class Renderer:
             face = rnd.choice(q['faces']) if q['faces'] else rnd.choice((-1, 1))
             out.append(dict(x=x, tall=rnd.uniform(.94, 1.05), y=lerp(q['y0'], q['y1'], v) + rnd.uniform(-4, 4), scale=lerp(q['s0'], q['s1'], v), v=v,
                             base=rnd.choice(q['bases']), face=face, seed=f"{q['seed']}{j}", off=rnd.uniform(0, 9), emo=rnd.choice(q['emo']) if q['emo'] else None))
-        if not q['drift']:
+        if abs(q['drift']) < 12.:
             spread(out, q)
         # chia mẫu người theo thứ tự trái sang phải, hết một lượt mới lặp lại: không ai đứng cạnh bản sao của mình
         deck, last, seen = [], [], {}

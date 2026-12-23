@@ -596,10 +596,10 @@ def ceiling_dust(g, dur=5., w=1250, h=670, hits=(0., 2.1), spouts=8, strength=1.
             y = np.minimum(G * age * age / 2 * (.55 + .6 * e[:, 1]) + 18 * age, h + 9 * (e[:, 2] - .5))
             rest = y >= h - 5
             x = x0 + (e[:, 2] - .5) * (10 + 26 * np.sqrt(np.clip(age, 0, 2)))
-            tail = np.clip(G * np.clip(age, 0, 1) * .055, 0, 46)
+            tail = np.clip(G * np.clip(age, 0, 1) * .03, 0, 15)
             f = on & ~rest
-            strokes(g, x[f], y[f] - tail[f], x[f], y[f], 2.3, .55 * power, c)
-            motes(g, x[on], y[on], 1.2 + 2.4 * e[on, 4] ** 2, power * (.95 - .5 * e[on, 3]) * np.where(rest[on], np.clip(1 - (s - 1.6) * .3, 0, 1), 1), c, levels=2, sizes=2)
+            strokes(g, x[f] + 1.5 * (e[f, 3] - .5), y[f] - tail[f], x[f], y[f] + 2, 1.7, .30 * power, c)       # vệt ngắn, mờ: bụi vữa chứ không phải giọt nước
+            motes(g, x[on], y[on], .9 + 1.7 * e[on, 4] ** 2, power * (.95 - .5 * e[on, 3]) * np.where(rest[on], np.clip(1 - (s - 1.6) * .3, 0, 1), 1), c, levels=2, sizes=2)
 
 
 @asset('HC-VFX-017', 'Sóng nhiễu dây thoại chạy ngang khung', era='ALL', basis='tiếng nhiễu đường dây vẽ thành sóng, cách điệu', tags=('do_hoa',), screen=True, at=(0, 0), dur=4., look='ww3_ga_dem')
@@ -698,9 +698,250 @@ def _sheet(w, h, c):
 
 
 @asset('HC-VFX-019', 'Dòng chữ viết tay hiện dần theo nét', era='ALL', basis='chữ quốc ngữ viết bút sắt, phông EB Garamond nghiêng', tags=('muc', 'chu'), screen=True, at=(640, 300), dur=7., look='ww1_lan_dem')
-def handwriting(g, dur=7., lines=('Mẹ ơi, con vẫn khỏe.', 'Dạo này con tập viết, chữ còn xấu,', 'mẹ đừng cười.'), size=78, speed=15., gap=1.5, pause=.35, c='#f6ecd6', halo=.55, align='left', nib=True):
+def handwriting(g, dur=7., lines=('Mẹ ơi, con vẫn khỏe.', 'Dạo này con tập viết, chữ còn xấu,', 'mẹ đừng cười.'), size=78, speed=15., gap=1.5, pause=.35, c='#f6ecd6', halo=.55, align='left', nib=True,
+                vung=0., tay=None, giay=None, cho=.15, moc=(), ten='Thìn', ngay=('24', '29'), thang='tháng Tư 1917'):
     """Gốc ở đầu chân dòng thứ nhất. speed: chữ mỗi giây; pause: nghỉ giữa hai dòng.
-    Viết lên giấy sáng thì dùng c='#2a2230', halo=0. align='center' để mỗi dòng cân quanh gốc."""
+    Viết lên giấy sáng thì dùng c='#2a2230', halo=0. align='center' để mỗi dòng cân quanh gốc.
+
+    Cận giấy tờ (đều tiền định theo g.t):
+    vung: 0..1 độ vụng, chữ viết từng nét run, lệch dòng. tay: 'lanh' | 'gam', bàn tay cầm bút sắt chạy đúng theo nét đang viết, xong thì nhấc ra. cho: giây chờ trước nét đầu.
+    giay: tự vẽ nền kín khung 1920x1080, khi đó gọi với screen=True và để x, y mặc định:
+      'thu'    một tờ thư phủ khung, `lines` viết trên đó (speed lớn: chữ đã viết sẵn);
+      'hai_to' giấy báo tử cạnh lá thư, cùng `ten`, `ngay` khác nhau; moc = (giây khoanh ngày trái, giây khoanh ngày phải);
+      'dau'    lá thư nằm trên bàn, tay cầm con dấu; moc = (giây con dấu chạm giấy,)."""
+    if vung or tay or giay:
+        ink_, skin_ = '#1b1512', dict(lanh='#e8c79c', gam='#efcda2', duyet='#ecd2b8')
+        cloth = dict(lanh=('#a08c5e', '#8f7c52'), gam=('#a06c44', '#8a5a38'), duyet=('#24232b', '#efe9da'))
+
+        def nen(kind):
+            """Mặt giấy hoặc mặt bàn gỗ kín khung, ánh đèn từ góc trên."""
+            base = '#efe0bd' if kind == 'giay' else '#6d4c33'
+            g.c.drawRect(FULL, g.paint(base))
+            if kind == 'giay':
+                g.c.drawRect(FULL, grain(alpha8(tile('thớ giấy', 256, 256, .75, 2.)), 0, 0, 1.9, 1.5, '#7a5b34', .13))
+                for x in (330, 1610):
+                    g.line([(x, -20), (x + 1, 540), (x - 1, 1100)], 2.4, '#8f7142', .55)
+                    g.line([(x + 3, -20), (x + 4, 540), (x + 2, 1100)], 3., '#fff8e6', .5)
+                g.line([(-20, 912), (960, 910), (1940, 913)], 2.4, '#8f7142', .55)
+                g.c.drawPath(smooth_path([(1712 + 118 * math.cos(q * TAU / 16), 172 + 112 * math.sin(q * TAU / 16)) for q in range(16)], True), g.stroke_paint('#a8814c', 9, .26))     # vòng cốc
+            else:
+                g.c.drawRect(FULL, grain(alpha8(tile('gỗ bàn', 512, 256, 1.7, 9.)), 0, 0, 3.4, 2.2, '#24140c', .55))
+                for y in (196, 470, 742, 1010):
+                    g.line([(-20, y), (700, y + 3), (1940, y - 2)], 4.5, '#1d110b', .8)
+                    g.line([(-20, y + 5), (700, y + 8), (1940, y + 3)], 2., '#b58a5e', .35)
+
+        def anh_sang(x=1180, y=250, a=.62):
+            k = 1 + .035 * math.sin(g.t * 5.1) + .02 * math.sin(g.t * 12.7)
+            sh = skia.GradientShader.MakeRadial((x, y), 1500 * k, [color('#2a180c', 0), color('#2a180c', a * .35), color('#1a0e08', a)], [.22, .55, 1.])
+            g.c.drawRect(FULL, skia.Paint(Shader=sh, AntiAlias=True, Dither=True))
+            g.glow(x, y, 1100 * k, '#ffd08a', .16 * k)
+
+        def to_giay(x, y, w, h, rot, mau='#f1e5c8'):
+            """Tờ giấy phẳng trên bàn, có bóng; trả về ngữ cảnh gốc góc trên trái."""
+            g.c.save()
+            g.c.translate(x, y)
+            g.c.rotate(rot)
+            box = line_path([(0, 0), (w, -3), (w + 3, h), (-3, h + 2)])
+            g.c.drawPath(line_path([(10, 14), (w + 14, 12), (w + 18, h + 16), (8, h + 18)]), g.paint('#120a06', .5, 12))
+            g.c.drawPath(box, g.paint(mau))
+            g.c.save()
+            g.c.clipPath(box, skia.ClipOp.kIntersect, True)
+            g.c.drawRect(skia.Rect.MakeWH(w + 6, h + 6), grain(alpha8(tile('thớ giấy', 256, 256, .75, 2.)), 0, 0, 1.9, 1.5, '#7a5b34', .13))
+            for yy in (h * .5,):
+                g.line([(-4, yy), (w + 4, yy - 2)], 2.2, shade(mau, -.35), .5)
+                g.line([(-4, yy + 3), (w + 4, yy + 1)], 2.2, '#fffaf0', .6)
+            g.c.restore()
+            g.c.drawPath(box, g.stroke_paint(shade(mau, -.5), 2.4))
+
+        def chu(line, x0, y0, cao, n, mau, run, dam=.022):
+            """Viết n chữ cái đầu (số thực) của dòng bằng nét tay; trả về (x, y) đầu bút."""
+            f = skia.Font(typeface('Italic'), cao)
+            rnd = g.rng(f'tay{line}')
+            x, tip = 0., (x0, y0)
+            for i, ch in enumerate(line):
+                step_ = f.measureText(ch)
+                dy, rot = (rnd.uniform(-.055, .055) + .03 * math.sin(i * .55)) * cao * run, rnd.uniform(-6., 6.) * run
+                k, wide = 1 + rnd.uniform(-.10, .13) * run, 1 + rnd.uniform(-.02, .16) * run
+                if i < n:
+                    u = min(1., n - i)
+                    if ch != ' ':
+                        p = g.paint(mau, .94)
+                        p.setStyle(skia.Paint.kStrokeAndFill_Style)
+                        p.setStrokeWidth(cao * (dam + .012 * run * rnd.random()))
+                        p.setStrokeJoin(skia.Paint.kRound_Join)
+                        if run:
+                            p.setPathEffect(skia.PathEffect.MakeCompose(skia.CornerPathEffect.Make(cao * .05), skia.DiscretePathEffect.Make(cao * .10, cao * .016 * run, 7 + i)))
+                        with g.at(x0 + x, y0 + dy, rot=rot, scale=k):
+                            if u < 1:
+                                g.c.save()
+                                g.c.clipRect(skia.Rect.MakeLTRB(-cao * .3, -cao * 1.3, step_ * u * 1.12 - cao * .02, cao * .5), skia.ClipOp.kIntersect, True)
+                            g.c.drawPath(f.getPath(f.textToGlyphs(ch)[0]), p)
+                            if u < 1:
+                                g.c.restore()
+                    lift = 0. if ch != ' ' else .10
+                    tip = x0 + x + step_ * u, y0 + dy - cao * (.02 + lift * math.sin(math.pi * u) + .34 * abs(math.sin(math.pi * u * (1.5 if step_ > cao * .3 else 1.))) * (ch != ' '))
+                x += step_ * wide
+            return tip
+
+        def ban_tay(x, y, ai, cam, nhac=0., xoay=0.):
+            """Bàn tay phải từ góc dưới phải vào khung; (x, y) là chỗ ngòi (hay mặt dấu) chạm giấy. nhac: 0..1 nhấc khỏi giấy."""
+            skin, (ao, bo) = skin_[ai], cloth[ai]
+            up = 1 + .05 * nhac
+            with g.at(x + 46 * nhac, y + 62 * nhac):                                    # bóng tay đổ trên giấy, tách ra khi nhấc
+                g.c.drawPath(smooth_path([(6, 8), (70, 40), (150, 60), (330, 210), (760, 640), (520, 700), (170, 330), (60, 170)], True), g.paint('#1a0f08', .34 - .12 * nhac, 16 + 14 * nhac))
+            with g.at(x + 6 * nhac, y - 58 * nhac, rot=xoay, scale=up):
+                old, g.width = g.width, 5.4
+                g.limb([(150, 118), (330, 300), (560, 540), (800, 800)], 128, 210, ao)       # cẳng tay trong tay áo
+                g.line([(214, 246), (292, 168)], 20, ink_)
+                g.line([(214, 246), (292, 168)], 11, bo)
+                g.limb([(128, 170), (92, 128), (62, 84), (58, 44)], 62, 40, shade(skin, -.10))                       # ngón giữa, áp út co phía dưới
+                g.limb([(170, 196), (126, 172), (96, 134), (104, 96)], 60, 40, shade(skin, -.14))
+                g.poly([(92, 64), (150, 10), (226, 52), (262, 138), (206, 222), (134, 206), (92, 140)], skin, smooth=True)
+                if cam == 'but':
+                    g.line([(26, -30), (292, -342)], 25, ink_)                             # quản gỗ
+                    g.line([(26, -30), (292, -342)], 15, '#a2482f')
+                    g.line([(40, -52), (276, -328)], 4, '#e0977a', .8)
+                    g.limb([(20, -23), (44, -52)], 20, 21, '#b99a55')
+                    g.poly([(0, 0), (9, -27), (22, -40), (34, -28), (24, -14)], '#8f989c', width=3.4)
+                    g.line([(4, -5), (22, -27)], 2.4, '#1d2a3a')
+                elif cam == 'chi':
+                    g.line([(28, -33), (258, -302)], 33, ink_, cap='butt')
+                    g.line([(28, -33), (255, -299)], 23, '#3f63a8', cap='butt')
+                    g.line([(36, -50), (250, -298)], 5, '#8fb0e8', .8)
+                    g.poly([(0, 0), (12, -30), (34, -14)], '#e2c08c', width=3.2)
+                    g.poly([(0, 0), (6, -13), (14, -7)], '#2c4f9c', outline=False)
+                g.poly([(150, 100), (96, 62), (62, 2), (60, -40), (104, -40), (156, 24)], shade(skin, -.24), outline=False, smooth=True)
+                g.limb([(158, 34), (116, -34), (74, -62), (42, -48)], 60, 40, skin)          # ngón trỏ gác trên quản
+                g.limb([(128, 128), (84, 62), (58, 20), (46, -22)], 58, 42, skin)            # ngón cái ép bên này
+                g.curve([(40, -30), (47, -14), (58, -12)], 3, shade(skin, -.35), .8)
+                g.ellipse(148, 92, 44, 52, skin, outline=False, shade_k=0)
+                if ai == 'gam':                                                              # đầu ngón dính mực
+                    for q in ((60, -46, 9, 6), (64, 26, 8, 6), (90, -30, 5, 4)):
+                        g.ellipse(*q, '#1d2233', outline=False, shade_k=0, alpha=.75)
+                g.width = old
+        t = g.t
+        if giay == 'hai_to':
+            nen('ban')
+            t1, t2 = moc or (1., 3.)
+            muc, but_chi = '#2c211d', '#2f55b8'
+            to_giay(150, 44, 770, 900, -1.6, '#e9ddc0')                                      # tờ báo tử: chữ in, chỗ trống điền tay
+            g.c.drawPath(line_path([(30, 30), (740, 27), (743, 862), (28, 864)]), g.stroke_paint('#5a4a3a', 3, .8))
+            g.text('GIẤY BÁO TỬ', 385, 142, 84, muc, spacing=8.)
+            g.line([(220, 176), (550, 174)], 3, '#5a4a3a', .8)
+            g.text('Họ tên', 70, 330, 58, '#5a4a3a', align='left')
+            chu(ten, 300, 332, 150, 99, muc, .12)
+            g.line([(290, 356), (700, 354)], 2, '#5a4a3a', .7)
+            g.text('Mất ngày', 70, 560, 58, '#5a4a3a', align='left')
+            chu(ngay[0], 330, 584, 230, 99, muc, .10, .03)
+            g.line([(300, 618), (700, 616)], 2, '#5a4a3a', .7)
+            g.text(thang, 385, 716, 76, muc)
+            g.c.restore()
+            to_giay(985, 70, 800, 880, 1.8)                                                 # lá thư: chữ tay vụng
+            g.text('Ngày', 60, 176, 58, '#4a3b30', align='left', style='Italic')
+            chu(ngay[1], 210, 200, 230, 99, '#3a2418', .5, .03)
+            g.text(thang, 468, 178, 54, '#4a3b30', align='left', style='Italic')
+            for i, line in enumerate(lines[:3]):
+                chu(line, 60, 372 + i * 104, 80, 99, '#3a2418', .9)
+            chu(ten, 440, 760, 150, 99, '#3a2418', .8)
+            g.c.restore()
+            tip = None
+            for (cx, cy, rx, ry), t0 in (((590, 556, 172, 122), t1), ((1297, 212, 166, 116), t2)):       # khoanh bút chì xanh quanh ngày
+                u = clamp((t - t0) / .75)
+                if u > 0:
+                    a = [math.radians(-60 - 400 * ease(u) * k / 40) for k in range(41)]
+                    pts = [(cx + rx * (1 + .07 * k / 40) * math.cos(q), cy + ry * (1 + .10 * k / 40) * math.sin(q)) for k, q in enumerate(a)]
+                    g.curve(pts, 11, but_chi, .85)
+                    tip = pts[-1]
+            a0, a1 = (590 + 86, 556 - 106), (1297 + 83, 212 - 100)
+            end0, end1 = (590 + 172 * 1.07 * math.cos(math.radians(-460)), 556 + 122 * 1.10 * math.sin(math.radians(-460))), (1297 + 166 * 1.07 * math.cos(math.radians(-460)), 212 + 116 * 1.10 * math.sin(math.radians(-460)))
+            if t < t1:                                                                       # tay vào, chờ, sang tờ kia, nhấc ra
+                q = ease((t - t1 + .7) / .7)
+                ban_tay(lerp(a0[0] + 420, a0[0], q), lerp(a0[1] + 420, a0[1], q), 'duyet', 'chi', 1 - q)
+            elif t < t1 + .75:
+                ban_tay(*tip, 'duyet', 'chi')
+            elif t < t2:
+                q = ease((t - t2 + .8) / .8)
+                back = ease((t - t1 - .75) / .45) * (1 - q)
+                ban_tay(lerp(end0[0] + 150 * back, a1[0], q), lerp(end0[1] + 170 * back, a1[1], q), 'duyet', 'chi', max(back, math.sin(math.pi * q)))
+            elif t < t2 + .75:
+                ban_tay(*tip, 'duyet', 'chi')
+            else:
+                q = ease((t - t2 - .75) / .7)
+                ban_tay(end1[0] + 240 * q, end1[1] + 330 * q, 'duyet', 'chi', q)
+            return anh_sang(980, 300, .55)
+        if giay == 'dau':
+            nen('ban')
+            hit = (moc or (1.2,))[0]
+            to_giay(330, 30, 1180, 1120, -1.2)
+            for i, line in enumerate(lines[:4]):
+                chu(line, 90, 190 + i * 132, 96, 99, '#3a2418', .9)
+            chu(ten, 210, 800, 150, 99, '#3a2418', .8)
+            g.c.restore()
+            mx, my = 1130, 700                                                               # tâm vết dấu
+            if t >= hit + .30:
+                with g.at(mx, my, rot=-6):
+                    for rx, ry, w in ((226, 112, 10), (202, 91, 4)):
+                        g.c.drawPath(smooth_path([(rx * math.cos(q * TAU / 24), ry * math.sin(q * TAU / 24)) for q in range(24)], True), g.stroke_paint('#8a2436', w, .84))
+                    for q in (-1.3, 1.3):
+                        g.text('ĐÃ KIỂM', q, -8, 72, '#8a2436', .74, spacing=5.)
+                        g.text('DUYỆT', q, 60, 72, '#8a2436', .74, spacing=9.)
+            up = 1 + .02 * math.sin(t * 2.3)                                                 # dừng giữa không trung, lấy đà, ấn xuống, giữ, nhấc ra
+            if t > hit - .52:
+                up = 1 + .28 * ease((t - hit + .52) / .30)
+            if t > hit - .16:
+                up = 1.28 * (1 - clamp((t - hit + .16) / .16) ** 2)
+            away = 0.
+            if t > hit + .34:
+                up, away = 1.05 * ease((t - hit - .34) / .40), ease((t - hit - .42) / .55)
+            sink = .10 * clamp(1 - (t - hit) / .12) if t >= hit else 0.
+            hx, hy = mx + 690 * away, my + 40 * away
+            g.c.drawPath(smooth_path([(hx + 70 * up + q[0], hy + 66 * up + q[1]) for q in ((-190, -30), (0, -90), (190, -30), (420, 150), (700, 420), (420, 420), (150, 160), (0, 90), (-170, 50))], True), g.paint('#140a06', .50 - .18 * min(1., up), 9 + 26 * max(0., up)))
+            with g.at(hx, hy - 118 - 128 * up, rot=-5 + 3 * up, scale=1 + .07 * up, sy=(1 + .07 * up) * (1 - sink)):
+                old, g.width = g.width, 5.4
+                skin, (ao, bo) = skin_['duyet'], cloth['duyet']
+                g.limb([(150, -330), (420, -190), (760, 40), (1000, 230)], 120, 200, ao)
+                g.line([(230, -368), (176, -238)], 34, ink_)
+                g.line([(230, -368), (176, -238)], 24, bo)
+                g.poly([(-238, 178), (-228, 92), (-150, 46), (150, 46), (228, 92), (238, 178), (182, 234), (-182, 234)], '#a5764a')      # đế dấu gỗ
+                g.poly([(-233, 196), (233, 196), (180, 234), (-180, 234)], '#7a2c3a', outline=False)
+                g.poly([(-220, 94), (-148, 51), (148, 51), (220, 94)], '#c4946a', outline=False, shade_k=0)
+                g.line([(-224, 97), (224, 97)], 5, '#dcb684', .8)
+                g.poly([(-52, 70), (-38, -60), (-64, -190), (-52, -292), (0, -318), (52, -292), (64, -190), (38, -60), (52, 70), (0, 82)], '#b98a58', smooth=True)
+                g.poly([(20, -372), (96, -392), (168, -340), (180, -236), (128, -168), (54, -170), (12, -250)], skin, smooth=True)       # mu bàn tay
+                for k, yy in enumerate((-300, -246, -196)):                                   # ba ngón quấn quanh cán
+                    g.limb([(104, yy + 6), (20, yy + 2), (-54, yy + 12), (-66, yy + 26)], 58, 42, skin)
+                g.limb([(70, -352), (10, -372), (-44, -340), (-58, -318)], 54, 40, skin)
+                g.ellipse(112, -262, 48, 70, skin, outline=False, shade_k=0)
+                g.width = old
+            return anh_sang(1150, 330, .55)
+        x0, y0 = (0., 0.)
+        if giay == 'thu':
+            nen('giay')
+            x0, y0 = 300., 390.
+        start, tip, nhac, xong = cho, None, 1., 0.
+        f = skia.Font(typeface('Italic'), size)
+        for i, line in enumerate(lines):
+            n, y = (t - start) * speed, y0 + i * size * gap
+            if n <= 0:
+                if tip is None:
+                    q = ease((t - start + .4) / .4)                                          # tay chờ phía trên, hạ xuống đầu dòng
+                    tip, nhac = (x0 + 130 * (1 - q), y + 110 * (1 - q)), 1 - q
+                else:                                                                        # cuối dòng: nhấc bút về đầu dòng sau
+                    q = ease(1 + n / speed / max(pause, 1e-3))
+                    tip, nhac = (lerp(tip[0], x0, q), lerp(tip[1], y, q)), .75 * math.sin(math.pi * q)
+                break
+            tip, nhac = chu(line, x0, y, size, n, c, vung), 0.
+            start += len(line) / speed
+            xong = t - start
+            start += pause
+        if giay == 'thu':
+            anh_sang()
+        if tay and tip:
+            if xong > 0 and i == len(lines) - 1 and n > len(line):                           # viết xong: chấm câu, nhấc tay, lùi về góc
+                q = ease((xong - .12) / .8)
+                tip, nhac = (tip[0] + 190 * q, tip[1] + 170 * q), .9 * q
+            ban_tay(*tip, tay, 'but', nhac, 1.6 * math.sin(t * 6.1) * (1 - nhac))
+        return
     font = skia.Font(typeface('Italic'), size)
     start = .15
     for i, line in enumerate(lines):

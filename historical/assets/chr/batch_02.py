@@ -30,12 +30,12 @@ def tho_moc():
 @asset('HC-CHR-025', 'Dân phố D: học trò áo dài ống rộng', era='CQ', base='HC-MOT-011',
        basis='người học chữ thời cổ: áo dài giao lĩnh tay rộng, mũ vải mềm có dải')
 def hoc_tro():
-    c = '#dfe0cf'
+    c = '#b8a886'
     return dict(build=dict(h=1.05, head=.104, neck=.056, torso=.276, shoulder=.050, arm_w=.028, leg_w=.032, hand=.019, long=1.12, wide=.88, jaw=.54, eye=1.04, nose=.9, brow_w=.75, lip=.85),
-                skin='#f0d0a8', sleeve=c, cuff=1.2, trouser='#8a8f86', shoe='#3a3f46', hair_c='#1f1a1b', gait='HC-MOT-024',
-                wear=[('far_arm', P.wide_sleeve, dict(side='f', c=c, drop=.150, lining='#5f7f96')), ('trunk', P.torso, dict(c=c, chest=.056, waist=.046, hip=.056)), ('skirt', P.skirt, dict(c=c, length=.390, top=.054, flare=.086, folds=3, hem='#5f7f96')),
-                      ('trunk', P.cross_collar, dict(c='#5f7f96', w=.026)), ('skirt', P.sash, dict(c='#4a6478', w=.030, half=.054, tail=.26)), ('hair', P.cap_hair, dict(c='#1f1a1b', line=52, back=-.10, volume=1.02)),
-                      ('hat', P.soft_cap, dict(c='#4a5f78')), ('near_arm', P.wide_sleeve, dict(side='n', c=c, drop=.150, lining='#5f7f96'))])
+                skin='#f0d0a8', sleeve=c, cuff=1.2, trouser='#6f6a5a', shoe='#3a3f46', hair_c='#1f1a1b', gait='HC-MOT-024',
+                wear=[('far_arm', P.wide_sleeve, dict(side='f', c=c, drop=.150, lining='#5d5a4c')), ('trunk', P.torso, dict(c=c, chest=.056, waist=.046, hip=.056)), ('skirt', P.skirt, dict(c=c, length=.390, top=.054, flare=.086, folds=3, hem='#5d5a4c')),
+                      ('trunk', P.cross_collar, dict(c='#5d5a4c', w=.026)), ('skirt', P.sash, dict(c='#4a4438', w=.030, half=.054, tail=.26)), ('hair', P.cap_hair, dict(c='#1f1a1b', line=52, back=-.10, volume=1.02)),
+                      ('hat', P.soft_cap, dict(c='#4b463c')), ('near_arm', P.wide_sleeve, dict(side='n', c=c, drop=.150, lining='#5d5a4c'))])
 
 
 @asset('HC-CHR-026', 'Dân phố E: người đàn bà trùm khăn kín đầu vai', era='CQ', base='HC-MOT-003',

@@ -201,7 +201,10 @@ def glasses(g, S, c='#3b3230', r=.27):
     for lon in (-27, 27):
         q, vis = S.face(lon, 4, 1.04)
         if vis > .15:
-            w = S.r * r * (.4 + .6 * vis)
+            a = math.radians(S.roll)
+            mid = S.skull(0, 0)
+            off = abs((q[0] - mid[0]) * math.cos(a) + (q[1] - mid[1]) * math.sin(a))
+            w = min(S.r * r * (.4 + .6 * vis), max(S.r * .06, S.r * 1.07 - off))      # tròng xa không lòi khỏi viền mặt
             with g.at(*q, rot=S.roll):
                 import skia
                 box = skia.Rect.MakeLTRB(-w, -S.r * r, w, S.r * r)
