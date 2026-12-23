@@ -849,8 +849,8 @@ def tr_page(g, a, b, u, giay='#eadfc4', bia='#6d3227', ban='#241811', n=64):
         if phai * k > .003:
             g.c.drawRect(skia.Rect.MakeLTRB(0, 0, 70, H), skia.Paint(Shader=linear((0, 0), (70, 0), [('#1a1008', .45 * k * phai), ('#1a1008', 0)])))
     gay(1, 1)
-    if tip > 0 and dark > .01:                  # bóng trang đang lật đổ lên trang mới
-        g.c.drawRect(FULL, skia.Paint(Shader=linear((0, 0), (min(W * 1.2, tip + 420), 0), [('#120c06', dark), ('#120c06', dark * .85), ('#120c06', 0)], [0, .62, 1])))
+    if dark > .01:                  # bóng trang đang lật đổ lên trang mới
+        g.c.drawRect(FULL, skia.Paint(Shader=linear((0, 0), (min(W * 1.2, max(0., tip) + 420), 0), [('#120c06', dark), ('#120c06', dark * .85), ('#120c06', 0)], [0, .62, 1])))
     for i in sorted(range(n), key=lambda i: q[i + 1][3]):
         (x0, p0, _, _), (x1, p1, ph, _) = q[i], q[i + 1]
         if abs(x1 - x0) < .05:
@@ -888,7 +888,7 @@ def tr_curtain(g, a, b, u, c='#8e3f34', vien='#d9b26a'):
     first = u < .5
     put(g, a if first else b)
     x0 = lerp(W + 70, -90, ease(u / .46)) if first else -120.
-    x1 = W + 120. if u < .52 else lerp(W + 90, -90, ease((u - .52) / .48))
+    x1 = W + 120. if u < .52 else lerp(W + 120, -90, ease((u - .52) / .48))
     if x1 - x0 < 2:
         return
     v = 9 * math.sin(u * 30)
@@ -902,7 +902,7 @@ def tr_curtain(g, a, b, u, c='#8e3f34', vien='#d9b26a'):
     g.c.restore()
     g.c.save()
     g.c.clipPath(p, skia.ClipOp.kIntersect, True)
-    slide = x0 if first else x1 - W - 300       # nếp vải đi theo rèm
+    slide = x0 if first else x1 - W - 210       # nếp vải đi theo rèm
     g.c.drawImageRect(_vai_rem(c), skia.Rect.MakeXYWH(slide - 60, -10, 2400, H + 20), LIN, skia.Paint())
     g.c.drawRect(FULL, skia.Paint(Shader=linear((0, 0), (0, H), [('#000000', .42), ('#000000', .0), ('#000000', .30)], [0, .3, 1])))
     for y, w_ in ((H - 118, 30), (H - 70, 12)):  # viền chân rèm
@@ -979,7 +979,7 @@ def tr_wave(g, a, b, u, c=('#1f6f80', '#0f3f55'), bot='#f3fbfa'):
     top = lerp(H + 260, -330, k)
 
     def y_at(x, d, amp=1.):
-        return top + d + amp * (92 * math.sin(x * .0033 + u * 5) + 40 * math.sin(x * .0081 - u * 9) + 15 * math.sin(x * .021 + u * 14)) + .16 * (x - W / 2) * (1 if u < .5 else -.6)
+        return top + d + amp * (92 * math.sin(x * .0033 + u * 5) + 40 * math.sin(x * .0081 - u * 9) + 15 * math.sin(x * .021 + u * 14)) + .16 * (x - W / 2) * lerp(1, -.6, ease((u - .40) / .20))
     xs = range(-60, W + 61, 60)
     for d, cc, al in ((-46, mix(c[0], bot, .55), .55), (0, c[0], 1.)):
         p = smooth_path([(x, y_at(x, d)) for x in xs])
@@ -1060,7 +1060,7 @@ def tr_sand(g, a, b, u, c='#d8aa62'):
         d = f - lerp(-.45, 1.32, ease(k) * .3 + k * .7)
         al = step(d, 0, .035)
         rim = np.exp(-np.clip(d, 0, 1) / .05)
-        cover(g, al, np.clip(base * (1 - .28 * rim[..., None] + .10), 0, 255))
+        cover(g, al, np.clip(base * (1 - .28 * rim[..., None] + .10 * ease((u - .5) / .06)), 0, 255))
         q = rand('cát bay', 420, 5)             # hạt bị cuốn thành vệt dài
         e = np.clip((k * 1.5 - q[:, 0] * .95) / .5, 0, 1)
         xx = W * (q[:, 0] * 1.05 - .05) + 1500 * e ** 1.3
