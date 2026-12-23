@@ -1,0 +1,250 @@
+# CQ-03 | Đường kim trái tay
+@logline: Người mang thư thuê giữa mặt trận và An Lục phát hiện người mẹ ngày đêm may áo cho hai người lính Tần không phải mẹ họ, mà là một người đàn bà nước Sở.
+@period: 224–223 TCN, những năm Tần đánh Sở
+@place: An Lục, quận Nam (nay là Vân Mộng, Hồ Bắc) và đường tới Hoài Dương
+@premise: Lính Tần phải nhờ nhà gửi tiền và áo mùa hè. Đậu, 17 tuổi, đi bộ mang thư gỗ và gói áo qua lại cho hai anh em Hạ và Kê.
+@conflict: Bà mẹ thật đã mất trước lá thư đầu tiên. Người đang mang tên bà là Sậy, người Sở không có tên trong sổ hộ. Khai ra thì cả nhà mang tội, giấu thì Đậu thành kẻ đồng lõa.
+@twist: Người anh ở mặt trận biết từ chiếc áo đầu tiên, vì mẹ anh thuận tay phải. Và anh đã nhường chiếc áo thứ ba cho một người lính Sở bị bắt, chỉ vì áo người ấy có cùng đường kim với áo mình.
+@theme: Tình mẹ có khi đi lạc nhà mà vẫn đến đúng người.
+@fiction: Có thật: hai lá thư gỗ của lính Tần tìm thấy ở mộ số 4 Thụy Hổ Địa, chuyện lính xin nhà tiền và áo hè, hỏi tin tước vị, chế độ sổ hộ và liên đới năm nhà. Hư cấu: Đậu, Sậy, Mận, Hạ, Kê, trưởng xóm Kiệt, nội dung các lá thư trong phim và mọi lời thoại. Các nhân vật không phải là những người viết hai lá thư có thật.
+@char: Đậu | người mang thư thuê, 17 tuổi, không biết chữ | chân dài, ống quần xắn lệch, đòn gánh một đầu thư một đầu áo | nam trẻ, liến thoắng, dần chín
+@char: Bà Sậy | người đàn bà nước Sở, 48 tuổi, mang tên mẹ của người khác | nhỏ gầy, khăn trùm thấp, tay trái cầm kim | nữ trung niên, giọng hơi lơ lớ, dè dặt
+@char: Mận | vợ mới cưới của Kê, 19 tuổi | tay áo ướt vì giặt sợi, đứng chắn cửa | nữ trẻ, sắc, lo xa
+@char: Hạ | người anh ở mặt trận, 26 tuổi | vai rộng, cử động chậm, hay sờ gấu áo | nam trầm, ít lời
+@char: Kê | người em, 20 tuổi | gầy, nói bằng tay | nam trẻ, ồn ào, hay than
+@char: Trưởng xóm Kiệt | người giữ sổ hộ, 50 tuổi | bụng tròn, sổ thẻ đeo cổ, đi đâu cũng đếm | nam trung niên, vui vẻ, soi mói
+@source: S1 | Private Letters of Heifu (Wooden Tablet No. 11), Shuihudi M4 | Bảo tàng tỉnh Hồ Bắc | https://www.hbww.org.cn/bambooslips/p/11909.html | thư gỗ sớm nhất Trung Quốc còn lại, kể việc quân ở Hoài Dương
+@source: S2 | 睡虎地秦簡/11號木牘 | Wikisource tiếng Trung | https://zh.wikisource.org/wiki/睡虎地秦簡/11號木牘 | nguyên văn thư: hỏi mẹ khỏe không, xin tiền, xin áo hè, hỏi tước vị
+@source: S3 | 东西问丨陈伟：云梦睡虎地简牍历史密码解读 | China News Service, 2025 | https://www.chinanews.com.cn/dxw/2025/02-24/10373357.shtml | niên đại 223 TCN, cách tự lo tiền áo của lính
+@source: S4 | The Basic Unit of an Empire: Studies of the Household System in Early Imperial China | Đại học Hamburg | https://ediss.sub.uni-hamburg.de/bitstream/ediss/9747/1/The%20Basic%20Unit%20of%20an%20Empire_Studies%20of%20the%20Household%20System%20in%20Early%20Imperial%20China%20%28ca.%203rd-1st%20century%20BCE%29.pdf | nhóm năm nhà, sổ hộ và trách nhiệm tố giác
+@source: S5 | 云梦秦简中的秦代邮驿与书信 | China Post News, 2024 | http://www.chinapostnews.com.cn/html/2024/20241113/20241113_004/20241113_004_01_997.html | thư dân thường phải nhờ người mang, quãng đường hơn 400 km
+@fact: Mộ số 4 Thụy Hổ Địa có hai mảnh thư gỗ của hai anh em lính Tần, là thư nhà sớm nhất còn thấy ở Trung Quốc | S1,S3
+@fact: Thư xin mẹ gửi tiền và áo mùa hè, dặn nếu vải ở An Lục rẻ thì may sẵn | S2
+@fact: Lính hỏi nhà xem giấy ban tước đã đến chưa | S2
+@fact: Bưu trạm nhà nước không chở thư dân, thư nhà phải nhờ người mang | S5
+@fact: Luật Tần buộc các nhà trong nhóm chịu tội chung nếu không tố giác | S4
+@fact: Vùng An Lục từng thuộc Sở, vào tay Tần sau năm 278 TCN | S5
+@need: CHR | Người mang thư thuê, đòn gánh hai đầu
+@need: CHR | Lính Tần cấp thấp áo giáp mảnh, khăn chít đầu
+@need: CHR | Người đàn bà nước Sở khăn trùm thấp, tay trái cầm kim
+@need: MOT | May áo bằng tay trái, cắn chỉ
+@need: MOT | Đi bộ đường dài gánh hai đầu, nhiều tâm trạng
+@need: BG | Nhà vách đất có khung cửi và luống dâu
+@need: BG | Bãi trại lính ven sông Hoài, cờ và bếp khói
+@need: BG | Đường đầm nước Vân Mộng mùa sen
+@need: PRP | Thư gỗ hai mặt chữ, dây buộc
+@need: PRP | Áo hè sáu chiếc khác nhau đường may
+@need: SFX | Đầm nước, vịt trời, gió qua sen khô
+@need: MUS | Khúc đi bộ bốn trăm cây số, trống tay và sáo
+@need: WPN | Giá kích gác chéo trước lều, bóng nền
+@need: TPL | Mẫu cảnh đọc thư, chữ trôi trên phong cảnh
+## HỒI 1 | Áo đi | Đậu nhận chuyến thư đầu tiên và thấy một người mẹ cầm kim lạ.
+### 1 | Người mang thư | Bãi trại ven sông Hoài | đầu hè, chiều | 90s | đòn gánh quay thành đường chân trời
+Ý: Đậu nhận việc, Kê xin tiền, Hạ xin tin nhà.
+Hình: Trại lính nhìn từ bếp khói, không thấy trận mạc. Kê đọc, một người viết thuê viết lên mảnh gỗ. Hạ ngồi vá gấu áo rách đến lộ khuỷu.
+Âm: Bút lông trên gỗ, dế, tiếng lính ho. Sáo đường xa.
+Shot: WS trại lúc chiều; MS Kê vung tay đọc; CU mảnh gỗ kín chữ
+Kê: Viết là, con sắp chết đến nơi rồi. Vì thiếu tiền.
+Hạ: Đừng dọa mẹ.
+Kê: Không dọa thì bao giờ mới có áo? Viết thêm hai chữ gấp. À không, ba.
+Đậu: Các anh viết ít thôi, gỗ nặng lắm.
+### 2 | Bốn trăm dặm sen | Đường đầm Vân Mộng | nhiều ngày | 80s | bàn chân nối bàn chân
+Ý: Quãng đường dài làm thư thành vật quý.
+Hình: Đậu nhỏ xíu giữa đầm sen, đòn gánh cong. Mưa, cậu ôm thư vào ngực, để mặc mình ướt. Cậu giả vờ đọc thư cho vịt nghe.
+Âm: Nước, vịt trời. Trống tay theo bước chân.
+Shot: XWS chấm người giữa đầm; MS Đậu nói với vịt; CU chân bùn
+Đậu: Kính mẹ, con khỏe. Chắc câu đầu là thế. Câu đầu thư nào cũng thế.
+Đậu: Câu cuối là xin tiền. Còn ở giữa... ở giữa thì tôi không biết.
+### 3 | Người đàn bà ở khung cửi | Nhà Hạ ở An Lục | trưa | 100s | kim đâm vào vải, cắt
+Ý: Gặp bà Sậy và Mận, mọi thứ hơi lệch.
+Hình: Mận đứng chắn cửa. Trong bóng tối, người đàn bà ngẩng lên, tay trái cầm kim. Khi nghe chữ mẹ, bà chậm một nhịp mới đáp.
+Âm: Khung cửi dừng. Khoảng lặng dài hơn bình thường.
+Shot: OTS Đậu nhìn vào nhà tối; ECU tay trái và mũi kim; MCU Mận
+Đậu: Thư của hai anh con trai bà đây ạ!
+Mận: Đưa tôi. Mẹ tôi... mắt kém.
+Bà Sậy: Chúng nó... có khỏe không?
+Đậu: Bảo là sắp chết. Vì thiếu tiền.
+### 4 | Đọc thư | Nhà Hạ | chiều | 95s | chữ trên gỗ trôi thành mây
+Ý: Bà Sậy nghe thư như nghe của con mình.
+Hình: Trưởng xóm Kiệt được mời đọc hộ. Ông vừa đọc vừa đếm người trong nhà. Bà Sậy lặng lẽ đo vải theo lời thư, đo bằng gang tay trái.
+Âm: Giọng Kiệt đều đều. Vải sột soạt.
+Shot: MS Kiệt đọc, mắt đảo; CU gang tay đo vải; MCU Mận canh từng ánh mắt
+Trưởng xóm Kiệt: Mẹ vẫn khỏe chứ? Vợ mới của Kê ngoan chứ? Giấy ban tước đến chưa?
+Mận: Chưa thấy.
+Trưởng xóm Kiệt: Nhà này sổ ghi hai đàn bà. Một, hai. Đủ.
+Bà Sậy: Vải năm nay rẻ. Tôi may luôn đêm nay.
+### 5 | Áo thứ nhất | Sân nhà | rạng sáng | 80s | gói áo buộc chặt
+Ý: Đậu nhận áo, nhận thêm một nắm cơm không ai dặn.
+Hình: Bà Sậy cắn chỉ, vuốt cổ áo rất lâu rồi mới gấp. Bà nhét nắm cơm lá sen vào tay Đậu.
+Âm: Gà gáy, chỉ đứt khẽ.
+Shot: ECU cắn chỉ; MS bà vuốt cổ áo; MCU Đậu
+Bà Sậy: Đứa nào vai rộng?
+Đậu: Anh Hạ. Rộng bằng hai tôi.
+Bà Sậy: Thế thì cái này của nó. Bảo nó... bảo nó mùa hè đừng nằm đất.
+### 6 | Mặc thử | Bãi trại | nhiều ngày sau | 90s | gấu áo bay trong gió
+Ý: Áo đến nơi, Hạ sờ gấu áo và im lặng.
+Hình: Kê mặc áo mới chạy khoe khắp lều. Hạ lật gấu áo xem đường kim, ngón tay đi theo chiều ngược. Anh nhìn Đậu, định hỏi, rồi thôi.
+Âm: Tiếng trêu chọc trong lều. Sáo ngừng khi Hạ lật gấu áo.
+Shot: WS Kê chạy khoe; ECU ngón tay trên đường kim; MCU Hạ
+Kê: Mẹ may vừa khít! Mẹ có nói gì không?
+Đậu: Bảo mùa hè đừng nằm đất.
+Hạ: Mẹ nói thế à?
+Đậu: Vâng.
+Hạ: ... Ừ. Lần sau cậu nói với mẹ, áo vừa lắm.
+### 7 | Tay nào | Nhà Hạ | cuối hè | 85s | bóng tay trái phóng lên vách
+Ý: Đậu để ý tay trái, đùa một câu làm hai người đàn bà tái mặt.
+Hình: Bà Sậy đang may áo thứ hai. Đậu bắt chước bà, cầm kim tay phải rồi tay trái. Mận làm rơi chậu sợi.
+Âm: Chậu vỡ. Nước chảy trên đất.
+Shot: MS Đậu bắt chước; CU chậu vỡ; MCU Mận
+Đậu: Bà thuận tay trái hay nhỉ. Anh Hạ thuận tay phải.
+Mận: Thì sao?
+Đậu: Không sao. Tôi nói cho vui.
+Mận: Vui thì cười đi. Rồi cất câu ấy đi.
+### 8 | Luống dâu sau nhà | Vườn sau | chiều mưa | 100s | mưa xóa dấu chân
+Ý: Đậu tìm thấy nấm đất không ghi tên.
+Hình: Đậu ra vườn lấy đòn gánh, thấy sau luống dâu một nấm đất nhỏ có bát nước và cái kim cắm trên cục đất, kim cắm nghiêng về phải. Mận đứng sau lưng từ bao giờ.
+Âm: Mưa trên lá dâu. Lặng.
+Shot: WS vườn dâu mưa; ECU cái kim cắm nghiêng; OTS Mận sau lưng Đậu
+Đậu: Ai nằm đây?
+Mận: Mẹ chồng tôi. Từ tháng Hai.
+Đậu: Vậy... người trong nhà là ai?
+## HỒI 2 | Người không có trong sổ | Đậu mang bí mật đi lại giữa hai bờ một cuộc chiến.
+### 9 | Hai người đàn bà | Gian bếp | đêm ấy | 120s | lửa bếp chia đôi khung
+Ý: Mận kể vì sao có một người mẹ mới.
+Hình: Bếp lửa, ba người ngồi. Bà Sậy bỏ khăn trùm, lộ kiểu tóc người Sở. Mận xắt rau như xắt từng câu.
+Âm: Lửa, mưa ngoài mái. Giọng bà Sậy lần đầu nói đúng giọng quê.
+Shot: MS ba người quanh lửa; MCU bà Sậy bỏ khăn; MCU Mận
+Mận: Mẹ mất, tôi viết thư báo thì hai anh ấy đánh nhau kiểu gì? Còn tôi ở một mình, sổ sẽ gộp tôi sang nhà khác.
+Bà Sậy: Làng tôi ở bên kia đầm. Tôi vào đây xin nước. Cô ấy đang ngồi bên... bên bà ấy.
+Mận: Bà ấy tắm cho mẹ tôi. Rồi bà ấy mặc áo mẹ tôi. Thế là có mẹ.
+Đậu: Lính Tần qua làng bà, đúng không?
+Bà Sậy: Thư bảo mùa hè nóng. Tôi chỉ nghe thấy câu ấy.
+### 10 | Con trai bà | Bờ đầm | rạng sáng | 100s | sương che nửa mặt
+Ý: Con bà Sậy cũng là lính, ở phía bên kia.
+Hình: Bà ra tiễn. Trong gói có hai chiếc áo giống nhau, bà chỉ đưa một, chiếc kia ôm lại.
+Âm: Vịt trời cất cánh. Khoảng lặng.
+Shot: WS bờ đầm sương; CU hai chiếc áo; MCU bà Sậy
+Đậu: Cái kia của ai?
+Bà Sậy: Của thằng Lau nhà tôi. Nó cũng ở Hoài Dương.
+Đậu: Bên... bên Sở.
+Bà Sậy: Tôi may hai cái cho đều tay thôi. Không gửi đi đâu.
+### 11 | Mang nặng hơn | Đường đầm | nhiều ngày | 80s | bước chân chậm dần
+Ý: Cùng đoạn đường, gánh nặng khác hẳn.
+Hình: Đậu đi, không nói với vịt nữa. Cậu đặt gánh, mở gói nhìn đường kim, gói lại. Có đoàn người tản cư đi ngược chiều.
+Âm: Trống tay chậm. Tiếng trẻ khóc xa.
+Shot: XWS hai dòng người ngược nhau; ECU đường kim; MCU Đậu
+Đậu: Kính mẹ, con khỏe. Câu đầu thư nào cũng thế.
+Đậu: Chẳng ai hỏi mẹ nào.
+### 12 | Bãi sau trận | Bìa trại ven sông | chiều tà | 110s | khói che rồi mở
+Ý: Hậu quả chiến tranh, không thấy đánh nhau, chỉ thấy áo.
+Hình: Bãi cỏ rạp, cờ gãy, giỏ cơm đổ. Đậu đi giữa những thứ bỏ lại. Trên một bờ rào phơi một chiếc áo Sở, đường kim đi từ phải sang trái.
+Âm: Gió. Một tấm áo vỗ phần phật. Không nhạc.
+Shot: WS bãi vắng; MS Đậu giữa đồ bỏ lại; ECU đường kim trên áo lạ
+Đậu: Trái tay.
+Đậu: Lau ơi? ... Có ai tên Lau không?
+### 13 | Câu hỏi của Hạ | Lều lính | đêm | 105s | bấc đèn cháy cụt
+Ý: Hạ hỏi vòng, Đậu nói dối vụng.
+Hình: Hạ nhận áo thứ hai, không mặc. Anh hỏi về mẹ bằng những câu bình thường. Đậu trả lời, mồ hôi chảy. Kê ngủ, ngáy.
+Âm: Kê ngáy làm nền hài. Giọng Hạ nhẹ.
+Shot: MCU Hạ; MCU Đậu; CU Kê ngáy há miệng
+Hạ: Mẹ tôi còn hay mắng con gà mái không?
+Đậu: Có... có. Mắng suốt.
+Hạ: Nhà tôi không nuôi gà mái.
+Đậu: Mới nuôi. Mới... hôm qua. Tôi đi trước con gà.
+Hạ: Ừ. Đi đường xa mệt, cậu ngủ đi.
+### 14 | Sổ hộ | Sân nhà trưởng xóm | mùa thu | 95s | thẻ tre xếp thành hàng rào
+Ý: Lệnh kiểm sổ, lưới khép dần.
+Hình: Trưởng xóm Kiệt bày thẻ hộ, gọi từng nhà. Năm nhà một nhóm đứng nhìn nhau dè chừng. Đến lượt Mận.
+Âm: Tiếng thẻ lách cách. Tiếng ho của người hàng xóm định nói.
+Shot: TOP thẻ xếp theo nhóm năm; MS hàng xóm liếc nhau; MCU Kiệt
+Trưởng xóm Kiệt: Có người mách, nhà cô mẹ chồng dạo này nói giọng lạ.
+Mận: Mẹ tôi rụng răng.
+Trưởng xóm Kiệt: Rụng răng mà ra giọng Sở à?
+Mận: Bác thử rụng đi rồi biết.
+### 15 | Tập nói | Gian bếp | đêm | 100s | hai cái miệng chồng bóng
+Ý: Mận dạy bà Sậy làm mẹ chồng mình, buồn cười và đau.
+Hình: Mận bắt bà Sậy lặp lại từng câu mẹ chồng hay nói. Bà Sậy nói sai, cả hai cười, rồi Mận khóc giữa tiếng cười.
+Âm: Hai giọng lặp nhau. Tiếng cười vỡ.
+Shot: MS hai người đối diện; MCU Mận; CU tay bà Sậy đặt lên tay Mận
+Mận: Mẹ hay nói, ăn đi kẻo nguội, nguội rồi lại bảo tao đểnh đoảng.
+Bà Sậy: Ăn đi kẻo... nguồi.
+Mận: Nguội!
+Bà Sậy: Nguội. Mà mẹ cô mắng nhẹ thế à?
+Mận: Mắng nhẹ. Được cái mắng nhiều.
+### 16 | Kiệt đến bữa | Nhà Hạ | tối hôm sau | 120s | bát cơm đặt mạnh
+Ý: Cuộc kiểm tra quanh mâm cơm, bà Sậy phải đổi tay.
+Hình: Kiệt ngồi mâm, bảo bà khâu hộ quai sổ. Bà cầm kim bằng tay phải, run, đâm vào ngón. Bà không kêu. Kiệt thấy giọt chỉ đỏ thấm vào quai sổ, nhìn bà rất lâu.
+Âm: Bát đũa. Kim xuyên da thú. Lặng như tờ.
+Shot: ECU tay phải vụng về; MCU Kiệt; MCU Mận nín thở
+Trưởng xóm Kiệt: Bà khâu xấu đi nhiều đấy.
+Bà Sậy: Ăn đi kẻo nguội. Nguội rồi lại bảo tao đểnh đoảng.
+Trưởng xóm Kiệt: ... Đúng giọng bà ấy rồi.
+Trưởng xóm Kiệt: Hồi tôi cưới vợ, bà ấy khâu cho tôi cái áo. Tay phải. Đẹp lắm. Thôi, tôi về.
+### 17 | Ông Kiệt đếm lại | Cổng nhà | tiếp ngay | 80s | sổ khép trong tối
+Ý: Kẻ soi mói hóa ra cũng chọn.
+Hình: Kiệt ra cổng, mở sổ dưới trăng, đếm trên ngón tay, rồi gấp một ngón lại. Hàng xóm ló đầu hỏi.
+Âm: Côn trùng. Tiếng sổ khép.
+Shot: WS cổng nhà dưới trăng; CU ngón tay gấp lại; MCU Kiệt
+ĐÁM ĐÔNG: Thế nào bác? Có phải bà ấy không?
+Trưởng xóm Kiệt: Sổ ghi hai đàn bà. Tôi đếm được hai đàn bà.
+Trưởng xóm Kiệt: Ai đếm giỏi hơn thì ra đây giữ sổ.
+## HỒI 3 | Thư về | Câu hỏi từ mặt trận cho biết con đã biết từ lâu.
+### 18 | Mùa đông vắng thư | Nhà Hạ | giữa đông | 90s | khung cửi phủ bụi tuyết
+Ý: Không có tin. Hai người đàn bà may mà không biết gửi đâu.
+Hình: Áo thứ tư, thứ năm gấp chồng. Đậu chưa về. Bà Sậy tháo một chiếc áo ra may lại cho có việc.
+Âm: Gió bấc, thoi cửi không đều.
+Shot: WS căn nhà trong đông; CU chồng áo; MCU hai người đàn bà
+Mận: Bà may gì mà tháo ra mãi?
+Bà Sậy: May xong thì phải nghĩ. Chưa xong thì chưa phải nghĩ.
+### 19 | Đậu về | Sân nhà | đầu xuân | 105s | đòn gánh chỉ còn một đầu
+Ý: Đậu về với một mảnh thư, một đầu gánh trống.
+Hình: Đậu gầy, cao hẳn lên. Đòn gánh lệch vì chỉ có một gói. Mận nhìn đầu gánh trống trước khi nhìn mặt cậu.
+Âm: Đòn gánh kẽo kẹt một bên. Chó sủa.
+Shot: MS Đậu ở cổng; CU đầu gánh trống; MCU Mận
+Mận: Một thư thôi à?
+Đậu: Anh Kê gãy chân, được về sau. Anh ấy bảo tôi nói ngay câu ấy trước, kẻo chị nghĩ bậy.
+Mận: Còn anh Hạ?
+Đậu: Thư này anh Hạ đọc cho tôi viết. Tôi viết. Tôi biết chữ rồi.
+### 20 | Thư của Hạ | Nhà Hạ | tiếp | 135s | chữ gỗ mờ thành lều lính
+Ý: Cú chuyển. Hạ biết từ chiếc áo đầu tiên.
+Hình: Đậu đọc, lần đầu tự đọc. Chữ trôi trên cảnh lều: Hạ sờ đường kim ngược, đêm này qua đêm khác. Bà Sậy cầm chiếc áo, tay trái, không giấu nữa.
+Âm: Giọng Hạ chồng lên giọng Đậu rồi thay hẳn. Khúc đi bộ rất khẽ.
+Shot: MCU Đậu đọc; DISSOLVE lều lính; ECU đường kim; MCU bà Sậy
+Hạ: Kính hỏi người may áo có khỏe không. Con chưa biết gọi bà là gì.
+Hạ: Mẹ con thuận tay phải. Áo đầu tiên đến, con biết mẹ không còn.
+Hạ: Con không nói với thằng Kê. Nó cứ khen áo mẹ may vừa. Con thấy cũng không sai.
+Bà Sậy: Nó biết... từ áo đầu tiên.
+### 21 | Áo thứ ba | Bìa trại, bãi giữ người | hồi tưởng, thu | 130s | hai chiếc áo cùng vạt gió
+Ý: Cú chuyển thứ hai. Hạ gặp Lau mà không biết tên.
+Hình: Hàng người bị bắt ngồi co ro. Hạ đi phát nước, thấy cổ áo một người trẻ có đường kim ngược. Anh sờ cổ áo mình. Anh cởi áo mới khoác lên vai người kia. Không ai hiểu tiếng ai, chỉ chỉ vào hai đường kim.
+Âm: Gió sông. Hai người thở. Một từ duy nhất cả hai cùng nói được là mẹ.
+Shot: MS hàng người; ECU hai cổ áo cạnh nhau; MCU Hạ; MCU bóng người trẻ
+Hạ: Con nhường áo thứ ba cho một người bên Sở. Áo cũ của người ấy cùng đường kim với áo con.
+Hạ: Con nghĩ, hai người cùng mặc áo một tay may ra thì không nên để ai rét.
+Bà Sậy: Cao từng nào? Nó cao từng nào?
+### 22 | Cao từng nào | Nhà Hạ | trở lại hiện tại | 110s | vạch than trên cột
+Ý: Bà Sậy biết con còn sống vào mùa thu, chỉ biết đến thế.
+Hình: Đậu giơ tay làm mức, cao, thấp. Bà Sậy dắt cậu tới cột nhà, vạch than. Bà áp trán vào vạch.
+Âm: Than quệt trên gỗ. Bà thở ra một hơi dài như đã nín cả năm.
+Shot: MS Đậu giơ tay; ECU vạch than; MCU bà Sậy
+Đậu: Chừng này. Tai to. Hay nhìn xuống chân.
+Bà Sậy: Nó giẫm phải gai hồi bé.
+Đậu: Sau đó họ dẫn đi, tôi không biết đi đâu.
+Bà Sậy: Có áo rồi. Đi đâu thì đi.
+### 23 | Người mẹ trong sổ | Sân nhà trưởng xóm | cuối xuân | 100s | dấu chấm mực nở ra
+Ý: Kê về, cái tên giả thành tên thật.
+Hình: Kê chống nạng, vừa về đã ầm ĩ. Cậu gọi mẹ, rồi khựng lại nhìn. Cả xóm im. Kê nhìn tay trái bà, nhìn áo mình.
+Âm: Tiếng nạng dừng. Lặng. Rồi giọng Kê to như cũ.
+Shot: WS sân đông người; MCU Kê; MCU Kiệt cầm bút
+Trưởng xóm Kiệt: Sổ mới. Bà tên gì?
+Kê: Mẹ tôi chứ ai. Hỏi hay nhỉ. Mẹ, con đói sắp chết đến nơi rồi.
+Bà Sậy: Ăn đi. Kẻo nguội.
+### 24 | Người viết thư | Đường đầm và nhà Hạ | hè năm sau | 125s | mảnh thư chìm vào đất, sáng lên trong tủ kính
+Ý: Đậu thành người viết, thư gỗ đi vào thời gian.
+Hình: Đậu gánh đầy, ngồi bên đầm viết hộ người tản cư. Bà Sậy vẫn may hai chiếc giống nhau, giờ gửi cả hai. Tan sang lớp đất, rồi một mảnh gỗ nhỏ dưới ánh đèn.
+Âm: Khúc đi bộ trở lại. Sen xào xạc. Một câu hỏi thăm bằng nhiều giọng chồng nhau.
+Shot: MS Đậu viết; CU hai chiếc áo; DISSOLVE mảnh gỗ dưới đèn
+Đậu: Câu đầu viết gì nào?
+ĐÁM ĐÔNG: Mẹ có khỏe không.
+Đậu: Biết mà. Còn ở giữa?
+KỂ: Năm 1975, người ta tìm thấy ở An Lục hai mảnh thư gỗ có thật của hai người lính. Họ hỏi mẹ khỏe không, xin áo hè, xin tiền. Không ai biết họ có về không.

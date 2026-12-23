@@ -1,0 +1,244 @@
+# CQ-04 | Cán mai kênh Trịnh
+@logline: Mười năm đào con kênh dài ba trăm dặm, một cái mai cũ qua tay sáu người, và những vạch khắc bí mật trên cán của nó quyết định nước có chảy hay không.
+@period: 246–236 TCN
+@place: Công trường kênh Trịnh Quốc, giữa sông Kính và sông Lạc, nước Tần
+@premise: Dân phu đào kênh ngày này qua năm khác. Một cái mai được chuyền từ người này sang người kia, mỗi người khắc thêm vạch lên cán.
+@conflict: Quan đo đất báo tiến độ đẹp bằng một cây thước đã bị cưa ngắn. Đào đúng thước quan thì kênh sai độ dốc, đào theo cán mai thì chậm phần việc và bị phạt.
+@twist: Những vạch trên cán mai bị coi là mật hiệu của gián điệp, thực ra là thước đo thật do chính người đào truyền tay nhau. Người từng tố giác nó hồi nhỏ là người cuối cùng cầm nó trong ngày nước về.
+@theme: Công trình lớn chảy được nhờ những người không có tên trên nó.
+@fiction: Có thật: nước Hàn sai thủy công Trịnh Quốc sang xui Tần đào kênh cho hao sức, việc lộ, ông thưa rằng kênh xong cũng là lợi của Tần, kênh dài hơn ba trăm dặm và làm vùng đất mặn thành ruộng. Hư cấu: cái mai, Lực, Thoa, cụ Mão, anh em Đấu và Thưng, Nho, quan đo Dụ, cây thước bị cưa và mọi lời thoại. Trịnh Quốc chỉ hiện ra như một bóng người xa, không nói.
+@char: Nho | đứa bé gánh nước 12 tuổi ở đầu phim, viên lại trẻ 22 tuổi ở cuối | nhỏ mà bước dài, sau này mũ viên lại hơi lệch, tay trái hay giấu sau lưng | nam, hai giọng trẻ em và thanh niên
+@char: Lực | dân phu người nước Hàn, 30 tuổi, người khắc vạch đầu tiên | vai xuôi, cổ dài, vừa đi vừa nhìn mặt nước | nam trầm, dí dỏm khô
+@char: Thoa | chị nấu bếp công trường, 28 tuổi, nhận cái mai khi thiếu người | tay áo buộc chéo lưng, muôi giắt hông | nữ, giòn, nóng
+@char: Cụ Mão | người tù khổ sai già từng là thợ giếng | lưng gập hẳn, râu thưa, cười không răng | nam già, thì thào, hóm
+@char: Quan Dụ | quan đo đất, 40 tuổi | sạch sẽ giữa bùn, cầm thước như cầm quạt | nam trung niên, mượt, sốt ruột
+@char: Đấu | dân phu trẻ, em sinh đôi của Thưng | to, chậm, luôn đi sau một bước | nam trẻ, ngập ngừng
+@char: Thưng | dân phu trẻ, anh sinh đôi của Đấu | to, nhanh, luôn nói trước một bước | nam trẻ, oang oang
+@source: S1 | Sử ký, quyển 29, Hà cừ thư | Wikisource tiếng Trung | https://zh.wikisource.org/wiki/史記/卷029 | mưu của Hàn, lời thưa của Trịnh Quốc, hơn 300 dặm, hơn 4 vạn khoảnh, đất mặn thành ruộng tốt
+@source: S2 | Zhengguo Canal | Wikipedia | https://en.wikipedia.org/wiki/Zhengguo_Canal | niên đại 246 TCN, tuyến từ sông Kính sang sông Lạc
+@source: S3 | General Information: Zhengguo Canal | Structurae | https://structurae.net/en/structures/zhengguo-canal | thông tin công trình
+@source: S4 | Zhengguo Canal, từ mưu làm hao Tần đến Di sản tưới tiêu thế giới | Shine (Shanghai Daily), 2018 | https://www.shine.cn/feature/art-culture/1809101885 | phù sa bồi lấp, cửa lấy nước phải dời ngược dòng, công nhận năm 2016
+@fact: Hàn sai thủy công Trịnh Quốc thuyết Tần đào kênh từ sông Kính sang sông Lạc để Tần khỏi đánh về phía đông | S1
+@fact: Giữa chừng việc lộ, Tần định giết ông, ông thưa kênh xong cũng là lợi của Tần, nên được làm tiếp | S1
+@fact: Kênh dài hơn ba trăm dặm, tưới hơn bốn vạn khoảnh đất mặn | S1
+@fact: Kênh khởi đào khoảng năm 246 TCN | S2,S3
+@fact: Phù sa sông Kính khiến cửa lấy nước về sau phải dời nhiều lần | S4
+@need: CHR | Dân phu đào kênh, đủ ba lứa tuổi, chân trần
+@need: CHR | Quan đo đất áo sạch, thước dài
+@need: MOT | Xúc đất, hất đất, chuyền sọt theo dây người
+@need: MOT | Khắc vạch lên cán gỗ, ướm vào vách đất
+@need: BG | Lòng kênh đang đào nhìn dọc, hai vách đất cao
+@need: BG | Trại dân phu ven sông Kính, bếp chung
+@need: PRP | Cái mai cán gỗ có vạch, sáu trạng thái mòn
+@need: PRP | Thước quan dài và mẩu thước cưa thừa
+@need: PRP | Bát nước làm mức, thuyền lá
+@need: VFX | Nước đầu tiên bò theo lòng kênh khô
+@need: SFX | Công trường đào đất nghìn người, nghe xa và gần
+@need: MUS | Bài hò chuyền sọt, dày dần theo từng đời người
+@need: CAM | Cú lia thời gian dọc lòng kênh, mùa đổi theo bước
+@need: TPL | Mẫu cảnh trao tay một vật, cắt sang người giữ mới
+## HỒI 1 | Người khắc vạch đầu tiên | Lực khắc cán mai, Nho nhìn thấy và nói ra.
+### 1 | Đất mặn | Cánh đồng trắng muối | cuối xuân, năm đầu | 90s | lưỡi mai cắm xuống, tựa phim hiện
+Ý: Đất chết, một công trình khổng lồ bắt đầu bằng một nhát mai.
+Hình: Đồng trắng muối tới chân trời, dòng người như kiến. Một bóng người đứng xa trên gò giơ tay chỉ hướng. Lực cắm mai xuống.
+Âm: Gió khô, một nhát mai, rồi nghìn nhát.
+Shot: XWS đồng muối; LOW lưỡi mai; WS bóng người trên gò
+Lực: Đất này đến cỏ còn chê.
+Nho: Chú ơi, đào đến bao giờ thì xong?
+Lực: Cháu mấy tuổi?
+Nho: Mười hai.
+Lực: Thế thì đến lúc cháu biết cãi vợ.
+### 2 | Bát nước | Lòng kênh | trưa hè | 95s | mặt nước trong bát thành mặt kênh
+Ý: Lực dạy Nho nhìn mức bằng bát nước.
+Hình: Lực đặt bát nước của Nho lên vách đất, cúi ngang mắt. Rồi anh ướm cán mai, khắc một vạch nhỏ. Nho nhìn mê mải.
+Âm: Nước sánh. Dao cứa gỗ rất khẽ.
+Shot: ECU mặt nước trong bát; MS hai người cúi ngang; CU vạch đầu tiên trên cán
+Nho: Chú khắc gì đấy?
+Lực: Nhật ký. Hôm nay trời nóng.
+Nho: Trời nóng mà một vạch thôi à?
+Lực: Nóng vừa thôi.
+### 3 | Thước quan | Mép kênh | chiều | 85s | thước quét ngang khung
+Ý: Quan Dụ đo rất nhanh, rất đẹp, và ai cũng được khen.
+Hình: Quan Dụ đặt thước, người theo ghi. Đoạn của Lực bị chê chậm. Lực nhìn đầu thước, chỗ gỗ mới hơn một chút.
+Âm: Thước gõ cộc cộc. Tiếng tính nhẩm.
+Shot: MS quan Dụ đo; ECU đầu thước vết cưa mới; MCU Lực
+Quan Dụ: Nhóm khác hôm nay ba mươi thước. Nhóm anh hai mươi bảy.
+Lực: Thước quan dạo này gầy đi thì phải.
+Quan Dụ: Gì cơ?
+Lực: Tôi bảo quan dạo này gầy đi.
+### 4 | Tin gián điệp | Bếp công trường | đêm thu, năm thứ ba | 95s | lửa bếp hắt mặt người
+Ý: Tin lộ ra rằng cả con kênh là mưu của nước Hàn.
+Hình: Quanh bếp, tin truyền như lửa bén. Mọi người nhìn Lực, người nước Hàn duy nhất trong nhóm. Thoa múc cháo, muôi gõ mạnh.
+Âm: Thì thầm. Muôi gõ vào nồi cắt ngang.
+Shot: WS bếp đêm; CU những ánh mắt; MCU Lực ăn cháo thản nhiên
+Thưng: Nghe chưa? Ông vẽ kênh là người Hàn sai sang! Cho mình đào đến kiệt sức!
+Đấu: Thế... thế mình đào cho ai?
+Thoa: Đào cho cái bát của anh. Ăn đi.
+Lực: Tôi cũng người Hàn. Kiệt sức thì tôi kiệt trước, các anh yên tâm.
+### 5 | Đứa bé thấy vạch | Lán ngủ | cùng đêm | 85s | ngón tay đếm vạch trong tối
+Ý: Nho đếm được mấy chục vạch, sợ.
+Hình: Nho thức, thấy cán mai tựa vách, vạch dày bằng gang tay. Trăng soi vạch như chữ lạ.
+Âm: Tiếng ngáy, tiếng tim Nho.
+Shot: CU cán mai dưới trăng; MCU Nho; POV ngón tay đếm
+Nho: Một, hai... bốn mươi mốt. Đâu phải ngày nào cũng nóng.
+### 6 | Lời khai | Lều quan đo | sáng | 105s | cửa lều buông
+Ý: Nho nói ra, không biết mình đang làm gì.
+Hình: Quan Dụ cho Nho miếng bánh, hỏi chuyện hiền lành. Nho nhìn bánh, nhìn giày sạch của ông. Khi nghe chữ vạch, ông ngừng nhai.
+Âm: Tiếng nhai dừng.
+Shot: MS hai người; CU miếng bánh; MCU quan Dụ
+Quan Dụ: Cháu ngoan. Trong nhóm có ai làm gì lạ không?
+Nho: Chú Lực khắc nhật ký lên cán mai. Mà toàn vạch.
+Quan Dụ: Vạch cách đều nhau không?
+Nho: Đều lắm ạ. Đều hơn thước của quan.
+### 7 | Lực đi | Lòng kênh | trưa | 110s | cái mai đổ xuống trong im lặng
+Ý: Lực bị dẫn đi, cái mai ở lại.
+Hình: Lính đến. Lực cắm mai xuống đất cho đứng vững rồi mới giơ tay. Anh nhìn Nho, mỉm cười, chỉ vào bát nước. Nho làm rơi bát.
+Âm: Bát lăn. Không nhạc. Nghìn nhát mai xung quanh vẫn không dừng.
+Shot: WS lòng kênh; MCU Lực; CU bát lăn; MCU Nho
+Quan Dụ: Vạch này là mật hiệu gì?
+Lực: Là chỗ nước sẽ đứng, thưa quan.
+Quan Dụ: Nước nào?
+Lực: Nước mà quan không đo.
+Nho: Chú Lực! Cháu... cháu chỉ kể chuyện thôi mà!
+### 8 | Người nhận mai | Bếp công trường | tối | 95s | tay này nắm vào vết tay kia
+Ý: Thoa cầm cái mai thay cho người thiếu.
+Hình: Cái mai vứt trong đống củi, chờ chẻ. Thoa nhấc lên, thấy vạch, thấy chỗ tay nắm mòn. Cô giắt muôi vào hông, vác mai.
+Âm: Lửa. Tay lần trên gỗ.
+Shot: CU mai giữa củi; MCU Thoa; MS cô vác mai đi vào đêm
+Đấu: Chị... chị nấu bếp cơ mà.
+Thoa: Nhóm thiếu một người, phạt cả nhóm. Mai ai muốn ăn cháo thì tự nấu.
+Thưng: Vạch ấy là mật hiệu đấy, chẻ đi!
+Thoa: Chẻ thì mai anh đào bằng gì? Bằng mồm à?
+## HỒI 2 | Chuyền tay | Cái mai đi qua nhiều người, ai cũng hiểu ra vạch là gì.
+### 9 | Thoa hiểu | Lòng kênh | mùa mưa, năm thứ tư | 105s | nước mưa rút theo vạch
+Ý: Mưa lớn cho Thoa thấy đoạn đào theo thước quan thì đọng, đoạn theo vạch thì chảy.
+Hình: Mưa trút, lòng kênh thành hai nửa: nửa đọng thành ao, nửa chảy lặng lẽ. Thoa cắm cán mai xuống nước, mặt nước dừng đúng vạch.
+Âm: Mưa, rồi tiếng nước chảy thành dòng giữa tiếng nước đọng.
+Shot: WS hai nửa lòng kênh; ECU mặt nước chạm vạch; MCU Thoa
+Thoa: Đồ dở hơi. Là thước. Anh ta khắc cái thước.
+Đấu: Vậy thước của quan là... là cái gì?
+Thoa: Là cái để báo cáo.
+### 10 | Thước trong tay áo | Mép kênh | nắng lên | 90s | hai cây thước chồng bóng
+Ý: Vì sao thước quan ngắn đi.
+Hình: Quan Dụ một mình, lấy mẩu gỗ cưa thừa ra so với thước, rồi giấu lại. Sứ giả giục tiến độ đứng đằng xa. Ông lau mồ hôi, lần đầu thấy ông cũng sợ.
+Âm: Trống ngựa trạm. Hơi thở quan Dụ.
+Shot: ECU mẩu gỗ thừa; MCU quan Dụ; WS bóng sứ giả
+Quan Dụ: Năm nay bảy mươi dặm. Trên bảo bảy mươi thì phải là bảy mươi.
+Quan Dụ: Đất có dài thêm đâu. Thước ngắn đi một đốt thôi, ai chết.
+### 11 | Lớp học của Thoa | Bếp công trường | đêm | 100s | hạt đậu thành mốc kênh
+Ý: Bí mật thành việc chung.
+Hình: Thoa xếp đậu trên thớt làm kênh, dạy cả nhóm đào hai lần: ban ngày theo thước, tối sửa theo vạch. Nho đứng ngoài lán, không dám vào.
+Âm: Hò chuyền sọt hát thầm.
+Shot: TOP thớt đậu; MS vòng người; MCU Nho ngoài cửa
+Thưng: Đào hai lần? Lương thì một lần!
+Thoa: Anh muốn mười năm nữa có người đi qua chửi cả lũ mình không?
+Đấu: Mười năm nữa... em muốn có người đi qua uống nước.
+Thoa: Đấy. Thằng em nói chậm mà ra nước.
+### 12 | Nho xin lỗi | Bờ sông Kính | rạng sáng | 95s | bát nước đặt giữa hai người
+Ý: Nho mang tội của mình đến cho Thoa.
+Hình: Nho đặt bát nước mẻ xuống chân cô. Thoa không tha ngay. Cô bảo cậu giữ bát cho thăng bằng đến khi mặt trời lên.
+Âm: Nước chảy, chim đầu ngày.
+Shot: WS hai bóng bên sông; ECU mặt nước run rồi yên; MCU Nho
+Nho: Tại cháu mà chú ấy bị bắt.
+Thoa: Ừ.
+Nho: Cô... cô không bảo là không phải à?
+Thoa: Phải thì nói là phải. Giữ cho nước đứng yên đi, rồi tính.
+### 13 | Cụ Mão | Đoạn hầm đất mềm | năm thứ sáu | 110s | bụi đất phủ rồi lắng
+Ý: Thoa phải về quê, trao mai cho người tù già từng là thợ giếng.
+Hình: Cụ Mão áp tai xuống đất, nghe nước ngầm. Cụ sửa lại một vạch của Lực, khắc thêm nửa vạch. Thoa buộc lại dây cho cụ, đi không ngoái.
+Âm: Nước ngầm rất nhỏ dưới đất. Bài hò thêm một giọng già.
+Shot: CU tai cụ áp đất; ECU nửa vạch mới; MS trao tay
+Cụ Mão: Cậu Lực này khéo, nhưng tham. Nước nó thích xuôi, đừng xuôi quá.
+Thoa: Cụ sửa đi. Cháu về, mẹ cháu ốm.
+Cụ Mão: Về mà nấu cháo. Cháo cô nấu dở, nhưng ấm.
+### 14 | Lở đất | Đoạn hầm | mùa đông | 105s | trắng xóa bụi rồi một bàn tay
+Ý: Tai nạn công trường, cái mai cứu người trẻ, người già ở lại.
+Hình: Vách rung, bụi. Chỉ thấy bóng cụ Mão chống cán mai vào vách cho hai anh em chui qua. Sau bụi, cái mai nằm chìa ra ngoài miệng hầm, hai anh em ôm nhau.
+Âm: Tiếng đất trầm, rồi im. Đấu gọi tên cụ nhiều lần, lần này anh nói trước.
+Shot: WS miệng hầm phủ bụi; CU cán mai; MCU Đấu
+Đấu: Cụ Mão! Cụ Mão ơi!
+Thưng: ... Cụ bảo mình ra trước. Em cãi cụ đi, sao em không cãi!
+Đấu: Cụ dúi cái mai vào tay em. Cụ bảo đừng làm gãy vạch.
+### 15 | Hai anh em | Lòng kênh | năm thứ tám | 90s | hai bóng đào đối xứng
+Ý: Đấu và Thưng đổi vai, cái mai làm họ lớn lên.
+Hình: Hai người đào lưng tựa lưng. Thưng nói ít hẳn. Đấu ướm vạch, gật, đào tiếp. Mùa đổi sau lưng họ.
+Âm: Bài hò hai bè.
+Shot: CAM lia dọc lòng kênh, mùa đổi; MS hai anh em; ECU cán mai mòn bóng
+Thưng: Em nói đi.
+Đấu: Nói gì?
+Thưng: Gì cũng được. Dạo này anh hết chuyện rồi.
+### 16 | Nho thành viên lại | Lều quan đo | năm thứ chín | 100s | mũ đặt lên đầu
+Ý: Nho đứng sang phía cây thước.
+Hình: Nho đã lớn, đội mũ viên lại, tay trái giấu sau lưng. Quan Dụ giao cậu cây thước cưa. Nho đo một đoạn, biết sai, và ghi đúng con số được đưa.
+Âm: Bút ngập ngừng rồi viết.
+Shot: MS trao thước; ECU ngòi bút; MCU Nho
+Quan Dụ: Cậu từ dưới bùn lên, cậu hiểu nhất. Bùn thì không ai nhớ, sổ thì người ta giữ.
+Nho: Thước này... thiếu một đốt, thưa quan.
+Quan Dụ: Thì cậu đứng thẳng lên cho nó đủ.
+### 17 | Lệnh đốt | Kho dụng cụ | sắp xong kênh | 110s | đống củi cao thành núi
+Ý: Nho được lệnh đốt hết dụng cụ có khắc vạch.
+Hình: Kho đầy mai cũ. Nho lật từng cán và sững người: không chỉ một. Hàng trăm cán đều có vạch, cùng một mức.
+Âm: Gỗ lăn, mỗi cán một nốt gõ. Khoảng lặng khi cậu nhận ra.
+Shot: WS kho dụng cụ; Chuỗi ECU các cán khắc vạch; MCU Nho
+Quan Dụ: Sắp có người trên về dự lễ. Mai nào có vạch bậy thì đốt.
+Nho: Có bao nhiêu cái có vạch ạ?
+Quan Dụ: Vài cái chứ mấy. Dân phu biết gì mà khắc.
+### 18 | Gặp lại cái mai | Kho dụng cụ | đêm | 105s | bật lửa rồi thổi tắt
+Ý: Nho nhận ra cái mai của Lực giữa hàng trăm bản chép.
+Hình: Nho tìm thấy cán mòn nhất, vết tay của sáu người. Cạnh đó có người trông kho đang ngồi: Lực, tóc bạc trước tuổi, chân đi tập tễnh.
+Âm: Lửa đuốc. Một giọng quen, khô như cũ.
+Shot: ECU cán mòn; MCU Nho; MS bóng người trong góc kho; MCU Lực
+Lực: Đốt cái nào thì đốt cái ngắn trước, nó dễ bén.
+Nho: ... Chú Lực.
+Lực: Họ bảo ông vẽ kênh còn được đào tiếp thì thằng khắc mai cũng được coi kho.
+Nho: Cháu là đứa kể chuyện ạ.
+Lực: Tôi biết. Cháu mười hai tuổi thật mà.
+## HỒI 3 | Nước về | Con kênh trả lời câu hỏi thước nào đúng.
+### 19 | Nho không ký | Lều quan đo | rạng sáng | 100s | sổ mở, bút gác ngang
+Ý: Nho chọn, với cái giá của chính mình.
+Hình: Nho đặt mẩu gỗ cưa thừa tìm được lên sổ. Quan Dụ ngồi xuống, lần đầu lấm bùn. Hai người nhìn nhau như nhìn hai tuổi của một người.
+Âm: Lặng. Xa có tiếng người tụ về dự lễ.
+Shot: CU mẩu gỗ trên sổ; MCU quan Dụ; MCU Nho
+Nho: Kênh đào đúng rồi, thưa quan. Nhưng đúng theo thước khác.
+Quan Dụ: Cậu nói ra thì cả hai ta cùng chết.
+Nho: Cháu không nói. Cháu đợi nước nói.
+### 20 | Lễ mở nước | Cửa kênh sông Kính | buổi sáng | 120s | cửa cống nâng, tối rồi sáng
+Ý: Tất cả chờ xem nước có đi qua khúc ngoặt không.
+Hình: Cờ, quan lại, và phía sau hàng nghìn dân phu đứng nép. Bóng người trên gò năm xưa cũng đứng đó, tóc trắng, không ai để ý. Cửa mở.
+Âm: Trống lễ dừng. Tiếng nước đầu tiên bò như rắn.
+Shot: XWS cửa kênh; LOW nước bò trên đất khô; WS bóng người trên gò
+ĐÁM ĐÔNG: Nước kìa!
+Thưng: Đến khúc ngoặt là biết.
+Đấu: Khúc ấy mình đào đêm. Em nhớ. Nó qua.
+### 21 | Khúc ngoặt | Đoạn kênh cong | tiếp | 130s | dòng nước vượt mép khung
+Ý: Cú chuyển trọn vẹn. Nước chảy đúng theo những vạch.
+Hình: Nước chậm lại, như sắp đứng. Quan Dụ nhắm mắt. Nho cắm cán mai xuống, mặt nước lên đúng vạch, dừng một nhịp, rồi trôi qua. Trên vách, từng người đào giơ cán mai của mình ướm xuống, cả dãy vạch thẳng hàng.
+Âm: Mọi tiếng tắt, chỉ còn nước. Rồi bài hò từ một giọng thành nghìn giọng.
+Shot: ECU nước chạm vạch; WS dãy cán mai thẳng hàng; MCU quan Dụ; MCU Nho
+Nho: Chú ơi, mật hiệu của chú nó chạy được.
+Lực: Tôi bảo rồi. Chỗ nước sẽ đứng. Đứng một tí, rồi nó đi.
+Quan Dụ: Ai... ai cho các người khắc?
+Thưng: Đứa nấu cháo.
+### 22 | Thuyền lá | Đoạn kênh cuối | chiều | 95s | thuyền lá trôi qua sáu gương mặt
+Ý: Nho gửi một lời cho người không có mặt.
+Hình: Nho gấp thuyền lá, thả từ bát mẻ. Thuyền trôi qua bóng những người đã giữ mai: Thoa, cụ Mão, hai anh em.
+Âm: Nước, sáo. Giọng cũ vọng rất nhẹ.
+Shot: CU thuyền lá; DISSOLVE từng gương mặt trên mặt nước; MCU Nho
+Nho: Chú Lực, sao hồi ấy chú không bảo cháu đấy là thước?
+Lực: Bảo thì cháu cũng kể. Mà kể đúng thì họ đốt sớm mười năm.
+### 23 | Tên con kênh | Bờ kênh | cuối ngày | 100s | bia đá dựng, bóng dài
+Ý: Tên được đặt cho kênh, người đào nghe và cười.
+Hình: Người ta dựng bia. Dân phu không biết chữ hỏi nhau trên ấy ghi gì. Nho đọc, rồi cúi khắc một vạch nhỏ dưới chân bia.
+Âm: Đục đá. Gió ẩm lần đầu.
+Shot: MS nhóm dân phu trước bia; ECU vạch nhỏ dưới chân bia; WS nắng chiều
+Đấu: Trên ấy ghi tên ai thế?
+Nho: Kênh Trịnh Quốc.
+Thưng: Ông gián điệp ấy hả? Ừ, cũng được. Còn tên mình dài quá, ghi tốn đá.
+### 24 | Đất trắng thành xanh | Cánh đồng cũ | nhiều năm sau | 135s | lúa phủ kín khung, cán mai thành cột trong ruộng
+Ý: Kết quả dài hơn đời người, câu hỏi để lại.
+Hình: Cùng góc máy cảnh một, đất trắng đã xanh. Nho đứng tuổi, một đứa bé gánh nước hỏi cậu. Cái mai cũ cắm bên bờ làm mốc nước.
+Âm: Nước đều, ếch, bài hò trẻ con hát sai lời.
+Shot: XWS đồng xanh khớp cảnh một; MS Nho và đứa bé; CU cán mai làm mốc
+ĐÁM ĐÔNG: Bác ơi, mấy cái vạch này là gì?
+Nho: Nhật ký. Hôm ấy trời nóng.
+KỂ: Sử ghi kênh dài hơn ba trăm dặm, tưới hơn bốn vạn khoảnh. Sử ghi mưu của người bày ra nó. Còn ai đào thì sử ghi là, dân.
