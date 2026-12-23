@@ -33,10 +33,12 @@ SAME = {'PRP': .90, 'WPN': .90, 'CHR': .965}
 @registry.asset('HC-BG-990', 'Phông kiểm trơn', era='ALL', basis='phông kỹ thuật, không tính vào tổng')
 def plain(b, c='#a39a8b'):
     def back(g):
-        g.vgrad(-500, -300, 2920, 1190, [c, '#c9c0ae'])
+        g.vgrad(-6000, -5000, 14000, 4702, [c, c])                     # phủ rộng cho vật rất lớn: máy lùi xa vẫn không hở phông
+        g.vgrad(-6000, -300, 14000, 1190, [c, '#c9c0ae'])
 
     def floor(g):
-        g.vgrad(-500, 880, 2920, 520, ['#8a8072', '#6d6458'])
+        g.vgrad(-6000, 880, 14000, 520, ['#8a8072', '#6d6458'])
+        g.vgrad(-6000, 1398, 14000, 4000, ['#6d6458', '#6d6458'])
     b.layer(.5, back)
     b.layer(1., floor)
 
