@@ -151,7 +151,7 @@ def dau_kia():
            do=[(0, 'GAM', 'gesture', 'HC-MOT-031'), ('L0e', 'GAM', 'look', 'TRAM'), ('L2', 'GAM', 'emo', 'HC-MOT-062')], cam='HC-CAM-001', post=1.)
     s.shot('MS', on='GAM', dur=4.2, do=[(.2, 'GAM', 'gesture', 'HC-MOT-035')], sfx=[(.5, S['giay'], -1)])
     s.shot('WS', on='GAM', cam='HC-CAM-002', lines=[('KE', 'Hai người viết thuê, hai đầu biển. Chẳng ai biết mặt ai. Nhưng lá thư nào cũng có người đọc.', dict(wait=.8))], post=4.2)
-    s.text('Hết đoạn thử · Người viết thư thuê', 'E-3.4', 'E', y=560, size=44, c='#f4ead6')
+    s.text('Hết đoạn thử · Người viết thư thuê', 'E-3.4', 'E', y=930, size=50, c='#f4ead6', plate=.45)
     s.amb(A['chim_som'], 1)
     s.music(M['ww1_ket'], 3, fade_in=1.5, fade_out=3.)
     return s
