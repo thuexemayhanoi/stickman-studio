@@ -159,6 +159,36 @@ Lõi là HC-SFX-001 đến 054. HC-SFX-055 đến 063 là phần mở rộng, d�
 | HC-SFX-148 | Đồng tiền rơi và xoay | 3,8 s | không | rơi, nảy, xoay lâu rồi nằm xuống |
 | HC-SFX-149 | Đậu rơi và lăn trên ván | 2,4 s | không | đậu, gạo, hạt lăn trên ván |
 | HC-SFX-150 | Cân đòn | 3,6 s | không | cân hàng, đòn đảo rồi đứng |
+| HC-SFX-151 | Vỗ tay và reo hò nhỏ | 4,9 s | không | mười mấy người, vỗ tay rồi thưa dần |
+| HC-SFX-152 | Ngáy hai người | 7,7 s | không | một nhịp trầm, một nhịp cao xen nhau |
+| HC-SFX-153 | Em bé khóc xa | 7,5 s | không | trẻ sơ sinh, cách vài nhà; đặt nhỏ |
+| HC-SFX-154 | Cười rộ cả phòng | 3,3 s | không | một người bật cười trước, cả phòng theo |
+| HC-SFX-155 | Thở dốc rồi lắng | 9,8 s | không | sau khi chạy tới nơi |
+| HC-SFX-156 | Cả phòng thở phào | 2,5 s | không | hết lo, nhiều người cùng thở ra |
+| HC-SFX-157 | Ho sau vách | 3,3 s | không | người già ho ở phòng bên |
+| HC-SFX-158 | Chợ sớm | nền | có | chợ làng, chợ phiên; tiếng rao không lời |
+| HC-SFX-159 | Quán đông người | nền | có | nhà ăn, quán nước đông khách |
+| HC-SFX-160 | Lớp học rì rầm | nền | có | trước giờ vào lớp, giờ làm bài nhóm |
+| HC-SFX-161 | Loa phóng thanh ngoài phố | nền | có | loa công cộng nghe qua mấy dãy nhà, không rõ chữ |
+| HC-SFX-162 | Gõ cửa ba tiếng | 1,1 s | không | ba tiếng, cửa gỗ |
+| HC-SFX-163 | Then cửa gỗ | 1,0 s | không | cài then cửa, cổng |
+| HC-SFX-164 | Chìa xoay trong ổ khóa | 2,2 s | không | xoay hai nấc, rút chùm chìa |
+| HC-SFX-165 | Cửa gỗ mở, bản lề kêu | 2,2 s | không | vào nhà, vào kho |
+| HC-SFX-166 | Ghế kéo trên sàn gỗ | 1,6 s | không | đứng dậy hoặc ngồi xuống |
+| HC-SFX-167 | Cảng đông khi tàu vào | nền | có | người, máy tàu, xích neo, xe đẩy, còi rất xa |
+| HC-SFX-168 | Bánh xe gỗ lăn | nền | có | xe bò, xe ngựa, xe kéo tay |
+| HC-SFX-169 | Xe tải nổ máy chờ | nền | có | xe tải đứng chờ, chưa chạy |
+| HC-SFX-170 | Trong toa tàu đêm | nền | có | nằm trong toa giường, nhịp ray qua sàn |
+| HC-SFX-171 | Đồng hồ quả lắc điểm giờ | 8,2 s | không | cót nhả, ba tiếng, quả lắc vẫn chạy |
+| HC-SFX-172 | Quạt trần cọt kẹt | nền | có | công sở, bệnh xá mùa nóng |
+| HC-SFX-173 | Ống sưởi lách cách | nền | có | đêm đông trong nhà có lò sưởi hơi |
+| HC-SFX-174 | Bút bấm và công tắc | 3,2 s | không | bốn lần bấm bút, hai lần công tắc |
+| HC-SFX-175 | Tù và gọi xa | 6,6 s | không | gọi người, báo giờ; hai nốt ngân |
+| HC-SFX-176 | Dao thái trên thớt | 3,8 s | không | nấu ăn, mười mấy nhát rồi gạt |
+| HC-SFX-177 | Bước trên sỏi | 3,3 s | không | đi bộ sáu bước ngoài trời |
+| HC-SFX-178 | Tốp người chạy trong hầm | 6,2 s | không | chạy qua sân ga, từ xa tới rồi khuất |
+| HC-SFX-179 | Hơi phòng lặng | nền | có | lót dưới cảnh không có tiếng gì, để không bị im tuyệt đối |
+| HC-SFX-180 | Chậu sành vỡ | 1,8 s | không | đồ sành rơi vỡ, một mảnh lắc lư rồi đứng |
 
 ## Nhạc
 
