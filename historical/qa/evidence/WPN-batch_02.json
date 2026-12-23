@@ -1,0 +1,680 @@
+{
+ "batch": "WPN-02",
+ "count": 24,
+ "assets": [
+  {
+   "id": "HC-WPN-025",
+   "name": "Súng trường gỗ đạo cụ dựng thành bó, không ai cầm",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: súng tập bằng gỗ của trường học, châu Âu, 1939–1945; ván cưa theo dáng, đóng đinh",
+   "tags": [
+    "tien_canh"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "a1829d07509250f8",
+   "preview": "historical/previews/wpn/HC-WPN-025.webp",
+   "preview_sha256": "26d1d0d82a7836307f27eb1db98ea539265c25ea5459e815e30ae6013501b4b1",
+   "contrast": 22.5,
+   "size_px": [
+    432,
+    263
+   ],
+   "_mask": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000000000000000200000000000000060000000000000006100000000000000630000000000000c63000000000000046200000000000006660000000000000666000000000000326cc00000000000336d80000000000019690000000000000d7b00000000000007fe00000000000006fc00000000000003f800000000000001f800000000000004f60000000000000ffe0000000000000effc0000000000007fff0000000000003f990000000000007fcd800000000000ffec807c00000000ffec00c400000001fff803ff803f0003fff81ffff0ffc00ffffc3ffff1ffe01ffffe3ffff3ffe03fffff1ffff7fff07fffff9fffe7fff0ffffffcfffe7fff0ffffffefffe7fff9ffdfffefffeffffbffdf7fffffe7fffdffdf7dffffe7fffce19c39efffeffef0000020dfffc7000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.3,
+   "nearest": "HC-WPN-012",
+   "nearest_iou": 0.473,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-026",
+   "name": "Ô cửa sổ dán băng chữ X, bao cát chèn tới bậu",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: cửa kính nhà công cộng dán giấy chống mảnh vỡ và chèn bao cát, các thành phố châu Âu, 1939–1945",
+   "tags": [
+    "tien_canh",
+    "khung"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "6a23de150b0d5914",
+   "preview": "historical/previews/wpn/HC-WPN-026.webp",
+   "preview_sha256": "935dee91782e06074f198b912af9d39b89212e7034ec035dfa9f73acc54e3f0f",
+   "contrast": 23.8,
+   "size_px": [
+    1007,
+    888
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000003ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffc9ffffffe3fffffe0bffffffe3fffff90fffffffe3fffff10ff7ffffe3ffffc10fe3ffffe3ffffc11fc1ffffe3ffffc11fc2ffffe3ffff213fc2ffffe3ffff117f447fffe3fffe09ff487fffe3fffe09fe483fffe3fffe05fc503fffe3fffe03f8603fffe3ffffffffffffffe3ffff07f0e07fffe3ffff0fe160ffffe3fffe8fe350bfffe3fffedfe6493fffe3fffe7f944f3fffe3fffe7f98463fffe3fffe7f1c463fffe3fffeff34493fffe3fffffd2259bfffe3fffffd4150bfffe3fffffbc1e07fffe3fffff380c07fffe3ffffffffffffffe3ffffe381ffffffe3ffffc5417fffffe3ffffcd627fffffe3ffffc9367fffffe3ffff311c7fffffe3fffe31087fffffe3fffe71147fffffe3fffe49267fffffe3fffe85637fffffe3ffff07c17fffffe3ffff0380ffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe7ffffffffffffffe7fffffffffffffffffffffffffffffff7fffffffffffffff1fe7f9fe3f8fe1fe000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.23,
+   "nearest": "HC-WPN-010",
+   "nearest_iou": 0.781,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-027",
+   "name": "Răng rồng bê tông thành cọc phơi ga trắng",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: chướng ngại hình chóp bê tông ở vùng biên và cửa ngõ làng, Trung Âu, 1938–1945",
+   "tags": [
+    "tien_canh"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "112cf55875bc9896",
+   "preview": "historical/previews/wpn/HC-WPN-027.webp",
+   "preview_sha256": "2a00a664ef6952ca6f57450dd016936e9c8972bfdb0a5d095d1af23e8f7c9cb2",
+   "contrast": 29.8,
+   "size_px": [
+    1137,
+    382
+   ],
+   "_mask": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004000000000000100438000000000e10047ffbffffe7fe10047ffbffefe7fe10047ffbffefeffe10047ffbffefeffe10047ffbffefe7fe10047ffbffe7e7fe10047ffbffe7e7fe10047ffbffe007fe100c7ffbffe007fe100c7ffbffe007fe10087ffbfce0e5fe180f38e38e38e38ee80f39f39e39f39ee80ffdf7df7df3dff81ffdf7df7ff7fff81fffffff7ffffff81ffffffffffffff83ff3f87f87ffff98ffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.2,
+   "nearest": "HC-WPN-023",
+   "nearest_iou": 0.641,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-028",
+   "name": "Con nhím thép chắn đường, chiếc xe trượt trẻ con buộc vào",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: chướng ngại ba thanh thép hàn chéo trên đường phố, Đông Âu, 1941–1944",
+   "tags": [
+    "tien_canh"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "551e80aa3ad84687",
+   "preview": "historical/previews/wpn/HC-WPN-028.webp",
+   "preview_sha256": "62aa762a27f532e20cfe0cda3d8b14a01799b19d18e65f5f5f45f83fde9f0869",
+   "contrast": 22.9,
+   "size_px": [
+    710,
+    337
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000e0000f0000000000f0001f000000000070001e0000000000f8003e00000000007c007c00000000003e00f800000000001f01f000000000000f83e0000000000007c7c0000000000007e7c01c0000000003ef81fc0000000001ff3ffc0000000000fffffc0000000001ffff80000000007fffe0000000001fffff00000000007fffff80000000003fe3ff80000000003c07c7c000000000000f83e000000000001f01f001100000003e00f803fe0000003e007c03ff0000007c007e0fff200000f8003f33ffd00001ffff9f0088901fffffffffffe8a3ffffffffffffffe000ffffffffffff000000800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.2,
+   "nearest": "HC-WPN-031",
+   "nearest_iou": 0.376,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-029",
+   "name": "Khí cầu chắn phố xẹp nằm ngủ trên bãi cỏ",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: khí cầu neo dây trên các thành phố cảng, đảo Anh, 1939–1945; hạ xuống đất, không khí tài",
+   "tags": [
+    "tien_canh"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "cfd06fe0892218ea",
+   "preview": "historical/previews/wpn/HC-WPN-029.webp",
+   "preview_sha256": "525bc1578173e566acd4ee0700e7262ac5a04ad281118bab3ff0356bc9c1c7df",
+   "contrast": 28.5,
+   "size_px": [
+    1115,
+    409
+   ],
+   "_mask": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000f800000000000001fc00000000000003fc0000000ff80007fc000001ffffc00ff800000ffffffc0ff800003fffffff3ff000007fffffffffe00001ffffffffffc00003ffffffffff800007ffffffffff800007ffffffffffffc00fffffffffffffe00fffffffffffffe00fffffffffffffe00fffffffffffffe00fffffffffffffc00fffffffffffff8007ffffffffffff000bfffffffffe78027bffffffffdf0001fffffffff8df0387fffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.2,
+   "nearest": "HC-WPN-023",
+   "nearest_iou": 0.699,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-030",
+   "name": "Đèn rọi trời trùm vải, nhện chăng tơ",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: đèn rọi phòng không trên bệ xoay, nói chung, 1939–1945; tắt, bịt vải",
+   "tags": [
+    "tien_canh"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "16c965a8c02acd8a",
+   "preview": "historical/previews/wpn/HC-WPN-030.webp",
+   "preview_sha256": "cb5b2070b936ae2b6718a3e019a7632283625541bb9e71a456c855ccdecfa90d",
+   "contrast": 24.2,
+   "size_px": [
+    406,
+    403
+   ],
+   "_mask": "0000000000000000000000007ff8000000000003fffe00000000003fffff0000000000ffffff8000000003ffffff800000000fffffff800000003fffffff80000000ffffffff80000001ffffffffc0000007ffffffffc000000fffffffffe000001ffffffffff000003ffffffffff800007ffffffffffc0000fffffffffffe0000fffffffffffe0001ffffffffff7f0001ffffffffffbf8001ffffffffffbf8003ffffffffffbf8003ffffffffffbf8003ffffffffffff8001ffffffffffdf0000ffffffffffdf00007fffffffffde00007fffffffffde00007ffffffffffe00007ffffffffffe00007dfffffffffe00007cfffffffffe00007cfffffffffe00003c7fffffffbc00003e3fffffff3c00003e3fffffff7c00003e1ffffffc7c00003e2ffffff87c00003e0ffffff07c00003e53ffffc07c00001f61ffff00f800001fe8fffc00f800001fc07fe000f800001ffffffffff800001ffffffffff800001ffffffffff800001ffffffffff800001ffffffffff800000001ffff800000000001ffff800000000001ffff80000003ffffffffffffe007ffffffffffffe007ffffffffffffe007ffffffffffffe003ffffffffffffe0019380000001c98103fd80000001bfc267998000000198c277f580000001afe47d9380000001c9e77df700000000efee7cfe000000007f6e3c3c000000003c7c380000000000003c",
+   "notes": [],
+   "seconds": 0.22,
+   "nearest": "HC-WPN-058",
+   "nearest_iou": 0.619,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-031",
+   "name": "Vỏ khí cầu giấy phồng dở trên sàn, một dấu tay trẻ con",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: vỏ khí cầu giấy dó dán tay trong nhà thể dục trường học, Nhật Bản, 1944–1945; chỉ là vỏ giấy rỗng, không mang gì",
+   "tags": [
+    "tien_canh"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "1536b83e3d963c92",
+   "preview": "historical/previews/wpn/HC-WPN-031.webp",
+   "preview_sha256": "a95284531becc9fff5d960906044f80e548e96c8cea42bee209e4e5a6e5569af",
+   "contrast": 26.6,
+   "size_px": [
+    998,
+    556
+   ],
+   "_mask": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffe0000000000007fffc00000000001fffff00000000003fffffc000000000ffffffe000000001fffffff000000003fffffff800000007fffffffc0000000ffffffffe0000001fffffffff0000003fffffffff0000007fffffffff8000007fffffffff800000ffffffffffc00000ffffffffffe00001ffffffffffe00003ffffffffffe00003fffffffffff00007fffffffffff00007fffffffffff0000ffffffffffff8000ffffffffffff8001ffffffffffffc001ffffffffffffc003ffffffffffffe003ffffffffffffe003fffffffffffff007fffffffffffff807fffffffffffffc0ffffffffffffffe0ffffffffffffffe1fffffffffffffff1fffffffffffffff1fffffffffffffff73f700000e00000200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.19,
+   "nearest": "HC-WPN-055",
+   "nearest_iou": 0.738,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-032",
+   "name": "Chòi gác bỏ trống, thanh chắn dựng ngược lên trời",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: chòi gỗ và thanh chắn ở lối ra khu phố hạn chế, châu Á và châu Âu, 1940–1945; sọc trơn, không hiệu",
+   "tags": [
+    "tien_canh",
+    "khung"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "e9c221ffff9282b2",
+   "preview": "historical/previews/wpn/HC-WPN-032.webp",
+   "preview_sha256": "0702151d1b28cb42cbcdcdd3e661e47e121046534cd8fb35bf1d0e19d2dcb18c",
+   "contrast": 22.3,
+   "size_px": [
+    741,
+    546
+   ],
+   "_mask": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000018000000000000001c000000000000001f0000000000000018000000000000001c00000000000000380000000000000038000000000000003000000000000000700004000000000070001f0000000000e0007fc000000000e001fff000000000c003fff800000001c00ffffe00000001c03fffff8000000380ffffffc0000003801fffff00000003001fffff00000007001fffff00000007001fffff0000000e001fffff0000000e001fffff0000000c001fffff0000001c001fffff0000001c001fffff00000038001fffff00000038001fffff00000030001fffff00000070001fffff00000070001fffff000000e0001fffff000000e0001fffff000001c0001fffff000001c0001fffff000001c0001fffff00000780001fffff00000780001fffff00000780001fffff00000780001fffff00000780001fffff00007f80001fffff0000ff80001fffff0000ff84001fffff6000ffca001fffff4000ffbc001fffff40000ffc00000000c0000ff80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.21,
+   "nearest": "HC-WPN-007",
+   "nearest_iou": 0.438,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-033",
+   "name": "Hàng móc áo lớp học: năm mũ sắt quá rộng, năm đôi giày nhỏ",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: mũ sắt dáng chung treo giá móc trường làng, Trung Âu, mùa xuân 1945",
+   "tags": [
+    "gia_kho"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "7d54e98935b4b99e",
+   "preview": "historical/previews/wpn/HC-WPN-033.webp",
+   "preview_sha256": "03e0171a63256ea03baa544b4aa415c519793177dafa7e599061e32ad6d7a3b5",
+   "contrast": 21.5,
+   "size_px": [
+    716,
+    325
+   ],
+   "_mask": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffffffffffffffffffffffff7fffffffffffffff7fffffffffffffff7fffffffffffffff7fffffffffffffff7fffffffffffffff7fffffffffffffff7fffffffffffffff7fffffffffffffff7fffffffffffffff3ff0fffff0fffffe3fe001ffe001fffe3c0001c00000103e380001c00000003e380001c00000003e380001c00000003e380001c00000003e380001c00000003e380001c00000003e3e60674660ee0cee3ff87f87f8ff0ffe7fffffffffffffff7fffffffffffffff380000000000000e380000000000000e380000000000000e380000000000000e380000000000000e00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.23,
+   "nearest": "HC-WPN-106",
+   "nearest_iou": 0.628,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-034",
+   "name": "Giá sáu xô cát đỏ, chiếc xẻng dài và tòa lâu đài cát",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: xô cát dập lửa của tổ gác phòng không khu phố, đảo Anh, 1940–1941",
+   "tags": [
+    "gia_kho"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "e86d35345714234a",
+   "preview": "historical/previews/wpn/HC-WPN-034.webp",
+   "preview_sha256": "0cd2a29433650353ce83c6f0e12d8623d7a6bd669ce5e3bf7fb76e24e3520928",
+   "contrast": 22.4,
+   "size_px": [
+    514,
+    354
+   ],
+   "_mask": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008007000000000003837ffffffffffffffb7ffffffffffffffb7ffffffffffffffb071f0007c003e3c30720c018200813c30f40001010000bc30f40200010100bc30f5fa027d017ebc30f7fe03ff01ffbc30fffe01ff01ffbc30fffc01ff01ffbc30fffc01ff00ffbe70fffc01ff00ff3e70fffc01ff00ff3e61fffc00ff00ff3e61fbf800ff00ff3e61fbf800fe00ff3e61f800000000007e61f800000000007e67ffffffffffffffe7ffffffffffffffe7ffffffffffffffe7ffffffffffffffe3b9d800dc000a77e3ba040102000c77e3bc020201030077c3bc32023103e077c3bdfe03fd030077c3bffe03ff020077c3fffe03ff0f8073c3fffe03fe0f8073c7fffe03fe0f8073c7fffe03ffef8073c7bffc03ffefbc73c7fffc01ffeffc73e7fffc01ffeffc73e7ff80001feffc77f77f800003fffc77f77f800003fffe77f77f80000ffffff7f77f80003ffffff7f03800003fffffe7f0000000000fc0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.26,
+   "nearest": "HC-WPN-054",
+   "nearest_iou": 0.525,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-035",
+   "name": "Xe kéo trẻ con chất hộp mặt nạ, chiếc mặt nạ đỏ ngồi trên cùng",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: hộp bìa đựng mặt nạ phòng độc phát cho trẻ em, đảo Anh, 1938–1941; dáng ngoài",
+   "tags": [
+    "gia_kho"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "2bbac405cf541947",
+   "preview": "historical/previews/wpn/HC-WPN-035.webp",
+   "preview_sha256": "29594ace02993c1fcd76c9f7de678a53bd656e60d3acebff898dd3769a43df94",
+   "contrast": 22.6,
+   "size_px": [
+    486,
+    355
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003e00000000000000ff80000000000001ffc0000000000003ffe0000000000003ffe0000000000003fff0000000000007fff0000000000007fff000000000000ffff000000000001ffff0000000000017fff0000000000017fff000000000000bffffe000000000ffffffe000000000ffffffe0000000007ffffff0000000007ffbffec000000007ffbffe6000000007ffbffc1000000007ffbffc1000060007ffbffc08001e0007ffbffc0800780007ffbffc080078007ffffffffe0008007ffffffffe000c007ffffffffe000c007ffffffffe0004007ffffffffe0006007ffffffffe0002007ffffffffe0003007ffffffffe000180ffffffffff8c00c1fffffffffffe0071ffffffffffbf0019ffffffffffbf000fffffffffffbe0003ffffffffffbe0001ffffffffffbe0000ffffffffffbf000030c00003243f000069600006b67f000066600006667f000079e00002be7f000030c000032c3e00003fc00003fc3300000f000000f863000000000000007c00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.24,
+   "nearest": "HC-WPN-031",
+   "nearest_iou": 0.63,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-036",
+   "name": "Đống củi bạch dương, vài khẩu súng xếp lẫn như củi khô",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: súng dài kiểu cũ và củi bạch dương xếp giá, Na Uy, 1942–1945",
+   "tags": [
+    "gia_kho"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "6fc29f8e5a0b5f58",
+   "preview": "historical/previews/wpn/HC-WPN-036.webp",
+   "preview_sha256": "d744b5f5423114817ca3f0e62cca35a092d067feddc27545520658acceac1ee5",
+   "contrast": 25.5,
+   "size_px": [
+    710,
+    358
+   ],
+   "_mask": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000038000000000000001e000000000003fe0f803800ffc0fffff83fff01ffffffffffffff81ffffffffffffffc0ffffffffffffff80601ffff8000f83006002301bffffff007cef7b9fffffff007fffffdfffffff007fffffdfffffff007cef7b98000003006673b8f80001fb006f7ffdfbfffffb006ffffdf81ffffb006f7ffdffe001fb007ef7bbdffffe03007fff7bdffffff3007fffffdbffffff007fff7fdfffffff007ee73bdfffffff006f73fdffffffff006ffffff8000003006ffffff80000f3006f73fdfbfffffb007cef7b981ffffb007fffffdfffffff007fffffdfffffff007effffffffffff03ffffffffffffffe000ffffffffff800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.24,
+   "nearest": "HC-WPN-031",
+   "nearest_iou": 0.663,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-037",
+   "name": "Giá treo máy bay gỗ đen để học nhận dạng, lẫn một chiếc gấp giấy",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: mô hình gỗ sơn đen dùng tập nhận bóng máy bay, đảo Anh, 1939–1944; dáng gộp chung, không hiệu",
+   "tags": [
+    "gia_kho"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "87d082f866ed92ec",
+   "preview": "historical/previews/wpn/HC-WPN-037.webp",
+   "preview_sha256": "0c853da48f9d96fd206b26f637fc10cfee2f92f210c1969494bfb3de689f3c2d",
+   "contrast": 22.1,
+   "size_px": [
+    750,
+    468
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007fffffffffffffff7fffffffffffffff0c000080100000180c000080500000180c200080700000180e300080700608380e180080700618380e1c0000780c38381e0f0000781e703c1e0f18007033f03c1e0f70003801e03c1e07e0003803e03c1e07c0063b8bf03c1e6fe0067fcfb83c1a3de003ff0f1c2c1b31e003380c006c1b18e0033e08006c1b1870621c08006c130030601c080064330038e01e000066330039c01c000066330031c00c00006633007fc00c00006633006fc00c038066310047f004ff0046318007f800fe00c631800718007c00c631800e00007000c621800e00000000c261800c00000000c361800800000000c361800003800000c36180001ff80000c36180001ff80000c3608000081000008360c000101000018360c000101000018360c0001010000183c0c000141a000181000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.26,
+   "nearest": "HC-WPN-013",
+   "nearest_iou": 0.392,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-038",
+   "name": "Tủ kính bảo tàng: mũ bẹp, bi đông, và một đế trống",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: hiện vật đời lính trong tủ kính bảo tàng địa phương, cuối thế kỷ XX; đồ bẹp, rỗng",
+   "tags": [
+    "gia_kho"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "d44fbeba81428894",
+   "preview": "historical/previews/wpn/HC-WPN-038.webp",
+   "preview_sha256": "10d6d487c50c813ac6fd095e68866c4713647346b6b17c477a0b781bb7d9a875",
+   "contrast": 25.7,
+   "size_px": [
+    480,
+    417
+   ],
+   "_mask": "000000000000000000000000000000000000000000000000000000000000000000000000000000007fffffffffffffff7fffffffffffffff7fffffffffffffff301fff03f000fc06301fff03f800fc06301fff07f800fc06301fff07f800fc06301fff07f800fc06301fff07f800fe06301fff07fc00fe06301fff0ffc00fe06300fff0ffc00fe06300fff0ffc01fe06300fff0ffc01ff06300fff0fff01ff06300fff0fff01ff06300fff1fff01ff06301fff1fff01ff06301fff1ffe01ff06302fff1ffe01ff06303fff1fff03ff86303fff3fff03ffb6307fff3fff03ffb6307fff3fff03ffbe307fff3fff83ffb630ffff3fff83ff8630ffff3fff83ffc6307ffe7fff83ffc6317ffe7fff83ffc6317ffe7fff8fffc6307ffe7fff8fffc6307ffe7fffcfffc6307ffeffffcfffe6307ffe1fff8fffc6307ffe1fff8fffc6ffffffffffffffffffffffffffffffffffffffffffffffff7fffffffffffffff3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe0000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.24,
+   "nearest": "HC-WPN-026",
+   "nearest_iou": 0.713,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-039",
+   "name": "Khí cầu chắn neo trên mái phố như đàn voi ngủ đứng, bóng xa",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: khí cầu neo dây trên phố cảng, đảo Anh, 1940–1941; bóng xa",
+   "tags": [
+    "bong_xa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "0e09e553c7e09f5c",
+   "preview": "historical/previews/wpn/HC-WPN-039.webp",
+   "preview_sha256": "8089ac85f12f91f517479d10be1ba1d3a06b81ab1dd8d87aa8c21613e5ae62d2",
+   "contrast": 34.4,
+   "size_px": [
+    1109,
+    525
+   ],
+   "_mask": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c000000000000001c00000000000007f80000000400001ff80000007c00001ffe000001fc00001ff0002001f8000000180fe0000800c000000ff001007d8000000f600300ff8000000001f701ffc000000007ff00ffc00000000fff8003000000000fff8000000000000fee0000000000000006000000000000000000000000000000000000000000000000000000000001000020000000000100002000000000010000200000000001010023c0000004001f002fe00001fc007fc25fe00547ffbfffcfdfebd7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.2,
+   "nearest": "HC-WPN-025",
+   "nearest_iou": 0.42,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-040",
+   "name": "Đoàn tàu hàng nối đuôi có tàu hộ tống, im lìm ở chân trời",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: đoàn tàu buôn và tàu nhỏ đi kèm trên Bắc Đại Tây Dương, 1940–1943; bóng xa, dáng gộp chung",
+   "tags": [
+    "bong_xa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "6973f4dff3c4c900",
+   "preview": "historical/previews/wpn/HC-WPN-040.webp",
+   "preview_sha256": "1f36e3d3f811b7a83c0a24f42d62af63a355df5be8f22d6dabf651a7bbf7b24b",
+   "contrast": 36.1,
+   "size_px": [
+    1076,
+    129
+   ],
+   "_mask": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001c0003e00007000078000700001f000980180700302e001980004e004166003fc16b0e824c74003ffe0ffff00fff89fffffffffe7ffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.22,
+   "nearest": "HC-WPN-015",
+   "nearest_iou": 0.399,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-041",
+   "name": "Đoàn xe xích bịt bạt qua làng, tấm ga trắng vướng trên mũi xe đầu",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: xe xích phủ bạt đi qua làng, Trung Âu, tháng 4 năm 1945; bóng xa, dáng gộp chung",
+   "tags": [
+    "bong_xa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "0c3caaac99d67427",
+   "preview": "historical/previews/wpn/HC-WPN-041.webp",
+   "preview_sha256": "787164fb24bcce066864c6a6d968fb7416a06db56bdc89a835f947008320ee08",
+   "contrast": 34.7,
+   "size_px": [
+    1095,
+    351
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000400000000000000040000000000000004000000000000000400000000000000040000000000000004000000000000000e000000000000001f000000000000001f000000000000001f000000000000001f000000000000001f000000000000021f1c00000000f8073f7f04070001fe1ffffffe0f800fff3fffffffffc00fffffffffffffc00ffffffffffffff00ffffffffffffffc1ffffffffffffffe7fffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.14,
+   "nearest": "HC-WPN-047",
+   "nearest_iou": 0.587,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-042",
+   "name": "Cầu sắt gãy nhịp bên chòi gác trống, người gánh hàng đi vòng dưới bãi",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: cầu giàn thép gãy nhịp và chòi canh ven sông, châu Á, 1940–1945; bóng xa",
+   "tags": [
+    "bong_xa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "5adde1ce9273b82c",
+   "preview": "historical/previews/wpn/HC-WPN-042.webp",
+   "preview_sha256": "2a11c9ed6164f5701b08768a4108b611549ad1bb7833842f05e62adbdc3cde25",
+   "contrast": 34.6,
+   "size_px": [
+    1098,
+    304
+   ],
+   "_mask": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000000007800000000000001fc000000000000008000000000000000f800222000000002fa007730200000067f002220880000022203fffe160000ffffe30006800001b082630006204000309063001e0b50007ff86703ff84400fffff771ffff95ffffffff77ffffffffffffff7fffffffffffffff7fffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.11,
+   "nearest": "HC-WPN-113",
+   "nearest_iou": 0.486,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-043",
+   "name": "Lô cốt nghiêng trên bãi biển, cừu gặm cỏ trên nóc",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: công sự bê tông bỏ không trên bờ biển Tây Âu, sau 1945; bóng xa",
+   "tags": [
+    "bong_xa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "89e5f45c855d239b",
+   "preview": "historical/previews/wpn/HC-WPN-043.webp",
+   "preview_sha256": "6c4525e772d92b5f020ec17a9a4a8c99cf88180efc097b1089c5c6dd58d15e08",
+   "contrast": 34.7,
+   "size_px": [
+    1091,
+    306
+   ],
+   "_mask": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000183800000000001c7c7c00000000003e3e5800000000003c31ac0000000000513fff0000000000ffffffc000000001ffffffc000000003ffffffc000000007ffffffe000000003ffffffe000000007ffffffe00000001fffffffe0000000ffffffffff038007ffffffffffffe07fffffffffffffff7fffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.12,
+   "nearest": "HC-WPN-113",
+   "nearest_iou": 0.603,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-044",
+   "name": "Mũ sắt thành nồi cháo treo trên ba que, thìa gỗ còn cắm",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: mũ sắt cũ dùng làm nồi trong nhà dân, châu Á, 1945–1946",
+   "tags": [
+    "bo_lai"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "83bae5d65549286b",
+   "preview": "historical/previews/wpn/HC-WPN-044.webp",
+   "preview_sha256": "66d5b770a066e986276f67ac715fb858b9806752eee5f3960f05ff55d5848e90",
+   "contrast": 22.7,
+   "size_px": [
+    440,
+    391
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000000000000c080000000000001c0e0000000000000efc0000000000000efc00000000000007f800000000000007f800000000000007f800000000000007f000000000000007f800000000000001e000000000000001e000000000000003f000000000000003f000000000000003f000000000000007f800000000000007fc0000000000000e7c0000000000000e7e0000000000001c6e0000000000001c6f000000000000386700000000000038678000000000007077800000000000f073c00000000000e077c00000000001e077e00000000001e07de00000000003c07df00000000003d079f000000000039ffcf80000000007fffff8000000000ffffffc000000000ffffffc000000001fffffee000000001fffffee000000003fffffe7000000003bffffe7000000003bffffe78000000071ffffc380000000f1ffffc3c0000000e1ffffc1c0000001e0ffff81e0000001c07fff00e0000003c03ffe00f0000003800ff800700000078003f000380000070008f0003800000f000df8001c00000e001ffc001c00001e001ffc000e00001c201ffc078e007e3cf9ffffffe7fffe39ffffffffe7ff7e39fffffffff7ff7e73fffffffff3ff3c73fffffffff3fe0020f9efffefc100000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.17,
+   "nearest": "HC-WPN-069",
+   "nearest_iou": 0.467,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-045",
+   "name": "Mũ sắt úp trên cọc rào, chim sẻ đậu",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: mũ sắt treo hàng rào vườn, Trung Âu, sau tháng 5 năm 1945",
+   "tags": [
+    "bo_lai"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "61e9cd3ad5342e5b",
+   "preview": "historical/previews/wpn/HC-WPN-045.webp",
+   "preview_sha256": "69a1b2fbf1f0a2feb1746d136e9dfeb7a46f7a028f8480122415cfe2d93a14e4",
+   "contrast": 22.1,
+   "size_px": [
+    540,
+    366
+   ],
+   "_mask": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000038000000000000007c00000000000000f800000000000003f000000000000007f800000000000003fe00000000000007ff8000000000000fff8000000000000fffc000000000001fffc000000000001fffc000000000001fffc000000000001fffe000000006003fffe00000000f003fffc00000001e0011ffe00004007c1010fce0200e043c3830f9e0600f063c3c38f9f0f01f0f3c7c7cf1f0f03f0f3c7c7cf1f0f03f0f3c7c7cf9f0f03f0f3c7fffffffffff7fffffffffffffff7fffffffffffffff1f3c7c7cf9f1f07f1f3c7c7cf1f1f07f1f3c7c7cf1f1f07f1f3c7c7df1f1f0ff1f3c7c7ff1f1f0ff1f3c7c7ff1f1f0ff1f3c7c7bf1f1f0ff1f3c7fffffffffff7fffffffffffffff7fffffffffffffff3f3e7c78fff1e1ff1f3e7d78f9f1e1ef1f3e7f7bf1f3e1ff1f3e7f79f1fbe3ff3f3e7f78f1fbe3ff3f3e7f78f1fbe3ff1f3e7f78f1fbe3ff1c000340000b00380000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.2,
+   "nearest": "HC-WPN-055",
+   "nearest_iou": 0.541,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-046",
+   "name": "Vòng bao cát thành vườn cà chua",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: ụ bao cát cũ giữ lại làm bồn trồng rau trong thành phố, châu Âu, 1945–1947",
+   "tags": [
+    "bo_lai"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "4d3eff0f641004e8",
+   "preview": "historical/previews/wpn/HC-WPN-046.webp",
+   "preview_sha256": "a7bab057f59f13f248a6111ba6aea5be90bed37946e462b3a3b35d9a41c757bb",
+   "contrast": 21.6,
+   "size_px": [
+    823,
+    355
+   ],
+   "_mask": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010000000000020001000000000002c001c00000000003810380000000000301c300000000000f01c100e0000001870701e2c000000d03c701c38000000f0285c30380000001ce078706e000000b8e070300c000000f02c3c5e78000000783c1c7c2e0000003cf05e706e000001e0f0f03078000000ec3e7e1f3e000000bcdcde1e0e000001fffffffffe00000fffffffffffe0001ffffffffffff0001ffffffffffff3001fffffffffffffe1ffffffffffffffc3ffffffffffffffc7ffffffffffffffd7fffffffffffffff7fffffffffffdffc000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.21,
+   "nearest": "HC-WPN-029",
+   "nearest_iou": 0.504,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-047",
+   "name": "Xe xích chìm nửa trong ao làng, vịt bơi quanh",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: xác xe xích gỉ dưới ao, đồng bằng Tây Âu, sau 1945; vỏ rỗng, dáng gộp chung",
+   "tags": [
+    "bo_lai"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "43e0c44f4ea9bb1e",
+   "preview": "historical/previews/wpn/HC-WPN-047.webp",
+   "preview_sha256": "0fd38c74c9b9b6e833abbc799fd4707b08604a0a7121b3c4997f9e6fc39fc05a",
+   "contrast": 24.7,
+   "size_px": [
+    1004,
+    323
+   ],
+   "_mask": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000004800000000000001f800000000000007f000000000000007fc0000008000000ffe0000020400001fffc000020410001ffff000001010033ffffc0000101003bfffff0002008003ffffff8002808007fffff6000282a00fffffff000282a00fffffffc002a2a01fffffffc002a2a003ffffffe002a3cffffffffffffce3ffffffffffffffe3fffffffffffffffffffffffffffffff19ffffffffffffcc000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.18,
+   "nearest": "HC-WPN-023",
+   "nearest_iou": 0.634,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-048",
+   "name": "Vỏ thép rỗng treo làm kẻng gọi làng",
+   "era": "WW2",
+   "basis": "đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: vỏ thép rỗng cưa ngang treo làm kẻng, làng quê châu Á, sau 1945; ống rỗng, không ruột",
+   "tags": [
+    "bo_lai"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_02.py",
+   "code": "1a2a3192c9e259bf",
+   "preview": "historical/previews/wpn/HC-WPN-048.webp",
+   "preview_sha256": "068173b01c74fd0168e63c551e2fa6069d53856dd26a51642e5a7c64b11ebe87",
+   "contrast": 22.4,
+   "size_px": [
+    476,
+    491
+   ],
+   "_mask": "00000000000007c003fffffffffffff007fffffffffffff003fffffffffffff007fffffffffffff007fffffffffffff00ffffffffffffff80ffffffffffffff81ffffffffffffffc1ffffffffffffffc3ffffffffffffffe3ffffffffffffffe7ffffffffffffffe0b7deb47edebffac023fe146b443fe00003f800c1000fe00003f000818007e00003c001808003e00003c001808001e00003c001ff8001e00003c003ffc001e00003c007ffe001e00003c007ffe001e00003c00ffff001e00003800ffff001e00003800ffff001e00003800ffff801e00003800ffff801e00003800ffff800e00003800ffff800e00007811ffff801e00007805ffff801e00007821ffffa41e00007801ffff801e00007801ffff803f00007825ffffa43f00007811ffff803f00007801ffff803f00007803ffff803f00007803ffff803f00007803ffffc03f00007801ffff803f00007800ffff803f000078003ffe003f000078000000003f000078000000003f000078000000000f000078000000000f000078000000000f000078000000000f000078000000000f000070000000000f000070000000000f000070000000000f000070000000000f000070000000000700007000000000070000700000020007080070000044000f1004f00000740007a00df00000340007a007f04000340007e007f1fe003c0007e007f186001c0007e0",
+   "notes": [],
+   "seconds": 0.16,
+   "nearest": "HC-WPN-010",
+   "nearest_iou": 0.415,
+   "technical": "PASS",
+   "human_visual_score": null
+  }
+ ]
+}
