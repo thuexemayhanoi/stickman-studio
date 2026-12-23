@@ -80,7 +80,9 @@ class Scene:
                       cast={}, props=[], vfx=[], crowds=[], shots=[], amb=[], music=[], sfx=[], quiet=[], titles=[], into=None)
 
     def cast(self, key, chr, x, y=None, face=1, base=None, z=0., scale=1., hold=None, emo=None, vox=None, name=None, hidden=False):
-        """hold: {'n': 'HC-PRP-..', 'f': ...} vật cầm tay; vox: mã giọng."""
+        """hold: {'n': 'HC-PRP-..', 'f': ...} vật cầm tay, hoặc ('HC-PRP-..', dict(tham số)); vox: mã giọng.
+
+        Hai tham số do lõi lo: day_toi=(x, y) hoặc tên mốc: dây của vật nối tới điểm đó trong cảnh; tai=0: ống nghe áp tai, đi theo đầu, tay đi theo ống (số giây chờ trước khi áp)."""
         self.d['cast'][key] = dict(chr=chr, x=x, y=y, face=face, base=base, z=z, scale=scale, hold=hold or {}, emo=emo, vox=vox, name=name or key, hidden=hidden)
         return self
 
@@ -337,7 +339,7 @@ class Actor:
                 walk = motion.gait(g, abs(x - a), self.h)
                 hold = self.last(self.holds, t, {})
                 for side in 'nf':
-                    if side in hold or p.get(side + 'w', 0) > .5:
+                    if hold.get(side) or p.get(side + 'w', 0) > .5:
                         walk.pop(side + '1'), walk.pop(side + '2')
                 p = motion.blend(p, walk, w)
         for t0, clip, opt in self.gestures:
@@ -385,7 +387,25 @@ class Actor:
         p['brow'] = p.get('brow', 0.) + .22 * env * (1 if p.get('brow', 0) >= 0 else -.4)
         p['shrug'] = p.get('shrug', 0.) + .12 * env
         p['lid'] = p.get('lid', 1.) * motion.blink(seed, t)
+        for side in self.last(self.holds, t, {}):
+            S = rig.solve(self.spec, p, 0, 0, 1, self.scale)
+            got = self.at_ear(S, side, t)
+            if got:
+                (x, y), _, k = got
+                p[side + 'x'], p[side + 'y'], p[side + 'w'] = lerp(p[side + 'x'], x / S.h, k), lerp(p[side + 'y'], -y / S.h, k), lerp(p[side + 'w'], 1., k)
         return p, vis, opened
+
+    def at_ear(self, S, side, t):
+        """(điểm nắm, góc xoay, độ khóa 0..1) của ống nghe áp tai: ống theo đầu, tay theo ống. Khóa dần sau `tai` giây kể từ lúc cầm."""
+        t0, items = next(((q, v) for q, v in reversed(self.holds) if q <= t + 1e-6), (0., {}))
+        item = items.get(side)
+        wait = None if not item or isinstance(item, str) else item[1].get('tai')
+        if wait is None:
+            return None
+        lock = 1. if t0 < 0 else ease((t - t0 - wait) / .4)
+        ear, rot = S.face(-72., 3.)[0], S.roll - 103. * S.f
+        u = S.f * math.cos(math.radians(rot)), S.f * math.sin(math.radians(rot))        # từ ống nói lên loa tai
+        return (ear[0] - 36 * u[0], ear[1] - 36 * u[1]), rot, lock
 
     def skeleton(self, t):
         p, vis, opened = self.pose(t)
@@ -718,8 +738,26 @@ class Renderer:
             return
         S, vis, opened = a.skeleton(t)
         rig.ground_shadow(g, S)
-        hold = {side: _held(pid) for side, pid in a.last(a.holds, t, {}).items() if pid}
+        hold = {side: _held(item, *self.tether(a, item, S, side, t)) for side, item in a.last(a.holds, t, {}).items() if item}
         rig.draw_lit(g, a.spec, S, viseme=vis, opened=opened, held=hold)
+
+    def tether(self, a, item, S, side, t):
+        """(tham số thêm, phép dời) cho vật cầm: ống nghe áp tai, và điểm cuối dây so với chỗ nắm (x về trước mặt) để dây chạm đúng chỗ trên bối cảnh."""
+        ha, el = S.pts['ha_' + side], S.pts['el_' + side]
+        rot = math.degrees(math.atan2(ha[1] - el[1], (ha[0] - el[0]) * S.f)) * S.f
+        at, turn, move = ha, rot, None
+        ear = a.at_ear(S, side, t)
+        if ear:
+            (x, y), to_rot, k = ear
+            at = lerp(ha[0], x, k), lerp(ha[1], y, k)
+            turn = rot + ((to_rot - rot + 180) % 360 - 180) * k
+            move = ha, rot, at, turn, S.f
+        to = None if isinstance(item, str) else item[1].get('day_toi')
+        if to is None:
+            return {}, move
+        if isinstance(to, str):
+            to = self.s.bg.marks[to]
+        return dict(day=((to[0] - at[0]) * S.f, to[1] - at[1])), move
 
     def draw_over(self, c, shot, t, cam):
         """Bóng vai người nghe ở tiền cảnh, mờ và tối: cỡ máy qua vai."""
@@ -777,9 +815,21 @@ class Renderer:
                 g.text(q['s'], q['x'], q['y'], q['size'], q['c'], a, q['style'], q['align'], q['spacing'])
 
 
-def _held(pid):
+def _held(item, more, move=None):
+    pid, opts = (item, {}) if isinstance(item, str) else item
+    opts = {k: v for k, v in opts.items() if k not in ('day_toi', 'tai')} | more
+
     def fn(g):
-        get(pid)(g, held=True) if get(pid).meta.get('held') else get(pid)(g)
+        g.c.save()
+        if move:                                   # bỏ hệ tọa độ bàn tay, sang hệ của tai
+            ha, rot, at, turn, f = move
+            g.c.scale(f, 1)
+            g.c.rotate(-rot)
+            g.c.translate(at[0] - ha[0], at[1] - ha[1])
+            g.c.rotate(turn)
+            g.c.scale(f, 1)
+        get(pid)(g, held=True, **opts) if get(pid).meta.get('held') else get(pid)(g, **opts)
+        g.c.restore()
     return fn
 
 

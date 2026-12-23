@@ -12,10 +12,13 @@ V = dict(AN='HC-VOX-009', BACH='HC-VOX-010', NHIM='HC-VOX-011', KHOI='HC-VOX-012
 QUA_DAY = dict(space='phone')
 
 
+DAY_AN, DAY_KHOI = (1312, 676), (608, 676)      # chỗ dây ống nghe cắm vào đáy máy trên BG-020 và BG-022
+
+
 def phong_an(id, title, shots, look='ww3_phong_day', **k):
     """Phòng dây của An: nhân vật nhìn sang phải."""
     s = Scene(id, title, bg='HC-BG-020', look=look, space='room', **k)
-    s.cast('AN', AN, x='may', face=1, base='HC-MOT-013', vox=V['AN'], name='An', hold={'n': 'HC-PRP-026'})
+    s.cast('AN', AN, x='may', face=1, base='HC-MOT-013', vox=V['AN'], name='An', hold={'n': ('HC-PRP-026', dict(tai=0, day_toi=DAY_AN))})
     shots(s)
     return s.amb(A['dien_u'], -3)
 
@@ -23,7 +26,7 @@ def phong_an(id, title, shots, look='ww3_phong_day', **k):
 def phong_khoi(id, title, shots, look='ww3_ga_dem', **k):
     """Phòng dây ở đầu bên kia: nhân vật nhìn sang trái, ánh lạnh hơn."""
     s = Scene(id, title, bg='HC-BG-022', look=look, space='room', **k)
-    s.cast('KHOI', KHOI, x='may', face=-1, base='HC-MOT-013', vox=V['KHOI'], name='Khôi', hold={'n': 'HC-PRP-026'})
+    s.cast('KHOI', KHOI, x='may', face=-1, base='HC-MOT-013', vox=V['KHOI'], name='Khôi', hold={'n': ('HC-PRP-026', dict(tai=0, day_toi=DAY_KHOI))})
     shots(s)
     return s.amb(A['dien_u'], -5)
 
@@ -53,7 +56,7 @@ def may_cu():
     s.cast('BACH', BACH, x='may-360', face=1, base='HC-MOT-002', vox=V['BACH'], name='Ông Bách')
     s.prop('HC-PRP-028', 'may-190', z=8)
     s.shot('FS', on=['AN', 'BACH'], cam='HC-CAM-001', lines=[('BACH', 'Cái máy ấy từ hồi ông mới vào nghề. Gọi cho nhau hỏi ăn cơm chưa.', dict(wait=.5))], do=[(0, 'AN', 'look', (1250, 620))])
-    s.shot('MCU', on='AN', dur=5.4, do=[(.4, 'AN', 'gesture', 'HC-MOT-047'), (1.1, 'AN', 'base', 'HC-MOT-013'), (1.1, 'AN', 'hold', {'n': 'HC-PRP-026'}), (1.2, 'AN', 'emo', 'HC-MOT-064')], sfx=[(.8, S['nhac_ong'], 1), (1.6, S['chuong_may'], -3)])
+    s.shot('MCU', on='AN', dur=5.4, do=[(.4, 'AN', 'gesture', 'HC-MOT-047'), (1.1, 'AN', 'base', 'HC-MOT-013'), (1.1, 'AN', 'hold', {'n': ('HC-PRP-026', dict(tai=.6, day_toi=DAY_AN))}), (1.2, 'AN', 'emo', 'HC-MOT-064')], sfx=[(.8, S['nhac_ong'], 1), (1.6, S['chuong_may'], -3)])
     s.amb(A['dien_u'], -2).amb(A['nhieu'], -7, t0='S1+3.2')
     return s
 
@@ -81,12 +84,12 @@ def canh_noi_day():
         s.vfx('HC-VFX-016', 960, 180, z=-40, t0='S2')
         s.shot('CU', on='KHOI', lines=[('KHOI', 'Mẹ tôi dặn, canh mặn thì thả củ khoai vào. Giờ tôi có canh mặn với khoai mặn.', dict(wait=.2))], do=[('L0+2.5', 'KHOI', 'emo', 'HC-MOT-052')], post=.3)
         s.shot('MS', on='KHOI', lines=[('AN', 'Mẹ tôi thì bảo, mặn quá thì gọi là kho.', dict(QUA_DAY, wait=.2)), ('KHOI', 'Cô vừa cứu bữa tối của một trăm ba người.', dict(tone='cười', wait=.3))], do=[(0, 'KHOI', 'emo', 'HC-MOT-064'), ('L0e-.3', 'KHOI', 'emo', 'HC-MOT-052')], cam='HC-CAM-001')
-        s.shot('MS', on='KHOI', dur=2.6, do=[(.35, 'KHOI', 'gesture', 'HC-MOT-039'), (.3, 'KHOI', 'emo', 'HC-MOT-056')], cam='HC-CAM-009', sfx=[(.1, S['rung'], 2)])
+        s.shot('MS', on='KHOI', dur=2.6, do=[(.35, 'KHOI', 'look', (900, -500)), (.45, 'KHOI', 'set', dict(head=-15.), dict(dur=9.)), (.3, 'KHOI', 'emo', 'HC-MOT-056')], cam='HC-CAM-009', sfx=[(.1, S['rung'], 2)])
 
     def a4(s):
         s.vfx('HC-VFX-016', 960, 180, z=-40)
         s.shot('CU', on='AN', lines=[('AN', 'Anh có nghe thấy rung không?', dict(tone='khẽ', wait=.9)), ('KHOI', 'Có. Vừa xong. Ở đâu nghe cũng như trên đầu mình.', dict(QUA_DAY, wait=.6))],
-               do=[(.1, 'AN', 'gesture', 'HC-MOT-039'), (.1, 'AN', 'emo', 'HC-MOT-056'), ('L1+1.', 'AN', 'emo', 'HC-MOT-054')], sfx=[(0., S['rung'], -1)], post=1.4, cam='HC-CAM-001')
+               do=[(.1, 'AN', 'look', (1200, -500)), (.1, 'AN', 'set', dict(head=-15.), dict(dur=2.6)), (.1, 'AN', 'emo', 'HC-MOT-056'), ('L1-.2', 'AN', 'look', (1330, 560)), ('L1+1.', 'AN', 'emo', 'HC-MOT-054')], sfx=[(0., S['rung'], -1)], post=1.4, cam='HC-CAM-001')
     out = [phong_an('S3', 'Có người nhấc máy', a1), phong_khoi('S4', 'Đầu bên kia', k1), phong_an('S5', 'Không có vẹt', a2), phong_khoi('S6', 'Chung một dây', k2),
            phong_an('S7', 'Chia ca', a3), phong_khoi('S8', 'Canh mặn', k3), phong_an('S9', 'Rung', a4)]
     out[-1].into('HC-VFX-024', 1.5)
