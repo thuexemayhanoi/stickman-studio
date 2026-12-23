@@ -157,7 +157,8 @@ def check(module, asset_id):
     from . import samples  # noqa: F401  mẫu 9xx dùng làm người mẫu
     importlib.import_module(module)
     a, t0, notes = registry.get(asset_id), time.time(), []
-    out = dict(id=a.id, name=a.name, era=a.era, basis=a.basis, tags=list(a.tags), deps=list(a.deps), license=a.license, source=a.source, source_file=str(Path(a.file).relative_to(ROOT.parent)))
+    out = dict(id=a.id, name=a.name, era=a.era, basis=a.basis, tags=list(a.tags), deps=list(a.deps), license=a.license, source=a.source, source_file=str(Path(a.file).relative_to(ROOT.parent)),
+               code=registry.fingerprint([a.id])[a.id])
     try:
         if a.kind == 'TPL':
             s, times = a.fn(**a.meta.get('demo', {})), a.meta.get('times')

@@ -110,11 +110,11 @@ class Scene:
                                     follow=follow, lead=lead, dy=dy, dx=dx, look=look, over=over, note=note))
         return self
 
-    def amb(self, id, gain=-18., t0=None, t1=None, fade=1.2):
+    def amb(self, id, gain=0., t0=None, t1=None, fade=1.2):
         self.d['amb'].append(dict(id=id, gain=gain, t0=t0, t1=t1, fade=fade))
         return self
 
-    def music(self, id, gain=-14., t0=None, t1=None, fade_in=1.5, fade_out=2.5):
+    def music(self, id, gain=0., t0=None, t1=None, fade_in=1.5, fade_out=2.5):
         self.d['music'].append(dict(id=id, gain=gain, t0=t0, t1=t1, fade_in=fade_in, fade_out=fade_out))
         return self
 
@@ -190,7 +190,7 @@ class Compiled:
                 self.actors[who].cue(self.when(at, s), act, val, opt)
         for a in self.actors.values():
             a.freeze()
-        self.sfx = [dict(id=q[1], t=self.when(q[0], s), gain=q[2] if len(q) > 2 else -12., pan=q[3] if len(q) > 3 else 0., dur=q[4] if len(q) > 4 else None)
+        self.sfx = [dict(id=q[1], t=self.when(q[0], s), gain=q[2] if len(q) > 2 else 0., pan=q[3] if len(q) > 3 else 0., dur=q[4] if len(q) > 4 else None)
                     for s in self.shots for q in s['sfx']]
 
     def spot(self, x):
@@ -640,9 +640,6 @@ class Renderer:
         s, d = self.s, self.s.d
         t = clamp(t, 0., s.dur - 1e-4)
         shot = s.shot_at(t)
-        if self.cache.get('shot') != shot['t0']:        # sang cỡ máy khác thì bỏ lớp nền đã raster, RAM không phình theo độ dài cảnh
-            self.cache = {k: v for k, v in self.cache.items() if not isinstance(k, tuple) or k[1] == shot['t0'] or len(k) > 2}
-            self.cache['shot'] = shot['t0']
         cam = self.camera(shot, t)
         surf = skia.Surface(*self.size)
         c = surf.getCanvas()

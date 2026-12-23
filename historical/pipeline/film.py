@@ -1,5 +1,6 @@
 """Phim = danh sách cảnh + giọng. Từ khai báo ra mốc thời gian tuyệt đối, bảng âm và phụ đề."""
 import importlib
+import re
 from dataclasses import dataclass, field
 
 from ..core import registry
@@ -16,6 +17,7 @@ class Film:
     chapters: list = field(default_factory=list)    # [(tên, [mã cảnh, ...])], bỏ trống = một chương
     notice: str = ''            # dòng ghi hư cấu
     names: dict = field(default_factory=dict)       # {'KE': 'Người kể'} tên hiện trong phụ đề
+    score: list = field(default_factory=list)       # nhạc chạy xuyên nhiều cảnh: [dict(id=, t0='S4', t1='S9e-2', gain=0., fade_in=, fade_out=)]
 
 
 def load(name):
@@ -71,6 +73,14 @@ class Timeline:
                     out.append(f"{ln['key']}: thoại chồng chuyển cảnh")
         return out
 
+    def at(self, mark):
+        """'S4' đầu cảnh S4, 'S4e' cuối cảnh, cộng trừ giây: 'S9e-2'."""
+        m = re.fullmatch(r'([A-Za-z]+\d+)(e?)([+-][\d.]+)?', mark)
+        i = next((k for k, c in enumerate(self.comps) if m and c.d['id'] == m[1]), None)
+        if i is None:
+            raise KeyError(f'{self.film.id}: mốc nhạc lạ {mark!r}')
+        return self.starts[i] + (self.comps[i].dur if m[2] else 0.) + float(m[3] or 0)
+
     def scene_of(self, t):
         i = max((k for k, s in enumerate(self.starts) if s <= t + 1e-6), default=0)
         return i, t - self.starts[i]
@@ -83,7 +93,7 @@ class Timeline:
             for ln in c.lines:
                 w = wavs[ln['key']]
                 space = ln.get('space') or ('narrator' if ln['who'] == 'KE' else d['space'])
-                q['dialogue'].append(dict(key=ln['key'], t=round(at + ln['t0'], 4), wav=w['wav'], dur=w['dur'], speaker=self.name(d, ln['who']), who=ln['who'], text=ln['text'],
+                q['dialogue'].append(dict(key=ln['key'], t=round(at + ln['t0'], 4), wav=w['wav'], dur=w['dur'], speaker=self.name(d, ln['who']), who=ln["who"], off=ln["who"] not in d["cast"], text=ln["text"],
                                           gain=ln.get('gain', 0.), pan=ln.get('pan', 0.), space=space))
             for m in d['music']:
                 q['music'].append(dict(id=m['id'], t0=round(at + c.when(m['t0'] or 0.), 4), t1=round(at + (c.when(m['t1']) if m['t1'] is not None else end), 4),
@@ -94,6 +104,8 @@ class Timeline:
             for s in c.sfx:
                 q['sfx'].append(dict(id=s['id'], t=round(at + s['t'], 4), gain=s['gain'], pan=s['pan'], **({'dur': s['dur']} if s['dur'] else {})))
             q['quiet'] += [[round(at + c.when(a), 4), round(at + c.when(b), 4)] for a, b in d['quiet']]
+        for m in self.film.score:
+            q['music'].append(dict(id=m['id'], t0=round(self.at(m['t0']), 4), t1=round(self.at(m['t1']), 4), gain=m.get('gain', 0.), fade_in=m.get('fade_in', .5), fade_out=m.get('fade_out', 1.)))
         for k in ('dialogue', 'sfx'):
             q[k].sort(key=lambda e: e['t'])
         q['music'].sort(key=lambda e: e['t0'])
