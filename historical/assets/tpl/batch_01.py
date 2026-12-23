@@ -63,8 +63,8 @@ def viet_thu(text, id='T4', bg='HC-BG-001', look='ww1_lan_dem', who=(*LANH, 'HC-
     s.prop('HC-PRP-006', who[2], z=-6)
     s.shot('MLS', on=k, dur=dur[0], do=[(0, k, 'gesture', 'HC-MOT-031')], cam='HC-CAM-001')
     s.shot('CU', on=k, dur=dur[1], do=[(.2, k, 'gesture', 'HC-MOT-032'), (.4, k, 'emo', 'HC-MOT-062')], cam='HC-CAM-018')
-    s.vfx('HC-VFX-019', 150, 720, screen=True, z=60, t0='S2+.2', lines=list(text), size=78, speed=11.)
-    return s.shot('AT', at=(1180, 700, 1.6), dur=dur[2], lines=[read] if read else [], cam='HC-CAM-018')
+    s.vfx('HC-VFX-019', 130, 420, screen=True, z=60, t0='S2+.2', lines=list(text), size=78, speed=11.)
+    return s.shot('AT', at=(720, 660, 1.6), dur=dur[2], lines=[read] if read else [], cam='HC-CAM-018')
 
 
 @asset('HC-TPL-005', 'Một người đi qua cảnh toàn vắng', basis='người nhỏ trong không gian lớn', demo={})
@@ -85,11 +85,11 @@ def buoc_ra(line, id='T6', bg='HC-BG-010', look='cq_ngay_gio', who=('KHUYEN', 'H
 
 @asset('HC-TPL-007', 'Mở phim: toàn cảnh, tiêu đề, người kể', basis='mở đầu ba đoạn thử', demo=dict(title='NGƯỜI VIẾT THƯ THUÊ', place='Angoulême, nước Pháp · tháng Giêng 1917', line='Sáng nào cũng có một hàng người.'))
 def mo_phim(title, place, line, id='T7', bg='HC-BG-002', look='ww1_ben_cang', notice=None, dur=8., c='#f4ead6', plate=.45, space='yard'):
-    """notice: dòng ghi 'truyện giả tưởng' cho phim hư cấu, đặt sát đáy khung."""
+    """notice: dòng ghi 'truyện giả tưởng' cho phim hư cấu, đặt trên đầu khung để không vướng phụ đề."""
     s = Scene(id, 'Mở phim', bg=bg, look=look, space=space)
     s.shot('AT', at=(960, 600, 1.1), dur=dur, cam='HC-CAM-005', lines=[('KE', line, dict(wait=1.4))])
-    s.text(title, 1., 'S1-.3', y=170, size=min(96, int(1640 / max(8, len(title)) * 1.5)), spacing=6, c=c, plate=plate).text(place, 1.6, 'S1-.3', y=242, size=42, c=c, plate=plate)
-    return s.text(notice, .5, 'S1-.3', y=1000, size=44, c='#ffd9a0', plate=.4) if notice else s
+    s.text(title, 1., 'E-.3', y=800, size=min(96, int(1640 / max(8, len(title)) * 1.5)), spacing=6, c=c, plate=plate).text(place, 1.6, 'E-.3', y=872, size=44, c=c, plate=plate)
+    return s.text(notice, .5, 'E-.3', y=110, size=48, c='#ffd9a0', plate=.4) if notice else s
 
 
 @asset('HC-TPL-008', 'Kết: kéo ra, để đồ vật lại', basis='người đi khỏi khung, vật ở lại', deps=('HC-CAM-002',), demo={})
