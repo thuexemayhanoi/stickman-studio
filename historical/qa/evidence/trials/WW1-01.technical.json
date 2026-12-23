@@ -1,8 +1,8 @@
 {
  "film": "WW1-01",
- "mp4_sha256": "7724eca413d93793389f4c139696e4e64398a34b7f973100fcd98e4c6a49a169",
- "passed": 15,
- "total": 15,
+ "mp4_sha256": "6540fae7516736e090fe32ef0953d4f1b8725414820f6cd82d602428dfcf3e7b",
+ "passed": 16,
+ "total": 16,
  "ok": true,
  "checks": {
   "1920×1080, 24 fps, H.264, yuv420p": true,
@@ -16,6 +16,7 @@
   "ba stem cộng lại đúng bản trộn": true,
   "bản trộn đạt mốc tự kiểm": true,
   "SRT UTF-8 đúng khuôn": true,
+  "chữ trên hình không đè phụ đề": true,
   "máy nhận dạng lại lời: CER trung bình dưới 0,15": true,
   "khẩu hình khớp tiếng trong ±2 khung ở ít nhất 90% câu": true,
   "khung trong MP4 trùng bảng thời gian": true,
@@ -26,23 +27,23 @@
   "planned": 183.667,
   "frames": 4408,
   "planned_frames": 4408,
-  "bitrate_mbps": 5.28,
-  "bytes": 121213241,
+  "bitrate_mbps": 5.25,
+  "bytes": 120471446,
   "video": "h264 1920x1080 24/1 yuv420p bt709",
   "audio": "aac 48000 2ch",
   "black": [],
   "freeze": [],
   "lufs": -15.0,
-  "true_peak": -1.6,
+  "true_peak": -1.7,
   "mix": {
-   "lufs": -15.03,
+   "lufs": -15.02,
    "true_peak_dbtp": -1.7,
    "voice_over_music_db": {
     "median": 14.0,
     "min": 14.0,
     "phrases": 11
    },
-   "stem_sum_error_db": -127.2,
+   "stem_sum_error_db": -126.9,
    "quiet": [
     {
      "t0": 63.375,
@@ -70,6 +71,7 @@
   },
   "srt_issues": [],
   "srt_cues": 48,
+  "text_clash": [],
   "dialogue": {
    "lines": 36,
    "cer_mean": 0.077,
@@ -126,7 +128,7 @@
     "psnr": {
      "-3": 33.4,
      "-1": 36.9,
-     "0": 40.7,
+     "0": 40.8,
      "1": 38.4,
      "3": 34.1
     },
@@ -137,9 +139,9 @@
     "t": 26.417,
     "psnr": {
      "-3": 39.8,
-     "-1": 40.7,
-     "0": 41.5,
-     "1": 41.2,
+     "-1": 40.8,
+     "0": 41.7,
+     "1": 41.3,
      "3": 38.9
     },
     "ok": true
@@ -148,10 +150,10 @@
     "line": "S3.01.0",
     "t": 45.75,
     "psnr": {
-     "-3": 38.5,
-     "-1": 38.8,
-     "0": 40.7,
-     "1": 38.4,
+     "-3": 38.6,
+     "-1": 38.9,
+     "0": 40.8,
+     "1": 38.5,
      "3": 34.4
     },
     "ok": true
@@ -185,8 +187,8 @@
     "t": 107.0,
     "psnr": {
      "-3": 28.1,
-     "-1": 31.1,
-     "0": 38.9,
+     "-1": 31.0,
+     "0": 38.8,
      "1": 30.5,
      "3": 27.5
     },
@@ -232,7 +234,6 @@
    "HC-MOT-027",
    "HC-MOT-030",
    "HC-MOT-031",
-   "HC-MOT-035",
    "HC-MOT-036",
    "HC-MOT-041",
    "HC-MOT-043",

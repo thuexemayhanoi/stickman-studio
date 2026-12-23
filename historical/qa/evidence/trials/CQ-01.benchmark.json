@@ -1,0 +1,41 @@
+{
+ "film": "CQ-01",
+ "machine": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "vcpu": 4,
+  "ram_gb": 15.7,
+  "python": "3.13.18",
+  "ffmpeg": "6.1.1-3ubuntu5",
+  "gpu": false
+ },
+ "jobs": 4,
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "seconds_film": 194.17,
+ "frames": 4660,
+ "frames_rendered_now": 4660,
+ "reused_segments": 0,
+ "wall_seconds": 562.3,
+ "stage_seconds": {
+  "nạp": 0.0,
+  "thoại và khẩu hình": 0.6,
+  "trộn âm": 12.8,
+  "dựng hình": 543.5,
+  "ghép": 5.3
+ },
+ "realtime_factor": 2.9,
+ "ms_per_frame_per_worker": 459.6,
+ "peak_ram_gb": 2.57,
+ "peak_ram_by_stage_gb": {
+  "thoại và khẩu hình": 0.05,
+  "trộn âm": 1.43,
+  "dựng hình": 2.57,
+  "ghép": 0.22
+ },
+ "mp4_bytes": 137086122,
+ "sha256": "60508c723db4d4186bacc0d02b7a90cfdb1a6428817b2a3202a08f88659da325",
+ "load_before": 5.8525390625
+}
