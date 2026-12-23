@@ -470,7 +470,175 @@ def lon(g, di=0., ui=0., c='#c08a78', dom='#4a3f3b', key=0):
     leg(50, -74, True, st[2], False)
 
 
+# ================================================================ bò
+def bo_vang(g, di=0., nam=0., cui=0., tho='', c='#c98f4c', key=0, u=.6, mui=True):
+    """Bò vàng Á Đông, vai cao 226, u vai thấp, yếm rủ, sừng ngắn. nam: 0..1 nằm; cui: 0..1 gặm; tho: '' hoặc 'bao' thồ hai bao tải."""
+    br = 1.8 * math.sin(g.t * 1.4 + key)
+    A, up, k = 30., 15., di / (60 / .62)
+    st = [nhip(k + q, A, up) if di and nam < .1 else (0., 0.) for q in (0., .5, .25, .75)]
+    e = ease(clamp(nam))
+    ha = 92 * e
+    dk = shade(c, -.5)
+    contact(g, 4, 2, 150 + 12 * e, 10, .43)
+
+    def leg(x, y, front, s, far):
+        cc = shade(c, -.34) if far else shade(c, -.04)
+        if e > .55:
+            q = 9 if far else 0
+            if front:
+                p, m = S([(x - 30, -32 - q), (x - 8, -46 - q), (x + 22, -36 - q), (x + 46, -20 - q), (x + 40, -5 - q * .5), (x + 8, -2 - q * .5), (x - 16, -5 - q * .5)]), (x - 17, -9 - q * .5)
+            else:
+                p, m = S([(x - 30, -28 - q), (x - 18, -56 - q), (x + 20, -56 - q), (x + 54, -32 - q), (x + 62, -13 - q), (x + 40, -2 - q * .5), (x - 8, -2 - q * .5)]), (x + 54, -8 - q * .5)
+            ob(g, p, [shade(cc, .12), shade(cc, -.24)], 2.7)
+            ob(g, R(m[0] - 11, m[1] - 8, 24, 15, 5), ['#4a3a2c', '#241b14'], 2.)
+            return
+        fx, fy = x + s[0] + (2 if front else -8), -10 - s[1]
+        _, f = chan(g, (x, y + ha), (fx, fy), 61 if front else 74, 60 if front else 56, 1 if front else -1, 36 if front else 52, 14, cc, w=2.7)
+        ob(g, tube([(f[0], f[1] - 22), (f[0], f[1] - 5)], 15, 15), ['#efe2c8', '#c4ae88'], 1.6)
+        ob(g, L([(f[0] - 9, f[1] - 5), (f[0] + 9, f[1] - 5), (f[0] + 13, f[1] + 10), (f[0] - 10, f[1] + 10)]), ['#4a3a2c', '#241b14'], 2.1)
+
+    leg(-84, -130, False, st[1], True)
+    leg(80, -124, True, st[3], True)
+    g.c.save()
+    g.c.translate(0, ha + (-1.6 * abs(math.sin(TAU * k * 2)) if di else 0))
+    sw = 11 * math.sin(g.t * 1.2 + key) + 4 * math.sin(g.t * 2.7)
+    q_ = 1 - .5 * e
+    net(g, [(-126, -196), (-142, -170), (-143 + sw * .4, -130 * q_ - 24), (-138 + sw, -84 - 50 * e)], 6, c, 2.8)
+    ob(g, S([(-139 + sw, -92 - 50 * e), (-151 + sw * 1.1, -66 - 52 * e), (-140 + sw * 1.2, -40 - 56 * e), (-129 + sw, -70 - 52 * e)]), ['#3a2c22', '#1f1712'], 2.1)
+    than = S([(-130, -166), (-130, -198), (-104, -210), (-50, -204), (10, -202), (40, -206 - 10 * u), (62, -218 - 12 * u), (90, -212), (112, -186), (112, -140), (86, -108), (30, -94 + br * 1.3), (-36, -92 + br * 1.3), (-90, -106), (-120, -132)])
+    nod = 1.8 * math.sin(g.t * .8 + key) + (2.4 * math.sin(TAU * k * 2) if di else 0.)
+    goc = nod + 74 * ease(clamp(cui)) * (1 - e)
+    co = S([(-40, -34), (-8, -46), (22, -62), (44, -62), (56, -40), (46, -6), (34, 32), (20, 58), (-2, 66), (-30, 48)])      # cổ có yếm rủ
+    than = ghep(than, co, 96, -172, goc)
+    ob(g, than, [shade(c, .32), c, shade(c, -.42)], 3.2, (0, -236), (0, -90), kind='min', a=.25)
+    with g.clip(than):
+        g.curve([(-88, -198), (-104, -160), (-86, -114)], 3.6, dk, .45)
+        g.curve([(74, -204), (54, -160), (70, -114)], 3.6, dk, .45)
+        for q in (-30, -10, 10):
+            g.curve([(q, -178), (q + 6, -146), (q, -116)], 2.6, dk, .25)
+        soft(g, L([(-110, -86), (90, -86), (70, -104), (-90, -106)]), '#fff0d0', .5, 7)
+        soft(g, O(-50, -204, 60, 8), '#ffffff', .2, 6)
+    with g.at(96, -172, rot=goc):
+        for q in (0, 9):
+            g.curve([(8 + q, 44 - q * 2), (22 + q, 14), (32 + q * .6, -14)], 2.4, dk, .4)
+        nhai = 2.2 * math.sin(g.t * 3.5 + key)
+        with g.at(44, -56, rot=lerp(0, -22, ease(clamp(cui)) * (1 - e))):
+            ob(g, tube([(14, -18), (24, -34), (22, -54)], 12, 3), ['#cbbfa4', '#7d6f58'], 2.2)      # sừng xa
+            ob(g, S([(26, 18), (46, 34 + nhai), (68, 46 + nhai), (78, 42 + nhai), (72, 30), (48, 14)]), [shade(c, -.12), shade(c, -.42)], 2.4)
+            p = S([(-10, -4), (-4, -20), (16, -24), (32, -14), (54, 12), (76, 28), (84, 40), (76, 50), (58, 44), (32, 32), (8, 22), (-8, 12)])
+            ob(g, p, [shade(c, .34), c, shade(c, -.3)], 2.8, (10, -24), (20, 44), kind='min', a=.25)
+            with g.clip(p):
+                g.poly([(58, 12), (92, 24), (92, 60), (62, 48)], '#f3e4c6', outline=False, smooth=True, shade_k=0, alpha=.95)      # mõm trắng
+            ob(g, S([(74, 26), (84, 34), (85, 44), (76, 49), (69, 40)]), ['#5a4438', '#33251e'], 1.9)
+            g.ellipse(79, 37, 3.6, 2.8, '#150f0c', outline=False, shade_k=0, rot=40)
+            mat(g, 26, -3, 5, key, lerp(chop(g, key), .5, .6 * e))
+            g.curve([(17, -10), (27, -12), (36, -4)], 2.6, dk)
+            with g.at(-2, -10, rot=9 * math.sin(g.t * 1.8 + key) * max(0., math.sin(g.t * .55 + key))):
+                ob(g, S([(6, -6), (-12, -12), (-32, -6), (-38, 4), (-20, 9), (4, 8)]), [shade(c, .14), shade(c, -.3)], 2.3)
+                g.poly([(-4, 0), (-16, -4), (-30, 2), (-14, 5)], '#d9a890', outline=False, smooth=True, shade_k=0)
+            sg = [(8, -18), (6, -38), (18, -54), (34, -60)]
+            ob(g, tube(sg, 15, 3), ['#e4d9bd', '#a4957a', '#5f5444'], 2.4, (0, -60), (0, -16))
+            if mui:
+                day(g, [(80, 38), (56, 56), (14, 50), (-24, 34)], 3.6, '#b59a5e')
+                g.c.drawPath(O(82, 36, 4, 5), g.stroke_paint('#b59a5e', 2.8))
+    if tho == 'bao':
+        ob(g, S([(-58, -206), (-50, -176), (0, -166), (44, -176), (50, -210), (0, -206)]), ['#a8432f', '#6b241b'], 2.5, kind='xuoc')
+        for x in (-28, 26):
+            p = S([(x - 30, -204), (x - 32, -150), (x - 22, -122), (x + 20, -122), (x + 31, -150), (x + 28, -204), (x, -212)])
+            ob(g, p, ['#d3b680', '#a5854e'], 2.6, kind='xuoc', a=.4)
+            nep(g, [(x - 14, -196), (x - 18, -164), (x - 10, -132)], 3, '#b79a68')
+            net(g, [(x - 6, -214), (x, -222), (x + 7, -214)], 6, '#b79a68', 2.2)
+        day(g, [(-64, -186), (-28, -176), (0, -186), (26, -176), (58, -188)], 4.4, '#8f6f3c')
+        net(g, [(-2, -124), (0, -108), (-4, -94)], 6, '#6b4a2c', 2)
+    g.c.restore()
+    leg(-100, -132, False, st[0], False)
+    leg(66, -124, True, st[2], False)
+
+
 # ================================================================ chim
+def chim(g, loai='qua', bay=0., di=0., mo_=0., cui=0., key=0, bong=True):
+    """Chim nhìn ngang, đầu về +x, gốc ở bàn chân (khi đậu) hoặc giữa thân (khi bay = 1). loai: 'qua' quạ, 'cau' bồ câu, 'se' chim sẻ, 'dieu' diều hâu. mo_: 0..1 há mỏ; cui: 0..1 cúi mổ; di: quãng nhảy (px)."""
+    c, bung, canh_c, mo_c, s = {'qua': ('#33353f', '#3d404b', '#262831', '#4a4a50', 1.), 'cau': ('#8f9cae', '#b8c0cb', '#74829a', '#c9a08a', .88),
+                                'se': ('#a87848', '#e6d6b8', '#7a5230', '#5a4a3a', .56), 'dieu': ('#8a6240', '#d9bd92', '#6b4a2e', '#e0b04a', 1.25)}[loai]
+    v = ease(clamp(bay))
+    if loai == 'dieu' and v > .5:                                                  # lượn: nhìn từ phía trước, hai cánh dang
+        with g.at(0, 0, rot=7 * math.sin(g.t * .7 + key), scale=1.25):
+            ob(g, S([(-14, 14), (-24, 52), (-10, 58), (0, 54), (10, 58), (24, 52), (14, 14)]), [shade(canh_c, .1), shade(canh_c, -.3)], 2.2)
+            for q in (-9, 0, 9):
+                g.line([(q * .6, 24), (q * 1.4, 50)], 1.8, shade(canh_c, .4), .6)
+            for k in (-1, 1):
+                z = 5 * math.sin(g.t * 1.6 + key)
+                p = S([(k * 6, -12), (k * 40, -30 - z * .4), (k * 82, -34 - z), (k * 122, -26 - z * 1.8), (k * 140, -10 - z * 2), (k * 118, -8 - z * 1.6), (k * 124, 4 - z * 1.6), (k * 98, 2 - z), (k * 96, 14 - z), (k * 66, 12 - z * .6), (k * 36, 18), (k * 8, 14)])
+                ob(g, p, [shade(canh_c, .22), canh_c, shade(canh_c, -.2)], 2.4)
+                with g.clip(p):
+                    g.curve([(k * 10, -2), (k * 52, -12 - z * .6), (k * 104, -12 - z * 1.5)], 9, bung, .5)
+                    for q in range(5):
+                        g.line([(k * (44 + q * 16), -4 - z), (k * (54 + q * 17), 16 - z)], 1.8, shade(canh_c, -.55), .6)
+            ob(g, S([(-13, -14), (0, -22), (13, -14), (14, 8), (0, 26), (-14, 8)]), [shade(bung, .16), shade(bung, -.24)], 2.2, kind='min', a=.2)
+            for x, y in ((-5, 0), (4, 4), (0, 12), (-3, -8), (6, -6)):
+                g.ellipse(x, y, 1.8, 2.6, shade(c, -.2), outline=False, shade_k=0)
+            ob(g, O(0, -22, 11, 10.4), [shade(c, .26), shade(c, -.2)], 2.1)
+            g.poly([(-4, -21), (4, -21), (1, -12)], mo_c, width=1.4, shade_k=.2)
+            for k in (-1, 1):
+                g.ellipse(k * 5, -25, 1.9, 1.9 * chop(g, key, .4), '#120f0e', outline=False, shade_k=0)
+        return
+    dap = math.sin(g.t * (13 if loai != 'dieu' else 1.6) + key)
+    nhay = 8 * abs(math.sin(math.pi * di / 26)) if di else 0.
+    with g.at(0, -nhay * (1 - v), scale=s):
+        if v < .5:
+            if bong:
+                contact(g, 0, 1 + nhay, 24, 3.6, .34)
+            for x in (-3, 5):
+                g.line([(x - 2, -20), (x, -2)], 4.6, '#241c18')
+                g.line([(x - 2, -20), (x, -2)], 2.2, '#c98a5a' if loai == 'cau' else '#6a5a4c')
+                for z in (-6, 4, 9):
+                    g.line([(x, -2), (x + z, 0)], 2.6, '#241c18')
+        goc = lerp(lerp(-24 if loai in ('qua', 'dieu') else -14, 34, ease(clamp(cui))), 0 + 3 * dap, v)
+        with g.at(0, lerp(-34, 0, v), rot=goc):
+            if v > .5:                                                             # cánh xa
+                with g.at(2, -6, rot=(-30 - 46 * dap) if loai != 'dieu' else -16 - 6 * dap, scale=.94):
+                    ob(g, S([(14, 2), (0, -34), (-22, -74), (-42, -88), (-38, -56), (-30, -26), (-14, 4)]), [shade(canh_c, -.1), shade(canh_c, -.4)], 2.1)
+            ob(g, L([(-34, -6), (-72, -8 - 5 * v), (-76, 3), (-70, 10 + 5 * v), (-34, 7)]), [shade(canh_c, .08), shade(canh_c, -.3)], 2.1)      # đuôi
+            p = S([(-40, 0), (-24, -13), (4, -17), (26, -16), (36, -6), (30, 9), (8, 17), (-18, 13)])
+            ob(g, p, [shade(c, .28), c, bung, shade(bung, -.24)], 2.3, (0, -17), (0, 17), kind='min', a=.2)
+            if loai == 'cau':
+                g.poly([(22, -15), (36, -12), (34, 4), (22, 6)], '#4f8a7c', outline=False, smooth=True, shade_k=0, alpha=.7)
+            gat = 3.4 * math.sin(g.t * 2.2 + key) * (1 - v)
+            with g.at(34 + gat * (.6 if loai == 'cau' else .1), -13, rot=-goc * .7 * (1 - v) + (0 if loai == 'cau' else gat)):
+                h = 11 * clamp(mo_)
+                if loai == 'se':
+                    mm = [(9, -3), (20, 1), (9, 5)]
+                elif loai == 'cau':
+                    mm = [(10, -3), (22, 1), (20, 4), (10, 4)]
+                elif loai == 'dieu':
+                    mm = [(9, -6), (20, -4), (24, 5), (18, 4), (10, 5)]
+                else:
+                    mm = [(9, -6), (24, -4), (33, 3), (22, 3), (10, 4)]
+                if h > 1:
+                    with g.at(9, 3, rot=h * 1.8):
+                        ob(g, L([(0, -2), (18, 0), (0, 4)]), [shade(mo_c, -.1), shade(mo_c, -.4)], 1.6)
+                ob(g, O(0, -2, 13.4, 12), [shade(c, .3), c, shade(c, -.2)], 2.2)
+                ob(g, L(mm), [shade(mo_c, .24), shade(mo_c, -.24)], 1.7)
+                if loai == 'se':
+                    g.poly([(-8, -12), (4, -14), (11, -6), (-10, -4)], '#6b3f22', outline=False, smooth=True, shade_k=0)
+                g.ellipse(4, -4, 3.4, 3.4, '#e8e2d2' if loai != 'cau' else '#e07a3a', outline=False, shade_k=0)
+                g.ellipse(4.6, -4, 2.2, 2.2 * chop(g, key, .4), '#120f0e', outline=False, shade_k=0)
+            if v > .5:                                                             # cánh gần
+                with g.at(2, -4, rot=(-10 + 52 * dap) if loai != 'dieu' else 14 - 6 * dap):
+                    q = S([(18, 2), (8, -34), (-14, -76), (-38, -98), (-50, -86), (-48, -60), (-40, -30), (-22, 6), (0, 10)])
+                    ob(g, q, [shade(canh_c, .1), canh_c, shade(canh_c, -.2)], 2.3)
+                    for z in range(4):
+                        g.curve([(-14 + z * 5, -8 - z * 4), (-26 + z * 4, -40 - z * 5), (-38 + z * 5, -70 - z * 3)], 1.7, shade(canh_c, .34), .6)
+            else:
+                ob(g, S([(20, -8), (4, -14), (-22, -9), (-54, 2), (-44, 9), (-16, 11), (10, 6)]), [shade(canh_c, .14), shade(canh_c, -.26)], 2.1)
+                for z in range(3):
+                    g.curve([(-40 + z * 13, 4 - z * 1.6), (-24 + z * 11, 3 - z * 2), (-8 + z * 8, -3 - z)], 1.6, shade(canh_c, .4), .65)
+                if loai == 'cau':
+                    for z in (-16, -6):
+                        g.line([(z - 4, -7), (z - 8, 8)], 3.6, '#3a4252', .85)
+
+
+# ================================================================ gà, vịt, vẹt
 def ga(g, trong=True, mo=0., di=0., key=0, c=None):
     """Gà ri: trống cao chừng 118, mái chừng 84. mo: 0..1 cúi mổ; di: bước."""
     c = c or ('#b5612c' if trong else '#b98d58')
@@ -622,4 +790,4 @@ def vet(g, noi=0., nghieng=0., xoe=0., key=0):
             ob(g, S([(x - 6, 4), (x - 5, -5), (x + 5, -5), (x + 7, 4), (x + 3, 9), (x - 3, 9)]), ['#a89c90', '#6d635a'], 1.7)
 
 
-__all__ = ['chop', 'mat', 'ngua', 'trau', 'cho_ta', 'meo_muop', 'lon', 'ga', 'ga_con', 'vit', 'vet']
+__all__ = ['chop', 'mat', 'ghep', 'hop_op', 'ngua', 'trau', 'bo_vang', 'chim', 'cho_ta', 'meo_muop', 'lon', 'ga', 'ga_con', 'vit', 'vet']

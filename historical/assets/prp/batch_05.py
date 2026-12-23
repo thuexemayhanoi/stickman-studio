@@ -973,7 +973,7 @@ def so_no_can(g, chi='ca', mo=1., cau=1, xep=3, nghieng=.4, lat=0., lan=0.):
 
 # ================================================================ Làng Mây Trong
 @asset('HC-PRP-114', 'Tờ bản đồ có vết tẩy tròn', era='WW3', basis='hư cấu; bản đồ địa hình vẽ chì có đường đồng mức, bàn soi nghiêng của phòng bản đồ; ký hiệu và tên chỉ là vạch', w=360, h=270)
-def ban_do(g, tay=1., tra_=1., den_=.5, chi_=0., lang=False, chi='ban', held=True):
+def ban_do(g, tay=1., tra_=1., den_=.5, chi_=0., chi='ban', held=True):
     """tay: 0..1 vùng tròn bị tẩy (làng, suối, đường biến mất); tra_: vòng ố chén trà đè lên; den_: đèn soi dưới giấy, chỗ tẩy mỏng sáng hẳn; chi_: 0..1 tô chì nhẹ làm vết hằn hiện lại: đường mòn, suối, chấm làng.
     chi='ban': trên bàn soi nghiêng, gốc giữa chân bàn; 'to': riêng tờ bản đồ cầm tay."""
     W, H = 300., 196.
@@ -1861,7 +1861,7 @@ def pha(g, cau=(0., 0.), khach=0, khoi=.6, di=0., nuoc=True, den_=.5):
             g.c.drawPath(O(s * 116, -200, 14, 14), g.stroke_paint('#2b2a28', 9.4))
             g.c.drawPath(O(s * 116, -200, 14, 14), g.stroke_paint('#e8804a', 6.6))
             g.line([(s * 116, -182), (s * 116, -178)], 3, '#33504c')
-        cyl(g, L([(84, -180), (112, -180), (110, -250), (88, -250)]) if False else L([(76, -180), (100, -180), (98, -262), (78, -262)]), '#d8c48a', 2.8)
+        cyl(g, L([(76, -180), (100, -180), (98, -262), (78, -262)]), '#d8c48a', 2.8)
         g.poly([(76.6, -232), (99.6, -232), (99, -246), (77.4, -246)], '#3b3f42', width=2, shade_k=0)
         if khoi > .02:
             smoke(g, 88, -268, 110, 20, a=.34 * khoi, wind=-50 if di >= 0 else 50)
