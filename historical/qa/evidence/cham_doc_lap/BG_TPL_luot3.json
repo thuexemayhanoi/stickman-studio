@@ -1,0 +1,61 @@
+{
+ "nguoi_cham": "tác nhân chấm độc lập, không phải người làm ra tài sản",
+ "cach": "Chấm lại 3 mẫu cảnh và 5 bối cảnh sau khi sửa: khung chuẩn, mọi mark cỡ MS, máy nhìn cao, bản đêm; HC-BG-024 là mã lõi, chấm lần đầu. HC-BG-050 và 104 ghi điểm của lần xem cuối ở commit 3656872. Chưa nghe.",
+ "luot": 3,
+ "tom_tat": {
+  "so_ma": 8,
+  "tb_luot3": 85.9,
+  "chan": [],
+  "duoi_70": []
+ },
+ "diem": [
+  {
+   "id": "HC-BG-024",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Cầu thang ga, tia sáng, bảng tin, lối số 9: nhận ra ngay, hết nền đen ở mọi góc, đứng đúng trên chiếu nghỉ với y=606. Máy cao thì sau bậc thang chỉ là một dải phẳng nhạt, gốc cây cắt ngang trên dải đó."
+  },
+  {
+   "id": "HC-BG-050",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Cổng và tháp nay đứng trên đất, có tường phường thấp phía sau, hết cảm giác lơ lửng ở cả ba máy cao; khung chuẩn và ba mark MS vẫn tốt, ngày và đêm. Còn nhỏ: ở (960,150 z1.6) dưới dải đất vẫn hở một mảng phẳng giữa hai dãy mái, ban đêm mảng này sáng hơn đất và trời; bản chiều lòng cổng trắng lạnh, lệch màu trời cam."
+  },
+  {
+   "id": "HC-BG-053",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Cửa sổ nay có song ở mọi cỡ, vòm kín khi máy cao, ba mark sạch, đêm và lửa đều rõ. Ở mark 'ban' chồng sách mờ phía trước thành hai khối phẳng che gần hết bàn chép."
+  },
+  {
+   "id": "HC-BG-079",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Hết hở nóc, dãy kèo và sân khấu dẫn mắt tốt, bốn mark sạch. Máy cao còn thấy một đường ranh ngang thẳng nơi hai mảng mái khác màu; bản đêm trong lán gần như không tối đi."
+  },
+  {
+   "id": "HC-BG-104",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Thành phố nay là nhà thấp mái dốc với ống khói, hết đọc thành cao ốc, hợp 1941; đêm, rạng đông và chân trời đỏ đều rõ, ba mark MS sạch. Còn nhỏ: ở máy cao nhà rải rời từng cụm trên mảng phẳng trơn, chưa có phố hay sương nối nên hơi như nổi trên mặt nước; mép trái cụm nhà vẫn bắt đầu đột ngột."
+  },
+  {
+   "id": "HC-TPL-020",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Bát đổ thì cạn súp, vết loang lan ngay dưới (6,1-6,6 s): nhân quả rõ. Còn nhỏ: súp biến mất ngay khi bát bắt đầu nghiêng (5,7 s), miếng tối vẫn dính trong bát và bát dựng đứng trên cạnh; đuôi tĩnh khoảng 2,5 s."
+  },
+  {
+   "id": "HC-TPL-024",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Đầu que chạm đúng mu bàn tay cả bốn lần (khoảng 3,9; 5,3; 6,7; 7,3 s), luôn nằm dưới cằm, hai mặt trọn khung; đúng cả khi đổi sang BG-031 và BG-032. Với hai người chứng thì họ đứng khuất sau người ngồi."
+  },
+  {
+   "id": "HC-TPL-039",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Bóng đứng và bóng đi đã tách, đọc rõ từng dáng; bóng lướt vào mép trái cú cận (7,6-8,2 s) không che hiện vật. Từ 12,8 s đến hết, chân cô gái còn chạm bóng người đội mũ; khách đi vẫn ở sau tủ."
+  }
+ ]
+}

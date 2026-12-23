@@ -28,9 +28,9 @@
 @need: MOT | Đọc dò từng thẻ, ngón tay lướt không chạm
 @need: MOT | Đám đông giả vờ không quan tâm rồi cùng ngoái lại
 @need: BG | Cửa chợ Hàm Dương treo mành thẻ tre cao hai tầng
-@need: BG | Phòng xâu thẻ trong phủ, vách ngăn giấy cỏ
+@need: BG | Phòng xâu thẻ trong phủ, vách khung gỗ căng lụa thô
 @need: PRP | Mành thẻ tre khổng lồ có dây xâu
-@need: PRP | Hòm nghìn vàng có khóa đồng
+@need: PRP | Hòm nghìn vàng niêm dây lụa và đất sét
 @need: SFX | Mành tre va gió, nghìn thẻ lách cách
 @need: MUS | Khúc hài chợ, phách tre và sáo ngắn
 @need: WPN | Kích nghi lễ của lính gác hòm, cán quấn vải
@@ -166,7 +166,7 @@ Miên: Đủ lâu để không hỏi câu ấy.
 ### 15 | Soi từng thẻ | Thư phòng của Quách | đêm | 95s | ngọn nến di trên chữ
 Ý: Thầy Quách tự tìm lỗi vì sợ, và tìm ra.
 Hình: Quách bò dưới sàn giữa đống bản nháp. Ngón tay dừng. Ông lau trán, nhìn quanh, đánh dấu một chấm son.
-Âm: Giấy cỏ, nến. Ông tự nói với mình.
+Âm: Lụa căng khẽ động, nến. Ông tự nói với mình.
 Shot: TOP Quách giữa biển thẻ; ECU chấm son; MCU Quách tái mặt
 Thầy Quách: An mà viết yên. Trời ơi, một chữ. Nghìn vàng, và cái đầu của ta.
 Thầy Quách: Thay thẻ. Đêm mai thay. Rồi tìm đứa chép, cho nó đi thật xa.
@@ -180,7 +180,7 @@ Tích: Anh gác hai tháng, có mở ra chưa?
 Lính Ngưu: Tôi không biết chữ, chứ không phải không biết sợ. À, mai có thẻ mới. Đêm mai họ gỡ cái thẻ cậu hay sờ.
 Tích: Gỡ rồi... người chép thì sao?
 Lính Ngưu: Nghe nói cho đi đắp thành trên phía bắc.
-### 17 | Câu hỏi qua vách | Phòng xâu thẻ | rạng sáng | 110s | hơi thở làm mờ vách giấy
+### 17 | Câu hỏi qua vách | Phòng xâu thẻ | rạng sáng | 110s | hơi thở làm rung vách lụa
 Ý: Tích thử tìm chị, chị sợ là cái bẫy.
 Hình: Tích gõ vách, hỏi vòng. Miên nắm chặt cuộn dây. Bên cô có người giám việc đứng. Cô trả lời sai để bảo vệ người viết là mình.
 Âm: Bước chân người giám việc. Vách rung nhẹ.

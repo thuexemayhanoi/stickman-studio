@@ -1,0 +1,473 @@
+{
+ "kind": "mus",
+ "batch": 3,
+ "source": "historical/assets/mus/batch_03.py",
+ "source_sha256": "6662796ef838de9babb95880d44ab60dddd27df4fec585240efa635ed390d3bb",
+ "sample_rate": 48000,
+ "reproduce": "python -m historical.audio.qa mus 3",
+ "human_listen": "chưa duyệt",
+ "count": 20,
+ "auto_pass": 20,
+ "items": {
+  "HC-MUS-041": {
+   "name": "Một giai điệu ru hai bè, bè hai đến trễ nửa nhịp",
+   "dur": 79.085,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -15.71,
+   "rms_dbfs": -20.57,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "8f94612cbe6bddfb5715679f7ea913a9080ffc12b877ce4411464005474c4916",
+   "nearest": {
+    "id": "HC-MUS-044",
+    "db": 3.88
+   },
+   "preview": "historical/previews/mus/HC-MUS-041.ogg",
+   "preview_sha256": "4cba034cf53a9acad235029ecd62604c6a165a6da2dffa48337840f923193907",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-042": {
+   "name": "Giai điệu Khải hoàn ca do vài nhạc cụ tự chế chơi, rồi dày dần",
+   "dur": 70.283,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -23.25,
+   "rms_dbfs": -28.29,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -83.6,
+    -180.0
+   ],
+   "pcm_sha256": "778ce80a217fa9d053868949ab7f47f63ee1e251c52e584640b19326421fc56d",
+   "nearest": {
+    "id": "HC-MUS-053",
+    "db": 3.0
+   },
+   "preview": "historical/previews/mus/HC-MUS-042.ogg",
+   "preview_sha256": "34e7b3d1bf02fe4c6b8a40919702bbb7f5d96b739fb2158a5ac092742dd60c7c",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-043": {
+   "name": "Sarangi và phím dương cầm lạc, thưa",
+   "dur": 75.451,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -15.36,
+   "rms_dbfs": -20.37,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "1aaafb0b3a1799269d104b59597c983fef6972785c474b2a85cc05c7201d65c5",
+   "nearest": {
+    "id": "HC-MUS-044",
+    "db": 4.57
+   },
+   "preview": "historical/previews/mus/HC-MUS-043.ogg",
+   "preview_sha256": "810f9cba7035ebd6fa72ebf33d438e4b8fdab26ce560a066644548de9a2952ad",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-044": {
+   "name": "Hò miền Nam đổi dần thành hát ru miền Bắc",
+   "dur": 73.569,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -17.0,
+   "rms_dbfs": -21.06,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -68.2,
+    -180.0
+   ],
+   "pcm_sha256": "d4a6c893ad5d625909ed733b8eba934b3a03c662a390f44bc2836f4637fc794f",
+   "nearest": {
+    "id": "HC-MUS-041",
+    "db": 3.88
+   },
+   "preview": "historical/previews/mus/HC-MUS-044.ogg",
+   "preview_sha256": "d0ac33cd2b5609a14ad921586307819d406ba3ceb3c1058c50876529039ac74b",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-045": {
+   "name": "Phong cầm miền nam chơi nhại quân nhạc, có đàn nguyệt đáp",
+   "dur": 37.546,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -23.06,
+   "rms_dbfs": -27.56,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "068f8aa33fd2ba7a4b855b38cba9c9ae5213d7b782f01f77f90311cf37fd7ae0",
+   "nearest": {
+    "id": "HC-MUS-042",
+    "db": 3.4
+   },
+   "preview": "historical/previews/mus/HC-MUS-045.ogg",
+   "preview_sha256": "50fd3d06cf54b06bf630e0f2bb5eb91df95a5d8ace0125cf1cfa92386d1e2c1f",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-046": {
+   "name": "Đàn dây thưa, một chủ đề ngắn lặp mỗi lần tả tranh",
+   "dur": 67.388,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -16.68,
+   "rms_dbfs": -23.3,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "e4085d283babc935e3e82bd2ee0ddb24937eb6203c22a356374230ced4fee4cb",
+   "nearest": {
+    "id": "HC-MUS-070",
+    "db": 3.63
+   },
+   "preview": "historical/previews/mus/HC-MUS-046.ogg",
+   "preview_sha256": "29e22430908d19e2fc9d76ae39ecf0b83a77cdcdb3e0e10391830c9093155224",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-047": {
+   "name": "Bài hát thiếu nữ hát sai lời, đảo ngược giai điệu ở hồi đầu",
+   "dur": 50.191,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -14.92,
+   "rms_dbfs": -19.38,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -91.9,
+    -180.0
+   ],
+   "pcm_sha256": "ae11729583062f8304b79f8f32ca72147de756a67bb24d0eee05da53d1cd32bc",
+   "nearest": {
+    "id": "HC-MUS-063",
+    "db": 4.49
+   },
+   "preview": "historical/previews/mus/HC-MUS-047.ogg",
+   "preview_sha256": "1cb5dfb4e4a1ce39bf34899c4eb1d0034c61f01ccd907840f79eb5c62016d190",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-048": {
+   "name": "Vĩ cầm quán cà phê Vienna và đàn nhị đối đáp",
+   "dur": 47.443,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -15.23,
+   "rms_dbfs": -20.32,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "f5efc1e33146587a17c99c7e3201ebf449c70163781b8d140d695fa340d6667d",
+   "nearest": {
+    "id": "HC-MUS-070",
+    "db": 3.36
+   },
+   "preview": "historical/previews/mus/HC-MUS-048.ogg",
+   "preview_sha256": "d4bd3d3f52d298117bc5cd387d9279d855f19930da74c0b779b8695e79467753",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-049": {
+   "name": "Harmonium trường làng, một câu đồng ca thiếu bè",
+   "dur": 67.011,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -15.27,
+   "rms_dbfs": -19.15,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "9065f3d51dbebd0924444a78839feac01dc85a58a074f570b3ae32ba89abca90",
+   "nearest": {
+    "id": "HC-MUS-041",
+    "db": 4.18
+   },
+   "preview": "historical/previews/mus/HC-MUS-049.ogg",
+   "preview_sha256": "d790aaa41ea658f07c0358d69876288c3ed98e452c75d1a74fa084c7495c3007",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-050": {
+   "name": "Một điệu hát Crete dùng chung hai lời",
+   "dur": 46.252,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -18.03,
+   "rms_dbfs": -22.03,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "167dfbafa7b526fe5ffa4133f23010f69c7783e50e01158e5a4a0b41303cf277",
+   "nearest": {
+    "id": "HC-MUS-041",
+    "db": 4.6
+   },
+   "preview": "historical/previews/mus/HC-MUS-050.ogg",
+   "preview_sha256": "72efac9ab555345397441179ec5b74b6cefdda3af064be0697e9fbe30145ef6f",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-051": {
+   "name": "Đàn dương cầm một ngón, mỗi món đồ một nốt",
+   "dur": 66.669,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -17.88,
+   "rms_dbfs": -25.61,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "3b1888e7603ad795bcf60b0c80e555892d229aa13b703178ac5e4afce6e7f79b",
+   "nearest": {
+    "id": "HC-MUS-021",
+    "db": 4.54
+   },
+   "preview": "historical/previews/mus/HC-MUS-051.ogg",
+   "preview_sha256": "fc1b4062f21d28bcf06f141a37ec7e1abcca695d0e821c29c579a8e31db5c8a1",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-052": {
+   "name": "Kèn tuba nhỏ và sáo thiếc, bước đi vụng",
+   "dur": 52.162,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -22.14,
+   "rms_dbfs": -25.87,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "75115a94ed0efe80416fa15e87383bb6073ad71ba35456c11d58c7d6fadf99d9",
+   "nearest": {
+    "id": "HC-MUS-075",
+    "db": 6.24
+   },
+   "preview": "historical/previews/mus/HC-MUS-052.ogg",
+   "preview_sha256": "a520b7c39bf686ddf0ec02898a92e436b45876d8d8f49d52cdf9cc4af16981f1",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-053": {
+   "name": "Accordion chậm, nhịp chày giặt",
+   "dur": 61.683,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -21.23,
+   "rms_dbfs": -26.22,
+   "dc": 3e-06,
+   "finite": true,
+   "edge_dbfs": [
+    -73.7,
+    -180.0
+   ],
+   "pcm_sha256": "e86629969da78f4f9a170f8fd45d13dc4632b7f268f0839d1e6c195be058b339",
+   "nearest": {
+    "id": "HC-MUS-042",
+    "db": 3.0
+   },
+   "preview": "historical/previews/mus/HC-MUS-053.ogg",
+   "preview_sha256": "6cd261ecb24514bf6da3385fb2694bd1e6984e916c68ccd0a1626495ba13c984",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-054": {
+   "name": "Bản nhạc phòng khiêu vũ 1940 chơi chậm dần theo năm",
+   "dur": 65.191,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -18.22,
+   "rms_dbfs": -23.78,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "3085b4a34878ec39d7434f0bf25755c42afbf13f95c12d36686bdb13eb5dee22",
+   "nearest": {
+    "id": "HC-MUS-072",
+    "db": 4.29
+   },
+   "preview": "historical/previews/mus/HC-MUS-054.ogg",
+   "preview_sha256": "3d420be4a6965102457dcea222d7eec21a3706002e63fc6205170d3596cd9061",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-055": {
+   "name": "Đàn viola và trống lục lạc vùng đông bắc Brazil",
+   "dur": 46.627,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -21.87,
+   "rms_dbfs": -26.16,
+   "dc": 1e-06,
+   "finite": true,
+   "edge_dbfs": [
+    -63.9,
+    -180.0
+   ],
+   "pcm_sha256": "546f4bddaccd67ba614f8f32ef9e8c74fc80f361db72faa1ebf8acc63dee07a5",
+   "nearest": {
+    "id": "HC-MUS-042",
+    "db": 4.03
+   },
+   "preview": "historical/previews/mus/HC-MUS-055.ogg",
+   "preview_sha256": "d8b8f336dcd79dd2845b8efa7a0834fa1a7db5e2cf342d018a2b0bd5394d2d04",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-056": {
+   "name": "Chủ đề hai đầu dây, đàn gỗ và tiếng chuông tàu chậm",
+   "dur": 63.702,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -18.75,
+   "rms_dbfs": -24.4,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -89.4,
+    -180.0
+   ],
+   "pcm_sha256": "30de22f0bfcaf977656d09d97011296e5f2feded0f23c6a48b5d8974451946fb",
+   "nearest": {
+    "id": "HC-MUS-011",
+    "db": 3.75
+   },
+   "preview": "historical/previews/mus/HC-MUS-056.ogg",
+   "preview_sha256": "6f97ce369a6c9b7e9f0fefcf1d577e1e4ad811d3a448a886f32d6c7a186e9b48",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-057": {
+   "name": "Hai chủ đề đan chéo, bút chì gõ và sáo lá",
+   "dur": 45.273,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -27.64,
+   "rms_dbfs": -32.17,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "2062b379c5d43b25540d759f5912320f29684aa7670176b05c7888bca6bc2065",
+   "nearest": {
+    "id": "HC-MUS-025",
+    "db": 3.18
+   },
+   "preview": "historical/previews/mus/HC-MUS-057.ogg",
+   "preview_sha256": "a5bd7256c0fe6a890d71ec5d21d9859f50bd0b45452e0a95719bb8aca42bd56a",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-058": {
+   "name": "Mười một phút, một nốt giữ và năm nhạc cụ vào dần",
+   "dur": 68.534,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -18.77,
+   "rms_dbfs": -23.06,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -72.8,
+    -180.0
+   ],
+   "pcm_sha256": "38f37788a2a28190a3da646649c5431ba7f85eb90aa91436d60eb15f71da8fd0",
+   "nearest": {
+    "id": "HC-MUS-046",
+    "db": 4.23
+   },
+   "preview": "historical/previews/mus/HC-MUS-058.ogg",
+   "preview_sha256": "d113bd20b4e76818129ddf058699aca9a007e0c0e2a6d61c55aaa1a40ef401a8",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-059": {
+   "name": "Khúc ru theo nhịp ray, hộp nhạc và kèn nhỏ",
+   "dur": 54.966,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -17.32,
+   "rms_dbfs": -22.78,
+   "dc": 8e-06,
+   "finite": true,
+   "edge_dbfs": [
+    -79.4,
+    -180.0
+   ],
+   "pcm_sha256": "82b7d1fa578b09fa313561dea887b07018d3f73edcaa3a2b0691ef052185fe57",
+   "nearest": {
+    "id": "HC-MUS-042",
+    "db": 4.61
+   },
+   "preview": "historical/previews/mus/HC-MUS-059.ogg",
+   "preview_sha256": "7f6e344c70ef7c529808db2cddc010a454c007bdb1e1caf6ceba4d742c51d568",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-060": {
+   "name": "Khúc hài phong cầm cảng Sậy, có bản buồn",
+   "dur": 57.147,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -19.48,
+   "rms_dbfs": -24.06,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "160a34901507c929dd5a2060d173e53130cc17cadab2a03ef6a9ccbcc9b9a23d",
+   "nearest": {
+    "id": "HC-MUS-045",
+    "db": 3.56
+   },
+   "preview": "historical/previews/mus/HC-MUS-060.ogg",
+   "preview_sha256": "e8f2126d38d6205fe8cccfcf4ca9ecb60c7b777b143c997d54b53dd6c9092104",
+   "issues": [],
+   "auto": "đạt"
+  }
+ }
+}

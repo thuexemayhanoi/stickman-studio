@@ -459,12 +459,23 @@ def gio_tre(g, held=True, kieu='gio', thoc=.35, roi=(), cao=150., can=None):
 
     vang = ('#f2d27c', '#e2b95a', '#f8e2a0', '#cf9f45')
 
+    def vanh(nua):
+        """Vành thúng, chỉ phần nằm trong khung nua."""
+        with g.clip(nua):
+            g.c.drawPath(O(0, -73, 74, 15), g.stroke_paint('#1c110a', 9.4))
+            g.c.drawPath(O(0, -73, 74, 15), g.stroke_paint('#c79a55', 5.4))
+            for i in range(26):                                                   # nan nức miệng
+                a = i * math.tau / 26
+                x, y = 74 * math.cos(a), -73 + 15 * math.sin(a)
+                g.line([(x - 2.4, y - 2.4), (x + 2.4, y + 2.4)], 1.6, '#6b4a24')
+
     def thung(muc, z=1.):
         """Thúng tre, gốc ở đáy; muc: lượng thóc."""
         rnd = g.rng('thúng')
         be = [(lerp(47, 73, (i / 12) ** .72), -73 * i / 12) for i in range(13)]
         body = L([(-x, y) for x, y in be[::-1]] + be)
         ob(g, O(0, -73, 74, 15), ['#4a3018', '#2c1b0d'], 2.6, ink='#1c110a')
+        vanh(R(-90, -113, 180, 40))                                                # vành sau vẽ trước thóc: ngọn đống thóc đè lên vành, không bị vành cắt đôi
         m = clamp(muc)
         if m > .01:
             with g.clip(cut(R(-90, -200, 180, 140), R(-90, -59.5, 180, 1))):
@@ -485,12 +496,7 @@ def gio_tre(g, held=True, kieu='gio', thoc=.35, roi=(), cao=150., can=None):
                         g.rect(x - w / 2, y - 6.6, w, 5.6, c if (i + j) % 2 else shade(c, -.30), outline=False, shade_k=0, r=1.4)
                 fill(g, R(-80, -60, 160, 22), [('#1c110a', .5), ('#1c110a', 0)])
             g.c.drawPath(body, g.stroke_paint('#1c110a', 2.8))
-        g.c.drawPath(O(0, -73, 74, 15), g.stroke_paint('#1c110a', 9.4))
-        g.c.drawPath(O(0, -73, 74, 15), g.stroke_paint('#c79a55', 5.4))
-        for i in range(26):                                                       # nan nức miệng
-            a = i * math.tau / 26
-            x, y = 74 * math.cos(a), -73 + 15 * math.sin(a)
-            g.line([(x - 2.4, y - 2.4), (x + 2.4, y + 2.4)], 1.6, '#6b4a24')
+        vanh(R(-90, -73, 180, 40))
 
     def dong(t0, x, y0, y1, n, z, key, tan=.62, r=9.):
         """Một nắm thóc rơi từ (x, y0) xuống y1, vài hạt nảy khi chạm."""
@@ -560,7 +566,7 @@ def gio_tre(g, held=True, kieu='gio', thoc=.35, roi=(), cao=150., can=None):
         contact(g, 0, 0, 74, 8, .55)
         thung(thoc + sum(.06 * ease((g.t - q - .3) / .4) for q in roi))
         for i, q in enumerate(roi):
-            dong(q, 0, -74 - cao, -92, 46, 1., f'nắm{i}', .5, 5.)
+            dong(q, 0, -74 - cao, -78, 46, 1., f'nắm{i}', .5, 5.)
         return
 
     d, _ = ground_dir(g)

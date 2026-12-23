@@ -583,7 +583,7 @@ def cau_thang(b, troi='ngay', cua='he', cay=True):
         return mix(shade(c, -.46 + .40 * k), ray_c, clamp(k * .62))
 
     def sky(g):
-        g.vgrad(560, -120, 900, 460, sky_c)
+        g.vgrad(-300, -120, 2520, 460, sky_c)
         for x, y, r, a in ((840, 120, 120, .8), (1010, 90, 150, .6), (1180, 170, 130, .75)):
             g.glow(x, y, r, '#ffffff', a * (.9 if troi != 'dem' else .25), 'SrcOver', sy=.42)
         house = mix(sky_c[1], '#5d7486', .52)
@@ -592,6 +592,7 @@ def cau_thang(b, troi='ngay', cua='he', cay=True):
             for i in range(int(w / 26)):
                 for j in range(int(h / 34)):
                     g.rect(x + 9 + i * 26, 340 - h + j * 34, 11, 17, shade(house, -.28), outline=False, shade_k=0)
+        g.vgrad(-300, 338, 2520, 440, [shade(house, .16), shade(house, -.22)])       # mặt phố ngang tầm mắt, lộ ra khi máy nhìn cao
         q = mix('#4d6040', sky_c[1], .18)
         g.curve([(1236, 360), (1222, 220), (1150, 140), (1060, 118)], 9, shade(q, -.3))
         g.curve([(1222, 220), (1190, 100)], 6, shade(q, -.3))

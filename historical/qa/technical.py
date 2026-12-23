@@ -19,6 +19,7 @@ from ..core import registry
 from ..core.stage import FPS, HGT, W
 from ..pipeline import film as F
 from ..pipeline.build import OUT
+from . import chop
 
 EVID = registry.ROOT / 'qa/evidence/trials'
 
@@ -131,6 +132,8 @@ def check(film_id):
     info['lufs'], info['true_peak'] = float(re.search(r'I:\s+(-?[\d.]+) LUFS', tail)[1]), float(re.search(r'Peak:\s+(-?[\d.]+) dBFS', tail)[1])
     checks['không khung đen ngoài ý'] = not info['black']
     checks['không đứng hình quá 2,5 giây'] = not info['freeze']
+    info['flash'] = chop.phim(mp4)          # đo sàng cho người nhạy sáng, không thay chứng nhận
+    checks['không chớp sáng quá 3 lần/giây trên 25% một vùng nhìn'] = info['flash']['o10'] < .25
     checks['giải mã sạch'] = not re.search(r'(?i)error|corrupt|invalid', re.sub(r'(?m)^.*(ebur128|Parsed_|Stream|Metadata|title|comment).*$', '', err))
     checks['âm lượng −15 ±0,7 LUFS, đỉnh ≤ −1 dBTP'] = abs(info['lufs'] + 15) <= .7 and info['true_peak'] <= -1.
     rep = json.loads((folder / 'stems/report.json').read_text())

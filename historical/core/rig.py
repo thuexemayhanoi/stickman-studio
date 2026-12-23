@@ -11,7 +11,9 @@ Kênh tay:   n1 n2 tay gần, f1 f2 tay xa: n1 góc bắp tay từ phương thõ
 Kênh chân:  lnx lny lfx lfy vị trí bàn chân gần/xa; tnp tfp độ nhón (độ)
 Kênh mặt:   brow (−1 cau … +1 nhướn), wry (lệch hai mày: + mày gần nhướn, mày xa cau; miệng nhếch theo), sad (đầu mày trong nhấc lên 0..1), lid (0 nhắm, 1 thường, 1.3 trợn),
             smile (−1..1), mouth (hé 0..1), lookx looky (−1..1), tear (0..1)
-Kênh rời:   hn, hf: dáng bàn tay 'relax' 'open' 'fist' 'point' 'hold' 'flat'; v: khẩu hình khi nói
+Mặt thêm:   press môi mím lượn sóng, puff má phồng, crinkle nhăn mũi, wink nhắm một mắt (>0 mắt gần, <0 mắt xa); mặc định 0 thì mặt vẽ y như không có kênh
+Giày rộng:  giay 0..1 đổi giày của nhân vật thành giày thừa cỡ, gót tuột khỏi miệng giày khi nhấc chân; mặc định 0 thì giày vẽ y như cũ. Bật cả cảnh: (0, ai, 'set', dict(giay=1), dict(fade=.01))
+Kênh rời:   hn, hf: dáng bàn tay 'relax' 'open' 'fist' 'point' 'hold' 'flat', 'so0'…'so5' giơ số ngón đếm được; v: khẩu hình khi nói
 
 build['tilt']: vai gần thấp hơn vai xa (vì đeo nặng), theo H.
 Nhân vật (spec) là dict: build, skin, sleeve, trouser, shoe, wear=[(lớp, hàm, tham số)], hair, gait, tics.
@@ -27,9 +29,10 @@ from .draw import INK, clamp, lerp, mix, rgb, shade, smooth_path, tube
 
 H = 330.
 REST = dict(rx=0., ry=0., lean=2., bend=3., neck=6., head=0., roll=0., yaw=.36, breath=0., shrug=0.,
-            n1=6., n2=16., f1=10., f2=18., nx=0., ny=0., nw=0., fx=0., fy=0., fw=0., nk=0., fk=0.,
+            n1=6., n2=16., f1=10., f2=18., nx=0., ny=0., nw=0., fx=0., fy=0., fw=0., nk=0., fk=0., nb=0., fb=0.,
             lnx=-.05, lny=0., lfx=.055, lfy=0., tnp=0., tfp=0.,
-            brow=0., wry=0., sad=0., lid=1., smile=0., mouth=0., lookx=0., looky=0., tear=0.)
+            brow=0., wry=0., sad=0., lid=1., smile=0., mouth=0., lookx=0., looky=0., tear=0.,
+            press=0., puff=0., crinkle=0., wink=0., giay=0.)
 BUILD = dict(h=1., head=.113, neck=.040, torso=.275, thigh=.232, shin=.232, upper=.152, fore=.148,
              shoulder=.068, hip=.05, arm_w=.031, leg_w=.037, hand=.022, foot=.078, hunch=0., belly=0.,
              long=1.06, wide=.95, jaw=.74, eye=1., nose=1., age=0., brow_w=1., lip=1., tilt=0.)
@@ -126,8 +129,8 @@ def solve(spec, pose, x, y, facing=1, scale=1.):
         w = clamp(p[side + 'w'])
         if w:
             target = lerp(ha[0], p[side + 'x'], w), lerp(ha[1], p[side + 'y'], w)
-            # khuỷu luôn trĩu xuống/ra sau
-            el, ha = _ik(sh, target, up, b['fore'], -1 if target[0] >= sh[0] else 1)
+            # khuỷu luôn trĩu xuống/ra sau; kênh nb/fb khóa hẳn một phía (−1 ra sau, +1 ra trước) cho động tác đưa tay qua lại dưới vai, kẻo cẳng tay lật trong một khung
+            el, ha = _ik(sh, target, up, b['fore'], math.copysign(1, p[side + 'b']) if abs(p[side + 'b']) > .01 else -1 if target[0] >= sh[0] else 1)
         P['el_' + side], P['ha_' + side] = el, ha
     for side, off in (('n', -1), ('f', 1)):
         hip = pelvis[0] + off * b['hip'] * .42, pelvis[1]
@@ -180,6 +183,8 @@ def draw_hand(g, S, ha, el, skin, form, far=False):
     ang = math.atan2(ha[1] - el[1], ha[0] - el[0])
     out = g.width * (.8 if not far else .7)
     with g.at(*ha, rot=math.degrees(ang), sy=S.f, scale=1.):
+        if form[:2] == 'so':
+            return draw_count(g, s, skin, int(form[2:]), out)
         if g.detail < .8 or form in ('fist', 'hold'):
             g.ellipse(s * .35, 0, s * .98, s * .86, skin, width=out)
             if g.detail >= .8:
@@ -199,6 +204,40 @@ def draw_hand(g, S, ha, el, skin, form, far=False):
             g.ellipse(s * .5, 0, s * .52, s * .58, skin, outline=False, shade_k=0)
 
 
+def draw_count(g, s, skin, n, out):
+    """Bàn tay giơ số 'so0'…'so5': n ngón duỗi dài và xòe để đếm được từ cỡ trung, ngón còn lại gập thành khớp trên lòng bàn tay. Gập lần lượt từ ngón cái về ngón út."""
+    len_, day = (2.35, 2.65, 2.45, 1.95), s * (.62 if g.detail >= .8 else .78)
+    for i, a in enumerate((-24, -8, 9, 27)):
+        dem = i < n if n < 5 else True
+        x0, y0, a = s * .8, s * (-.66 + .44 * i), math.radians(a)
+        if dem:
+            g.limb([(x0, y0), (x0 + s * len_[i] * .5 * math.cos(a), y0 + s * len_[i] * .5 * math.sin(a)), (x0 + s * len_[i] * math.cos(a), y0 + s * len_[i] * math.sin(a))], day, day * .84, skin, shade_k=0)
+    g.ellipse(s * .45, 0, s * 1.02, s * .98, skin, width=out)
+    if n == 5:
+        g.limb([(s * .2, -s * .5), (s * .7, -s * 1.35), (s * 1.35, -s * 1.95)], day * 1.05, day * .85, skin, shade_k=0)
+        g.ellipse(s * .5, 0, s * .8, s * .78, skin, outline=False, shade_k=0)
+    elif g.detail >= .8:                                  # ngón gập: vạch khớp, ngón cái chặn ngang
+        for i in range(n, 4):
+            y0 = s * (-.60 + .40 * i)
+            g.line([(s * .75, y0), (s * 1.36, y0)], out * .6, shade(skin, -.45))
+        g.limb([(s * .1, -s * .55), (s * .7, -s * .35), (s * .95, s * .15)], day * .8, day * .7, skin, shade_k=0)
+
+
+def draw_loose_shoe(g, S, q, turn, L, w, h, shoe, sock, k):
+    """Giày rộng quá cỡ (kênh `giay` 0..1): mũi giày thừa ra trước, bàn chân nhấc gót thì giày treo ở mũi chân, gót tuột ra khỏi miệng giày."""
+    px, py = q(L * .92, .0154 * h + w * .40)              # mũi bàn chân tì vào lòng giày: giày xoay quanh điểm này, chậm hơn bàn chân
+    a = turn * lerp(1., .15, k)
+    co, si = math.cos(a), math.sin(a)
+
+    def z(x, y):
+        return px + S.f * (x * co - y * si), py + x * si + y * co
+    dai, cao = lerp(.10, .88, k) * L, lerp(1., 1.75, k) * w
+    lung, mieng = -L * lerp(.98, 1.22, k), -L * .30
+    g.poly([z(lung + w * .1, -cao * .80), z((lung + mieng) / 2, -cao * 1.22), z(mieng + w * .2, -cao * .95), z((lung + mieng) / 2, -cao * .5)], shade(shoe, -.45), smooth=True)      # miệng giày há
+    g.poly([q(-.022 * h, -w * .75), q(w * .55, -w * .7), q(L * .8, .0154 * h - w * .3), q(L * .92, .0154 * h + w * .36), q(-.012 * h, .018 * h + w * .30), q(-.030 * h, .006 * h)], sock, smooth=True)
+    g.poly([z(lung, -w * .06), z(lung - w * .05, -cao * .82), z((lung + mieng) / 2, -cao * .72), z(mieng, -cao * .98), z(-L * .05, -cao * .92), z(dai * .72, -cao * .92), z(dai, -cao * .42), z(dai * .93, 0), z(-L * .3, w * .02)], shoe, smooth=True)
+
+
 def draw_leg(g, S, spec, side):
     b, far = S.b, side == 'f'
     dim = -.18 if far else 0.
@@ -211,7 +250,9 @@ def draw_leg(g, S, spec, side):
 
     def q(x, y):
         return an[0] + S.f * (x * co - y * si), an[1] + x * si + y * co
-    if form != 'bare':
+    if S.p.get('giay', 0.) > .01:
+        draw_loose_shoe(g, S, q, turn, L, w, h, shoe, shade(spec.get('sock', spec.get('skin', '#f0d7b4')), dim), min(1., S.p['giay']))
+    elif form != 'bare':
         g.poly([q(-.02 * h, -w * .55), q(w * .6, -w * .6), q(L - w * .3, .0154 * h - w * .75), q(L + w * .25, .0154 * h - w * .05),
                 q(L, .0154 * h + w * .42), q(-.02 * h, .018 * h + w * .28)], shoe, smooth=True)
     else:
@@ -231,6 +272,10 @@ def head_path(S, drop=0.):
     W, L, J = b['wide'], b['long'], b['jaw']
     pts = [(-.02, L), (.62 * W, .80 * L), (W, .18), (.93 * W + side * .4, -.32), (J * .78 * W + side, -.74 * L - drop * .5),
            (side * 1.4, -L - drop), (-J * .78 * W + side * .6, -.74 * L - drop * .4), (-.93 * W, -.30), (-W, .20), (-.64 * W, .80 * L)]
+    puff = S.p['puff']
+    if puff > .01:                                        # má phồng đẩy viền má ra hai bên, cằm rút lên một chút
+        for i, dx, dy in ((3, .16, -.04), (4, .25, .15), (6, -.25, .15), (7, -.16, -.04)):
+            pts[i] = (pts[i][0] + dx * puff, pts[i][1] + dy * puff)
     return smooth_path([S.skull(*q) for q in pts], True)
 
 
@@ -282,6 +327,8 @@ def draw_head(g, S, spec, viseme=None, opened=0.):
             continue
         rx, ry = r * .200 * b['eye'] * (.35 + .65 * vis), r * .205 * b['eye']
         lid = clamp(p['lid'], 0., 1.35)
+        if p['wink'] * lon < 0:                           # nháy hoặc nheo một mắt: wink > 0 là mắt gần, < 0 là mắt xa
+            lid *= 1 - clamp(abs(p['wink']))
         squint = clamp(p['smile'], 0., 1.) * .22
         with g.at(*q, rot=S.roll):
             if lid < .10:
@@ -323,11 +370,28 @@ def draw_head(g, S, spec, viseme=None, opened=0.):
         g.limb([q0, q1, q2], r * .105 * b['brow_w'], r * .055 * b['brow_w'], spec.get('brow_c', spec.get('hair_c', '#2b2320')), outline=False, shade_k=0)
     if spec.get('eye_in'):
         g.c.restore()
+    cri = clamp(p['crinkle'])
+    if cri > .03:                                         # mũi nhăn: ba nếp ngang sống mũi, hai rãnh kéo từ cánh mũi xuống mép
+        line = shade(skin, -.52)
+        for lat, w in ((3, 6), (-5, 8)):
+            g.curve([S.face(-w, lat - 2)[0], S.face(0, lat + 2.5)[0], S.face(w, lat - 2)[0]], ow * .5, line, cri)
+        for lon in (-1, 1):
+            q, vis = S.face(lon * 26, -26)
+            if vis > .2:
+                g.curve([S.face(lon * 13, -16)[0], S.face(lon * 23, -22)[0], S.face(lon * 27, -34)[0]], ow * .5, line, cri)
+    if p['puff'] > .03:                                   # má phồng: vòng má căng và ửng hai bên miệng
+        for lon in (-40, 40):
+            q, vis = S.face(lon, -33)
+            if vis > .2:
+                k = clamp(p['puff'])
+                g.glow(*q, r * .36, '#e0785f', .42 * vis * k, mode='Multiply')
+                a = 1 if lon > 0 else -1
+                g.curve([S.face(lon * .60, -22)[0], S.face(lon * .60 - a * 6, -34)[0], S.face(lon * .66, -47)[0]], ow * .6, shade(skin, -.45), k)
     # mũi
     q0, vis = S.face(-4, 0)
     yaw = math.sin(math.radians(S.yaw))
-    tip = S.skull(math.sin(math.radians(S.yaw)) * b['wide'] * (1 + .20 * b['nose'] * abs(yaw)) + .02, -.20)
-    base = S.face(-7 if yaw >= 0 else 7, -21)[0]
+    tip = S.skull(math.sin(math.radians(S.yaw)) * b['wide'] * (1 + .20 * b['nose'] * abs(yaw)) + .02, -.20 + .07 * cri)
+    base = S.face(-7 if yaw >= 0 else 7, -21 + 4 * cri)[0]
     if abs(yaw) > .8:
         g.poly([q0, tip, base], skin, outline=False, shade_k=0)
     g.curve([S.face(2, -2)[0], tip, base], ow * .72, shade(skin, -.62))
@@ -335,11 +399,24 @@ def draw_head(g, S, spec, viseme=None, opened=0.):
     q, vis = S.face(1 - S.yaw * .22, -39)
     if vis > .05:
         mw = r * .30 * b['lip'] * vw * (.45 + .55 * vis)
+        o, ex = S.skull(0, 0), S.skull(1, 0)               # quay nghiêng nhiều thì kéo miệng vào trong viền cằm
+        ex = ex[0] - o[0], ex[1] - o[1]
+        at, bien = ((q[0] - o[0]) * ex[0] + (q[1] - o[1]) * ex[1]) / (ex[0] ** 2 + ex[1] ** 2), b['jaw'] * .84 * b['wide'] + .17 * abs(yaw)
+        lo = max(0., abs(at) + mw * .92 / math.hypot(*ex) - bien) * (-1 if at > 0 else 1)
+        if not p.get('mieng_cu'):
+            q = q[0] + ex[0] * lo, q[1] + ex[1] * lo
         sm = p['smile']
         with g.at(*q, rot=S.roll - p['wry'] * 7 * f):
             if gape < .07:
                 dy = -sm * r * .13
                 press = 1.25 if viseme == 'M' else 1.
+                mim = clamp(p['press'])
+                if mim > .03:                             # môi mím: đường miệng dày, lượn sóng, hai mép ghim chặt
+                    w, a = mw * (1 + .10 * mim), r * .055 * mim
+                    g.curve([(-w, dy), (-w * .52, dy * .2 + a), (0, -dy * .28 - a * .5), (w * .52, dy * .2 + a), (w, dy)], ow * (.9 + .15 * mim), '#4a2226')
+                    for e in (-1, 1):
+                        g.curve([(e * w * 1.0, dy - r * .075 * mim), (e * w * 1.10, dy), (e * w * 1.0, dy + r * .075 * mim)], ow * .6, shade(skin, -.55), mim)
+                    return
                 g.curve([(-mw, dy), (-mw * .5, dy * .25 + r * .01), (0, -dy * .28), (mw * .5, dy * .25 + r * .01), (mw, dy)], ow * .9 * press, '#4a2226')
                 g.line([(-mw * .35, r * .13), (mw * .35, r * .13)], ow * .5, shade(skin, -.38), .7)
             else:
@@ -400,7 +477,7 @@ def bounds(S, pad=.35):
 
 def draw_lit(g, spec, S, **k):
     """Vẽ nhân vật rồi phủ ánh sáng cảnh: nhuốm môi trường, khối tối phía khuất, ven sáng."""
-    lit_group(g, bounds(S), S.h, S.pts['chest'], lambda q: draw(q, spec, S, **k))
+    lit_group(g, bounds(S, 1.2 if k.get('held') else .35), S.h, S.pts['chest'], lambda q: draw(q, spec, S, **k))      # vật cầm tay dài, quầng đèn: nới vùng vẽ kẻo bị cắt vuông
 
 
 def lit_group(g, box, h, chest, paint_fn):

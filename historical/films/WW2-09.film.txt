@@ -13,7 +13,7 @@
 @char: Bà Boyd | mẹ Tommy, thợ nhà máy vải lanh ca đêm, 34 tuổi | tạp dề, sợi lanh dính tóc, luôn vừa đi vừa ăn | nữ, mệt, thương con bằng cách vội
 @char: Bà Agnew | hàng xóm đối diện, 70 tuổi | khăn trùm, đứng sau rèm, biết hết | nữ già, chua, ngắn
 @char: Ông Pike | thanh tra của bộ, 45 tuổi | cặp da, ô đen, giày không dính bùn | nam, rành mạch, sợ thú
-@char: Duchess | voi con | tai to, đi rất êm, không có thoại chỉ có tiếng thở và tiếng ủi vòi | tiếng động vật
+@char: Duchess | voi con | tai nhỏ hình tam giác, đi rất êm, không có thoại chỉ có tiếng thở và tiếng ủi vòi | tiếng động vật
 @source: S1 | Our elephant angel at Belfast Zoo | Belfast City Council | https://www.belfastcity.gov.uk/zoo/conservation-and-history/history-of-the-zoo/our-elephant-angel | lệnh giết 33 con thú, voi non ngủ nhà xe, bánh mì cũ, hàng rào bị đổ
 @source: S2 | WW2: How did an elephant beat the Belfast Blitz? | BBC Teach | https://www.bbc.co.uk/teach/articles/z6s9y9q | bom bắt đầu tháng 4 năm 1941, các loài thú bị giết
 @source: S3 | Belfast Blitz: Remembering the ordinary people who lost their lives | BBC News | https://www.bbc.co.uk/news/uk-northern-ireland-56738901 | ít nhất 987 người chết trong các đợt bom, đêm thứ Ba sau Phục Sinh
@@ -27,7 +27,7 @@
 @fact: Hàng chục nghìn người bỏ thành phố hoặc đêm đêm ra đồng ngủ, được gọi là ditcher. | S5
 @need: CHR | Ông gác phòng không mũ sắt, xe đạp cót két
 @need: CHR | Cô trông thú ủng cao su, túi đầy bánh mì
-@need: CHR | Voi con đi êm, tai lớn
+@need: CHR | Voi con đi êm, tai nhỏ
 @need: MOT | Voi đi rón rén qua phố đêm
 @need: MOT | Đạp xe dừng, nhìn, ghi sổ, đi tiếp
 @need: BG | Phố nhà gạch Belfast ban đêm, cửa sổ bịt đen, đồi phía sau
@@ -56,7 +56,7 @@ Shot: ECU chữ "tiến động"; MCU Ông McIlroy; CU dấu tem dán lệch
 Ông McIlroy: Càng phải đi.
 ### 3 | Số mười bốn | Nhà Nora | tối | 100s | cửa nhà xe hé
 Ý: Nora ra mở cửa, vụn bánh mì trên áo, nói dối rất dở. Nhà xe hắt hơi.
-Hình: Nora chắn cửa. Sau vai cô, một cái tai lớn ló ra, rồi được đẩy vào.
+Hình: Nora chắn cửa. Sau vai cô, một cái tai voi ló ra, rồi được đẩy vào.
 Âm: Hắt hơi trầm. Xô nước đổ.
 Shot: MS Nora ở cửa; VFX cái tai trong bóng tối; MCU Ông McIlroy
 Nora: Tôi bị cảm.

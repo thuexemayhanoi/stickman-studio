@@ -8,7 +8,7 @@
 @theme: Cứu được người chết của mình đôi khi là đẩy một người sống xuống hố.
 @fiction: Có thật: thành đá xây rất gấp năm 1397, đá lấy ở núi gần đó, dùng con lăn và bi đá, gạch khắc tên hơn trăm làng xã. Là truyền thuyết: đoạn tường phía đông cứ xây lại sụp, viên quan nhỏ coi đoạn ấy bị nghi rồi bị vùi trong tường, người vợ khóc bên phiến đá lõm. Hư cấu: Khoan, bà Ngải, Vừng, cai Bưởng, cụ Sần, nguyên nhân sụp tường, việc dời mộ và mọi lời thoại. Viên quan và người vợ trong truyền thuyết chỉ hiện từ xa, không nói.
 @char: Khoan | thợ đo đá, 27 tuổi | cao, dây dọi quấn cổ, luôn đi giật lùi khi ngắm tường | nam trẻ, chậm, thành thật
-@char: Bà Ngải | người giữ mộ của làng, 59 tuổi | nhỏ, khăn mỏ quạ, vai gánh lệch một bên | nữ già, sắc, giọng xứ Thanh nhẹ
+@char: Bà Ngải | người giữ mộ của làng, 59 tuổi | nhỏ, khăn trắng trùm đầu, vai gánh lệch một bên | nữ già, sắc, giọng xứ Thanh nhẹ
 @char: Vừng | bé chăn trâu, 10 tuổi | trọc đầu chừa chỏm, đi chân sáo, sáo diều giắt lưng | trẻ em, láu, hay lỡ mồm
 @char: Cai Bưởng | người đốc công | bụng phệ, roi mây không bao giờ dùng, đeo bảy cái bùa | nam trung niên, quát to, sợ ma
 @char: Cụ Sần | thợ đá già nhất, 70 tuổi | tay như đá, mù một mắt vì mạt đá, ngồi xổm cả ngày | nam già, thủng thẳng
@@ -25,12 +25,12 @@
 @need: CHR | Thợ đá Đại Việt cởi trần đóng khố, khăn đầu rìu
 @need: CHR | Dân làng gánh trắng ban đêm, 8 dáng
 @need: MOT | Kéo khối đá trên con lăn, tốp mười người
-@need: MOT | Gánh tiểu sành rón rén qua ruộng đêm
+@need: MOT | Gánh hũ cốt rón rén qua ruộng đêm
 @need: BG | Chân tường thành đá đang xây, giàn tre và đường đất đắp
 @need: BG | Cánh đồng đêm có lửa ma trơi xa
 @need: BG | Mỏ đá núi An Tôn với vách đục dở
 @need: PRP | Khối đá vôi hai mươi tấn, con lăn gỗ và bi đá
-@need: PRP | Tiểu sành đựng xương phủ vải điều
+@need: PRP | Hũ cốt bằng sành phủ vải điều
 @need: VFX | Sương đất thấp và bụi tường sụp
 @need: SFX | Tiếng đá trườn, đá nứt và tường đổ xa
 @need: MUS | Khúc ma đêm chuyển thành khúc chèo đưa linh
@@ -93,7 +93,7 @@ Vừng: Con ma... tên là Ngải ạ.
 Khoan: Ma có tên thì gọi dễ nhỉ.
 ### 8 | Đêm rình thứ hai | Dưới móng tường | khuya | 125s | khăn trắng kéo xuống
 Ý: Lật lần một. Ma là cả làng An Tôn.
-Hình: Khoan chui sẵn dưới hố. Những bàn tay thò xuống, nâng lên một cái tiểu sành phủ vải điều, nhẹ như nâng trẻ ngủ. Khoan bật đèn. Mười mấy gương mặt già trẻ sững lại. Bà Ngải kéo khăn trắng xuống.
+Hình: Khoan chui sẵn dưới hố. Những bàn tay thò xuống, nâng lên một cái hũ cốt bằng sành phủ vải điều, nhẹ như nâng trẻ ngủ. Khoan bật đèn. Mười mấy gương mặt già trẻ sững lại. Bà Ngải kéo khăn trắng xuống.
 Âm: Tiếng khóc hời dừng. Mọi người cùng thở.
 Shot: LOW từ hố nhìn lên; ECU vải điều; MCU bà Ngải; WS vòng người quanh hố
 Bà Ngải: Anh thổi đèn đi. Các cụ chói mắt.
@@ -127,9 +127,9 @@ Shot: Chuỗi MS tập làm ma; MCU cụ Sần nghiêm túc; CU sáo diều
 Bà Ngải: Khóc phải từ bụng khóc lên! Mày khóc như người ta giẫm vào chân!
 Cụ Sần: Ma thời tôi còn trẻ khóc hay hơn.
 Khoan: Hàng cách nhau ba bước. Ma cũng phải thẳng hàng.
-### 12 | Đêm thứ nhất | Chân tường đông | khuya | 100s | hàng tiểu sành đi vào sương
+### 12 | Đêm thứ nhất | Chân tường đông | khuya | 100s | hàng hũ cốt đi vào sương
 Ý: Dời năm ngôi, Khoan chống móng bằng khúc gỗ, tường chưa sụp.
-Hình: Không khí trang nghiêm trong trò giả. Mỗi tiểu được gọi tên trước khi nhấc. Khoan kê con lăn vào hố, tính từng gang. Tường rên rồi yên.
+Hình: Không khí trang nghiêm trong trò giả. Mỗi hũ được gọi tên trước khi nhấc. Khoan kê con lăn vào hố, tính từng gang. Tường rên rồi yên.
 Âm: Gọi tên các cụ, thì thầm. Đá cọ.
 Shot: MS bà Ngải gọi tên; ECU con lăn kê dưới đá; WS hàng gánh trong sương
 Bà Ngải: Ông Cả Đỗ ơi, dậy, con đưa ông sang gò. Bên ấy cao, mát lắm.
@@ -153,10 +153,10 @@ Khoan: Dạ... quan nhà ta tốt lắm ạ.
 Khoan: Tường... tường sắp yên rồi ạ.
 ### 15 | Đêm thứ hai | Chân tường đông | khuya | 110s | mưa xối trôi dấu chân
 Ý: Mưa phá kế hoạch, một đoạn móng lở, suýt mất Vừng.
-Hình: Mưa làm đất nhão. Vừng chui xuống lấy cái tiểu bé nhất, đất ụp. Khoan và cụ Sần dùng đòn gánh nâng phiến đá một gang. Thằng bé chui ra, ôm chặt cái tiểu.
+Hình: Mưa làm đất nhão. Vừng chui xuống lấy cái hũ bé nhất, đất ụp. Khoan và cụ Sần dùng đòn gánh nâng phiến đá một gang. Thằng bé chui ra, ôm chặt cái hũ.
 Âm: Mưa, đá rên, tiếng gọi thật không còn là giọng ma.
 Shot: LOW đất lở; ECU đòn gánh cong; MCU Vừng bùn đầy mặt
-Khoan: Bỏ cái tiểu ra, chui lên!
+Khoan: Bỏ cái hũ ra, chui lên!
 Vừng: Không! Em cháu trong này! Nó sợ tối!
 Cụ Sần: Nâng! Tao già rồi, không chờ được đâu, nâng!
 ### 16 | Tường sụp lần ba | Tường phía đông | trước sáng | 100s | bụi và mưa hòa làm một

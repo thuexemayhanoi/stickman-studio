@@ -34,12 +34,12 @@ def viet(ai, giay=0., tu=0.):
     return out
 
 
-def ban_viet(s, ao=None, chong=4):
-    """Lành ngồi bàn trong lán, quay trái. ao: 'khoac' là đã có áo của Thìn trên vai."""
+def ban_viet(s, ao=None, chong=4, toi=900.):
+    """Lành ngồi bàn trong lán, quay trái. ao: 'khoac' là đã có áo của Thìn trên vai. toi: tầm sáng của đèn trên khung."""
     s.prop('HC-PRP-006', 'ban', z=-6).prop('HC-PRP-001', 'ban-150', z=12, viet=True, chong=chong)
     if ao:
         s.prop('HC-PRP-012', 'ban-22', 697, z=1, flip=True, ao=ao)
-    s.vfx('HC-VFX-014', 0, 0, screen=True, z=70, opts=dict(x=1000., y=330.), amount=.7)
+    s.vfx('HC-VFX-014', 0, 0, screen=True, z=70, opts=dict(x=1000., y=330., reach=toi), amount=.7)
     return s
 
 
@@ -84,17 +84,17 @@ def doc_thu():
            do=[('L0', 'THIN', 'gesture', 'HC-MOT-027'), (0, 'LANH', 'emo', 'HC-MOT-064'), *viet('LANH', 4.2), (.1, 'LANH', 'gesture', 'HC-MOT-031'), ('L0e+.4', 'LANH', 'emo', 'HC-MOT-052')], cam='HC-CAM-006')
     s.amb(A['lan_dem'], -1).amb(A['gio_van'], -4)
     s.music(M['ww1_nen'], -3, t0='S1', fade_out=1.5)
-    return s.into('HC-VFX-026', 1.2)
+    return s.into('HC-VFX-026', 2.4)          # nhanh hơn 2,2 giây thì tờ giấy sáng lật thành chớp quá 3 lần/giây
 
 
 def me_hoi():
     s = Scene('S3', 'Mẹ hỏi lại', bg='HC-BG-001', bg_opts=dict(treo=64), look='ww1_lan_dem', space='hut')
     s.cast('LANH', LANH, x='ban', face=-1, base='HC-MOT-005', hold={'n': 'HC-PRP-002'}, vox=V['LANH'], name='Lành')
     s.cast('THIN', THIN, x='ban-330', y=862, face=1, base='HC-MOT-016', z=-28, scale=.95, hold={'n': AO_TAY}, vox=V['THIN'], name='Cả Thìn')     # đứng sâu hơn bàn: đi sau lưng Lành, không cắt qua ai
-    ban_viet(s, chong=7)
+    ban_viet(s, chong=7, toi=1300.)          # tầm rộng hơn: Thìn đứng mép khung không sầm mặt khi cắt cỡ
     ngoi_doi(s, 3516)
-    s.text('Tháng Ba, thư nhà sang tới nơi', .3, 3.4, x=110, y=880, size=66, align='left', c='#efe2c8', plate=.4)
-    s.shot('MS', on=['THIN', 'LANH'], cam='HC-CAM-001', lines=[('ME', 'Con bảo chăn ấm phải đạp ra. Mày nằm với mẹ hai mươi năm, có đạp chăn bao giờ đâu.', dict(space='narrator', wait=.6))],
+    s.text('Tháng Ba, thư nhà sang tới nơi', 1.5, 4.7, x=110, y=170, size=66, align='left', c='#efe2c8', plate=.4)
+    s.shot('MS', on=['THIN', 'LANH'], cam='HC-CAM-001', lines=[('ME', 'Con bảo chăn ấm phải đạp ra. Mày nằm với mẹ hai mươi năm, có đạp chăn bao giờ đâu.', dict(space='narrator', wait=3.2))],
            do=[(0, 'LANH', 'gesture', 'HC-MOT-036'), (0, 'THIN', 'look', 'LANH'), (0, 'THIN', 'emo', 'HC-MOT-064'), ('L0e-.6', 'THIN', 'emo', 'HC-MOT-059')], sfx=[(.8, S['giay'], -4)])
     s.shot('CU', on='THIN', lines=[('THIN', 'Đấy! Giấu bà ấy bằng trời!', dict(tone='cười', wait=.2))], over='LANH', do=[('L0', 'THIN', 'emo', 'HC-MOT-052'), ('L0', 'THIN', 'look', 'LANH'), ('L0e+.6', 'THIN', 'emo', 'HC-MOT-053')], post=1.5, sfx=[('L0e+.7', S['coi_ca'], -7)])
     s.shot('MS', on='LANH', dx=40, lines=[('LANH', 'Còn mười mấy lá nữa. Mà sắp đến ca đêm của tôi.', dict(wait=.4))],
@@ -103,9 +103,9 @@ def me_hoi():
            do=[(0, 'THIN', 'face', -1), (0, 'THIN', 'look', 'LANH'), ('L0+.1', 'THIN', 'set', dict(nw=1., nx=.250, ny=.60, fw=1., fx=.330, fy=.60, hn='hold', hf='hold', lean=6.), dict(fade=.5))], post=.45)
     s.shot('MS', on=['LANH', 'THIN'], lines=[('THIN', 'Mười mấy bà mẹ đang đợi, tôi thì chỉ có một.', dict(tone='khẽ', wait=.9))],
            do=[(0, 'THIN', 'drop', 'n'), (0, 'THIN', 'set', dict(nw=1., nx=.250, ny=.690, fw=1., fx=.330, fy=.690, hn='flat', hf='flat', lean=9.), dict(fade=.01)),
-               (.05, 'THIN', 'set', dict(nw=1., nx=.300, ny=.585, fw=1., fx=.345, fy=.600, hn='flat', hf='flat', lean=10.), dict(fade=.7)), (.5, 'LANH', 'look', 'THIN'), (.3, 'LANH', 'emo', 'HC-MOT-059'),
+               (.05, 'THIN', 'set', dict(nw=1., nx=.300, ny=.585, fw=1., fx=.345, fy=.600, hn='flat', hf='flat', lean=10.), dict(fade=.7)), (.5, 'LANH', 'look', 'THIN'), (.3, 'LANH', 'emo', 'HC-MOT-059'), (.95, 'LANH', 'emo', 'HC-MOT-056'),
                (1.5, 'THIN', 'set', dict(nw=0., fw=0., lean=2., hn='relax', hf='relax'), dict(fade=.7))], post=.7, sfx=[(.05, S['ao'], -4)])
-    s.prop('HC-PRP-012', 'ban-22', 697, z=1, flip=True, t0='S4-.1', ao='phu')
+    s.prop('HC-PRP-012', 'ban-22', 697, z=1, flip=True, t0='S4-.01', ao='phu')
     s.shot('MCU', on='LANH', lines=[('LANH', 'Thế còn áo của anh?', dict(take=2, wait=.3))], do=[(0, 'LANH', 'look', 'THIN'), (0, 'LANH', 'emo', 'HC-MOT-056')])
     s.shot('MCU', on='THIN', lines=[('THIN', 'Tôi đạp chăn quen rồi.', dict(wait=.5))], do=[(0, 'THIN', 'look', 'LANH'), ('L0', 'THIN', 'emo', 'HC-MOT-052'), (.1, 'THIN', 'gesture', 'HC-MOT-027')], post=.8)
     s.amb(A['lan_dem'], -1).amb(A['gio_van'], -2)
@@ -138,7 +138,7 @@ def giuong_trong():
            do=[(0, 'KEN', 'look', 'LANH'), (0, 'KEN', 'gesture', 'HC-MOT-041'), ('L0+.9', 'KEN', 'look', (420, 860)), ('L1-.5', 'KEN', 'look', 'LANH'), ('L1+.9', 'KEN', 'look', (300, 940))], post=.9)
     s.shot('MCU', on='LANH', dx=100, lines=[('LANH', 'Ca ấy là ca của tôi.', dict(take=2, tone='buồn', wait=1.2))], do=[(0, 'LANH', 'look', (700, 880)), ('L0', 'LANH', 'look', (420, 800)), ('L0e', 'LANH', 'emo', 'HC-MOT-055'), ('L0e+.6', 'LANH', 'look', (690, 900))], cam='HC-CAM-001', post=1.6)
     s.shot('MS', on=['LANH', 'KEN'], lines=[('KEN', 'Ừ. Nhưng nói câu đó với ai bây giờ.', dict(tone='khẽ', wait=.4))],
-           do=[(0, 'KEN', 'move', 'giuong+490'), ('L0+.4', 'KEN', 'gesture', 'HC-MOT-043'), ('L0+.65', 'KEN', 'set', {'fy': .80}, dict(dur=2.5)), ('L0e+.5', 'LANH', 'gesture', 'HC-MOT-041')], post=2.6)
+           do=[(0, 'KEN', 'move', 'giuong+490'), (0, 'LANH', 'set', dict(lid=.74), dict(fade=.5)), ('L0+.4', 'KEN', 'gesture', 'HC-MOT-043'), ('L0+.65', 'KEN', 'set', {'fy': .80}, dict(dur=2.5)), ('L0e+.5', 'LANH', 'gesture', 'HC-MOT-041')], post=2.6)
     s.amb(A['gio_van'], -4).amb(A['kho_rong'], -6)          # lặng: không nhạc, chỉ còn hơi gió lùa khe ván quanh -42 dBFS
     return s
 
@@ -182,19 +182,19 @@ def kiem_duyet():
     s.vfx('HC-VFX-019', screen=True, z=90, t0='S2', t1='S3', giay='hai_to', thang='tháng Ba 1917', moc=[1.55, 3.2], lines=['Mẹ ơi, con vẫn khỏe.', 'Dạo này con tập viết,', 'chữ còn xấu…'])
     s.shot('ECU', on='DUYET', dur=4.2, dy=-24, do=[(0, 'DUYET', 'look', (975, 790)), (1.1, 'DUYET', 'look', (950, 330)), (0, 'DUYET', 'emo', 'HC-MOT-054')], cam='HC-CAM-001')
     s.shot('MS', on='DUYET', lines=[('DUYET', 'Không lộ bí mật quân sự. Không chê bai nhà nước.', dict(take=1, wait=.3))], do=[(0, 'DUYET', 'look', (980, 760)), ('L0e-1.', 'DUYET', 'look', (1150, 760))], post=.5)
-    s.shot('MS', on='DUYET', lines=[('DUYET', 'Vậy thì cho qua.', dict(tone='khẽ', wait=.7))], dur=6., sfx=[(2.75 - .55, S['dau'], 3)])
-    s.vfx('HC-VFX-019', screen=True, z=90, t0='S5', giay='dau', moc=[2.75], lines=THU)
+    s.shot('MS', on='DUYET', lines=[('DUYET', 'Vậy thì cho qua.', dict(tone='khẽ', wait=.7))], dur=7.2, sfx=[(2.75 - .55, S['dau'], 3)])
+    s.vfx('HC-VFX-019', screen=True, z=90, t0='S5', giay='dau', moc=[2.75], thang='tháng Ba 1917', khoanh=True, lines=['Mẹ ơi, con vẫn khỏe.', 'Dạo này con tập viết,', 'chữ còn xấu…'])
     s.amb(A['dong_ho'], 3).amb(A['kho_rong'], 2)
     s.quiet('S3', 'S4')
-    return s.into('HC-VFX-026', 1.3)
+    return s.into('HC-VFX-026', 2.4)
 
 
 def me_tra_loi():
     s = Scene('S8', 'Mẹ trả lời', bg='HC-BG-001', bg_opts=dict(treo=64, tuyet=False), look='ww1_lan_dem', space='hut')
     s.cast('LANH', LANH, x='ban', face=-1, base='HC-MOT-005', hold={'n': 'HC-PRP-002'}, vox=V['LANH'], name='Lành')
     ban_viet(s, ao='khoac', chong=5)
-    s.text('Ba tháng sau', .3, 3.2, x=110, y=880, size=66, align='left', c='#efe2c8', plate=.4)
-    s.shot('MLS', on='LANH', dx=-70, cam='HC-CAM-001', lines=[('ME', 'Dạo này con viết khác. Trước chỉ khoe thịt. Giờ biết hỏi mẹ có rét không.', dict(take=5, space='narrator', wait=.7))],
+    s.text('Ba tháng sau', 1.5, 4.5, x=110, y=170, size=66, align='left', c='#efe2c8', plate=.4)
+    s.shot('MLS', on='LANH', dx=-70, cam='HC-CAM-001', lines=[('ME', 'Dạo này con viết khác. Trước chỉ khoe thịt. Giờ biết hỏi mẹ có rét không.', dict(take=5, space='narrator', wait=3.4))],
            do=[(0, 'LANH', 'gesture', 'HC-MOT-036')], sfx=[(.2, S['giay'], -2)])
     s.shot('CU', on='LANH', lines=[('ME', 'Mẹ thích thằng bây giờ hơn. Nhưng đừng nói cho thằng trước biết.', dict(space='narrator', wait=.2)), ('LANH', 'Thằng trước nó cũng đang nghe đây ạ.', dict(tone='khẽ', wait=1.2))],
            do=[('L0', 'LANH', 'emo', 'HC-MOT-052'), ('L0e+.2', 'LANH', 'emo', 'HC-MOT-055'), (0, 'LANH', 'look', (850, 800)), ('L1', 'LANH', 'look', (430, 700))], cam='HC-CAM-001', post=2.4)
@@ -216,7 +216,7 @@ HOM, TRAO, NHAN = 'chong+190', (857, 716), (842, 726)      # chỗ đặt hòm t
 def dau_kia():
     s = quan_nuoc('S9', 'Đầu kia')
     s.cast('GAM', GAM, x='chong', face=1, base='HC-MOT-006', hold=BUT_GOI, vox=V['GAM'], name='Cô Gấm', z=2)
-    s.cast('TRAM', TRAM, x='chong+430', face=-1, base='HC-MOT-016', vox='HC-VOX-020', name='Phu trạm', hold={'n': PHONG}, hidden=True)
+    s.cast('TRAM', TRAM, x='chong+430', y=880, z=-8, face=-1, base='HC-MOT-016', vox='HC-VOX-020', name='Phu trạm', hold={'n': PHONG}, hidden=True)
     s.prop('HC-PRP-005', HOM, z=-3, phan='sau').prop('HC-PRP-005', HOM, z=14, phan='truoc')
     s.shot('WS', on='GAM', dur=5.4, sfx=[(1.7, S['but'], -3)])
     s.vfx('HC-VFX-019', screen=True, z=90, t1='S1', giay='thu', tay='gam', cho=1.7, size=112, c='#2b2038', speed=8.5, lines=['Con ạ, mẹ vẫn khỏe.'])
@@ -224,16 +224,18 @@ def dau_kia():
     s.shot('MCU', on='GAM', cam='HC-CAM-001', dx=30, lines=[('KE', 'Trước cả lá thư đầu tiên.', dict(wait=.7))], do=[*viet('GAM', .8), (.8, 'GAM', 'gesture', 'HC-MOT-032'), (0, 'GAM', 'emo', 'HC-MOT-054')], post=.9)
     s.text('Một làng ở Thái Bình', 'S1+.3', 'S1+3.9', x=110, y=880, size=58, align='left', c='#fff3da', plate=.4)
     s.shot('MS', on=['GAM', 'TRAM'], lines=[('TRAM', 'Cô Gấm ơi, lại có thư anh Thìn.', dict(wait=.5))],
-           do=[(0, 'TRAM', 'show', None), (0, 'TRAM', 'move', 'chong+262', dict(dur=1.2)), (.4, 'GAM', 'look', 'TRAM'), (0, 'GAM', 'drop', 'f'), (0, 'GAM', 'drop', 'n'), (0, 'GAM', 'set', dict(nw=1., nx=.17, ny=.36, hn='relax'), dict(fade=.01)),
+           do=[(0, 'TRAM', 'show', None), (0, 'TRAM', 'move', 'chong+262', dict(dur=1.2)), (.4, 'GAM', 'look', 'TRAM'), (-.01, 'GAM', 'drop', 'f'), (0, 'GAM', 'set', dict(nw=1., nx=.17, ny=.36, hn='hold'), dict(fade=.01)),     # bút còn trong tay, ván viết nằm lại trên đùi
+              
                ('L0', 'TRAM', 'look', 'GAM'), ('L0+.9', 'TRAM', 'set', dict(tay(TRAM, 962, -1, ('n', *TRAO)), hn='hold', lean=15., bend=8.), dict(fade=.6)),
                ('L0e-.5', 'GAM', 'set', dict(tay(GAM, 700, 1, ('f', *NHAN)), hf='open', lean=21.), dict(fade=.6)), ('L0e+.2', 'GAM', 'set', dict(hf='hold'), dict(fade=.05))], post=.6)      # hai tay cùng giữ lá thư, cắt cảnh ở đúng nhịp ấy
-    s.shot('MCU', on='GAM', over='TRAM', lines=[('GAM', 'Vâng. Bên ấy vẫn còn người viết.', dict(wait=.6))], do=[(0, 'GAM', 'hold', {'f': PHONG}), (0, 'GAM', 'set', dict(tay(GAM, 700, 1, ('f', *NHAN)), nw=1., nx=.17, ny=.36, hn='relax', hf='hold', lean=16., neck=2., head=-6.), dict(fade=.01)), (.05, 'GAM', 'set', dict(fw=1., fx=.27, fy=.50, lean=6.), dict(fade=.8)), (0, 'GAM', 'look', 'TRAM'), (0, 'GAM', 'emo', 'HC-MOT-054'), ('L0+1.', 'GAM', 'look', (790, 840))], cam='HC-CAM-001', post=.9)
+    s.shot('MCU', on='GAM', over='TRAM', lines=[('GAM', 'Vâng. Bên ấy vẫn còn người viết.', dict(wait=.6))], do=[(-.01, 'GAM', 'hold', {'f': PHONG}), (0, 'GAM', 'set', dict(tay(GAM, 700, 1, ('f', *NHAN)), nw=1., nx=.17, ny=.36, hn='hold', hf='hold', lean=16., neck=2., head=-6.), dict(fade=.01)), (.05, 'GAM', 'set', dict(fw=1., fx=.27, fy=.50, lean=6.), dict(fade=.8)), (0, 'GAM', 'look', 'TRAM'), (0, 'GAM', 'emo', 'HC-MOT-054'), ('L0+1.', 'GAM', 'look', (790, 840))], cam='HC-CAM-001', post=.9)
     s.shot('AT', at=(800, 745, 3.5), dur=5.4,       # cất thư: đưa phong thư vào giữa nắp và thành trước, tay chạm miệng hộp rồi mới buông
            do=[(0, 'GAM', 'look', (790, 720)), (0, 'TRAM', 'hide', None),
-               (1.3, 'GAM', 'look', (870, 830)), (1.3, 'GAM', 'set', dict(fx=.52, fy=.435, lean=24.), dict(fade=1.)),
-               (2.4, 'GAM', 'set', dict(fx=.52, fy=.315, lean=26.), dict(fade=.6)), (3.1, 'GAM', 'drop', 'f'), (3.1, 'GAM', 'set', dict(hf='open'), dict(fade=.1)),
+               (1.3, 'GAM', 'look', (870, 830)), (1.3, 'GAM', 'set', dict(fx=.52, fy=.435, lean=30.), dict(fade=1.)),
+               (2.4, 'GAM', 'set', dict(fx=.52, fy=.345, lean=35.), dict(fade=.6)), (3.1, 'GAM', 'drop', 'f'), (3.1, 'GAM', 'set', dict(hf='open'), dict(fade=.1)),
                (3.3, 'GAM', 'set', dict(fx=.24, fy=.40, hf='relax', lean=9.), dict(fade=.8))], sfx=[(2.45, S['giay'], -3)])
-    s.prop('HC-PRP-002', 'chong+168', 806, z=2, t0='S5+3.1', dung=[.25, 9])
+    s.prop('HC-PRP-002', 'chong+150', 783, z=2, t0='S5+3.1', dung=[.35, 32])
+    s.prop('HC-PRP-002', 'chong+73', 800, z=2.5, t0='S3-.01', bang=True)
     return s
 
 

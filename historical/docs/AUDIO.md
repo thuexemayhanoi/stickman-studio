@@ -28,9 +28,20 @@ Tất cả chạy offline bằng CPU. Chưa có người nghe duyệt mã nào; 
 | HC-VOX-020 | Lính Đỗ | Chiến Quốc | Nam 19, thật thà, nói hơi vấp, ít khi nhìn thẳng | Minh Triết | store |
 | HC-VOX-021 | Đám đông nam | Chiến Quốc | Một người đàn ông bất kỳ trong hàng, đứng xa, không nổi hơn vai chính | Quang Sơn | yard |
 | HC-VOX-022 | Đám đông nữ | Chiến Quốc | Một người đàn bà bất kỳ trong hàng, đứng xa, không nổi hơn vai chính | Ngọc Trân | yard |
+| HC-VOX-023 | Nữ trầm ấm, rõ chữ | mọi phim | Nữ ngoài 30, giọng Bắc, ấm, rõ từng chữ, tả cái không còn đó như đang nhìn thấy | Ngọc Huyền | room |
+| HC-VOX-024 | Nam trầm miền Nam | mọi phim | Nam ngoài 40, giọng Nam, trầm, chậm, thật thà, đùa mà mặt không đổi | Adam | room |
 
 Giọng gốc là giọng mẫu đi kèm model VieNeu-TTS v3 Turbo (Apache-2.0). Không nhân bản giọng ai, không dùng
 giọng v2 (CC BY-NC). Giọng mẫu "Phạm Tuyên" bị bỏ vì trùng tên người có thật. Khi phát hành phải ghi rõ lời thoại do AI đọc.
+
+Hết giọng gốc ở mã 024 (24 giọng dùng được), nên HC-VOX-025 đến 040 để trống. Cột "Phim" không khóa mã theo thời kỳ:
+phim nào cũng mượn được giọng của phim khác, miễn một phim không dùng một mã cho hai vai.
+
+Đã đo thử dùng lại một giọng gốc với cao độ, cộng hưởng, tuổi, nhịp khác (cosine của bộ nhận người nói, hai câu lạ).
+Cùng một người đọc hai câu: từ 0,71, trung vị 0,80. Hai người khác nhau: trung vị 0,30, 99% dưới 0,60.
+So với chính giọng gốc của nó, đổi nhẹ dưới hai nửa cung còn 0,57 (trung vị), đổi cỡ ba nửa cung còn 0,47. Trong 240 lượt
+thử trên 22 giọng, 40 lượt vừa rời được giọng gốc vừa không trùng giọng nào khác (cùng dưới 0,50): giọng trẻ em hay dồn về
+007, 011, giọng nam hạ trầm hay dồn về 001. Kho vẫn giữ luật mỗi hồ sơ một giọng gốc (`test_audio.test_voices`).
 
 ## Đọc thoại
 

@@ -1,0 +1,770 @@
+{
+ "kind": "sfx",
+ "batch": 4,
+ "source": "historical/assets/sfx/batch_04.py",
+ "source_sha256": "102766f12ccefd50465c677c8cb8b870bf98aa84b002696561e0b60b975342c1",
+ "sample_rate": 48000,
+ "reproduce": "python -m historical.audio.qa sfx 4",
+ "human_listen": "chưa duyệt",
+ "count": 29,
+ "auto_pass": 29,
+ "items": {
+  "HC-SFX-064": {
+   "name": "Chuông đồng hai âm, 12 cao độ",
+   "dur": 4.307,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -16.25,
+   "rms_dbfs": -21.99,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -92.3,
+    -92.3
+   ],
+   "pcm_sha256": "6e137b2ae7aaf7aea38fd28c89f92e4c2b37941e07c9f0ef010c0d93c2b0675b",
+   "nearest": {
+    "id": "HC-SFX-017",
+    "db": 7.87
+   },
+   "preview": "historical/previews/sfx/HC-SFX-064.ogg",
+   "preview_sha256": "914adc9fe4ac1b19998802b046e4e4f8f9794ba026f2eeeb5885985213cf937b",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-065": {
+   "name": "Đầm nước, vịt trời, gió qua sen khô",
+   "dur": 22.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -30.33,
+   "rms_dbfs": -34.94,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -34.7,
+    -30.6
+   ],
+   "pcm_sha256": "c32ab49d34c4a17f786b00d4f8ec19ba174f365d38afad61e4cde35072fbbc8d",
+   "nearest": {
+    "id": "HC-SFX-028",
+    "db": 4.06
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.02,
+    "level_step_db": 4.08,
+    "usual_step_db": 6.99
+   },
+   "preview": "historical/previews/sfx/HC-SFX-065.ogg",
+   "preview_sha256": "9f7783a45aea98c4fa70ddfe113d4ef987d8b22b264d35f2973b40a3007bbf37",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-066": {
+   "name": "Công trường đào đất nghìn người, nghe xa và gần",
+   "dur": 24.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -26.22,
+   "rms_dbfs": -29.37,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -34.7,
+    -30.8
+   ],
+   "pcm_sha256": "60e5e3af23a95e15fd3d6e7252743f529cf6e6863d2b590734828c0e7eff3d3d",
+   "nearest": {
+    "id": "HC-SFX-028",
+    "db": 3.6
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.03,
+    "level_step_db": -0.04,
+    "usual_step_db": 3.43
+   },
+   "preview": "historical/previews/sfx/HC-SFX-066.ogg",
+   "preview_sha256": "570b884c8f81b1539a81f97e0460e6663b726db4fbd2a0d1ab623f2e5f88f692",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-067": {
+   "name": "Trống thăng đường và tiếng thẻ đặt xuống",
+   "dur": 5.994,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -22.24,
+   "rms_dbfs": -26.69,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -109.5,
+    -109.5
+   ],
+   "pcm_sha256": "799e127b09aaefcf9519143b4123cd4d450c8cddf32d5e082317e0082c58a1fd",
+   "nearest": {
+    "id": "HC-SFX-010",
+    "db": 4.89
+   },
+   "preview": "historical/previews/sfx/HC-SFX-067.ogg",
+   "preview_sha256": "85218309d9c95b1e9f9d4f97019d8259a6586994b2558824b3ffa7bd06e600ff",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-068": {
+   "name": "Trống chiều mười hồi và mưa trên mái cổng",
+   "dur": 20.996,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -24.01,
+   "rms_dbfs": -27.26,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -168.4
+   ],
+   "pcm_sha256": "799b92f37fea534d7dba74266d3456a8643d9b7b23c138d3275f1bc71dffc14e",
+   "nearest": {
+    "id": "HC-SFX-088",
+    "db": 5.1
+   },
+   "preview": "historical/previews/sfx/HC-SFX-068.ogg",
+   "preview_sha256": "c387aedc787e0b1e36d6531bd7e3285886891598dbfb94f976bbd2fb41bb431d",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-069": {
+   "name": "Tiếng đá trườn, đá nứt và tường đổ xa",
+   "dur": 8.598,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -23.52,
+   "rms_dbfs": -25.59,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -153.8,
+    -150.2
+   ],
+   "pcm_sha256": "6b1beec0d9b5155817f2a511b555575cef1079b41f8481bb694d845e080b6a1c",
+   "nearest": {
+    "id": "HC-SFX-037",
+    "db": 4.82
+   },
+   "preview": "historical/previews/sfx/HC-SFX-069.ogg",
+   "preview_sha256": "b837b2857ae087ff4dcf85c53f0dc0b1a4aebad029f11998c11a223889b232d9",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-070": {
+   "name": "Thành phố trống, gió qua khung cửi, mèo kêu",
+   "dur": 24.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -21.52,
+   "rms_dbfs": -26.81,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -29.8,
+    -32.4
+   ],
+   "pcm_sha256": "ba6c7c1cc8f23fab397be107f6a4baa1308080220e316ad93a2c2249ce47edfe",
+   "nearest": {
+    "id": "HC-SFX-086",
+    "db": 3.43
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.05,
+    "level_step_db": 1.23,
+    "usual_step_db": 4.1
+   },
+   "preview": "historical/previews/sfx/HC-SFX-070.ogg",
+   "preview_sha256": "a97f2844c8d0a25b6051bd5eddab7a5f2f48ee74ef60d0d8c6ee246d246652e6",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-071": {
+   "name": "Hơi thở nhiều người trong tối, đếm được",
+   "dur": 24.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -18.03,
+   "rms_dbfs": -24.8,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -31.0,
+    -31.0
+   ],
+   "pcm_sha256": "a9fddcf5325bab6fef5e27f71ac714d7e7487844b7d9ed82b1fdd5f9a284090c",
+   "nearest": {
+    "id": "HC-SFX-019",
+    "db": 5.82
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.01,
+    "level_step_db": -4.46,
+    "usual_step_db": 17.02
+   },
+   "preview": "historical/previews/sfx/HC-SFX-071.ogg",
+   "preview_sha256": "0160c3e64b61d78e0b67d05229f7b4054f3af2ee25498fb5bc62c1b1b53ec87d",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-072": {
+   "name": "Tì bà, sáu ngón gảy và tiếng lụa ướt",
+   "dur": 5.885,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -18.58,
+   "rms_dbfs": -24.09,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -105.1,
+    -105.1
+   ],
+   "pcm_sha256": "53c2cd3bfec4ac200d481a2dfa08cc6c205e38d5339d19f7b5684127560c9994",
+   "nearest": {
+    "id": "HC-SFX-083",
+    "db": 5.97
+   },
+   "preview": "historical/previews/sfx/HC-SFX-072.ogg",
+   "preview_sha256": "75cad0a00dc5471188e08e48c3fa1ae4f01d089969b2c65039065144b6506e21",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-073": {
+   "name": "Giấy cũ, sách rơi, ngọn lửa xa",
+   "dur": 8.04,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -25.98,
+   "rms_dbfs": -30.47,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -164.8
+   ],
+   "pcm_sha256": "a0f5f8006fa0c21cdfa79a5ca854d83810759ec309ea599cd13473282a23b3da",
+   "nearest": {
+    "id": "HC-SFX-039",
+    "db": 3.64
+   },
+   "preview": "historical/previews/sfx/HC-SFX-073.ogg",
+   "preview_sha256": "7bb18552f839690a315fcfe24fd6febf02fc4b7e60aa1f6f9ffbe46a4be8fef5",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-074": {
+   "name": "Cát hát, dây da kẽo kẹt, sa mạc im",
+   "dur": 26.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -23.68,
+   "rms_dbfs": -26.24,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -22.7,
+    -22.7
+   ],
+   "pcm_sha256": "798c34badd95eeb7bcf7b089aedfe93084a90783e9b09575aa079cc8aac1ab67",
+   "nearest": {
+    "id": "HC-SFX-068",
+    "db": 5.72
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.0,
+    "level_step_db": 6.53,
+    "usual_step_db": 3.92
+   },
+   "preview": "historical/previews/sfx/HC-SFX-074.ogg",
+   "preview_sha256": "2c8cb857b90fc719478013596cea7e516ab710feda154923487e12130daa2286",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-075": {
+   "name": "Gió qua vách hang và giấy cuộn cọ nhau",
+   "dur": 22.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -21.72,
+   "rms_dbfs": -25.31,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -18.7,
+    -15.8
+   ],
+   "pcm_sha256": "deb1c09c9f51f91f1711e4bfd4fe921ad2275e79a8a105d716e0c8420edd2657",
+   "nearest": {
+    "id": "HC-SFX-074",
+    "db": 5.85
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.09,
+    "level_step_db": 0.14,
+    "usual_step_db": 2.05
+   },
+   "preview": "historical/previews/sfx/HC-SFX-075.ogg",
+   "preview_sha256": "374fab6fd7328b4749f830ec4e1f9b3924a9dbd275b0e6d1d175c85c57d917db",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-076": {
+   "name": "Que xương trên vỏ cây, khung cửi, băng nứt",
+   "dur": 7.831,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -27.27,
+   "rms_dbfs": -31.4,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -160.4
+   ],
+   "pcm_sha256": "0e4fc9ff5c8d4fdc065ae473f4d58e4ac28eb8b2aba73199606926ab3f52ca9c",
+   "nearest": {
+    "id": "HC-SFX-087",
+    "db": 4.0
+   },
+   "preview": "historical/previews/sfx/HC-SFX-076.ogg",
+   "preview_sha256": "5f5ce00f24458f3f6dfede19cdc8006a34465c50c9c5bae9c9e4f5a7d5a57e42",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-077": {
+   "name": "Mõ gỗ lách cách từ xa, chuông nhà nguyện",
+   "dur": 26.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -28.21,
+   "rms_dbfs": -34.91,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -47.7,
+    -46.0
+   ],
+   "pcm_sha256": "d4d38d68f18360e9007c991d57bc055d95613e264be0c406b0943a2f7a23550d",
+   "nearest": {
+    "id": "HC-SFX-009",
+    "db": 6.97
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.02,
+    "level_step_db": 2.86,
+    "usual_step_db": 14.12
+   },
+   "preview": "historical/previews/sfx/HC-SFX-077.ogg",
+   "preview_sha256": "cd64619f620a02431a47d3dcdc7dd59528897eb02b582fd0c590f83488dd1a86",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-078": {
+   "name": "Mõ làng, tiếng bào gỗ, trống đình",
+   "dur": 9.288,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -20.41,
+   "rms_dbfs": -24.25,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -104.5,
+    -104.5
+   ],
+   "pcm_sha256": "34382d33473ed4a24611ea8340f6ed15dcce0b745e0fc2cc64f6c9044a0ca7a9",
+   "nearest": {
+    "id": "HC-SFX-083",
+    "db": 4.19
+   },
+   "preview": "historical/previews/sfx/HC-SFX-078.ogg",
+   "preview_sha256": "d287e78f6fb18c8454afda800f4aa11de002dc03ae9a95c56f5793c9b0d688aa",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-079": {
+   "name": "Giày đinh trên băng, quai da kẽo kẹt, gió khe núi",
+   "dur": 20.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -30.05,
+   "rms_dbfs": -35.71,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -28.9,
+    -32.6
+   ],
+   "pcm_sha256": "7e24a5d65b343efef7e64e9240d0e7d188897fcf7069dfc0138d83acb56ebce5",
+   "nearest": {
+    "id": "HC-SFX-034",
+    "db": 4.1
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.01,
+    "level_step_db": -6.36,
+    "usual_step_db": 16.38
+   },
+   "preview": "historical/previews/sfx/HC-SFX-079.ogg",
+   "preview_sha256": "140a9d79e3ab9c7fcd11094630dae7c7f80185de2976dccaaa4974c6da6b0419",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-080": {
+   "name": "Búa nhỏ gõ đồng, quạ, gió qua cành lê",
+   "dur": 24.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -25.69,
+   "rms_dbfs": -32.5,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -30.5,
+    -38.6
+   ],
+   "pcm_sha256": "94fc1533c096ad1cdd1b5a67e3794cf3a8fb10a63963f0dd97f7dd30e68b7b18",
+   "nearest": {
+    "id": "HC-SFX-045",
+    "db": 6.65
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.02,
+    "level_step_db": 0.79,
+    "usual_step_db": 13.51
+   },
+   "preview": "historical/previews/sfx/HC-SFX-080.ogg",
+   "preview_sha256": "d0057fea28d44b94781b070f40971311bcfd0ef53fc9bba215090d75a491d2f3",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-081": {
+   "name": "Guốc gỗ dậm tuyết, chuông cửa tiệm, tiếng gỗ gãy sau tường",
+   "dur": 5.562,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -22.67,
+   "rms_dbfs": -29.89,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -142.4,
+    -142.4
+   ],
+   "pcm_sha256": "0307a3575de1b7d77993780d4f3ba1ce8ef45d55609c2f201cfa516dfbec45ed",
+   "nearest": {
+    "id": "HC-SFX-085",
+    "db": 3.94
+   },
+   "preview": "historical/previews/sfx/HC-SFX-081.ogg",
+   "preview_sha256": "a8d282a12940d6880698cc8beec3094e210fc9f59be11534226395e0537c9c74",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-082": {
+   "name": "Sóng vỗ rạn, mái chèo nhỏ giọt, giọng hát vang qua nước",
+   "dur": 28.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -21.21,
+   "rms_dbfs": -24.24,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -29.2,
+    -23.9
+   ],
+   "pcm_sha256": "c71398e11b72be01b6c20c6783c5592265bf944cae5d6a0556e5be6ba3de607d",
+   "nearest": {
+    "id": "HC-SFX-031",
+    "db": 3.04
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.07,
+    "level_step_db": 1.97,
+    "usual_step_db": 3.71
+   },
+   "preview": "historical/previews/sfx/HC-SFX-082.ogg",
+   "preview_sha256": "177fc9c81846c862a244364bda0266de78fe536f7358fbff43db41d5097fc242",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-083": {
+   "name": "Tiếng bào dài, vồ gỗ, guốc gỗ, dây đàn lên",
+   "dur": 9.65,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -25.8,
+   "rms_dbfs": -30.13,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -159.6
+   ],
+   "pcm_sha256": "4d90e5e27dc89133363d70377e4dba7e5334e791a1759042e0b987757b66b660",
+   "nearest": {
+    "id": "HC-SFX-078",
+    "db": 4.19
+   },
+   "preview": "historical/previews/sfx/HC-SFX-083.ogg",
+   "preview_sha256": "4da9fc1237356619d2cb4e6e82abc5d2b7c7aeafde80dd6c342e996ac185910f",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-084": {
+   "name": "Tiếng kim, rè, nổ lách tách, hơi thở sát loa",
+   "dur": 16.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -33.46,
+   "rms_dbfs": -37.42,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -30.5,
+    -31.7
+   ],
+   "pcm_sha256": "9e5a259bf4e0cbf411151fccb5dd9afb7dca8795bf044b573e94113e5ab7c0d7",
+   "nearest": {
+    "id": "HC-SFX-065",
+    "db": 5.89
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.28,
+    "level_step_db": -0.61,
+    "usual_step_db": 4.89
+   },
+   "preview": "historical/previews/sfx/HC-SFX-084.ogg",
+   "preview_sha256": "69103b4e4244b5a46304cb8bdbd1878ec34c3d0e9d0e663940c7182187864e06",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-085": {
+   "name": "Gạo đổ vào nồi, mái dầm, đòn gánh nhún",
+   "dur": 8.43,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -20.46,
+   "rms_dbfs": -24.9,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -148.4,
+    -145.8
+   ],
+   "pcm_sha256": "6850d33db4f517df65fe2c313e55e217fc5ed9a373e230fb38178e4b69769629",
+   "nearest": {
+    "id": "HC-SFX-081",
+    "db": 3.94
+   },
+   "preview": "historical/previews/sfx/HC-SFX-085.ogg",
+   "preview_sha256": "8b48228a2b52017ce62b0d8d67268d5374f8da76379a484d1df6998d0e6e20ee",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-086": {
+   "name": "Bùn rút chân, ếch, gió mistral",
+   "dur": 22.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -21.5,
+   "rms_dbfs": -25.22,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -29.1,
+    -28.5
+   ],
+   "pcm_sha256": "5eac0be284bdba290367fd56d3e7eb5958e14401fcb1b423944795581c200b62",
+   "nearest": {
+    "id": "HC-SFX-070",
+    "db": 3.43
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.07,
+    "level_step_db": -4.94,
+    "usual_step_db": 9.56
+   },
+   "preview": "historical/previews/sfx/HC-SFX-086.ogg",
+   "preview_sha256": "97b73f7c42a500f3032e45648f0815e4737aa82d79ffe239ae6add8ddd649c67",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-087": {
+   "name": "Bước chân vang phòng lớn, băng rơi từ trần, máy đếm nhịp phát thanh",
+   "dur": 9.668,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -25.35,
+   "rms_dbfs": -30.92,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -167.5
+   ],
+   "pcm_sha256": "8a1f133808aee843770314c47023d856993f108fb75cec5badcf90163cd6ee75",
+   "nearest": {
+    "id": "HC-SFX-076",
+    "db": 4.0
+   },
+   "preview": "historical/previews/sfx/HC-SFX-087.ogg",
+   "preview_sha256": "249cee40aae4a6569e6c5c018ab393d61cc7a8c2e98f7c5ab5f8f85f0b586583",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-088": {
+   "name": "Tay miết giấy, còi ca, sấm xa",
+   "dur": 26.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -19.63,
+   "rms_dbfs": -23.69,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -21.5,
+    -22.7
+   ],
+   "pcm_sha256": "8766b47120c1899b3ae6148ae30da7dd44a1640da00be45399c9097a6c46d69c",
+   "nearest": {
+    "id": "HC-SFX-068",
+    "db": 5.1
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.15,
+    "level_step_db": -0.01,
+    "usual_step_db": 4.44
+   },
+   "preview": "historical/previews/sfx/HC-SFX-088.ogg",
+   "preview_sha256": "1f71aa270e39812bb99cdf29d088fcb7c6192b451d0d0f98ff5456a82c89249b",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-089": {
+   "name": "Máy khâu, dép lê, tiếng rao ngõ",
+   "dur": 24.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -28.18,
+   "rms_dbfs": -32.85,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -39.2,
+    -30.0
+   ],
+   "pcm_sha256": "a32898a582343d22fe6fd2e57a25f9338be8389bf9007c10ad662e6cef196d98",
+   "nearest": {
+    "id": "HC-SFX-036",
+    "db": 4.44
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.04,
+    "level_step_db": -6.4,
+    "usual_step_db": 10.74
+   },
+   "preview": "historical/previews/sfx/HC-SFX-089.ogg",
+   "preview_sha256": "09eb27f4fa0d7fed58b2ec1ed1f10f7e1139cc80c268084f14bb4eeca7a56bc5",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-090": {
+   "name": "Guốc giày trên tuyết khô, lửa nổ tí tách, chuông tay",
+   "dur": 7.148,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -29.38,
+   "rms_dbfs": -35.79,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -154.2
+   ],
+   "pcm_sha256": "323ed8c2c2a693ddc901c4d1c3f44c9e4918d1dd0dc562444a3e88381b7473bf",
+   "nearest": {
+    "id": "HC-SFX-047",
+    "db": 5.76
+   },
+   "preview": "historical/previews/sfx/HC-SFX-090.ogg",
+   "preview_sha256": "aa07adccca6c07d97a469013359991ab5a0ca209767a4671efcf7dc907afdd7b",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-091": {
+   "name": "Còi tàu xa, dây thừng, hành rơi lăn trên ván",
+   "dur": 8.025,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -29.75,
+   "rms_dbfs": -35.2,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -168.5,
+    -164.2
+   ],
+   "pcm_sha256": "cfca069998dfc98462278439d56df1d072e95812a725a86dd66ab08ac4eac4ed",
+   "nearest": {
+    "id": "HC-SFX-067",
+    "db": 5.75
+   },
+   "preview": "historical/previews/sfx/HC-SFX-091.ogg",
+   "preview_sha256": "1ef0d7978a1e69620707d5afd99cb662d6d392e8f9783fd781c265d9f847d5c5",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-092": {
+   "name": "Giấy phơi lao xao, giọt nước, máy xúc xa",
+   "dur": 24.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -33.23,
+   "rms_dbfs": -37.58,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -38.3,
+    -34.9
+   ],
+   "pcm_sha256": "e0cc8aa38cd168319c226b7875c5fbe02c0ee4161211df931fa2a1696d658bb7",
+   "nearest": {
+    "id": "HC-SFX-073",
+    "db": 5.27
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.01,
+    "level_step_db": -1.18,
+    "usual_step_db": 5.92
+   },
+   "preview": "historical/previews/sfx/HC-SFX-092.ogg",
+   "preview_sha256": "8e36e099e002a7d7048b0538bf0eb267524e4c28d566ca159f8458d66a3edeff",
+   "issues": [],
+   "auto": "đạt"
+  }
+ }
+}

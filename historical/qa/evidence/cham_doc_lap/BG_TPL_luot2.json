@@ -1,0 +1,236 @@
+{
+ "nguoi_cham": "tác nhân chấm độc lập, không phải người làm ra tài sản",
+ "cach": "Chấm lại 26 bối cảnh và 11 mẫu cảnh đã sửa sau lượt 1. BG xem ảnh tĩnh, TPL xem dải khung 0,5 s; chưa nghe.",
+ "luot": 2,
+ "tom_tat": {
+  "so_ma": 37,
+  "tb_luot1": 82.2,
+  "tb_luot2": 86.2,
+  "chan": [],
+  "duoi_70": []
+ },
+ "diem": [
+  {
+   "id": "HC-BG-033",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Người ở mark 'quan' đã sạch, trống lùi xuống mép đáy. Góc dưới phải khung mặc định còn mẩu trống vàng, nhỏ."
+  },
+  {
+   "id": "HC-BG-034",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Mark 'lo' sạch, lò và khuôn đọc rõ. Cột ở khoảng x=800 che nửa người nếu đứng giữa 'lo' và 'khuon' (không phải mark)."
+  },
+  {
+   "id": "HC-BG-035",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Bếp lửa, chõ, củi đều rõ; bốn mark không bị che."
+  },
+  {
+   "id": "HC-BG-037",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Sen đã lùi ra sau người, hai mark sạch, tầng nước và bờ tách lớp tốt."
+  },
+  {
+   "id": "HC-BG-038",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Cán mai đứng cạnh người, không cắt mặt nữa. Còn vệt mờ nhỏ ở đáy khung và góc phải khi máy z.8."
+  },
+  {
+   "id": "HC-BG-042",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Cổng và tường mưa kín, hết dải trắng, đen ở mark 'cong'. Khoảng nhìn qua cổng hơi trống."
+  },
+  {
+   "id": "HC-BG-043",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Mark 'cua' thấy trọn người, có viền sáng. Góc này vẫn rất tối, vách giữa còn đọc như cột."
+  },
+  {
+   "id": "HC-BG-059",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Đá thô, hốc to nhỏ khác nhau nên đã ra vách hang; đỉnh cồn ban đêm đã tối. Ở cỡ nhỏ hàng cửa vòm dưới cùng vẫn hơi giống tường nhà."
+  },
+  {
+   "id": "HC-BG-062",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Dây chão không còn cắt qua mặt, các mark sạch."
+  },
+  {
+   "id": "HC-BG-063",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Đồi và đồng ban đêm đã ăn màu đêm, bản ngày giữ được chiều sâu."
+  },
+  {
+   "id": "HC-BG-066",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Nước xanh có vệt sóng nên đọc ngay là sông, cầu khỉ rõ. Bóng cầu còn nhạt, nước xanh hơi rời với trời cam."
+  },
+  {
+   "id": "HC-BG-068",
+   "diem": 91,
+   "muc": "ổn",
+   "ly_do": "Đường đèn chữ chi trên núi tuyết rất rõ, ba mark sạch ở mọi cỡ máy đã thử."
+  },
+  {
+   "id": "HC-BG-070",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Cửa kín phông tuyết, đoàn gùi ngoài cửa rõ, tương phản ấm lạnh tốt."
+  },
+  {
+   "id": "HC-BG-071",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Ruộng ban đêm đã ăn màu. Còn hai cọc rào mờ chạm chân người ở mark 'cua', trăng chạm cột ăng ten."
+  },
+  {
+   "id": "HC-BG-072",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Khung cửa còn đứng giữa đất hố nước, một cây ra lá: rõ ý, các mark sạch."
+  },
+  {
+   "id": "HC-BG-073",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Phố hồi bậc thang kín hết ô kính. Tháp xa bị cắt đỉnh ở cỡ MS nên thành một dải xám."
+  },
+  {
+   "id": "HC-BG-078",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Xưởng mộc nhìn ra đồng, mark sạch. Mảng xám mờ lớn ở góc phải trên mark 'hien' chưa rõ là vật gì."
+  },
+  {
+   "id": "HC-BG-081",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Loa thu âm lớn, rèm nỉ, cửa sổ tuyết: nhận ra ngay; bốn mark sạch."
+  },
+  {
+   "id": "HC-BG-084",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Bờ sông đêm đã tối đúng, dương xỉ rời mark 'ghe'. Dùng thêm look đêm thì thuyền hơi chìm."
+  },
+  {
+   "id": "HC-BG-087",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Ruộng đầm, ngựa trắng, cò đều rõ; cả bốn mùa dùng được. Lau mờ cắt trước ngựa ở mark 'bo_phai', không che người."
+  },
+  {
+   "id": "HC-BG-091",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Nóc và kèo kín ở z1 và z.8. Tờ giấy lớn treo trái khiến phòng nghiêng về xưởng giấy; ban đêm bỏ giấy thì hơi trống."
+  },
+  {
+   "id": "HC-BG-098",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Chân tường đứng trên bến, xác tàu nghiêng có ống khói nằm đúng mặt nước. Còn dải trắng cong như dây trên mặt bến."
+  },
+  {
+   "id": "HC-BG-103",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Phố nhà gạch liền dãy, đèn tắt và vạch trắng đúng thời; đêm, trời đỏ, đèn sáng lại và ngày đều rõ."
+  },
+  {
+   "id": "HC-BG-104",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Người nằm ngủ nay có đầu, tóc, chăn rõ nên không còn đọc thành cừu hay hoa. Ở hàng xa vẫn hơi dày."
+  },
+  {
+   "id": "HC-BG-119",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Cầu tàu nay có ván, cọc, dây nên không còn giống mái rơm; bản đêm tốt. Bảng trống che bớt nhà khi đứng ở 'bien'."
+  },
+  {
+   "id": "HC-BG-120",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Bản đêm có trời xanh thẫm, dây đèn, quầng trước cửa. Quầng sáng phủ lên cánh cửa hơi như sương, chưa ra đèn."
+  },
+  {
+   "id": "HC-TPL-013",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Thư nâng ngang ngực, trọn trong khung; chữ nằm trên các đầu cờ. Còn dòng đầu rớt một chữ 'sương.' và đè nhẹ lên mây."
+  },
+  {
+   "id": "HC-TPL-020",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Đã thấy nguyên nhân: bát súp đổ, vết loang. Bát nằm nghiêng 90 độ mà súp vẫn nguyên trong lòng bát; đuôi tĩnh còn khoảng 2,5 s."
+  },
+  {
+   "id": "HC-TPL-021",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Cú cận sạch chỏm đầu đoàn xa, hai mặt trọn. Đoạn đi xa đầu và cuối vẫn ít đổi, vài người trong đoàn chồng nhau."
+  },
+  {
+   "id": "HC-TPL-024",
+   "diem": 76,
+   "muc": "nên sửa",
+   "ly_do": "Hết cắt mắt, hàng người chứng đẹp. Nhưng que đi từ găng lên dưới cằm và miệng người bệnh (thấy ở khung 5,4-5,6 s và 7,1 s; cú cận 3,9-4,1 s cũng chỉ có cổ tay áo chạm tay), thứ chạm tay cô là cổ tay áo, nên đọc thành chọc que vào miệng. Xoay que để ĐẦU que chạm mu bàn tay. Lượt 1 bỏ sót lỗi này."
+  },
+  {
+   "id": "HC-TPL-025",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Chuỗi ABAB trong kho và ngoài tuyết: cử chỉ nối đúng qua ba nhát cắt, hai mặt hướng vào nhau, tắt tiếng vẫn hiểu. Dạng nối hai nơi khác bối cảnh cũng chạy."
+  },
+  {
+   "id": "HC-TPL-027",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Đo lại: diện tích chớp quá 3 lần/giây từ 56,7% còn 0,1% khung (bản cũ và mới, cùng phép đo). Bốn mùa, vạch đếm, người lớn vắng dần đọc rõ. Bóng giàn cầu vẫn che mặt người trong 0,5-1 s quanh mỗi nhát cắt."
+  },
+  {
+   "id": "HC-TPL-029",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Có thìa, tay ở mức bát, mặt ai cũng rõ lúc nói; ghế trống nằm giữa khung. Khoảng 4 s cuối gần như tĩnh."
+  },
+  {
+   "id": "HC-TPL-030",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Hai bên hai màu sáng nên tắt tiếng vẫn ra hai người hai phía. Vách sọc xanh dễ đọc thành rèm; chân tường và sàn chạy liền hai bên; vệt sáng cong trên sàn thừa."
+  },
+  {
+   "id": "HC-TPL-031",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Lê luôn có tay đỡ, mặt bà trọn khung, vòng chuyền tay khép lại ở thùng gỗ. Hai mép khung thỉnh thoảng cắt nửa mặt người chờ."
+  },
+  {
+   "id": "HC-TPL-039",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Đã có bóng người đứng ở tiền cảnh nhìn vào tủ, thẻ gỗ rõ. Khách đi vẫn qua sau tủ; 8,3-9,6 s hai bóng đen chồng nhau thành một khối; phòng vẫn nghiêng về thư viện."
+  },
+  {
+   "id": "HC-TPL-040",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Có bút trong tay, hàng chấm không còn chạm đèn, ý dừng bút đọc được. Khung tối, nửa phải trống; 9,5-14,6 s ít đổi."
+  }
+ ]
+}

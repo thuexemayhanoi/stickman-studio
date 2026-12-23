@@ -1,6 +1,8 @@
 """Nhân vật lõi 001–022: lính thợ và dân thường Thế chiến I, nửa đầu bộ Hàm Đan."""
 from ...core import parts as P
 from ...core.registry import asset
+from . import kit_ao as A
+from . import kit_su as U
 
 KAKI, KAKI_DAM, GIAY = '#a08c5e', '#6e6247', '#33291f'
 
@@ -91,7 +93,7 @@ def tho_a():
     c = '#5a5648'
     return dict(build=dict(h=1.03, head=.110, torso=.280, shoulder=.074, arm_w=.036, leg_w=.038, long=1.16, wide=.92, jaw=.80, eye=.92, nose=1.35, brow_w=1.5, lip=1.05),
                 skin='#d6a878', sleeve=c, cuff=1.15, trouser='#3f3b35', shoe=GIAY, hair_c='#262020', gait='HC-MOT-018',
-                wear=[('trunk', P.torso, dict(c=c, chest=.072, waist=.064, hip=.068)), ('skirt', P.skirt, dict(c=c, length=.335, top=.066, flare=.080, folds=2, slit=True)), ('trunk', P.buttons, dict(c='#8d8466', n=4, v=.014, lo=.02)),
+                wear=[('trunk', P.torso, dict(c=c, chest=.072, waist=.071, hip=.072)), ('skirt', P.skirt, dict(c=c, length=.335, top=.071, flare=.026, folds=0, slit=True)), ('trunk', P.buttons, dict(c='#8d8466', n=4, v=.014, lo=.02)),
                       ('trunk', P.belt, dict(c='#3b3229', u=.12, half=.066, buckle='#9a8c63')), ('collar', P.lapel, dict(c='#6b6656', inner='#b9ab8c', depth=.24)), ('hair', P.cap_hair, dict(c='#262020', line=46, back=-.12)),
                       ('face', P.stubble, dict(c='#3a2f28', a=.20)), ('hat', P.felt_hat, dict(c='#7a6d53', band='#4b4232'))])
 
@@ -102,7 +104,7 @@ def tho_b():
     c = '#707b66'
     return dict(build=dict(h=.93, head=.126, neck=.022, torso=.300, thigh=.220, shin=.216, shoulder=.050, hip=.070, arm_w=.040, leg_w=.046, belly=.066, long=.96, wide=1.10, jaw=.96, eye=.90, nose=1.0, brow_w=1.0),
                 skin='#e0b484', blush='#d98a6a', sleeve=c, trouser='#4c463c', shoe=GIAY, hair_c='#241e1d', gait='HC-MOT-017',
-                wear=[('trunk', P.torso, dict(c=c, chest=.058, waist=.070, hip=.076)), ('skirt', P.skirt, dict(c=c, length=.120, top=.076, flare=.074, folds=1)), ('trunk', P.quilt, dict(c=c)),
+                wear=[('trunk', P.torso, dict(c=c, chest=.058, waist=.070, hip=.076)), ('skirt', P.skirt, dict(c=c, length=.120, top=.076, flare=.036, folds=0)), ('trunk', P.quilt, dict(c=c)),
                       ('hair', P.cap_hair, dict(c='#241e1d', line=54, back=.12, volume=1.015)), ('face', P.muffler, dict(c='#a8503f', wraps=3, high=-.22, tail=.17, w=.062))])
 
 
@@ -112,7 +114,7 @@ def tho_c():
     c = KAKI
     return dict(build=dict(h=.85, head=.138, neck=.040, torso=.262, shoulder=.056, arm_w=.040, leg_w=.040, hand=.018, long=.98, wide=.98, jaw=.70, eye=1.22, nose=.7, brow_w=.8, lip=.8),
                 skin='#ecc697', blush='#dc9474', sleeve='#8f8f78', cuff=1.55, trouser='#6a6a58', hem=1.25, shoe=GIAY, hair_c='#241d1c', gait='HC-MOT-017',
-                wear=[('trunk', P.torso, dict(c='#8f8f78', chest=.080, waist=.078, hip=.084)), ('skirt', P.skirt, dict(c='#8f8f78', length=.180, top=.080, flare=.094, folds=3)), ('trunk', P.buttons, dict(c='#55553f', n=4, v=.010)),
+                wear=[('trunk', P.torso, dict(c='#8f8f78', chest=.080, waist=.078, hip=.084)), ('skirt', P.skirt, dict(c='#8f8f78', length=.180, top=.082, flare=.050, folds=0)), ('trunk', P.buttons, dict(c='#55553f', n=4, v=.010)),
                       ('trunk', P.pockets, dict(c='#7f7f69', at=((.56, .044), (.56, -.040)), w=.044, h=.050)), ('collar', P.lapel, dict(c='#a3a38b', inner='#d8caa8', depth=.20)),
                       ('hair', P.cap_hair, dict(c='#241d1c', line=36, back=-.05, fringe=.5)), ('hat', P.flat_cap, dict(c='#5b4a3a', y=.40, k=1.30))])
 
@@ -189,7 +191,7 @@ def luu():
     c = '#a08a70'
     return dict(build=dict(h=.91, head=.120, neck=.040, torso=.268, shoulder=.056, hip=.060, arm_w=.030, leg_w=.036, hand=.022, hunch=13, age=.85, long=1.02, wide=.96, jaw=.78, eye=.92, nose=1.2, brow_w=.85, lip=.95),
                 skin='#d8a97b', sleeve=c, cuff=1.30, trouser='#5d5244', shoe='#4a3b2d', hair_c='#8d857c', brow_c='#5f564e', gait='HC-MOT-019',
-                wear=[('trunk', P.torso, dict(c=c, chest=.060, waist=.050, hip=.060)), ('skirt', P.skirt, dict(c=c, length=.345, top=.056, flare=.072, folds=2, hem='#6d5a47')), ('trunk', P.cross_collar, dict(c='#6d5a47', w=.024)),
+                wear=[('trunk', P.torso, dict(c=c, chest=.060, waist=.050, hip=.060)), ('skirt', A.vay, dict(c=c, dai=.425, eo=.052, hong=.062, loe=.074, nep=2, vien='#6d5a47')), ('trunk', P.cross_collar, dict(c='#6d5a47', w=.024)),
                       ('skirt', P.sash, dict(c='#6e4a3c', w=.036, half=.056, tail=.12)), ('skirt', P.basket, {}), ('hair', P.cap_hair, dict(c='#8d857c', line=54, back=-.16, volume=1.04)), ('hat', P.tall_wrap, dict(c='#7a5a66', h=.56, stripe='#b99aa0', y0=.74))])
 
 
@@ -205,14 +207,14 @@ def tao():
 
 
 @asset('HC-CHR-019', 'Quan Hứa: quan coi kho, áo rộng dần', era='CQ', base='HC-MOT-002',
-       basis='quan nhỏ thời Chiến Quốc: áo dài giao lĩnh tay rộng, mũ vải thấp buộc cằm; dáng áo rộng vì người gầy đi')
+       basis='quan nhỏ thời Chiến Quốc: áo dài giao lĩnh tay rộng, mũ quan tấm dẹt ngửa ra sau, quai buộc cằm; dáng áo rộng vì người gầy đi')
 def hua():
     c = '#4a4560'
     return dict(build=dict(h=1.12, head=.102, neck=.052, torso=.290, shoulder=.064, arm_w=.032, leg_w=.034, hand=.021, hunch=4, age=.60, long=1.22, wide=.86, jaw=.56, eye=.88, nose=1.45, brow_w=.95, lip=.85),
                 skin='#dfb88e', sleeve=c, cuff=1.2, trouser='#3d3947', shoe='#26211f', hair_c='#3b3432', gait='HC-MOT-024',
                 wear=[('far_arm', P.wide_sleeve, dict(side='f', c=c, drop=.085, lining='#8a4a3c')), ('trunk', P.torso, dict(c=c, chest=.070, waist=.066, hip=.074)), ('skirt', P.skirt, dict(c=c, length=.400, top=.070, flare=.100, folds=4, hem='#8a4a3c')),
                       ('trunk', P.cross_collar, dict(c='#8a4a3c', w=.028)), ('skirt', P.sash, dict(c='#2c2834', w=.040, half=.066, tail=.24)), ('hair', P.cap_hair, dict(c='#3b3432', line=54, back=-.04, volume=1.03)),
-                      ('face', P.wisp_beard, dict(c='#4b4340', length=.75)), ('hat', P.official_cap, dict(c='#25222a')), ('near_arm', P.wide_sleeve, dict(side='n', c=c, drop=.085, lining='#8a4a3c'))])
+                      ('face', P.wisp_beard, dict(c='#4b4340', length=.75)), ('hat', U.mu_quan, dict(c='#25222a', trim='#7d3b2f', toc='#3b3432', dai=.92, ban=.42, cao=.34)), ('near_arm', P.wide_sleeve, dict(side='n', c=c, drop=.085, lining='#8a4a3c'))])
 
 
 @asset('HC-CHR-020', 'Khuyển: người bán thịt vai rộng', era='CQ', base='HC-MOT-010',

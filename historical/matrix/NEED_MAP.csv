@@ -59,17 +59,17 @@ CHR,"Người chợ Hàm Dương, gánh hàng và khách mua",CQ-05,HC-CHR-055,m
 MOT,"Đọc dò từng thẻ, ngón tay lướt không chạm",CQ-05,HC-MOT-071,mở rộng
 MOT,Đám đông giả vờ không quan tâm rồi cùng ngoái lại,CQ-05,HC-MOT-072,mở rộng
 BG,Cửa chợ Hàm Dương treo mành thẻ tre cao hai tầng,CQ-05,HC-BG-040,mở rộng
-BG,"Phòng xâu thẻ trong phủ, vách ngăn giấy cỏ",CQ-05,HC-BG-041,mở rộng
+BG,"Phòng xâu thẻ trong phủ, vách khung gỗ căng lụa thô",CQ-05,HC-BG-041,mở rộng
 PRP,Mành thẻ tre khổng lồ có dây xâu,CQ-05,HC-PRP-048,mở rộng
-PRP,Hòm nghìn vàng có khóa đồng,CQ-05,HC-PRP-049,mở rộng
+PRP,Hòm nghìn vàng niêm dây lụa và đất sét,CQ-05,HC-PRP-049,mở rộng
 SFX,"Mành tre va gió, nghìn thẻ lách cách",CQ-05,HC-SFX-023,soát
 MUS,"Khúc hài chợ, phách tre và sáo ngắn",CQ-05,HC-MUS-025,mở rộng
-WPN,"Kích nghi lễ của lính gác hòm, cán quấn vải",CQ-05,HC-WPN-098,soát
+WPN,"Kích nghi lễ của lính gác hòm, cán quấn vải",CQ-05,HC-WPN-097,nối tay
 CAM,Đẩy máy từ mành thẻ khổng lồ vào một chữ,CQ-05,HC-CAM-021,mở rộng
 TPL,Mẫu cảnh nhiều người cùng thì thầm một bí mật,CQ-05,HC-TPL-015,mở rộng
 CHR,"Viên lại chép án, dao thẻ và túi mực",CQ-06,HC-CHR-056,mở rộng
 CHR,"Hai người lính Tần lấm bùn, một ngang một cao",CQ-06,HC-CHR-057,mở rộng
-CHR,"Quan huyện béo chân đau, ghế kê thấp",CQ-06,HC-CHR-058,mở rộng
+CHR,"Quan huyện béo chân đau, kỷ tựa thấp",CQ-06,HC-CHR-058,mở rộng
 MOT,"Cãi nhau chỉ tay, bước lên bước xuống nhịp đôi",CQ-06,HC-MOT-073,mở rộng
 BG,"Huyện đình ngày mưa, bậc đá và mái hiên",CQ-06,HC-BG-042,mở rộng
 BG,Buồng giam hai ngăn có khe chung,CQ-06,HC-BG-043,mở rộng
@@ -79,7 +79,7 @@ PRP,"Dép rơm, thẻ tên và lược gỗ",CQ-06,HC-PRP-051,mở rộng
 VFX,Rối bóng cho lời khai mâu thuẫn,CQ-06,HC-VFX-033,mở rộng
 SFX,Trống thăng đường và tiếng thẻ đặt xuống,CQ-06,HC-SFX-067,mở rộng
 MUS,"Khúc điều tra, đàn trầm và gõ gỗ",CQ-06,HC-MUS-026,mở rộng
-WPN,"Giá giáo trước huyện đình, chỉ làm nền",CQ-06,HC-WPN-106,soát
+WPN,"Giá giáo trước huyện đình, chỉ làm nền",CQ-06,HC-WPN-105,nối tay
 TPL,"Mẫu cảnh lời khai, người kể trước rối bóng",CQ-06,HC-TPL-016,mở rộng
 CHR,"Người gác cổng mũ lệch, bó phù gỗ",CQ-07,HC-CHR-059,mở rộng
 CHR,"Ông lão chân quấn vải, thắt lưng bằng dây rơm",CQ-07,HC-CHR-060,mở rộng
@@ -93,17 +93,17 @@ PRP,Đai lưng xếp thành hình thành lũy,CQ-07,HC-PRP-053,mở rộng
 VFX,Mưa lớn nhiều lớp và vũng nước loang,CQ-07,HC-VFX-034,mở rộng
 SFX,Trống chiều mười hồi và mưa trên mái cổng,CQ-07,HC-SFX-068,mở rộng
 MUS,"Khúc chờ đợi, trống da và sáo trúc nhát gừng",CQ-07,HC-MUS-027,mở rộng
-WPN,"Mộc gỗ xếp chân tường, giáo dựng hàng, không ai dùng",CQ-07,HC-WPN-099,soát
+WPN,"Mộc gỗ xếp chân tường, giáo dựng hàng, không ai dùng",CQ-07,HC-WPN-098,nối tay
 TPL,"Mẫu cảnh đếm ngày chờ, cùng một khung hình đổi ánh sáng",CQ-07,HC-TPL-017,mở rộng
 CHR,"Thợ đá Đại Việt cởi trần đóng khố, khăn đầu rìu",MED-01,HC-CHR-062,mở rộng
 CHR,"Dân làng gánh trắng ban đêm, 8 dáng",MED-01,HC-CHR-063,mở rộng
 MOT,"Kéo khối đá trên con lăn, tốp mười người",MED-01,HC-MOT-076,mở rộng
-MOT,Gánh tiểu sành rón rén qua ruộng đêm,MED-01,HC-MOT-077,mở rộng
+MOT,Gánh hũ cốt rón rén qua ruộng đêm,MED-01,HC-MOT-077,mở rộng
 BG,"Chân tường thành đá đang xây, giàn tre và đường đất đắp",MED-01,HC-BG-046,mở rộng
 BG,Cánh đồng đêm có lửa ma trơi xa,MED-01,HC-BG-047,mở rộng
 BG,Mỏ đá núi An Tôn với vách đục dở,MED-01,HC-BG-048,mở rộng
 PRP,"Khối đá vôi hai mươi tấn, con lăn gỗ và bi đá",MED-01,HC-PRP-054,mở rộng
-PRP,Tiểu sành đựng xương phủ vải điều,MED-01,HC-PRP-055,mở rộng
+PRP,Hũ cốt bằng sành phủ vải điều,MED-01,HC-PRP-055,mở rộng
 VFX,Sương đất thấp và bụi tường sụp,MED-01,HC-VFX-035,mở rộng
 SFX,"Tiếng đá trườn, đá nứt và tường đổ xa",MED-01,HC-SFX-069,mở rộng
 MUS,Khúc ma đêm chuyển thành khúc chèo đưa linh,MED-01,HC-MUS-028,mở rộng
@@ -191,7 +191,7 @@ SFX,"Que xương trên vỏ cây, khung cửi, băng nứt",MED-07,HC-SFX-076,m�
 MUS,"Đàn gusli, một điệu bốn cách kể",MED-07,HC-MUS-034,mở rộng
 TPL,"Mẫu cảnh ghép mảnh, nghĩa cả câu thay đổi",MED-07,HC-TPL-023,mở rộng
 CHR,"Bà quản nhà tạp dề trắng, chìa khóa bên hông",MED-08,HC-CHR-082,mở rộng
-CHR,"Thầy thuốc trung cổ, cặp da, một tay găng",MED-08,HC-CHR-083,mở rộng
+CHR,"Thầy thuốc trung cổ, túi da rút dây, một tay găng",MED-08,HC-CHR-083,mở rộng
 CHR,"Nhóm người trốn, chín dáng khác nhau",MED-08,HC-CHR-084,mở rộng
 MOT,"Tập đi đứng giả bệnh, sai rồi sửa, không giễu",MED-08,HC-MOT-087,mở rộng
 MOT,"Kiểm tra cảm giác bằng lông chim, nhắm mắt",MED-08,HC-MOT-088,mở rộng
@@ -246,7 +246,7 @@ VFX,"Tuyết bay ngang quầng đèn bão, hơi thở trắng",WW1-03,HC-VFX-044
 SFX,"Giày đinh trên băng, quai da kẽo kẹt, gió khe núi",WW1-03,HC-SFX-079,mở rộng
 MUS,"Bài hát lao động nữ hợp xướng thì thầm, không nhạc cụ",WW1-03,HC-MUS-038,mở rộng
 CHR,"Thợ Hoa mũ da vạt tai, áo bông tay dài",WW1-04,HC-CHR-092,mở rộng
-CHR,"Chủ trại Flanders mũ nồi, bản trẻ và bản già",WW1-04,HC-CHR-093,mở rộng
+CHR,"Chủ trại Flanders mũ lưỡi trai vải, bản trẻ và bản già",WW1-04,HC-CHR-093,mở rộng
 CHR,Cô sinh viên 1975 tóc ngắn áo len rộng,WW1-04,HC-CHR-094,mở rộng
 MOT,"Khắc chữ lên đồng, gõ nhẹ, thổi mạt",WW1-04,HC-MOT-093,mở rộng
 MOT,Đi vòng tránh một chỗ quen như có người đang nằm,WW1-04,HC-MOT-094,mở rộng
@@ -419,7 +419,7 @@ MOT,"Chạy giao giấy, trượt qua khe tường",WW2-08,HC-MOT-118,mở rộn
 BG,"Phòng sấy giấy, dây phơi hàng trăm tờ, cửa sổ lớn",WW2-08,HC-BG-100,mở rộng
 BG,"Bãi gạch vụn Muranów, móng nhà mới, máy xúc",WW2-08,HC-BG-101,mở rộng
 BG,Phòng học lén dưới tầng hầm,WW2-08,HC-BG-102,mở rộng
-PRP,"Thùng sữa nhôm gỉ, nắp kẹp",WW2-08,HC-PRP-102,mở rộng
+PRP,"Thùng sữa kim loại hoen gỉ, nắp kẹp",WW2-08,HC-PRP-102,mở rộng
 PRP,Vỏ kẹo và tờ khai viết tay cùng một chữ r lệch,WW2-08,HC-PRP-103,mở rộng
 CAM,Đẩy sát vật nhỏ rồi mở ra ký ức bằng chính bề mặt nó,WW2-08,HC-CAM-039,mở rộng
 VFX,Chữ mực nổi lên khi giấy khô,WW2-08,HC-VFX-057,mở rộng
@@ -427,7 +427,7 @@ SFX,"Giấy phơi lao xao, giọt nước, máy xúc xa",WW2-08,HC-SFX-092,mở 
 MUS,"Đàn dương cầm một ngón, mỗi món đồ một nốt",WW2-08,HC-MUS-051,mở rộng
 CHR,"Ông gác phòng không mũ sắt, xe đạp cót két",WW2-09,HC-CHR-131,mở rộng
 CHR,"Cô trông thú ủng cao su, túi đầy bánh mì",WW2-09,HC-CHR-132,mở rộng
-CHR,"Voi con đi êm, tai lớn",WW2-09,HC-CHR-133,mở rộng
+CHR,"Voi con đi êm, tai nhỏ",WW2-09,HC-CHR-133,mở rộng
 MOT,Voi đi rón rén qua phố đêm,WW2-09,HC-MOT-119,mở rộng
 MOT,"Đạp xe dừng, nhìn, ghi sổ, đi tiếp",WW2-09,HC-MOT-120,mở rộng
 BG,"Phố nhà gạch Belfast ban đêm, cửa sổ bịt đen, đồi phía sau",WW2-09,HC-BG-103,mở rộng

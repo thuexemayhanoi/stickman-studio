@@ -86,8 +86,9 @@ def stand_collar(g, S, c='#4b5563', h=.045):
 
 
 def cross_collar(g, S, c='#e6dcc3', w=.020, depth=.52, c2=None):
-    """Cổ áo giao lĩnh, vạt trái đè vạt phải."""
-    lines = [[S.trunk(1.01, -.034), S.trunk(.80, .004), S.trunk(1 - depth, .046)], [S.trunk(1.01, .038), S.trunk(.84, .018), S.trunk(.70, .000)]]
+    """Cổ áo giao lĩnh, vạt trái người mặc luôn đè vạt phải dù quay mặt sang hướng nào (cài ngược lại là lối mặc cho người đã khuất)."""
+    v = (lambda q: .008 - q) if S.f > 0 else (lambda q: q)
+    lines = [[S.trunk(1.01, v(-.034)), S.trunk(.80, v(.004)), S.trunk(1 - depth, v(.046))], [S.trunk(1.01, v(.038)), S.trunk(.84, v(.018)), S.trunk(.70, v(.000))]]
     for pts, col in zip(lines[::-1], (c2 or shade(c, -.12), c)):
         g.curve(pts, w * S.h + g.width * 1.3, INK, cap='butt')
         g.curve(pts, w * S.h, col, cap='butt')
@@ -970,20 +971,6 @@ def nurse_veil(g, S, c='#f1eee6', band='#ffffff'):
     g.curve(rim, S.r * .17, band)
     if g.detail > .35:
         g.curve([S.skull(r * .70, .70), S.skull(r * 1.06, -.10), S.skull(r * (1.08 + sw), -1.00)], g.width * .6, shade(c, -.28))
-
-
-def official_cap(g, S, c='#23201f', trim='#7d3b2f', h=.20):
-    """Mũ quan thấp: vành ôm trán, chóp dẹt ngả ra sau, dải buộc dưới cằm."""
-    r, s = S.r, S.f * (1 if S.p['yaw'] >= 0 else -1)
-    chin_strap(g, S, trim, w=.050, y=.45)
-    k = clamp(abs(S.p['yaw']) * 1.8)            # nhìn chính diện thì chóp cân, quay nghiêng mới thấy ngả ra sau
-    with g.at(*S.skull(0, .66), rot=S.roll):
-        g.poly([(s * r * .86, -r * .02), (s * r * lerp(.92, .74, k), -r * (h + .44)), (-s * r * .92, -r * (h + .44 + .14 * k)), (-s * r * lerp(.92, 1.22, k), -r * (h + .30)), (-s * r * .88, r * .02)], c, smooth=False)
-        g.line([(s * r * .80, -r * (h + .26)), (-s * r * lerp(.86, 1.12, k), -r * (h + .26))], g.width * .8, shade(c, .30))
-        g.curve([(-r * .88, r * .02), (0, r * .10), (r * .88, r * .02)], r * .28 + g.width * 1.3, INK)
-        g.curve([(-r * .88, r * .02), (0, r * .10), (r * .88, r * .02)], r * .28, c)
-        if g.detail > .35:
-            g.curve([(-r * .86, r * .10), (0, r * .19), (r * .86, r * .10)], r * .05, trim)
 
 
 def tall_wrap(g, S, c='#5b4a5e', h=.62, stripe=None, y0=.58):

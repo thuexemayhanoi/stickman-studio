@@ -1,0 +1,41 @@
+{
+ "film": "WW1-01",
+ "machine": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "vcpu": 4,
+  "ram_gb": 15.7,
+  "python": "3.13.18",
+  "ffmpeg": "6.1.1-3ubuntu5",
+  "gpu": false
+ },
+ "jobs": 3,
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "seconds_film": 218.13,
+ "frames": 5235,
+ "frames_rendered_now": 5235,
+ "reused_segments": 0,
+ "wall_seconds": 1508.5,
+ "stage_seconds": {
+  "nạp": 0.0,
+  "thoại và khẩu hình": 5.1,
+  "trộn âm": 59.9,
+  "dựng hình": 1437.4,
+  "ghép": 6.0
+ },
+ "realtime_factor": 6.92,
+ "ms_per_frame_per_worker": 819.7,
+ "peak_ram_gb": 2.13,
+ "peak_ram_by_stage_gb": {
+  "thoại và khẩu hình": 0.1,
+  "trộn âm": 1.58,
+  "dựng hình": 2.13,
+  "ghép": 0.27
+ },
+ "mp4_bytes": 145644785,
+ "sha256": "ff4664297e439981889bd5e0f7a35213684e5b2b3b88d10e77ecd05930eba17e",
+ "load_before": 6.943359375
+}

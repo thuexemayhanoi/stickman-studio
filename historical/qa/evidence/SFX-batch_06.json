@@ -1,0 +1,710 @@
+{
+ "kind": "sfx",
+ "batch": 6,
+ "source": "historical/assets/sfx/batch_06.py",
+ "source_sha256": "ed2649db2d78284b6b32db60e2f0ceaa41483dade0889ffa50365a8def720efa",
+ "sample_rate": 48000,
+ "reproduce": "python -m historical.audio.qa sfx 6",
+ "human_listen": "chưa duyệt",
+ "count": 29,
+ "auto_pass": 29,
+ "items": {
+  "HC-SFX-122": {
+   "name": "Bút lông trên thẻ gỗ",
+   "dur": 3.232,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -18.88,
+   "rms_dbfs": -22.63,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -165.7,
+    -161.3
+   ],
+   "pcm_sha256": "a3337e6f78b044f29f7646b47bc6e6bc441906e71c31d7b3a3d2024019fe6731",
+   "nearest": {
+    "id": "HC-SFX-057",
+    "db": 3.95
+   },
+   "preview": "historical/previews/sfx/HC-SFX-122.ogg",
+   "preview_sha256": "b7880712088e2ab5caa16d04ba04cdd9a585fc504649f09498735de590630c73",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-123": {
+   "name": "Mài mực",
+   "dur": 4.22,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -15.86,
+   "rms_dbfs": -20.61,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -159.3,
+    -159.3
+   ],
+   "pcm_sha256": "c0afe5f77656ecaf7783887ea7236f1eaaf62d20fc7cc7a7b7ba7f7cbc20d900",
+   "nearest": {
+    "id": "HC-SFX-125",
+    "db": 4.4
+   },
+   "preview": "historical/previews/sfx/HC-SFX-123.ogg",
+   "preview_sha256": "cb88d3be825be494d6ce2a63f690da8e2f31634364a9f9b1a3b2f6db17dca5a2",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-124": {
+   "name": "Lật trang giấy",
+   "dur": 0.945,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -23.8,
+   "rms_dbfs": -30.88,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -129.4,
+    -129.4
+   ],
+   "pcm_sha256": "5a7bd9bca5370b90971da76f0f5b0be8812e2ab1effd582d8dd405b3eefd8968",
+   "nearest": {
+    "id": "HC-SFX-125",
+    "db": 3.13
+   },
+   "preview": "historical/previews/sfx/HC-SFX-124.ogg",
+   "preview_sha256": "03bdbded170512fbf9c03fd7c9f34c3f688b7810574b82ad1be28b6b74ede03a",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-125": {
+   "name": "Mở cuộn giấy",
+   "dur": 3.102,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -22.64,
+   "rms_dbfs": -28.09,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -148.1,
+    -146.3
+   ],
+   "pcm_sha256": "7b2338d98bca31349099a86c347457dbccb3fb9fcd428b17b9d685e8b206483f",
+   "nearest": {
+    "id": "HC-SFX-124",
+    "db": 3.13
+   },
+   "preview": "historical/previews/sfx/HC-SFX-125.ogg",
+   "preview_sha256": "38681421ebb049bb94579ee47cd6e85ae17102ca5e0f26eace7a0dc986c128e5",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-126": {
+   "name": "Đũa bát bữa cơm",
+   "dur": 4.228,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -27.03,
+   "rms_dbfs": -31.35,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -100.9,
+    -100.9
+   ],
+   "pcm_sha256": "7a6399a51d0a01f1fa8f65b2420bb734bd23d074e7b7895f2f0068fba59da124",
+   "nearest": {
+    "id": "HC-SFX-149",
+    "db": 4.12
+   },
+   "preview": "historical/previews/sfx/HC-SFX-126.ogg",
+   "preview_sha256": "b36f106e94108ed7c34340a7bbf6e82ebd3226dfc8a31636347cbb31a3190be5",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-127": {
+   "name": "Thìa và bát sắt",
+   "dur": 3.03,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -24.7,
+   "rms_dbfs": -29.31,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -94.6,
+    -94.6
+   ],
+   "pcm_sha256": "76d9effe7c314f9c6f7747c1713ba2c113b9443d8f1f8a90164c34006d972f6c",
+   "nearest": {
+    "id": "HC-SFX-022",
+    "db": 5.26
+   },
+   "preview": "historical/previews/sfx/HC-SFX-127.ogg",
+   "preview_sha256": "0f5fd12ce443a7e8386316e74f97c93b20e5b7fc1306aaededfb119ea8625869",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-128": {
+   "name": "Nồi sôi lục bục",
+   "dur": 16.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -26.12,
+   "rms_dbfs": -28.71,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -28.2,
+    -21.1
+   ],
+   "pcm_sha256": "cea84a992d7704c3b0fe2721d239407746e6a89e79dd53ac525c79926f4dd44b",
+   "nearest": {
+    "id": "HC-SFX-028",
+    "db": 5.12
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.05,
+    "level_step_db": -7.68,
+    "usual_step_db": 7.33
+   },
+   "preview": "historical/previews/sfx/HC-SFX-128.ogg",
+   "preview_sha256": "1cdffcfdf94a1b96c41482dcb6e520b91de9388b049f38c504224b2830f4e2f3",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-129": {
+   "name": "Sáo diều trên gió",
+   "dur": 9.55,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -15.28,
+   "rms_dbfs": -20.03,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -153.4
+   ],
+   "pcm_sha256": "3db8708e531876c0a319aaeffb447a215947d071d6aa47782daf2412b853ff68",
+   "nearest": {
+    "id": "HC-SFX-064",
+    "db": 6.76
+   },
+   "preview": "historical/previews/sfx/HC-SFX-129.ogg",
+   "preview_sha256": "ca9a44699267b1dac64fb29a4088523983c34f6593c10bf1a23a2754bca93aee",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-130": {
+   "name": "Rót nước vào bát",
+   "dur": 2.845,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -14.63,
+   "rms_dbfs": -19.21,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -116.1,
+    -116.1
+   ],
+   "pcm_sha256": "01473d2d1a6a70ee87b2a0a08949a2f009fc2b8779ef73d5fd6ba2b54c0f31f7",
+   "nearest": {
+    "id": "HC-SFX-122",
+    "db": 5.53
+   },
+   "preview": "historical/previews/sfx/HC-SFX-130.ogg",
+   "preview_sha256": "05309d8bba6c60e3c4242fd350d5493e7befb8a62de1e9ae56d01b1f1dbc1dff",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-131": {
+   "name": "Bếp củi cháy",
+   "dur": 20.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -31.82,
+   "rms_dbfs": -36.44,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -41.4,
+    -32.7
+   ],
+   "pcm_sha256": "0d208a0aeb3d67d5c834bface2a59d1dce620c82f535007708019a5fde662741",
+   "nearest": {
+    "id": "HC-SFX-035",
+    "db": 2.72
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.04,
+    "level_step_db": -0.46,
+    "usual_step_db": 8.05
+   },
+   "preview": "historical/previews/sfx/HC-SFX-131.ogg",
+   "preview_sha256": "ea700b30a320242edee40fc55cd49f1c360b19b5e9c1fa92e3f06d176c25b398",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-132": {
+   "name": "Quẹt diêm",
+   "dur": 2.056,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -17.71,
+   "rms_dbfs": -24.79,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -170.9,
+    -164.6
+   ],
+   "pcm_sha256": "ec2618e7a90914728744abf24a698e8341c253693441f5c32516e409958da65b",
+   "nearest": {
+    "id": "HC-SFX-024",
+    "db": 3.12
+   },
+   "preview": "historical/previews/sfx/HC-SFX-132.ogg",
+   "preview_sha256": "2fb7a5ba196495109c38b7c1c51c3d5e1da775d8b72505f595c1a3baf96b985c",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-133": {
+   "name": "Chổi quét sân",
+   "dur": 4.477,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -17.65,
+   "rms_dbfs": -23.85,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -155.6,
+    -154.2
+   ],
+   "pcm_sha256": "1896eddff817121344487da9f622fe20d3e8161099e657a4b49288dda74c56a7",
+   "nearest": {
+    "id": "HC-SFX-006",
+    "db": 3.31
+   },
+   "preview": "historical/previews/sfx/HC-SFX-133.ogg",
+   "preview_sha256": "0d9e6d07357b4795caeeeb26f708001abcf6c695835169358135c45d69ca3589",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-134": {
+   "name": "Khung cửi dệt đều",
+   "dur": 15.6,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -28.75,
+   "rms_dbfs": -31.06,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -52.7,
+    -49.6
+   ],
+   "pcm_sha256": "7a8e68dbd4a2ce2de70537940ffe7ecfe6975c1ec1f68b6bf660822f70f9bb64",
+   "nearest": {
+    "id": "HC-SFX-143",
+    "db": 2.57
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.0,
+    "level_step_db": -0.72,
+    "usual_step_db": 16.94
+   },
+   "preview": "historical/previews/sfx/HC-SFX-134.ogg",
+   "preview_sha256": "4cc98872a14bb305021f400fe9f49ad82ee6f0dba92a65e1c434a4b90cb710a1",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-135": {
+   "name": "Kim xuyên vải, kéo chỉ",
+   "dur": 3.323,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -11.81,
+   "rms_dbfs": -18.85,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -101.6,
+    -101.6
+   ],
+   "pcm_sha256": "b9331ef633021013d79f0ba0ab9fd4d7d19c2b92d1f5ed84389441000ca3ba4f",
+   "nearest": {
+    "id": "HC-SFX-025",
+    "db": 3.17
+   },
+   "preview": "historical/previews/sfx/HC-SFX-135.ogg",
+   "preview_sha256": "55fcd14a435520c3aa6175dc6ebac8334a297cdd8d06f233a11c6e7f4077fcef",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-136": {
+   "name": "Kéo cắt vải",
+   "dur": 2.218,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -20.11,
+   "rms_dbfs": -25.98,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -160.5,
+    -160.4
+   ],
+   "pcm_sha256": "9da1b882630426c9b0aa64e27276b76a318279181f2c62abc6ea24416a8f968f",
+   "nearest": {
+    "id": "HC-SFX-004",
+    "db": 3.17
+   },
+   "preview": "historical/previews/sfx/HC-SFX-136.ogg",
+   "preview_sha256": "c1d83f9d3469a9ecc66915c307b64ccddba6e519425bb7d350dfe69f2be0e04c",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-137": {
+   "name": "Đục đồng gõ đều",
+   "dur": 4.575,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -26.29,
+   "rms_dbfs": -31.76,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -99.6,
+    -99.6
+   ],
+   "pcm_sha256": "53de64e77cc3ffd0fe0cb857932f52236ea86b76fdad96179a3e51951567ab34",
+   "nearest": {
+    "id": "HC-SFX-047",
+    "db": 5.58
+   },
+   "preview": "historical/previews/sfx/HC-SFX-137.ogg",
+   "preview_sha256": "ad372872ac2b7c500efa23fc3f4828bfc21a370005d9b161e5152838aaae1ed2",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-138": {
+   "name": "Búa đóng đinh gỗ",
+   "dur": 2.434,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -25.79,
+   "rms_dbfs": -29.35,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -99.4,
+    -99.4
+   ],
+   "pcm_sha256": "5ee60ad88370d23de54a98e6e7a5f8b281aad17d4b03669572bf982d7d3815c6",
+   "nearest": {
+    "id": "HC-SFX-115",
+    "db": 4.35
+   },
+   "preview": "historical/previews/sfx/HC-SFX-138.ogg",
+   "preview_sha256": "a92b772c8932b69610add138047721f1e281b9a4f961d34b41df937a18cf7b56",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-139": {
+   "name": "Xẻng xúc đất",
+   "dur": 3.843,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -24.06,
+   "rms_dbfs": -28.75,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -155.3,
+    -154.3
+   ],
+   "pcm_sha256": "88ea44d32ae2038673efa3ebc7afd111617a92a7330fc632dff71e5593a33354",
+   "nearest": {
+    "id": "HC-SFX-039",
+    "db": 2.36
+   },
+   "preview": "historical/previews/sfx/HC-SFX-139.ogg",
+   "preview_sha256": "f4f0afc709e31dfd20b34a94c01328a04471be2fc02e0bc08cf584ad1060d28f",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-140": {
+   "name": "Bay trát vữa",
+   "dur": 3.056,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -16.88,
+   "rms_dbfs": -22.83,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -130.8,
+    -130.6
+   ],
+   "pcm_sha256": "48afaee45fddf19e948599cc141292ea568e49b0a5a7658628e20b7be52cd7bc",
+   "nearest": {
+    "id": "HC-SFX-019",
+    "db": 4.12
+   },
+   "preview": "historical/previews/sfx/HC-SFX-140.ogg",
+   "preview_sha256": "d06391562bd4bc09ea9a435e2e9cd6f16e01cf1ce30ad5ea9a07fb5c1037da07",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-141": {
+   "name": "Bấc đèn xèo, nến lụp bụp",
+   "dur": 18.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -35.92,
+   "rms_dbfs": -40.74,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -52.9,
+    -48.8
+   ],
+   "pcm_sha256": "95219996c0c649aea18de106483352fb42c3fa6927185e0af31a245b05ea0b95",
+   "nearest": {
+    "id": "HC-SFX-121",
+    "db": 5.92
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.0,
+    "level_step_db": 16.48,
+    "usual_step_db": 16.16
+   },
+   "preview": "historical/previews/sfx/HC-SFX-141.ogg",
+   "preview_sha256": "b9733c22c6def17a211754408e54a86a9e537d3371e5995a78b347e6e965672a",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-142": {
+   "name": "Máy chữ",
+   "dur": 4.736,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -27.6,
+   "rms_dbfs": -31.43,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -100.1,
+    -100.1
+   ],
+   "pcm_sha256": "013bd40dd8913bebe79c301722ed1ee2ba628fce6ef8a61e3999e388c70ac12d",
+   "nearest": {
+    "id": "HC-SFX-039",
+    "db": 3.27
+   },
+   "preview": "historical/previews/sfx/HC-SFX-142.ogg",
+   "preview_sha256": "e94dc75a8389ac8c56c82d7f8e039b92cc3a3f79b9b5bb0ec6ff25bf6d384832",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-143": {
+   "name": "Dấu nện liên tục",
+   "dur": 15.0,
+   "channels": 2,
+   "peak_dbfs": -3.1,
+   "lufs": -29.35,
+   "rms_dbfs": -32.33,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -41.8,
+    -49.2
+   ],
+   "pcm_sha256": "ce2edc78b72611bfeaee026fc0948e78a13d907c8ca09cbb86944c03457d4c83",
+   "nearest": {
+    "id": "HC-SFX-134",
+    "db": 2.57
+   },
+   "loop": true,
+   "seam": {
+    "jump_ratio": 0.0,
+    "level_step_db": 21.97,
+    "usual_step_db": 20.16
+   },
+   "preview": "historical/previews/sfx/HC-SFX-143.ogg",
+   "preview_sha256": "6693cd04622fae529237482be5b022663aeed72cc178e96651d9a46efaaaa692",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-144": {
+   "name": "Phấn viết bảng",
+   "dur": 3.861,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -21.57,
+   "rms_dbfs": -27.12,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -95.1,
+    -95.1
+   ],
+   "pcm_sha256": "9cb0454097e3bd9d7bae2116e308989a7c0dd904bc85dee68111679348571cd9",
+   "nearest": {
+    "id": "HC-SFX-025",
+    "db": 3.43
+   },
+   "preview": "historical/previews/sfx/HC-SFX-144.ogg",
+   "preview_sha256": "996dc93f7422949aadf9137e59ba05a76c0bae4311902b62f984b87842b3935b",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-145": {
+   "name": "Bút chì và cục tẩy",
+   "dur": 4.225,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -16.61,
+   "rms_dbfs": -20.48,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -167.5,
+    -164.7
+   ],
+   "pcm_sha256": "b71929635019efc246dfad780f9ee5649f3165a6201b6d0ede599e721a3321db",
+   "nearest": {
+    "id": "HC-SFX-116",
+    "db": 3.8
+   },
+   "preview": "historical/previews/sfx/HC-SFX-145.ogg",
+   "preview_sha256": "35f64f6e84d724984366a17680729beb1fef502824cea25215d4b0253f6b85fd",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-146": {
+   "name": "Gầu nước và ròng rọc",
+   "dur": 5.021,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -20.61,
+   "rms_dbfs": -26.35,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -165.1,
+    -159.2
+   ],
+   "pcm_sha256": "3342dcac32e638936cf45e00ccdd055bc3e275468ac7fb3b4120420d55a22699",
+   "nearest": {
+    "id": "HC-SFX-117",
+    "db": 4.05
+   },
+   "preview": "historical/previews/sfx/HC-SFX-146.ogg",
+   "preview_sha256": "f8a4e97c3ecf93b26f3ba018e418075116e0a69da57d54908b2e3f10b67e7149",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-147": {
+   "name": "Nước đổ vào chậu",
+   "dur": 2.904,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -15.17,
+   "rms_dbfs": -19.16,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -156.4,
+    -156.4
+   ],
+   "pcm_sha256": "8bdc93876da288ab665e25dc140e7ff46bfb2a804a5ae6d1271a54c3617ab346",
+   "nearest": {
+    "id": "HC-SFX-117",
+    "db": 4.14
+   },
+   "preview": "historical/previews/sfx/HC-SFX-147.ogg",
+   "preview_sha256": "e7b1ff361ee9fe570c0aaa3f127e47a6fd75cb6157b4923493cadbbd40005bab",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-148": {
+   "name": "Đồng tiền rơi và xoay",
+   "dur": 3.817,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -23.58,
+   "rms_dbfs": -28.54,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -97.2,
+    -97.2
+   ],
+   "pcm_sha256": "a06e8817d3364a593d63c36ae00f33c403789d007119647cce610fb807b6614c",
+   "nearest": {
+    "id": "HC-SFX-046",
+    "db": 9.01
+   },
+   "preview": "historical/previews/sfx/HC-SFX-148.ogg",
+   "preview_sha256": "ba8ac61f5297e36894cfc809ea8a0ca94a0d81e8253a4e09136bd2da7fd7e5d9",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-149": {
+   "name": "Đậu rơi và lăn trên ván",
+   "dur": 2.426,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -23.2,
+   "rms_dbfs": -31.06,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -171.1,
+    -167.5
+   ],
+   "pcm_sha256": "d9c1d78c581739154c4e34cfc83ca5d56f767ce31f2b243b81847a3075772d02",
+   "nearest": {
+    "id": "HC-SFX-047",
+    "db": 3.36
+   },
+   "preview": "historical/previews/sfx/HC-SFX-149.ogg",
+   "preview_sha256": "fc8da62391a2ab4323a941134b922ad6bb0282dd9b5adc8674a7ab8caaa988c2",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-SFX-150": {
+   "name": "Cân đòn",
+   "dur": 3.636,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -29.23,
+   "rms_dbfs": -33.0,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -101.6,
+    -101.6
+   ],
+   "pcm_sha256": "aae6dc990d09158f200dcb485c99bed6979ac11b46fe6145de200182c37c950b",
+   "nearest": {
+    "id": "HC-SFX-046",
+    "db": 7.32
+   },
+   "preview": "historical/previews/sfx/HC-SFX-150.ogg",
+   "preview_sha256": "e632edd5f8ed4b3f9392e18f87e58130c7726fa159018e4a18ec457214be07b2",
+   "issues": [],
+   "auto": "đạt"
+  }
+ }
+}

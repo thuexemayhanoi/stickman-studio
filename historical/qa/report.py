@@ -36,6 +36,24 @@ def vn(x, n=1):
     return f'{x:.{n}f}'.replace('.', ',')
 
 
+def kho():
+    """Điểm chấm độc lập từng mã của kho tài sản: lượt sau đè lượt trước."""
+    diem, luot = {}, {}
+    for p in sorted((registry.ROOT / 'qa/evidence/cham_doc_lap').glob('*.json'), key=lambda p: json.loads(p.read_text())['luot']):
+        d = json.loads(p.read_text())
+        for q in d['diem']:
+            diem[q['id']], luot[q['id']] = q, d['luot']
+    if not diem:
+        return []
+    md = ['## Chấm độc lập kho tài sản mở rộng', '', 'Tác nhân không tham gia làm tài sản chấm từng mã trên khung dựng lại; mã đã sửa được chấm lại, lấy điểm lượt sau cùng. 400 mã lõi không nằm trong bảng vì đã dùng và chấm qua ba đoạn thử. Tiếng động, nhạc và giọng chưa ai nghe, chỉ có số đo máy.', '',
+          row('Nhóm', 'Số mã', 'Trung bình', 'Thấp nhất', 'Dưới 70', 'Lỗi chặn', 'Chấm lại'), row(*['---'] * 7)]
+    for k in sorted({i.split('-')[1] for i in diem}):
+        v = [q for i, q in diem.items() if i.split('-')[1] == k]
+        md.append(row(k, len(v), vn(sum(q['diem'] for q in v) / len(v)), min(q['diem'] for q in v), sum(q['diem'] < 70 for q in v), sum(q['muc'] == 'chặn' for q in v), sum(luot[q['id']] > 1 for q in v)))
+    low = sorted((q for q in diem.values() if q['diem'] < 75), key=lambda q: (q['id'].split('-')[1], q['diem']))
+    return md + ['', '### Mã dưới 75 điểm: dùng được nhưng nên chọn khung hoặc kèm đạo cụ', '', *[f"- {q['id']} ({q['diem']}): {q['ly_do']}" for q in low], '']
+
+
 def main():
     tech, bench, review, human = {}, {}, {}, {}
     for i in TRIALS:
@@ -46,7 +64,7 @@ def main():
         bench[i], r, h = load(f'{i}.benchmark.json'), load(f'{i}.review.json'), load(f'{i}.human.json')
         sha = tech[i] and tech[i]['mp4_sha256']
         review[i], human[i] = (r if r and r['mp4_sha256'] == sha else None), (h if h and h['mp4_sha256'] == sha else None)
-    md = ['# QA ba đoạn thử', '', 'Sinh tự động bằng `python -m historical.qa.report` từ `qa/evidence/trials/`. Mỗi bảng chỉ nói về đúng file MP4 có SHA-256 ghi dưới đây.', '',
+    md = ['# QA ba đoạn thử và kho tài sản', '', 'Sinh tự động bằng `python -m historical.qa.report` từ `qa/evidence/trials/`. Mỗi bảng chỉ nói về đúng file MP4 có SHA-256 ghi dưới đây.', '',
           '## Tình trạng', '', row('Đoạn', 'SHA-256', 'Dài', 'QA kỹ thuật (máy đo)', 'Tác nhân QA độc lập', 'Người duyệt'), row(*['---'] * 6)]
     for i in TRIALS:
         t, r, h = tech[i], review[i], human[i]
@@ -57,15 +75,15 @@ def main():
         md += ['## Điểm từng mục của tác nhân QA độc lập', '', row('Mục', 'Tối đa', *TRIALS), row(*['---'] * (2 + len(TRIALS)))]
         md += [row(name, top, *[review[i]['scores'][k] if review[i] else '–' for i in TRIALS]) for k, (name, top) in ITEMS.items()] + ['']
     md += ['## Benchmark thật trên máy này', '', row('Đoạn', 'Máy', 'Tiến trình', 'Khung', 'Thời gian dựng', 'So với thời lượng phim', 'ms/khung/tiến trình', 'RAM đỉnh', 'MP4', 'Tải máy trước khi chạy'), row(*['---'] * 10)]
-    for i in TRIALS:
-        b = bench[i]
+    sach = [(f"{p.name.split('.')[0]}, bản trước", json.loads(p.read_text())) for p in sorted((EVID / 'rounds').glob('*.benchmark.json'))]
+    for i, b in [(i, bench[i]) for i in TRIALS] + sach:
         if b:
             m = b['machine']
-            md.append(row(i, f"{m['vcpu']} vCPU {m['cpu'].split('@')[-1].strip()}, {vn(m['ram_gb'])} GB, không GPU", b['jobs'], b['frames'], f"{vn(b['wall_seconds'] / 60)} phút", f"{vn(b['realtime_factor'])} lần", vn(b['ms_per_frame_per_worker'], 0),
+            md.append(row(i + ('' if b['jobs'] >= 4 else ' (máy đang bận việc khác)'), f"{m['vcpu']} vCPU {m['cpu'].split('@')[-1].strip()}, {vn(m['ram_gb'])} GB, không GPU", b['jobs'], b['frames'], f"{vn(b['wall_seconds'] / 60)} phút", f"{vn(b['realtime_factor'])} lần", vn(b['ms_per_frame_per_worker'], 0),
                           f"{vn(b['peak_ram_gb'], 2)} GB", f"{vn(b['mp4_bytes'] / 1e6)} MB", vn(b['load_before'])))
         else:
             md.append(row(i, *['chưa đo'] * 9))
-    md += ['', 'Số đo dựng đủ từ đầu, không dùng lại khúc cũ. Không suy từ benchmark Shorts. Lời thoại lấy từ kho đệm nên thời gian đọc giọng không nằm trong số này. Tải máy là trung bình một phút ngay trước khi chạy, còn dư từ việc vừa xong; trong lúc dựng không chạy việc nặng nào khác.', '', '## QA kỹ thuật từng đoạn', '']
+    md += ['', 'Số đo dựng đủ từ đầu, không dùng lại khúc cũ. Không suy từ benchmark Shorts. Lời thoại lấy từ kho đệm nên thời gian đọc giọng không nằm trong số này. Tải máy là trung bình một phút ngay trước khi chạy. Dòng ghi "máy đang bận việc khác" được dựng ở mức ưu tiên thấp trong lúc máy còn dựng và kiểm tài sản, nên chậm hơn khả năng thật; khi đó lấy dòng "bản trước" cùng phim làm số tham chiếu (đo lúc không chạy việc nặng nào khác, trên MP4 có sha256 khác).', '', '## QA kỹ thuật từng đoạn', '']
     for i in TRIALS:
         t = tech[i]
         if not t:
@@ -86,6 +104,7 @@ def main():
             r = review[i]
             if r:
                 md += [f'### {i}', '', *([f'- **Lỗi chặn:** {b}' for b in r['blockers']]), *[f"- {vn(float(q['t']))} s, {q['level']}: {q['what']}" for q in r['findings']], '', f"Cách chấm: {r['method']}", '']
+    md += kho()
     (registry.ROOT / 'docs/QA_REPORT.md').write_text('\n'.join(md).rstrip() + '\n')
     print('docs/QA_REPORT.md', {i: (tech[i] and f"{tech[i]['passed']}/{tech[i]['total']}", review[i] and review[i]['total'], human[i] and human[i]['total']) for i in TRIALS})
 

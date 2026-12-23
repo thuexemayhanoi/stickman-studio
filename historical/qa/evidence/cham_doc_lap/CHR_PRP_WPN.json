@@ -1,0 +1,2169 @@
+{
+ "nguoi_cham": "tác nhân chấm độc lập, không phải người làm ra tài sản",
+ "cach": "xem ảnh ghép và khung dựng lại; không phải điểm của người xem, không phải xác nhận phát hành",
+ "luot": 1,
+ "tom_tat": {
+  "CHR": {
+   "so_ma": 116,
+   "trung_binh": 79.2,
+   "trung_vi": 82.0,
+   "duoi_70": 10,
+   "chan": 0,
+   "nen_sua": 10
+  },
+  "PRP": {
+   "so_ma": 120,
+   "trung_binh": 79.8,
+   "trung_vi": 81.0,
+   "duoi_70": 2,
+   "chan": 0,
+   "nen_sua": 2
+  },
+  "WPN": {
+   "so_ma": 120,
+   "trung_binh": 79.9,
+   "trung_vi": 81.0,
+   "duoi_70": 5,
+   "chan": 0,
+   "nen_sua": 8
+  }
+ },
+ "diem": [
+  {
+   "id": "HC-CHR-045",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "12 dáng khác hẳn nhau về bóng (nón tơi, bà chống gậy, bế con, gùi, cụt chân); đọc rõ đám dân đói."
+  },
+  {
+   "id": "HC-CHR-046",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Lưng gù và tạp dề da đọc được ngay; ít chi tiết nghề chuông nên phải đi cùng PRP chuông."
+  },
+  {
+   "id": "HC-CHR-047",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "6 dáng váy dài cầm vồ rõ, có em nhỏ vồ dài; vài dáng chỉ khác màu váy."
+  },
+  {
+   "id": "HC-CHR-048",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Đòn gánh thư và áo rõ khi đi ngang; ở cận mặt tay giữ đòn dựng thẳng dưới cằm hơi rối."
+  },
+  {
+   "id": "HC-CHR-049",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Giáp mảnh kiểu Tần và khăn chít đọc đúng thời."
+  },
+  {
+   "id": "HC-CHR-050",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Khăn thấp và áo nước Sở ổn; cây kim quá nhỏ, chỉ thấy ở cận."
+  },
+  {
+   "id": "HC-CHR-051",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Ba lứa tuổi chân trần cùng xẻng, xô, mẹt: đọc rõ dân phu."
+  },
+  {
+   "id": "HC-CHR-052",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Mũ dẹt dài và thước dài cho bóng riêng, hợp quan đo đất."
+  },
+  {
+   "id": "HC-CHR-053",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Bàn gỗ đeo ngực rất hay; ở cận mặt bút cài tai nằm ngang trán, nên lùi về sau tai."
+  },
+  {
+   "id": "HC-CHR-054",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "8 môn khách mũ và tay áo khác nhau, đọc ra cảnh cãi nhau."
+  },
+  {
+   "id": "HC-CHR-055",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "6 người chợ rõ nghề; dáng 0 ở cận mặt tay giữ đòn gánh trông như cầm micro."
+  },
+  {
+   "id": "HC-CHR-056",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Chùm thẻ tre và túi mực bên hông rõ, dáng thẳng đơ đúng vai."
+  },
+  {
+   "id": "HC-CHR-057",
+   "diem": 73,
+   "muc": "ổn",
+   "ly_do": "Cặp cao/thấp phân biệt tốt; dáng 0 không giáp, không khăn nên khó nhận là lính Tần."
+  },
+  {
+   "id": "HC-CHR-058",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Bụng to và kỷ tựa thấp sau lưng rõ, đúng thời (đã bỏ ghế)."
+  },
+  {
+   "id": "HC-CHR-059",
+   "diem": 70,
+   "muc": "ổn",
+   "ly_do": "Đọc được người gác; vạt mũ hai bên như tai nghe, bó phù như bó củi: nên cho phù khía răng rõ hơn."
+  },
+  {
+   "id": "HC-CHR-060",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Chân quấn vải, dây rơm và lưng còng rõ."
+  },
+  {
+   "id": "HC-CHR-061",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "6 dáng thợ áo thô chân đất, đồ mang khác nhau, tốt cho đoàn người."
+  },
+  {
+   "id": "HC-CHR-062",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Khăn đầu rìu và khố rõ, dáng thợ đá chắc."
+  },
+  {
+   "id": "HC-CHR-063",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "8 dáng áo trắng gánh gồng, bóng khác nhau; cận dáng 0 tay giữ đòn hơi dính cằm."
+  },
+  {
+   "id": "HC-CHR-064",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Tay chàm tới khuỷu đọc ngay, váy đụp đúng ghi chú sử liệu."
+  },
+  {
+   "id": "HC-CHR-065",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Giáp quá khổ tạo bóng buồn cười đúng ý."
+  },
+  {
+   "id": "HC-CHR-066",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Tóc cắt sát và áo lính rõ; khăn chàm ở cổ tay giống chiếc găng rủ, nên cho hai đuôi khăn bay ra."
+  },
+  {
+   "id": "HC-CHR-067",
+   "diem": 66,
+   "muc": "nên sửa",
+   "ly_do": "Đàn sau lưng đọc ra đàn hạc/lia: dây xòe tam giác tới sát mép thùng. Sửa: thùng hình quả lê đầy, cần ngắn, 4 dây song song giữa mặt đàn."
+  },
+  {
+   "id": "HC-CHR-068",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Áo nhiều lớp, tóc xõa, bóng rất riêng."
+  },
+  {
+   "id": "HC-CHR-069",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Giáp chắp vá, dây lệch đọc được, không máu me."
+  },
+  {
+   "id": "HC-CHR-070",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Đệm vai da và cuộn dây thừng rõ nghề khuân vác."
+  },
+  {
+   "id": "HC-CHR-071",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Băng mắt và áo dài sờn đọc rõ học giả mù."
+  },
+  {
+   "id": "HC-CHR-072",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Mũ lông, áo cổ chéo buộc dây đúng thời Mông Cổ."
+  },
+  {
+   "id": "HC-CHR-073",
+   "diem": 73,
+   "muc": "ổn",
+   "ly_do": "Khăn chàm rất đẹp; mắt đục là đĩa xanh viền đậm nên giống kính một mắt, nên bỏ viền."
+  },
+  {
+   "id": "HC-CHR-074",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "12 dáng đào muối khác bóng, tay bạc muối, không xiềng xích."
+  },
+  {
+   "id": "HC-CHR-075",
+   "diem": 73,
+   "muc": "ổn",
+   "ly_do": "Áo choàng sang trọng rõ; túi giấy tờ có nắp tam giác y hệt phong bì hiện đại, nên đổi thành ống/túi da buộc dây."
+  },
+  {
+   "id": "HC-CHR-076",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Áo nâu vá và tràng hạt rõ."
+  },
+  {
+   "id": "HC-CHR-077",
+   "diem": 71,
+   "muc": "ổn",
+   "ly_do": "Xách thùng vữa rõ; bay giắt lưng gần như không thấy và nét nữ mờ, nên kéo bay ra khỏi tạp dề."
+  },
+  {
+   "id": "HC-CHR-078",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Mũ nỉ nhọn râu xoăn, bóng riêng dễ nhận."
+  },
+  {
+   "id": "HC-CHR-079",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Hai em nhỏ áo viền dệt ủng to, dễ thương, đúng Novgorod."
+  },
+  {
+   "id": "HC-CHR-080",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Thấp chắc, đai hoa và que cài tóc rõ."
+  },
+  {
+   "id": "HC-CHR-081",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Bụng to áo lông, túi thư nợ đọc được."
+  },
+  {
+   "id": "HC-CHR-082",
+   "diem": 67,
+   "muc": "nên sửa",
+   "ly_do": "Chùm chìa khóa tốt nhưng khăn phủ vai là khối vuông trắng phồng tách rời khăn đầu, như đeo gối. Sửa: hạ thành yếm khăn mềm, bám vai, nối liền khăn đầu."
+  },
+  {
+   "id": "HC-CHR-083",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Áo thụng, túi rút đeo hông, một găng: đúng ghi chú đã sửa."
+  },
+  {
+   "id": "HC-CHR-084",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "9 dáng nhà phong thân thiện, có bà bếp, chú tiểu, nhạc công; rất dùng được."
+  },
+  {
+   "id": "HC-CHR-085",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Kèn trên lưng và mũ nỉ giữ đúng vai Lành ngày về."
+  },
+  {
+   "id": "HC-CHR-086",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Khăn mỏ quạ, áo bông chần, giỏ ấm tích: rất Việt, đọc ngay."
+  },
+  {
+   "id": "HC-CHR-087",
+   "diem": 66,
+   "muc": "nên sửa",
+   "ly_do": "Khăn xếp áo the đẹp nhưng ô cắt ngang ngực và chìa ra sau lưng như thanh kiếm xiên người, không tay nào giữ. Sửa: ép ô dọc dưới nách, khuỷu tay kẹp lại."
+  },
+  {
+   "id": "HC-CHR-088",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Lùn vai rộng, bút chì đỏ trong búi: nhận ra ngay."
+  },
+  {
+   "id": "HC-CHR-089",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Cõng em rõ cả hai chiều, giàu cảm xúc."
+  },
+  {
+   "id": "HC-CHR-090",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Gùi gerla, váy dài và băng tay đúng nữ phu Carnia."
+  },
+  {
+   "id": "HC-CHR-091",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Lưng cong, tẩu, gùi; phân biệt tốt với 090."
+  },
+  {
+   "id": "HC-CHR-092",
+   "diem": 65,
+   "muc": "nên sửa",
+   "ly_do": "Vạt mũ vểnh ngang hai bên thành tai khỉ/tai cừu khi nhìn nhỏ. Sửa: cụp vạt xuống má hoặc buộc gọn lên chỏm."
+  },
+  {
+   "id": "HC-CHR-093",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Hai độ tuổi cùng một người, mũ vải đúng."
+  },
+  {
+   "id": "HC-CHR-094",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Áo len rộng, tóc ngắn, bình đồng ôm rõ, hợp 1975."
+  },
+  {
+   "id": "HC-CHR-095",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Áo khoác trong nhà, tay quấn vải và chùm chìa rõ."
+  },
+  {
+   "id": "HC-CHR-096",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Mũ len quá to và dây thẻ số tạo bóng riêng."
+  },
+  {
+   "id": "HC-CHR-097",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Ống tay ghim lên trình bày tôn trọng; ở cỡ nhỏ như cánh tay cụt phồng, nên để ống tay dẹt gấp có ghim rõ."
+  },
+  {
+   "id": "HC-CHR-098",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Khăn quấn hông hoa, mái chèo, tóc ngắn đúng tư liệu."
+  },
+  {
+   "id": "HC-CHR-099",
+   "diem": 63,
+   "muc": "nên sửa",
+   "ly_do": "Khăn quấn vai là thùng vàng cứng như áo phao, che hết vai tay; khi quỳ mép váy rời thành miếng chữ nhật. Sửa: khăn vắt chéo có nếp, hở cánh tay."
+  },
+  {
+   "id": "HC-CHR-100",
+   "diem": 60,
+   "muc": "nên sửa",
+   "ly_do": "Chăn thành bao tải tròn ở ngực, chân tay thò ra như áo gile; vòng vỏ ốc trong tên không nhìn thấy. Sửa: chăn choàng từ vai tới gối, chừa cổ cho vòng ốc."
+  },
+  {
+   "id": "HC-CHR-101",
+   "diem": 73,
+   "muc": "ổn",
+   "ly_do": "Khăn quấn trán, dây lưng thợ rõ; ở cận bút mực chọc ngang trán thay vì giắt tai."
+  },
+  {
+   "id": "HC-CHR-102",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Cao lêu nghêu, tạp dề mộc rõ; bút ở trán và chỏm tóc như móc câu."
+  },
+  {
+   "id": "HC-CHR-103",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "7 dáng hợp xướng, dáng đội khăn hát bè nữ rất rõ và vui."
+  },
+  {
+   "id": "HC-CHR-104",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Khăn dày quấn cổ đọc được, tôn trọng."
+  },
+  {
+   "id": "HC-CHR-105",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Cổ áo trắng tốt; tóc tết vòng nhìn như mũ len/bờ đê, nên thêm múi bện."
+  },
+  {
+   "id": "HC-CHR-106",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Găng trắng bưng hộp phẳng: đúng nghề lưu trữ."
+  },
+  {
+   "id": "HC-CHR-107",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Đòn gánh chống gậy rõ; khăn rằn ít ô nên nhìn như khăn trơn ở cỡ nhỏ."
+  },
+  {
+   "id": "HC-CHR-108",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Lưng khòm nón sờn, đọc ngay phu già."
+  },
+  {
+   "id": "HC-CHR-109",
+   "diem": 71,
+   "muc": "ổn",
+   "ly_do": "Áo người lớn quá gối rõ; tóc răng cưa đều như bánh răng, nên cho lọn không đều."
+  },
+  {
+   "id": "HC-CHR-110",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Ria, tóc bóng, lược kéo túi áo: nhận ra nghề."
+  },
+  {
+   "id": "HC-CHR-111",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Bụng to, mũ rơm, khăn đỏ: rất rõ."
+  },
+  {
+   "id": "HC-CHR-112",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Mũ nồi và giày dây buộc đúng miền Camargue/Basque."
+  },
+  {
+   "id": "HC-CHR-113",
+   "diem": 70,
+   "muc": "ổn",
+   "ly_do": "Khăn len vá có tua nhưng phồng tròn như bao, cùng khuôn với 099/100; nên cho khăn rủ hai đầu."
+  },
+  {
+   "id": "HC-CHR-114",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Mũ dải băng, áo sọc, tai vểnh: dễ nhận."
+  },
+  {
+   "id": "HC-CHR-115",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Râu rậm ngậm đinh, tạp dề túi búa rõ."
+  },
+  {
+   "id": "HC-CHR-116",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Băng trán, bím tóc, quần thụng đúng thời; băng trán không biểu tượng quá khích."
+  },
+  {
+   "id": "HC-CHR-117",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Tay luôn đút túi, tóc xoăn bạc, dáng thẳng rõ."
+  },
+  {
+   "id": "HC-CHR-118",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Hai chùm tóc rơm, đầu gối dán băng đáng yêu."
+  },
+  {
+   "id": "HC-CHR-119",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Hai dáng trước/sau (áo chắp mảnh rèm) kể được chuyện."
+  },
+  {
+   "id": "HC-CHR-120",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Bắp chân, quần xắn rõ; nón nan vành rộng hơi giống mũ Mỹ Latinh."
+  },
+  {
+   "id": "HC-CHR-121",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Rèm hoa trên đầu đọc được; mép dưới rèm ở vai bị cắt ngang thẳng khi cận mặt."
+  },
+  {
+   "id": "HC-CHR-122",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Mũ đỏ chóp dài, ủng quá cỡ: bóng nhận ngay."
+  },
+  {
+   "id": "HC-CHR-123",
+   "diem": 75,
+   "muc": "ổn",
+   "ly_do": "Kẹp chồng vở, cổ lọ rõ; vệt phấn vai thành vài đốm trắng rời."
+  },
+  {
+   "id": "HC-CHR-124",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Que cời và tạp dề da rõ; tóc hai bên như tai chó."
+  },
+  {
+   "id": "HC-CHR-125",
+   "diem": 71,
+   "muc": "ổn",
+   "ly_do": "Áo rộng, sổ kẹp nách rõ; chìa khóa đeo cổ trong tên bị sổ che hẳn, chỉ còn dây."
+  },
+  {
+   "id": "HC-CHR-126",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Bao lúa trên vai, ria muối tiêu: rõ nghề bến cảng."
+  },
+  {
+   "id": "HC-CHR-127",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Khuyên rèm ở gấu váy là chi tiết hay, nhìn thấy được."
+  },
+  {
+   "id": "HC-CHR-128",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Hai tay giữ tờ giấy ướt đúng cả hai chiều."
+  },
+  {
+   "id": "HC-CHR-129",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Mũ to, cặp thò giấy; bóng riêng."
+  },
+  {
+   "id": "HC-CHR-130",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Đi nhón rón rén đọc ngay ở cỡ nhỏ."
+  },
+  {
+   "id": "HC-CHR-131",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Mũ sắt trơn, dắt xe đạp rõ; ngồi/quỳ thì xe cần cất đi."
+  },
+  {
+   "id": "HC-CHR-132",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Ủng cao su, túi bánh mì rõ."
+  },
+  {
+   "id": "HC-CHR-133",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Voi con đẹp nhất bộ: bóng rõ, vòi vươn, bốn chân khớp nền."
+  },
+  {
+   "id": "HC-CHR-134",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Tay đỏ, tạp dề ướt, thấp đậm: rõ nghề giặt."
+  },
+  {
+   "id": "HC-CHR-135",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Túi kẹp phơi trước ngực và bím cong rất rõ."
+  },
+  {
+   "id": "HC-CHR-136",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Dáng thẳng, găng da, mũ không phù hiệu: đúng luật nội dung."
+  },
+  {
+   "id": "HC-CHR-137",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Ba độ tuổi giữ cùng tạp dề hoa, kể được thời gian."
+  },
+  {
+   "id": "HC-CHR-138",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Áo len xanh cổ cao, túi vải vác vai rõ."
+  },
+  {
+   "id": "HC-CHR-139",
+   "diem": 66,
+   "muc": "nên sửa",
+   "ly_do": "Dáng 0: tóc đen khép kín dưới cằm nên đọc ra râu quai nón hoặc khăn trùm. Sửa: tách tóc sang sau vai, hở cằm và cổ. Dáng 1-3 ổn."
+  },
+  {
+   "id": "HC-CHR-140",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Cao lêu nghêu một tay cầm báo, bóng rõ."
+  },
+  {
+   "id": "HC-CHR-141",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Mũ lá, lưng cong, ống điếu úp, xô mủ rõ."
+  },
+  {
+   "id": "HC-CHR-142",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Sổ nợ to như cánh cửa đọc ngay, hài hước."
+  },
+  {
+   "id": "HC-CHR-143",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Mũ đèn, áo mưa, cuộn dây: giữ đúng vai An."
+  },
+  {
+   "id": "HC-CHR-144",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Kính tròn, ống bản đồ rõ; bút chì nằm trên đỉnh đầu, chưa thật cắm vào búi."
+  },
+  {
+   "id": "HC-CHR-145",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "5 dáng áo màu đất; tương phản với nền WW3 thấp nhất bộ, nên đặt nền sáng."
+  },
+  {
+   "id": "HC-CHR-146",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Cây lau cao hơn người, thấp đậm: đọc ngay."
+  },
+  {
+   "id": "HC-CHR-147",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Ba ủy viên khác hẳn dáng, dùng được cho cảnh bàn dài."
+  },
+  {
+   "id": "HC-CHR-148",
+   "diem": 68,
+   "muc": "nên sửa",
+   "ly_do": "4 dáng tốt, nhưng dáng 0 khi quay mặt chính diện/trái: chỏm mũ nghiêng ngược vành, tách thành đĩa bay, lọt khe thấy đầu. Sửa: xoay chỏm cùng góc với băng mũ."
+  },
+  {
+   "id": "HC-CHR-149",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "20 em nhỏ khác áo, mũ, đồ cầm; rất đáng dùng, không trùng."
+  },
+  {
+   "id": "HC-CHR-150",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "10 bộ hóa trang đồ nhà (nồi, chụp đèn, cánh bìa) độc đáo, vui, bóng khác hẳn."
+  },
+  {
+   "id": "HC-CHR-151",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "14 nghề nhận ra từ bóng; bộ đám đông tốt nhất."
+  },
+  {
+   "id": "HC-CHR-152",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Vest quá khổ, vali buộc dây: đúng tâm trạng vai."
+  },
+  {
+   "id": "HC-CHR-153",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "8 trẻ làng quê có chú tiểu, chị cõng em, ôm mèo; dùng chung mọi thời."
+  },
+  {
+   "id": "HC-CHR-154",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Hai dáng đèn lồng/đèn bão, quầng sáng đúng chỗ tay."
+  },
+  {
+   "id": "HC-CHR-155",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "3 dáng lái đò khác vùng miền, sào/chèo giữ đúng tay."
+  },
+  {
+   "id": "HC-CHR-156",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Áo chùng đen liền thân, hai dáng rõ."
+  },
+  {
+   "id": "HC-CHR-157",
+   "diem": 66,
+   "muc": "nên sửa",
+   "ly_do": "Cùng lỗi 087: ô cắt ngang ngực, chìa ra sau, không tay giữ, như bị xiên. Sửa: kẹp dọc nách hoặc móc cán lên cẳng tay."
+  },
+  {
+   "id": "HC-CHR-158",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Khăn vắt vai, ấm trà rõ; khăn hơi giống ống tay thứ hai khi cận."
+  },
+  {
+   "id": "HC-CHR-159",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Ngủ đứng ôm gậy đọc ngay; dáng 1 chỉ là gậy gỗ, không súng."
+  },
+  {
+   "id": "HC-CHR-160",
+   "diem": 69,
+   "muc": "nên sửa",
+   "ly_do": "Dáng cụ già rất rõ, nhưng ria là nét trắng lượn đè lên miệng, cận mặt như hàm răng hở. Sửa: ria hai bên mép, không cắt qua đường môi."
+  },
+  {
+   "id": "HC-PRP-041",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Giàn chuông ba tầng góc thước thợ, tượng đỡ xà: đúng Tăng hầu Ất, rất ấn tượng."
+  },
+  {
+   "id": "HC-PRP-042",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Chuông quai rồng trên xe bò rõ ngay; bò, càng, bánh nối khớp."
+  },
+  {
+   "id": "HC-PRP-043",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Hai thẻ gỗ buộc dây đọc được; ở cỡ nhỏ dễ nhầm quạt."
+  },
+  {
+   "id": "HC-PRP-044",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Sáu áo cổ chéo khác đường may, đọc ngay giàn phơi."
+  },
+  {
+   "id": "HC-PRP-045",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Mai gỗ bịt sắt chữ U đúng thời, cầm hai tay thẳng."
+  },
+  {
+   "id": "HC-PRP-046",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Thước cao hơn người rõ; mẩu thước cưa treo cạnh hơi khó hiểu nếu không có thoại."
+  },
+  {
+   "id": "HC-PRP-047",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Bát nước, dây ngắm, thuyền lá: ý lấy mức đọc được."
+  },
+  {
+   "id": "HC-PRP-048",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Mành thẻ tre khổng lồ trên khung, bóng mạnh."
+  },
+  {
+   "id": "HC-PRP-049",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Hòm niêm đất sét đã bỏ khóa ống; dây treo mặc định hở đầu trên nên phải cho mép khung che."
+  },
+  {
+   "id": "HC-PRP-050",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Hộp dây buộc và cục phong nê in dấu rõ."
+  },
+  {
+   "id": "HC-PRP-051",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Dép rơm và lược đúng thời nhưng nhỏ, bẹt trên nền; cần cận cảnh."
+  },
+  {
+   "id": "HC-PRP-052",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Then cổng bọc sắt chắc; chùm phù treo giữa then hơi lẫn hai ý trong một hình."
+  },
+  {
+   "id": "HC-PRP-053",
+   "diem": 75,
+   "muc": "ổn",
+   "ly_do": "Đai xếp thành lũy và thẻ đỏ đọc được khi có thoại Mặc tử; nhìn trơ dễ tưởng sân chơi."
+  },
+  {
+   "id": "HC-PRP-054",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Khối đá trên con lăn, bi đá, người đứng cạnh cho cỡ rõ."
+  },
+  {
+   "id": "HC-PRP-055",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Đã thành hũ tròn phủ vải điều, kín đáo, tôn trọng."
+  },
+  {
+   "id": "HC-PRP-056",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Mâm năm bát, ống đũa, lồng bàn: rất Việt, đọc ngay."
+  },
+  {
+   "id": "HC-PRP-057",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Khăn chàm ba cá đẹp; kỹ thuật in sáp ong thế kỷ 13 vẫn chưa có nguồn, nên ghi rõ là phỏng đoán."
+  },
+  {
+   "id": "HC-PRP-058",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Bầu giọt lệ, đầu bẻ gập đúng biwa; miếng gảy dính trên dây không có tay cầm."
+  },
+  {
+   "id": "HC-PRP-059",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Đã ghi rõ xe quân Mông Cổ; bánh đặc và bạt đọc tốt, khác xe 037, 042."
+  },
+  {
+   "id": "HC-PRP-060",
+   "diem": 71,
+   "muc": "ổn",
+   "ly_do": "Sách gáy da có nắp gập đứng thành hàng nên nhìn như dãy phong bì; nên mở một cuốn ra ở mặc định."
+  },
+  {
+   "id": "HC-PRP-061",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Đoàn lạc đà hai phiến muối mỗi con, có thế nằm; rất rõ."
+  },
+  {
+   "id": "HC-PRP-062",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Bầu da trên ba chân và bảng gỗ viết đúng Sahara."
+  },
+  {
+   "id": "HC-PRP-063",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Núi cuộn kinh lõi gỗ đọc ngay hang Tàng Kinh."
+  },
+  {
+   "id": "HC-PRP-064",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Thùng vữa, bay, sàng cát rõ nghề."
+  },
+  {
+   "id": "HC-PRP-065",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Sáu mảnh vỏ cây ghép khít trên khay, đã ghi hiện vật muộn hơn phim."
+  },
+  {
+   "id": "HC-PRP-066",
+   "diem": 71,
+   "muc": "ổn",
+   "ly_do": "Đai dệt soi ngược xuống chậu nước thông minh nhưng khung, chậu, quả nặng chồng nhau khó hiểu; nên bỏ bớt quả nặng."
+  },
+  {
+   "id": "HC-PRP-067",
+   "diem": 73,
+   "muc": "ổn",
+   "ly_do": "Mõ ba thanh đúng tư liệu; ở cỡ nhỏ giống bàn chải hoặc mái chèo, nên hé góc xòe lớn hơn."
+  },
+  {
+   "id": "HC-PRP-068",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Cuộn da có dấu triện trên bàn dài rõ."
+  },
+  {
+   "id": "HC-PRP-069",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Hai thước giống nhau, mức đỏ lệch nhau nhìn thấy; mức 1,50 m chưa có nguồn."
+  },
+  {
+   "id": "HC-PRP-070",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Sổ mở và triện gỗ đọc ngay."
+  },
+  {
+   "id": "HC-PRP-071",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Gùi nan loe miệng, quai da, bánh và thư: đúng gerla."
+  },
+  {
+   "id": "HC-PRP-072",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Kiện dài niêm sáp có đòn khiêng, không lộ hàng bên trong."
+  },
+  {
+   "id": "HC-PRP-073",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Bia gỗ mái che, dòng ngày trống: buồn mà kín đáo."
+  },
+  {
+   "id": "HC-PRP-074",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Bình đồng chạm hoa kèm hoa giấy, không gợi vũ khí."
+  },
+  {
+   "id": "HC-PRP-075",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Bát xúp men xanh bốc khói dưới gốc lê đọc được."
+  },
+  {
+   "id": "HC-PRP-076",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Biển KOLONIALWAREN VOGEL đọc rõ, có tham số rụng chữ."
+  },
+  {
+   "id": "HC-PRP-077",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Lò gang, tôn chắn, mảng tường gạch lộ: giàu chi tiết, sạch."
+  },
+  {
+   "id": "HC-PRP-078",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Củ cải khổng lồ trên xe cút kít: vui và rõ."
+  },
+  {
+   "id": "HC-PRP-079",
+   "diem": 66,
+   "muc": "nên sửa",
+   "ly_do": "Mặc định ba thuyền xếp chồng, hai chiếc trên lơ lửng trên tường, sai nét nổi. Sửa: mặc định co=1 (một thuyền chạm đất) hoặc xếp ba chiếc cùng mặt đất."
+  },
+  {
+   "id": "HC-PRP-080",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Bè dừa và bánh lá trên vệt nước rõ."
+  },
+  {
+   "id": "HC-PRP-081",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Ván khắc vạch chiều cao đọc được; bốn cụm vạch giống nhau, thêm mốc tuổi bằng chấm sẽ rõ hơn."
+  },
+  {
+   "id": "HC-PRP-082",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Túi bùa đỏ dây trắng đúng dáng nhưng nhỏ và sẫm, dễ nhầm lồng đèn hoặc thẻ gỗ khi xem điện thoại."
+  },
+  {
+   "id": "HC-PRP-083",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Hộp ghép mộng đầy giấy vụn rõ; nên cho vài tờ to hơn."
+  },
+  {
+   "id": "HC-PRP-084",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Loa kèn, đĩa sáp, phoi sáp, đồng hồ: đẹp và dễ hiểu."
+  },
+  {
+   "id": "HC-PRP-085",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "14 thẻ đánh số trên khay rõ."
+  },
+  {
+   "id": "HC-PRP-086",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Mười hai bao số vôi đếm được; chất liệu bao cói chưa có nguồn, đã ghi dựng khái quát."
+  },
+  {
+   "id": "HC-PRP-087",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Nồi cháo ba ông đồ rau, phên tre; gần kiểu 022 nhưng khác kiềng, thời và bối cảnh."
+  },
+  {
+   "id": "HC-PRP-088",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Bó mạ, liềm, sào vạch đỏ trắng rõ."
+  },
+  {
+   "id": "HC-PRP-089",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Bảng đen vẽ khóm lúa và chứng chỉ dấu đỏ đọc ngay."
+  },
+  {
+   "id": "HC-PRP-090",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Khung mạ vàng rỗng và thùng sơ tán kể đúng chuyện bảo tàng."
+  },
+  {
+   "id": "HC-PRP-091",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Quả lê sáp rõ cả ở cỡ nhỏ."
+  },
+  {
+   "id": "HC-PRP-092",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Dấu bàn tay trên washi rõ; ảnh xem thử trong repo còn bản cũ bị cắt thẳng mép phải, mã hiện tại đã đúng."
+  },
+  {
+   "id": "HC-PRP-093",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Chùm hạc nhiều màu bóng rất riêng."
+  },
+  {
+   "id": "HC-PRP-094",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Máy khâu đạp chân khung gang rất rõ."
+  },
+  {
+   "id": "HC-PRP-095",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Rèm xanh sạch; bản mặc định chỉ là tấm rèm trơn, ý sáu độ dài phải nhờ tham số."
+  },
+  {
+   "id": "HC-PRP-096",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Xe kéo đúng dáng, tờ cầm đồ kẹp càng."
+  },
+  {
+   "id": "HC-PRP-097",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Khúc bạch dương có nút gỗ; khi ôm ngang dễ nhầm cuộn giấy hoặc ống phóng, nên ngắn lại và thêm vân vỏ."
+  },
+  {
+   "id": "HC-PRP-098",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Kẹp giấy phóng to trên ve áo đọc ngay ở điện thoại."
+  },
+  {
+   "id": "HC-PRP-099",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Ổ khóa và chìa cùng hoa văn trên cánh cửa xanh rõ."
+  },
+  {
+   "id": "HC-PRP-100",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Sổ cái có cột Hụt đỏ, bục gỗ, lọ mực rõ."
+  },
+  {
+   "id": "HC-PRP-101",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Bao đậu, giỏ trứng, hành bện: đọc tức thì."
+  },
+  {
+   "id": "HC-PRP-102",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Đã đổi thành kim loại; hai thùng gỉ hé sáng trong đất, trang trọng."
+  },
+  {
+   "id": "HC-PRP-103",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Chữ r khoanh đỏ ở hai tờ nhìn ra ý trùng nét."
+  },
+  {
+   "id": "HC-PRP-104",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Dãy phong bì xanh tem đỏ rõ."
+  },
+  {
+   "id": "HC-PRP-105",
+   "diem": 75,
+   "muc": "ổn",
+   "ly_do": "Sổ có bút chì buộc dây rõ; mặc định che hết mặt người cầm, cảnh cần thấy mặt phải hạ tay."
+  },
+  {
+   "id": "HC-PRP-106",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Đèn che nửa kính đúng quy định; ảnh xem thử trong repo còn cũ, chùm sáng bị cắt vuông, mã hiện tại đã đúng."
+  },
+  {
+   "id": "HC-PRP-107",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Dây phơi ga trắng, áo xanh, khăn hình vịt: rõ và đẹp."
+  },
+  {
+   "id": "HC-PRP-108",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Tạp dề đỏ còn mảng tròn sẫm, không biểu tượng nào: xử lý khéo, giữ đúng luật."
+  },
+  {
+   "id": "HC-PRP-109",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Ghế gỗ đệm khâu chỉ xanh rõ."
+  },
+  {
+   "id": "HC-PRP-110",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Bưu thiếp, gói trà, bát: rõ nhưng ba vật tranh nhau."
+  },
+  {
+   "id": "HC-PRP-111",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Giấy nhiều tấm có ảnh, dấu; che mặt người cầm, ảnh chân dung là mặt vẽ khái quát."
+  },
+  {
+   "id": "HC-PRP-112",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Báo ngả vàng lật ngược nhận ra nhờ ảnh ngược; che mặt người đọc (đúng ý hài)."
+  },
+  {
+   "id": "HC-PRP-113",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Cân, cầu cao su, sổ nợ như cánh cửa rõ."
+  },
+  {
+   "id": "HC-PRP-114",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Bản đồ có vệt tẩy tròn sáng: điểm nhìn mạnh."
+  },
+  {
+   "id": "HC-PRP-115",
+   "diem": 64,
+   "muc": "nên sửa",
+   "ly_do": "Dây dù gần như vô hình trên nền WW3 nên vòm và thùng rời nhau, một vòng tròn lơ lửng. Sửa: dây sáng màu, dày gấp đôi, nối rõ vào thùng."
+  },
+  {
+   "id": "HC-PRP-116",
+   "diem": 70,
+   "muc": "ổn",
+   "ly_do": "Chuỗi nút đếm ngày rối như lưới, cùng tông nền; nên ít vòng hơn, nút to hơn."
+  },
+  {
+   "id": "HC-PRP-117",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Mặt đồng hồ rất rõ; miếng tường đỡ làm nó giống đồng hồ cây đứng, cảnh thật nên vach=False."
+  },
+  {
+   "id": "HC-PRP-118",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Ổ cắm số ba có phích vàng thấy được; bát cháo, xô, cây lau dồn sát nhau."
+  },
+  {
+   "id": "HC-PRP-119",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Tàu trắng bảy toa phối cảnh tốt, có trẻ em ở cửa sổ, ghi rõ hư cấu."
+  },
+  {
+   "id": "HC-PRP-120",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Bảng phấn trẻ con vẽ nhà, người, giày: ấm và rõ."
+  },
+  {
+   "id": "HC-PRP-121",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Sổ có mép xé và chữ Lâm nửa rách đọc được."
+  },
+  {
+   "id": "HC-PRP-122",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Ghế lưới, phao, đèn lễ: vật riêng của phim, rõ."
+  },
+  {
+   "id": "HC-PRP-123",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Phà hai đầu đẹp; hình thu nhỏ so với người, chỉ dùng lớp xa."
+  },
+  {
+   "id": "HC-PRP-124",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Ngựa đủ đứng, phi, gặm cỏ; khớp chân sạch."
+  },
+  {
+   "id": "HC-PRP-125",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Trâu sừng lưỡi liềm, thế nằm tốt; rất dùng được cho cảnh Việt."
+  },
+  {
+   "id": "HC-PRP-126",
+   "diem": 75,
+   "muc": "ổn",
+   "ly_do": "Khớp chạy tốt; vằn đen đậm đều trên lông cam nên giống hổ con, nên cho vằn mảnh, nhạt."
+  },
+  {
+   "id": "HC-PRP-127",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Mèo mướp ngồi, đi đều rõ."
+  },
+  {
+   "id": "HC-PRP-128",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Trống, mái, con và ổ trứng rõ, màu đẹp."
+  },
+  {
+   "id": "HC-PRP-129",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Lợn ủi ván lật mảnh vỏ cây: đúng cảnh Novgorod."
+  },
+  {
+   "id": "HC-PRP-130",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Vẹt trên giá ống nước rõ, màu nổi."
+  },
+  {
+   "id": "HC-PRP-131",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Đàn vịt trống mái con trên nước rõ."
+  },
+  {
+   "id": "HC-PRP-132",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Thuyền ván mũi hếch, sào, mui tùy chọn; dùng nhiều phim."
+  },
+  {
+   "id": "HC-PRP-133",
+   "diem": 73,
+   "muc": "ổn",
+   "ly_do": "Quạ tốt; bồ câu bay chỉ có một cánh bầu dục dựng đứng như lá, nên thêm cánh sau và lông sơ cấp."
+  },
+  {
+   "id": "HC-PRP-134",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Bò vàng u thấp, đủ thế nằm và thồ."
+  },
+  {
+   "id": "HC-PRP-135",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Tàu hàng cần trục, ống khói rõ; đã ghi chỉ đặt lớp xa."
+  },
+  {
+   "id": "HC-PRP-136",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Đầu máy, toa than, toa gỗ rõ; đã ghi giới hạn cỡ."
+  },
+  {
+   "id": "HC-PRP-137",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Xe tải mui bạt sạch, không phù hiệu, tháo bạt được."
+  },
+  {
+   "id": "HC-PRP-138",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Xe trượt củi, cờ giấy để trắng đúng luật."
+  },
+  {
+   "id": "HC-PRP-139",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Thang tre và thang gỗ dùng chung; dựng nghiêng cần tường để tựa."
+  },
+  {
+   "id": "HC-PRP-140",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Máy bay dân dụng cánh cao, đèn nháy, không vũ khí."
+  },
+  {
+   "id": "HC-PRP-141",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Cáng gấp chăn gối, không dấu hiệu, không thương tích."
+  },
+  {
+   "id": "HC-PRP-142",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Ba kiểu cửa cùng mảng tường, ánh sáng lọt đẹp."
+  },
+  {
+   "id": "HC-PRP-143",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Cổng thành lầu ngói, mở được, có bản vòm đá châu Âu."
+  },
+  {
+   "id": "HC-PRP-144",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Ba kiểu rào khác hẳn nhau; rào kẽm là dây trơn."
+  },
+  {
+   "id": "HC-PRP-145",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Cầu ván có lan can dây rõ; nửa giá đỡ hở nên cần đặt sát mạn tàu."
+  },
+  {
+   "id": "HC-PRP-146",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Đèn gang tuyết đọng, quầng sáng tự nhiên."
+  },
+  {
+   "id": "HC-PRP-147",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Sạp chợ đổi hàng tốt; mặc định mái sọc đỏ trắng trông hội chợ hiện đại, phim Trung cổ/cổ đại phải dùng mai=moc."
+  },
+  {
+   "id": "HC-PRP-148",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Nôi tre treo khung gỗ đọc ngay, rất Việt."
+  },
+  {
+   "id": "HC-PRP-149",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Tủ phân thư cao tới trần có thang, rõ."
+  },
+  {
+   "id": "HC-PRP-150",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Giá hốc vòm sách xếp nằm, có đèn: rất Baghdad."
+  },
+  {
+   "id": "HC-PRP-151",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Võng giữa hai cây cao su có vết cạo; tán cây hơi nhỏ như nấm."
+  },
+  {
+   "id": "HC-PRP-152",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Khung cửi bàn đạp, vải thoi đỏ rõ."
+  },
+  {
+   "id": "HC-PRP-153",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Bàn xoay bánh đà và bát hai quai rõ, đã ghi là giả thuyết."
+  },
+  {
+   "id": "HC-PRP-154",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Máy chữ rõ cả ở cỡ nhỏ."
+  },
+  {
+   "id": "HC-PRP-155",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Băng cuộn, đèn bàn, công tắc trơn không chữ: đúng luật."
+  },
+  {
+   "id": "HC-PRP-156",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Gánh bằng the='vai' đẹp cả hai hướng; mặc định the='dat' mà cho cầm thì đòn cắt ngang đầu, thúng ngang mặt, người dựng phải nhớ đổi."
+  },
+  {
+   "id": "HC-PRP-157",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Đèn bão xách tay rõ, quầng ấm."
+  },
+  {
+   "id": "HC-PRP-158",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Đuốc cầm hai tay, lửa sạch."
+  },
+  {
+   "id": "HC-PRP-159",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Đèn lồng giấy treo cán, tay nắm đúng."
+  },
+  {
+   "id": "HC-PRP-160",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Tủ kính đổi hiện vật, đèn rọi: dùng cho nhiều phim."
+  },
+  {
+   "id": "HC-WPN-001",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Ba súng chụm, đầu bọc vải, mũ và bi đông: đọc ngay, tĩnh, không ai cầm."
+  },
+  {
+   "id": "HC-WPN-002",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Bao cát chữ U có ván kê, cốc và mũ rõ; khe rộng nên giống quầy hơn là khe nhìn."
+  },
+  {
+   "id": "HC-WPN-003",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Cọc chữ X, dây rối, khăn đỏ là điểm nhìn mạnh."
+  },
+  {
+   "id": "HC-WPN-004",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Pháo trùm bạt kín, hoa đỏ dưới bánh: rõ mà hiền."
+  },
+  {
+   "id": "HC-WPN-005",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Bánh xe gãy, vành rời, cỏ hoa: sạch; cùng ý với 118."
+  },
+  {
+   "id": "HC-WPN-006",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Khung cửa hầm làm khung hình tốt, đèn bão ấm."
+  },
+  {
+   "id": "HC-WPN-007",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Hòm gỗ rõ; tấm bạt phía trên đứng cứng như không có gì đỡ, nên cho ôm sát mép hòm."
+  },
+  {
+   "id": "HC-WPN-008",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Áo khoác, ba lô, mũ, súng chờ trên ghế: kể chuyện tốt."
+  },
+  {
+   "id": "HC-WPN-009",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Giá chín súng, một chỗ trống có nhãn: ý rõ, không lộ cơ cấu."
+  },
+  {
+   "id": "HC-WPN-010",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Tủ ba tầng mũ nhiều dáng, đọc ngay."
+  },
+  {
+   "id": "HC-WPN-011",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Lưỡi lê đều trong bao, vệt trống, sổ và đèn: đúng cảnh kiểm kê."
+  },
+  {
+   "id": "HC-WPN-012",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Ba thùng bậc thang lót rơm, đựng bi đông và mũ, không đạn."
+  },
+  {
+   "id": "HC-WPN-013",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Sáu mặt nạ treo đều, bóng mạnh, hơi rờn rợn nhưng không ghê."
+  },
+  {
+   "id": "HC-WPN-014",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Gươm trong vỏ lẫn gậy và ô: hài, rõ."
+  },
+  {
+   "id": "HC-WPN-015",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Đoàn xe mui bạt trên sống đồi sạch; đất nền có hai mép xéo, cần lớp trước che."
+  },
+  {
+   "id": "HC-WPN-016",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Dãy pháo phủ bạt dưới cây trụi đọc tốt ở lớp xa."
+  },
+  {
+   "id": "HC-WPN-017",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Khí cầu neo dây rất rõ bóng."
+  },
+  {
+   "id": "HC-WPN-018",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Chòi canh và hàng cọc dây rõ; dáng chòi trùng 042."
+  },
+  {
+   "id": "HC-WPN-019",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Tàu và toa phủ bạt rõ; mũi gạt đường ray kiểu Bắc Mỹ, đặt ở châu Âu nên bỏ."
+  },
+  {
+   "id": "HC-WPN-020",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Mũ ngửa mọc hoa: hình biểu tượng mạnh."
+  },
+  {
+   "id": "HC-WPN-021",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Mộ tạm trang nghiêm, không thương tích."
+  },
+  {
+   "id": "HC-WPN-022",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Giày há mõm, hòm rỗng, lá thư rõ."
+  },
+  {
+   "id": "HC-WPN-023",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Hầm sập đọc được; tẩu gãy quá nhỏ, gần như không thấy."
+  },
+  {
+   "id": "HC-WPN-024",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Pháo gỉ có tổ chim ở miệng nòng: ý hay, đọc ngay."
+  },
+  {
+   "id": "HC-WPN-025",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Bó súng gỗ có đinh, cặp học sinh; phần ván xòe hơi giống đống củi, đúng câu nhu cầu WW2-10."
+  },
+  {
+   "id": "HC-WPN-026",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Cửa dán băng chữ X và bao cát rõ; mảng tường cắt vuông, cần ghép nền."
+  },
+  {
+   "id": "HC-WPN-027",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Răng rồng dưới dây phơi, hình mặt trời phấn: tương phản tốt."
+  },
+  {
+   "id": "HC-WPN-028",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Con nhím thép phủ tuyết, xe trượt buộc dây đỏ rõ."
+  },
+  {
+   "id": "HC-WPN-029",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Khí cầu nằm như cá voi ngủ, có miếng vá, dễ thương."
+  },
+  {
+   "id": "HC-WPN-030",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Đèn rọi trùm vải, mạng nhện rõ, đã tắt."
+  },
+  {
+   "id": "HC-WPN-031",
+   "diem": 73,
+   "muc": "ổn",
+   "ly_do": "Đẹp, dấu tay rõ; nhìn trơ dễ tưởng lều vải, cần thoại hoặc thêm miệng vỏ khí cầu."
+  },
+  {
+   "id": "HC-WPN-032",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Chòi trống, thanh chắn dựng, chim đậu: đọc ngay."
+  },
+  {
+   "id": "HC-WPN-033",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Mũ quá to trên móc áo, giày bé: cảm xúc rõ."
+  },
+  {
+   "id": "HC-WPN-034",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Xô cát đỏ và lâu đài cát rất rõ."
+  },
+  {
+   "id": "HC-WPN-035",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Mặt nạ đỏ ngồi trên hộp, búp bê: vui, đúng dáng ngoài."
+  },
+  {
+   "id": "HC-WPN-036",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Củi bạch dương lẫn súng, tuyết: rõ ý giấu."
+  },
+  {
+   "id": "HC-WPN-037",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Máy bay gỗ đen và máy bay giấy rõ, không phù hiệu."
+  },
+  {
+   "id": "HC-WPN-038",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Tủ kính có đế trống và vết tay: rõ."
+  },
+  {
+   "id": "HC-WPN-039",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Khí cầu trên mái phố đẹp; dải mái cắt đứng hai đầu, khung phải nằm trong 1500."
+  },
+  {
+   "id": "HC-WPN-040",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Đoàn tàu khói nhẹ ở chân trời đọc tốt."
+  },
+  {
+   "id": "HC-WPN-041",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Xe xích phủ bạt qua làng đọc được; tấm ga trắng nhìn như tuyết ở cỡ nhỏ."
+  },
+  {
+   "id": "HC-WPN-042",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Cầu gãy nhịp, người gánh đi vòng: kể chuyện tốt ở lớp xa."
+  },
+  {
+   "id": "HC-WPN-043",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Lô cốt nghiêng rõ; đầu cừu vẽ thành que đen dài, nên thu lại thành đầu có tai."
+  },
+  {
+   "id": "HC-WPN-044",
+   "diem": 69,
+   "muc": "nên sửa",
+   "ly_do": "Đọc ra nồi gang có quai, mất ý mũ sắt. Sửa: dùng đúng dáng mũ của 045 lật ngửa, để lộ quai cằm da và lòng lót, bỏ vành loe."
+  },
+  {
+   "id": "HC-WPN-045",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Mũ trên cọc rào, chim sẻ, dây leo hoa: rõ, đẹp."
+  },
+  {
+   "id": "HC-WPN-046",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Bao cát thành luống cà chua đọc ngay."
+  },
+  {
+   "id": "HC-WPN-047",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Xe xích gỉ trong ao có vịt: hài và rõ, vỏ rỗng."
+  },
+  {
+   "id": "HC-WPN-048",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Vỏ rỗng làm kẻng có dùi gõ, rõ là kẻng làng, không gợi vật nổ."
+  },
+  {
+   "id": "HC-WPN-049",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Máy bốn chân quỳ đeo vòng hoa: thương được, ghi hư cấu."
+  },
+  {
+   "id": "HC-WPN-050",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Hàng khiên trong xếp lớp rõ, có tay cầm."
+  },
+  {
+   "id": "HC-WPN-051",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Đọc ra thiết bị bay nhờ cánh thò; tông gần nền, nên tăng viền sáng."
+  },
+  {
+   "id": "HC-WPN-052",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Khối chắn sọc vàng rõ; chân chạc khiến giống ghế dài, cuộn cáp ổn."
+  },
+  {
+   "id": "HC-WPN-053",
+   "diem": 66,
+   "muc": "nên sửa",
+   "ly_do": "Dây néo trái là một đoạn thẳng cứng dừng giữa trời, hụt thân cột khoảng 70 đơn vị nên thành cái que lơ lửng. Sửa: nối đầu dây vào đai cột; chỉ để dây phải chùng là dây tuột."
+  },
+  {
+   "id": "HC-WPN-054",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Cửa cuốn hé, xe trùm bạt rõ, dùng làm khung."
+  },
+  {
+   "id": "HC-WPN-055",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Đống ống có một ống lót chăn và nến: chi tiết người rất tốt."
+  },
+  {
+   "id": "HC-WPN-056",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Hai tủ máy, võng cáp, một đèn còn sáng: khung hình tốt."
+  },
+  {
+   "id": "HC-WPN-057",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Khung giáp không đầu treo thõng, từ xa dễ thành dãy người bị treo; nên thêm giá vai hoặc nhãn kho, tránh cảnh buồn."
+  },
+  {
+   "id": "HC-WPN-058",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Chuồng câu thiết bị bay lẫn bồ câu thật: ý rõ."
+  },
+  {
+   "id": "HC-WPN-059",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Cây treo mũ kính rõ, một chiếc nứt."
+  },
+  {
+   "id": "HC-WPN-060",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Dãy ống tắt, một ống còn chút sáng đọc ngay."
+  },
+  {
+   "id": "HC-WPN-061",
+   "diem": 71,
+   "muc": "ổn",
+   "ly_do": "Ba dáng lạ nhìn như máy sấy tóc hoặc súng ngắn; tương phản thấp nhất gói. Nên sáng hơn và lạ hơn."
+  },
+  {
+   "id": "HC-WPN-062",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Xe đẩy hộp niêm đỏ rõ, không lộ hàng."
+  },
+  {
+   "id": "HC-WPN-063",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Đĩa nghiêng và hàng cột tắt đọc tốt."
+  },
+  {
+   "id": "HC-WPN-064",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Đoàn xe phủ bạt có chú chó đi trước rõ."
+  },
+  {
+   "id": "HC-WPN-065",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Thiết bị bay đậu dây điện như quạ: ý hay, bóng tốt."
+  },
+  {
+   "id": "HC-WPN-066",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Vòm lưới vỡ vài tấm trên thành phố rõ."
+  },
+  {
+   "id": "HC-WPN-067",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Bóng lớn ấn tượng; cổ và chân trước dính nhau nên thế quỳ khó đọc, dễ tưởng con bọ."
+  },
+  {
+   "id": "HC-WPN-068",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Mèo cam trên máy phủ dây leo là điểm nhìn tốt; thân máy lẫn vào nền."
+  },
+  {
+   "id": "HC-WPN-069",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Mầm cây trong mũ kính nứt rất rõ; cùng ý với 020."
+  },
+  {
+   "id": "HC-WPN-070",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Thiết bị bay lẫn quần áo trẻ con: hài và rõ."
+  },
+  {
+   "id": "HC-WPN-071",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Khiên có hình vẽ sáp màu che cây: rõ, ấm."
+  },
+  {
+   "id": "HC-WPN-072",
+   "diem": 71,
+   "muc": "ổn",
+   "ly_do": "Ba lô và đèn pin rõ; băng tay giống cái vòng, cột đổ giống tấm ván; nên bớt chồng."
+  },
+  {
+   "id": "HC-WPN-073",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Giáo, mộc, nón đơn sắc đúng yêu cầu bóng nền của MED-01."
+  },
+  {
+   "id": "HC-WPN-074",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Đúng câu MED-02; bó giáo phủ áo lông nhìn xa giống chổi rơm, nên hở thêm cán."
+  },
+  {
+   "id": "HC-WPN-075",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Cổng chùa và giáo dựa đúng câu MED-03, bóng nền rõ."
+  },
+  {
+   "id": "HC-WPN-076",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Cờ và rừng giáo đọc ngay, đúng MED-06; nền đỏ thẫm khá gắt, nên ngả nâu cho cùng gói."
+  },
+  {
+   "id": "HC-WPN-077",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Cổng đá, song gỗ, bồ câu làm tổ: rõ và dùng tốt làm khung."
+  },
+  {
+   "id": "HC-WPN-078",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Giàn gỗ thành xích đu, không dây ném, không cơ cấu."
+  },
+  {
+   "id": "HC-WPN-079",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Lều vải chàm dựng từ lao, khiên da: sạch, có cỡ người."
+  },
+  {
+   "id": "HC-WPN-080",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Bốn khiên hoa văn hình học; len nhuộm treo giống búp bê hoặc bao tay, hơi rối."
+  },
+  {
+   "id": "HC-WPN-081",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Thuyền ghép ván, khiên mạn, lưới phơi, mèo: rất rõ."
+  },
+  {
+   "id": "HC-WPN-082",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Chóp bi đá như bày cam, viên đội nón: hài, rõ."
+  },
+  {
+   "id": "HC-WPN-083",
+   "diem": 67,
+   "muc": "nên sửa",
+   "ly_do": "Bảy cây cung uốn lượn như que xoắn, nhìn ra đàn hạc hoặc lan can, không ra cung. Sửa: cho cánh cung cong một chiều rõ, dây căng hai đầu, tay nắm giữa đậm hơn."
+  },
+  {
+   "id": "HC-WPN-084",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Ngựa giả đầu chổi, yên, áo ca rô trơn: hài, không gia huy."
+  },
+  {
+   "id": "HC-WPN-085",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Bốn mũ khác dáng, chiếc cuối là nồi còn giọt súp: trò đùa đọc được."
+  },
+  {
+   "id": "HC-WPN-086",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Ba gươm trong bao trên thảm: màu đẹp, rõ."
+  },
+  {
+   "id": "HC-WPN-087",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Áo lưới sắt làm nệm mèo rất rõ."
+  },
+  {
+   "id": "HC-WPN-088",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Ba voi mang bành trống nhỏ dần, trẻ chạy theo: bóng xa tốt."
+  },
+  {
+   "id": "HC-WPN-089",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Lều tròn, ngựa, giáo làm giàn phơi: rõ."
+  },
+  {
+   "id": "HC-WPN-090",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Lâu đài và cối xay trụ bóng rất rõ."
+  },
+  {
+   "id": "HC-WPN-091",
+   "diem": 68,
+   "muc": "nên sửa",
+   "ly_do": "Dải nước là hình chữ nhật bán trong suốt, hai đầu cắt đứng lộ rõ giữa khung. Sửa: vuốt mờ hoặc cho dải nước rộng hết khung như các bóng xa khác."
+  },
+  {
+   "id": "HC-WPN-092",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Giáp to cạnh áo bé vá hồng: cảm xúc rõ."
+  },
+  {
+   "id": "HC-WPN-093",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Ngựa uống nước trong khiên lật rõ."
+  },
+  {
+   "id": "HC-WPN-094",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Bù nhìn mặc giáp, quạ, lúa: đọc ngay, dùng được cho cảnh Á."
+  },
+  {
+   "id": "HC-WPN-095",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Dê buộc vào kiếm gỉ: hài, rõ."
+  },
+  {
+   "id": "HC-WPN-096",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Khiên làm xe trượt đọc được nhờ dốc tuyết và găng."
+  },
+  {
+   "id": "HC-WPN-097",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Bó kích đúng dáng, đúng CQ-01; mảng tường đất nện có vân ngang như ván gỗ, nên thêm lớp nén và rạn."
+  },
+  {
+   "id": "HC-WPN-098",
+   "diem": 73,
+   "muc": "nên sửa",
+   "ly_do": "Hình đẹp, đúng tên, nhưng NEED_MAP gán cho câu CQ-05 cần kích nghi lễ cán quấn vải. Sửa bảng nối: CQ-05 dùng 097 hoặc làm mã kích quấn vải."
+  },
+  {
+   "id": "HC-WPN-099",
+   "diem": 73,
+   "muc": "nên sửa",
+   "ly_do": "Xe đẹp, đúng tên, nhưng NEED_MAP gán cho câu CQ-07 cần mộc xếp chân tường và giáo dựng hàng. Sửa bảng nối: CQ-07 dùng 098, thêm 097."
+  },
+  {
+   "id": "HC-WPN-100",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Trống treo giữa hai chim trên hổ phục: rất Sở, bóng mạnh."
+  },
+  {
+   "id": "HC-WPN-101",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Cự mã cọc gỗ, dải khăn vướng: rõ."
+  },
+  {
+   "id": "HC-WPN-102",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Ba phướn trơn đuôi rách, không chữ, bay tốt."
+  },
+  {
+   "id": "HC-WPN-103",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Ba ống tên mây đan rõ, chất liệu đẹp."
+  },
+  {
+   "id": "HC-WPN-104",
+   "diem": 68,
+   "muc": "nên sửa",
+   "ly_do": "Cả mã là tường đất nện nhưng mặt vẽ như ván gỗ ngang, chữ U rộng không ra lỗ châu mai. Sửa: đổi vân thành lớp đất nén có rạn và sỏi, thêm răng tường hai bên."
+  },
+  {
+   "id": "HC-WPN-105",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Giá ba tầng cán dài bọc đầu gọn; câu CQ-03 tả gác chéo nên chỉ khớp một phần."
+  },
+  {
+   "id": "HC-WPN-106",
+   "diem": 73,
+   "muc": "nên sửa",
+   "ly_do": "Vách nỏ và vệt trống rất hay, không cơ cấu, nhưng NEED_MAP gán cho câu CQ-06 cần giá giáo trước huyện đình. Sửa bảng nối: CQ-06 dùng 105."
+  },
+  {
+   "id": "HC-WPN-107",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Ba bộ giáp tấm, một bộ bé kèm giày đỏ: rõ, lặng."
+  },
+  {
+   "id": "HC-WPN-108",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Hộp sơn mài và kiếm rõ; rãnh trống tô đậm nên giống thanh kiếm thứ hai."
+  },
+  {
+   "id": "HC-WPN-109",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Chum cắm giáo gãy như cắm chổi: hài, rõ."
+  },
+  {
+   "id": "HC-WPN-110",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Mũ xếp chồng rõ; chiếc ngửa đựng kê trông như bát gỗ, nên giữ vảy da."
+  },
+  {
+   "id": "HC-WPN-111",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Thành lũy ba chòi mái cong bóng rất rõ."
+  },
+  {
+   "id": "HC-WPN-112",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Đoàn xe bò rỗng đọc ngay."
+  },
+  {
+   "id": "HC-WPN-113",
+   "diem": 71,
+   "muc": "ổn",
+   "ly_do": "Rừng kích rõ; quả đồi hai đầu tròn phồng như ổ bánh đặt trên đất, nên vuốt thoải như 112."
+  },
+  {
+   "id": "HC-WPN-114",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Tháp gỗ có bánh, cò làm tổ: rõ, đứng im."
+  },
+  {
+   "id": "HC-WPN-115",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Lều trại, khói bếp, ánh lửa ấm rõ."
+  },
+  {
+   "id": "HC-WPN-116",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Khiên nứt đôi bên gốc nảy chồi: ý rõ."
+  },
+  {
+   "id": "HC-WPN-117",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Kích gãy, giày cỏ, dấu chân trong tuyết: buồn, kín đáo."
+  },
+  {
+   "id": "HC-WPN-118",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Bánh xe leo dây bầu đẹp; cùng ý với 005."
+  },
+  {
+   "id": "HC-WPN-119",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Trống thủng thành ổ gà, gà con: rõ, vui."
+  },
+  {
+   "id": "HC-WPN-120",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Lưỡi qua thành cuốc bên mầm; lưỡi nhỏ nên cần cận cảnh mới hiểu."
+  }
+ ]
+}

@@ -19,3 +19,6 @@
 
 ## Hình
 Xem docstring của `historical/core/draw.py` (bút vẽ), `rig.py` (xương, kênh tư thế), `stage.py` (cảnh, lớp, camera).
+
+## Mở rộng
+Luật chia việc, chuẩn nhận mã và cách khép lô: `docs/EXPANSION.md`.

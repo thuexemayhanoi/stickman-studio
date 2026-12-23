@@ -1,0 +1,512 @@
+{
+ "nguoi_cham": "tác nhân chấm độc lập, không phải người làm ra tài sản",
+ "cach": "Chấm lại sau khi tác giả sửa: 41 MOT, 4 CAM bị nêu ở lượt 1, 20 MOT sửa kèm và 17 VFX. Xem dải khung và khung phóng to ở 640 px; chưa xem ghép đạo cụ thật, chưa nghe.",
+ "luot": 2,
+ "tom_tat": {
+  "so_ma": 82,
+  "tb_luot1": 73.2,
+  "tb_luot2": 77.3,
+  "chan": [],
+  "duoi_70": [
+   "HC-CAM-042",
+   "HC-MOT-078",
+   "HC-MOT-157",
+   "HC-MOT-224",
+   "HC-VFX-119"
+  ]
+ },
+ "diem": [
+  {
+   "id": "HC-CAM-025",
+   "diem": 70,
+   "muc": "ổn",
+   "ly_do": "Nay cố định thật, đúng tên; chỉ còn ba cú cộp dọc cỡ 5 tới 8 px. Gần như không phải một cú máy, sống nhờ người và thước trong cảnh."
+  },
+  {
+   "id": "HC-CAM-027",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Bình đứng giữa, bốn mặt lần lượt quay ra, nền trượt sau lưng: đúng \"xoay quanh\". Bình quá to so với bàn, bàn trượt dưới bình, chữ năm không đọc được thành số."
+  },
+  {
+   "id": "HC-CAM-042",
+   "diem": 66,
+   "muc": "nên sửa",
+   "ly_do": "Đúng \"cố định\", nhưng mất phần \"thời gian trôi\": chỉ còn ba cú nấc chừng 9 px, mắt không phân biệt nổi với CAM-025. Thêm dấu nối thấy được ở mỗi mốc năm (sáng sụt vài khung hoặc chồng mờ ngắn)."
+  },
+  {
+   "id": "HC-CAM-043",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Góc khung hết hở nền suốt cú lật. Đầu nhân vật bị cắt thoáng lúc 2,2 tới 2,36 giây."
+  },
+  {
+   "id": "HC-MOT-065",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Khuỷu hết lật, vung lùi rộng hơn. Tay không vẫn đọc ra \"đẩy\"; chỉ rõ khi có vồ và chuông."
+  },
+  {
+   "id": "HC-MOT-069",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Cẳng tay hết giật, ba nhịp xúc, hất, chuyền tách được. Cần xẻng và sọt."
+  },
+  {
+   "id": "HC-MOT-072",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Không đổi hình so bản cũ."
+  },
+  {
+   "id": "HC-MOT-074",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Mệt dần nay thấy thật: còng thêm, tay rủ, bước ngắn lại. Lúc dừng người bật thẳng hơi đột ngột."
+  },
+  {
+   "id": "HC-MOT-075",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Khuỷu hết lật. Bản mới nhất đã cho mắt nhắm lúc gục (khi tôi xem lần đầu mắt còn mở to ở 3,2 tới 3,9 giây); chấm theo bản mới nhất."
+  },
+  {
+   "id": "HC-MOT-076",
+   "diem": 71,
+   "muc": "ổn",
+   "ly_do": "Hết lật khuỷu nhưng đọc ra đẩy hơn là kéo; chỉ rõ khi có dây."
+  },
+  {
+   "id": "HC-MOT-078",
+   "diem": 66,
+   "muc": "nên sửa",
+   "ly_do": "Không nhận ra bày mâm: chỉ thấy người quỳ đưa tay. Khi quỳ, hai vạt áo của nhân vật kiểm như que cắm xuyên sàn. Cần mâm bát thật trong cảnh và gập vạt áo khi quỳ."
+  },
+  {
+   "id": "HC-MOT-091",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Không đổi hình so bản cũ."
+  },
+  {
+   "id": "HC-MOT-093",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Động tác sạch, hết lật; chỉ rõ khi có đạo cụ."
+  },
+  {
+   "id": "HC-MOT-096",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Gọn, đúng nhịp, tay hết giật."
+  },
+  {
+   "id": "HC-MOT-103",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Đọc được, tay sạch."
+  },
+  {
+   "id": "HC-MOT-104",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Đọc được, tay sạch."
+  },
+  {
+   "id": "HC-MOT-105",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Không tệ đi, tay gọn hơn."
+  },
+  {
+   "id": "HC-MOT-106",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Tiến bộ rõ, dáng và nhịp nhận ra ở cỡ điện thoại."
+  },
+  {
+   "id": "HC-MOT-107",
+   "diem": 71,
+   "muc": "nên sửa",
+   "ly_do": "Có nhịp dừng, dáng đúng. Lỗi mới thấy: người đi 0,6 thân rồi khi hết clip (6,1 giây) trượt lùi về chỗ cũ với chân đứng yên. Thêm meta kem move như MOT-191."
+  },
+  {
+   "id": "HC-MOT-108",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Không tệ đi."
+  },
+  {
+   "id": "HC-MOT-109",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Hết lật; chỉ rõ khi có tường mang dấu tay."
+  },
+  {
+   "id": "HC-MOT-110",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Không tệ đi."
+  },
+  {
+   "id": "HC-MOT-113",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Không tệ đi."
+  },
+  {
+   "id": "HC-MOT-114",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Quay cả người, nhận ra ngay, tuyết đi kèm khớp nhịp."
+  },
+  {
+   "id": "HC-MOT-115",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Tay vác qua vai hợp lý hơn bản cũ."
+  },
+  {
+   "id": "HC-MOT-118",
+   "diem": 73,
+   "muc": "ổn",
+   "ly_do": "Ra người chạy lom khom, sạch; không thấy cú lách qua khe nên phải có khe trong cảnh."
+  },
+  {
+   "id": "HC-MOT-122",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Không đổi hình so bản cũ."
+  },
+  {
+   "id": "HC-MOT-123",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Hết giật, động tác đọc được."
+  },
+  {
+   "id": "HC-MOT-127",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Sạch; còn vài khung khuỷu đổi phía lúc tan về dáng nghỉ, khó thấy."
+  },
+  {
+   "id": "HC-MOT-130",
+   "diem": 73,
+   "muc": "nên sửa",
+   "ly_do": "Hình không tệ đi, nhưng có lỗi lượt 1 tôi sót: hết clip (7,8 giây) người trượt lùi 0,98 thân về chỗ cũ. Thêm meta kem move như MOT-191."
+  },
+  {
+   "id": "HC-MOT-132",
+   "diem": 72,
+   "muc": "nên sửa",
+   "ly_do": "Dáng tốt hơn. Lỗi mới thấy: hết clip (6,8 giây) người trượt lùi 0,62 thân về chỗ cũ. Thêm meta kem move như MOT-191."
+  },
+  {
+   "id": "HC-MOT-136",
+   "diem": 74,
+   "muc": "nên sửa",
+   "ly_do": "Dáng rõ, nhưng khuỷu tay xa chọc dưới mặt sàn lúc 1,3 và 3,1 giây. Nâng khuỷu xa hoặc đổi phía gập."
+  },
+  {
+   "id": "HC-MOT-137",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Nay ra hẳn dáng nằm co, nhịp thở thấy được; khác mọi mã khác."
+  },
+  {
+   "id": "HC-MOT-140",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Bò lần tìm rõ, tay chân chạm sàn đúng."
+  },
+  {
+   "id": "HC-MOT-141",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Sạch, đọc được."
+  },
+  {
+   "id": "HC-MOT-148",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Yếu đi: tay xa nay giơ trước mặt nên đọc ra thế thủ hơn là khiêng đòn; bản cũ để tay sau gáy đúng hơn."
+  },
+  {
+   "id": "HC-MOT-154",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Hết chặn. Tay thôi lật (53 lần xuống 0), đầu quay hẳn ra sau, bước chạy sạch ở 24 hình/giây. Còn yếu: ngoái suốt vòng, hai tay ôm khoảng không nếu thiếu vật."
+  },
+  {
+   "id": "HC-MOT-156",
+   "diem": 76,
+   "muc": "nên sửa",
+   "ly_do": "Hình không tệ đi, nhưng có lỗi lượt 1 tôi sót: hết clip (4,2 giây) người trượt lùi 0,61 thân về chỗ cũ. Thêm meta kem move như MOT-191."
+  },
+  {
+   "id": "HC-MOT-157",
+   "diem": 69,
+   "muc": "nên sửa",
+   "ly_do": "Đọc ra đi thăng bằng hoặc rón rén; không thấy giày rộng. Cho gót tuột khỏi giày, giày lệch bàn chân, bớt dang tay."
+  },
+  {
+   "id": "HC-MOT-164",
+   "diem": 75,
+   "muc": "ổn",
+   "ly_do": "Hết lật, nhịp rõ."
+  },
+  {
+   "id": "HC-MOT-165",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Hết lật (8 xuống 0), chỗ nối vòng hết khựng."
+  },
+  {
+   "id": "HC-MOT-168",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Tốt, nhận ra nhanh."
+  },
+  {
+   "id": "HC-MOT-180",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Không đổi hình so bản cũ."
+  },
+  {
+   "id": "HC-MOT-185",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Không tệ đi."
+  },
+  {
+   "id": "HC-MOT-187",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Hơi thở đi kèm làm rõ hẳn ý; vào nhóm tốt của lô."
+  },
+  {
+   "id": "HC-MOT-188",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Tốt, sạch."
+  },
+  {
+   "id": "HC-MOT-191",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Kéo đi thật nhờ lệnh move đi kèm, hết trượt lùi về; mẫu đúng cho các mã bị trôi."
+  },
+  {
+   "id": "HC-MOT-193",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Không tệ đi."
+  },
+  {
+   "id": "HC-MOT-199",
+   "diem": 75,
+   "muc": "ổn",
+   "ly_do": "Vẫy thấp, rụt rè đọc được ở 640 px."
+  },
+  {
+   "id": "HC-MOT-202",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Thấy ngón gập lần lượt 4, 3, 2, 1; đúng tên."
+  },
+  {
+   "id": "HC-MOT-203",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Hết chặn. Đếm được đúng ba ngón, còn thấy ở 640 px. Ngón mảnh, tay kia lửng."
+  },
+  {
+   "id": "HC-MOT-204",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Rõ hơn hẳn, hết giật."
+  },
+  {
+   "id": "HC-MOT-206",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Không tệ đi."
+  },
+  {
+   "id": "HC-MOT-208",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Không đổi hình đáng kể so bản cũ."
+  },
+  {
+   "id": "HC-MOT-211",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Đọc được; bàn tay còn cách sàn chừng 0,08 thân."
+  },
+  {
+   "id": "HC-MOT-214",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Tốt; vài khung khuỷu đổi phía lúc tan, khó thấy."
+  },
+  {
+   "id": "HC-MOT-215",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Tốt hơn một chút."
+  },
+  {
+   "id": "HC-MOT-216",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Không đổi hình so bản cũ."
+  },
+  {
+   "id": "HC-MOT-217",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Không tệ đi."
+  },
+  {
+   "id": "HC-MOT-221",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Rõ ngay, diễn tốt."
+  },
+  {
+   "id": "HC-MOT-222",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Rõ, hết lật trong thân clip."
+  },
+  {
+   "id": "HC-MOT-223",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Rõ ngay, nhịp tốt."
+  },
+  {
+   "id": "HC-MOT-224",
+   "diem": 64,
+   "muc": "nên sửa",
+   "ly_do": "Tệ đi thật: khóa khuỷu sai phía, lúc 3,3 tới 3,9 giây khuỷu che má và mắt, nắm tay treo trước mũi, mất động tác lau mắt mà bản cũ có. Trả tay về đường cũ hoặc đổi phía khóa khuỷu."
+  },
+  {
+   "id": "HC-MOT-228",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Từ khó đoán thành đọc được."
+  },
+  {
+   "id": "HC-MOT-237",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Từ khó đoán thành đọc được, tay sạch."
+  },
+  {
+   "id": "HC-VFX-036",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Vẫn là mã đẹp và lạ nhất nhóm; không chớp."
+  },
+  {
+   "id": "HC-VFX-042",
+   "diem": 70,
+   "muc": "ổn",
+   "ly_do": "Nay đúng ý: phấn trắng trôi từng vệt, lộ màu da, vũng nước đục dưới chân. Chỉ thấy được từ cỡ MCU trở vào, ở cỡ rộng mất hẳn; lớp phấn đè lên lọn tóc bên má thành mảng xám."
+  },
+  {
+   "id": "HC-VFX-044",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Hơi thở thừa đã hết, tuyết gom vào quầng đèn. Cận cảnh hạt tuyết vẫn là thanh ngắn đầu tròn, đè lên mặt người."
+  },
+  {
+   "id": "HC-VFX-055",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Bản đồ nay đọc được: sông, nhánh, đảo, la bàn, điểm sáng chạy. Bảng nhân vẫn rõ."
+  },
+  {
+   "id": "HC-VFX-058",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Đường kẻ ở mép vùng cắt đã hết (kiểm bằng cách tăng sáng 5 lần). Mắt và vòi voi lộ nhẹ ra ngoài vòng sáng lúc 2,5 và 7,1 giây."
+  },
+  {
+   "id": "HC-VFX-061",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Dòng tít đọc trọn, đủ dấu. Bánh xe máy bay hơi to."
+  },
+  {
+   "id": "HC-VFX-070",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Hết ngọn lửa hiện bụp; chuyển đều suốt 8 giây."
+  },
+  {
+   "id": "HC-VFX-072",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Vẫn rõ ngay; không vượt ngưỡng chớp."
+  },
+  {
+   "id": "HC-VFX-073",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Mép bóng mềm, hết mảng chớp vượt ngưỡng, vẫn ra nhịp dầm cầu."
+  },
+  {
+   "id": "HC-VFX-089",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Hai chân khói bám đường chân trời, hết lơ lửng; gốc đổi hướng gió thấy được về cuối."
+  },
+  {
+   "id": "HC-VFX-090",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Ánh chớp vẫn đọc ra mà không còn vượt ngưỡng chớp."
+  },
+  {
+   "id": "HC-VFX-096",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Rõ ngay. Chớp sát ngưỡng ở nhịp lật tờ (o10 14%, tính cả mức bằng 3 là 27%): không chồng thêm hiệu ứng nháy lên mã này."
+  },
+  {
+   "id": "HC-VFX-100",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Đúng chất phim cũ, nháy nhẹ dưới ngưỡng."
+  },
+  {
+   "id": "HC-VFX-112",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Chớp từ 31% xuống 3% nhờ nhòe chuyển động. Mất hành khách trong cửa sổ nhưng vẫn ra đoàn tàu ngay."
+  },
+  {
+   "id": "HC-VFX-118",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Rõ, sạch, không chớp."
+  },
+  {
+   "id": "HC-VFX-119",
+   "diem": 67,
+   "muc": "nên sửa",
+   "ly_do": "Tệ đi: để giảm chớp cả đàn bị phủ xanh xám, nét xanh trên nền xanh, không còn là cò trắng như tên. Chớp nay chỉ 6%, còn dư địa: trả thân cò gần trắng, giữ nền tối dịu."
+  },
+  {
+   "id": "HC-VFX-120",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Tua ngược đọc ra ngay; đoạn giữa hình trong ô phim nhòe gần hết."
+  }
+ ]
+}

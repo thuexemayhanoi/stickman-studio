@@ -27,7 +27,7 @@
 @fact: Bộ thẻ này tìm thấy trong mộ một viên lại tên Hỷ, tổng cộng 1.155 thẻ | S5
 @need: CHR | Viên lại chép án, dao thẻ và túi mực
 @need: CHR | Hai người lính Tần lấm bùn, một ngang một cao
-@need: CHR | Quan huyện béo chân đau, ghế kê thấp
+@need: CHR | Quan huyện béo chân đau, kỷ tựa thấp
 @need: MOT | Cãi nhau chỉ tay, bước lên bước xuống nhịp đôi
 @need: BG | Huyện đình ngày mưa, bậc đá và mái hiên
 @need: BG | Buồng giam hai ngăn có khe chung
@@ -77,10 +77,10 @@ Phù: Anh Sài bảo trăng sáng.
 Mộc: Anh ta nói thế à. Thế thì chắc là tôi đứng chỗ mưa.
 Phù: Hai anh đứng cách nhau bao xa?
 Mộc: Một sải tay.
-### 5 | Hòa giải | Công đường | trưa | 90s | ghế kêu cọt kẹt
+### 5 | Hòa giải | Công đường | trưa | 90s | kỷ tựa kêu cọt kẹt
 Ý: Quan muốn xong, cả hai cùng từ chối phần thắng.
 Hình: Huyện thừa Bạt gác chân đau, phán chia đôi. Không ai chịu. Phán cho Sài, Sài lắc. Phán cho Mộc, Mộc lắc.
-Âm: Ghế rên. Khoảng lặng hài.
+Âm: Kỷ tựa rên. Khoảng lặng hài.
 Shot: MS Bạt gác chân; CU hai cái lắc đầu; MCU Phù ngẩng phắt
 Huyện thừa Bạt: Thôi, công này cho anh to. Về đi.
 Sài: Không được! Thằng gầy nó chưa phục!
@@ -142,10 +142,10 @@ Sài: Không về! Chưa điểm đủ quân thì chưa biết công của ai!
 Mộc: Đủ cả.
 ### 12 | Niêm phong | Nhà mẹ Tằm | hôm sau | 100s | dải niêm vắt qua cửa
 Ý: Hậu quả thật của chữ trốn: nhà bà bị kê biên.
-Hình: Phù phải đi theo lập danh sách. Một gian nhà, mười cây dâu, một con chó cái, một khung cửi, một cái giường có hai lõm nằm. Bà cụ đứng ngoài hàng rào nhà mình.
+Hình: Phù phải đi theo lập danh sách. Một gian nhà, mười cây dâu, một con chó đực, một khung cửi, một cái giường có hai lõm nằm. Bà cụ đứng ngoài hàng rào nhà mình.
 Âm: Giọng đọc danh sách khô khan. Chó rên.
 Shot: WS nhà và vườn dâu; Chuỗi CU đồ vật; MCU mẹ Tằm
-Phù: Một gian nhà lợp cỏ. Dâu mười cây. Một con chó cái.
+Phù: Một gian nhà lợp cỏ. Dâu mười cây. Một con chó đực.
 Mẹ Tằm: Nó tên Vện. Cậu ghi tên nó cho nó đỡ tủi.
 Phù: Hàng xóm canh giữ, chờ lệnh.
 Mẹ Tằm: Thế tôi có trong danh sách không, cậu?
@@ -231,7 +231,7 @@ Mộc: Không có người kiện thì không lập án. Chúng tôi nghĩ mãi.
 Sài: Cho nên bọn tôi kiện nhau. Để có người chịu nhìn nó một cái.
 ### 22 | Bản án | Công đường | chiều | 110s | bút dừng trên một chữ
 Ý: Luật vẫn là luật. Người thắng kiện mất tước, người chết được trả tên.
-Hình: Bạt đứng, lần đầu không tìm ghế. Ông đọc án từng điều. Sài và Mộc nghe mất tước mà như nghe khen. Phù cạo chữ trốn trên thẻ, viết lại.
+Hình: Bạt đứng, lần đầu không tìm kỷ tựa. Ông đọc án từng điều. Sài và Mộc nghe mất tước mà như nghe khen. Phù cạo chữ trốn trên thẻ, viết lại.
 Âm: Dao cạo tre. Giọng Bạt khàn.
 Shot: LOW Bạt đứng; ECU dao cạo chữ; MCU Sài và Mộc
 Huyện thừa Bạt: Khai gian về công trạng, mỗi người giáng một bậc. Phục không?

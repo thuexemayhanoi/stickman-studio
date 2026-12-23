@@ -1,0 +1,681 @@
+{
+ "batch": "WPN-04",
+ "count": 24,
+ "assets": [
+  {
+   "id": "HC-WPN-073",
+   "name": "Giá giáo và mộc lính canh công trường, bóng nền",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: giáo cán dài và mộc gỗ của lính canh, công trường thành đá Thanh Hóa, Đại Việt, cuối thế kỷ XIV; bóng nền",
+   "tags": [
+    "gia_kho"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "b9aaf8884cedd892",
+   "preview": "historical/previews/wpn/HC-WPN-073.webp",
+   "preview_sha256": "6b58c88736c0e594febb5c4503a678106abbeda643cdf60a9e2682db64558b3d",
+   "contrast": 25.9,
+   "size_px": [
+    659,
+    437
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000400000000000002040000000000110204000000040813060c0000000c1833060c0000000c183302040000000c18110204000000040811020400000004081102040000000408010204000000040801020400000004080102040000000408010200000000040801020000000044080102000100004408010200030003ffffffffffffc000c408010200230000c408210208030000c408210208030100e408210208030100e408210208038100a408210208038100a408210208038000bfc9ff3f88068081bfe9ff7fc8068081bfebff7fe8068081fffbffffe80480817ffbffffe80480817ffbffffe80c82c17ffbffffe81e82c17ffbffffe83fc2417fffffffe8ffc2417fffffffe9ffe0417fffffffebfff023ffffffffffffc0237ffffffff9ffcfe27ffffffff9ffe7e27ffffffffbffe7e27ffffffffbffe7e27ffffffffbffe3d23ff3ff7fe1ffe0000f80fc1f000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.31,
+   "nearest": "HC-WPN-082",
+   "nearest_iou": 0.493,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-074",
+   "name": "Bó giáo dựa hiên phủ áo khoác, đạo cụ nền",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: giáo cán dài và áo khoác lông của lính đi xa, hiên nhà gỗ Thăng Long, thế kỷ XIII",
+   "tags": [
+    "tien_canh"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "866e69082fecb7e4",
+   "preview": "historical/previews/wpn/HC-WPN-074.webp",
+   "preview_sha256": "34b8a90a7fc6e997c0a30fc905cc9b6bfd24976f9f865ba68e70063c30f275a2",
+   "contrast": 27.2,
+   "size_px": [
+    686,
+    571
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffffff8007fffffffffffff00ffffffffffffff807fffffffffffff007fffffffffffff00ffffffffffffff81ffffffffffffffc7fffffffffffffff7fffffffffffffff01ffffffffffffc001ffffffffffffc0001c000003003c00001c000007803c00001c00000f803c00001c00001f803c00001c00001f803c00001c00001f003c00001c00003f003c00001c00003f003c00001c000077003c00001c00003b003c00001c00003b003c00001c00006b003c00001c00006b003c00001c00006b003c00001c0000ff803c00001c0000df003c00001c0000df003c00001c0001ff803c00001c0003ffe03c00001c0007ffe03c00001c0007fff03c00001c000ffff03c00001c000ffff03c00001c001ffff03c00001c001ffff83c00001c001ffff83c00001c003ffff83c00001c000fffc03c00001c000fffc03c00001c000fffc03c00001c001fffe73c00001c0012490fbc00003e0012490ffc0000ffffffffffff8000ffffffffffff8000ffffffffffff8003ffffffffffffe003ffffffffffffe01ffffffffffffffc3ffffffffffffffe3ffffffffffffffe3ffffffffffffffe00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.23,
+   "nearest": "HC-WPN-038",
+   "nearest_iou": 0.468,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-075",
+   "name": "Giáo lính dựng trước cổng chùa, bóng nền",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: giáo cán dài dựng nghỉ ở cổng chùa ven biển, Nhật Bản, thế kỷ XIV; bóng nền",
+   "tags": [
+    "tien_canh"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "03f3e4779eb21d0d",
+   "preview": "historical/previews/wpn/HC-WPN-075.webp",
+   "preview_sha256": "3d269121cc9f54ea8292ab9e01de8956eb2ea24e8625eef9f04818d698c4e30a",
+   "contrast": 28.9,
+   "size_px": [
+    1092,
+    637
+   ],
+   "_mask": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007fffffff000000003ffffffe000000007fffffff000000007fffffff00000000ffffffff80000000ffffffff80000001ffffffffc0000003ffffffffe0000003ffffffffe000000ffffffffff800001ffffffffffc0001ffffffffffffc00ffffffffffffff801ffffffffffffc0000bf672273380000009d030060180000005ffffffffc0000005e830060180000015e830060180000010e030160180000012e03e3e0180000002e03e3e018000000ac03e3e018000000ad03ebe0180000006d03f3e0180000025c03e3e0180000021c03e3e0180007ffec03e3e01bfff7ffee03e3e01bfff7ffee03e3e01bfff7ffec03e3e01bfff7ffec03e3e01bfff7fffc07e3e01bfff7fffc0be3e01bfff7fffc17e3f0fffff007fffffffffffb800ffffffffffff800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.18,
+   "nearest": "HC-WPN-055",
+   "nearest_iou": 0.53,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-076",
+   "name": "Cờ hiệu và giáo lính xa trên đường chân trời, chỉ trong hồi một",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: cờ đuôi nheo trơn và giáo dài của một đoàn quân ở xa, Con đường tơ lụa, thế kỷ XI; bóng xa",
+   "tags": [
+    "bong_xa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "ab66d66d2a9d7396",
+   "preview": "historical/previews/wpn/HC-WPN-076.webp",
+   "preview_sha256": "4266d7cf9857f9222616984f7de8176ff58acecef9cb6d3952fb56aff1f9adf8",
+   "contrast": 29.2,
+   "size_px": [
+    1084,
+    290
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000fc00000000000000f8000000000001f0f87c0000000001e0003c000000040180003400000003c00000003e000003c24002503c0000000a400242200000020223030220000082e323030a21000007fffffefbe38000ffffffffffffe001ffffffffffffe000f5ffffffffffc0004fffffffffff0003ffffffffffffe03ffffffffffffffe00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.22,
+   "nearest": "HC-WPN-043",
+   "nearest_iou": 0.554,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-077",
+   "name": "Khung cổng thành, song gỗ kéo lưng chừng có chim câu làm tổ",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: cổng thị trấn có tường và lưới song gỗ, miền nam nước Anh, thế kỷ XIV; ghép khái quát",
+   "tags": [
+    "tien_canh",
+    "khung"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "f1e7231a69d911a1",
+   "preview": "historical/previews/wpn/HC-WPN-077.webp",
+   "preview_sha256": "8ed9bf5bd4e2aa2e87f8958fa20533fca4a04f76c8aca40677fb6cb1634c0bba",
+   "contrast": 27.2,
+   "size_px": [
+    1034,
+    905
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000007e0fe1fc1fc3f83fff0fe1fc1fc3f87f7e0fe0fc1f83f83f7e0fe0fc1f83f83f7e0fe0fc1f83f83f7e0fe0fc1f83f83f7e0fe0fc1f83f83f7e0fe0fc1f83f83f7fffffffffffffff7fffffffffffffff7fffffffffffffff7fffffffffffffff7fffffffffffffff7fffffffffffffff7ffffffebfffffff7ffffff88fffffff7fffffc889ffffff7fffffffffffffff7fffff8888ffffff7ffffd8888dfffff7ffff98888cfffff7ffff98888cfffff7fffffffffffffff7ffff98888cfffff7fffd9c888cdffff7fffdbc888cdffff7fffdf8888cdffff7fffffffffffffff7fff998898ccffff7fff99888eccffff7fff99888fccffff7fff9988aeccffff7fffffffffffffff7fff998888ccffff7fff998888ccffff7fff918888c4ffff7fff80088800ffff7fff80008000ffff7fff80000000ffff7fff80000000ffff7fff80000000ffff7fff80000000ffff7fff80000000ffff7fff80000000ffff7fff80000000ffff7fff80000000ffff7fff80000000ffff7fff80000000ffff7fff80000000ffff7fff80000000ffff7fff80000000ffff7fff80000000ffff7fff80000000ffff7fff80000000ffff7fff80000000ffff7fffffffffffffff0000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.21,
+   "nearest": "HC-WPN-026",
+   "nearest_iou": 0.624,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-078",
+   "name": "Giàn ném đá bỏ không, trẻ con mắc xích đu vào cần",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: giàn gỗ lớn vây thành, nói chung châu Âu và Tây Á, thế kỷ XIII–XIV; chỉ còn khung, không dây ném, không cơ cấu",
+   "tags": [
+    "tien_canh",
+    "khung"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "62659b763b4215d6",
+   "preview": "historical/previews/wpn/HC-WPN-078.webp",
+   "preview_sha256": "c70e47324709ab18642ae6e480861b0304cbdc840d201ee30d8df35b13a644a8",
+   "contrast": 28.0,
+   "size_px": [
+    1050,
+    696
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004000000000000001c000000000000003c00000000000000f800000000000003e000000000000007e00000000000001f200000000000007e20000000000000f820000000000003e020000000000007802000000000001f000000000000367c0000000000007ef8040000000000efe0040000000000ff80044000000000ff80044000000001ff80044000000001f380044000000003c3c000400000000f81c000400000003f81c000400000007f01e00040000001f700e00800000003c700f0080000000f8e00f0080000003e0e0070080000007c1e00780880000df01c00780880000ff01ffff808800007e038003c00800007e038001c06800007e038001e0f800007e070001e1fc00007e070000e00800007e070000f00000007c0e0000f0000000000e000070000004001c000078001000803c140038e0380103ffffffff201807fffffffffffff80300000c001000100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.21,
+   "nearest": "HC-WPN-082",
+   "nearest_iou": 0.268,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-079",
+   "name": "Lều che nắng dựng từ lao và khiên da, bầu nước treo giữa",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: lao dài và khiên da lớn của người dẫn đoàn buôn, Sahara, thế kỷ XIV",
+   "tags": [
+    "tien_canh"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "9a061af33d51edfb",
+   "preview": "historical/previews/wpn/HC-WPN-079.webp",
+   "preview_sha256": "d6fcb8056fe1955feda8633aadb57237e93f8891b92f6931c166dbb331f766d6",
+   "contrast": 27.4,
+   "size_px": [
+    996,
+    467
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006400001200000000240000160000000024000016000000003800000c000000001e00003c000000003f00007e000000007fc001ff00000000fff80fff80000001ffffffffc0000001ffffffffc0000003ffffffffe0000007fffffffff000000ffffffffff800001ffa01c04ffc00003f81014041fe00007fc1000041ff0000ffe007e083ff8001ffe087f083ffc003ffe087f007ffe007bff047f107fef0073ff047e107fe70043ff043e207fe10003ff0208207fe00083ff0200207fe08103ff000040ffe00103ff010040ffe04003ff030040ffc0070ffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.19,
+   "nearest": "HC-WPN-031",
+   "nearest_iou": 0.485,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-080",
+   "name": "Bốn khiên hạnh nhân bên rào cọc nhọn, len nhuộm phơi vắt ngang",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: khiên gỗ hình hạnh nhân và rào cọc quanh phố gỗ, Novgorod, thế kỷ XII–XIII; hoa văn hình học trơn",
+   "tags": [
+    "tien_canh"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "34ece8895bb8b64f",
+   "preview": "historical/previews/wpn/HC-WPN-080.webp",
+   "preview_sha256": "5334e979aaa37f1117fb454b571f109cbb101c383dfc5a235dd8759a3be72f49",
+   "contrast": 28.3,
+   "size_px": [
+    1115,
+    369
+   ],
+   "_mask": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003000000000000100e00000012200033624400003e64437bf7ecc8913f7fe17ffffefffb3ffee3ffffffffffff7ee3fffffffffffffee3ffffffffffffffe3fffffffffffffee3fffffffffffffee3fffffffffffffee3fffffffffffffee3fffffffffffffee3fffffffffffffee3fffffffffffffee3ffffffffffffffe3ffffefffffffffe3ffffeffffbffffe3ffffefffffffffe3ffffffffffffffeffffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.21,
+   "nearest": "HC-WPN-098",
+   "nearest_iou": 0.786,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-081",
+   "name": "Thuyền gỗ kéo lên bến, khiên tròn xếp mạn, lưới cá phơi cột buồm",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: thuyền sông ghép ván chồng mí và khiên tròn gỗ, sông Volkhov, thế kỷ XI–XII",
+   "tags": [
+    "tien_canh",
+    "khung"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "5a6ea02f96c14566",
+   "preview": "historical/previews/wpn/HC-WPN-081.webp",
+   "preview_sha256": "0035b4970cf12a5348d2cee0c0e8b153174fa7457747fcca40e180a6056954ce",
+   "contrast": 28.6,
+   "size_px": [
+    1091,
+    499
+   ],
+   "_mask": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000040000000000000005ff00000000001fffa100000000003054828000000000000c0c0000000000488c0400000000005044c28000000000a505212000000000020610000000000125052130000000005044c0c000000000888c040000003001800c0c00060030025054020007002002202521000300000202161010018020010705a82000802001904400c003803000000cc0000700183ce004639e0f001e3df79c6fde3e000ffff7be77fffa0007fffffffffffc0007fffffffffff40001ffffffffffc80000ffffffffff880000003ffffe001000000c030060181007fffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.2,
+   "nearest": "HC-WPN-090",
+   "nearest_iou": 0.373,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-082",
+   "name": "Chóp bi đá xếp như cam bày chợ, một viên lăn ra làm ghế",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: bi đá kê kéo khối đá xây thành và đạn đá tròn, Thanh Hóa, Đại Việt, cuối thế kỷ XIV",
+   "tags": [
+    "tien_canh"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "0b71d1cb77b2ebec",
+   "preview": "historical/previews/wpn/HC-WPN-082.webp",
+   "preview_sha256": "9c5ae7f4ccb91698abc9c886c14025d9df91d7769ee44939f6b238250d1d7830",
+   "contrast": 26.7,
+   "size_px": [
+    632,
+    396
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003000000000000000fc00000000000000f8000000000000007800000000000000fc00000000000001fe00000000000003fe00000000000003ff00000000000003ff00000000000003ff00000000000003fe0000000000000fffc000000000001fffe000000000003ffff000000000007ffff000000000007ffff000000000007ffff000000000003ffff000000000003fdff00000000001fffffe0000000003ffffff0000000007fffeff8000000007ffffff8000000007ffffff8000000007ffffff8000300007fffeff800078000fffffffc001fe003ffffffff001fe007fbfdff7f803ff00fffffffff803ff00fffffffffc03ff00fffffffffc03ff00fffffffffc03ff00ffbffffff803ff007f1fcfe7f003ff003e0f87c3e003fffffffffffffffbfffffffffffffffbfe7ffffffffffffffe000000000000580000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.19,
+   "nearest": "HC-WPN-055",
+   "nearest_iou": 0.537,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-083",
+   "name": "Giá cung dựng như khung đàn hạc, chim nhỏ đậu dây",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: cung gỗ sừng cất trên giá, Tây Á, thế kỷ XIII; để không, chỉ là dáng cong",
+   "tags": [
+    "gia_kho"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "38b8ed40a6d9e7c7",
+   "preview": "historical/previews/wpn/HC-WPN-083.webp",
+   "preview_sha256": "44a1fcfdf6ff3e6841e768f12894e281ecde8a723ac9587ad0e34635c8cfe702",
+   "contrast": 27.0,
+   "size_px": [
+    622,
+    430
+   ],
+   "_mask": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000060000000000000007000000000003fe1e000000000007fffc00000000001ffff80000000003ff03fe0000000007fe007f800000000ffb819fc000000007f281c7f000000007e2c0e1f800000003e260b07e00000001e230983f80000000e230984fc0000000e2188c63f8000000e2188e11fe000000e21c86187fc00000e20c860c1ff80000e20e870623fe0000e20e8306387f8000e20683030c1fe000e20783838603fc00e20783838708ff00e2078381830e3fc0e2078381c3830fe0e2078381c18181e0e2078381c1c1c1e0e2068381c0c0e1c0e2068381c0e0e1c0e20e8381c0e061c0e20e8301c0e071c0e20c830180e071c0e21c870180c071c0e218860380c071c0e218860301c071c0e2308c07018061c0e2308c060380e1c0e260980c0300c1c0e2c0b00c060181c0e280a0180c031fc0e300e070380e1fc0e6018060300c1fc3fffffffffffffff3fffffffffffffff3fffffffffffffff1fffffffffffffff000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.19,
+   "nearest": "HC-WPN-058",
+   "nearest_iou": 0.364,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-084",
+   "name": "Yên cương và áo ngựa trên giá gỗ, cây chổi làm đầu ngựa",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: áo choàng ngựa và yên gỗ bọc da trên giá mộc, Tây Âu, thế kỷ XIV; hoa văn ô trơn, không gia huy",
+   "tags": [
+    "gia_kho"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "fefc68d34c3c4ed9",
+   "preview": "historical/previews/wpn/HC-WPN-084.webp",
+   "preview_sha256": "8f4769f4a6f8ed3307fc196f0c87f4083bf51714fd5521ec0537c54e0d4065d1",
+   "contrast": 26.8,
+   "size_px": [
+    687,
+    454
+   ],
+   "_mask": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000068000000000000006800000000000000f800000000000001f000000000000003f000000000000007f80000000000000ff80000000000001ff80000001c00001fec0030001c00003fcc0070001c00007f860078003c00007e06007c007c00007e03003f01fc00002103003ffff800000081fffffffffc000061fffffffffe000019fffffffffe000003ffffffffffc00001fffffffffe600001ffffffffff300001ffffffffff380001ffffffffff1c0001ffffffffff1c0001ffffffffff0e0001ffffffffff060001ffffffffff260001ffffffffff2f0001ffffffffff0f0001ffffffffff070001ffffffffff030001ffffffffff000001ffffffffff000601ffffffffff003481ffffffffff001781ffffffffff801f81ffffffffff803f80ffe3fc7fdf801f807980000618001f806180000618001f006180000618001f006180000618001f006180000618000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.2,
+   "nearest": "HC-WPN-031",
+   "nearest_iou": 0.601,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-085",
+   "name": "Bốn mũ trụ khác xứ trên cọc gỗ, chiếc cuối là cái nồi súp",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: mũ trụ chóp nhọn, mũ vành rộng, mũ ghép mảnh từ Đông Âu, Tây Âu, Trung Á, thế kỷ XII–XIV",
+   "tags": [
+    "gia_kho"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "df8db52fce4edfd4",
+   "preview": "historical/previews/wpn/HC-WPN-085.webp",
+   "preview_sha256": "9abc1eb2e025893029bda522bc9ce72e80152a5063f1c98f66e0c87c7f47db46",
+   "contrast": 26.6,
+   "size_px": [
+    709,
+    318
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000c000000020000000c0000000f0000000c0000000b8000001e000000098000001e00000009c000003f003c003ec1ff007f807e00ffe3ff80ffc0ff00ffebfff0ffc0ff81fff7ffd1ffe0ff81fff7ffd1ffe1ffc3ffdffff1ffe1ffe3ffcfffe1ffe1fffbffc7ffc3ffe7ff3fffc7ffc3ffefbe03ffcc7c01fff81c01ff883e01ffe01c03ffc83c01ffe01c01ff883801ffe01c03ffd03801ffe01c03ffd03800ffc01c00181038000c001c00182038000c001c00182038003f007f007e70fe03ffffffffffffffc7fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.26,
+   "nearest": "HC-WPN-050",
+   "nearest_iou": 0.548,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-086",
+   "name": "Thảm treo gác ba thanh gươm cong ngủ trong bao",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: gươm cong trong bao da và thảm dệt hình học, Tây Á và rìa Sahara, thế kỷ XIII–XIV",
+   "tags": [
+    "gia_kho"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "4433f5db130897c9",
+   "preview": "historical/previews/wpn/HC-WPN-086.webp",
+   "preview_sha256": "dd19bca23feed2eecd41df74d4e8d09ddb919f9b6b7a6db808eb0897ee6bdaa3",
+   "contrast": 28.0,
+   "size_px": [
+    536,
+    441
+   ],
+   "_mask": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000007fffffffffffffff7fffffffffffffff7fffffffffffffff0e3ffffffffffe380e3ffffffffffe380e3ffffffffffe380e3ffffffffffe380e3ffffffffffe380e3ffffffffffe380e3ffffffffffe380e3ffffffffffe380fbffffffffffe380ffffffffffffe380ffffffffffffe380ffffffffffffe380e3ffffffffffe380e3ffffffffffe380e3ffffffffffe380e3fffffffffffb80e3ffffffffffff80e3ffffffffffff80e3ffffffffffff80e3ffffffffffef80e3ffffffffffff80e3ffffffffffff80e3ffffffffffff80e3ffffffffffe380e3ffffffffffe380e3ffffffffffe380efffffffffffe380ffffffffffffe380ffffffffffffe380fdffffffffffe380f9ffffffffffe380ffffffffffffe380ffffffffffffe380ffffffffffffe380e1ffffffffffe380e1ffffffffffe380e1ffffffffffe380e1fffffffffffb80e1ffffffffffff80e1ffffffffffff80e1ffffffffffff80e1ffffffffffe380e150aa9550aa0380e154aa9550aa0380e1502a0550aa0381f0000000000007c3f800000000000fe3f800000000000fe7fc00000000001ffffe00000000003ff00000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.3,
+   "nearest": "HC-WPN-058",
+   "nearest_iou": 0.726,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-087",
+   "name": "Rương mở nắp: áo lưới sắt gấp như chăn, mèo ngủ trên",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: áo lưới sắt cất rương gỗ nẹp đai, Âu châu, thế kỷ XIII–XIV",
+   "tags": [
+    "gia_kho"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "d67985da87efeaca",
+   "preview": "historical/previews/wpn/HC-WPN-087.webp",
+   "preview_sha256": "01a276fe58dfd070f916c336c13f0d268cf5859c8b01ddc1831b544568cba12a",
+   "contrast": 27.4,
+   "size_px": [
+    507,
+    362
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffffff80001ffffffffffffc007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff007fffffffffffff0007fffffffffff80007fffffffffff80007fffffffffff80007fffffffffff000000ffffffffff00000e7fffffffff0003fffffffffffff003ffffffffffffe003ffffffffffffe003ffffffffffffe003ffffffffffffe003ffffffffffffe003ffffffffffffe003ffffffffffffe003ffffffffffffe003ffffffffffffe003ffffffffffffe383ffffffffffffe7c3ffffffffffffefe3ffffffffffffefe3ffffffffffffe7c3ffffffffffffe3930e000000000c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.31,
+   "nearest": "HC-WPN-058",
+   "nearest_iou": 0.767,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-088",
+   "name": "Đàn voi trận về, bành trống, trẻ con chạy theo sau",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: voi mang bành gỗ trong quân nhà Trần, Đại Việt, thế kỷ XIII; bóng xa",
+   "tags": [
+    "bong_xa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "ada3108eb7a0c428",
+   "preview": "historical/previews/wpn/HC-WPN-088.webp",
+   "preview_sha256": "5014b719a9d7f478a8ca1c01c318e643dab48e586140922ee2868889f8705e57",
+   "contrast": 29.3,
+   "size_px": [
+    1072,
+    241
+   ],
+   "_mask": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004000000000000001f00000000000000150000000000000015000c00000000001500020000120041df0002007002054bffc08200101d00a7ffc1ff00100f725bffc1ff87ffd6907fffcfffc7fffb603fffffffffffffc0ffffffffffffff81ffffffffffffff83ffffffffffffffc7ffffffffffffffc000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.22,
+   "nearest": "HC-WPN-111",
+   "nearest_iou": 0.603,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-089",
+   "name": "Trại lều tròn trên thảo nguyên, giáo cắm thành hàng rào phơi sữa",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: lều tròn bọc nỉ và cột phơi của người du mục, Trung Á, thế kỷ XIII; bóng xa",
+   "tags": [
+    "bong_xa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "195614d990e9f01e",
+   "preview": "historical/previews/wpn/HC-WPN-089.webp",
+   "preview_sha256": "e95b511d7d3bcb569f99f3479cb9220b192f45672652f7aa46698863ee515b7c",
+   "contrast": 29.5,
+   "size_px": [
+    1086,
+    192
+   ],
+   "_mask": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000060000000000000002000000000000000e1ff0000001fff03ffffe48001fffffffffffc800ffffffffffffe801fffffffffffff80ffffffffffffffc1ffffffffffffffe7fffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.23,
+   "nearest": "HC-WPN-015",
+   "nearest_iou": 0.584,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-090",
+   "name": "Lâu đài trên gò ngủ quên, cối xay gió vẫn quay",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: lâu đài đá trên gò và cối xay trụ gỗ, miền nam nước Anh, thế kỷ XIV; bóng xa",
+   "tags": [
+    "bong_xa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "43cdf95153fa3dbb",
+   "preview": "historical/previews/wpn/HC-WPN-090.webp",
+   "preview_sha256": "a39e0f4dfc68b5b3bd07cdf482b0850d742d75ee9624fecbf357fee0b9d2038a",
+   "contrast": 29.4,
+   "size_px": [
+    1084,
+    388
+   ],
+   "_mask": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000600000000000000000000000000000012000000000000001f000000000000031f000000000000039f000000200000079f000080600000031f1c00c0600000031f1c00f0c00000031f1c0039800000035fbc000fc0000003fffc0003c0000003fffc0007c0000003fffc001fc000000ffffe001fe000003fffff0037f80000ffffffe071100000fffffffff9800003ffffffffffe0000ffffffffffffc007fffffffffffff01ffffffffffffffc7fffffffffffffff00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.24,
+   "nearest": "HC-WPN-029",
+   "nearest_iou": 0.545,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-091",
+   "name": "Xác chiến thuyền nghiêng trên bãi triều, lưới cá phơi cột buồm",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: thuyền gỗ lớn mắc cạn sau trận biển, eo Dan-no-ura, Nhật Bản, thế kỷ XII–XIV; bóng xa",
+   "tags": [
+    "bong_xa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "6cebd4095dddf432",
+   "preview": "historical/previews/wpn/HC-WPN-091.webp",
+   "preview_sha256": "aa247f76d34b88bae3da4b4f2b6dcd2436229b53835640563e8e72cbadc6b4a4",
+   "contrast": 29.4,
+   "size_px": [
+    1098,
+    327
+   ],
+   "_mask": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000600000000000000a200400000000003908000000000001108000000000000108f40000000004004714000000000000750c000000000001084030000000000086386000000000004390e00000000003fa01e0000000001fc81fe0000000001fd1ffc00000000fffffff87f800003ffffffeffff0001ffffffffffffc007fffffffffffff01ffffffffffffffc7fffffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.26,
+   "nearest": "HC-WPN-113",
+   "nearest_iou": 0.609,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-092",
+   "name": "Áo giáp quá to vắt cạnh áo bông bé tí vá chỉ hồng",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: giáp ghép vảy da và áo bông trần của lính trẻ đi xa, Thăng Long, thế kỷ XIII",
+   "tags": [
+    "bo_lai"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "62827db03738441c",
+   "preview": "historical/previews/wpn/HC-WPN-092.webp",
+   "preview_sha256": "6e9f198febb691657f02406185a733d098c4d185bedb6e45842d4f1b22cb39b7",
+   "contrast": 26.6,
+   "size_px": [
+    736,
+    425
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000160000000000003c1e0000000000003cffffffffffffffffffffffffffffffff1c3fffffc00fff1c1c7fffffe00fff1c1cfffffff01fff9c1dfffffff03fffdc1dfffffff83fffdc1dfffffff83bfddc0dfffffff83bfd9c0ffffffffc03fc180ff7fffefc07fc180df7fffef807fc080c07fffe0003fc080c07fffe000000080c07fffe0000000c1c0ffffe0000001c1c0ffffe0000001c1c0fffff0000001c1c0fffff0000001c1c0fffff0000001c1c0fffff0000001c1c0fffff0000001c140fffff0000001c140fffff0000001e140fffff0000001e341fffff00000016341fffff80000016361fffff80000016361fffff800000163607fffe000ffe1236000000001fff3236000000001fff3226000000001fff3326000000000ffe3300000000000ffe000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.29,
+   "nearest": "HC-WPN-054",
+   "nearest_iou": 0.501,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-093",
+   "name": "Khiên lật ngửa kê đá thành máng nước, ngựa già cúi uống",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: khiên tròn gỗ bọc da lật ngửa trong trại ngựa, Trung Á, thế kỷ XIII",
+   "tags": [
+    "bo_lai"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "90891d0d2ee8b387",
+   "preview": "historical/previews/wpn/HC-WPN-093.webp",
+   "preview_sha256": "e73cf161bc159e323a4dfb4296580147997df9da6bb80e25decb092535ef0d77",
+   "contrast": 26.4,
+   "size_px": [
+    808,
+    301
+   ],
+   "_mask": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000070007f0000000003fe07ffc000000007fffffff00000001ffffffff80000003ffffffff80000067ffffffff8000006fffffffffc000007fffffffffc00000fffffffffdc00001ffffffffffc00001ff7fffffffc00003fc7ffffe7fc00003f87e07807fc00007e07c00007f800007c07c00003f80000f007c0000368007fff07c00003e001ffffc7c00003e001ffffc3c00003e014ffff03c03007c09cffff83e06007c53ffbefc3e07007cd39fbefc3e06007c400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.25,
+   "nearest": "HC-WPN-029",
+   "nearest_iou": 0.501,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-094",
+   "name": "Bù nhìn mặc giáp giữa ruộng lúa, quạ đậu trên vai",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: giáp da cũ và mũ nón mặc cho bù nhìn đuổi chim, đồng lúa châu Á, thế kỷ XIV",
+   "tags": [
+    "bo_lai"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "dddc27bc89aa6343",
+   "preview": "historical/previews/wpn/HC-WPN-094.webp",
+   "preview_sha256": "e0ce2fc91b3686079df9d323db0c0c0760783069cf4527d2394c7dbf1696422a",
+   "contrast": 27.3,
+   "size_px": [
+    636,
+    508
+   ],
+   "_mask": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000070000000000000007c00000000000001e000000000000001e000000000000007c000000000000001c000000000000003c000000000000003e000000000000007e00000000000000ff00000000000001ffc0000000000007fff000000000000ffff800000000000ffff0000000000000ff80000000000180ff800000000003c0ff060000000007807f0f000000000f81ffcf800000001fffffffc00000037ffffffffc000003ffffffffff000003ffffffffffe000067ffffffffff000007fffffffffe000003ffffffffc50000007ffffffe0000000001ffffc00000000000ffff800000000000ffff800000000000ffff800000000000ffff800000000000ffff000000000000ffff800000000000ffff800000000001ffff800000000001ffffc00000008001ffffc0000201c403ffffc6000701c623ffffcf3085214f30fbbece38c4604a7849ace660e4c04a4049a56620a0104a4149804220201040484188402820124048418940292012404a418940292012404a418940292012404a7f8940292013ffffffffffff2017fffffffffffff0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.3,
+   "nearest": "HC-WPN-031",
+   "nearest_iou": 0.437,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-095",
+   "name": "Thanh kiếm gỉ cắm đất thành cọc buộc dê",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: kiếm thẳng gỉ sét dùng làm cọc trên đồng cỏ, miền nam nước Anh, thế kỷ XIV–XV",
+   "tags": [
+    "bo_lai"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "67341ea8781ace6b",
+   "preview": "historical/previews/wpn/HC-WPN-095.webp",
+   "preview_sha256": "cc10a81879ba5fc835e2f1608408e827ffe6800a7b46cdd8665109caf0e6b1ed",
+   "contrast": 26.7,
+   "size_px": [
+    756,
+    318
+   ],
+   "_mask": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000078000000000000001c000000000000000c000000000000000c000000e00000000e000000e00000001f000000600000007f880000c00000007fc80000c00000003fc00000c00000007dd0000ec0006ffbfc80001ff0003ffffc800001fc001ffffc800001cc001ffffc000001c0001ffff800000180001ffffc00000180001ffff200000780000ffff900000380000ffff880000380000f007840000380000f007820000300000f007818604383214f00782c784f2aa38f00783a48670ac3bfffffffffffffe381fff0ffc00339c000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.25,
+   "nearest": "HC-WPN-096",
+   "nearest_iou": 0.349,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-WPN-096",
+   "name": "Khiên hạnh nhân thành xe trượt tuyết, găng len để quên",
+   "era": "MED",
+   "basis": "đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: khiên gỗ hình hạnh nhân úp làm ván trượt, Novgorod, mùa đông thế kỷ XII–XIII",
+   "tags": [
+    "bo_lai"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/wpn/batch_04.py",
+   "code": "9842059f554e3b10",
+   "preview": "historical/previews/wpn/HC-WPN-096.webp",
+   "preview_sha256": "e0f13b12231448bdc8fdbee0efcc8ae1dc0517239fdc96f86dbd527516ccd4a6",
+   "contrast": 28.8,
+   "size_px": [
+    905,
+    358
+   ],
+   "_mask": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080000000000000009800000000000001dc00000000000001fc00000000000001fc00000000000003fe00000000000007ff80000000000003ffc0000000000007fff0000000000003fff8000000000003fffe000000000007ffff000000000007ffff80000000000fffffe03f0000000ffffff03fe000001ffffffdfffc00001ffffffffffc00001ffffffffffc01803fffffffffff078c3fffffffffffff4c7ffffffffffffc2c7ffffffffffff03effffffffffffffbc7ffffffffffffffe3ffffffffffffffe0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+   "notes": [],
+   "seconds": 0.23,
+   "nearest": "HC-WPN-046",
+   "nearest_iou": 0.53,
+   "technical": "PASS",
+   "human_visual_score": null
+  }
+ ]
+}

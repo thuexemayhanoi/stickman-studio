@@ -1,0 +1,1881 @@
+{
+ "nguoi_cham": "tác nhân chấm độc lập, không phải người làm ra tài sản",
+ "cach": "xem ảnh ghép và khung dựng lại; không phải điểm của người xem, không phải xác nhận phát hành",
+ "luot": 1,
+ "tom_tat": {
+  "CAM": {
+   "so_ma": 42,
+   "trung_binh": 79.7,
+   "trung_vi": 80.0,
+   "duoi_70": 2,
+   "chan": 0,
+   "nen_sua": 4
+  },
+  "MOT": {
+   "so_ma": 176,
+   "trung_binh": 76.8,
+   "trung_vi": 78.0,
+   "duoi_70": 23,
+   "chan": 2,
+   "nen_sua": 39
+  },
+  "VFX": {
+   "so_ma": 90,
+   "trung_binh": 81.5,
+   "trung_vi": 82.0,
+   "duoi_70": 3,
+   "chan": 0,
+   "nen_sua": 9
+  }
+ },
+ "diem": [
+  {
+   "id": "HC-CAM-019",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Trượt dài rồi quặt vào: hai chặng rõ."
+  },
+  {
+   "id": "HC-CAM-020",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Bốn sải ngang có nhún, mỗi sải một mùa: nhịp riêng."
+  },
+  {
+   "id": "HC-CAM-021",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Quét chữ chi, khựng, lao vào: rất rõ."
+  },
+  {
+   "id": "HC-CAM-022",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Giật lùi từng khấc như tua phim: rõ."
+  },
+  {
+   "id": "HC-CAM-023",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Một lần xem chỉ là trượt rồi cúi, gần 019 và 059; ý \"ba lần kể\" chỉ có khi dùng đủ ba cỡ máy."
+  },
+  {
+   "id": "HC-CAM-024",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Bám dòng viết rồi tìm lên mặt: rõ."
+  },
+  {
+   "id": "HC-CAM-025",
+   "diem": 66,
+   "muc": "nên sửa",
+   "ly_do": "Tên nói \"khung cố định\" nhưng khung chạy dọc tới 300 px, ba lượt. Đổi tên thành \"Mắt chạy lên vạch thước theo từng người\"."
+  },
+  {
+   "id": "HC-CAM-026",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Leo chéo có nhịp bước, khung nghiêng: rõ."
+  },
+  {
+   "id": "HC-CAM-027",
+   "diem": 64,
+   "muc": "nên sửa",
+   "ly_do": "Tên \"xoay quanh\" nhưng hình là lia phải rồi lia trái, cùng họ với 036 và 044. Thêm mặt bình đổi theo từng nấc và cú ép ngang, hoặc đổi tên."
+  },
+  {
+   "id": "HC-CAM-028",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Lia đi rồi về đúng đường: đọc được, đơn giản."
+  },
+  {
+   "id": "HC-CAM-029",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Chân trời lắc sát nước: ra ngồi thuyền."
+  },
+  {
+   "id": "HC-CAM-030",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Tay này sang tay kia, có khựng ở giữa."
+  },
+  {
+   "id": "HC-CAM-031",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Xoáy vào theo rãnh đĩa: nhận ra ngay, lạ nhất nhóm."
+  },
+  {
+   "id": "HC-CAM-032",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Đứng yên hai phần ba thời gian rồi khẽ ngoái: đúng ý nhưng dễ tưởng lỗi nếu cỡ máy dưới 5 giây."
+  },
+  {
+   "id": "HC-CAM-033",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Lùi từng nấc rồi cả máy lún nghiêng: hài, rõ."
+  },
+  {
+   "id": "HC-CAM-034",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Đẩy qua khung, dừng ở mép, rồi mở ra."
+  },
+  {
+   "id": "HC-CAM-035",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Lật góc nghiêng từng nếp: rất riêng."
+  },
+  {
+   "id": "HC-CAM-036",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Trái, giữa, phải, giữa đều nhau: đọc được khi có rèm ở giữa."
+  },
+  {
+   "id": "HC-CAM-037",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Bám chữ viết rồi lùi thành cảnh: rõ."
+  },
+  {
+   "id": "HC-CAM-038",
+   "diem": 70,
+   "muc": "ổn",
+   "ly_do": "Chỉ đẩy ngang 32 px, lắc 1,4 độ: ở điện thoại gần như không thấy. Nên tăng gấp rưỡi."
+  },
+  {
+   "id": "HC-CAM-039",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Áp sát bề mặt rồi mở: rõ."
+  },
+  {
+   "id": "HC-CAM-040",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Dừng từng ô cửa, đẩy nhẹ ở mỗi ô: rõ."
+  },
+  {
+   "id": "HC-CAM-041",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Bám chân, chao mỗi lần qua lớp ga: rõ."
+  },
+  {
+   "id": "HC-CAM-042",
+   "diem": 70,
+   "muc": "nên sửa",
+   "ly_do": "Tên nói \"máy cố định\" nhưng máy liếc 148 px, ba lần. Đổi tên \"Mắt quay lại cái ghế ba lần\"."
+  },
+  {
+   "id": "HC-CAM-043",
+   "diem": 76,
+   "muc": "nên sửa",
+   "ly_do": "Lộn ngược rất rõ, nhưng giữa cú lật (2,4 tới 2,5 giây) hở nền tối ở góc khung. Tăng zoom giữa cú lật lên khoảng 1,5."
+  },
+  {
+   "id": "HC-CAM-044",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Quỹ đạo vòng tròn đủ một lượt, đọc được."
+  },
+  {
+   "id": "HC-CAM-045",
+   "diem": 70,
+   "muc": "ổn",
+   "ly_do": "Nhìn ra đẩy vào chậm có hai nấc nhỏ, gần 001; nên tăng nấc ray để ra tàu."
+  },
+  {
+   "id": "HC-CAM-046",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Lia sang chỗ trống rồi ở lại: đúng ý, gần 003."
+  },
+  {
+   "id": "HC-CAM-047",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Nhảy từng mặt: rõ."
+  },
+  {
+   "id": "HC-CAM-048",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Dò chữ, vấp, lùi đọc lại: rõ."
+  },
+  {
+   "id": "HC-CAM-049",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Ló ra, thụt vào, ló lại: có tính nhân vật."
+  },
+  {
+   "id": "HC-CAM-050",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Xoay chậm đều; chỉ đúng khi dùng khung TOP, cảnh đứng thì thành nghiêng máy."
+  },
+  {
+   "id": "HC-CAM-051",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Võng xuống, căng lên, rung ở cuối: rõ."
+  },
+  {
+   "id": "HC-CAM-052",
+   "diem": 70,
+   "muc": "ổn",
+   "ly_do": "Trễ rồi bắt kịp chỉ thấy khi có người đang đi trong khung; đứng yên thì mơ hồ."
+  },
+  {
+   "id": "HC-CAM-053",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Theo rồi dừng, lùi nhìn: rõ."
+  },
+  {
+   "id": "HC-CAM-054",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Xóc ổ gà, lắc trục: rõ ngay."
+  },
+  {
+   "id": "HC-CAM-055",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Lia qua lại càng lúc càng nhanh rồi buông: hài, rõ."
+  },
+  {
+   "id": "HC-CAM-056",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Lướt qua, khựng, giật quay lại: rất rõ."
+  },
+  {
+   "id": "HC-CAM-057",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Rơi, nẩy, lặng rồi tiến vào: rõ."
+  },
+  {
+   "id": "HC-CAM-058",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Giật vào trả ra ba lần: rõ."
+  },
+  {
+   "id": "HC-CAM-059",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Từ bóng lần xuống người: đúng ý khi có bóng trên vách."
+  },
+  {
+   "id": "HC-CAM-060",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Nghiêng trái, nghiêng phải rồi tìm được chỗ: rõ."
+  },
+  {
+   "id": "HC-MOT-065",
+   "diem": 68,
+   "muc": "nên sửa",
+   "ly_do": "Đoán \"đẩy/kéo vật nặng\", không ra gõ chuông khi thiếu vồ; khuỷu tay lật bên trong 1 khung, 4 lần. Cần vồ trong tay và biên độ vung lùi rõ hơn."
+  },
+  {
+   "id": "HC-MOT-066",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Áp tay, nghiêng tai nghe: đúng ý khi có chuông trong cảnh; tay không thì mơ hồ."
+  },
+  {
+   "id": "HC-MOT-067",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Nhịp kéo chỉ và cúi cắn đọc được; cỡ điện thoại hơi nhỏ, cần mảnh vải."
+  },
+  {
+   "id": "HC-MOT-068",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Dáng gánh hai đầu, nhún theo bước, sắc thái đổi rõ."
+  },
+  {
+   "id": "HC-MOT-069",
+   "diem": 66,
+   "muc": "nên sửa",
+   "ly_do": "Xúc rồi chuyền đọc được một phần, nhưng khuỷu lật 10 lần (.29H) nên cẳng tay giật liên tục khi tay cắt qua đường vai."
+  },
+  {
+   "id": "HC-MOT-070",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Khắc rồi ướm vào vách đọc được, cần cán gỗ."
+  },
+  {
+   "id": "HC-MOT-071",
+   "diem": 73,
+   "muc": "ổn",
+   "ly_do": "Dò từng thẻ đọc ra \"đọc\", nhưng tay áo che mất đầu ngón đang lướt."
+  },
+  {
+   "id": "HC-MOT-072",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Giả vờ rồi cùng ngoái lại: rõ, có hài."
+  },
+  {
+   "id": "HC-MOT-073",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Cãi nhau chỉ tay bước lên bước xuống: nhận ra ngay."
+  },
+  {
+   "id": "HC-MOT-074",
+   "diem": 69,
+   "muc": "nên sửa",
+   "ly_do": "Tên nói \"mệt dần\" nhưng clip là dáng đi hằng, đầu cuối như nhau. Cho độ còng và biên độ tay đổi theo thời gian, hoặc bỏ chữ \"mệt dần\"."
+  },
+  {
+   "id": "HC-MOT-075",
+   "diem": 75,
+   "muc": "nên sửa",
+   "ly_do": "Ngủ gật rồi giật mình rất rõ; khuỷu lật 2 lần (.30H) đúng lúc giật mình."
+  },
+  {
+   "id": "HC-MOT-076",
+   "diem": 64,
+   "muc": "nên sửa",
+   "ly_do": "Kéo dây vắt vai: cẳng tay thắt nút trước ngực, lật 4 lần (.30H); chưa ra lực kéo của cả thân."
+  },
+  {
+   "id": "HC-MOT-077",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Gánh đi rón rén, đặt mũi chân: rõ và khác 068."
+  },
+  {
+   "id": "HC-MOT-078",
+   "diem": 64,
+   "muc": "nên sửa",
+   "ly_do": "Thiếu mâm bát thì chỉ là quơ tay; khuỷu lật 7 lần. Tách ba nhịp lấy, úp, đậy cho khác hẳn nhau."
+  },
+  {
+   "id": "HC-MOT-079",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Ăn vội, khựng, chậm lại: đọc được cả ba nhịp."
+  },
+  {
+   "id": "HC-MOT-080",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Gảy mạnh, dừng, nghiêng tai rõ."
+  },
+  {
+   "id": "HC-MOT-081",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Lật, ngửi, lướt ngón: chuỗi rõ."
+  },
+  {
+   "id": "HC-MOT-082",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Kiệt sức trên cát rõ, gần 018 (chậm hơn, đầu gục hơn) nhưng vẫn phân biệt được."
+  },
+  {
+   "id": "HC-MOT-083",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Uống dè từng giọt đọc được."
+  },
+  {
+   "id": "HC-MOT-084",
+   "diem": 75,
+   "muc": "ổn",
+   "ly_do": "Miết vữa rõ; nhịp \"tay trẻ in lên\" khó thấy."
+  },
+  {
+   "id": "HC-MOT-085",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Khắc, ấn, thổi vụn rõ."
+  },
+  {
+   "id": "HC-MOT-086",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Tay thoăn thoắt đều, ra dệt."
+  },
+  {
+   "id": "HC-MOT-087",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Tập giả bệnh sai rồi sửa: có hài, rõ."
+  },
+  {
+   "id": "HC-MOT-088",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Nhắm mắt thử cảm giác rõ, cần lông chim."
+  },
+  {
+   "id": "HC-MOT-089",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Đứng đo, nhón gót rồi hạ: nhận ra ngay."
+  },
+  {
+   "id": "HC-MOT-090",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Rẽ ra hai bên rõ."
+  },
+  {
+   "id": "HC-MOT-091",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Leo dốc nặng, gậy và dây rõ."
+  },
+  {
+   "id": "HC-MOT-092",
+   "diem": 75,
+   "muc": "ổn",
+   "ly_do": "Ngồi tựa không tháo gùi: đúng, hơi tĩnh."
+  },
+  {
+   "id": "HC-MOT-093",
+   "diem": 66,
+   "muc": "nên sửa",
+   "ly_do": "Đoán thành hút tẩu: tay đục gần miệng, búa gõ quá nhỏ. Hạ hai tay xuống ngang bụng, tăng nhịp búa."
+  },
+  {
+   "id": "HC-MOT-094",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Đi vòng, ngoái xuống; gần 107 và 146 vì tay bất động phía trước."
+  },
+  {
+   "id": "HC-MOT-095",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Dậm chân tại chỗ rất rõ."
+  },
+  {
+   "id": "HC-MOT-096",
+   "diem": 75,
+   "muc": "nên sửa",
+   "ly_do": "Vai hạ khi thấy ấm đọc được; khuỷu lật 4 lần (.24H)."
+  },
+  {
+   "id": "HC-MOT-097",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Chèo rồi dừng nghe, cần mái chèo."
+  },
+  {
+   "id": "HC-MOT-098",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Đẩy sào, ngả người đọc được, cần mái chèo."
+  },
+  {
+   "id": "HC-MOT-099",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Kéo bào về phía mình rõ, khác đẩy bào."
+  },
+  {
+   "id": "HC-MOT-100",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Gõ và vuốt mộng nhỏ, cần vật."
+  },
+  {
+   "id": "HC-MOT-101",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Kể bằng tay, chân đứng yên: đúng, hơi chung chung."
+  },
+  {
+   "id": "HC-MOT-102",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Dừng tay giữa không trung đọc được; gần nghĩa với 112, 212."
+  },
+  {
+   "id": "HC-MOT-103",
+   "diem": 74,
+   "muc": "nên sửa",
+   "ly_do": "Vác bao, đặt xuống rất rõ nhưng khuỷu lật 12 lần (.30H)."
+  },
+  {
+   "id": "HC-MOT-104",
+   "diem": 76,
+   "muc": "nên sửa",
+   "ly_do": "Bốc, ngửi, để chảy rõ; lật 2 lần (.25H)."
+  },
+  {
+   "id": "HC-MOT-105",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Rút chân, ngã ngồi rõ, có hài."
+  },
+  {
+   "id": "HC-MOT-106",
+   "diem": 66,
+   "muc": "nên sửa",
+   "ly_do": "Từ 3,9 tới 5,7 giây hai cẳng tay thắt nút và lật 14 lần; đoạn đều tay thành rung tay."
+  },
+  {
+   "id": "HC-MOT-107",
+   "diem": 70,
+   "muc": "nên sửa",
+   "ly_do": "Clip dáng đi không có nhịp \"dừng đúng chỗ\"; nhìn ra cầm đèn hoặc dắt ai. Thêm nhịp dừng hoặc đổi tên."
+  },
+  {
+   "id": "HC-MOT-108",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Tả tranh trong không khí đọc được."
+  },
+  {
+   "id": "HC-MOT-109",
+   "diem": 67,
+   "muc": "nên sửa",
+   "ly_do": "Đoán khâu hoặc đưa tay lên môi; ý \"áp tay lên dấu tay\" không ra vì không có mặt phẳng để áp; lật 2 lần (.29H). Áp bàn tay cao ngang ngực và giữ lâu."
+  },
+  {
+   "id": "HC-MOT-110",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Miết giấy từng hàng rõ, lật nhẹ."
+  },
+  {
+   "id": "HC-MOT-111",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Tay không thì đoán gõ máy chữ; chân đạp nhỏ, cần máy khâu."
+  },
+  {
+   "id": "HC-MOT-112",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Nghe trộm, nín thở rõ."
+  },
+  {
+   "id": "HC-MOT-113",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Vác khúc lớn, bước nặng rõ."
+  },
+  {
+   "id": "HC-MOT-114",
+   "diem": 69,
+   "muc": "nên sửa",
+   "ly_do": "Tên \"quay lưng\" mà chỉ đầu quay, thân vẫn nhìn trước; khoanh tay thành tay chìa. Quay cả thân hoặc đổi hướng mặt nhân vật."
+  },
+  {
+   "id": "HC-MOT-115",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Vác bao đi hàng rõ; gần 025."
+  },
+  {
+   "id": "HC-MOT-116",
+   "diem": 73,
+   "muc": "ổn",
+   "ly_do": "Vụng về đọc được, \"ngón tay ra hiệu\" thì khung xương không có ngón."
+  },
+  {
+   "id": "HC-MOT-117",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Nhấc nhẹ hai tay, cần que và giấy."
+  },
+  {
+   "id": "HC-MOT-118",
+   "diem": 69,
+   "muc": "nên sửa",
+   "ly_do": "Nhìn ra rón rén chứ không phải chạy lách; tay cố định. Tăng tốc bước, nghiêng người, cho tay sau đánh."
+  },
+  {
+   "id": "HC-MOT-119",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Dắt voi, tay sau giữ dây, ngoái nhìn rõ."
+  },
+  {
+   "id": "HC-MOT-120",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Đạp, dừng, ghi, đi tiếp rõ."
+  },
+  {
+   "id": "HC-MOT-121",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Vắt xoắn đọc được, cần tấm ga."
+  },
+  {
+   "id": "HC-MOT-122",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Quen dáng nhà binh rồi buông ra: đọc được khi biết chuyện."
+  },
+  {
+   "id": "HC-MOT-123",
+   "diem": 70,
+   "muc": "nên sửa",
+   "ly_do": "Bày đũa quá nhỏ, khuỷu lật 6 lần (.23H)."
+  },
+  {
+   "id": "HC-MOT-124",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Lật ghế đọc được, cần ghế."
+  },
+  {
+   "id": "HC-MOT-125",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Múa tay thành thuyền, máy bay rõ."
+  },
+  {
+   "id": "HC-MOT-126",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Cúi, tay dò đường rõ."
+  },
+  {
+   "id": "HC-MOT-127",
+   "diem": 76,
+   "muc": "nên sửa",
+   "ly_do": "Ẩn nấp rõ; lật 5 lần; tên \"cả làng, bốn mươi dáng\" quá lời so với một clip cho một người."
+  },
+  {
+   "id": "HC-MOT-128",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Tô chì nhỏ, gần 085 và 093."
+  },
+  {
+   "id": "HC-MOT-129",
+   "diem": 70,
+   "muc": "ổn",
+   "ly_do": "Năm cử chỉ đều nhỏ, ở 640 px chỉ thấy vặn vẹo tay."
+  },
+  {
+   "id": "HC-MOT-130",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Vẫy rồi chạy, hụt hơi rõ; hết clip thân trôi về chỗ cũ (đã ghi trong tài liệu lô)."
+  },
+  {
+   "id": "HC-MOT-131",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Giấu tay sau lưng, ba mức ngượng: rất rõ."
+  },
+  {
+   "id": "HC-MOT-132",
+   "diem": 66,
+   "muc": "nên sửa",
+   "ly_do": "Hai tay ôm thắt nút, lật 8 lần (.22H); gật chào đọc được."
+  },
+  {
+   "id": "HC-MOT-133",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Sụp xuống, buông tay: nhận ra ngay."
+  },
+  {
+   "id": "HC-MOT-134",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Chống cằm chờ rõ, nắm tay che mắt ở vài pha."
+  },
+  {
+   "id": "HC-MOT-135",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Khoanh chân rõ, vững."
+  },
+  {
+   "id": "HC-MOT-136",
+   "diem": 72,
+   "muc": "nên sửa",
+   "ly_do": "Ba lần dập đầu rất rõ nhưng khuỷu lật 10 lần (.26H) khi thân gập."
+  },
+  {
+   "id": "HC-MOT-137",
+   "diem": 62,
+   "muc": "nên sửa",
+   "ly_do": "Tên \"nằm co\" nhưng người nằm ngửa gối dựng; đầu nhấc khỏi sàn không có gối đỡ. Cho nằm nghiêng gập gối, đầu chạm sàn, hoặc đổi tên."
+  },
+  {
+   "id": "HC-MOT-138",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Gối tay nhìn lên rõ."
+  },
+  {
+   "id": "HC-MOT-139",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Nằm sấp chống cằm rõ."
+  },
+  {
+   "id": "HC-MOT-140",
+   "diem": 72,
+   "muc": "nên sửa",
+   "ly_do": "Bò tìm rõ, nhưng hai tay thắt nút trước ngực và lật 6 lần (.29H)."
+  },
+  {
+   "id": "HC-MOT-141",
+   "diem": 74,
+   "muc": "nên sửa",
+   "ly_do": "Cõng, xốc lại rõ; lật 3 lần (.20H)."
+  },
+  {
+   "id": "HC-MOT-142",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Đi cõng rõ."
+  },
+  {
+   "id": "HC-MOT-143",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Dắt trẻ, bước chờ rõ."
+  },
+  {
+   "id": "HC-MOT-144",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Lội nước, tay giơ rõ."
+  },
+  {
+   "id": "HC-MOT-145",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Rút chân cao rõ; gần 074 ở phần tay."
+  },
+  {
+   "id": "HC-MOT-146",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Dò gậy rõ."
+  },
+  {
+   "id": "HC-MOT-147",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Lùi từng bước rõ; trôi về cuối clip (đã ghi chú)."
+  },
+  {
+   "id": "HC-MOT-148",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Khiêng đòn đúng, cần đòn."
+  },
+  {
+   "id": "HC-MOT-149",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Đỡ lưng, ưỡn bụng rõ."
+  },
+  {
+   "id": "HC-MOT-150",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Lớp mệt cộng chồng dùng được."
+  },
+  {
+   "id": "HC-MOT-151",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Cần nạng; gần 020."
+  },
+  {
+   "id": "HC-MOT-152",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Loạng choạng rõ."
+  },
+  {
+   "id": "HC-MOT-153",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Nép tường, liếc rõ."
+  },
+  {
+   "id": "HC-MOT-154",
+   "diem": 52,
+   "muc": "chặn",
+   "ly_do": "Hỏng hình: tay xa lật khuỷu 53 lần trong 8 giây, suốt chu kỳ chạy, cẳng tay quất ra rồi biến mất; \"ngoái lại\" chỉ là liếc ngang. Neo hai tay theo vai thay vì tọa độ tuyệt đối, tăng góc quay đầu."
+  },
+  {
+   "id": "HC-MOT-155",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Tay chân cùng bên: hài, rõ ngay."
+  },
+  {
+   "id": "HC-MOT-156",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Lò cò rõ."
+  },
+  {
+   "id": "HC-MOT-157",
+   "diem": 66,
+   "muc": "nên sửa",
+   "ly_do": "Không thấy giày rộng thì chỉ là đi cúi đầu, gần 018. Cho gót trượt khỏi giày, kéo lê bàn chân, chân dạng hơn."
+  },
+  {
+   "id": "HC-MOT-158",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Vênh váo rõ."
+  },
+  {
+   "id": "HC-MOT-159",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Quạt bếp nhỏ, cần quạt."
+  },
+  {
+   "id": "HC-MOT-160",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Khuấy hai tay rõ."
+  },
+  {
+   "id": "HC-MOT-161",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Múc, chìa bát, cần muôi và bát."
+  },
+  {
+   "id": "HC-MOT-162",
+   "diem": 75,
+   "muc": "ổn",
+   "ly_do": "Rửa bát xổm rõ dáng, tay nhỏ."
+  },
+  {
+   "id": "HC-MOT-163",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Lau rất lâu: đúng, ít biến hóa."
+  },
+  {
+   "id": "HC-MOT-164",
+   "diem": 69,
+   "muc": "nên sửa",
+   "ly_do": "Tay đặt quá cao, đoán cầm vật lên xem. Hạ tay theo cán, tăng biên độ đẩy kéo."
+  },
+  {
+   "id": "HC-MOT-165",
+   "diem": 62,
+   "muc": "nên sửa",
+   "ly_do": "Chỗ nối vòng lặp giật (.29H) và tay xa lật 8 lần (.30H), thấy ngay ở 0,2 giây đầu. Neo tay theo vai, khớp khung cuối với khung đầu."
+  },
+  {
+   "id": "HC-MOT-166",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Thắt nút nhỏ, đọc được khi có dây."
+  },
+  {
+   "id": "HC-MOT-167",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Vò rồi vắt rõ."
+  },
+  {
+   "id": "HC-MOT-168",
+   "diem": 76,
+   "muc": "nên sửa",
+   "ly_do": "Phơi, kẹp hai đầu rõ; lật 3 lần (.19H)."
+  },
+  {
+   "id": "HC-MOT-169",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Đan, đếm, tháo đọc được."
+  },
+  {
+   "id": "HC-MOT-170",
+   "diem": 75,
+   "muc": "ổn",
+   "ly_do": "Cuốn dây đọc được, cần dây."
+  },
+  {
+   "id": "HC-MOT-171",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Đóng đinh rõ."
+  },
+  {
+   "id": "HC-MOT-172",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Leo thang rõ."
+  },
+  {
+   "id": "HC-MOT-173",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Xắt rau được, nếm trộm nhỏ."
+  },
+  {
+   "id": "HC-MOT-174",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Gõ, đọc lại, xóa rõ."
+  },
+  {
+   "id": "HC-MOT-175",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Bới, nhặt, thổi rõ."
+  },
+  {
+   "id": "HC-MOT-176",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Sàng rõ nhịp, cần nia."
+  },
+  {
+   "id": "HC-MOT-177",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Cúi thổi lửa rõ."
+  },
+  {
+   "id": "HC-MOT-178",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Hơ tay rõ."
+  },
+  {
+   "id": "HC-MOT-179",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Vẽ đất, xóa rõ."
+  },
+  {
+   "id": "HC-MOT-180",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Viết bảng, lùi xem, ngoảnh xuống lớp: rõ."
+  },
+  {
+   "id": "HC-MOT-181",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Phát giấy dọc hàng rõ; trôi về cuối clip (đã ghi chú)."
+  },
+  {
+   "id": "HC-MOT-182",
+   "diem": 75,
+   "muc": "ổn",
+   "ly_do": "Chải, cắt được, cần người ngồi."
+  },
+  {
+   "id": "HC-MOT-183",
+   "diem": 74,
+   "muc": "ổn",
+   "ly_do": "Khoác áo cần người nhận mới rõ."
+  },
+  {
+   "id": "HC-MOT-184",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Cởi mũ ôm ngực rõ khi có mũ."
+  },
+  {
+   "id": "HC-MOT-185",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Chỉnh mũ rõ."
+  },
+  {
+   "id": "HC-MOT-186",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Đổ sỏi khỏi giày rõ, có hài."
+  },
+  {
+   "id": "HC-MOT-187",
+   "diem": 68,
+   "muc": "nên sửa",
+   "ly_do": "Hai tay không khum sát miệng nên đoán sai; lật 2 lần (.27H). Đưa tay chạm môi, thêm hơi thở VFX-006."
+  },
+  {
+   "id": "HC-MOT-188",
+   "diem": 76,
+   "muc": "nên sửa",
+   "ly_do": "Cúi rất rõ nhưng hai tay lơ lửng trước gối, không áp đùi như tên."
+  },
+  {
+   "id": "HC-MOT-189",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Ôm chầm, siết rõ."
+  },
+  {
+   "id": "HC-MOT-190",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Cần đứa trẻ mới ra che chở."
+  },
+  {
+   "id": "HC-MOT-191",
+   "diem": 74,
+   "muc": "nên sửa",
+   "ly_do": "Kéo đi rất rõ; lật 6 lần (.26H), trôi về cuối clip."
+  },
+  {
+   "id": "HC-MOT-192",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Đỡ dậy rõ."
+  },
+  {
+   "id": "HC-MOT-193",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Chào vụng rõ, có hài."
+  },
+  {
+   "id": "HC-MOT-194",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Khấn rõ."
+  },
+  {
+   "id": "HC-MOT-195",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Tay lên ngực rõ."
+  },
+  {
+   "id": "HC-MOT-196",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Giơ rồi hạ rõ ngay."
+  },
+  {
+   "id": "HC-MOT-197",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Chống nạnh rõ."
+  },
+  {
+   "id": "HC-MOT-198",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Khoanh tay rõ."
+  },
+  {
+   "id": "HC-MOT-199",
+   "diem": 69,
+   "muc": "nên sửa",
+   "ly_do": "Vẫy quá nhỏ, đoán bắt tay hụt. Tăng góc lắc cổ tay, giữ cẳng tay dựng."
+  },
+  {
+   "id": "HC-MOT-200",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Che miệng thì thầm rõ."
+  },
+  {
+   "id": "HC-MOT-201",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Bịt miệng rõ ngay."
+  },
+  {
+   "id": "HC-MOT-202",
+   "diem": 62,
+   "muc": "nên sửa",
+   "ly_do": "Không có ngón rời nên đoán đọc thư hoặc bấm điện thoại; gần 036, 218, 220. Thêm hình bàn tay có ngón gập dần."
+  },
+  {
+   "id": "HC-MOT-203",
+   "diem": 56,
+   "muc": "chặn",
+   "ly_do": "Tên hứa \"ba ngón\" nhưng không có ngón nào, nhìn ra chỉ đường. Đổi tên thành \"Giơ tay ra dấu, chỉ xuống đất\" hoặc vẽ bàn tay ba ngón."
+  },
+  {
+   "id": "HC-MOT-204",
+   "diem": 68,
+   "muc": "nên sửa",
+   "ly_do": "Cẳng tay quét qua mặt, lật 6 lần (.25H); gãi đọc được."
+  },
+  {
+   "id": "HC-MOT-205",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Phẩy tay rõ."
+  },
+  {
+   "id": "HC-MOT-206",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Vỗ túi rõ."
+  },
+  {
+   "id": "HC-MOT-207",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Ho rồi xua tay rõ."
+  },
+  {
+   "id": "HC-MOT-208",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Ngồi thụp ôm mặt rõ."
+  },
+  {
+   "id": "HC-MOT-209",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Ngồi phịch rõ."
+  },
+  {
+   "id": "HC-MOT-210",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Bật dậy rõ."
+  },
+  {
+   "id": "HC-MOT-211",
+   "diem": 76,
+   "muc": "nên sửa",
+   "ly_do": "Nhặt rõ; lật 2 lần (.26H)."
+  },
+  {
+   "id": "HC-MOT-212",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Áp tai rõ."
+  },
+  {
+   "id": "HC-MOT-213",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Tay duỗi thẳng, chưa ra gõ; nên gập cổ tay và gõ hai nhịp."
+  },
+  {
+   "id": "HC-MOT-214",
+   "diem": 78,
+   "muc": "nên sửa",
+   "ly_do": "Nhòm khe rõ; lật 4 lần (.24H)."
+  },
+  {
+   "id": "HC-MOT-215",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Khép, tựa cửa rõ."
+  },
+  {
+   "id": "HC-MOT-216",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Soi lên sáng rõ."
+  },
+  {
+   "id": "HC-MOT-217",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Giơ đèn rõ."
+  },
+  {
+   "id": "HC-MOT-218",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Cần diêm và lửa."
+  },
+  {
+   "id": "HC-MOT-219",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Chìa rồi rụt rõ."
+  },
+  {
+   "id": "HC-MOT-220",
+   "diem": 70,
+   "muc": "ổn",
+   "ly_do": "Cần bánh; gần 202."
+  },
+  {
+   "id": "HC-MOT-221",
+   "diem": 75,
+   "muc": "nên sửa",
+   "ly_do": "Trượt, giữ thăng bằng rõ; khuỷu lật 8 lần (.24H) lúc quơ tay."
+  },
+  {
+   "id": "HC-MOT-222",
+   "diem": 70,
+   "muc": "nên sửa",
+   "ly_do": "Đụng đầu rõ nhưng xoa đầu bị lật 10 lần (.29H)."
+  },
+  {
+   "id": "HC-MOT-223",
+   "diem": 72,
+   "muc": "nên sửa",
+   "ly_do": "Cười gập bụng rất rõ, lật 16 lần (.26H) theo nhịp rung."
+  },
+  {
+   "id": "HC-MOT-224",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Quay đi khóc rõ; lật nhẹ 2 lần."
+  },
+  {
+   "id": "HC-MOT-225",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Ba nấc ngỡ ngàng, hiểu, ngấn nước rất rõ."
+  },
+  {
+   "id": "HC-MOT-226",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Cười ra nước mắt rồi khóc: tốt nhất nhóm."
+  },
+  {
+   "id": "HC-MOT-227",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Tránh mắt rõ."
+  },
+  {
+   "id": "HC-MOT-228",
+   "diem": 64,
+   "muc": "nên sửa",
+   "ly_do": "Đoán kinh ngạc hoặc sợ: không có má phồng, miệng không mím cong. Thêm môi mím cong, má phồng, mắt híp xen kẽ."
+  },
+  {
+   "id": "HC-MOT-229",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Nén đau đọc được."
+  },
+  {
+   "id": "HC-MOT-230",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Giận rồi hối rõ."
+  },
+  {
+   "id": "HC-MOT-231",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Đứng hình quá nhẹ, nên giật nhỏ rồi khóa."
+  },
+  {
+   "id": "HC-MOT-232",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Khinh khỉnh rõ."
+  },
+  {
+   "id": "HC-MOT-233",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Háo hức rồi xẹp: rõ và hài."
+  },
+  {
+   "id": "HC-MOT-234",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Thở phào rõ."
+  },
+  {
+   "id": "HC-MOT-235",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Trống rỗng rõ; gần 051."
+  },
+  {
+   "id": "HC-MOT-236",
+   "diem": 75,
+   "muc": "ổn",
+   "ly_do": "Đoán sắp hắt hơi, sau mới ra buồn ngủ."
+  },
+  {
+   "id": "HC-MOT-237",
+   "diem": 66,
+   "muc": "nên sửa",
+   "ly_do": "Đoán cau có nghi ngờ: mũi không nhăn, mặt không co. Thêm nếp mũi, nhắm một mắt, rụt đầu."
+  },
+  {
+   "id": "HC-MOT-238",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Cười qua nước mắt rõ, xúc động."
+  },
+  {
+   "id": "HC-MOT-239",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Cứng rồi mềm rõ."
+  },
+  {
+   "id": "HC-MOT-240",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Háo hức trẻ con rõ."
+  },
+  {
+   "id": "HC-VFX-031",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Hai họ vòng khác màu và khác nét cho hai âm: rõ."
+  },
+  {
+   "id": "HC-VFX-032",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Nước đẩy rác bò theo lòng kênh nứt: rõ."
+  },
+  {
+   "id": "HC-VFX-033",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Rối bóng ba màn, kéo rối lên xuống: đẹp và rõ."
+  },
+  {
+   "id": "HC-VFX-034",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Mưa xối, vũng loang dần, khác hẳn 004."
+  },
+  {
+   "id": "HC-VFX-035",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Tường sụp trong bụi, gạch vụn ở lại: rõ."
+  },
+  {
+   "id": "HC-VFX-036",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Vòng âm vẽ dáng người trong tối: ý hay, rõ."
+  },
+  {
+   "id": "HC-VFX-037",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Bia đá hóa cánh buồm: rõ, buồm hơi giống bia."
+  },
+  {
+   "id": "HC-VFX-038",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Chữ hóa người tí hon cãi nhau: rõ, có hài."
+  },
+  {
+   "id": "HC-VFX-039",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Ảo ảnh rồi tường cát: rõ; 1,7 giây cuối gần như đen kín, nên giữ sắc nâu."
+  },
+  {
+   "id": "HC-VFX-040",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Đỏ, nâu, xanh có đường cháy phim quét ngang: đọc được, chủ yếu là đổi màu."
+  },
+  {
+   "id": "HC-VFX-041",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Hoa, lửa, băng theo từng mảnh chữ: rõ."
+  },
+  {
+   "id": "HC-VFX-042",
+   "diem": 60,
+   "muc": "nên sửa",
+   "ly_do": "Đoán thành sữa hoặc sơn đổ: vệt trắng chạy thẳng từ mặt xuống đất như sợi dây, đè lên áo. Cho vệt bám theo mặt và cổ, ngắn, nhạt dần, và đặt lên nhân vật có phấn."
+  },
+  {
+   "id": "HC-VFX-043",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Vạch thước ngả thành bờ ruộng: biến hình đẹp nhất nhóm."
+  },
+  {
+   "id": "HC-VFX-044",
+   "diem": 66,
+   "muc": "nên sửa",
+   "ly_do": "Bông tuyết là vạch dài, dày, đều nhau, nhìn ra mưa sao; tràn khắp khung chứ không chỉ trong quầng đèn; cụm hơi thở thứ hai lơ lửng khi không có người. Rút ngắn vạch, pha chấm tròn, thu theo quầng, mặc định một miệng thở."
+  },
+  {
+   "id": "HC-VFX-045",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Khắc 平安 đúng thứ tự nét, vệt sáng theo mũi đục: rõ."
+  },
+  {
+   "id": "HC-VFX-046",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Tuyết tan loang ra gạch ấm: rõ."
+  },
+  {
+   "id": "HC-VFX-047",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Trăng vỡ và lân tinh theo mái chèo rõ; mái chèo cần người cầm trong cảnh thật."
+  },
+  {
+   "id": "HC-VFX-048",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Rãnh đĩa hóa cáo, sư tử, chim, dê: rất riêng."
+  },
+  {
+   "id": "HC-VFX-049",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Bao xẹp, số rụng: rõ; gạo trào từ miệng bao hơi khó hiểu."
+  },
+  {
+   "id": "HC-VFX-050",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Ruộng thành gương, chim và mây lộn ngược: rõ."
+  },
+  {
+   "id": "HC-VFX-051",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Tranh hiện từng nét rồi rụng: rõ, đẹp."
+  },
+  {
+   "id": "HC-VFX-052",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Tầm nhìn hẹp dần kèm chớp mắt: rõ."
+  },
+  {
+   "id": "HC-VFX-053",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Giấy liền lại, tuyết bay lên, hoa khép: rõ là đi ngược."
+  },
+  {
+   "id": "HC-VFX-054",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Bóng nhà bên trên rèm, tay phóng to: rõ, có hài."
+  },
+  {
+   "id": "HC-VFX-055",
+   "diem": 72,
+   "muc": "nên sửa",
+   "ly_do": "Phép tính rõ, nhưng hình thứ hai là khung méo không ai đọc ra bản đồ. Thêm sông, chấm thành phố, nét bờ biển."
+  },
+  {
+   "id": "HC-VFX-056",
+   "diem": 72,
+   "muc": "ổn",
+   "ly_do": "Hai dòng hai màu đọc được; chữ nhỏ và nghiêng, nên to thêm khoảng 20%."
+  },
+  {
+   "id": "HC-VFX-057",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Giấy khô, chữ nổi: rõ."
+  },
+  {
+   "id": "HC-VFX-058",
+   "diem": 80,
+   "muc": "nên sửa",
+   "ly_do": "Ý hay, rõ là con voi; có đường kẻ mảnh ở mép vùng cắt quanh quầng đèn (7,1 giây trên, 3,8 giây trái). Nới vùng cắt hoặc làm mềm mép."
+  },
+  {
+   "id": "HC-VFX-059",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Cả làng ga trắng phồng dần: rõ."
+  },
+  {
+   "id": "HC-VFX-060",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Bốn thời giấy dán tường và tờ lịch: hiểu ngay."
+  },
+  {
+   "id": "HC-VFX-061",
+   "diem": 74,
+   "muc": "nên sửa",
+   "ly_do": "Sân khấu báo cắt rất hay, nhưng dấu tiếng Việt của dòng tít bị lớp sóng giấy che, còn \"TIN TU BIEN LON\". Hạ dòng tít xuống dưới lớp hình."
+  },
+  {
+   "id": "HC-VFX-062",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Đèn làng bật lan dần: rõ."
+  },
+  {
+   "id": "HC-VFX-063",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Vệt mưa hóa vệt trên màn: rõ."
+  },
+  {
+   "id": "HC-VFX-064",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Nhiều lớp trôi khác tốc độ: rõ."
+  },
+  {
+   "id": "HC-VFX-065",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Lời hứa hóa đôi giày bước đi: rõ, có tình."
+  },
+  {
+   "id": "HC-VFX-066",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Ô nắng đi hết phòng một ngày: rõ."
+  },
+  {
+   "id": "HC-VFX-067",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Mây che trăng, cảnh sầm lại: rõ."
+  },
+  {
+   "id": "HC-VFX-068",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Quạt nắng dâng: rõ."
+  },
+  {
+   "id": "HC-VFX-069",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Bắc Đẩu nối nét, sao Bắc Cực: rõ."
+  },
+  {
+   "id": "HC-VFX-070",
+   "diem": 72,
+   "muc": "nên sửa",
+   "ly_do": "Đốm lửa đẹp nhưng ở 3,92 giây một ngọn lớn hiện nguyên cỡ trong đúng một khung. Cho cỡ và độ sáng bằng 0 ở chỗ quay vòng."
+  },
+  {
+   "id": "HC-VFX-071",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Truyền lửa dọc hàng rất rõ; trước khi có sáng, chân người hơi treo vì chưa có mặt đất."
+  },
+  {
+   "id": "HC-VFX-072",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Ô cửa sổ quét và bóng người giãn: rõ."
+  },
+  {
+   "id": "HC-VFX-073",
+   "diem": 74,
+   "muc": "nên sửa",
+   "ly_do": "Bóng dầm rõ, nhưng nhịp chớp quá 3 lần mỗi giây trên khoảng 19% khung. Hạ nhip từ 2,6 xuống khoảng 1,5 hoặc giảm độ tối."
+  },
+  {
+   "id": "HC-VFX-074",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Bóng cành, đốm nắng lay: rõ."
+  },
+  {
+   "id": "HC-VFX-075",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Hoa băng mọc từ viền: rõ."
+  },
+  {
+   "id": "HC-VFX-076",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Bếp ba hòn đá: rõ, ít biến hóa."
+  },
+  {
+   "id": "HC-VFX-077",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Cháy từ góc, mép quăn: rõ."
+  },
+  {
+   "id": "HC-VFX-078",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Nước xô gợn, giọt nảy: rõ."
+  },
+  {
+   "id": "HC-VFX-079",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Giọt mái hiên thành hàng: rõ, hơi đều máy."
+  },
+  {
+   "id": "HC-VFX-080",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Dấu chân soi trời: rõ, lạ."
+  },
+  {
+   "id": "HC-VFX-081",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Dấu chân hiện dần về xa: rõ."
+  },
+  {
+   "id": "HC-VFX-082",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Cát chảy qua kẽ tay: rõ."
+  },
+  {
+   "id": "HC-VFX-083",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Nứt rồi lọt sáng: rõ."
+  },
+  {
+   "id": "HC-VFX-084",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Nến ngắn dần: rõ."
+  },
+  {
+   "id": "HC-VFX-085",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Ba nén hương, khói xoắn: rõ."
+  },
+  {
+   "id": "HC-VFX-086",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Bong bóng: nhận ra ngay."
+  },
+  {
+   "id": "HC-VFX-087",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Bụi phủ dần đồ vật: rõ."
+  },
+  {
+   "id": "HC-VFX-088",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Giấy tờ bay: rõ."
+  },
+  {
+   "id": "HC-VFX-089",
+   "diem": 68,
+   "muc": "nên sửa",
+   "ly_do": "Chân cột khói bên trái lơ lửng trên trời, cách đỉnh đồi một khoảng, còn có quầng sáng riêng. Kéo gốc khói xuống sau sườn đồi."
+  },
+  {
+   "id": "HC-VFX-090",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Kính dán chéo, ánh xa hắt vào: rõ."
+  },
+  {
+   "id": "HC-VFX-091",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Bóng sáng vẫy rồi tan: rõ."
+  },
+  {
+   "id": "HC-VFX-092",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Chữ bay lên ghép thành nhà và cây: rõ ở nửa sau."
+  },
+  {
+   "id": "HC-VFX-093",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Bản đồ mở, đường đi vẽ dần: rõ."
+  },
+  {
+   "id": "HC-VFX-094",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Người trong ảnh trắng dần: rõ, buồn."
+  },
+  {
+   "id": "HC-VFX-095",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Bốn mùa ngoài khung cửa: hiểu ngay."
+  },
+  {
+   "id": "HC-VFX-096",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Lịch rơi: rõ."
+  },
+  {
+   "id": "HC-VFX-097",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Lời đồn chuyền và phình to: rõ, có hài."
+  },
+  {
+   "id": "HC-VFX-098",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Vạch đếm ngày: rõ."
+  },
+  {
+   "id": "HC-VFX-099",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Tro hóa hạc trắng: rõ."
+  },
+  {
+   "id": "HC-VFX-100",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Phim câm xước, nháy, góc tròn: rõ; nháy sáng chạm ngưỡng 3 lần mỗi giây ở một phần khung."
+  },
+  {
+   "id": "HC-VFX-101",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Phim gia đình rò sáng, lỗ kéo phim: rõ."
+  },
+  {
+   "id": "HC-VFX-102",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Băng từ nhiễu quét: rõ."
+  },
+  {
+   "id": "HC-VFX-103",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Tranh cuộn mở, ố mép: rõ; lớp ố hơi làm bạc nhân vật."
+  },
+  {
+   "id": "HC-VFX-104",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Nhìn qua mắt ngấn lệ: rất rõ và riêng."
+  },
+  {
+   "id": "HC-VFX-105",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Trang sổ lật: rõ."
+  },
+  {
+   "id": "HC-VFX-106",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Rèm kéo ngang: rõ."
+  },
+  {
+   "id": "HC-VFX-107",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Que diêm tắt rồi nhen: rõ, đẹp."
+  },
+  {
+   "id": "HC-VFX-108",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Sóng tràn rồi rút: rõ."
+  },
+  {
+   "id": "HC-VFX-109",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Cát lấp rồi gió thổi: rõ."
+  },
+  {
+   "id": "HC-VFX-110",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Lúa khép rồi rẽ: rõ, đẹp."
+  },
+  {
+   "id": "HC-VFX-111",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Hà hơi rồi lau: rõ; tên nói ngón tay, hình là cả bàn tay."
+  },
+  {
+   "id": "HC-VFX-112",
+   "diem": 80,
+   "muc": "nên sửa",
+   "ly_do": "Tàu lướt qua rất rõ, nhưng ô cửa sáng chớp quá 3 lần mỗi giây trên khoảng 31% khung. Giảm chênh sáng của cửa sổ hoặc nhòe theo chiều chạy."
+  },
+  {
+   "id": "HC-VFX-113",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Phác phấn rồi lên màu: rõ, riêng."
+  },
+  {
+   "id": "HC-VFX-114",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Vải chàm phất qua: rõ."
+  },
+  {
+   "id": "HC-VFX-115",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Đất lấp rồi đào mở: rõ."
+  },
+  {
+   "id": "HC-VFX-116",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Xé đôi trang giấy: rõ."
+  },
+  {
+   "id": "HC-VFX-117",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Khe cửa còn vệt sáng: rõ, khác 022."
+  },
+  {
+   "id": "HC-VFX-118",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Vòng nước xen hai cảnh: rõ."
+  },
+  {
+   "id": "HC-VFX-119",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Đàn cò che khung: rõ, giữa cú hơi rối."
+  },
+  {
+   "id": "HC-VFX-120",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Tua ngược cuộn phim: rõ."
+  }
+ ]
+}

@@ -20,7 +20,7 @@
 @source: S5 | 云梦秦简中的秦代邮驿与书信 | China Post News, 2024 | http://www.chinapostnews.com.cn/html/2024/20241113/20241113_004/20241113_004_01_997.html | thư dân thường phải nhờ người mang, quãng đường hơn 400 km
 @fact: Mộ số 4 Thụy Hổ Địa có hai mảnh thư gỗ của hai anh em lính Tần, là thư nhà sớm nhất còn thấy ở Trung Quốc | S1,S3
 @fact: Thư xin mẹ gửi tiền và áo mùa hè, dặn nếu vải ở An Lục rẻ thì may sẵn | S2
-@fact: Lính hỏi nhà xem giấy ban tước đã đến chưa | S2
+@fact: Lính hỏi nhà xem thẻ ban tước đã đến chưa | S2
 @fact: Bưu trạm nhà nước không chở thư dân, thư nhà phải nhờ người mang | S5
 @fact: Luật Tần buộc các nhà trong nhóm chịu tội chung nếu không tố giác | S4
 @fact: Vùng An Lục từng thuộc Sở, vào tay Tần sau năm 278 TCN | S5
@@ -69,7 +69,7 @@ Bà Sậy: Chúng nó... có khỏe không?
 Hình: Trưởng xóm Kiệt được mời đọc hộ. Ông vừa đọc vừa đếm người trong nhà. Bà Sậy lặng lẽ đo vải theo lời thư, đo bằng gang tay trái.
 Âm: Giọng Kiệt đều đều. Vải sột soạt.
 Shot: MS Kiệt đọc, mắt đảo; CU gang tay đo vải; MCU Mận canh từng ánh mắt
-Trưởng xóm Kiệt: Mẹ vẫn khỏe chứ? Vợ mới của Kê ngoan chứ? Giấy ban tước đến chưa?
+Trưởng xóm Kiệt: Mẹ vẫn khỏe chứ? Vợ mới của Kê ngoan chứ? Thẻ ban tước đến chưa?
 Mận: Chưa thấy.
 Trưởng xóm Kiệt: Nhà này sổ ghi hai đàn bà. Một, hai. Đủ.
 Bà Sậy: Vải năm nay rẻ. Tôi may luôn đêm nay.

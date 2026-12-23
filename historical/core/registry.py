@@ -127,6 +127,7 @@ def _pieces(path):
         elif not (isinstance(node, ast.Expr) and isinstance(node.value, ast.Constant)):
             common.append(part)
     common += [file_hash(q) for q in sorted(Path(path).parent.glob('_*.py')) if q.name != '__init__.py']
+    common += [file_hash(q) for q in sorted(Path(path).parent.glob('kit_*.py')) if re.search(rf'\b{q.stem}\b', text)]      # bộ hình phụ chỉ tính cho lô có nhập nó
     return own, hashlib.sha256('\n'.join(common).encode()).hexdigest()
 
 

@@ -1,8 +1,8 @@
 {
  "film": "CQ-01",
- "mp4_sha256": "b8a12f128e07e38516dc86b005822a93c22500333d447788665b690ab6154939",
- "passed": 16,
- "total": 16,
+ "mp4_sha256": "e68fb8c59e02cd37d1fdf18476ed0fce14025a1600e9385db40758399ca18a86",
+ "passed": 17,
+ "total": 17,
  "ok": true,
  "checks": {
   "1920×1080, 24 fps, H.264, yuv420p": true,
@@ -11,6 +11,7 @@
   "tiếng và hình dài bằng nhau": true,
   "không khung đen ngoài ý": true,
   "không đứng hình quá 2,5 giây": true,
+  "không chớp sáng quá 3 lần/giây trên 25% một vùng nhìn": true,
   "giải mã sạch": true,
   "âm lượng −15 ±0,7 LUFS, đỉnh ≤ −1 dBTP": true,
   "ba stem cộng lại đúng bản trộn": true,
@@ -27,14 +28,23 @@
   "planned": 212.375,
   "frames": 5097,
   "planned_frames": 5097,
-  "bitrate_mbps": 5.38,
-  "bytes": 142860796,
+  "bitrate_mbps": 5.4,
+  "bytes": 143393280,
   "video": "h264 1920x1080 24/1 yuv420p bt709",
   "audio": "aac 48000 2ch",
   "black": [],
   "freeze": [],
   "lufs": -15.1,
-  "true_peak": -1.6,
+  "true_peak": -1.4,
+  "flash": {
+   "qua": 0.03125,
+   "sat": 0.11458333333333333,
+   "o10": 0.13636363636363635,
+   "o10sat": 0.4090909090909091,
+   "giay": 69.125,
+   "max": 6.0,
+   "vuot": []
+  },
   "mix": {
    "lufs": -15.05,
    "true_peak_dbtp": -1.7,
@@ -43,12 +53,12 @@
     "min": 14.0,
     "phrases": 9
    },
-   "stem_sum_error_db": -127.4,
+   "stem_sum_error_db": -128.3,
    "quiet": [
     {
      "t0": 26.9167,
      "t1": 33.125,
-     "mix_lufs": -27.3,
+     "mix_lufs": -27.2,
      "music_dbfs": -120.0,
      "has_event": true
     },
@@ -62,28 +72,28 @@
     {
      "t0": 91.9583,
      "t1": 98.2083,
-     "mix_lufs": -17.4,
+     "mix_lufs": -17.3,
      "music_dbfs": -120.0,
      "has_event": true
     },
     {
      "t0": 133.7083,
      "t1": 137.5,
-     "mix_lufs": -39.3,
+     "mix_lufs": -39.2,
      "music_dbfs": -120.0,
      "has_event": false
     },
     {
      "t0": 154.7917,
      "t1": 161.5917,
-     "mix_lufs": -15.7,
+     "mix_lufs": -15.6,
      "music_dbfs": -120.0,
      "has_event": true
     },
     {
      "t0": 187.6083,
      "t1": 193.1167,
-     "mix_lufs": -15.4,
+     "mix_lufs": -17.8,
      "music_dbfs": -119.9,
      "has_event": true
     }
@@ -152,11 +162,11 @@
     "line": "S2.03.0",
     "t": 40.625,
     "psnr": {
-     "-3": 27.6,
-     "-1": 31.0,
-     "0": 40.5,
-     "1": 31.4,
-     "3": 28.5
+     "-3": 26.9,
+     "-1": 29.8,
+     "0": 40.3,
+     "1": 30.1,
+     "3": 27.8
     },
     "ok": true
    },
@@ -166,8 +176,8 @@
     "psnr": {
      "-3": 31.3,
      "-1": 35.7,
-     "0": 38.9,
-     "1": 36.0,
+     "0": 39.0,
+     "1": 36.1,
      "3": 31.5
     },
     "ok": true
@@ -176,11 +186,11 @@
     "line": "S5.04.0",
     "t": 104.833,
     "psnr": {
-     "-3": 30.8,
-     "-1": 32.8,
-     "0": 40.4,
-     "1": 33.1,
-     "3": 31.3
+     "-3": 30.9,
+     "-1": 32.9,
+     "0": 40.6,
+     "1": 33.3,
+     "3": 31.5
     },
     "ok": true
    },
@@ -190,7 +200,7 @@
     "psnr": {
      "-3": 27.2,
      "-1": 34.2,
-     "0": 39.1,
+     "0": 39.0,
      "1": 33.9,
      "3": 29.5
     },
@@ -203,7 +213,7 @@
      "-3": 32.8,
      "-1": 35.0,
      "0": 40.3,
-     "1": 34.6,
+     "1": 34.7,
      "3": 31.3
     },
     "ok": true

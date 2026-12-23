@@ -23,7 +23,7 @@ from functools import lru_cache
 
 import skia
 
-from . import motion, rig
+from . import motion, rig, underlay
 from .draw import Pen, clamp, color, ease, lerp, rgb
 from .look import LOOKS
 from .registry import file_hash, fingerprint, get
@@ -51,6 +51,7 @@ class Backdrop:
     marks: dict = field(default_factory=dict)
     lights: list = field(default_factory=list)
     sky: str = '#20242c'
+    lot: list = field(default_factory=list)         # lớp lót tự động dưới chân các lớp xa, xem underlay.py
 
     def layer(self, depth, fn, blur=0., live=False):
         self.layers.append(Layer(depth, fn, blur, live, getattr(fn, '__name__', '')))
@@ -67,6 +68,7 @@ def backdrop(bg_id, opts='{}'):
     b = Backdrop()
     get(bg_id)(b, **json.loads(opts))
     b.layers.sort(key=lambda q: q.depth)
+    b.lot = underlay.build(b)
     return b
 
 
@@ -190,7 +192,14 @@ class Compiled:
             for at, who, act, val, opt in s['do']:
                 if who not in self.actors:
                     raise KeyError(f"{d['id']}: không có nhân vật {who}")
-                self.actors[who].cue(self.when(at, s), act, val, opt)
+                t = self.when(at, s)
+                if d.get('luat') == 1:
+                    pass
+                elif act == 'look' and abs(t - s['t0']) < 1e-6:
+                    t -= .5                                # đặt đúng nhát cắt: vào cỡ máy mới là đã nhìn sang rồi
+                elif act in ('set', 'yaw') and opt.get('fade', .4) <= .02:
+                    t -= .02                               # lệnh 'đặt ngay' phải xong trước khung đầu, không để lọt một khung dáng cũ
+                self.actors[who].cue(t, act, val, opt)
         for a in self.actors.values():
             a.freeze()
         self.sfx = [dict(id=q[1], t=self.when(q[0], s), gain=q[2] if len(q) > 2 else 0., pan=q[3] if len(q) > 3 else 0., dur=q[4] if len(q) > 4 else None)
@@ -312,7 +321,7 @@ class Actor:
         for t0, t1, a, b, _ in self.legs:
             if t0 <= t < t1 and abs(b - a) > 4:
                 f = 1 if b > a else -1
-            elif t >= t1 and abs(b - a) > 4 and not any(t0 < ft <= t for ft, _ in self.faces):
+            elif t >= t1 and abs(b - a) > 4 and not any(t0 < ft <= t + 1e-6 for ft, _ in self.faces):
                 f = 1 if b > a else -1
         return f
 
@@ -358,9 +367,20 @@ class Actor:
             if t0 <= t < t1:
                 p = motion.blend(p, chans, ease((t - t0) / opt.get('fade', .4)) * ease((t1 - t) / .4))
         # nhìn theo mục tiêu
-        target = self.last(self.looks, t)
         f = self.facing(t)
-        if target is not None:
+        goc = {k: p.get(k, d) for k, d in (('lookx', 0.), ('looky', 0.), ('yaw', .36))}
+        cu = self.scene.d.get('luat') == 1                 # phim đã chấm theo bản lõi trước: chỉ tính hướng nhìn cuối
+        looks = [q for q in self.looks if q[0] <= t + 1e-6][-1:] if cu else self.looks
+        if cu:
+            p['mieng_cu'] = 1.
+            looks = [q for q in looks if q[1] is not None]
+        for t0, target in looks:                           # nối tiếp từng hướng nhìn: hướng mới đi từ hướng đang nhìn, không giật về dáng gốc
+            if t0 > t + 1e-6:
+                break
+            if target is None:                             # thôi nhìn: về hướng của dáng gốc
+                for k, v in goc.items():
+                    p[k] = lerp(p.get(k, v), v, ease((t - t0) / .4))
+                continue
             if isinstance(target, str) and target in self.scene.actors:
                 other = self.scene.actors[target]
                 dx, dy = other.x_at(t) - self.x_at(t), (other.y - other.h) - (self.y - self.h)
@@ -368,7 +388,6 @@ class Actor:
                 dx, dy = 0., 0.
             else:
                 dx, dy = target[0] - self.x_at(t), target[1] - (self.y - self.h * .9)
-            t0 = max(q[0] for q in self.looks if q[0] <= t + 1e-6)
             k = ease((t - t0) / .22)
             ahead = clamp(dx * f / 260., -1.1, 1.1)
             p['lookx'] = lerp(p.get('lookx', 0.), ahead, k)
@@ -540,8 +559,15 @@ class Renderer:
         y = clamp(y, -200 + hh, 1240 - hh) if hh * 2 < 1440 else 540
         return x, y, z, rot
 
+    def orbit(self, shot, t):
+        """(xoay, truot) của cú máy đi vòng quanh một vật: vật đứng yên giữa khung và tự xoay (tham số ghi 'cam' nhận `xoay`), nền trượt ngang phía sau, lớp xa nhất trượt `truot` px. Chỉ mã máy có meta vong=True."""
+        if not shot['cam'] or not get(shot['cam']).meta.get('vong'):
+            return 0., 0.
+        m = get(shot['cam'])(clamp((t - shot['t0']) / (shot['t1'] - shot['t0'])), t - shot['t0'], **shot['cam_opts'])
+        return m.get('xoay', 0.), m.get('truot', 0.) / max(.02, 1 - min((q.depth for q in self.s.bg.layers), default=0.))
+
     @staticmethod
-    def layer_matrix(cam, depth):
+    def layer_matrix(cam, depth, truot=0.):
         """Lớp sâu trượt và phóng chậm hơn mặt phẳng diễn."""
         x, y, z, rot = cam
         s = z ** (.30 + .70 * min(depth, 1.) + .5 * max(0., depth - 1.))
@@ -550,7 +576,7 @@ class Renderer:
         if rot:
             m.preRotate(rot)
         m.preScale(s, s)
-        m.preTranslate(-(W / 2 + (x - W / 2) * depth), -(HGT / 2 + (y - HGT / 2) * (.25 + .75 * depth if depth < 1 else depth)))
+        m.preTranslate(-(W / 2 + (x - W / 2) * depth + truot * (1 - depth)), -(HGT / 2 + (y - HGT / 2) * (.25 + .75 * depth if depth < 1 else depth)))
         return m, s
 
     def static_layer(self, idx, layer, shot):
@@ -563,7 +589,7 @@ class Renderer:
         for i in range(n):
             t = lerp(shot['t0'], shot['t1'], i / (n - 1))
             cam = self.camera(shot, t)
-            m, s = self.layer_matrix(cam, layer.depth)
+            m, s = self.layer_matrix(cam, layer.depth, self.orbit(shot, t)[1])
             inv = skia.Matrix()
             m.invert(inv)
             r = inv.mapRect(skia.Rect.MakeWH(W, HGT))
@@ -663,6 +689,8 @@ class Renderer:
                 tx = self.s.actors[q['look']].x_at(t) if isinstance(q['look'], str) else q['look'][0]
                 p['lookx'] = clamp((tx - x) * f / 260, -1, 1)
                 f = f if q['faces'] else (1 if tx > x else -1)
+            if self.s.d.get('luat') == 1:
+                p['mieng_cu'] = 1.
             S = rig.solve(m['spec'], p, x, m['y'], f, m['scale'])
             if not g.c.quickReject(rig.bounds(S)):
                 rows.setdefault(round(m['v'] * 8), []).append((m, S))
@@ -713,12 +741,14 @@ class Renderer:
         t = clamp(t, 0., s.dur - 1e-4)
         shot = s.shot_at(t)
         cam = self.camera(shot, t)
+        self.xoay, truot = self.orbit(shot, t)
         surf = skia.Surface(*self.size)
         c = surf.getCanvas()
         c.clear(color(s.bg.sky))
         c.scale(self.k, self.k)
         L = s.look
         items = [(q.depth, 0, 'layer', i, q) for i, q in enumerate(s.bg.layers)]
+        items += [(q[0], -.5, 'lot', i, q) for i, q in enumerate(s.bg.lot)]
         act = 1.0
         items += [(q['depth'] if q['depth'] != 1. else act, 1 + (q['z'] + 500) / 1000, 'prop', i, q) for i, q in enumerate(d['props'])]
         items += [(q['depth'], 1.2, 'crowd', i, q) for i, q in enumerate(d['crowds'])]
@@ -732,7 +762,7 @@ class Renderer:
         light = L.light()
         hide = s.actors[shot['over']] if shot['over'] else None     # người nghe đã thành bóng vai tiền cảnh
         for depth, _, kind, i, q in items:
-            m, scale = self.layer_matrix(cam, depth)
+            m, scale = self.layer_matrix(cam, depth, truot)
             c.save()
             c.concat(m)
             if kind == 'layer':
@@ -743,6 +773,8 @@ class Renderer:
                 else:
                     img, box, _res = self.static_layer(i, q, shot)
                     c.drawImageRect(img, box, skia.SamplingOptions(skia.FilterMode.kLinear), skia.Paint())
+            elif kind == 'lot':
+                c.drawImageRect(q[1], q[2], skia.SamplingOptions(skia.FilterMode.kLinear), skia.Paint(ColorFilter=self.air(depth)))
             else:
                 g = Pen(c, t, light, seed=i, outline=2.7 / max(1., z) ** .38)
                 if kind == 'prop':
@@ -780,7 +812,7 @@ class Renderer:
         with g.at(q['x'], y, rot=q['rot'], scale=q['scale'] * (-1 if q['flip'] else 1), sy=q['scale']):
             if q['flip']:
                 g.light.dx *= -1
-            get(q['id'])(g, **q['opts'])
+            get(q['id'])(g, **{k: self.xoay if isinstance(v, str) and v == 'cam' else v for k, v in q['opts'].items()})
             if q['flip']:
                 g.light.dx *= -1
 
@@ -973,7 +1005,7 @@ def pixels(img):
     return img.toarray(colorType=skia.kBGRA_8888_ColorType).tobytes()
 
 
-CORE_FILES = ('draw', 'rig', 'parts', 'motion', 'look', 'stage')
+CORE_FILES = ('draw', 'rig', 'parts', 'motion', 'look', 'stage', 'underlay')
 
 
 def scene_hash(d, audio=None):
