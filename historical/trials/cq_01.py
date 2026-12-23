@@ -117,7 +117,7 @@ def kho_rong():
     s.cast('KHUYEN', KHUYEN, x='cong-760', face=1, base='HC-MOT-016', vox=V['KHUYEN'], name='Khuyển', z=12, emo='HC-MOT-058')
     s.prop('HC-PRP-013', 'the', 560, z=-20)
     hang(s, 12, 9, look='KHUYEN')
-    s.shot('MLS', on='KHUYEN', follow=True, lines=[('KHUYEN', 'Kho rỗng! Tôi ngủ sát vách, tôi nghe nó kêu!', dict(take=2, tone='gọi to', wait=.4))],
+    s.shot('MLS', on='KHUYEN', follow=True, lines=[('KHUYEN', 'Cái kho này rỗng rồi! Tôi ngủ sát vách, tôi nghe nó kêu!', dict(take=1, tone='gọi to', wait=.4))],
            do=[(0, 'KHUYEN', 'move', 'cong-60'), ('L0+1.', 'KHUYEN', 'gesture', 'HC-MOT-030')], cam='HC-CAM-006')
     s.shot('MCU', on='KHUYEN', lines=[('KHUYEN', 'Thằng này nó bịp cả phố!', dict(take=2, tone='gọi to'))], do=[('L0', 'KHUYEN', 'gesture', 'HC-MOT-030')], post=.2)
     s.shot('WS', on=['LUU', 'MAC'], dur=3.8, cam='HC-CAM-018', do=[(0, 'MAC', 'emo', 'HC-MOT-057')])

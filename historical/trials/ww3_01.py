@@ -152,7 +152,7 @@ def van_giu_den():
 
     def k(s):
         s.shot('MCU', on='KHOI', cam='HC-CAM-001', lines=[('KHOI', 'Giữ ca tám giờ. Cô đi đâu thì đi, đèn trẻ con thì tôi vẫn phải giữ chứ.', dict(wait=.5))], do=[(0, 'KHOI', 'emo', 'HC-MOT-060'), ('L0+3', 'KHOI', 'emo', 'HC-MOT-062')], post=.3)
-        s.shot('CU', on='KHOI', cam='HC-CAM-001', lines=[('AN', 'Hai đêm rồi mà.', dict(QUA_DAY, wait=.6, tone='khẽ')), ('KHOI', 'Ừ, tay tôi hơi mỏi.', dict(tone='khẽ', wait=.9))], do=[(0, 'KHOI', 'emo', 'HC-MOT-060'), ('L1', 'KHOI', 'emo', 'HC-MOT-052')], post=1.)
+        s.shot('CU', on='KHOI', cam='HC-CAM-001', lines=[('AN', 'Hai đêm rồi mà.', dict(QUA_DAY, wait=.6, tone='khẽ')), ('KHOI', 'Ừ. Tay của tôi mỏi rồi.', dict(take=2, wait=.9))], do=[(0, 'KHOI', 'emo', 'HC-MOT-060'), ('L1', 'KHOI', 'emo', 'HC-MOT-052')], post=1.)
     s = Scene('S14', 'Hai đầu cùng sáng', bg='HC-BG-019', look='ww3_ga_dem', look_opts=dict(ambient=(1., .88, .66), actor=(1., .90, .77), rim='#ffc37a', keys=()), space='station')
     s.cast('BACH', BACH, x=1080, face=-1, base='HC-MOT-002', vox=V['BACH'], name='Ông Bách', emo='HC-MOT-052')
     s.cast('NHIM', NHIM, x=950, face=1, base='HC-MOT-010', vox=V['NHIM'], name='Nhím', hold={'n': 'HC-PRP-035'}, z=6, emo='HC-MOT-052')
