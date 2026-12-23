@@ -1,0 +1,314 @@
+# Danh mục 400 mã lõi: mã | thời kỳ | nghĩa cố định. Không đổi nghĩa mã đã giao.
+# MOT ghi loại clip ở đầu. WPN ghi dạng dàn cảnh; tên mẫu do người dựng đặt và ghi trong mã nguồn.
+HC-CHR-001 | WW1 | Lành: gầy cao, vai phải thấp vì túi giấy đeo chéo, bút chì gài tai, áo thợ kaki
+HC-CHR-002 | WW1 | Cả Thìn: lùn chắc, tay to, tay áo xắn, đầu tóc bờm xờm
+HC-CHR-003 | WW1 | Bác Tư Kèn: lưng còng, tẩu thuốc cong ngậm miệng, mũ len kéo che tai
+HC-CHR-004 | WW1 | Jeanne: khăn trùm tóc thợ máy, tạp dề dài, guốc gỗ
+HC-CHR-005 | WW1 | Viên kiểm duyệt: kính tròn, bao tay áo đen, tóc rẽ thưa
+HC-CHR-006 | WW1 | Bà cụ mẹ Thìn: nhỏ, khăn mỏ quạ, áo tứ thân nâu
+HC-CHR-007 | WW1 | Cô Gấm: nón cũ, vạt áo dính mực, lưng thẳng
+HC-CHR-008 | WW1 | Lính thợ A: áo khoác dài quá gối, mũ nỉ mềm
+HC-CHR-009 | WW1 | Lính thợ B: khăn quấn kín cổ và cằm, vai xuôi, bụng tròn
+HC-CHR-010 | WW1 | Lính thợ C: rất trẻ, áo rộng thùng thình, mũ lưỡi trai quá khổ
+HC-CHR-011 | WW1 | Đốc công nhà máy: râu ghi đông, gi lê, mũ quả dưa, bụng lớn
+HC-CHR-012 | WW1 | Nữ công nhân nhà máy: áo bluza thắt eo, tóc búi cao
+HC-CHR-013 | WW1 | Người lính về phép: áo choàng dài xẻ vạt, mũ sắt tròn, ba lô
+HC-CHR-014 | WW1 | Phu trạm đưa thư ở làng quê: áo nâu ngắn, túi thư lớn, chân quấn xà cạp
+HC-CHR-015 | WW1 | Nữ hộ lý: khăn trắng dài phủ vai, tạp dề trắng
+HC-CHR-016 | CQ | Mặc: gầy, vai lệch vì đeo dao khắc, đầu hay cúi, búi tóc nhỏ, áo giao lĩnh tay hẹp
+HC-CHR-017 | CQ | Bà Lựu: lưng còng nhẹ, khăn vấn cao, giỏ tre đeo chéo
+HC-CHR-018 | CQ | Bé Tảo: 8 tuổi, đầu to, áo người lớn quét đất
+HC-CHR-019 | CQ | Quan Hứa: cao, áo rộng dần, mũ quan thấp, râu thưa
+HC-CHR-020 | CQ | Khuyển: vai rất rộng, một ống tay áo xắn, dáng chúi về trước
+HC-CHR-021 | CQ | Lính Đỗ: mũ da lệch, giáp da tấm, chân tập tễnh
+HC-CHR-022 | CQ | Dân phố A: ông lão râu dài, áo vá, chống gậy
+HC-CHR-023 | CQ | Dân phố B: người mẹ địu con sau lưng
+HC-CHR-024 | CQ | Dân phố C: thợ mộc áo cộc, khăn buộc trán, cuộn dây trên vai
+HC-CHR-025 | CQ | Dân phố D: học trò áo dài ống rộng, mũ vải mềm
+HC-CHR-026 | CQ | Dân phố E: người đàn bà trùm khăn kín đầu vai, áo nhiều lớp
+HC-CHR-027 | CQ | Lính già giữ thành: giáp da, khăn quấn cổ, râu bạc
+HC-CHR-028 | CQ | Người nhà quyền quý ra chia việc: tóc búi cao cài trâm, tay áo dài
+HC-CHR-029 | CQ | Người nấu cháo: tạp dề da, tay áo buộc, người tròn
+HC-CHR-030 | CQ | Người đưa tin: áo choàng ngắn, mũ rộng vành buộc cằm
+HC-CHR-031 | WW3 | An: nhỏ người, tóc cặp lệch, áo phản quang, túi đồ nghề to hơn lưng
+HC-CHR-032 | WW3 | Ông Bách: cao gầy, mũ nhân viên ga cũ, chùm chìa khóa bên hông
+HC-CHR-033 | WW3 | Nhím: 7 tuổi, tóc dựng, áo mưa vàng quá khổ, ủng
+HC-CHR-034 | WW3 | Khôi: gần 30 tuổi, áo len cổ lọ, tai nghe kéo xuống cổ, tóc hơi dài
+HC-CHR-035 | WW3 | Cô Tuyến: dáng vuông, sổ kẹp nách, băng tay vải trơn
+HC-CHR-036 | WW3 | Người trú A: áo phao phồng, khăn ống
+HC-CHR-037 | WW3 | Người trú B: sinh viên áo trùm mũ, ba lô
+HC-CHR-038 | WW3 | Người trú C: người mẹ bế con quấn chăn
+HC-CHR-039 | WW3 | Người trú D: đầu bếp tạp dề, tay áo xắn, mũ vải
+HC-CHR-040 | WW3 | Người trú E: ông lão áo len dài khuy, ba toong
+HC-CHR-041 | WW3 | Người trú F: người giao hàng đội mũ bảo hiểm tròn, đeo đai chéo
+HC-CHR-042 | WW3 | Người trú G: bác sĩ áo blouse khoác ngoài áo ấm
+HC-CHR-043 | WW3 | Người trú H: cậu bé khăn len quấn ba vòng
+HC-CHR-044 | WW3 | Người trú I: nhạc công đeo bao đàn sau lưng
+HC-MOT-001 | ALL | base: đứng thở, vai rũ vì mệt
+HC-MOT-002 | ALL | base: đứng thẳng, hai tay chắp sau lưng
+HC-MOT-003 | ALL | base: đứng co ro ôm người vì lạnh
+HC-MOT-004 | ALL | base: đứng chống gậy, dồn sức lên một tay
+HC-MOT-005 | ALL | base: ngồi ghế, hai tay đặt trên bàn
+HC-MOT-006 | ALL | base: ngồi thùng, kê giấy lên gối để viết
+HC-MOT-007 | ALL | base: ngồi xổm, hai khuỷu tay tì gối
+HC-MOT-008 | ALL | base: quỳ gối, lưng thẳng, tay đặt đùi
+HC-MOT-009 | ALL | base: ngồi bệt co chân, tay ôm gối
+HC-MOT-010 | ALL | base: đứng xếp hàng, đổi chân trụ
+HC-MOT-011 | ALL | base: đứng ôm vật trước bụng bằng hai tay
+HC-MOT-012 | ALL | base: ngồi ngủ gục, đầu gật
+HC-MOT-013 | ALL | base: đứng áp ống nghe vào tai
+HC-MOT-014 | ALL | base: đứng tựa vai vào cột, chân bắt chéo
+HC-MOT-015 | ALL | base: đứng bế con, đung đưa nhẹ
+HC-MOT-016 | ALL | base: đứng thoải mái, chuyện trò, trọng tâm đổi chậm
+HC-MOT-017 | ALL | gait: đi thường của người trẻ
+HC-MOT-018 | ALL | gait: đi chậm, đầu cúi, chân kéo
+HC-MOT-019 | ALL | gait: đi già, lưng còng, bước ngắn
+HC-MOT-020 | ALL | gait: đi khập khiễng một chân
+HC-MOT-021 | ALL | gait: chạy gấp
+HC-MOT-022 | ALL | gait: trẻ con lon ton, nhún
+HC-MOT-023 | ALL | gait: rón rén trong đêm
+HC-MOT-024 | ALL | gait: đi đĩnh đạc, thân thẳng, tay ít đung đưa
+HC-MOT-025 | ALL | gait: đi vác nặng, thân đổ trước
+HC-MOT-026 | ALL | gait: đi ngược gió, tay che mặt
+HC-MOT-027 | ALL | gesture: xòe tay phân trần
+HC-MOT-028 | ALL | gesture: đưa vật cho người đối diện
+HC-MOT-029 | ALL | gesture: nhận vật bằng hai tay
+HC-MOT-030 | ALL | gesture: chỉ tay về phía trước
+HC-MOT-031 | ALL | gesture: viết chữ, tay chạy theo dòng
+HC-MOT-032 | ALL | gesture: dừng bút, ngẩng lên nghĩ
+HC-MOT-033 | ALL | gesture: khắc thẻ tre, nhát ngắn lặp lại
+HC-MOT-034 | ALL | gesture: đưa thẻ lên thổi bụi
+HC-MOT-035 | ALL | gesture: gấp thư, cất vào ngực áo
+HC-MOT-036 | ALL | gesture: mở thư, nâng lên đọc
+HC-MOT-037 | ALL | gesture: lắc đầu chậm
+HC-MOT-038 | ALL | gesture: gật đầu, mắt nhắm một nhịp
+HC-MOT-039 | ALL | gesture: ngẩng nhìn lên cao
+HC-MOT-040 | ALL | gesture: ngoái đầu lại phía sau
+HC-MOT-041 | ALL | gesture: thở dài, vai hạ
+HC-MOT-042 | ALL | gesture: đưa ngón tay lên môi xin im lặng
+HC-MOT-043 | ALL | gesture: đặt tay lên vai người bên cạnh
+HC-MOT-044 | ALL | gesture: cúi chào, hai tay chắp trước
+HC-MOT-045 | ALL | gesture: quệt mắt bằng cổ tay
+HC-MOT-046 | ALL | gesture: gõ nhịp bằng ngón tay
+HC-MOT-047 | ALL | gesture: nhấc ống nghe rồi áp tai
+HC-MOT-048 | ALL | gesture: giật mình, rụt vai
+HC-MOT-049 | ALL | gesture: gạt miệng đấu thóc
+HC-MOT-050 | ALL | gesture: đóng dấu xuống bàn
+HC-MOT-051 | ALL | face: bình thản
+HC-MOT-052 | ALL | face: cười nhẹ
+HC-MOT-053 | ALL | face: cười rồi tắt dần
+HC-MOT-054 | ALL | face: buồn nén lại
+HC-MOT-055 | ALL | face: sắp khóc, mắt ngấn nước
+HC-MOT-056 | ALL | face: lo lắng
+HC-MOT-057 | ALL | face: sợ
+HC-MOT-058 | ALL | face: giận mà nén
+HC-MOT-059 | ALL | face: ngạc nhiên
+HC-MOT-060 | ALL | face: mệt, mí nặng
+HC-MOT-061 | ALL | face: nghi ngờ, một bên mày nhướn
+HC-MOT-062 | ALL | face: dịu dàng
+HC-MOT-063 | ALL | face: quyết tâm
+HC-MOT-064 | ALL | face: lắng nghe chăm chú
+HC-BG-001 | WW1 | Lán gỗ lính thợ ban đêm, hai dãy giường, một ngọn đèn dầu; mark: ban, giuong, cua
+HC-BG-002 | WW1 | Cổng và mái hiên khu lán sáng sương tháng Giêng; mark: thung, hang, cong
+HC-BG-003 | WW1 | Nhà ăn khu lán, bàn dài, hơi cháo; mark: ban, cua
+HC-BG-004 | WW1 | Phòng kiểm duyệt: tường ngăn thư tới trần, đèn chụp xanh; mark: ban, tu
+HC-BG-005 | WW1 | Sân nhà máy, ống khói, đường goòng, sương; mark: cong, goong
+HC-BG-006 | WW1 | Quầy bưu điện quân sự bằng gỗ, lưới sắt; mark: quay
+HC-BG-007 | WW1 | Khoảnh nghĩa trang nhỏ ngoài tường, cọc gỗ trong sương giá; mark: coc
+HC-BG-008 | WW1 | Quán nước đầu làng dưới gốc đa, đường đê sông; mark: chong, goc
+HC-BG-009 | WW1 | Bến tàu Marseille lúc bình minh, mạn tàu lớn; mark: cau, mep
+HC-BG-010 | CQ | Cổng kho thóc phường Đông, mái hiên treo thẻ; mark: cong, the, hang
+HC-BG-011 | CQ | Lòng kho rỗng nhiều cột, bụi trong tia sáng; mark: bac, giua
+HC-BG-012 | CQ | Gian khắc thẻ sau kho ban đêm, giá thẻ, đèn đĩa; mark: ban, cua
+HC-BG-013 | CQ | Phố phường ban đêm, tuyết thưa, tường đất; mark: goc, cua
+HC-BG-014 | CQ | Mặt thành ban đêm có chòi canh, xa xa đốm lửa; mark: choi, lan
+HC-BG-015 | CQ | Sân giếng phường buổi sáng; mark: gieng, hien
+HC-BG-016 | CQ | Mái hiên bếp cháo; mark: noi, hang
+HC-BG-017 | CQ | Trong nhà bà Lựu, bếp nhỏ, chiếu; mark: chieu, bep
+HC-BG-018 | CQ | Cổng thành sáng sau vòng vây, đường dài; mark: cong, duong
+HC-BG-019 | WW3 | Sân ga ngầm số 9 thành nơi trú, lều vải và chiếu, một dãy đèn hổ phách; mark: bang, leu, mep
+HC-BG-020 | WW3 | Phòng kỹ thuật nhỏ, tủ dây, máy thoại gắn tường; mark: may, ghe
+HC-BG-021 | WW3 | Đường hầm dài, đèn nối nhau mất hút; mark: ray
+HC-BG-022 | WW3 | Phòng dây ở đầu bên kia: cùng kiểu máy, khác cách bày; mark: may, ghe
+HC-BG-023 | WW3 | Trong toa tàu thành phòng ngủ, rèm vải; mark: ghe, cua
+HC-BG-024 | WW3 | Cầu thang lên cửa ga, ánh ngày trên đầu; mark: chan, giua
+HC-BG-025 | WW3 | Thành phố tắt điện nhìn từ sân thượng ban đêm; mark: lan
+HC-BG-026 | WW3 | Bờ sông có cầu gãy, hai thành phố hai bên; mark: bo
+HC-BG-027 | WW3 | Góc bếp chung trên sân ga; mark: bep, ban
+HC-BG-028 | MED | Làng trên đồi buổi chiều, tháp đá nhỏ, ruộng bậc
+HC-BG-029 | MED | Sảnh đá có lò sưởi và cửa vòm
+HC-BG-030 | WW2 | Phố nhỏ trong mưa, cửa hiệu kéo rèm tối
+HC-BG-031 | WW2 | Bếp nhà có cửa sổ dán giấy, bàn ăn nhỏ
+HC-BG-032 | ALL | Mặt giấy thư cũ phủ kín khung cho tiêu đề và chữ hiện
+HC-PRP-001 | WW1 | Bàn viết thấp có đèn dầu, giấy, lọ mực
+HC-PRP-002 | WW1 | Lá thư mở (cầm tay)
+HC-PRP-003 | WW1 | Bút sắt (cầm tay)
+HC-PRP-004 | WW1 | Lọ mực, hộp mực dấu và con dấu gỗ
+HC-PRP-005 | WW1 | Hộp thiếc đựng thư hai ngăn, nắp mở
+HC-PRP-006 | WW1 | Thùng gỗ đóng nan để ngồi viết
+HC-PRP-007 | WW1 | Bao bưu và chồng thư buộc dây
+HC-PRP-008 | WW1 | Bếp lò than trong lán, ống khói
+HC-PRP-009 | WW1 | Bàn dài nhà ăn, bát sắt và thìa
+HC-PRP-010 | WW1 | Kèn bầu (cầm tay)
+HC-PRP-011 | WW1 | Xe goòng chở thùng gỗ
+HC-PRP-012 | WW1 | Đôi giày há mõm và chăn gấp trên giường trống
+HC-PRP-013 | CQ | Thẻ tre lớn treo cổng kho, khía số, đung đưa
+HC-PRP-014 | CQ | Đấu gỗ đong thóc và thanh gạt
+HC-PRP-015 | CQ | Chồng bao thóc xẹp
+HC-PRP-016 | CQ | Dao khắc thẻ của viên lại (cầm tay, đồ văn phòng)
+HC-PRP-017 | CQ | Thẻ tre nhỏ (cầm tay)
+HC-PRP-018 | CQ | Giỏ tre có nắp (cầm tay)
+HC-PRP-019 | CQ | Que gõ của bé Tảo (cầm tay)
+HC-PRP-020 | CQ | Bàn thấp khắc thẻ, đèn đĩa dầu, đống mạt tre
+HC-PRP-021 | CQ | Chum nước có gáo
+HC-PRP-022 | CQ | Nồi cháo lớn trên kiềng ba chân
+HC-PRP-023 | CQ | Xe kéo tay bánh gỗ
+HC-PRP-024 | CQ | Trống canh trên giá gỗ
+HC-PRP-025 | WW3 | Máy thoại bảo trì quay số gắn tường
+HC-PRP-026 | WW3 | Ống nghe có dây xoắn (cầm tay)
+HC-PRP-027 | WW3 | Bản đồ tuyến tàu vẽ thêm bằng bút màu
+HC-PRP-028 | WW3 | Túi đồ nghề mở nắp
+HC-PRP-029 | WW3 | Lều vải nhỏ và chiếu cuộn
+HC-PRP-030 | WW3 | Đèn khẩn cấp chân đứng màu hổ phách
+HC-PRP-031 | WW3 | Toa tàu điện đứng im, cửa mở
+HC-PRP-032 | WW3 | Ghế băng sân ga
+HC-PRP-033 | WW3 | Bếp cồn nhỏ và nồi canh
+HC-PRP-034 | WW3 | Cụm loa ga treo và bảng giờ tàu viết phấn
+HC-PRP-035 | WW3 | Hộp bút màu (cầm tay)
+HC-PRP-036 | WW3 | Va li, thùng và chăn chất đống
+HC-PRP-037 | MED | Xe bò chở cỏ khô
+HC-PRP-038 | MED | Giếng đá có tay quay
+HC-PRP-039 | WW2 | Xe đạp dựng tường có giỏ
+HC-PRP-040 | WW2 | Máy thu thanh để bàn
+HC-CAM-001 | ALL | Đẩy vào chậm theo nhịp thở
+HC-CAM-002 | ALL | Kéo ra, bỏ nhân vật lại một mình
+HC-CAM-003 | ALL | Trượt ngang dọc hàng người
+HC-CAM-004 | ALL | Cẩu lên cao dần
+HC-CAM-005 | ALL | Cẩu hạ xuống, đáp ngang mắt
+HC-CAM-006 | ALL | Cầm tay nhẹ
+HC-CAM-007 | ALL | Cầm tay gấp, bước chạy
+HC-CAM-008 | ALL | Nghiêng khung tăng dần
+HC-CAM-009 | ALL | Rung theo chấn động xa rồi lắng
+HC-CAM-010 | ALL | Vuốt nhanh sang bên rồi dừng
+HC-CAM-011 | ALL | Đẩy rồi khựng lại một nhịp
+HC-CAM-012 | ALL | Trôi chéo như dòng nước
+HC-CAM-013 | ALL | Nhích từng nấc theo nhịp gõ
+HC-CAM-014 | ALL | Vòng cung nhẹ quanh nhân vật
+HC-CAM-015 | ALL | Phập phồng theo ánh đèn
+HC-CAM-016 | ALL | Ngước từ dưới lên
+HC-CAM-017 | ALL | Hạ mắt xuống bàn tay
+HC-CAM-018 | ALL | Đứng yên tuyệt đối, chỉ trôi rất khẽ
+HC-VFX-001 | ALL | Bụi lơ lửng trong tia sáng
+HC-VFX-002 | ALL | Sương thấp trôi ngang
+HC-VFX-003 | ALL | Tuyết rơi thưa có chiều sâu
+HC-VFX-004 | ALL | Mưa xiên và vệt nước
+HC-VFX-005 | ALL | Khói ống khói bốc xa
+HC-VFX-006 | ALL | Hơi thở lạnh của người (đặt theo x, y)
+HC-VFX-007 | ALL | Tàn lửa bay lên từ lò
+HC-VFX-008 | ALL | Lá khô cuốn theo gió
+HC-VFX-009 | ALL | Mạt tre rơi khỏi lưỡi khắc
+HC-VFX-010 | ALL | Tro mỏng bay ngang chân trời
+HC-VFX-011 | ALL | Hơi nước từ nồi, bát
+HC-VFX-012 | ALL | Quầng sáng xa nhấp nháy sau đường chân trời
+HC-VFX-013 | ALL | Đèn khẩn cấp yếu dần rồi sáng lại (phủ màn hình)
+HC-VFX-014 | ALL | Ánh đèn dầu chập chờn phủ cảnh
+HC-VFX-015 | ALL | Tia sáng xiên qua khe ván
+HC-VFX-016 | ALL | Bụi rơi từ trần khi mặt đất rung
+HC-VFX-017 | ALL | Sóng nhiễu dây thoại chạy ngang khung
+HC-VFX-018 | ALL | Mực loang trên giấy
+HC-VFX-019 | ALL | Dòng chữ viết tay hiện dần theo nét
+HC-VFX-020 | ALL | Nét bút màu trẻ con bò trên tường
+HC-VFX-021 | ALL | transition: mực loang nuốt cảnh cũ, mở cảnh mới
+HC-VFX-022 | ALL | transition: hai cánh cửa kho khép rồi mở
+HC-VFX-023 | ALL | transition: mảnh tre rơi lấp kín khung
+HC-VFX-024 | ALL | transition: nhiễu dây thoại thành sóng nước
+HC-VFX-025 | ALL | transition: đèn tắt từng dãy, bật ở nơi khác
+HC-VFX-026 | ALL | transition: khung hình gấp như lá thư
+HC-VFX-027 | ALL | transition: dấu mực đen đóng tràn khung
+HC-VFX-028 | ALL | transition: tan qua quầng đèn
+HC-VFX-029 | ALL | transition: tuyết trắng dày kín khung
+HC-VFX-030 | ALL | transition: sương lau ngang khung
+HC-TPL-001 | ALL | Đối thoại cận hai người, đổi vai nói
+HC-TPL-002 | ALL | Hàng người trước cổng, máy trượt ngang
+HC-TPL-003 | ALL | Đối thoại qua điện thoại hai đầu dây
+HC-TPL-004 | ALL | Viết thư: tay viết, mặt nghĩ, chữ hiện
+HC-TPL-005 | ALL | Một người đi qua cảnh toàn vắng
+HC-TPL-006 | ALL | Đám đông lặng, một người bước ra nói
+HC-TPL-007 | ALL | Mở phim: toàn cảnh, tiêu đề, người kể
+HC-TPL-008 | ALL | Kết: kéo ra, để đồ vật lại
+HC-TPL-009 | ALL | Khoảng lặng nhìn một đồ vật
+HC-TPL-010 | ALL | Biến cố ngoài khung: rung, đèn yếu, người ngước lên
+HC-TPL-011 | ALL | Ba người quanh bàn
+HC-TPL-012 | ALL | Ký ức xen giữa hiện tại
+HC-WPN-001 | WW1 | [dựng tiền cảnh]
+HC-WPN-002 | WW1 | [dựng tiền cảnh]
+HC-WPN-003 | WW1 | [dựng tiền cảnh]
+HC-WPN-004 | WW1 | [dựng tiền cảnh]
+HC-WPN-005 | WW1 | [dựng tiền cảnh]
+HC-WPN-006 | WW1 | [dựng tiền cảnh]
+HC-WPN-007 | WW1 | [dựng tiền cảnh]
+HC-WPN-008 | WW1 | [dựng tiền cảnh]
+HC-WPN-009 | WW1 | [giá trưng bày trong kho]
+HC-WPN-010 | WW1 | [giá trưng bày trong kho]
+HC-WPN-011 | WW1 | [giá trưng bày trong kho]
+HC-WPN-012 | WW1 | [giá trưng bày trong kho]
+HC-WPN-013 | WW1 | [giá trưng bày trong kho]
+HC-WPN-014 | WW1 | [giá trưng bày trong kho]
+HC-WPN-015 | WW1 | [bóng xa]
+HC-WPN-016 | WW1 | [bóng xa]
+HC-WPN-017 | WW1 | [bóng xa]
+HC-WPN-018 | WW1 | [bóng xa]
+HC-WPN-019 | WW1 | [bóng xa]
+HC-WPN-020 | WW1 | [bỏ lại sau biến cố]
+HC-WPN-021 | WW1 | [bỏ lại sau biến cố]
+HC-WPN-022 | WW1 | [bỏ lại sau biến cố]
+HC-WPN-023 | WW1 | [bỏ lại sau biến cố]
+HC-WPN-024 | WW1 | [bỏ lại sau biến cố]
+HC-WPN-049 | WW3 | [dựng tiền cảnh]
+HC-WPN-050 | WW3 | [dựng tiền cảnh]
+HC-WPN-051 | WW3 | [dựng tiền cảnh]
+HC-WPN-052 | WW3 | [dựng tiền cảnh]
+HC-WPN-053 | WW3 | [dựng tiền cảnh]
+HC-WPN-054 | WW3 | [dựng tiền cảnh]
+HC-WPN-055 | WW3 | [dựng tiền cảnh]
+HC-WPN-056 | WW3 | [dựng tiền cảnh]
+HC-WPN-057 | WW3 | [giá trưng bày trong kho]
+HC-WPN-058 | WW3 | [giá trưng bày trong kho]
+HC-WPN-059 | WW3 | [giá trưng bày trong kho]
+HC-WPN-060 | WW3 | [giá trưng bày trong kho]
+HC-WPN-061 | WW3 | [giá trưng bày trong kho]
+HC-WPN-062 | WW3 | [giá trưng bày trong kho]
+HC-WPN-063 | WW3 | [bóng xa]
+HC-WPN-064 | WW3 | [bóng xa]
+HC-WPN-065 | WW3 | [bóng xa]
+HC-WPN-066 | WW3 | [bóng xa]
+HC-WPN-067 | WW3 | [bóng xa]
+HC-WPN-068 | WW3 | [bỏ lại sau biến cố]
+HC-WPN-069 | WW3 | [bỏ lại sau biến cố]
+HC-WPN-070 | WW3 | [bỏ lại sau biến cố]
+HC-WPN-071 | WW3 | [bỏ lại sau biến cố]
+HC-WPN-072 | WW3 | [bỏ lại sau biến cố]
+HC-WPN-097 | CQ | [dựng tiền cảnh]
+HC-WPN-098 | CQ | [dựng tiền cảnh]
+HC-WPN-099 | CQ | [dựng tiền cảnh]
+HC-WPN-100 | CQ | [dựng tiền cảnh]
+HC-WPN-101 | CQ | [dựng tiền cảnh]
+HC-WPN-102 | CQ | [dựng tiền cảnh]
+HC-WPN-103 | CQ | [dựng tiền cảnh]
+HC-WPN-104 | CQ | [dựng tiền cảnh]
+HC-WPN-105 | CQ | [giá trưng bày trong kho]
+HC-WPN-106 | CQ | [giá trưng bày trong kho]
+HC-WPN-107 | CQ | [giá trưng bày trong kho]
+HC-WPN-108 | CQ | [giá trưng bày trong kho]
+HC-WPN-109 | CQ | [giá trưng bày trong kho]
+HC-WPN-110 | CQ | [giá trưng bày trong kho]
+HC-WPN-111 | CQ | [bóng xa]
+HC-WPN-112 | CQ | [bóng xa]
+HC-WPN-113 | CQ | [bóng xa]
+HC-WPN-114 | CQ | [bóng xa]
+HC-WPN-115 | CQ | [bóng xa]
+HC-WPN-116 | CQ | [bỏ lại sau biến cố]
+HC-WPN-117 | CQ | [bỏ lại sau biến cố]
+HC-WPN-118 | CQ | [bỏ lại sau biến cố]
+HC-WPN-119 | CQ | [bỏ lại sau biến cố]
+HC-WPN-120 | CQ | [bỏ lại sau biến cố]
