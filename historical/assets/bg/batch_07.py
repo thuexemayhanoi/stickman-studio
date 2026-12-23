@@ -645,7 +645,7 @@ def hoc_len(b, tre_em=False, gio='dem', den=True):
 
 
 # ================================================================ HC-BG-103
-@asset('HC-BG-103', 'Phố nhà gạch Belfast ban đêm, cửa sổ bịt đen, đồi phía sau', era='WW2', basis='phố nhà gạch đỏ liền kề ở Belfast, tháng 4 và 5 năm 1941: hai tầng, bậc cửa cọ trắng, ống khói đôi, vòng gạch vàng trên cửa, cửa sổ che đen; dãy đồi phía tây bắc; không vẽ cảnh trúng bom', look='trung_tinh')
+@asset('HC-BG-103', 'Phố nhà gạch Belfast ban đêm, cửa sổ bịt đen, đồi phía sau', era='WW2', basis='phố nhà gạch đỏ liền kề ở Belfast, tháng 4 và 5 năm 1941: hai tầng, bậc cửa cọ trắng, ống khói đôi, vòng gạch vàng trên cửa, cửa sổ che đen; hầm trú gạch nóc bê tông xây ngay lòng phố, mép vỉa sơn vạch trắng, bao cát chân đèn; dãy đồi phía tây bắc; không vẽ cảnh trúng bom', look='trung_tinh')
 def pho_belfast(b, canh='dem', den_tay=False, cua_xe=True):
     """Một dãy nhà duy nhất bên phải đổ chéo xuống giữa khung, bên trái mở ra mái thấp và quả đồi đen to như lưng thú dưới trời sao. Mark: 'doi' phía nhìn đồi, 'giua', 'cua' trước bậc cửa, 'ga_ra'.
     canh: 'dem' che đèn | 'do' trời đỏ rực sau đồi mái | 'sang1945' đèn đường và cửa sổ sáng lại | 'ngay'; den_tay: vệt đèn pin nhỏ; cua_xe: cửa kho xe gỗ đầu dãy."""
@@ -704,6 +704,28 @@ def pho_belfast(b, canh='dem', den_tay=False, cua_xe=True):
             g.line([P(-750, 0, s), P(560, 0, s)], 1.6 * s, '#4a4854', .5)
         fill(g, L([P(-150, 0, .20), P(120, 0, .20), P(60, 0, 1.6), P(-420, 0, 1.6)]), [('#c4d0f0', .10), ('#c4d0f0', .34)], (0, 660), (0, 896))
         g.line([P(568, 4, .20), P(568, 4, 1.6)], 9, '#c4beb4')
+        # hầm trú công cộng giữa lòng phố: khối gạch thấp, nóc bê tông phẳng, cửa có tường chắn
+        for a, d in ((.27, .36), (.50, .80)):
+            xa, xb, h = -640, -300, 176
+            fill(g, L([P(xa - 30, 0, d * 1.03), P(xb + 60, 0, d * 1.03), P(xb + 60, 0, a), P(xa, 0, a)]), [('#22222e', .10), ('#22222e', .42)], P(0, 0, a), P(0, 0, d))
+            fill(g, L(P.quad(xb, xb, 0, h, a, d)), ['#8a5648', '#a5685a'], P(xb, 0, a), P(xb, 0, d))
+            fill(g, L([P(xa, 0, d), P(xb, 0, d), P(xb, h, d), P(xa, h, d)]), ['#b5705c', '#94584a'])
+            for Y in range(16, h, 16):
+                g.line([P(xa, Y, d), P(xb, Y, d)], 1.8 * d, '#6d4038', .5)
+                g.line([P(xb, Y, d), P(xb, Y, a)], 1.8 * d, '#5a342e', .5)
+            for k in range(8):                                                   # ô thoáng nhỏ dọc hông
+                s = P.depth(a, d, 9)[k + 1]
+                if k % 3 == 1:
+                    fill(g, L([P(xb, 128, s * .985), P(xb, 150, s * .985), P(xb, 150, s * 1.02), P(xb, 128, s * 1.02)]), '#2a2428')
+            fill(g, L([P(-520, 0, d), P(-430, 0, d), P(-430, 138, d), P(-520, 138, d)]), '#22222c')
+            fill(g, L([P(-552, 0, d * 1.05), P(-472, 0, d * 1.05), P(-472, 150, d * 1.05), P(-552, 150, d * 1.05)]), ['#c07c66', '#9a5f50'])
+            for Y in range(16, 150, 16):
+                g.line([P(-552, Y, d * 1.05), P(-472, Y, d * 1.05)], 1.8 * d, '#6d4038', .5)
+            g.line([P(-552, 6, d * 1.05), P(-472, 6, d * 1.05)], 12 * d, '#eee8da')
+            fill(g, L([P(xa - 22, h, d * 1.02), P(xb + 22, h, d * 1.02), P(xb + 22, h + 26, d * 1.02), P(xa - 22, h + 26, d * 1.02)]), ['#c4c0b8', '#a5a29c'])
+            fill(g, L([P(xb + 22, h, a), P(xb + 22, h + 26, a), P(xb + 22, h + 26, d * 1.02), P(xb + 22, h, d * 1.02)]), ['#8f8c88', '#9f9c96'])
+        for s in P.depth(.24, .98, 15)[::2]:                                     # vạch trắng sơn mép vỉa cho đêm tối đèn
+            g.line([P(568, 5, s), P(568, 5, s * 1.05)], 11 * s, '#f6f2e8')
         for i in range(11):
             s0, s1 = ss[i], ss[i + 1]
             c = shade(('#a5563f', '#9a4f3c', '#ad6046')[i % 3], -.04 * (i % 2))
@@ -766,6 +788,19 @@ def pho_belfast(b, canh='dem', den_tay=False, cua_xe=True):
         fill(g, L([(x - 28, 268), (x, 236), (x + 28, 268)]), '#2c3240')
         for k in (-28, 28, 0):
             g.line([(x + k, 330), (x + k * .7, 268)], 4, '#2c3240')
+        for y0, y1, w in ((660, 686, 20), (712, 738, 20), (764, 790, 20)):       # vòng sơn trắng trên cột
+            B(g, x - 9, y0, 18, y1 - y0, '#e6e2d6', k=.3)
+        r = g.rng('bao cát chân đèn')
+        for j in range(3):                                                       # bao cát và xô cát chữa cháy
+            for i in range(4 - j):
+                xx, yy = x - 66 + i * 44 + j * 22, 868 - j * 19
+                c = shade('#b5a27c', r.uniform(-.10, .10))
+                fill(g, S([(xx - 23, yy - 4), (xx - 20, yy - 19), (xx, yy - 23), (xx + 20, yy - 19), (xx + 23, yy - 4), (xx, yy + 1)]), [shade(c, .16), shade(c, -.26)])
+        fill(g, L([(x - 150, 818), (x - 108, 818), (x - 115, 866), (x - 143, 866)]), ['#c95a48', '#8a3a32'], (x - 150, 0), (x - 108, 0))
+        fill(g, O(x - 129, 818, 21, 6), '#d9c08a')
+        g.curve([(x - 150, 818), (x - 129, 790), (x - 108, 818)], 4, '#3a3f4c')
+        if canh in ('dem', 'do'):
+            nhuom(g, '#1c2858' if canh == 'dem' else '#3a1a3a', .34)
 
     def floor(g):
         fill(g, R(-500, 850, 2920, 560), ['#6d6a74', '#55525c'])
@@ -787,6 +822,14 @@ def pho_belfast(b, canh='dem', den_tay=False, cua_xe=True):
         for s in F.depth(.88, 2.5, 9):
             g.line([F(570, 0, s), F(2500, 0, s)], 3, '#6d6a6a', .6)
         g.line([F(560, 0, .86), F(560, 0, 2.6)], 15, '#c4beb4')
+        ks = F.depth(.88, 2.5, 13)
+        for a, d in zip(ks[::2], ks[1::2]):                                      # mép vỉa sơn vạch trắng, rãnh nước, nắp cống
+            g.line([F(560, 0, a), F(560, 0, d)], 15 * a, '#fbf7ec', cap='butt')
+        g.line([F(520, 0, .86), F(520, 0, 2.6)], 6, '#4a4854', .7)
+        fill(g, O(250, 950, 74, 15), ['#4f4e5a', '#3a3a46'])
+        g.c.drawPath(O(250, 950, 58, 11), g.stroke_paint('#8a8894', 3))
+        for k in (-30, 0, 30):
+            g.line([(250 + k - 8, 942), (250 + k + 8, 958)], 3, '#8a8894', .8)
         if canh == 'dem':
             nhuom(g, '#1c2858', .26)
         elif canh == 'do':
@@ -886,37 +929,46 @@ def doi_ngu(b, gio='dem', nguoi=True, lua=False):
         r = g.rng('người ngủ')
         cols = ('#8f9cb8', '#b5705c', '#7a9a7c', '#c9b27a', '#8a74a5', '#5f86b0', '#d3c8b4')
         ds = []
-        for j in range(7):
-            v = j / 6
-            w = lerp(74, 232, v)
+        for j in range(5):
+            v = j / 4
+            w = lerp(104, 262, v)
             x = -480 + r.uniform(0, w)
             while x < lerp(760, 1500, v ** .8):
                 t = top(x)
-                y = lerp(t + 24, 880, v) + r.uniform(-8, 8)
+                y = lerp(t + 34, 858, v) + r.uniform(-8, 6)
                 if v < .99 or not 1010 < x < 1180:
-                    ds.append((y, x, w * r.uniform(.9, 1.1), r.choice(cols), 'ngồi' if r.random() < .17 else 'nằm'))
-                x += w * r.uniform(1.14, 1.75)
+                    ds.append((y, x, w * r.uniform(.9, 1.1), r.choice(cols), 'ngồi' if r.random() < .13 else 'nằm'))
+                x += w * r.uniform(1.34, 1.95)
         for y, x, w, c, k in sorted(ds):
             f = r.choice((-1, 1, 1))
             if k == 'ngồi':                                                      # mẹ ngồi quấn chăn ôm con
-                h = w * .74
-                contact(g, x, y, w * .34, w * .06, .4)
-                fill(g, S([(x - w * .30, y), (x - w * .27, y - h * .40), (x - w * .13, y - h * .74), (x + w * .11, y - h * .74), (x + w * .26, y - h * .38), (x + w * .32, y)]), [shade(c, .26), c, shade(c, -.34)], (x, y - h), (x, y))
-                E(g, x + f * w * .02, y - h * .90, w * .080, w * .086, '#d3ac88')
-                fill(g, S([(x - w * .10, y - h * .84), (x - w * .085, y - h * 1.03), (x, y - h * 1.08), (x + w * .09, y - h * 1.02), (x + w * .095, y - h * .92), (x, y - h * .97)]), '#4a3428')
-                E(g, x + f * w * .13, y - h * .52, w * .058, w * .060, '#dcb896')
-                E(g, x + f * w * .125, y - h * .57, w * .058, w * .036, '#6d4a30')
+                w = min(w, 200) * .92
+                h, R_ = w * .74, w * .105
+                hx, hy = x + f * w * .05, y - h * .90
+                contact(g, x, y, w * .40, w * .07, .45)
+                fill(g, S([(x - f * w * .30, y), (x - f * w * .29, y - h * .34), (x - f * w * .20, y - h * .66), (x - f * w * .02, y - h * .74), (x + f * w * .13, y - h * .62), (x + f * w * .20, y - h * .44), (x + f * w * .38, y - h * .40), (x + f * w * .47, y - h * .14), (x + f * w * .46, y)]), [shade(c, .24), c, shade(c, -.40)], (x, y - h), (x, y))       # lưng còng, gối co
+                g.curve([(x + f * w * .19, y - h * .42), (x + f * w * .10, y - h * .20), (x + f * w * .16, y)], w * .014, shade(c, -.42), .7)
+                g.curve([(x - f * w * .25, y - h * .50), (x - f * w * .02, y - h * .56), (x + f * w * .16, y - h * .50)], w * .035, shade(c, .42), .8)      # viền khăn choàng
+                E(g, hx, hy, R_, R_ * 1.05, '#d3ac88')
+                fill(g, S([(hx - f * R_ * .9, hy + R_ * .85), (hx - f * R_ * 1.15, hy - R_ * .10), (hx - f * R_ * .55, hy - R_ * 1.10), (hx + f * R_ * .55, hy - R_ * 1.02), (hx + f * R_ * .95, hy - R_ * .40), (hx + f * R_ * .20, hy - R_ * .42), (hx - f * R_ * .45, hy + R_ * .10)]), r.choice(('#4a3428', '#2f2624', '#8a8078')))
+                g.curve([(hx + f * R_ * .30, hy + R_ * .02), (hx + f * R_ * .50, hy + R_ * .12), (hx + f * R_ * .72, hy + R_ * .02)], max(1.6, w * .010), '#3a2a26')
+                bx, by = x + f * w * .22, y - h * .53                            # con nhỏ quấn chăn trong lòng
+                fill(g, S([(bx - f * w * .16, by + w * .02), (bx - f * w * .06, by - w * .05), (bx + f * w * .10, by + w * .01), (bx + f * w * .14, by + w * .09), (bx - f * w * .06, by + w * .10)]), ['#f2e8d2', '#c4b592'])
+                E(g, bx - f * w * .10, by - w * .035, w * .062, w * .060, '#dcb896')
+                E(g, bx - f * w * .115, by - w * .070, w * .055, w * .032, '#6d4a30')
+                g.curve([(x - f * w * .02, y - h * .50), (x + f * w * .10, y - h * .34), (bx + f * w * .06, by + w * .07)], w * .055, shade(c, .10))
+                E(g, bx + f * w * .07, by + w * .065, w * .030, w * .028, '#d3ac88')
             else:
                 nguoi_ngu(g, x, y, w, c, f, '#d3ac88', f'{x:.0f}')
                 if w > 130 and r.random() < .4:
                     nguoi_ngu(g, x + f * w * .10, y + w * .06, w * .62, r.choice(cols), f, '#dcb896', f'con{x:.0f}')
-        for x, y, s in ((180, 700, .7), (980, 846, 1.)):                         # xe nôi và bọc đồ
+        for x, y, s in ((205, 640, .62), (1420, 850, .9)):                         # xe nôi và bọc đồ
             fill(g, S([(x - 40 * s, y - 40 * s), (x - 36 * s, y - 84 * s), (x + 4 * s, y - 92 * s), (x + 6 * s, y - 62 * s), (x + 46 * s, y - 60 * s), (x + 38 * s, y - 26 * s), (x - 28 * s, y - 24 * s)]), ['#4a5a7a', '#2a3450'])
             for k in (-24, 26):
                 g.c.drawPath(O(x + k * s, y - 12 * s, 15 * s, 15 * s), g.stroke_paint('#a5b0c4', 4 * s))
             g.curve([(x + 44 * s, y - 60 * s), (x + 66 * s, y - 84 * s), (x + 74 * s, y - 80 * s)], 5 * s, '#a5b0c4')
         if gio == 'dem':
-            nhuom(g, '#24367a', .20)
+            nhuom(g, '#24367a', .12)
         elif gio == 'do':
             nhuom(g, '#4a1c34', .26)
 
@@ -3338,18 +3390,41 @@ def cang_say(b, mo='khe', tau_=False, gio='xam', nguoi=False):
 
     def pier(g):
         """Cầu tàu gỗ chạy ra biển trống, bảng tàu để trống, cọc buộc thuyền."""
-        q = Persp(120, 560, 896)
+        q = Persp(-300, 560, 896)
         c = '#94806a'
-        for s in (.16, .24, .36, .56, .86):
-            for X in (-150, 230):
-                p = q(X, 30, s)
-                g.line([p, (p[0], p[1] + 130 * s)], 22 * s, shade(c, -.4))
-        fill(g, L([q(-170, 40, .12), q(250, 40, .12), q(250, 40, 1.05), q(-170, 40, 1.05)]), [shade(c, .16), shade(c, -.10)])
-        for s in q.depth(.12, 1.05, 22):
-            g.line([q(-170, 41, s), q(250, 41, s)], 3 * s, shade(c, -.42), .8)
-        for s in (.20, .34, .6):
-            p = q(236, 40, s)
-            B(g, p[0] - 13 * s, p[1] - 90 * s, 28 * s, 92 * s, '#5a4c44', r=6 * s, k=.35)
+        X0, X1, Y0, s0, s1 = 560, 830, 46, .36, 1.03
+        N = {'xam': '#4f656e', 'nang': '#2f7f98', 'dem': '#13224e'}[gio]
+        soft(g, L([q(X0 - 30, -96, s0), q(X1, -96, s0), q(X1, -96, s1), q(X0 - 30, -96, s1)]), N, .62, 9)                 # bóng cầu trên nước
+        ss = q.depth(s0, s1, 7)
+        for k, X in enumerate((X1 - 16, X0 + 14)):                               # hai hàng cọc cắm nước, hàng xa mờ hơn
+            for s in ss:
+                p, d = q(X, Y0, s), q(X, -96, s)
+                cc = shade(c, -.46 if k == 0 else -.26)
+                g.line([p, d], (15 if k == 0 else 22) * s, cc, cap='butt')
+                if k:
+                    g.line([(d[0], d[1]), (d[0] + 4, d[1] + 46 * s)], 17 * s, shade(N, -.2), .45)
+                    g.c.drawPath(O(d[0], d[1], 30 * s, 7 * s), g.stroke_paint(shade(T[2], .3), 2.6 * s, .85))
+        for a, d in zip(ss[:-1], ss[1:]):                                        # giằng chéo giữa cọc
+            g.line([q(X0 + 14, 10, a), q(X0 + 14, -78, d)], 7 * a, shade(c, -.40))
+        fill(g, L([q(X0, Y0, s0), q(X1, Y0, s0), q(X1, Y0, s1), q(X0, Y0, s1)]), [shade(c, .34), shade(c, .12)])
+        for s in q.depth(s0, s1, 26):
+            g.line([q(X0, Y0, s), q(X1, Y0, s)], 2.4 * s, shade(c, -.30), .7)
+        fill(g, L([q(X0, Y0, s0), q(X0, Y0, s1), q(X0, Y0 - 24, s1), q(X0, Y0 - 24, s0)]), [shade(c, -.14), shade(c, -.32)])
+        fill(g, L([q(X0, Y0, s0), q(X1, Y0, s0), q(X1, Y0 - 24, s0), q(X0, Y0 - 24, s0)]), shade(c, -.36))
+        for s in (.42, .56, .74, .95):                                           # cọc buộc thuyền dọc mép xa, dây chùng nối nhau
+            p = q(X1 - 18, Y0, s)
+            B(g, p[0] - 12 * s, p[1] - 88 * s, 25 * s, 90 * s, '#5a4c44', r=6 * s, k=.35)
+            B(g, p[0] - 14 * s, p[1] - 92 * s, 29 * s, 14 * s, '#d9d3c2', r=5 * s, k=.2)
+        for a, d in ((.42, .56), (.56, .74), (.74, .95)):
+            p, e = q(X1 - 18, Y0 + 66, a), q(X1 - 18, Y0 + 66, d)
+            g.curve([p, ((p[0] + e[0]) / 2, (p[1] + e[1]) / 2 + 24 * d), e], 4 * d, '#c9b58a')
+        p = q(X0 + 40, Y0, .40)                                                  # đèn đầu cầu
+        g.line([p, (p[0], p[1] - 104)], 6, '#4a5558')
+        B(g, p[0] - 9, p[1] - 126, 18, 24, '#e8a04a', r=5, k=.25)
+        p = q(X0 + 30, Y0, .80)                                                  # phao cứu sinh treo cọc
+        g.line([p, (p[0], p[1] - 84)], 9, '#6d5a48')
+        g.c.drawPath(O(p[0], p[1] - 62, 19, 19), g.stroke_paint('#e06a4a', 9))
+        g.c.drawPath(skia.Path().addArc(skia.Rect.MakeXYWH(p[0] - 19, p[1] - 81, 38, 38), -30, 60), g.stroke_paint('#f6f0e0', 9))
         x, y = 490, 884                                                          # bảng tàu: sáu khe trống
         for k in (0, 250):
             timber(g, [(x + k, y), (x + k, y - 420)], 17, 15, c='#6d5a48')
@@ -3365,21 +3440,24 @@ def cang_say(b, mo='khe', tau_=False, gio='xam', nguoi=False):
             E(g, x + 200, y - 380, 9, 9, '#5fa060')
         if dem:
             nhuom(g, '#101c4a', .40)
+            p = q(X0 + 40, Y0, .40)
+            E(g, p[0], p[1] - 114, 8, 11, '#ffd48a')
+            g.glow(p[0], p[1] - 114, 90, '#ffbe66', .7)
 
     def reeds(g):
         """(sống) Sậy bờ nước lay nhẹ, đúng tên cảng."""
         r = g.rng('sậy cảng')
         for i in range(54):
             x = -480 + i * 17 + r.uniform(-7, 7)
-            if 60 < x < 300 and i % 3:
+            h = r.uniform(130, 290) * (1. if x < -60 else .40 if x < 120 else .28)       # sậy thấp trước cầu tàu để hở cọc và nước
+            if x > -60 and i % 3 == 1:
                 continue
-            h = r.uniform(130, 290) * (1. if x < 60 else .62)
             q = r.uniform(4, 34) + 9 * math.sin(g.t * .9 + i * .35)
             c = shade({'xam': '#a59c74', 'nang': '#a5b05c', 'dem': '#4a5f94'}[gio], r.uniform(-.18, .14))
             g.curve([(x, 900), (x + q * .3, 900 - h * .55), (x + q, 900 - h)], 5, c)
             g.curve([(x + q * .2, 900 - h * .4), (x + q * .2 + 26, 900 - h * .56), (x + q * .2 + 50, 900 - h * .46)], 4, shade(c, -.1))
             for z in range(4):
-                E(g, x + q + z * 5, 900 - h + z * 9 - 10, 8, 15, shade(c, .26 - z * .04), .9, rot=24)
+                E(g, x + q + z * 5 * min(1, h / 130), 900 - h + (z * 9 - 10) * min(1, h / 130), 8 * min(1, .25 + h / 170), 15 * min(1, .25 + h / 170), shade(c, .26 - z * .04), .9, rot=24)
 
     def floor(g):
         c = {'xam': '#a5a294', 'nang': '#d3c49c', 'dem': '#50608c'}[gio]
@@ -3422,7 +3500,7 @@ def cua_truong(b, bao_gao=10, so_dai=False, gio='sang', cua='he', den=False):
     for k, x in dict(bang=580, giua=900, so=1090, cua=1400).items():
         b.mark(k, x)
     dem = gio == 'dem'
-    V = '#f0d9a0'
+    V = '#f0d9a0' if not dem else '#8aa5cc'                                       # đêm: tường ngả xanh trước khi nhuộm
 
     def wall(g):
         """Tường hiên vàng nhạt, chân tường xanh, mái ngói hiên, cửa đôi mở vào lớp."""
@@ -3486,8 +3564,8 @@ def cua_truong(b, bao_gao=10, so_dai=False, gio='sang', cua='he', den=False):
             B(g, xx, -20, 30, 48, '#8a6040', k=.3)
         mai_nhin_ngang(g, -520, 2440, -260, 0, 0, '#b8603f', 'mái trường', 6, 74)
         if dem:
-            nhuom(g, '#141f4c', .62)
-            warm(g, 1400, 560, 520, '#ffc470', .50)
+            nhuom(g, '#12265c', .60)
+            warm(g, 1400, 600, 400, '#ffc470', .46)
 
     def board(g):
         """Bảng đen hiên trường, ghế tí hon kê hàng, chậu cây."""
@@ -3508,7 +3586,7 @@ def cua_truong(b, bao_gao=10, so_dai=False, gio='sang', cua='he', den=False):
             chum(g, x, 890, 110 * s, '#c97a50')
             foliage(g, x, 750 + 20 * (1 - s), 74 * s, 66 * s, '#5f9a50', f'chậu{x}', 70, 15)
         if dem:
-            nhuom(g, '#141f4c', .56)
+            nhuom(g, '#12265c', .56)
 
     def rice(g):
         """Túi gạo nhỏ xếp so le trên bậc, cổ buộc dây, mỗi túi một màu vải vụn."""
@@ -3569,7 +3647,7 @@ def cua_truong(b, bao_gao=10, so_dai=False, gio='sang', cua='he', den=False):
         for x, y, c in ((250, 990, '#f4a5a0'), (330, 990, '#fbf6e6'), (410, 990, '#a5d8d8'), (330, 948, '#fbe08a'), (330, 1040, '#fbf6e6')):       # ô nhảy lò cò
             g.c.drawPath(L([(x - 38, y - 18), (x + 34, y - 18), (x + 40, y + 20), (x - 40, y + 20)]), g.stroke_paint(c, 4))
         if dem:
-            nhuom(g, '#141f4c', .56)
+            nhuom(g, '#12265c', .66)
             pool(g, 1360, 910, 460, 50, '#ffc470', .7)
         fade_top(g, 866, 880)
 

@@ -619,20 +619,28 @@ def canh(g, pts, w0, w1, c='#5a4436', van=True):
 def nguoi_ngu(g, x, y, w, c='#7a8494', f=1, da='#c9a07c', key=''):
     """Người ngủ ngoài trời thấy rõ từ xa: gối bọc đồ, đầu tròn có tóc, chăn hai múi (vai cao, chân thấp), viền chăn sáng. w ≥ 90 mới đẹp."""
     r = g.rng(f'ngủ{key}{x:.0f}')
-    h = w * r.uniform(.27, .33)
+    h = w * r.uniform(.25, .30)
     X = lambda u: x + f * w * u
-    contact(g, x, y, w * .54, h * .20, .4)
-    fill(g, S([(X(-.52), y), (X(-.53), y - h * .30), (X(-.42), y - h * .42), (X(-.31), y - h * .28), (X(-.30), y)]), [shade('#d9cfb8', .05), shade('#d9cfb8', -.3)])
-    q = r.uniform(.60, .82)
-    p = S([(X(-.30), y), (X(-.31), y - h * .52), (X(-.22), y - h * .98), (X(-.06), y - h * .92), (X(.10), y - h * q), (X(.26), y - h * (q - .04)), (X(.40), y - h * .50), (X(.47), y - h * .56), (X(.52), y - h * .30), (X(.52), y)])
-    fill(g, p, [shade(c, .30), c, shade(c, -.34)], (x, y - h), (x, y))
+    R_ = w * .098                                                                # đầu to rõ, nằm hẳn trên gối
+    contact(g, x, y, w * .56, h * .22, .5)
+    goi = r.choice(('#f4ead2', '#e6d3b0', '#d3dce8'))
+    fill(g, S([(X(-.60), y), (X(-.62), y - h * .26), (X(-.50), y - h * .40), (X(-.34), y - h * .30), (X(-.30), y)]), [goi, shade(goi, -.36)])
+    # bàn chân thò khỏi chăn: đọc ra người ngay cả khi nhỏ
+    for u, k in ((.50, .34), (.545, .20)):
+        fill(g, S([(X(u - .03), y - h * k + h * .16), (X(u - .01), y - h * (k + .34)), (X(u + .035), y - h * (k + .38)), (X(u + .05), y - h * (k + .06)), (X(u + .03), y)]), [shade(da, .06), shade(da, -.22)])
+    q = r.uniform(.62, .80)
+    p = S([(X(-.29), y), (X(-.31), y - h * .50), (X(-.21), y - h * 1.0), (X(-.05), y - h * .90), (X(.12), y - h * q), (X(.24), y - h * (q + .06)), (X(.38), y - h * .52), (X(.50), y - h * .46), (X(.51), y)])
+    fill(g, p, [shade(c, .26), c, shade(c, -.42)], (x, y - h), (x, y))
     with g.clip(p):
-        g.curve([(X(-.24), y - h * 1.1), (X(-.20), y - h * .5), (X(-.27), y)], w * .075, shade(c, .46), .9)
-        if r.random() < .5:
-            for u in (-.02, .12, .26, .40):
-                g.curve([(X(u), y - h * 1.1), (X(u + .03), y - h * .4), (X(u - .01), y)], w * .024, shade(c, .34), .75)
-        for u in (-.10, .20):
-            g.curve([(X(u), y - h * .86), (X(u + .05), y - h * .45), (X(u + .03), y)], max(1.2, w * .010), shade(c, -.36), .55)
-    E(g, X(-.375), y - h * .60, w * .072, w * .075, da)
-    toc = r.choice(('#2f2622', '#5a4232', '#a59a8c', '#3a3030', '#7a4a30'))
-    fill(g, S([(X(-.45), y - h * .56), (X(-.455), y - h * .78), (X(-.39), y - h * .93), (X(-.31), y - h * .84), (X(-.31), y - h * .72), (X(-.38), y - h * .72)]), toc)
+        g.curve([(X(-.24), y - h * 1.1), (X(-.20), y - h * .5), (X(-.27), y)], w * .06, shade(c, .5), .95)
+        for u in (.05, .24):
+            g.curve([(X(u), y - h * .9), (X(u + .05), y - h * .45), (X(u + .03), y)], max(1.4, w * .012), shade(c, -.40), .6)
+    E(g, X(-.415), y - h * .40 - R_ * .55, R_, R_ * 1.02, da)
+    toc = r.choice(('#2a2220', '#4a342a', '#8a8078', '#30282a', '#6a3e28'))
+    yh = y - h * .40 - R_ * .55
+    fill(g, S([(X(-.415) - f * R_ * 1.04, yh + R_ * .30), (X(-.415) - f * R_ * 1.12, yh - R_ * .45), (X(-.415) - f * R_ * .30, yh - R_ * 1.16), (X(-.415) + f * R_ * .72, yh - R_ * .92), (X(-.415) + f * R_ * .62, yh - R_ * .46), (X(-.415) - f * R_ * .30, yh - R_ * .30)]), toc)
+    if w > 120:
+        g.curve([(X(-.415) + f * R_ * .22, yh + R_ * .10), (X(-.415) + f * R_ * .42, yh + R_ * .20), (X(-.415) + f * R_ * .64, yh + R_ * .08)], max(1.6, w * .011), '#3a2a26')
+    # cánh tay vắt trên chăn
+    g.curve([(X(-.24), y - h * .84), (X(-.10), y - h * .60), (X(.03), y - h * .66)], w * .052, shade(c, .34))
+    E(g, X(.045), y - h * .66, w * .030, w * .028, da)
