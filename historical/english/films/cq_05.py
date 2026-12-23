@@ -591,7 +591,7 @@ def film():
                           ('Just one word', 'S19'), ('Forty days', 'S23'), ('Two desks', 'S25')])
 
 
-THUMB = dict(scene='S5', at=8.6, text='1 WORD|= GOLD', side='right', zoom=1.3, dx=-230, dy=40)
+THUMB = dict(scene='S5', at=8.6, text='1 WORD|= GOLD', side='right', zoom=1.3, dx=-230, dy=40, hide=['DOT'])
 SEO = dict(
     title='1,000 Pieces of Gold for One Mistake. Nobody Said a Word',
     alt_titles=['One Word Wrong | A Story from Ancient China', 'He Found the Mistake and Refused the Gold', 'The Book That Offered a Fortune for a Single Error'],

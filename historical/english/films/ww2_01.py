@@ -541,7 +541,7 @@ def film():
                 chapters=[('Eleven, and one more', 'S1'), ('Sack one', 'S4'), ('The end of the railway', 'S7'), ('It sounds different', 'S9'), ('The woman on the road', 'S12'), ('Do not touch it', 'S16'), ('A paper in the night', 'S18'), ('The village gate', 'S22'), ('The rain', 'S25')])
 
 
-THUMB = dict(scene='S16', at=16., text="DON'T OPEN|SACK TWELVE", side='left', zoom=1.3, dx=170, dy=60)
+THUMB = dict(scene='S16', at=16., text="DON'T OPEN|SACK TWELVE", side='left', zoom=1.3, dx=170, dy=60, hide=['TAM'])
 SEO = dict(
     title='She Fed Everyone on the Road. But Never From Sack Twelve.',
     alt_titles=['Twelve Sacks | An Animated WW2 Story From Vietnam', 'Five Strangers, Twelve Sacks of Rice, and One She Would Not Open'],

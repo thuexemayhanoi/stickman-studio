@@ -469,7 +469,7 @@ def film():
                           ('Asking every man', 'S22'), ('Four years later', 'S25')])
 
 
-THUMB = dict(scene='S1', at=19.6, text='WAR?|TOO SHORT|TO GO', side='right', zoom=1.3, dx=-190, dy=60)
+THUMB = dict(scene='S1', at=19.6, text='WAR?|TOO SHORT|TO GO', side='right', zoom=1.3, dx=-190, dy=60, hide=['A', 'B'])
 SEO = dict(
     title='A Whole Village Shrank Overnight to Escape World War 1',
     alt_titles=['The Village That Shrank | A WW1 Story Nobody Tells', 'He Carved a Fake Ruler to Save His Village From War'],

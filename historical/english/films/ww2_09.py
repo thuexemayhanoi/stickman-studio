@@ -672,7 +672,7 @@ def film():
                           ('Belfast Zoo, 19 April 1941', 'S16'), ("Tommy's homework", 'S18'), ('Out of tune', 'S19'), ('May 1945', 'S24')])
 
 
-THUMB = dict(scene='S24', at=15., text='NO|ELEPHANT|HERE', side='left', zoom=1.5, dx=-430, dy=60)
+THUMB = dict(scene='S24', at=15., text='NO|ELEPHANT|HERE', side='left', zoom=1.5, dx=-430, dy=60, hide=['TOMMY', 'KIRK', 'NORA', 'PIKE'])
 SEO = dict(
     title='An Elephant Hid on This Street During the Belfast Blitz',
     alt_titles=['The Elephant on Larch Street | A World War 2 Story', 'Nine Secret Letters and One Elephant: Belfast, 1941'],
