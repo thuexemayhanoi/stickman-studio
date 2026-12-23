@@ -1,0 +1,250 @@
+# WW1-04 | Chiếc bình không ai đọc được
+@logline: Suốt năm mươi sáu năm một gia đình Flanders cắm hoa vào chiếc bình khắc chữ Hán mà họ tin là bài thơ chúc phúc, cho tới khi có người chịu đọc hết câu cuối.
+@period: 1919, 1953 và 1975
+@place: Một trại lê gần Poperinge, Flanders, nước Bỉ
+@premise: Ông Achiel qua đời năm 1975. Cô cháu Leen dọn nhà để bán trại và tìm hiểu chiếc bình đồng làm từ vỏ đạn mà một người thợ Hoa để lại từ năm 1919. Ông dặn hai điều: đừng chặt cây lê già, và đừng quay chiếc bình vào tường.
+@conflict: Người mua chỉ trả tiền nếu cây lê bị chặt lấy lối xe. Mẹ Leen muốn bán cho xong. Còn Leen càng hỏi thì chuyện về ông ngoại hiền lành càng có chỗ lệch.
+@twist: Chữ trên bình là một bài thơ ai cũng thuộc, nên người biết chữ đọc ba câu rồi thôi. Câu thứ tư đã bị sửa. Nó ghi tên một người thợ và chỗ anh nằm: dưới cây lê. Ông Achiel biết từ đầu. Ông để chiếc bình giữa nhà suốt đời vì không dám nói, chỉ mong có ai đọc ra hộ.
+@theme: Có người giấu tội trong ngăn kéo, có người đặt nó giữa phòng khách và đợi.
+@fiction: Có thật: thợ Hoa dọn chiến trường Flanders năm 1919, việc dân địa phương e sợ họ, vỏ đạn khắc chữ và thơ Đường, các nghĩa trang có mộ thợ Hoa. Hư cấu: trại lê, gia đình Verhaege, hai người thợ Tào Nhị và Ngụy, chiếc bình cụ thể này và câu thơ bị sửa. Bài thơ gốc là của Lý Bạch, lời Việt trong phim do biên kịch tự dịch.
+@char: Leen | cháu ngoại, sinh viên, 20 tuổi, năm 1975 | tóc ngắn, áo len rộng, luôn ôm vật gì đó trước ngực | nữ trẻ, hỏi nhanh, dừng lâu
+@char: Godelieve | mẹ Leen, con gái ông Achiel, 58 tuổi | tạp dề, lưng thẳng, chìa khóa bên hông | nữ trung niên, gắt mà mệt
+@char: Achiel | chủ trại lê, 31 tuổi năm 1919 và 65 tuổi năm 1953 | vai rộng, mũ nồi, đi vòng qua cây lê chứ không đi thẳng | nam, trầm, nói nửa câu
+@char: Irma | vợ Achiel, mất năm 1950 | khăn trắng, bụng bầu năm 1919 | nữ trẻ, thẳng tính
+@char: Tào Nhị | thợ Hoa, 24 tuổi, năm 1919 | mũ da có vạt tai, tay áo dài hơn tay, hay ngồi xổm | nam trẻ, cười nhiều, vài tiếng Flanders học lỏm
+@char: Ngụy | thợ Hoa, trước làm nghề khắc triện, 40 tuổi | gầy, kính gãy một gọng, đục nhỏ giắt tay áo | nam, nhỏ giọng, chậm
+@char: Cha Hilaire | linh mục từng truyền giáo ở Trung Hoa, năm 1953 | áo chùng, tai to, thích ăn bánh | nam già, tự tin
+@char: Ông Hoàng | chủ quán ăn Tàu ở Ypres, năm 1975 | tạp dề trắng, đeo kính lão bằng dây | nam lớn tuổi, vui, bỗng nghiêm
+@source: S1 | China in Poperinge | WO1.be, Flemish government war heritage portal | http://www.wo1.be/en/history/guest-contributions/2017-china-in-poperinge | thợ Hoa tới từ tháng 7 năm 1917, đại đội 500 người, ở tới 1919 dọn chiến trường, số mộ, thái độ dân địa phương
+@source: S2 | Professor to use fellowship for WWI trench art study | Cornell Chronicle | https://news.cornell.edu/stories/2021/01/professor-use-fellowship-wwi-trench-art-study | khoảng 140.000 thợ Hoa, vỏ đạn khắc thơ
+@source: S3 | Luận án về quân và thợ châu Á ở vùng chiến Flanders (Dominiek Dendooven) | Universiteit Antwerpen | https://repository.uantwerpen.be/docman/irua/8ba4e3/13730.pdf | dọn chiến trường 1919, nỗi sợ và nghi kỵ của dân trở về
+@source: S4 | Chinezen aan het westelijk front | Historiek | https://historiek.net/chinezen-aan-het-westelijk-front/80641 | khoảng 2.000 người chết phần nhiều do cúm, khoảng 12.000 người quanh Poperinge năm 1919
+@source: S5 | Chinese Labour Corps on the Western Front | National WWI Museum and Memorial | https://theworldwar.org/sites/default/files/2022-03/chinese-labour-corps-western-front.pdf | gần 96.000 người lúc đình chiến, tháng 5 năm 1919 còn 80.000 người làm việc
+@fact: Khoảng 140.000 thợ Hoa làm việc cho phe Đồng minh ở Mặt trận phía Tây. | S2
+@fact: Tháng 5 năm 1919 vẫn còn khoảng 80.000 thợ Hoa đang làm việc, nửa năm sau đình chiến. | S5
+@fact: Năm 1919 có chừng 12.000 thợ Hoa quanh Poperinge, lo dọn chiến trường. | S4
+@fact: Nhiều người dân Flanders hồi hương nhìn thợ Hoa bằng con mắt sợ hãi và nghi kỵ. | S1, S3
+@fact: Riêng nghĩa trang Lijssenthoek có 35 mộ thợ Hoa. | S1
+@fact: Thợ Hoa có khắc thơ lên vỏ đạn thành đồ mỹ nghệ. | S2
+@need: CHR | Thợ Hoa mũ da vạt tai, áo bông tay dài
+@need: CHR | Chủ trại Flanders mũ nồi, bản trẻ và bản già
+@need: CHR | Cô sinh viên 1975 tóc ngắn áo len rộng
+@need: MOT | Khắc chữ lên đồng, gõ nhẹ, thổi mạt
+@need: MOT | Đi vòng tránh một chỗ quen như có người đang nằm
+@need: BG | Trại lê Flanders, một cây già lẻ giữa sân, ba thời kỳ
+@need: BG | Đồng hoang sau chiến tranh, cọc cháy, hố nước phản trời
+@need: BG | Quán ăn Tàu nhỏ ở Ypres năm 1975
+@need: PRP | Bình đồng làm từ vỏ đạn, bốn mặt khắc chữ
+@need: PRP | Bát xúp men xanh đặt dưới gốc cây
+@need: CAM | Xoay quanh chiếc bình, mỗi mặt mở sang một năm
+@need: VFX | Chữ khắc sáng dần theo từng nét
+@need: SFX | Búa nhỏ gõ đồng, quạ, gió qua cành lê
+@need: MUS | Phong cầm Flanders và sáo trúc cùng một giai điệu
+## HỒI 1 | Trăng sáng soi đầu giường | Năm 1975: dọn nhà, chiếc bình và hai điều dặn
+### 1 | Hoa nhựa | Phòng khách trại Verhaege | chiều, tháng Ba 1975 | 90s | máy xoay quanh bình
+Ý: Đồ đạc đã dán nhãn bán, chỉ chiếc bình là chưa ai dám dán.
+Hình: Bàn ghế đều có nhãn giá. Trên lò sưởi, bình đồng cắm hoa nhựa bạc màu. Leen với tay xoay nó, trên gỗ lò sưởi có một vòng tròn sáng: nó chưa bao giờ bị dời chỗ.
+Âm: Đồng hồ quả lắc, giấy nhãn xé.
+Shot: WS phòng đầy nhãn giá; ECU vòng tròn trên gỗ; MCU Leen
+Godelieve: Cái ấy ghi bao nhiêu?
+Leen: Con chưa ghi. Ông dặn đừng quay nó vào tường.
+Godelieve: Ông dặn nhiều thứ lắm. Ông còn dặn ông không ốm.
+### 2 | Cây chắn lối | Sân trại | tiếp theo | 85s | bóng cành lê cắt màn hình
+Ý: Người mua muốn chặt cây lê già để mở lối xe. Hai mẹ con phải trả lời trước chủ nhật.
+Hình: Cây lê đen, lẻ loi giữa sân gạch. Lối mòn trong sân vòng hẳn qua nó, cỏ mọc theo một hình chữ nhật mềm quanh gốc.
+Âm: Quạ, tiếng xe tải nổ máy ngoài cổng.
+Shot: WS sân nhìn từ trên; MS người mua đo bước; CU gốc cây
+ĐÁM ĐÔNG: Chặt được cây thì tôi ký. Xe tôi không biết đi vòng.
+Godelieve: Bố tôi đi vòng năm mươi năm được.
+ĐÁM ĐÔNG: Thì bố chị không lái xe tải.
+### 3 | Bát xúp | Nhà bếp | tối | 80s | hơi xúp mờ khung
+Ý: Leen nhớ mỗi năm ông đặt một bát xúp ở gốc cây, bảo là cho nhím.
+Hình: Leen lau cái bát men xanh sứt miệng. Cửa sổ nhìn ra cây lê. Trong kính phản chiếu, bóng ông già cúi đặt bát.
+Âm: Nước rửa, mưa nhỏ.
+Shot: CU bát sứt; MCU Leen; WS bóng phản chiếu trên kính
+Leen: Tháng Ba nào ông cũng cho nhím ăn. Mẹ có thấy con nhím nào chưa?
+Godelieve: Có mèo.
+Leen: Thế sao ông bỏ mũ khi đặt bát cho mèo?
+### 4 | Lần đầu có người đọc | Phòng khách | 1953 | 100s | bình xoay sang mặt thứ hai
+Ý: Cha Hilaire đọc bình trong một bữa bánh, tuyên bố đó là bài thơ về trăng. Cả nhà vui. Chỉ Achiel không vui.
+Hình: Bàn bánh ngọt, cả nhà quây. Cha Hilaire đeo kính, chỉ từng cột chữ, đọc được ba cột thì bánh mới tới. Achiel đứng ở cửa, tay nắm mũ, như chờ tuyên án.
+Âm: Dĩa chạm đĩa, sáo trúc thoáng một câu.
+Shot: MS bàn bánh đông người; ECU ngón tay chỉ chữ; MCU Achiel nơi cửa
+Cha Hilaire: À! Bài này trẻ con bên ấy đứa nào cũng thuộc. Trăng sáng soi đầu giường.
+Achiel: Cha đọc hết chưa?
+Cha Hilaire: Ngẩng đầu trông trăng sáng. Cuối cùng là nhớ quê. Kết bao giờ chẳng nhớ quê.
+Achiel: Cha đọc hết đi đã.
+Cha Hilaire: Ăn đã, con ạ. Thơ nó không nguội.
+### 5 | Quà của người Tàu | Phòng khách | 1953, tối cùng ngày | 80s | cắt
+Ý: Godelieve hỏi vì sao người ta tặng cha chiếc bình. Ông trả lời một câu khiến ai cũng thôi hỏi.
+Hình: Bố con dọn đĩa. Achiel đặt lại chiếc bình, quay đúng mặt có cột chữ thứ tư ra ngoài.
+Âm: Đồng hồ, tiếng bát xếp.
+Shot: MS hai bố con; ECU tay xoay bình; MCU Achiel
+Godelieve: Chắc bố tốt với họ lắm nên họ mới tặng.
+Achiel: Không.
+Godelieve: Không gì ạ?
+Achiel: Không phải tặng. Gửi.
+### 6 | Bưu thiếp cũ | Gác xép | đêm 1975 | 90s | bụi bay thành tuyết đen
+Ý: Leen tìm thấy sổ chi năm 1919: trả tiền mặt cho hai người, không tên, bốn ngày, rồi ba ngày.
+Hình: Đèn pin trên giấy ố. Hai hình người que vẽ bằng bút chì trong lề sổ, từ ngày thứ năm chỉ còn một hình.
+Âm: Gỗ kêu, chuột, giấy.
+Shot: CU đèn pin; ECU hai hình người que rồi một; MCU Leen
+Leen: Hai người. Hai người. Hai người. Hai người. Một người.
+Godelieve: Khuya rồi. Người chết không trốn thuế nữa đâu mà tra.
+### 7 | Không có trong danh sách | Nghĩa trang Lijssenthoek | sáng 1975 | 95s | hàng bia trượt ngang
+Ý: Leen tìm giữa các mộ thợ Hoa, người quản trang bảo ai chết trong giờ làm đều có sổ. Người ngoài sổ thì không.
+Hình: Dãy bia trắng khắc chữ Hán. Leen áp tờ giấy đồ lại chữ trên bình, so từng nét.
+Âm: Gió, sỏi dưới chân.
+Shot: WS hàng bia; CU giấy đồ chữ áp lên đá; MS Leen và người quản trang
+ĐÁM ĐÔNG: Ba mươi lăm người Hoa ở đây. Ai cũng có số.
+Leen: Nếu người ấy làm thuê ngoài giờ cho một trại lê thì sao?
+ĐÁM ĐÔNG: Thì cô hỏi trại lê ấy.
+### 8 | Quán Vạn Lý | Quán ăn ở Ypres | trưa 1975 | 115s | hơi nồi che khung rồi tan sang 1919
+Ý: Ông Hoàng đọc thuộc lòng ba câu, vui như gặp người làng. Đến câu bốn ông ngừng, tháo kính, lau, đọc lại, và không cười nữa.
+Hình: Quán nhỏ, đèn lồng nhựa. Chiếc bình bọc trong áo len. Ông Hoàng vừa bưng mì vừa đọc. Rồi cái tô dừng giữa đường.
+Âm: Nhạc quán, chảo xèo. Tất cả tắt dần theo mặt ông.
+Shot: MS ông Hoàng bưng tô; ECU cột chữ thứ tư; MCU ông Hoàng tháo kính
+Ông Hoàng: Trăng sáng soi đầu giường, ngỡ là sương trên đất. Ngẩng đầu trông trăng sáng, cúi đầu...
+Leen: Nhớ quê xưa. Cha xứ bảo thế.
+Ông Hoàng: Cha xứ của cô thuộc thơ. Thuộc quá thì không đọc.
+Leen: Vậy nó viết gì ạ?
+Ông Hoàng: Nhà cô có cây lê không?
+## HỒI 2 | Ngỡ là sương trên đất | Năm 1919: hai người thợ, một ruộng lê, bảy ngày
+### 9 | Trở về | Đồng hoang trước trại | tháng Hai 1919 | 95s | sương trắng trên hố nước
+Ý: Achiel và Irma trở về, trại chỉ còn bức tường và một cây lê sống.
+Hình: Đồng xám, hố nước phản trời như gương vỡ. Cái cây duy nhất còn nụ. Irma bụng bầu ngồi xuống bậc cửa không còn nhà.
+Âm: Rất ít tiếng chim. Gió.
+Shot: WS đồng hoang; CU nụ lê; MS hai vợ chồng trên bậc cửa
+Irma: Cửa vẫn khóa này.
+Achiel: Khóa thì có ích gì, tường đâu còn.
+Irma: Có ích cho em. Em vẫn giữ chìa.
+### 10 | Người đội mũ da | Đường làng | tháng Ba 1919 | 85s | cửa đóng
+Ý: Dân làng đóng cửa khi thợ Hoa đi qua, trẻ con được dặn đừng nhận kẹo.
+Hình: Hàng người đội mũ da đi qua, vác xẻng. Cửa đóng lần lượt. Tào Nhị vẫy tay chào một cánh cửa đã khép.
+Âm: Then cửa, tiếng hát lạ của đoàn người.
+Shot: WS đường làng; MS Tào Nhị vẫy cửa; MCU Achiel nhìn qua khe
+ĐÁM ĐÔNG: Đừng nhìn họ. Họ ăn trộm gà đấy.
+Irma: Làng này còn con gà nào đâu.
+Tào Nhị: Dag! Dag, cửa!
+### 11 | Ngoài sổ | Bờ ruộng lê | chập tối | 100s | cắt
+Ý: Muốn trồng kịp vụ, Achiel thuê lén hai người thợ dọn ruộng sau giờ, trả tiền mặt, không báo ai.
+Hình: Ba người đứng bên hàng cọc đánh dấu. Tay xòe tay nắm để mặc cả. Ngụy chỉ biển cấm, lắc đầu. Tào Nhị nhìn đồng tiền, nghĩ tới cái gì khác.
+Âm: Ếch, giọng nói dè dặt, xe tuần tra xa.
+Shot: MS ba người mặc cả; CU ngón tay đếm; MCU Ngụy lo lắng
+Achiel: Người của nhà nước bảo tháng Tám mới tới lượt nhà tôi. Tháng Tám thì con tôi ăn gì?
+Ngụy: Chỗ chưa tới lượt, là có lý do.
+Tào Nhị: Anh ấy sắp có con. Tôi có con. Con tôi năm nay biết chạy.
+Ngụy: Thế nên mày phải về mà chạy theo nó.
+### 12 | Bát xúp thứ nhất | Lều tạm của vợ chồng Achiel | đêm | 90s | hơi xúp
+Ý: Irma mời hai người thợ ăn. Tào Nhị dạy bà nói từ lê.
+Hình: Bốn người quanh bếp, bát men xanh chuyền tay. Tào Nhị vẽ quả lê trên đất, rồi vẽ đứa bé.
+Âm: Thìa, tiếng cười vụng, tiếng nồi.
+Shot: MS bốn người quanh bếp; ECU hình vẽ trên đất; MCU Irma
+Tào Nhị: Lê. Lí.
+Irma: Lí. Nghe như tên con gái.
+Tào Nhị: Nhà tôi hái lê. Lê nhà anh nhỏ, chắc lạnh quá, nó co.
+Achiel: Tháng Tám anh quay lại mà nếm.
+### 13 | Ông thợ khắc | Trại thợ Hoa | đêm | 85s | mạt đồng thành sao
+Ý: Ngụy khắc thơ lên vỏ đạn bán cho lính. Tào Nhị nhờ khắc sẵn một cái cho con trai.
+Hình: Lều dài, đèn dầu, dãy bình đồng lấp lánh. Mạt đồng bay như sao. Ngụy khắc ba câu, để trống câu cuối.
+Âm: Búa nhỏ gõ đồng đều như đồng hồ.
+Shot: WS lều đầy bình đồng; ECU mũi đục; MCU Tào Nhị nằm nghe
+Tào Nhị: Khắc bài ai cũng thuộc ấy. Để con em đọc được.
+Ngụy: Câu cuối mai khắc. Mỏi mắt.
+Tào Nhị: Anh lười thì có. Mỗi câu nhớ quê mà cũng để mai.
+### 14 | Ngày thứ tư | Ruộng lê | chiều | 90s | hoàng hôn đỏ dần
+Ý: Còn đúng một góc ruộng gần cây lê. Achiel bảo thôi, Tào Nhị bảo nốt.
+Hình: Ruộng đã phẳng, hàng cọc chuyển dần. Achiel ngồi viết sổ, vẽ hai hình người que. Tào Nhị vẫy anh đi lấy nước.
+Âm: Xẻng xa, chim đầu tiên hót.
+Shot: WS ruộng phẳng trong nắng xiên; CU trang sổ; MCU Tào Nhị cười
+Achiel: Đủ rồi. Góc ấy để tôi trồng hoa.
+Tào Nhị: Anh đi lấy nước. Xong góc này là lê nhà anh có bạn.
+Achiel: Mai cũng được.
+Tào Nhị: Mai tôi phải dọn cho nhà nước.
+### 15 | Chim bay lên | Giếng nước | tiếp theo | 95s | mặt nước xô vòng
+Ý: Không thấy gì cả, chỉ thấy đàn chim cất lên và mặt nước trong xô rung.
+Hình: Achiel cúi xách xô. Mặt nước xô rung từng vòng. Đàn chim bốc lên khỏi ruộng. Anh đứng thẳng dậy rất chậm.
+Âm: Một tiếng trầm xa như cửa hầm sập. Rồi im hoàn toàn mười lăm giây.
+Shot: ECU vòng nước; WS đàn chim; MCU Achiel không dám quay lại
+KHÔNG THOẠI: Chỉ có im lặng và nước sóng dần lặng.
+### 16 | Ba người trong đêm | Gốc cây lê | đêm | 120s | ngọn đèn đặt xuống đất
+Ý: Báo ra thì Achiel mất trại, vào tù, Ngụy bị phạt. Không báo thì Tào Nhị không có mộ. Họ chọn, và ai cũng biết mình chọn sai.
+Hình: Tấm bạt phủ, không lộ gì. Ba bóng người quanh ngọn đèn. Irma ôm bụng. Cái mũ da đặt trên bạt.
+Âm: Xẻng xúc đất chậm. Có người thở như vừa chạy.
+Shot: WS ba bóng và cây lê; CU mũ da; MCU Ngụy
+Achiel: Tôi ra trình báo.
+Ngụy: Rồi ai cũng bị ghi vào sổ, trừ nó. Nó làm ngoài giờ. Nó chết ngoài giờ.
+Irma: Sao anh không chửi chúng tôi?
+Ngụy: Tôi nhận tiền rồi. Bốn ngày.
+### 17 | Câu thứ tư | Trại thợ Hoa | rạng sáng | 100s | nét khắc sáng lên
+Ý: Ngụy khắc câu cuối. Tay ông định khắc nhớ quê, rồi dừng, rồi khắc chữ khác.
+Hình: Mũi đục trên đồng. Ta thấy nét chữ mà chưa biết nghĩa. Ngụy lau kính gãy gọng hai lần.
+Âm: Búa gõ từng tiếng cách xa nhau.
+Shot: ECU mũi đục; MCU Ngụy; ECU nét chữ hiện dần
+Ngụy: Người lười đọc thì cứ tưởng mày nhớ quê. Người chịu đọc thì biết mày ở đâu.
+Ngụy: Câu này để mai của mày đấy, Nhị ạ.
+### 18 | Gửi | Bậc cửa không nhà | sáng tháng Ba 1919 | 110s | chiếc bình được đặt xuống, tiếng đồng ngân
+Ý: Đoàn thợ chuyển đi. Ngụy trao chiếc bình với một điều kiện.
+Hình: Ngụy đặt bình lên bậc cửa. Achiel móc hết tiền, ông không nhận. Xe chở đoàn thợ chạy qua, cửa sổ đầy mũ da.
+Âm: Máy xe, đồng ngân lên khi chạm đá.
+Shot: MS hai người qua bậc cửa; CU chiếc bình chạm đá; WS đoàn xe đi khuất
+Ngụy: Cái này không cho anh. Gửi. Để chỗ có người nhìn.
+Achiel: Trên này viết gì?
+Ngụy: Anh biết viết gì rồi. Đợi có người hỏi.
+Achiel: Nếu không ai hỏi?
+Ngụy: Thì anh ngắm nó.
+## HỒI 3 | Cúi đầu | Năm 1975: đọc hết câu cuối
+### 19 | Dưới cây lê | Quán Vạn Lý | trưa 1975, tiếp cảnh tám | 110s | tô mì nguội
+Ý: Ông Hoàng đọc câu bốn. Leen nghe tên người ấy lần đầu.
+Hình: Khách trong quán ngừng đũa. Ông Hoàng lấy ngón tay chấm nước trà viết lên mặt bàn: hai chữ ai cũng đợi, rồi xóa, viết chữ thật.
+Âm: Không nhạc. Nước trà nhỏ giọt.
+Shot: ECU chữ nước trà trên bàn; MCU Leen; MS cả quán im
+Ông Hoàng: Cúi đầu, dưới cây lê. Tào Nhị, người Truy Xuyên.
+Leen: Truy Xuyên là gì ạ?
+Ông Hoàng: Là một huyện. Cách nhà cô chừng nửa quả đất.
+Leen: Vậy ông tôi nói dối cả nhà.
+Ông Hoàng: Ông cô để tờ khai giữa phòng khách năm mươi sáu năm. Nhà cô không ai biết chữ thôi.
+### 20 | Cha chưa đọc hết | Nhà bếp trại | tối | 105s | cửa tủ sập
+Ý: Godelieve không chịu tin, rồi nhớ lại bữa bánh năm 1953: bố cứ giục cha xứ đọc hết đi đã.
+Hình: Godelieve rửa đi rửa lại cái bát men xanh. Tay bà chậm lại. Hình ảnh Achiel đứng ở cửa chồng lên cửa bếp.
+Âm: Nước chảy, câu nói cũ vang lại rất nhỏ.
+Shot: CU tay rửa bát; MCU Godelieve; MS bóng Achiel nơi khung cửa
+Godelieve: Bố đi vòng qua cây ấy cả đời. Mẹ tưởng bố mê tín.
+Leen: Ông sợ dẫm lên người ta.
+Godelieve: Năm ấy mẹ trong bụng bà. Ruộng ấy nuôi mẹ. Con hiểu mẹ đang nói gì không?
+### 21 | Người mua | Sân trại | sáng chủ nhật | 90s | tiếng cưa khựng
+Ý: Người mua mang cưa tới. Godelieve ngồi xuống gốc cây.
+Hình: Bà già tạp dề ngồi bệt giữa sân, chìa khóa bên hông. Người mua cầm cưa, bối rối.
+Âm: Máy cưa nổ, rồi tắt.
+Shot: WS bà ngồi dưới cây; MCU Godelieve; CU chùm chìa khóa
+ĐÁM ĐÔNG: Bà Godelieve, ta thỏa thuận rồi.
+Godelieve: Có người thuê chỗ này trước ông.
+ĐÁM ĐÔNG: Ai?
+Godelieve: Trả tiền rồi. Trả đắt lắm.
+### 22 | Đào nhẹ | Gốc cây lê | tuần sau | 110s | mưa lất phất
+Ý: Nhà chức trách và nhân viên nghĩa trang tới. Người ta tìm thấy một cái khuy và mẩu mũ da.
+Hình: Bạt căng, vài người quỳ, bàn chải nhỏ. Không lộ hình hài. Trên khay: một khuy đồng, mảnh da có vạt tai. Rễ lê ôm vòng thành cái tổ.
+Âm: Mưa trên bạt, bàn chải.
+Shot: WS bạt dưới cây; CU khay hiện vật; MCU Leen và ông Hoàng
+Ông Hoàng: Cây này nó ôm người ta như thế này, bảo sao còn sống.
+Leen: Mẹ cháu ăn lê cây này từ bé.
+Ông Hoàng: Thì hỏi xem có ngọt không.
+Godelieve: Ngọt. Ngọt nhất vùng. Bố không bao giờ ăn.
+### 23 | Bia có đủ chữ | Nghĩa trang | mùa thu 1975 | 100s | nắng xiên
+Ý: Tấm bia mới có tên đủ, và câu thứ tư thật.
+Hình: Hàng bia trắng thêm một. Thợ khắc hỏi khắc bài nào. Ông Hoàng nói. Leen đặt quả lê đầu mùa.
+Âm: Búa nhỏ gõ đá, trùng nhịp búa của Ngụy năm xưa.
+Shot: ECU mũi đục trên đá; WS hàng bia; MCU ông Hoàng
+ĐÁM ĐÔNG: Khắc câu nào đây ông?
+Ông Hoàng: Câu cuối thôi. Câu gốc.
+Leen: Cúi đầu nhớ quê xưa.
+Ông Hoàng: Giờ thì khắc được rồi. Nó hết phải chỉ đường.
+### 24 | Vòng tròn trên gỗ | Phòng khách trại | tối | 130s | bình xoay hết một vòng, tối dần
+Ý: Leen viết thư đi Truy Xuyên, không biết có ai nhận. Trên lò sưởi, vòng tròn sáng còn đó, chiếc bình thì sắp đi xa. Godelieve múc xúp.
+Hình: Bình bọc vải, đề địa chỉ không chắc chắn. Godelieve bưng bát men xanh ra sân, bỏ tạp dề, đi thẳng tới cây lê, không vòng.
+Âm: Phong cầm và sáo trúc nhập làm một. Dừng ở nốt trước nốt cuối.
+Shot: CU vòng tròn sáng trên gỗ; MCU Leen viết; WS Godelieve đi thẳng qua sân
+Leen: Gửi gia đình ông Tào Nhị. Con trai ông năm nay chắc năm mươi tám tuổi.
+Godelieve: Hỏi xem anh ấy có thích lê không.
+Leen: Mẹ mang bát đi đâu đấy?
+Godelieve: Cho nhím ăn.

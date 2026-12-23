@@ -1,0 +1,280 @@
+# WW1-01 | Người viết thư thuê
+@logline: Một lính thợ Đông Dương trong nhà máy thuốc súng Pháp viết thư thay người bạn đã mất để bà mẹ ở quê còn hy vọng, không biết rằng ở đầu kia cũng có một người đang viết thay.
+@period: 1917–1919
+@place: Khu lán lính thợ cạnh nhà máy thuốc súng Angoulême, phòng kiểm duyệt ở Marseille, một làng ven sông Thái Bình
+@premise: Năm 1917, Lành, lính thợ Đông Dương biết chữ, viết thư thuê cho anh em không biết chữ trong nhà máy thuốc súng ở Pháp. Bạn cùng lán là Cả Thìn mất, Lành tiếp tục viết thư thay người đã khuất để bà mẹ ở quê còn hy vọng.
+@conflict: Mỗi lá thư giữ được một người mẹ thì lại đào sâu thêm một lời nói dối. Anh em trong lán coi đó là gọi hồn, người kiểm duyệt có thể chặn bất cứ lúc nào, còn chiến tranh thì sắp hết và người ta sẽ hỏi Thìn đâu.
+@twist: Bà mẹ đã mất từ trước lá thư đầu tiên. Thư hồi âm là do cô Gấm, người viết thư thuê ở làng, viết theo lời dặn của bà. Cô biết Thìn đã chết từ giữa năm 1917 mà vẫn viết, vì thấy đầu kia vẫn còn người viết.
+@theme: Có những lời nói dối giữ cho cả hai đầu khỏi ngã. Nhưng đã mượn tên người khác để nói thì cuối cùng phải đem mặt mình ra mà trả.
+@fiction: Có thật: lính thợ Đông Dương ở các nhà máy thuốc súng, lớp dạy chữ, việc kiểm duyệt thư, số người mất. Hư cấu: toàn bộ nhân vật, tên làng, các lá thư và chuyện hai người viết thay. Căn phòng kiểm duyệt đặt ở Marseille là dàn cảnh dựa trên dấu kiểm duyệt mở thư tại thành phố này. Không dùng tên thật của lính thợ hay người kiểm duyệt nào.
+@char: Lành | lính thợ viết thư thuê, 22 tuổi | gầy, cao, vai phải hơi thấp vì đeo túi giấy, bút chì gài tai | nam trẻ, trầm, nói chậm, hay ngừng trước chữ khó
+@char: Cả Thìn | bạn cùng lán, 27 tuổi | lùn, chắc, tay to, lúc nào cũng xắn tay áo | nam, vang, vui, nói nhanh, giọng miền biển Bắc
+@char: Bác Tư Kèn | thợ già, xưa thổi kèn đám ma | lưng còng, tẩu thuốc cong, mũ len kéo che tai | nam già, khàn, tỉnh bơ
+@char: Jeanne | nữ công nhân Pháp, 24 tuổi | khăn trùm tóc, guốc gỗ, tạp dề dài | nữ trẻ, gọn, ấm, câu ngắn
+@char: Viên kiểm duyệt | thông ngôn đọc thư ở Marseille | kính tròn, bao tay áo đen, luôn ngồi sau ngọn đèn chụp xanh | nam trung niên, khô, mệt
+@char: Bà cụ | mẹ Thìn, chỉ hiện trong thư | khăn mỏ quạ, dáng nhỏ ngồi bậc cửa, luôn quay lưng | nữ già, nhẹ, hay chêm tiếng cười
+@char: Cô Gấm | bán nước đầu làng, viết thư thuê, 21 tuổi | nón cũ, vạt áo dính mực, ngồi thẳng lưng | nữ trẻ, rõ, bình tĩnh, có duyên ngầm
+@source: S1 | Indochinese Workers in France (Indochina) | 1914-1918-online, International Encyclopedia of the First World War | https://encyclopedia.1914-1918-online.net/article/indochinese-workers-in-france-indochina | số lính thợ, ca làm, lớp quốc ngữ, giấy bút viết thư, số người mất, hồi hương
+@source: S2 | Photographie d'un couple, Jeanne et My, tirailleur indochinois | Archives nationales d'outre-mer | https://archives-nationales-outre-mer.culture.gouv.fr/decouvrir-notre-offre-culturelle/photographie-d-un-couple-jeanne-et-my-tirailleur-indochinois | thư từ của lính thợ bị kiểm soát, quan hệ với phụ nữ Pháp
+@source: S3 | Les travailleurs indochinois à la Poudrerie nationale d'Angoulême (1916-1918) | entreprises-coloniales.fr | https://entreprises-coloniales.fr/inde-indochine/Indochinois_Poudrerie_Angouleme_1916-1918.pdf | quy mô nhà máy thuốc súng Angoulême và số người Đông Dương
+@source: S4 | Travailler en temps de guerre, dossier pédagogique | Archives nationales du monde du travail | https://archives-nationales-travail.culture.gouv.fr/Mediatheque/Files/TTG_dossier_pedago/PGM-2.-Travailleurs-etrangers | lá thư có thật năm 1917 của một lính thợ Angoulême gửi mẹ ở Rạch Giá, kèm bản dịch của sở kiểm duyệt
+@source: S5 | Indochina and World War I | Society of Indo-China Philatelists | https://sicp-online.org/icp/issues/Indochina%20and%20World%20War%20I.pdf | miễn cước thư quân sự và dấu kiểm duyệt, có thư mở ở Marseille
+@fact: Khoảng 49.000 người Việt sang Pháp làm thợ trong chiến tranh; hợp đồng ghi ngày làm mười giờ, sáu ngày một tuần. | S1
+@fact: Khoảng 25.000 người theo các lớp do Alliance Française mở và biết đọc biết viết tiếng Pháp lẫn quốc ngữ. | S1
+@fact: Tháng 11 năm 1916 nhà máy thuốc súng Angoulême có 15.500 người làm, trong đó khoảng 2.500 người Đông Dương. | S3
+@fact: Nhà cầm quyền lập kiểm soát thư tín của lính thợ và lính chiến Đông Dương vì lo nội dung thư. | S2
+@fact: Có một lá thư năm 1917 của lính thợ Angoulême gửi mẹ, lưu cùng bản dịch của sở kiểm duyệt. | S4
+@fact: Khi chiến tranh kết thúc, 1.797 lính thợ Việt Nam đã mất, tức 3,46 phần trăm. | S1
+@fact: Thư cá nhân của quân nhân được miễn cước từ tháng 8 năm 1914 đến tháng 10 năm 1919. | S5
+@need: CHR | Lành áo thợ kaki, túi giấy bút và bút chì gài tai
+@need: CHR | Cô Gấm nón cũ, vạt áo dính mực
+@need: CHR | Bác Tư Kèn mũ len, tẩu thuốc cong
+@need: MOT | Ngồi viết thư trên đầu gối, dừng bút, nghĩ, viết tiếp
+@need: MOT | Đọc thư mà cười rồi tắt cười
+@need: BG | Lán gỗ lính thợ ban đêm, hai dãy giường, một ngọn đèn dầu
+@need: BG | Phòng kiểm duyệt thư với tủ ngăn chồng tới trần và đèn chụp xanh
+@need: BG | Quán nước đầu làng Bắc Bộ dưới gốc đa, đường đê
+@need: PRP | Hộp thiếc đựng thư hai ngăn
+@need: PRP | Lọ mực, bút sắt và con dấu kiểm duyệt
+@need: CAM | Cận bàn tay viết, tiêu cự chuyển sang mặt người đọc cho viết
+@need: VFX | Mực loang trên giấy hóa thành cảnh quê
+@need: SFX | Ngòi bút sắt cào giấy, tiếng đóng dấu, còi ca nhà máy
+@need: MUS | Kèn đám ma thổi chậm một mình, biến tấu thành bài ru
+## HỒI 1 | Một hào một lá | Lành viết thuê, Thìn đọc cho viết, hai người thành một giọng
+### 1 | Hàng người dưới mái hiên | Cổng khu lán lính thợ, Angoulême | sáng sớm, tháng Giêng 1917 | 90s | mực loang sang trang giấy
+Ý: Một hàng người chờ, tưởng chờ cơm, hóa ra chờ chữ.
+Hình: Sương trắng, dãy lính thợ co ro. Máy lia theo hàng người, cuối hàng là Lành ngồi trên thùng gỗ, kê giấy lên đầu gối.
+Âm: Còi ca xa, guốc gỗ lạo xạo, ngòi bút cào giấy nổi dần lên trên mọi tiếng khác.
+Shot: WS hàng người trong sương; MS Lành ngồi thùng gỗ; ECU ngòi bút chạm giấy
+Lành: Một hào một lá. Khóc thì tính riêng, vì nhòe giấy.
+Bác Tư Kèn: Thế cười có được bớt không?
+Lành: Bác cười bao giờ mà đòi bớt.
+### 2 | Anh Thìn đọc thư | Lán số 7 | đêm | 100s | cắt theo tiếng gấp giấy
+Ý: Thìn đọc cho viết toàn chuyện vui, Lành nhận ra bạn mình cũng nói dối.
+Hình: Thìn đi qua đi lại giữa hai dãy giường, tay múa như diễn chèo. Bóng anh to trên vách. Lành cúi viết, thỉnh thoảng ngước nhìn đôi giày há mõm của bạn.
+Âm: Gió lùa khe ván, có người ho ở cuối lán.
+Shot: MS Thìn diễn trước vách; CU đôi giày há mõm; MCU Lành ngước lên
+Cả Thìn: Viết là con ăn ngày ba bữa, có thịt.
+Lành: Thịt hôm nào?
+Cả Thìn: Hôm nào mẹ hỏi thì hôm ấy có.
+Cả Thìn: Viết thêm: chăn ấm lắm, con phải đạp ra.
+### 3 | Cái đèn chụp xanh | Phòng kiểm duyệt, Marseille | đêm | 80s | dấu mực đen tràn kín khung
+Ý: Thư của họ có một người đọc trước cả mẹ.
+Hình: Tủ ngăn chồng tới trần. Bàn tay đeo bao tay áo đen rút thư, dò từng dòng, bôi đen hai chữ rồi đóng dấu. Không thấy rõ mặt.
+Âm: Đồng hồ treo, tiếng dấu cộp, sau mỗi tiếng dấu là một khoảng lặng.
+Shot: WS người nhỏ giữa tường thư; ECU bút lông bôi đen chữ; MCU kính tròn loáng đèn
+Viên kiểm duyệt: "Khói vàng." Bỏ.
+Viên kiểm duyệt: "Chăn ấm lắm, con phải đạp ra." Cho qua. Nói dối thì không cấm.
+### 4 | Cơm có thịt | Nhà ăn khu lán | trưa | 75s | cắt
+Ý: Cả lán ăn cháo loãng mà bàn chuyện cỗ, bác Tư Kèn lộ nghề cũ.
+Hình: Bàn dài, hơi cháo mờ. Bác Tư Kèn gõ tẩu xuống bàn như gõ phách. Jeanne đi ngang, đặt xuống một mẩu phô mai.
+Âm: Thìa gõ bát sắt, tiếng cười lan rồi tắt.
+Shot: WS bàn dài đông người; MCU bác Tư Kèn; CU mẩu phô mai
+Bác Tư Kèn: Ở nhà tôi thổi kèn đám ma. Nghề ấy hay, khách không chê bao giờ.
+Cả Thìn: Sang đây bác thổi gì?
+Bác Tư Kèn: Thổi cháo.
+Jeanne: Cái này là phô mai. Mùi thế thôi, chưa hỏng.
+### 5 | Nhẹ tay | Hành lang nhà máy | chiều | 85s | tan
+Ý: Jeanne dạy họ một chữ Pháp duy nhất cần nhớ để sống: nhẹ.
+Hình: Hành lang dài, cửa sổ bụi vàng. Người đẩy xe đi chậm như rước kiệu. Không thấy máy móc, chỉ thấy bóng người và những bàn tay ngả vàng.
+Âm: Bánh xe gỗ lăn đều, mọi người nói thì thầm.
+Shot: WS hành lang sâu hút; CU bàn tay vàng của Thìn; MCU Jeanne giơ ngón tay lên môi
+Jeanne: Doucement. Nhẹ thôi. Nhớ một chữ đó là đủ.
+Cả Thìn: Ở quê tôi bế trẻ con mới đi thế này.
+Jeanne: Thì cứ coi như đang bế.
+### 6 | Mẹ trả lời | Lán số 7 | đêm, tháng Ba | 100s | tiếng cười của bà cụ nối sang cảnh sau
+Ý: Thư mẹ về, cả lán xin nghe ké, Lành thấy bà cụ vui hơn anh tưởng.
+Hình: Lành đọc, cả lán xúm quanh. Trên tờ giấy mực loang thành bậc cửa, một bà cụ khăn mỏ quạ ngồi quay lưng.
+Âm: Giọng bà cụ thay dần giọng Lành, có tiếng gà, tiếng nước giọt.
+Shot: MS vòng người quanh đèn; ECU mực loang; WS bà cụ quay lưng nơi bậc cửa
+Bà cụ: Con bảo chăn ấm phải đạp ra. Mày nằm với mẹ hai mươi năm, có đạp chăn bao giờ đâu.
+Cả Thìn: Đấy! Giấu bà ấy bằng trời!
+Bà cụ: Trăng hôm rằm tròn lắm, mẹ ngồi nhìn cả tối.
+Cả Thìn: Mắt bà cụ dạo này khá nhỉ. Trước nhìn tôi còn ra con trâu.
+### 7 | Chủ nhật bên sông | Bờ sông Charente | chiều chủ nhật | 90s | cắt theo hòn đá lướt nước
+Ý: Thìn kể chuyện hứa mua cho mẹ một tấm lụa, Lành nói mình chẳng còn ai để viết.
+Hình: Hai người ngồi bờ cỏ, áo thợ giặt phơi trên bụi cây. Thìn ném đá lướt nước, ho khẽ.
+Âm: Nước chảy, chuông nhà thờ xa, tiếng ho lẫn vào chuông.
+Shot: WS hai người nhỏ bên sông; MS Thìn ném đá; CU Lành nhìn nước
+Cả Thìn: Anh viết cho cả lán. Thế thư anh, ai viết?
+Lành: Tôi không có người nhận.
+Cả Thìn: Thì ghé vào thư tôi. Mẹ tôi hỏi thăm ai mà chẳng được.
+### 8 | Một chữ thôi | Lán số 7 | đêm, tháng Tư | 85s | que diêm tắt
+Ý: Thìn xin học viết đúng một chữ, chữ mẹ.
+Hình: Bàn tay to của Thìn bóp cây bút chì như bóp chuôi cuốc. Chữ "mẹ" xiêu vẹo, dấu nặng to như hạt đỗ.
+Âm: Chỉ còn tiếng bút và hơi thở nín.
+Shot: ECU chữ đầu tiên; MCU Thìn mím môi; MS hai cái đầu chụm dưới đèn
+Lành: Dấu nặng chấm một cái thôi.
+Cả Thìn: Nặng thì phải to chứ.
+Cả Thìn: Đừng gửi vội. Để tôi tập cho nó đứng thẳng đã.
+### 9 | Đổi ca | Sân lán, chỗ xếp hàng ngoài trời | đêm mưa tuyết muộn | 100s | trắng xóa
+Ý: Thìn đi ca đêm thay để Lành viết cho xong thư của anh em. Đó là món nợ.
+Hình: Lành ngồi sau chồng thư, tay cứng. Thìn khoác áo của mình lên vai bạn rồi bước ra mưa tuyết, chỉ còn cái bóng xắn tay áo.
+Âm: Còi gọi ca, cửa gỗ sập, sau đó im hẳn mười giây.
+Shot: MCU Lành ngập trong thư; MS Thìn khoác áo cho bạn; WS bóng Thìn tan vào tuyết
+Cả Thìn: Viết đi. Mười mấy bà mẹ đang đợi, tôi thì chỉ có một.
+Lành: Áo đâu?
+Cả Thìn: Tôi đạp chăn quen rồi.
+## HỒI 2 | Thư người đã khuất | Lành thành Thìn, và bắt đầu mong thư của một người mẹ không phải của mình
+### 10 | Giường gấp chăn | Lán số 7 | sáng, cuối tháng Tư 1917 | 90s | máy lùi rất chậm
+Ý: Thìn không về từ nhà thương, giường anh đã có người khác gấp chăn.
+Hình: Chăn gấp vuông. Đôi giày há mõm đặt ngay ngắn dưới gầm. Lành đứng cầm cái áo đã trả lại.
+Âm: Không nhạc. Có tiếng bác Tư Kèn mồi thuốc ba lần không cháy.
+Shot: WS dãy giường; CU đôi giày; MCU Lành không khóc
+Bác Tư Kèn: Người ta bảo sưng phổi. Đi lúc gà gáy. Mà ở đây làm gì có gà.
+Lành: Ca ấy là ca của tôi.
+Bác Tư Kèn: Ừ. Nhưng nói câu đó với ai bây giờ.
+### 11 | Tờ giấy báo | Văn phòng khu lán | trưa | 80s | tờ giấy lật sang mặt trắng
+Ý: Lành được giao điền tờ báo tử, rồi anh rút tờ giấy trắng bên dưới và viết một lá thư khác.
+Hình: Tờ in sẵn có chỗ trống điền tên. Lành điền tên Thìn, nét chữ đẹp nhất đời. Rồi rút tờ giấy trắng.
+Âm: Máy chữ phòng bên gõ đều như mưa.
+Shot: ECU ô trống ghi tên; MCU Lành; ECU chữ "mẹ" xiêu vẹo kẹp trong túi
+KỂ: Tờ báo đi đường công, qua tỉnh, qua huyện, qua lý trưởng. Tờ kia đi đường thư. Không ai biết tờ nào về trước.
+Lành: Mẹ ơi, con vẫn khỏe. Dạo này con tập viết, chữ còn xấu, mẹ đừng cười.
+### 12 | Kèn không thổi | Sau lán, bên đống củi | tối | 90s | cắt
+Ý: Bác Tư Kèn phản đối, nhưng không tố.
+Hình: Hai đốm lửa thuốc trong tối. Bác chỉ tẩu vào ngực Lành.
+Âm: Củi nứt. Không có dế kêu nên càng trống.
+Shot: MS hai bóng bên đống củi; CU lá thư trong tay; MCU bác Tư Kèn
+Bác Tư Kèn: Tôi thổi cho người chết ba mươi năm. Chưa ai thuê tôi thổi cho người chết giả vờ sống.
+Lành: Bà cụ chỉ có mỗi anh ấy.
+Bác Tư Kèn: Thế bao giờ anh cho bà ấy hết có?
+Lành: Hết chiến tranh.
+### 13 | Hai tờ cùng tên | Phòng kiểm duyệt, Marseille | đêm | 95s | bóng dấu treo lơ lửng rồi tối
+Ý: Người kiểm duyệt cầm cả danh sách người mất lẫn lá thư mới của người ấy, và chọn đóng dấu cho qua.
+Hình: Danh sách bên trái, thư bên phải, cùng một tên. Ông tháo kính lau. Con dấu dừng giữa không trung rất lâu.
+Âm: Đồng hồ to dần. Tiếng dấu xuống nhẹ hơn mọi lần.
+Shot: OTS hai tờ giấy đặt cạnh nhau; ECU ngón tay dò tên; MCU ông nhìn lên ngọn đèn
+Viên kiểm duyệt: Chết ngày hai mươi tư. Viết thư ngày hai mươi chín.
+Viên kiểm duyệt: Không lộ bí mật quân sự. Không chê bai nhà nước. Cho qua.
+### 14 | Con viết khác đi | Lán số 7 | đêm hè 1917 | 100s | giọng bà cụ dìu sang cảnh sau
+Ý: Mẹ khen con dạo này biết nghĩ, Lành sợ và sung sướng cùng một lúc.
+Hình: Lành đọc một mình dưới chăn. Lại bậc cửa, bà cụ vẫn quay lưng, lần này đang xâu kim rất nhanh.
+Âm: Giọng bà cụ, tiếng ve đầu mùa.
+Shot: CU mắt Lành theo dòng; WS bà cụ xâu kim; ECU chỗ mực bị nhòe
+Bà cụ: Dạo này con viết khác. Trước chỉ khoe thịt. Giờ biết hỏi mẹ có rét không.
+Bà cụ: Mẹ thích thằng bây giờ hơn. Nhưng đừng nói cho thằng trước biết.
+Lành: Thằng trước nó cũng đang nghe đây ạ.
+### 15 | Lá thư đến muộn | Tường gạch sau nhà máy | nghỉ ca | 95s | tan
+Ý: Jeanne kể vị hôn phu của cô còn viết thư về sau ngày chết, vì thư đi chậm hơn tin dữ.
+Hình: Jeanne ngồi trên bậc, tháo khăn, lần đầu thấy tóc. Cô giơ phong thư mòn góc.
+Âm: Nhà máy thở nặng sau tường, tiếng cô nói nhỏ hơn.
+Shot: MS hai người hai bậc thềm; CU phong thư mòn; MCU Jeanne
+Jeanne: Giấy báo đến thứ hai. Thư anh ấy đến thứ năm. Anh ấy hỏi tôi thích rèm màu gì.
+Lành: Cô có giận lá thư không?
+Jeanne: Tôi trả lời nó. Màu xanh.
+Jeanne: Nếu có người viết tiếp, tôi cũng đọc. Biết mà vẫn đọc.
+### 16 | Bốn mùa thư | Nhiều nơi, cùng một mặt bàn | 1917–1918 | 110s | mùa chuyển trong khung cửa sổ
+Ý: Lành và bà cụ thành mẹ con thật, qua những chuyện rất vụn.
+Hình: Một mặt bàn giữ nguyên, ngoài cửa sổ lá xanh, lá vàng, tuyết. Thư chất dần thành hai chồng. Lành bỏ tiền lương vào phong bì.
+Âm: Nhạc nhẹ dựa nhịp bút. Hai giọng đan nhau.
+Shot: WS khung cố định bàn và cửa sổ; ECU đồng bạc gói giấy; CU hai chồng thư
+Lành: Mẹ có hay bị nhức chân không?
+Bà cụ: Chân tốt. Chỉ có cái lưng, mẹ bán nước ngồi nhiều.
+Lành: Mẹ bán nước từ bao giờ?
+Bà cụ: Từ lúc con đi. Ngồi không thì nhớ.
+### 17 | Đứa viết cho ma | Lán số 7 | mùa thu 1918 | 85s | cửa sập đen khung
+Ý: Anh em phát hiện, không ai còn dám nhờ Lành viết.
+Hình: Phong bì đề tên Thìn rơi giữa lối đi. Người ta tránh nó như tránh lửa. Cái thùng gỗ của Lành ngoài hiên trống khách.
+Âm: Xì xào, rồi im từng người một.
+Shot: ECU phong bì dưới đất; WS đám đông dạt ra; MS thùng gỗ trống trong mưa
+ĐÁM ĐÔNG: Tên thằng Thìn đấy. Nó mất hơn năm rồi.
+ĐÁM ĐÔNG: Đừng đưa thư cho nó. Nó viết là vận vào người.
+Lành: Tôi chỉ giữ hộ thôi.
+### 18 | Khách cuối cùng | Mái hiên khu lán | mưa | 90s | cắt
+Ý: Bác Tư Kèn công khai ngồi xuống thuê viết, người nhận là chính bác.
+Hình: Cả lán nhìn từ cửa sổ. Bác già đặt một hào lên thùng gỗ, chỉnh mũ len như đi chụp ảnh.
+Âm: Mưa gõ mái tôn, đồng hào rơi kêu trong.
+Shot: WS mái hiên trong mưa, mặt người sau cửa; CU đồng hào; MCU bác Tư Kèn
+Bác Tư Kèn: Viết cho tôi một lá.
+Lành: Gửi ai ạ?
+Bác Tư Kèn: Gửi tôi. Cả đời chưa nhận lá nào.
+Bác Tư Kèn: Viết là bác Tư đừng lo, thổi kèn không ai trả tiền thì thổi chịu.
+### 19 | Đừng về vội | Lán số 7 | cuối thu 1918 | 85s | trang thư gấp làm đôi
+Ý: Mẹ bảo đừng về vội. Lành nhẹ người, rồi thấy lạ.
+Hình: Lành đọc đi đọc lại một dòng. Phía bậc cửa, bà cụ quay lưng, tay khép cánh cổng.
+Âm: Giọng bà cụ hơi run, lần đầu không có tiếng cười.
+Shot: ECU dòng chữ; CU Lành nhíu mày; WS cánh cổng khép
+Bà cụ: Hết giặc thì hết, con cứ ở thêm mà kiếm ăn. Đừng về vội. Nhà cửa đang bề bộn.
+Lành: Mẹ nào lại bảo con đừng về.
+Bác Tư Kèn: Mẹ nào sợ con trông thấy cái gì ấy.
+### 20 | Trả bằng người | Nhà thương dã chiến | đêm, mùa cúm 1918 | 100s | đèn tắt từng chiếc
+Ý: Bác Tư Kèn ốm, giao cho Lành cây kèn và một món nợ.
+Hình: Dãy giường trắng, màn che bay nhẹ. Bác già bỏ mũ len, đầu trọc nhỏ xíu. Cây kèn bọc vải.
+Âm: Tiếng ho xa gần, giày vải y tá.
+Shot: WS dãy giường trắng; MCU bác Tư Kèn không mũ; CU tay trao cây kèn
+Bác Tư Kèn: Chữ anh nợ thì đem người mà trả. Gửi thư nữa là lãi mẹ đẻ lãi con.
+Lành: Bác khỏi rồi về cùng tôi.
+Bác Tư Kèn: Tôi khỏi thì tôi đi trước. Đi chậm như anh sốt ruột lắm.
+## HỒI 3 | Đem mặt ra trả | Hết chiến tranh, Lành về làng Thìn để thú thật
+### 21 | Chuông mười một giờ | Sân nhà máy | 11 tháng 11 năm 1918 | 85s | chuông nối
+Ý: Chiến tranh hết, máy ngừng, mọi người không biết làm gì với hai bàn tay.
+Hình: Lần đầu cửa sổ xưởng mở toang. Người đứng yên trong nắng. Jeanne đưa Lành lọ mực còn nửa.
+Âm: Chuông, rồi tiếng máy ngừng để lại một khoảng rỗng dài.
+Shot: WS sân đông đứng yên; CU lọ mực; MCU Jeanne và Lành
+Jeanne: Còn nửa lọ. Viết điều gì thật vào.
+Lành: Nửa lọ thì không đủ xin lỗi.
+Jeanne: Vậy thì nói. Nói không tốn mực.
+### 22 | Hỏi một câu | Phòng kiểm duyệt, Marseille | 1919, trước ngày lên tàu | 110s | mặt bàn trống
+Ý: Lành gặp người đọc trộm mình hai năm. Người ấy biết cả hai đầu mà chỉ hỏi được một câu.
+Hình: Tủ ngăn đã rỗng. Viên kiểm duyệt đẩy qua bàn một phong thư chưa kịp gửi. Lần đầu thấy đủ khuôn mặt ông.
+Âm: Phòng rỗng vang. Tiếng còi tàu gọi ngoài cảng.
+Shot: WS căn phòng rỗng; OTS qua vai Lành; ECU hai nét chữ cạnh nhau trên hai phong bì
+Viên kiểm duyệt: Anh viết cho ai?
+Lành: Cho mẹ của bạn tôi.
+Viên kiểm duyệt: Thế anh có bao giờ hỏi ai viết cho anh không?
+Lành: Mẹ anh ấy.
+Viên kiểm duyệt: Tôi chỉ được phép bôi đen, không được phép viết thêm. Chúc anh đi bình an.
+### 23 | Tập nói trên boong | Boong tàu hồi hương | đêm biển | 80s | sóng tan thành đồng lúa
+Ý: Lành tập câu thú tội với cây kèn của bác Tư, câu nào cũng hỏng.
+Hình: Lành ngồi giữa đống ba lô, đặt cây kèn lên thùng gỗ như đặt một người. Trăng rằm.
+Âm: Máy tàu trầm, gió rít qua lòng kèn thành một nốt.
+Shot: WS boong đông người ngủ; MS Lành nói với cây kèn; ECU gió qua loa kèn
+Lành: Thưa mẹ, con không phải là con.
+Lành: Không được. Nghe như thằng say.
+Lành: Bác Tư, bác thổi giúp một hơi, tôi đứng lên cho dễ.
+### 24 | Hỏi thăm nhà cụ Thìn | Đường đê, đầu làng | chiều, 1919 | 95s | theo bước chân
+Ý: Cả làng im khi anh hỏi tên bà cụ.
+Hình: Lành áo thợ cũ, đi giữa hai bên đồng xanh. Trẻ con chạy theo cây kèn. Người lớn dừng tay, nhìn nhau, chỉ về phía bãi tha ma chứ không chỉ vào làng.
+Âm: Ếch nhái, tiếng chân đất. Một câu hỏi, không ai đáp.
+Shot: WS người nhỏ trên đê; MS đám trẻ theo sau; CU ngón tay chỉ xa
+Lành: Cho tôi hỏi nhà cụ, mẹ anh Cả Thìn.
+ĐÁM ĐÔNG: Cụ Thìn à? Ra ngoài kia mà hỏi. Cạnh gò có cây gạo ấy.
+### 25 | Tháng Ba năm Thìn | Bãi tha ma ngoài đồng | hoàng hôn | 110s | đứng im rất lâu
+Ý: Bà cụ mất tháng Ba năm Bính Thìn, trước cả lá thư đầu tiên.
+Hình: Mộ xây gạch gọn gàng, mới hơn các mộ quanh. Lành quỳ đọc dòng chữ, lấy tay đếm năm. Đếm lại.
+Âm: Tắt nhạc. Gió qua cây gạo. Ở giây cuối, giọng bà cụ vang câu "trăng hôm rằm tròn lắm".
+Shot: ECU dòng khắc tháng năm; MCU Lành đếm ngón tay; WS người quỳ giữa đồng
+Lành: Bính Thìn. Đinh Tỵ. Mậu Ngọ.
+Lành: Thế thì ai xâu kim cho tôi nghe?
+### 26 | Chữ g móc ngược | Quán nước dưới gốc đa | nhá nhem | 120s | ấm nước sôi
+Ý: Cô bán nước ghi nợ cho khách, và Lành nhận ra nét chữ.
+Hình: Ngọn đèn hoa kỳ. Cô Gấm viết sổ nợ, chữ g móc ngược như lưỡi câu. Lành đặt lá thư cuối cạnh cuốn sổ. Hai chữ g giống hệt.
+Âm: Nước sôi lục bục. Ngòi bút ngừng.
+Shot: ECU chữ g trong sổ; ECU chữ g trong thư; MS hai người qua ngọn đèn
+Cô Gấm: Bác uống gì?
+Lành: Lưng cô còn đau không?
+Cô Gấm: Anh không phải anh Thìn.
+Lành: Cô không phải mẹ anh ấy.
+Cô Gấm: Ngồi xuống đi. Chè xanh thôi, không có thịt.
+### 27 | Hai người viết thuê | Quán nước | đêm | 135s | ngọn đèn cháy thấp
+Ý: Cô Gấm biết Thìn chết từ rằm tháng Bảy năm Tỵ, vì chính cô phải đọc tờ báo cho lý trưởng nghe. Cô vẫn viết.
+Hình: Hộp thiếc mở ra, thư của Lành xếp theo ngày, tiền gói từng gói. Bóng hai người trên vách đất nhập vào nhau rồi tách.
+Âm: Rất ít nhạc, chỉ một nốt kèn giữ thấp. Giọng Gấm chồng lên giọng bà cụ ở một câu rồi thay hẳn.
+Shot: CU hộp thiếc; MCU Gấm; MCU Lành; WS quán nhỏ giữa đêm
+Cô Gấm: Cụ dặn: đừng cho nó hay, nó đang ở giữa biển. Cụ trả tôi một buồng cau để viết ba lá. Tôi viết quá mất rồi.
+Cô Gấm: Đến rằm tháng Bảy, lý trưởng đem tờ giấy tây ra nhờ đọc. Hôm sau lại có thư anh Thìn. Tôi biết bên ấy cũng có người như tôi.
+Lành: Biết rồi sao cô còn viết?
+Cô Gấm: Thì anh còn viết.
+Lành: Câu "thích thằng bây giờ hơn", là cụ dặn à?
+Cô Gấm: Câu ấy không ai dặn.
+### 28 | Lá thư không gửi | Mộ bà cụ, đường đê | sáng sớm hôm sau | 140s | khói lên, tan trắng
+Ý: Hai người viết chung lá cuối, một người viết thay con, một người viết thay mẹ, rồi thôi mượn tên.
+Hình: Hai mẩu giấy đặt cạnh nhau, chữ "mẹ" xiêu vẹo của Thìn để trên cùng. Khói mảnh. Trên đê có đứa bé chạy tới vẫy tờ giấy.
+Âm: Lành thổi cây kèn, vụng, thành bài ru chứ không phải đám ma. Dứt kèn là tiếng gà thật.
+Shot: ECU chữ "mẹ" của Thìn; MS hai người bên mộ; WS khói và đường đê, đứa bé chạy lại
+Cô Gấm: Viết gì cho anh ấy bây giờ?
+Lành: Viết là bà cụ khen chữ đứng thẳng rồi.
+ĐÁM ĐÔNG: Cô Gấm ơi, viết hộ u cháu lá thư!
+Cô Gấm: Có người mới về, chữ đẹp hơn tôi. Một hào một lá.
+Lành: Khóc không tính tiền nữa.
