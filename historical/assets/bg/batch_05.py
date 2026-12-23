@@ -5,7 +5,7 @@ from .kit_a_nha import *
 
 
 # ================================================================ HC-BG-055
-@asset('HC-BG-055', 'Thư viện đài thiên văn Maragha chưa có mái', era='MED', basis='đài thiên văn Maragha khởi dựng 1259 trên đồi phía tây thành, có thư viện lớn: nền tháp tròn, tường gạch, gạch men lam ngọc; phòng tròn và khung vòm dở là dựng theo suy đoán', look='cq_dem_vay')
+@asset('HC-BG-055', 'Thư viện đài thiên văn Maragha chưa có mái', era='MED', basis='đài thiên văn Maragha khởi dựng 1259 trên đồi phía tây thành, có thư viện lớn: nền tháp tròn, tường gạch, gạch men lam ngọc; thư viện thật là nhà riêng ở góc tây bắc, phòng tròn và khung vòm dở là dựng theo suy đoán; sách xếp nằm chồng trong hốc theo tranh thư viện thế kỷ XIII', look='cq_dem_vay')
 def thu_vien_maragha(b, troi='dem', mai=0., den=True, sach=.75):
     """Trong lòng căn phòng tròn đang xây, tường cong quây lấy người xem, hốc sách quanh tường, sườn vòm hở ra trời sao. Mark: 'ban' cạnh bàn thấp bên trái, 'giua' giữa phòng, 'cau' cạnh khối cầu vòng.
     troi: 'dem' | 'rang' | 'ngay'; mai 0..1: phần vòm đã lợp; sach 0..1: hốc đã đầy tới đâu."""
@@ -69,14 +69,22 @@ def thu_vien_maragha(b, troi='dem', mai=0., den=True, sach=.75):
                 for r in range(4):
                     h1 = .06 - r * .10
                     fill(g, L([V(edge(-1), h1), V(edge(1), h1), V(edge(1), h1 - .014), V(edge(-1), h1 - .014)]), ['#a5764c', '#7a5236'])
-                    t = -1.
-                    while t < .95:
-                        dt = rnd.uniform(.10, .22)
-                        if rnd.random() < sach:
+                    for q in range(3):                                           # mỗi ngăn ba chồng sách nằm
+                        t, dt = -.96 + q * .65 + rnd.uniform(0, .05), rnd.uniform(.50, .58)
+                        n, h = rnd.choice((2, 3, 3, 4)), h1 - .014
+                        co = rnd.random() < sach
+                        for _ in range(n):
+                            hh, d, e = rnd.uniform(.014, .021), rnd.uniform(-.03, .03), rnd.uniform(0, .07)
                             c = rnd.choice(('#8f4a34', '#a5703f', '#5f6f64', '#b98a54', '#7a3a30', '#c4a068', '#4c6a7c'))
-                            hh = rnd.uniform(.045, .080)
-                            fill(g, L([V(edge(t), h1 - .014), V(edge(t + dt * .92), h1 - .014), V(edge(t + dt * .92), h1 - .014 - hh), V(edge(t), h1 - .014 - hh)]), [shade(c, .22), shade(c, -.15)])
-                        t += dt
+                            mep = rnd.random() < .45                             # quay mép giấy ra ngoài
+                            if not co or h - hh < h1 - .084:
+                                continue
+                            a, z = edge(clamp(t + d + e, -.98, .98)), edge(clamp(t + d + dt - e, -.98, .98))
+                            fill(g, L([V(a, h), V(z, h), V(z, h - hh), V(a, h - hh)]), [shade(c, .24), shade(c, -.25)])
+                            if mep:
+                                g.line([V(a, h - hh * .5), V(z, h - hh * .5)], F * hh * .55 / (D + math.cos(a)), '#e6d6b0', .9, cap='butt')
+                            g.line([V(a, h), V(z, h)], 1.4, '#2a1a14', .6)
+                            h -= hh + .001
             g.line(arch, 9, '#d9ae80')
             g.line(arch, 3, '#2f8f96')
         if dem:
@@ -188,7 +196,7 @@ def thu_vien_maragha(b, troi='dem', mai=0., den=True, sach=.75):
 
 
 # ================================================================ HC-BG-056
-@asset('HC-BG-056', 'Làng muối Taghaza, nhà khối muối mái da lạc đà', era='MED', basis='Taghaza giữa Sahara, giữa thế kỷ XIV, theo lời tả của Ibn Battuta năm 1352: nhà và nhà nguyện xây bằng khối muối, mái da lạc đà, không cây cối, muối đào thành phiến dưới hố', look='cq_ngay_gio')
+@asset('HC-BG-056', 'Làng muối Taghaza, nhà khối muối mái da lạc đà', era='MED', basis='Taghaza giữa Sahara, giữa thế kỷ XIV, theo lời tả của Ibn Battuta năm 1352: nhà và thánh đường Hồi giáo xây bằng khối muối, mái da lạc đà, không cây cối, muối đào thành phiến dưới hố', look='cq_ngay_gio')
 def taghaza(b, troi='trua', nguoi=True):
     """Trưa trắng: dãy nhà khối muối lóa bên trái chạy lùi, hố đào muối giữa nền, phiến muối dựng bên phải. Mark: 'nha' trước cửa nhà muối, 'giua', 'can' cạnh chồng phiến.
     troi: 'trua' | 'chieu' | 'dem'."""
@@ -459,7 +467,7 @@ def bien_cat(b, troi='chieu', trai=False, lua=False, doan=True, bao=0.):
 
 
 # ================================================================ HC-BG-058
-@asset('HC-BG-058', 'Thị trấn Walata lúc bình minh nhìn từ đỉnh đụn cát', era='MED', basis='Oualata (Walata), đầu nam đường muối Sahara thế kỷ XIV: nhà đất đỏ mái bằng chen nhau trên sườn, tháp nhà nguyện vuông thon, cửa viền trắng, vườn chà là và giếng dưới chân; quy hoạch khái quát', look='ww1_binh_minh')
+@asset('HC-BG-058', 'Thị trấn Walata lúc bình minh nhìn từ đỉnh đụn cát', era='MED', basis='Oualata (Walata), đầu nam đường muối Sahara thế kỷ XIV: nhà đất đỏ mái bằng chen nhau trên sườn, tháp thánh đường Hồi giáo vuông thon, cửa viền trắng, vườn chà là và giếng dưới chân; quy hoạch khái quát', look='ww1_binh_minh')
 def walata(b, troi='rang', gan=False):
     """Nhìn từ trên cao xuống: thị trấn đất đỏ trải trong lòng chảo, khói bếp đứng thẳng, mặt trời vừa ló bên phải. Diễn trên gờ đụn. Mark: 'go' gờ trái, 'giua', 'doc' đầu lối xuống.
     troi: 'rang' | 'trua' | 'chieu'; gan: thêm bóng tường lớn bên trái cho cảnh ngồi nghỉ."""
@@ -500,7 +508,7 @@ def walata(b, troi='rang', gan=False):
                     c = shade(mix(C, '#f0c8a0', .30 - j * .05), rnd.uniform(-.10, .08))
                     nha_dat(g, x, y + rnd.uniform(-6, 6), ww, h * rnd.uniform(.8, 1.35), d * rnd.uniform(.8, 1.1), c, 'w', '#8a5048')
                 x += ww + rnd.uniform(4, 26) * (1 + j * .3)
-            if j == 2:                                                          # tháp nhà nguyện
+            if j == 2:                                                          # tháp thánh đường Hồi giáo
                 x0 = 760
                 fill(g, L([(x0, 590), (x0 + 12, 380), (x0 + 64, 380), (x0 + 78, 590)]), [mix(C, '#8a5048', .45), mix(C, '#8a5048', .60)])
                 fill(g, L([(x0 + 78, 590), (x0 + 64, 380), (x0 + 88, 368), (x0 + 110, 576)]), [shade(C, .34), shade(C, .14)])
@@ -872,10 +880,68 @@ def phong_giay(b, vua='nua', day=1., den=True, dau_tay=True):
 
 
 # ================================================================ HC-BG-061
-@asset('HC-BG-061', 'Phố lát gỗ Novgorod mùa bùn', era='MED', basis='Novgorod khoảng năm 1100 theo các lớp phố khai quật: mặt đường lát thân cây xẻ đặt ngang trên dầm dọc, sân rào cọc, nhà gỗ tròn đầu hồi có diềm chạm; nhà thờ đá trắng xa giản lược, không dấu hiệu', look='ww1_ben_cang')
+XAM_HONG, CHI = '#a8948b', '#7f868e'                                              # vữa xám hồng lộ đá, chì lợp mái
+
+
+def nha_tho_hong(g, x, y, w, h, T, tren=34):
+    """Nhà thờ Novgorod khoảng 1100 nhìn xa: khối thân vuông trát vữa xám hồng, đầu tường ba cuốn thoải, năm vòm chỏm thấp lợp chì (nhìn thấy ba), không dấu hiệu. (x, y) giữa chân, h tới đầu tường."""
+    a, c, ch = x - w / 2, T(XAM_HONG), T(CHI)
+    dinh = y - h - w * .10                                                        # đỉnh các cuốn đầu tường
+    for u, s in ((-.31, .60), (.31, .60), (0., 1.)):                              # trống vòm và chỏm thấp, chỏm giữa cao hơn
+        dx, dr = x + u * w, w * .145 * s
+        dy = dinh - tren * (1.15 if s == 1. else .42)
+        fill(g, R(dx - dr * .86, dy, dr * 1.72, y - h - dy + 6), [shade(c, .16), c, shade(c, -.30)], (dx - dr, 0), (dx + dr, 0))
+        for q in (-.5, 0., .5):                                                  # ô sáng hẹp quanh trống vòm
+            B(g, dx + q * dr - dr * .07, dy + tren * .22, dr * .14, tren * .42 * (.6 + .4 * s), T('#54494a'), k=0)
+        fill(g, S([(dx - dr, dy + 2), (dx - dr * .95, dy - dr * .28), (dx - dr * .60, dy - dr * .60), (dx, dy - dr * .74), (dx + dr * .60, dy - dr * .60), (dx + dr * .95, dy - dr * .28), (dx + dr, dy + 2)]), [shade(ch, .24), ch, shade(ch, -.36)], (dx - dr, 0), (dx + dr, 0))
+        for q in (-.5, 0., .5):                                                  # gờ tấm chì
+            g.curve([(dx + q * dr * .5, dy - dr * .66), (dx + q * dr * 1.2, dy - dr * .36), (dx + q * dr * 1.5, dy)], max(.8, dr * .035), shade(ch, -.35), .5)
+        g.line([(dx - dr * 1.05, dy + 2), (dx + dr * 1.05, dy + 2)], max(1.5, dr * .12), shade(ch, -.25))
+    o = ((-.5, -.20), (-.20, .20), (.20, .5))                                     # ba khoang, khoang giữa rộng hơn
+    def cuon_(u0, u1, k):
+        return [(x + w * lerp(u0, u1, i / 12), y - h - w * .10 * k * math.sin(math.pi * i / 12) ** .7) for i in range(13)]
+    dinh_ = [p for u0, u1 in o for p in cuon_(u0, u1, 1.)]
+    than = L([(a, y)] + dinh_ + [(a + w, y)])
+    fill(g, than, [shade(c, .20), c, shade(c, -.20)], (a, 0), (a + w, 0))
+    rnd = g.rng('vữa hồng')
+    with g.clip(than):
+        for i in range(int(h / 6) + 6):                                          # hàng gạch mỏng xen đá hộc
+            g.line([(a, y - i * 7), (a + w, y - i * 7)], 1.4, shade(c, rnd.choice((-.2, -.1, .18))), .32)
+        for _ in range(30):                                                      # đá hộc xám lộ ra dưới vữa
+            E(g, rnd.uniform(a, a + w), rnd.uniform(y - h, y), rnd.uniform(.02, .045) * w, rnd.uniform(2, 4), T(rnd.choice(('#8d8a86', '#b9a69c', '#94857e'))), .5)
+    g.line(dinh_, max(1.6, w * .016), shade(ch, -.05))                             # diềm chì theo cuốn
+    for u in (-.5, -.20, .20, .5):                                               # trụ dẹt
+        g.line([(x + u * w, y), (x + u * w, y - h)], max(2, w * .024), shade(c, -.20), .8)
+    for u0, u1 in o:
+        cua_vom(g, x + w * (u0 + u1) / 2, y - h * .36, w * .075, h * .40, shade(c, -.14), T('#54494a'), vien=max(1.2, w * .010))
+
+
+def nha_novgorod(g, x, y, w, h, c, key, cao, sang=None):
+    """Nhà gỗ tròn đầu hồi, cửa sổ là lỗ khoét ngang một khúc gỗ có tấm ván sập nhỏ, không kính."""
+    m, t = max(12, h / 9) * .5, y - h + w * .135
+    with g.clip(L([(-600, -400), (2500, -400), (2500, t), (x + w + m, t), (x + w + m, y + 6), (x - m, y + 6), (x - m, t), (-600, t)])):       # thớ gỗ không tràn ra ngoài vách
+        nha_go(g, x, y, w, h, c, key, cao, True, None)
+    s = w * .15
+    for i, u in enumerate((.26, .74)):
+        cx, cy = x + w * u, y - h * .56
+        with g.clip(R(cx - s * .68, cy - s * .74, s * 1.36, s * 1.50)):             # vách gỗ liền lại đúng hàng cũ
+            go_tron(g, x, x + w, y - h, y, max(12, h / 9), c, key, 2)
+        a, d = s * .50, s * .30
+        fill(g, R(cx - a, cy - d, 2 * a, 2 * d), [mix(sang, '#fff6dc', .5), sang] if sang and i == 0 else ['#1e1a1c', '#332c2c'])
+        g.line([(cx - a, cy + d), (cx + a, cy + d)], s * .07, shade(c, .25))
+        v = shade(c, .10)
+        q = [(cx - a * 1.08, cy - d * 1.15), (cx + a * 1.08, cy - d * 1.15), (cx + a * 1.16, cy - d * .02), (cx - a * 1.16, cy - d * .02)]
+        soft(g, L([(px + s * .05, py + s * .10) for px, py in q]), '#140e10', .5, s * .06)
+        fill(g, L(q), [shade(v, .30), v, shade(v, -.28)])                         # ván sập chống hé
+        for k in (.36, .68):
+            g.line([(lerp(q[0][0], q[1][0], k), q[0][1]), (lerp(q[3][0], q[2][0], k), q[3][1])], 2, shade(v, -.5), .7)
+        g.line([(cx + a * .5, cy - d * .05), (cx + a * .5, cy + d)], s * .05, '#4a3626')       # que chống
+
+
+@asset('HC-BG-061', 'Phố lát gỗ Novgorod mùa bùn', era='MED', basis='Novgorod khoảng năm 1100 theo các lớp phố khai quật: mặt đường lát thân cây xẻ đặt ngang trên dầm dọc, sân rào cọc, nhà gỗ tròn đầu hồi có diềm chạm, cửa sập nhỏ không kính; lũy đất dựng tường gỗ, nhà thờ đá trát vữa xám hồng có chỏm vòm thấp lợp chì, giản lược và không dấu hiệu', look='ww1_ben_cang')
 def novgorod(b, mua=1., troi='sang', thap=True):
     """Nhìn ngang qua phố: mặt ván chạy hết khung, ba nhà gỗ tròn đầu hồi nhô cao thấp, ngõ bùn giữa nhà dẫn mắt tới vòm tháp xa. Mark: 'hien' trước hiên trái, 'ngo' đầu ngõ, 'cong' trước cổng rào.
-    mua 0..1; troi: 'sang' | 'chieu' | 'dem'; thap: vòm nhà thờ và tường thành xa."""
+    mua 0..1; troi: 'sang' | 'chieu' | 'dem'; thap: vòm nhà thờ, lũy đất và tường gỗ xa."""
     b.floor = 896
     b.mark('hien', 520)
     b.mark('ngo', 960)
@@ -894,17 +960,21 @@ def novgorod(b, mua=1., troi='sang', thap=True):
             x = -480 + i * 50
             Q(g, [(x - 13, 650), (x, 588 - (i * 37 % 34)), (x + 13, 650)], T('#6a7c78'))
         if thap:
-            da_tang(g, 560, 1420, 606, 690, 22, T('#cdbfb4'), 'tường thành', w=(1.4, 2.4), mach=-.2)
-            for x in (600, 1360):
-                B(g, x - 34, 540, 68, 150, T('#c4b4a8'), k=.2)
-                Q(g, [(x - 46, 542), (x, 470), (x + 46, 542)], T('#7a6a60'))
-            B(g, 880, 470, 190, 200, T('#ece6da'), k=.16)                         # khối nhà thờ trắng
-            for k in range(3):
-                cua_vom(g, 912 + k * 63, 668, 26, 150, T('#cfc8bc'), T('#8a8a8c'), vien=3)
-                E(g, 912 + k * 63, 472, 32, 26, T('#ece6da'))
-            for x, y, r in ((912, 440, 22), (1038, 440, 22), (975, 400, 32)):
-                B(g, x - r * .62, y, r * 1.24, 60 if r > 30 else 34, T('#e2dbce'), k=.16)
-                fill(g, S([(x - r, y + 3), (x - r * 1.12, y - r * .7), (x - r * .4, y - r * 1.5), (x, y - r * 2.1), (x + r * .4, y - r * 1.5), (x + r * 1.12, y - r * .7), (x + r, y + 3)]), [T('#9fb0b0'), T('#5f7478')], (x - r, y), (x + r, y))
+            nha_tho_hong(g, 976, 650, 250, 150, T, 44)
+            go_ = T('#8a6a4c')
+            go_tron(g, 566, 1414, 578, 640, 11, go_, 'tường lũy phố', 0, R(566, 570, 848, 80))           # tường gỗ trên lũy
+            for i in range(53):
+                x = 566 + i * 16
+                Q(g, [(x, 579), (x + 8, 566), (x + 16, 579)], go_)
+            for x in (600, 1372):                                                 # vọng lâu gỗ
+                go_tron(g, x - 36, x + 36, 512, 640, 12, T('#7d5f44'), f'lâu phố{x}', 0, R(x - 36, 500, 72, 150))
+                Q(g, [(x - 50, 516), (x, 452), (x + 50, 516)], T('#5e5148'))
+                B(g, x - 11, 536, 22, 16, T('#332c2c'))
+            fill(g, S([(470, 700), (540, 648), (620, 630), (980, 626), (1360, 630), (1440, 648), (1520, 700)]), [T('#9a9272'), T('#766c50')], (0, 626), (0, 700))
+            rnd = g.rng('lũy đất phố')
+            for _ in range(40):                                                   # cỏ úa, vệt đất lở trên mái lũy
+                x, y = rnd.uniform(560, 1430), rnd.uniform(642, 684)
+                g.line([(x, y), (x + rnd.uniform(-8, 8), y + rnd.uniform(6, 18))], rnd.uniform(1.5, 4), T(rnd.choice(('#6d6448', '#b3a982', '#7d5f44'))), .5)
         fill(g, R(-500, 680, 2920, 260), [T('#8f8470'), T('#6d5f4c')])
         if dem:
             nhuom(g, a=.2)
@@ -930,12 +1000,12 @@ def novgorod(b, mua=1., troi='sang', thap=True):
 
     def houses(g):
         sang = '#ffc46a'
-        nha_go(g, 130, 866, 470, 330, '#a8753f', 'nhà trái', 250, True, sang)
+        nha_novgorod(g, 130, 866, 470, 330, '#a8753f', 'nhà trái', 250, sang)
         go_tron(g, -480, 118, 560, 866, 38, '#8f6438', 'nhà rìa', 2)
         for i in range(11):                                                      # mái dốc ngang nhà rìa
             fill(g, L([(-520, 560 - i * 22), (150 - i * 14, 560 - i * 22), (146 - i * 14, 584 - i * 22), (-520, 584 - i * 22)]), [shade('#7a6a58', .12 - .02 * i), shade('#5a4c40', 0)])
-        nha_go(g, 1280, 870, 420, 280, '#9c6a3c', 'nhà phải', 214, True, sang if dem else None)
-        nha_go(g, 1790, 878, 560, 400, '#925f36', 'nhà phải lớn', 300, True, sang if dem else None)
+        nha_novgorod(g, 1280, 870, 420, 280, '#9c6a3c', 'nhà phải', 214, sang if dem else None)
+        nha_novgorod(g, 1790, 878, 560, 400, '#925f36', 'nhà phải lớn', 300, sang if dem else None)
         # hiên cột và bậc ở nhà trái
         fill(g, L([(270, 866), (462, 866), (486, 890), (246, 890)]), ['#a88c68', '#6d5640'])
         if dem:
@@ -944,6 +1014,11 @@ def novgorod(b, mua=1., troi='sang', thap=True):
             warm(g, x, y, 260 if dem else 150, sang, .45 if dem else .26)
         if dem:
             warm(g, 1390, 712, 240, sang, .45)
+        for x, y, w, h in ((130, 866, 470, 330),) + (((1280, 870, 420, 280), (1790, 878, 560, 400)) if dem else ()):       # khe cửa sập lọt ánh đèn
+            cx, cy, a, d = x + w * .26, y - h * .56, w * .075, w * .045
+            fill(g, R(cx - a, cy, 2 * a, d), ['#ffd98c', '#fff3cc'])
+            g.line([(cx + a * .5, cy), (cx + a * .5, cy + d)], w * .0075, '#4a3626')
+            g.glow(cx, cy + d * .6, w * .16, sang, .5)
 
     def road(g):
         """Mặt đường: thân cây xẻ đặt ngang, chụm về xa; hai mép bùn và vũng nước."""
@@ -1011,7 +1086,7 @@ def novgorod(b, mua=1., troi='sang', thap=True):
 
 
 # ================================================================ HC-BG-062
-@asset('HC-BG-062', 'Bến sông Volkhov ngày băng vỡ', era='MED', basis='bến sông Volkhov, Novgorod khoảng năm 1100: thuyền ván chồng mép, cầu gỗ, lũy thành đất đắp dựng tường gỗ bên kia sông, băng tan cuối tháng ba; thành và nhà thờ giản lược, không dấu hiệu', look='trung_tinh')
+@asset('HC-BG-062', 'Bến sông Volkhov ngày băng vỡ', era='MED', basis='bến sông Volkhov, Novgorod khoảng năm 1100: thuyền ván chồng mép, cầu gỗ, lũy thành đất đắp dựng tường gỗ bên kia sông, băng tan cuối tháng ba; thành và nhà thờ vữa xám hồng, chỏm vòm thấp lợp chì, giản lược và không dấu hiệu', look='trung_tinh')
 def ben_volkhov(b, bang=1., troi='trua'):
     """Nhìn rộng qua sông: băng trắng trôi trên nước xanh thẫm, thành gỗ bờ xa, thuyền lớn buộc bên phải, cầu ván chạy ngang dưới chân. Mark: 'cau' trái, 'giua', 'thuyen' cạnh thuyền.
     bang 0..1: lượng băng; troi: 'trua' | 'dem'."""
@@ -1032,7 +1107,7 @@ def ben_volkhov(b, bang=1., troi='trua'):
                 may_dun(g, x, y, w, w * .26, key='volkhov')
 
     def far(g):
-        """Bờ xa: rừng, lũy đất dựng tường gỗ có vọng lâu, vòm trắng; còn vệt tuyết."""
+        """Bờ xa: rừng, lũy đất dựng tường gỗ có vọng lâu, nhà thờ xám hồng chỏm thấp; còn vệt tuyết."""
         T = (lambda c: mix(c, '#22386a', .55)) if dem else (lambda c: mix(c, '#c4d4d8', .18))
         rnd = g.rng('bờ volkhov')
         for x in range(-500, 2440, 26):
@@ -1042,17 +1117,14 @@ def ben_volkhov(b, bang=1., troi='trua'):
         for i in range(26):
             x = rnd.uniform(-400, 2300)
             E(g, x, rnd.uniform(446, 474), rnd.uniform(26, 90), rnd.uniform(2, 5), T('#f3f7f8'), .9)
-        go_tron(g, 530, 1236, 312, 370, 9, T('#93755a'), 'tường lũy', 0)
+        nha_tho_hong(g, 902, 330, 140, 82, T, 24)
+        go_tron(g, 530, 1236, 312, 370, 9, T('#93755a'), 'tường lũy', 0, R(530, 300, 706, 80))
         for i in range(48):
             Q(g, [(530 + i * 15, 313), (537 + i * 15, 303), (544 + i * 15, 313)], T('#93755a'))
         for x, w, h in ((520, 60, 100), (770, 54, 88), (1010, 54, 88), (1226, 62, 104)):
-            go_tron(g, x - w / 2, x + w / 2, 372 - h, 372, 10, T('#86684c'), f'lâu{x}', 0)
+            go_tron(g, x - w / 2, x + w / 2, 372 - h, 372, 10, T('#86684c'), f'lâu{x}', 0, R(x - w / 2, 360 - h, w, h + 20))
             Q(g, [(x - w * .68, 374 - h), (x, 336 - h), (x + w * .68, 374 - h)], T('#5e5148'))
             B(g, x - 8, 392 - h, 16, 13, T('#2f2a2c'))
-        B(g, 860, 232, 96, 84, T('#f2ede2'), k=.14)
-        for x, y, r in ((878, 222, 11), (938, 222, 11), (908, 196, 18)):
-            B(g, x - r * .6, y, r * 1.2, 36, T('#eae4d8'), k=.14)
-            fill(g, S([(x - r, y + 2), (x - r * 1.1, y - r * .7), (x, y - r * 2.), (x + r * 1.1, y - r * .7), (x + r, y + 2)]), [T('#a5b8b8'), T('#647a80')], (x - r, y), (x + r, y))
         for x in (60, 170, 300, 1500, 1660, 1830, 2010):                         # nhà gỗ ven bờ
             B(g, x, 424, 70, 34, T('#8a6c50'), k=.2)
             Q(g, [(x - 8, 426), (x + 35, 390), (x + 78, 426)], T('#6a5a4c'))
