@@ -212,11 +212,11 @@ def sanh_chuong(b, troi='ngay', chu=0., goc=True):
         ngon(g, 1290, 856, 34, 260 if dem else 90, .8)
 
     def near(g):
-        """Tiền cảnh: vành trống lớn bên phải, rèm lụa bên trái."""
+        """Tiền cảnh: vành trống lớn nép góc dưới phải (thấp hơn thân người đứng ở 'quan'), rèm lụa bên trái."""
         c2 = truoc('#7a2c24')
-        fill(g, O(1960, 900, 250, 270), [shade(c2, .1), shade(c2, -.4)])
-        fill(g, O(1900, 890, 190, 236), [truoc('#cdb184'), truoc('#8a7048')])
-        g.c.drawPath(O(1900, 890, 190, 236), g.stroke_paint(truoc('#b98d44'), 16))
+        fill(g, O(2060, 1140, 250, 270), [shade(c2, .1), shade(c2, -.4)])
+        fill(g, O(2000, 1130, 190, 236), [truoc('#cdb184'), truoc('#8a7048')])
+        g.c.drawPath(O(2000, 1130, 190, 236), g.stroke_paint(truoc('#b98d44'), 16))
         for i in range(6):
             x = -330 + i * 58
             fill(g, L([(x, -300), (x + 60, -300), (x + 44 - i * 6, 1420), (x - 10 - i * 8, 1420)]), [truoc('#8a3a30'), truoc('#4a1e1e'), truoc('#7a3028')], (x, 0), (x + 60, 0))
@@ -363,12 +363,12 @@ def lo_duc(b, troi='som', lua=True, gio=1.):
 
     def shed(g):
         """Lán tranh bên trái: cột tròn, mái dốc, xà treo dây."""
-        for x, w in ((60, 34), (690, 30)):
+        for x, w in ((60, 34), (806, 30)):                                       # cột phải lùi khỏi mark 'lo' để không cắt mặt người
             post(g, x, 180, 880, w, '#7a5c42', round_=True)
             contact(g, x, 882, 40, 8, .4)
-        timber(g, [(-500, 214), (760, 250)], 26, c='#6d5039')
-        thatch(g, [(-500, -260), (420, -120), (850, 300), (-500, 262)], '#a98f5e', 'mái lò', 7, 80)
-        soft(g, L([(-500, 262), (850, 300), (846, 330), (-500, 300)]), '#1c1412', .6, 9)
+        timber(g, [(-500, 214), (874, 252)], 26, c='#6d5039')
+        thatch(g, [(-500, -260), (520, -120), (960, 302), (-500, 262)], '#a98f5e', 'mái lò', 7, 86)
+        soft(g, L([(-500, 262), (960, 302), (956, 332), (-500, 300)]), '#1c1412', .6, 9)
         for x, d in ((186, 120), (262, 92), (566, 110)):                           # móc treo kìm, dây
             g.line([(x, 236), (x, 236 + d)], 3, '#4a3a2c')
             g.curve([(x - 9, 236 + d), (x - 6, 262 + d), (x + 8, 256 + d), (x + 4, 238 + d)], 5, '#3a3432')
@@ -569,7 +569,7 @@ def nha_cui(b, troi='ngay', mua='he', lua=True, vach=0):
 
     def near(g):
         c = truoc('#4a3728')
-        g.line([(2080, -300), (2110, 1420)], 120, c, cap='butt')
+        g.line([(2440, -300), (2470, 1420)], 120, c, cap='butt')                 # cột gần ra ngoài tầm người đứng ở 'bep'
         for i in range(9):                                                       # bó sợi gai phơi trên xà gần
             g.curve([(-330 + i * 34, -300), (-322 + i * 34, 60), (-334 + i * 36, 300 + 26 * (i % 3))], 26, truoc(shade('#b8a678', -.12 * (i % 3))))
 
@@ -781,6 +781,7 @@ def dam_sen(b, mua='sen', troi='som', vit=True):
         nui(g, 592, 74, T('#9fb3b8'), 'đồi mờ', .0024, T('#d3d9cc'), 640)
         nui(g, 602, 26, T('#8aa398'), 'dải cây', .011, T('#a9bba4'), 640)
         mat_nuoc(g, HZ, 900, [T('#fff0ca') if troi == 'som' else T('#d9e6e2'), T('#b8d0cc'), T('#7fa6a2'), T('#5f8d88')], 'đầm', n=120, a=.35, stops=[0, .12, .5, 1])
+        fill(g, R(-500, 898, 2920, 110), [T('#5f8d88')] * 2)                       # nước lót dưới bờ đất, khỏi hở khi máy vào gần
         rnd = g.rng('sen xa')
         for i in range(520):                                                      # dải lá sen thành mảng, thưa dần về xa
             v = rnd.random() ** 1.35
@@ -861,10 +862,10 @@ def dam_sen(b, mua='sen', troi='som', vit=True):
         giot(g, -200, 2100, 890, 1100, 34)
 
     def near(g):
-        for x, y, r in ((-60, 940, 260), (2000, 880, 290), (1830, 1060, 200)):
+        for x, y, r in ((-120, 1090, 250), (2080, 1080, 270), (1700, 1130, 170)):  # nép mép dưới, thấp hơn thân người ở 'trai' và 'phai'
             la_sen(g, x, y, r, truoc(T('#5f8a5c' if not kho else '#8a6d40')), dung=500)
         if not kho:
-            hoa_sen(g, 190, 830, 90, truoc(T('#d98a9c')), dung=600)
+            hoa_sen(g, 330, 1090, 74, truoc(T('#d98a9c')), dung=600)
 
     b.layer(.05, dan_kho(sky), live=True)
     b.layer(.30, far)
@@ -1018,7 +1019,7 @@ def long_kenh(b, troi='trua', nuoc=0., nguoi=True):
     def near(g):
         c2 = truoc(c)
         fill(g, S([(-520, 1420), (-520, 700), (-300, 760), (-130, 960), (-60, 1180), (0, 1420)]), [shade(c2, -.30), shade(c2, -.55)])
-        with g.at(1960, 1300, rot=-12):
+        with g.at(2060, 1450, rot=-12):                                          # cán vồ thấp hơn thân người ở 'mai'
             timber(g, [(0, 0), (0, -560)], 40, 34, c=truoc('#8a6a46'))
             timber(g, [(-90, -560), (90, -560)], 36, c=truoc('#8a6a46'))
 
@@ -1637,8 +1638,9 @@ def huyen_dinh(b, troi='mua', den=True, kho=True):
             foliage(g, x, 660 - h * .72, h * .34, h * .32, '#64785a', f'cây ngoài{x}', 60, 16)
 
     def wallgate(g):
-        """Tường đất có mái che, cổng hai cánh khép hờ, giá giáo bọc mũi."""
-        rammed(g, L([(1120, 846), (1120, 604), (2420, 604), (2420, 846)]), '#a5937a', 'tường sân')
+        """Tường đất có mái che chạy khuất sau công đường, cổng hai cánh khép hờ, giá giáo bọc mũi; nền sân lót kín dưới chân tường."""
+        fill(g, R(-500, 838, 2920, 190), ['#85806f', '#6f6b5f'])
+        rammed(g, L([(420, 846), (420, 604), (2420, 604), (2420, 846)]), '#a5937a', 'tường sân')
         cot = '#6d4a3c'
         g.poly([(1440, 850), (1440, 540), (1730, 540), (1730, 850)], '#3a3432', outline=False, shade_k=0, smooth=False)
         fill(g, R(1470, 566, 230, 284), ['#b9c4c8', '#8f9ca2'] if not dem else ['#38496e', '#22304e'])      # lối ngoài cổng
@@ -1648,7 +1650,7 @@ def huyen_dinh(b, troi='mua', den=True, kho=True):
         for x in (1452, 1718):
             post(g, x, 520, 850, 28, cot, base=DA)
         timber(g, [(1420, 548), (1750, 548)], 26, c=cot)
-        for x0, x1, y in ((1090, 1420, 604), (1750, 2440, 604)):
+        for x0, x1, y in ((390, 1420, 604), (1750, 2440, 604)):
             tiles(g, [(x0, y - 44), (x1, y - 44), (x1, y + 4), (x0, y + 4)], int((x1 - x0) / 26), 2, '#6f716e', f'nóc tường{x0}')
         tiles(g, [(1400, 446), (1770, 446), (1810, 536), (1360, 536)], 18, 4, '#6f716e', 'mái cổng')
         g.line([(1396, 444), (1774, 444)], 17, '#4a4c4a', cap='butt')              # bờ nóc thẳng, hai đầu chồng đầu ngói
@@ -1895,7 +1897,7 @@ def buong_giam(b, troi='dem', den=True, bat=1):
             ngon(g, 960, 594, 40, 240, .85)
 
     def near(g):
-        for x, r in ((-250, 0), (2110, 0)):
+        for x in (-250, 2700):                                                   # cột phải ra hẳn ngoài tầm mark 'cua'
             g.line([(x, -300), (x + 14, 1420)], 100, truoc('#4a3426'), cap='butt')
         g.line([(-500, 1210), (240, 1230)], 80, truoc('#4a3426'), cap='butt')
 

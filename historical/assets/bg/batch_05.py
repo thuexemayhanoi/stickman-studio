@@ -620,36 +620,60 @@ def mac_cao(b, mau=None, troi='rang', bui_xa=.4):
         """Vách: tầng sỏi ngang, bốn hàng cửa hang, lan can và hiên gỗ, cồn cát trên đỉnh."""
         top = [W(u, 1. + .03 * math.sin(u * 23) + .02 * math.sin(u * 51)) for u in np.linspace(0, 1.1, 50)]
         crest = [(x, y - 26 - 60 * k) for (x, y), k in zip(top, np.linspace(.2, 2.6, 50))]
-        fill(g, L(top + crest[::-1]), ['#f3cf98', '#dcaa72'])                    # cồn cát trên đỉnh
-        g.line(crest, 3, '#ffe9c0', .7)
+        fill(g, L(top + crest[::-1]), ['#f3cf98', '#dcaa72'] if not dem else ['#5c5f78', '#474d69'])      # cồn cát trên đỉnh
+        g.line(crest, 3, '#ffe9c0' if not dem else '#8f9cc0', .7)
         p = L(top + [W(1.1, 0), W(0, 0)])
-        fill(g, p, ['#c9986e', '#b8835c', '#a06e4e'], (0, 0), (300, 900))
-        tex(g, p, 'dat', 1.8, .24, 'Overlay', sx=2.4)
+        DA_ = '#b3967a'                                                          # đá cuội kết sỏi cát: xám vàng, thô, không vân ngang đều
+        fill(g, p, ['#cdb393', DA_, '#8f745c'], (0, 0), (300, 900))
+        tex(g, p, 'may', 1.9, .22, 'Overlay', rot=-14)
+        tex(g, p, 'dat', 3.2, .40, 'Overlay', rot=24)
         rnd = g.rng('mạc cao')
         with g.clip(p):
-            for v in np.linspace(.06, .98, 17):
+            for v in (.225, .455, .66, .86):                                     # gờ đá sứt, đứt đoạn, đổ bóng xuống dưới
                 w = song(rnd, 3)
-                g.line([W(u, v + .006 * w(u * 30)) for u in np.linspace(0, 1.1, 40)], rnd.uniform(3, 9), shade('#b8835c', rnd.choice((-.3, -.22, .22))), .35)
-            for _ in range(260):
-                u, v = rnd.uniform(.05, 1.1), rnd.uniform(.02, .98)
+                u0 = .02
+                while u0 < 1.1:
+                    u1 = u0 + rnd.uniform(.05, .16)
+                    e = [W(u, v + .020 * w(u * 22) + rnd.uniform(-.007, .007)) for u in np.linspace(u0, u1, 9)]
+                    h = W.k((u0 + u1) / 2) * rnd.uniform(.016, .034)
+                    fill(g, S(e + [(x, y + h * rnd.uniform(.5, 1.3)) for x, y in e[::-1]]), [('#4f3b30', .50), ('#4f3b30', .0)])
+                    g.line(e, W.k(u1) * .006, '#e6cfac', .55)
+                    u0 = u1 + rnd.uniform(.01, .07)
+            for i in range(74):                                                  # rãnh nước xói dọc, sống đá sáng cạnh rãnh
+                u, v = .04 + 1.06 * rnd.random(), rnd.uniform(.42, 1.02)
+                d, k = rnd.uniform(.10, .40), W.k(u) / 1000
+                c_ = [W(u + rnd.uniform(-.004, .004) * j, v - d * j / 4) for j in range(5)]
+                g.curve(c_, rnd.uniform(8, 26) * k, '#6a5040', rnd.uniform(.16, .36), blur=2 + 4 * k)
+                g.curve([(x + 13 * k, y) for x, y in c_], rnd.uniform(4, 10) * k, '#ecd8b8', .26, blur=1 + 2 * k)
+            for i in range(620):                                                 # cuội lẫn trong đá, méo và to nhỏ khác nhau
+                u, v = rnd.uniform(.03, 1.1), rnd.uniform(.01, .99)
                 q = W(u, v)
-                k = W.k(u) / 1000
-                E(g, q[0], q[1], 7 * k, 5 * k, shade('#b8835c', rnd.uniform(-.35, .3)), .6)
+                r = W.k(u) / 1000 * rnd.uniform(2.5, 9) * (2.2 if rnd.random() < .07 else 1.)
+                a0 = rnd.uniform(0, 6.28)
+                fill(g, S([(q[0] + r * rnd.uniform(.7, 1.25) * math.cos(a0 + t * 1.256), q[1] + r * .74 * rnd.uniform(.7, 1.25) * math.sin(a0 + t * 1.256)) for t in range(5)]), [shade(DA_, rnd.uniform(-.42, .36))] * 2, a=.62)
         rows = ((.015, .20), (.27, .42), (.49, .62), (.70, .80))
         us = np.linspace(.10, 1.06, 30)
         for j, (v0, v1) in enumerate(rows):
             for i, u in enumerate(us):
                 if rnd.random() < (.06, .10, .22, .42)[j]:
                     continue
-                u = u + rnd.uniform(-.006, .006) + (j % 2) * .015
-                h = (v1 - v0) * rnd.uniform(.72, 1.05)
-                w = .0095 * rnd.uniform(.75, 1.15)
-                a = W.vom(u, w * 1.32, v0 - .004, v0 + h * 1.10)
-                fill(g, L(a), ['#e2b48a', '#c9966c'])                            # vữa quanh cửa
-                q = W.vom(u, w, v0, v0 + h)
-                fill(g, L(q), ['#3a2422', '#5e3a30'], q[0], q[len(q) // 2])
+                u = u + rnd.uniform(-.010, .010) + (j % 2) * .015
+                h = (v1 - v0) * rnd.uniform(.46, .98)
+                w = .0095 * rnd.uniform(.62, 1.22)
+                dv = rnd.uniform(-.004, .030) if j else 0.
+                if rnd.random() < .24:                                           # hốc lở: miệng méo, không vòm
+                    cu, cv, k = u, v0 + dv + h * .42, W.k(u)
+                    m = W(cu, cv)
+                    q = [(m[0] + k * w * 1.05 * rnd.uniform(.72, 1.2) * math.cos(t * .785), m[1] + k * h * .40 * rnd.uniform(.72, 1.15) * math.sin(t * .785)) for t in range(8)]
+                    fill(g, S([(x, y - k * .006) for x, y in q]), [shade(DA_, .26)] * 2, a=.7)
+                    fill(g, S(q), ['#33241f', '#5a4437'])
+                    continue
+                a = W.vom(u, w * 1.14, v0 + dv - .003, v0 + dv + h * 1.045)
+                fill(g, L(a), [shade(DA_, .24), shade(DA_, .02)], a=.75)          # mép cửa gọt vào đá
+                q = W.vom(u, w, v0 + dv, v0 + dv + h)
+                fill(g, L(q), ['#33241f', '#5a4437'], q[0], q[len(q) // 2])
                 if rnd.random() < .5:                                            # tranh tường hé trong cửa
-                    k = W.vom(u + w * .25, w * .55, v0 + h * .1, v0 + h * .82)
+                    k = W.vom(u + w * .25, w * .55, v0 + dv + h * .1, v0 + dv + h * .82)
                     fill(g, L(k), [rnd.choice(('#7f9a8c', '#a5604a', '#8f8a5c')), '#5e4a3c'], a=.55)
         for v in (.245, .465):                                                   # lối gỗ chạy ngang vách
             for u0, u1 in ((.12, .40), (.46, .74), (.80, 1.1)):
@@ -731,7 +755,7 @@ def mac_cao(b, mau=None, troi='rang', bui_xa=.4):
 
     def near(g):
         c = truoc('#5a4a34')
-        for i, x in enumerate((-60, 60, 2010, 2120)):
+        for i, x in enumerate((-330, -200, 2010, 2120)):                         # thân cây lùi khỏi tầm người đứng ở 'duong'
             g.line([(x, 1420), (x + 20, -300)], 40, c)
             foliage(g, x + 10, 40 + 60 * (i % 2), 130, 260, truoc('#8a7430'), f'lá gần{i}', 60, 34)
         am(g)
@@ -1210,8 +1234,8 @@ def ben_volkhov(b, bang=1., troi='trua'):
             nhuom(g, a=.42)
 
     def near(g):
-        g.line([(-60, 1420), (-20, 420)], 74, truoc('#5e4a36'))
-        g.curve([(-30, 560), (300, 720), (760, 1010), (900, 1420)], 16, truoc('#a5916a'))
+        g.line([(-370, 1420), (-340, 520)], 74, truoc('#5e4a36'))                  # cọc buộc nép mép trái, dây chùng thấp hơn thân người ở 'cau'
+        g.curve([(-346, 900), (-160, 1000), (240, 1052), (660, 1110), (980, 1420)], 16, truoc('#a5916a'))
 
     b.layer(.05, dan_kho(sky), live=True)
     b.layer(.20, dan_kho(far, y1=520), live=True)
@@ -1249,7 +1273,7 @@ def nha_giles(b, troi='he', chuong=True):
             may_dai(g, -500, -260, 2920, 640, '#5e6a78' if mua_ else '#ffffff', .55, 2., 3.6)
 
     def far(g):
-        T = (lambda c: mix(c, '#22386a', .5)) if dem else (lambda c: mix(c, '#c4ccce', .45)) if troi != 'he' else (lambda c: c)
+        T = (lambda c: mix(c, '#1f3058', .76)) if dem else (lambda c: mix(c, '#c4ccce', .45)) if troi != 'he' else (lambda c: c)
         nui(g, 560, 70, T('#8fa590' if not tuyet else '#cdd6dc'), 'đồi xa', .0032, T('#b4c09a' if not tuyet else '#e6ebee'), 660)
         nui(g, 620, 60, T('#98aa6a' if not tuyet else '#d6dde2'), 'đồi gần', .004, T('#b0b878' if not tuyet else '#eef1f3'), 900)
         rnd = g.rng('bờ giậu')
@@ -1343,7 +1367,7 @@ def nha_giles(b, troi='he', chuong=True):
                 if tuyet:
                     E(g, x, y - r * .72, r * .6, r * .26, '#ffffff')
         if dem:
-            nhuom(g)
+            nhuom(g, '#1f3058', .60)
 
     def fence(g):
         """Rào cành đan trước vườn, cổng gỗ mở, đèn treo cọc cổng."""
@@ -1373,7 +1397,7 @@ def nha_giles(b, troi='he', chuong=True):
             for x, y, r in ((420, 960, 130), (1240, 990, 160), (800, 926, 80)):
                 E(g, x, y, r, r * .10, '#b4c4cc', .75)
         if dem:
-            nhuom(g)
+            nhuom(g, '#1f3058', .54)
             pool(g, 1000, 910, 380, 40, '#ffb45e', .4)
         fade_top(g, 862, 876)
 
@@ -1409,11 +1433,11 @@ def nha_giles(b, troi='he', chuong=True):
     def near(g):
         if tuyet:
             fill(g, S([(-520, 1420), (-520, 1080), (0, 1130), (500, 1420)]), ['#ffffff', '#c4d2de'])
-        c = truoc('#5a7038' if not tuyet else '#6d6a60')
+        c = truoc('#25304a' if dem else '#5a7038' if not tuyet else '#6d6a60')
         for i in range(26):
             x = -420 + i * 26
             g.curve([(x, 1420), (x + 20, 1180), (x + 60 * math.sin(i), 1010 - 60 * (i % 3))], 14, shade(c, .2 * math.sin(i)))
-        foliage(g, 2100, -60, 420, 260, truoc('#5f7a40' if not tuyet else '#8f9a98'), 'tán gần', 120, 50)
+        foliage(g, 2100, -60, 420, 260, truoc('#2a3850' if dem else '#5f7a40' if not tuyet else '#8f9a98'), 'tán gần', 120, 50)
 
     b.layer(.05, dan_kho(sky), live=True)
     b.layer(.22, dan_kho(far, y1=900), live=True)
@@ -1815,9 +1839,29 @@ def cau_tre(b, troi='chieu'):
             q.c.drawPath(O(x, 640 - 80 * s, 130 * s, 190 * s), q.paint('#3f5038', .8))
 
     def water(g):
-        c = dict(chieu=['#ffd596', '#d9977a', '#8f6a7a', '#5a4a66'], trua=['#d6e4dc', '#9fc0bc', '#6f9a98', '#4f7a7c'], sang=['#f0e6cc', '#c9cdc0', '#9fb0ac', '#7a9292'], dem=['#7f9acc', '#46629a', '#263c6c', '#16244a'])[troi]
-        mat_nuoc(g, 552, 1400, c, 'mương', n=90, c='#fff3d8' if not dem else '#a5bce6', a=.4)
+        c = dict(chieu=['#ffe0a6', '#dcae98', '#8f95aa', '#46607e'], trua=['#d6e4dc', '#9fc0bc', '#6f9a98', '#4f7a7c'], sang=['#f0e6cc', '#c9cdc0', '#9fb0ac', '#7a9292'], dem=['#7f9acc', '#46629a', '#263c6c', '#16244a'])[troi]
+        mat_nuoc(g, 552, 1400, c, 'mương', n=150, c='#fff3d8' if not dem else '#a5bce6', a=.5, stops=[0, .10, .34, .72])
         soi_bong(g, bong, 640, .42, 100, 1820, 420, 7)
+        rnd = g.rng('bóng bờ')
+        for p, sg in ((BL, 1), (BR, -1)):                                        # bóng bờ và lũy tre viền hai mép nước, mép răng cưa theo sóng
+            e = p[3:8]
+            v = [(x + sg * lerp(8, 250, i / 4), y + 6) for i, (x, y) in enumerate(e)]
+            rang = []
+            for (x0, y0), (x1, y1) in zip(v, v[1:]):
+                for t in np.linspace(0, 1, 7)[:-1]:
+                    k = (lerp(y0, y1, t) - 552) / 300
+                    rang += [(lerp(x0, x1, t) + sg * rnd.uniform(-14, 34) * k, lerp(y0, y1, t))]
+            fill(g, L([(x - sg * 60, y) for x, y in e] + rang[::-1]), [('#3f4f3a' if not dem else '#14204a', .62)] * 2, blur=5)
+
+    def gon(g):
+        """(sống) Vệt sóng ngang sáng tối, dày và dài dần về gần; vệt nắng hay trăng."""
+        rnd = g.rng('gợn mương')
+        for i in range(46):
+            u = i / 45
+            y = 572 + 520 * u ** 1.5
+            w = lerp(16, 190, u) * rnd.uniform(.5, 1.2)
+            x = 960 + rnd.uniform(-1, 1) * lerp(24, 520, u) + 7 * math.sin(g.t * .8 + i * 1.7)
+            E(g, x, y, w, lerp(1., 4.6, u), ('#ffeccb' if not dem else '#b4c8f0') if i % 3 else ('#3d4f78' if troi != 'trua' else '#3f6c70'), .62 if i % 3 else .42)
         if troi != 'trua':
             g.glow(1010, 640, 200, '#ffe2a0' if not dem else '#dfe9ff', .5)
             lap_lanh(g, 940, 1090, 566, 800, '#fff3cc' if not dem else '#e6eeff', .9, 34, 'vệt trăng', 8, 90)
@@ -1891,7 +1935,8 @@ def cau_tre(b, troi='chieu'):
                 g.line([(x - 22, yc(x) + d - 104), (x + 22, yc(x) + d - 100)], 4, '#7a5c34')
 
     def bridge(g):
-        soi_bong(g, lambda q: cau(q), 985, .38, 60, 1860, 300, 5)
+        soi_bong(g, lambda q: cau(q), 992, .72, 330, 1590, 230, 3., -.40)          # bóng cầu ép dẹt để còn nằm trong khung toàn cảnh
+        soft(g, R(330, 1052, 1260, 20), '#2c2f42', .42, 8)
         cau(g)
         if dem:
             nhuom(g, a=.2)
@@ -1923,7 +1968,8 @@ def cau_tre(b, troi='chieu'):
 
     b.layer(.05, dan_kho(sky), live=True)
     b.layer(.25, dan_kho(far, y1=940), live=True)
-    b.layer(.60, water, live=True)
+    b.layer(.60, dan_kho(water, y0=540, y1=1400), live=True)
+    b.layer(.601, tu_sang(gon), live=True)
     b.layer(.72, banks)
     b.layer(.98, fade)
     b.layer(1., bridge)
@@ -2223,7 +2269,7 @@ def duong_carnia(b, troi='dem', den=True, doc=0.):
 
     def near(g):
         c = truoc('#223559' if dem else '#6d6488')
-        for i, (x, y, h) in enumerate(((-120, 1500, 1500), (150, 1560, 900))):
+        for i, (x, y, h) in enumerate(((-360, 1500, 1500), (50, 1780, 800))):          # chừa thân người ở 'duoi'
             thong(g, x, y, h, c, f'gần{i}', .40, 7, truoc('#b8cbee' if dem else '#f3dcd8'))
 
     b.layer(.05, dan_kho(sky), live=True)
@@ -2404,13 +2450,13 @@ def kho_carnia(b, troi='dem', gui=12, trong=False):
 
     def outside(g):
         """Ngoài cửa: đường làng tuyết, nhà sáng đèn, núi."""
-        g.vgrad(700, 200, 1300, 460, ['#152654', '#3a5696', '#7f9ad0'] if dem else ['#8fbade', '#d6e6ea', '#fff0cc'])
+        g.vgrad(300, 200, 1700, 500, ['#152654', '#3a5696', '#7f9ad0'] if dem else ['#8fbade', '#d6e6ea', '#fff0cc'])
         if dem:
             stars(g, 1050, 1620, 300, 480, 40, a=1.)
-        a = nui(g, 600, 170, '#3c558c' if dem else '#a5b8d0', 'ngoài kho', .006, '#8fa6d8' if dem else '#e6eef6', 760, x0=1000, x1=1700, gai=.7)
+        a = nui(g, 600, 170, '#3c558c' if dem else '#a5b8d0', 'ngoài kho', .006, '#8fa6d8' if dem else '#e6eef6', 760, x0=300, x1=2000, gai=.7)
         tuyet_dinh(g, a, 60, '#e6effd', '#9fb6e0', 'ngoài kho')
-        fill(g, R(1000, 690, 700, 240), ['#b4c8f0', '#7f98d0'] if dem else ['#ffffff', '#dbe6f0'])
-        for x, y, w in ((1120, 716, 92), (1260, 700, 66), (1420, 706, 78), (1520, 730, 110)):
+        fill(g, R(300, 690, 1700, 240), ['#b4c8f0', '#7f98d0'] if dem else ['#ffffff', '#dbe6f0'])
+        for x, y, w in ((820, 708, 74), (950, 724, 104), (1120, 716, 92), (1260, 700, 66), (1420, 706, 78), (1520, 730, 110)):
             B(g, x, y - w * .62, w, w * .62, '#4a5478' if dem else '#b09a88')
             Q(g, [(x - 10, y - w * .58), (x + w / 2, y - w * 1.12), (x + w + 10, y - w * .58)], '#eef4ff')
             B(g, x + w * .32, y - w * .42, w * .24, w * .25, '#ffd27a' if dem else '#5a6a80')
@@ -2546,7 +2592,7 @@ def kho_carnia(b, troi='dem', gui=12, trong=False):
         rope(g, (1960, 420), (2500, 700), 26, truoc('#a5834f'), 60)
         fill(g, S([(-520, 1420), (-520, 1090), (-260, 1030), (60, 1080), (160, 1420)]), [truoc('#b89c70'), truoc('#6d5840')])
 
-    b.layer(.40, dan_kho(outside, x0=700, y0=200, x1=2000, y1=930), live=True)
+    b.layer(.40, dan_kho(outside, x0=300, y0=200, x1=2000, y1=930), live=True)
     b.layer(.72, barn)
     b.layer(.90, dan_kho(shelf, 600, 600, 1200, 920, 1.2) if dem else shelf, live=dem)
     b.layer(1., floor)
@@ -2581,7 +2627,7 @@ def trai_le(b, thoi=1975, troi='ngay'):
 
     def far(g):
         """Đồng phẳng, hàng dương dáng cột, tháp chuông làng, dãy lê thấp."""
-        T = (lambda c: mix(c, '#22386a', .5)) if dem else (lambda c: mix(c, '#cdd3cc', .30))
+        T = (lambda c: mix(c, '#1c2c54', .74)) if dem else (lambda c: mix(c, '#cdd3cc', .30))
         fill(g, R(-500, 596, 2920, 360), [T('#a5a878'), T('#8f8f5c')])
         rnd = g.rng('đồng flanders')
         for k in range(46):                                                      # luống cày hội tụ về chân trời
@@ -2651,7 +2697,7 @@ def trai_le(b, thoi=1975, troi='ngay'):
             for i in range(26):
                 E(g, -480 + i * 58, 612 + (i * 7 % 5), 14, 5, '#7a8a5c', .5)     # rêu diềm mái
         if dem:
-            nhuom(g, a=.34)
+            nhuom(g, '#1f2f5e', .52)
             for x in (152, 602):
                 warm(g, x, 704, 260, '#ffc46a', .6)
 
@@ -2684,7 +2730,7 @@ def trai_le(b, thoi=1975, troi='ngay'):
         grass(g, 1150, 1880, 968, 26, '#8f9a4c' if not cu else '#8f8560', 'cỏ lê', 170)
         grass(g, 1190, 1830, 872, 18, '#8f9a4c' if not cu else '#8f8560', 'cỏ lê sau', 120)
         if dem:
-            nhuom(g, a=.34)
+            nhuom(g, '#1f2f5e', .54)
         fade_top(g, 842, 854)
 
     def tree(g):
@@ -2743,7 +2789,7 @@ def trai_le(b, thoi=1975, troi='ngay'):
                 E(g, TX - 260 + i * 60 + 40 * math.sin(u * 8 + i), lerp(420, 900, u), 5, 3, '#ffffff', .9, rot=90 * math.sin(u * 6 + i))
 
     def near(g):
-        c = truoc('#6d5a4c')
+        c = truoc('#6d5a4c' if not dem else '#2c3044')
         fill(g, R(-520, 1010, 900, 420), [shade(c, .2), c])
         for i in range(9):
             g.line([(-470 + i * 96, 1420), (-470 + i * 96, 900)], 40, shade(c, .1 * math.sin(i)))
@@ -2880,7 +2926,7 @@ def dong_hoang(b, nang=.6, troi='sang'):
     def near(g):
         c = truoc('#5e564c')
         fill(g, S([(-520, 1420), (-520, 1040), (-240, 990), (40, 1080), (240, 1420)]), [shade(c, .3), c])
-        Q(g, [(40, 1420), (70, 760), (96, 820), (120, 700), (150, 860), (180, 1420)], truoc('#3a3634'))
+        Q(g, [(-20, 1420), (10, 1010), (36, 1060), (60, 970), (90, 1090), (120, 1420)], truoc('#3a3634'))      # cọc gãy thấp hơn thân người ở 'van'
 
     b.layer(.05, dan_kho(sky, y1=720), live=True)
     b.layer(.20, dan_kho(far, y1=700), live=True)
@@ -2906,23 +2952,26 @@ def quan_ypres(b, troi='trua', khach=3):
     CX, CY, CR = 1440, 566, 232
 
     def street(g):
-        g.vgrad(200, 150, 1100, 460, ['#1c2f5e', '#4a5f94', '#a58a9c'] if toi else ['#8fc0dc', '#cfe6ea', '#fbf6e2'])
+        g.vgrad(100, 100, 1700, 510, ['#1c2f5e', '#4a5f94', '#a58a9c'] if toi else ['#8fc0dc', '#cfe6ea', '#fbf6e2'])
         if not toi:
             may_dun(g, 960, 220, 120, 34, key='ypres')
         B(g, 838, 210, 66, 410, '#a5a08c' if not toi else '#4a557c', k=.2)       # tháp nhà hội xa
         Q(g, [(830, 214), (871, 130), (912, 214)], '#5f6a78' if not toi else '#2f3a5e')
         for k in (-1, 1):
             Q(g, [(871 + k * 34 - 7, 214), (871 + k * 34, 168), (871 + k * 34 + 7, 214)], '#5f6a78' if not toi else '#2f3a5e')
-        for i, (x, w, h, c, v) in enumerate(((210, 170, 210, '#c97f5a', '#fbf0d8'), (382, 150, 240, '#e6cf9c', '#fffaf0'), (534, 164, 200, '#b8694c', '#f6e6c8'), (700, 142, 226, '#d6a06a', '#fbf0d8'), (902, 156, 216, '#c4785a', '#fff3dc'), (1060, 170, 236, '#e2c894', '#fffaf0'))):
+        for i, (x, w, h, c, v) in enumerate(((210, 170, 210, '#c97f5a', '#fbf0d8'), (382, 150, 240, '#e6cf9c', '#fffaf0'), (534, 164, 200, '#b8694c', '#f6e6c8'), (700, 142, 226, '#d6a06a', '#fbf0d8'), (902, 156, 216, '#c4785a', '#fff3dc'), (1060, 170, 236, '#e2c894', '#fffaf0'), (1232, 150, 204, '#b8694c', '#f6e6c8'), (1384, 164, 232, '#d9b47c', '#fffaf0'), (1550, 156, 212, '#c97f5a', '#fbf0d8'))):
             hoi_bac(g, x, 612, w, h, c, f'phố{i}', 5, 2, '#ffd98a' if toi and i % 2 else None, v)
-        for x, c in ((224, '#5f8f7a'), (548, '#c9583c'), (914, '#e2b04c')):      # mái hiên vải
+        for x, c in ((224, '#5f8f7a'), (548, '#c9583c'), (914, '#e2b04c'), (1240, '#5f8f7a'), (1560, '#c9583c')):      # mái hiên vải
             for k in range(6):
                 Q(g, [(x + k * 24, 548), (x + 24 + k * 24, 548), (x + 24 + k * 25, 572), (x + k * 25, 572)], c if k % 2 else '#fbf3e0')
-        fill(g, R(200, 610, 1100, 300), ['#cfc0a4', '#a5947c'])
+        fill(g, R(100, 610, 1700, 300), ['#cfc0a4', '#a5947c'])
         rnd = g.rng('lát phố')
         for i in range(260):
             y = 614 + 90 * rnd.random() ** 1.4
             E(g, rnd.uniform(210, 1200), y, 5 + (y - 610) * .09, 2 + (y - 610) * .03, shade('#b8a88c', rnd.uniform(-.18, .2)), .7)
+        for i in range(120):                                                     # phố kéo tiếp sang phải cho máy đứng ở 'kinh'
+            y = 614 + 90 * rnd.random() ** 1.4
+            E(g, rnd.uniform(1200, 1720), y, 5 + (y - 610) * .09, 2 + (y - 610) * .03, shade('#b8a88c', rnd.uniform(-.18, .2)), .7)
         c = '#6f9ab0'                                                            # xe con dáng tròn, không hiệu
         E(g, 498, 662, 78, 7, '#5e5448', .5)
         fill(g, S([(424, 652), (426, 630), (452, 622), (474, 598), (524, 598), (548, 622), (572, 630), (574, 652)]), [shade(c, .3), shade(c, -.2)])
@@ -2935,7 +2984,7 @@ def quan_ypres(b, troi='trua', khach=3):
             bong_nguoi(g, x, 662, h, ('#5a5f80', '#a5604c', '#4f6a5c')[i], f'y{i}', '#8a6a4c')
         if toi:
             nhuom(g, a=.52)
-            for x in (300, 620, 990):
+            for x in (300, 620, 990, 1310, 1630):
                 warm(g, x, 580, 150, '#ffc46a', .7)
 
     def room(g):
@@ -3095,7 +3144,7 @@ def quan_ypres(b, troi='trua', khach=3):
                 g.curve([(x + r * .3 * k, y - r * .84), (x + r * 1.1 * k, y), (x + r * .3 * k, y + r * .84)], 9, truoc('#e8b450'))
         fill(g, S([(-520, 1420), (-520, 1000), (-300, 960), (-40, 1000), (120, 1140), (180, 1420)]), [truoc('#a53c2c'), truoc('#5e1c18')])
 
-    b.layer(.36, dan_kho(street, 180, 100, 1320, 900, 1.), live=True)
+    b.layer(.36, dan_kho(street, 100, 100, 1740, 900, 1.), live=True)
     b.layer(.70, dan_kho(kitchen, 1150, 280, 1740, 930, 1.), live=True)
     b.layer(.80, dan_kho(room, y1=880, k=1.), live=True)
     b.layer(.90, back_tables)
