@@ -614,3 +614,25 @@ def canh(g, pts, w0, w1, c='#5a4436', van=True):
     if van and w0 > 14:
         for u in (-.45, .1, .5):
             g.curve([(lerp(p[0], r[0], .5 + u / 2), lerp(p[1], r[1], .5 + u / 2)) for p, r in zip(a[::3], d[::3])], max(1.4, w0 * .05), shade(c, -.4 if u > 0 else .3), .5)
+
+
+def nguoi_ngu(g, x, y, w, c='#7a8494', f=1, da='#c9a07c', key=''):
+    """Người ngủ ngoài trời thấy rõ từ xa: gối bọc đồ, đầu tròn có tóc, chăn hai múi (vai cao, chân thấp), viền chăn sáng. w ≥ 90 mới đẹp."""
+    r = g.rng(f'ngủ{key}{x:.0f}')
+    h = w * r.uniform(.27, .33)
+    X = lambda u: x + f * w * u
+    contact(g, x, y, w * .54, h * .20, .4)
+    fill(g, S([(X(-.52), y), (X(-.53), y - h * .30), (X(-.42), y - h * .42), (X(-.31), y - h * .28), (X(-.30), y)]), [shade('#d9cfb8', .05), shade('#d9cfb8', -.3)])
+    q = r.uniform(.60, .82)
+    p = S([(X(-.30), y), (X(-.31), y - h * .52), (X(-.22), y - h * .98), (X(-.06), y - h * .92), (X(.10), y - h * q), (X(.26), y - h * (q - .04)), (X(.40), y - h * .50), (X(.47), y - h * .56), (X(.52), y - h * .30), (X(.52), y)])
+    fill(g, p, [shade(c, .30), c, shade(c, -.34)], (x, y - h), (x, y))
+    with g.clip(p):
+        g.curve([(X(-.24), y - h * 1.1), (X(-.20), y - h * .5), (X(-.27), y)], w * .075, shade(c, .46), .9)
+        if r.random() < .5:
+            for u in (-.02, .12, .26, .40):
+                g.curve([(X(u), y - h * 1.1), (X(u + .03), y - h * .4), (X(u - .01), y)], w * .024, shade(c, .34), .75)
+        for u in (-.10, .20):
+            g.curve([(X(u), y - h * .86), (X(u + .05), y - h * .45), (X(u + .03), y)], max(1.2, w * .010), shade(c, -.36), .55)
+    E(g, X(-.375), y - h * .60, w * .072, w * .075, da)
+    toc = r.choice(('#2f2622', '#5a4232', '#a59a8c', '#3a3030', '#7a4a30'))
+    fill(g, S([(X(-.45), y - h * .56), (X(-.455), y - h * .78), (X(-.39), y - h * .93), (X(-.31), y - h * .84), (X(-.31), y - h * .72), (X(-.38), y - h * .72)]), toc)
