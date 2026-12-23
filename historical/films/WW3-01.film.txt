@@ -69,7 +69,7 @@ Khôi: Thế thì bên cô hơn rồi.
 Hình: An kéo cần cũ, đèn ga cô mờ xuống. Khôi đọc nhịp, đèn sáng lên. Hai nửa khung sáng tối so le như hai người chuyền một cái đèn.
 Âm: Tiếng u đổi cao độ, hai giọng đếm cùng nhau.
 Shot: SPLIT hai phòng; ECU kim đồng hồ run; MCU An cười lần đầu
-Khôi: Cô bớt đi thì chỗ tôi sáng. Tôi bớt đi thì chỗ cô sáng. Cái dây này nó công bằng.
+Khôi: Bên cô tắt bớt đèn thì bên tôi sáng. Còn tôi tắt bớt thì bên cô sáng. Cái dây này nó công bằng.
 An: Vậy chia ca. Chỗ tôi có trẻ con, tối sợ từ tám giờ đến mười giờ.
 Khôi: Chỗ tôi có bà cụ mổ mắt, cần đèn lúc năm giờ sáng.
 An: Tám đến mười của tôi. Năm giờ của anh. Đừng quên đấy.
@@ -171,7 +171,7 @@ Cô Tuyến: ... Cô nối lại được không?
 Hình: An cắm dây. Đèn không sáng dần mà sáng ngay, như đã chờ sẵn. Giọng Khôi khản đặc, đang đọc số như đọc kinh.
 Âm: Tiếng u trở lại. Khôi đang đếm. Khoảng lặng của An.
 Shot: ECU phích dây; WS ánh sáng tràn sân ga; MCU An; SPLIT bóng Khôi ngồi bệt
-Khôi: Ba nghìn bốn trăm hai, ba nghìn bốn trăm ba. A lô? Cô An à?
+Khôi: Ba nghìn bốn trăm hai, ba nghìn bốn trăm ba. A lô? Cô An đấy à?
 An: Anh đang làm gì đấy?
 Khôi: Giữ ca tám giờ. Cô đi đâu thì đi, đèn trẻ con thì tôi vẫn phải giữ chứ.
 An: Hai đêm rồi mà.

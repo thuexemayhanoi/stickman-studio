@@ -12,7 +12,7 @@ def me_diu_con():
                 skin='#e2b585', blush='#d98e6c', lash=True, sleeve=c, cuff=1.1, trouser='#5d5244', shoe='#4a3b2d', hair_c='#2a211e', gait='HC-MOT-017',
                 wear=[('back', P.baby_back, dict(cloth='#5f7f86')), ('trunk', P.torso, dict(c=c, chest=.056, waist=.044, hip=.056)), ('skirt', P.skirt, dict(c='#6f5a4a', length=.350, top=.052, flare=.084, folds=3, hem='#b0764e')),
                       ('trunk', P.cross_collar, dict(c='#e0cfa6', w=.020)), ('trunk', P.carry_straps, dict(c='#5f7f86')),
-                      ('hair_back', P.side_hair, dict(c='#2a211e', length=.70)), ('hair', P.cap_hair, dict(c='#2a211e', line=48, back=-.12, volume=1.05, part=10)), ('hair', P.bun, dict(c='#2a211e', x=-.98, y=-.30, r=.32, pin='#c79a5a'))])
+                      ('hair_back', P.bun, dict(c='#2a211e', x=-1.02, y=-.30, r=.34, pin='#c79a5a')), ('hair_back', P.side_hair, dict(c='#2a211e', length=.70)), ('hair', P.cap_hair, dict(c='#2a211e', line=48, back=-.12, volume=1.05, part=10))])
 
 
 @asset('HC-CHR-024', 'Dân phố C: thợ mộc, khăn buộc trán, cuộn dây', era='CQ', base='HC-MOT-016',
@@ -143,9 +143,9 @@ def tuyen():
     c = '#5c6f58'
     return dict(build=dict(h=.95, head=.118, neck=.026, torso=.298, thigh=.216, shin=.214, shoulder=.104, hip=.080, arm_w=.040, leg_w=.044, hand=.025, age=.4, long=.94, wide=1.06, jaw=1.00, eye=.98, nose=1.0, brow_w=1.05, lip=1.0),
                 skin='#e6b98d', lash=True, sleeve=c, trouser='#40464e', hem=1.1, shoe='#26262b', hair_c='#3a2c28', gait='HC-MOT-024',
-                wear=[('far_arm', P.arm_ring, dict(side='f', c='#e3d5ae', a=.46, b=.80, w=1.45)), ('trunk', P.torso, dict(c=c, chest=.090, waist=.084, hip=.084, lo=-.14)), ('trunk', P.buttons, dict(c='#c9bf9c', n=4, v=.012, lo=.0)), ('trunk', P.pockets, dict(c='#4f614c', at=((.12, .050), (.12, -.046)), w=.050, h=.046)),
+                wear=[('far_arm', P.arm_ring, dict(side='f', c='#b8862f', a=.46, b=.80, w=1.45)), ('trunk', P.torso, dict(c=c, chest=.090, waist=.084, hip=.084, lo=-.14)), ('trunk', P.buttons, dict(c='#c9bf9c', n=4, v=.012, lo=.0)), ('trunk', P.pockets, dict(c='#4f614c', at=((.12, .050), (.12, -.046)), w=.050, h=.046)),
                       ('collar', P.lapel, dict(c='#6b7f66', inner='#d8c9b0', depth=.24)), ('hair_back', P.side_hair, dict(c='#3a2c28', length=.62, w=.4)), ('hair', P.cap_hair, dict(c='#3a2c28', line=42, back=-.55, volume=1.09, part=14, fringe=.3)),
-                      ('hat', P.ledger, dict(k=1.35)), ('near_arm', P.arm_ring, dict(side='n', c='#e3d5ae', a=.46, b=.80, w=1.45))])
+                      ('hat', P.ledger, dict(k=1.35)), ('near_arm', P.arm_ring, dict(side='n', c='#b8862f', a=.46, b=.80, w=1.45))])
 
 
 @asset('HC-CHR-036', 'Người trú A: áo phao phồng, khăn ống', era='WW3', base='HC-MOT-003', basis='trang phục hư cấu: đồ rét dân thường thời nay')

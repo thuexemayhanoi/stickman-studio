@@ -169,11 +169,20 @@ def long_hair(g, S, c='#241d1c', length=1.6, w=.62, tie=None):
         g.line([S.skull(rear * 1.12, -.62), S.skull(rear * .66, -.70)], S.r * .14, tie)
 
 
+def _behind(S):
+    """1 khi mặt quay ra trước, -1 khi ngoái lại, đi êm qua 0: thứ gắn sau đầu nằm phía đối diện với mặt."""
+    return clamp(S.p['yaw'] / .3, -1., 1.)
+
+
 def bun(g, S, c='#241d1c', x=-.55, y=.95, r=.34, pin=None):
-    q = S.skull(x, y)
+    """Búi tóc. Búi thấp sau gáy (y < .5) phải đặt ở lớp hair_back để khuất sau đầu lúc mặt quay qua."""
+    k = _behind(S)
+    q = S.skull(x * k, y)
     if pin:
-        g.line([S.skull(x - .52, y + .10), S.skull(x + .50, y - .06)], S.r * .085 + g.width, INK)
-        g.line([S.skull(x - .52, y + .10), S.skull(x + .50, y - .06)], S.r * .085, pin)
+        d = 1 if k >= 0 else -1
+        ends = [S.skull(x * k - .52 * d, y + .10), S.skull(x * k + .50 * d, y - .06)]
+        g.line(ends, S.r * .085 + g.width, INK)
+        g.line(ends, S.r * .085, pin)
     g.ellipse(*q, r * S.r, r * S.r * .92, c, rot=S.roll)
 
 
@@ -711,10 +720,9 @@ def pipe(g, S, c='#5a3420', smoke=True):
     g.poly([(bx - r * .20, by - r * .26), (bx + r * .20, by - r * .26), (bx + r * .17, by + r * .16), (bx - r * .02, by + r * .26), (bx - r * .19, by + r * .14)], c, smooth=True)
     g.ellipse(bx, by - r * .24, r * .18, r * .055, '#2a1a12', width=g.width * .6, shade_k=0)
     if smoke and g.detail > .25:
-        for i in range(4):
-            q = (g.t * .28 + i / 4) % 1.
-            g.ellipse(bx + math.sin(g.t * .9 + i * 2.1) * r * .16 * q + s * r * .3 * q * q, by - r * (.4 + 2.1 * q), r * (.07 + .17 * q), r * (.06 + .12 * q), '#e9e4da',
-                      outline=False, shade_k=0, alpha=.34 * math.sin(math.pi * min(1., q * 1.05)))
+        wisp = [(bx + s * r * .55 * q * q + math.sin(q * 5.2 - g.t * 2.1) * r * .20 * q, by - r * (.26 + 1.9 * q)) for q in (i / 11 for i in range(12))]      # một sợi bốc thẳng từ nõ, càng cao càng loãng
+        for n, w, a in ((12, .20, .05), (10, .16, .06), (8, .12, .08), (6, .09, .10), (4, .06, .14)):
+            g.c.drawPath(smooth_path(wisp[:n]), g.stroke_paint('#e9e4da', r * w, a, blur=r * w * .45))
 
 
 def handlebar(g, S, c='#4a2f1f', w=1.):
@@ -1179,7 +1187,7 @@ def turned_flap(g, S, c='#7f93a6', inner='#5f7183', length=.27, u=.08):
 
 
 def bun_tie(g, S, c='#8a5a3a', x=-.24, y=.98):
-    p = S.skull(x, y)
+    p = S.skull(x * _behind(S), y)
     g.line([(p[0] - S.r * .20, p[1] + S.r * .02), (p[0] + S.r * .20, p[1] - S.r * .02)], S.r * .13 + g.width, INK)
     g.line([(p[0] - S.r * .20, p[1] + S.r * .02), (p[0] + S.r * .20, p[1] - S.r * .02)], S.r * .13, c)
 

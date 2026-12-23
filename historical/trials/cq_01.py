@@ -35,7 +35,7 @@ def cho_kho():
     s.shot('WS', on=['LUU', 'TAO'], cam='HC-CAM-005', dur=8.4, lines=[('KE', 'Năm 259 trước Công nguyên, quân Tần vây Hàm Đan. Trong thành, sáng nào cũng có một hàng người đứng chờ thóc.', dict(wait=1.2))])
     s.text('THẺ TRE THÀNH HÀM ĐAN', .7, 'S1-.3', x=100, y=156, size=122, spacing=5, c='#fff3d6', align='left', plate=1.)
     s.text('Kinh thành nước Triệu, năm 259 trước Công nguyên', 1.5, 'S1-.3', x=104, y=248, size=80, c='#fff3d6', align='left')
-    s.shot('MS', on=['NAM', 'NU'], cam='HC-CAM-018', dx=-70, dur=4.6, lines=[('NAM', 'Sao hôm nay mở muộn? Hết rồi phải không?', dict(wait=.5))],
+    s.shot('MS', on=['NAM', 'NU'], cam='HC-CAM-018', dx=-70, dur=4.6, lines=[('NAM', 'Sao hôm nay mở cửa muộn thế? Hết thóc rồi à?', dict(take=1, wait=.5))],
            do=[(.1, 'NAM', 'gesture', 'HC-MOT-039'), ('L0+.6', 'NAM', 'look', 'NU'), ('L0+.9', 'NU', 'face', -1), ('L0+1.2', 'NU', 'look', 'NAM'), ('L0+1.5', 'NU', 'gesture', 'HC-MOT-037')])
     s.shot('MS', on=['LUU', 'TAO'], lines=[('TAO', 'Bà ơi, người ta bảo số trên thẻ là số thóc. Thế số nào là số người?', dict(wait=.2)), ('LUU', 'Số người thì khỏi ghi. Cứ ngoái lại mà đếm.', dict(wait=.4))],
            do=[(0, 'NU', 'face', 1), (0, 'TAO', 'look', (1300, 520)), (.3, 'TAO', 'gesture', 'HC-MOT-030'), ('L0+2.4', 'TAO', 'look', 'LUU'), ('L1', 'LUU', 'look', 'TAO'), ('L1', 'LUU', 'emo', 'HC-MOT-052'), ('L1+1.2', 'TAO', 'gesture', 'HC-MOT-040')], cam='HC-CAM-006', dx=170, dy=-50)

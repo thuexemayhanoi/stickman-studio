@@ -657,7 +657,7 @@ class Renderer:
             if q['drift']:
                 d = q['drift'] * t
                 f = 1 if q['drift'] > 0 else -1
-                x = q['x0'] + (m['x'] + d - q['x0']) % (q['x1'] - q['x0'])
+                x = m['x'] + d if abs(q['drift']) < 12. else q['x0'] + (m['x'] + d - q['x0']) % (q['x1'] - q['x0'])     # hàng nhích từng bước: không ai vòng lại, không ai biến mất giữa hình
                 p = motion.blend(p, motion.gait(motion.info(m['spec']['gait'])['gait'] if m['spec'].get('gait') else {}, abs(d) + m['off'] * 40, motion.height_of(m['spec']) * m['scale']), 1.)
             if q['look']:
                 tx = self.s.actors[q['look']].x_at(t) if isinstance(q['look'], str) else q['look'][0]
@@ -796,31 +796,36 @@ class Renderer:
         """(tham số thêm, phép dời) cho vật cầm: ống nghe áp tai, và điểm cuối dây so với chỗ nắm (x về trước mặt) để dây chạm đúng chỗ trên bối cảnh."""
         ha, el = S.pts['ha_' + side], S.pts['el_' + side]
         rot = math.degrees(math.atan2(ha[1] - el[1], (ha[0] - el[0]) * S.f)) * S.f
-        at, turn, move = ha, rot, None
+        at, turn, move, size = ha, rot, None, 1.
         ear = a.at_ear(S, side, t)
         if ear:
             (x, y), to_rot, k = ear
             q = math.radians(to_rot)
             ex, ey = x + 27 * S.f * math.cos(q), y + 27 * S.f * math.sin(q)
             far = math.hypot(ex - ha[0], ey - ha[1])
-            if k > .99 and 8 < far:                      # tay chưa tới đúng chỗ nắm: xoay ống cho thân ống đi qua lòng bàn tay, không bao giờ rời tay
-                ux, uy = (ex - ha[0]) / far, (ey - ha[1]) / far
-                x, y, to_rot = ex - 27 * ux, ey - 27 * uy, math.degrees(math.atan2(uy * S.f, ux * S.f))
+            if k > .99 and far > 1e-6:                   # tay chưa tới đúng chỗ nắm: xoay ống cho thân ống đi qua lòng bàn tay, không bao giờ rời tay
+                off = (math.degrees(math.atan2((ey - ha[1]) * S.f, (ex - ha[0]) * S.f)) - to_rot + 180) % 360 - 180
+                to_rot += off * (1 - ease((abs(off) - 30) / 60))              # tay sát tai thì hướng tay-tai vô nghĩa: trả dần về góc áp tai, không lộn ngược ống
+                q = math.radians(to_rot)
+                ux, uy = S.f * math.cos(q), S.f * math.sin(q)
+                s = clamp((ex - ha[0]) * ux + (ey - ha[1]) * uy, 6., 60.)     # khoảng từ lòng tay lên loa tai, đo dọc thân ống
+                x, y = ha[0] + (s - 27) * ux, ha[1] + (s - 27) * uy
             at = lerp(ha[0], x, k), lerp(ha[1], y, k)
             turn = rot + ((to_rot - rot + 180) % 360 - 180) * k
             hung = item[1].get('tu')
             if hung:                                    # vừa nhấc khỏi máy: ống từ chỗ treo dọc theo vào tay
                 q = ease((t - max(v for v, _ in a.holds if v <= t + 1e-6)) / .4)
+                size = lerp(TREO, 1., q)
                 at = lerp(hung[0], at[0], q), lerp(hung[1], at[1], q)
                 turn = lerp(-90. * S.f, turn - 360 * round((turn + 90. * S.f) / 360), q)
-            move = ha, rot, at, turn, S.f
+            move = ha, rot, at, turn, S.f, size
         to = None if isinstance(item, str) else item[1].get('day_toi')
         if to is None:
             return {}, move
         if isinstance(to, str):
             to = self.s.bg.marks[to]
         S.pts['day_' + side] = to       # để khung vẽ nhân vật (rig.bounds) phủ hết dây, dây không bị cắt cụt
-        return dict(day=((to[0] - at[0]) * S.f, to[1] - at[1])), move
+        return dict(day=((to[0] - at[0]) * S.f / size, (to[1] - at[1]) / size)), move
 
     def draw_over(self, c, shot, t, cam):
         """Bóng vai người nghe ở tiền cảnh, mờ và tối: cỡ máy qua vai."""
@@ -931,6 +936,9 @@ def revary(spec, seed):
     return out
 
 
+TREO = 1.4      # ống nghe trên máy vẽ to chừng này so với lúc cầm: vừa nhấc thì nhỏ dần về cỡ cầm tay
+
+
 def _held(item, more, move=None):
     pid, opts = (item, {}) if isinstance(item, str) else item
     opts = {k: v for k, v in opts.items() if k not in ('day_toi', 'tai', 'tu')} | more
@@ -938,12 +946,12 @@ def _held(item, more, move=None):
     def fn(g):
         g.c.save()
         if move:                                   # bỏ hệ tọa độ bàn tay, sang hệ của tai
-            ha, rot, at, turn, f = move
+            ha, rot, at, turn, f, size = move
             g.c.scale(f, 1)
             g.c.rotate(-rot)
             g.c.translate(at[0] - ha[0], at[1] - ha[1])
             g.c.rotate(turn)
-            g.c.scale(f, 1)
+            g.c.scale(f * size, size)
         get(pid)(g, held=True, **opts) if get(pid).meta.get('held') else get(pid)(g, **opts)
         g.c.restore()
     return fn

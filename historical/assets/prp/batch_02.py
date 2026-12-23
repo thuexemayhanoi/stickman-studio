@@ -10,6 +10,7 @@ from contextlib import contextmanager
 from ...core.draw import ease, tube
 from ...core.registry import asset
 from ._kit import *
+from .batch_01 import than_ong
 
 TAU = math.tau
 
@@ -1144,20 +1145,21 @@ def giac_day(g, giac):
     elif giac == 'rut':
         q, fall = ease(t / .16), clamp((t - .75) / .34)
         x, y = lerp(home[0], out[0], q), lerp(home[1], out[1], q)
-        x, y, on, rot = lerp(x, rest[0], fall), lerp(y, rest[1], fall * fall), 1. - q, -8 * q - 62 * fall + (14 * math.sin((t - 1.09) * 7) * math.exp(-(t - 1.09) * 2.2) if t > 1.09 else 0)
+        x, y, on, rot = lerp(x, rest[0], fall), lerp(y, rest[1], fall * fall), 1. - q, -8 * q + 98 * fall + (14 * math.sin((t - 1.09) * 7) * math.exp(-(t - 1.09) * 2.2) if t > 1.09 else 0)
     elif giac == 'cam':
         q = ease((t - .9) / .28)
         x, y, on, rot = lerp(out[0], home[0], q) + (2 * math.sin(t * 9) if t < .9 else 0), lerp(out[1], home[1], q), q, -8 * (1 - q)
     else:
         on = clamp(giac)
-        x, y, rot = (home[0], home[1], 0.) if on > .5 else (rest[0], rest[1], -70 + 2 * math.sin(t * 1.7))
+        x, y, rot = (home[0], home[1], 0.) if on > .5 else (rest[0], rest[1], 90 + 2 * math.sin(t * 1.7))
     ink, vo = '#1b1613', '#d9742c'
+    treo = clamp(rot / 90.)                                                                       # phích thả rơi: treo ở đầu dây, chấu chúc xuống
     clip = (-262., 40.)
     a = math.radians(rot)
     tail = x - 20 * math.cos(a), y - 20 * math.sin(a)
     for w, col in ((9., ink), (5.6, '#c8b27a')):                                                 # dây từ tủ sang, qua kẹp tường, tới phích
         g.c.drawPath(S([(-430, -520), (-442, -300), (-424, -60), (-376, 44), (-304, 34), clip], False), g.stroke_paint(col, w))
-        g.c.drawPath(S([clip, ((clip[0] + tail[0]) / 2 - 6, max(clip[1], tail[1]) + 26 * (1 - .5 * on)), tail], False), g.stroke_paint(col, w))
+        g.c.drawPath(S([clip, (lerp((clip[0] + tail[0]) / 2 - 6, tail[0] - 12, treo), lerp(max(clip[1], tail[1]) + 26 * (1 - .5 * on), (clip[1] + tail[1]) / 2 - 16, treo)), tail], False), g.stroke_paint(col, w))
         g.c.drawPath(S([(-96, 84), (-70, 92), (-52, 104), (-34, 88)], False), g.stroke_paint(col, w))
     ob(g, R(clip[0] - 8, clip[1] - 9, 16, 18, 3), ['#8d9599', '#4d5659'], 2.)
     ob(g, R(-128, 71, 34, 26, 5), [shade(vo, .16), shade(vo, -.24)], 2.6)                         # ổ cắm, dính về phía máy
@@ -1216,7 +1218,7 @@ def may_thoai(g, ong=True, rung=0., lat=False, quay=0., day=True, c='#3c464a', c
             g.ellipse(x, y, 3.8, 3.8, '#a9b1b0', outline='#2d3538', width=1.4, shade_k=0)
             g.line([(x - 2.4, y - 1.6), (x + 2.4, y + 1.6)], 1.4, '#2d3538')
     with g.at(1.2 * ring * math.sin(g.t * 71), .8 * ring * math.sin(g.t * 63 + 1)):
-        wall_phone(g, 0, 0, 1., c, ong, ring, lat)
+        wall_phone(g, 0, 0, 1., c, False, ring, lat)
         s = -1 if lat else 1
         g.c.drawPath(R(-58, -90, 116, 176, 12), g.stroke_paint(shade(c, -.72), 2.8))      # viền mực cho nổi khỏi vách
         g.c.drawPath(R(-46, -78, 92, 44, 6), g.stroke_paint(shade(c, -.6), 1.6, .8))
@@ -1228,17 +1230,15 @@ def may_thoai(g, ong=True, rung=0., lat=False, quay=0., day=True, c='#3c464a', c
         g.line([(6 * s + 34 * s, 36), (6 * s + 22 * s, 32)], 4, '#8d9599')
         g.line([(6 * s - 8, 18), (6 * s + 8, 18)], 1.8, '#5b564c', .7)
         if ong:
-            with g.at(0, 0, rot=1.6 * ring * s):
-                g.c.drawPath(S([(-85 * s, -58), (-94 * s, -8), (-85 * s, 46)], False), g.stroke_paint('#7d8a8e', 2.4, .7))
-                for y in (-66, 54):
-                    g.c.drawPath(O(-76 * s, y, 17, 13), g.stroke_paint('#0f1416', 2.4))
+            with g.at(-68 * s, -6, rot=(-90 + 1.6 * ring) * s, scale=1.4 * s, sy=1.4):              # cùng một ống nghe với HC-PRP-026, chỉ to hơn vì còn trên máy
+                than_ong(g)
         g.poly([(18 * s, 58), (44 * s, 54), (46 * s, 84), (20 * s, 87)], '#e6dcc0', width=1.6)       # mẩu giấy dán: giờ thay ca, chữ nguệch ngoạc
         for i in range(3):
             g.line([(23 * s, 65 + i * 6.5), ((40 - i * 4) * s, 62.5 + i * 6.5)], 1.8, '#5b5a66', .85)
         g.line([(30 * s, 54), (37 * s, 59)], 5, '#cfc8a4', .9, cap='butt')
         g.curve([(-50 * s, -28), (-44 * s, -10), (-52 * s, 14)], 2.4, shade(c, .42), .5)       # sơn xước
         if day and ong:                                                            # dây xoắn từ đáy máy về đuôi ống nghe
-            coil(g, (-34 * s, 88), (-77 * s, 64), sag=58., turns=22, r=4.6)
+            coil(g, (-34 * s, 88), (-66 * s, 52), sag=58., turns=22, r=4.6)
         if ring > .1:
             for i in range(2):                                                    # vạch rung hai bên
                 for q in (-1, 1):

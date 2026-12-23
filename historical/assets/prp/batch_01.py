@@ -170,7 +170,7 @@ def giuong_trong(g, giay='duoi', ao=None):
     """Giường khớp vị trí và cỡ giường của HC-BG-001: đặt tại mark 'giuong' là trùm kín giường vẽ sẵn. Mặt đệm cao 96.
     giay: 'duoi' đôi giày xếp ngay ngắn dưới đất sát mép giường | 'tren' đặt trên đệm cạnh chăn | None.
     ao: chỉ vẽ chiếc áo bông vá của chủ giường, không vẽ giường: 'khoac' khoác hờ trên vai người ngồi HC-MOT-005 (gốc giữa hai vai, mặt về +x, tay áo buông không),
-    'phu' như 'khoac' nhưng đầu cảnh còn đang phủ xuống vai trong .55 giây; 'cam' vắt trên cẳng tay (cầm tay); 'gap' gấp vuông (cầm tay hoặc đặt lên chỗ nằm)."""
+    'phu' như 'khoac' nhưng đầu cảnh còn ở tay người đứng sau, .8 giây thì xuống tới vai; 'cam' vắt trên cẳng tay (cầm tay); 'gap' gấp vuông (cầm tay hoặc đặt lên chỗ nằm)."""
     if ao:
         c, va, ink = '#3b7a8c', '#dda63e', '#13262c'
 
@@ -181,9 +181,9 @@ def giuong_trong(g, giay='duoi', ao=None):
                     for sy in (-1, 1):
                         g.line([(-w / 2 + (k + .5) * w / 4, sy * (h / 2 - 3)), (-w / 2 + (k + .5) * w / 4, sy * (h / 2 + 4))], 1.8, '#f3e2b4', .95)
         if ao in ('khoac', 'phu'):
-            u = 1. if ao == 'khoac' else ease(g.t / .55)
+            u = 1. if ao == 'khoac' else ease(g.t / .8)
             tho = .8 * math.sin(g.t * 1.7)
-            with g.at(9 * (1 - u), -24 * (1 - u) + tho, rot=-7 * (1 - u), scale=1 + .10 * (1 - u)):
+            with g.at(-52 * (1 - u), -30 * (1 - u) - 16 * math.sin(math.pi * u) + tho, rot=9 * (1 - u)):      # từ tay người phủ, nhấc qua vai rồi thả xuống
                 lay = 10 * (1 - u) * math.sin(g.t * 14)
                 body = S([(-2, -17), (-24, -9), (-40, 14), (-48, 58), (-55 - lay, 108), (-50 - lay, 121), (-14, 124 + lay * .4), (20 + lay, 119), (27, 78), (31, 34), (33, 6), (20, -8), (8, -13)])
                 ob(g, body, [shade(c, .16), shade(c, -.26)], 3.4, (-10, -20), (0, 124), ink=ink)
@@ -634,7 +634,11 @@ def ong_nghe(g, held=True, day=(148., 74.)):
     a, (dx, dy) = (-30., 9.), day or (10., 150.)
     e = (fwd[0] * dx + down[0] * dy, fwd[1] * dx + down[1] * dy)
     coil(g, a, e, down, 78 + 5 * math.sin(g.t * 1.1) if day else 4, 34 if day else 22)
-    c = '#2f383c'
+    than_ong(g)
+
+
+def than_ong(g, c='#2f383c'):
+    """Thân ống nghe, loa tai về phía x dương. Dùng chung cho ống cầm tay và ống còn treo trên HC-PRP-025."""
     ob(g, S([(-36, -6), (-20, -10), (0, -11), (20, -10), (36, -6), (34, 5), (17, 1), (0, 0), (-17, 1), (-34, 5)]), [shade(c, .28), shade(c, -.2)], 2.6, (0, -11), (0, 6))
     for x, w in ((30, 13), (-30, 12)):
         ob(g, S([(x - w, -4), (x + w, -4), (x + w * .95, 10), (x + w * .6, 17), (x - w * .6, 17), (x - w * .95, 10)]), [shade(c, .2), shade(c, -.3)], 2.6)
