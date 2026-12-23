@@ -1,0 +1,91 @@
+{
+ "nguoi_cham": "tác nhân chấm độc lập, không phải người làm ra tài sản",
+ "cach": "Chấm lại 11 chuyển động, một cú máy, một hiệu ứng sau khi sửa theo lượt 2, xem cùng lệnh kèm khai trong meta. Xem dải khung và khung phóng to ở 640 px; chưa xem trong phim thật, chưa nghe.",
+ "luot": 3,
+ "tom_tat": {
+  "so_ma": 13,
+  "tb_luot3": 78.8,
+  "chan": [],
+  "duoi_70": []
+ },
+ "diem": [
+  {
+   "id": "HC-CAM-042",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Có mối nối phim, đổi người, bàn ghế đứng nguyên, quãng cuối phòng trống: đọc ra năm tháng trôi ngay. Không chớp quá ngưỡng (ô xấu nhất 0%). Toàn bộ ý nằm ở phần kèm (`noi`, `luot`); riêng cú máy chỉ lệch khung vài px mỗi mốc, thiếu phần kèm thì về mức 66 cũ."
+  },
+  {
+   "id": "HC-MOT-078",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Nay ra bày mâm ngay ở cỡ điện thoại: năm bát, lau, úp dần, đậy lồng bàn; vạt áo hết cắm sàn. Lồng bàn đổi chỗ bằng nhảy khung, hai lần mỗi lần 1 khung: từ sau hông lên trên mâm lúc 4,98 s và rơi sập xuống lúc 5,72 s. Chỉ đứng được nhờ phần `canh`; thiếu mâm thì vẫn là người quỳ khua tay (mức 66 cũ)."
+  },
+  {
+   "id": "HC-MOT-107",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Hết clip người ở yên chỗ mới, không còn trượt lùi. Lúc đi mỗi bước chân trụ còn xê 0,04 tới 0,08 thân, váy che gần hết. Cần `kem` move: thiếu thì giậm chân tại chỗ."
+  },
+  {
+   "id": "HC-MOT-130",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Vẫy, chạy, khuỵu thở, vẫy lần nữa: rõ cả chuỗi; bước chạy bám đất, hết clip đứng yên. Cần `kem` move: thiếu thì chạy tại chỗ, chân trượt."
+  },
+  {
+   "id": "HC-MOT-132",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Ba đợt đi rồi khựng, chân bám đất, hết trượt lùi. Ôm khoảng không, cần vali thật; cần `kem` move: thiếu thì bước tại chỗ."
+  },
+  {
+   "id": "HC-MOT-136",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Khuỷu xa nay nằm trên mặt sàn ở cả ba lần dập đầu; ba nhịp lạy đọc rõ. Còn chòm râu lún nhẹ dưới mép sàn khi trán chạm đất."
+  },
+  {
+   "id": "HC-MOT-147",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Lùi từng bước, mắt giữ phía trước, bước bám đất; hết clip đứng yên chỗ mới. Cần `kem` set: thiếu thì bị kéo trượt về chỗ cũ khi clip tan."
+  },
+  {
+   "id": "HC-MOT-148",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Tay xa đã về sau gáy, hết giống thế thủ, bước đều sạch. Mã chưa khai đòn trong `canh` hay `kem`: đứng một mình ở 640 px đọc ra người ôm đầu đi; phải có đòn và người thứ hai trong cảnh."
+  },
+  {
+   "id": "HC-MOT-156",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Lò cò từng ô, có rời đất, có tiếp đất, giơ tay ăn mừng; hết clip đứng yên. Cần `kem` move: thiếu thì nhảy tại chỗ."
+  },
+  {
+   "id": "HC-MOT-157",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Nay ra giày rộng: giày to thô, gót tuột khỏi miệng giày mỗi lần nhấc chân, bước lẹp kẹp. Ở cỡ toàn, giày đen trên quần đen nên gót tuột chỉ vài px; dùng cỡ cận chân hoặc đổi màu giày. `kem` giay chỉ giữ giày to suốt cảnh; bước đi tự có giày to."
+  },
+  {
+   "id": "HC-MOT-181",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Đưa, bước, đưa, bước: đúng phát dọc hàng; chân bám đất gần hết, hết trượt lùi. Cần xấp giấy; cần `kem` move: thiếu thì bước tại chỗ."
+  },
+  {
+   "id": "HC-MOT-224",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Khuỷu không còn che mặt, nắm tay lên đúng mắt từ 3,2 tới 3,9 s và quệt nhẹ: đọc ra lau nước mắt. Khuỷu gần vung từ sau ra trước trong 2 khung lúc 3,1 s, hơi gắt. Không cần phần kèm."
+  },
+  {
+   "id": "HC-VFX-119",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Cò trắng thật, mỏ vàng, viền xanh xám, nhận ra ngay ở 640 px; trời sương sáng chuyển cảnh mềm. Chớp ô xấu nhất 5%, tính cả mức bằng 3 là 17%, đạt. Đàn thưa hơn bản đầu, phần che khung do trời sương làm nhiều hơn do cánh cò."
+  }
+ ]
+}

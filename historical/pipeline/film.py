@@ -84,6 +84,12 @@ class Timeline:
             for ln in c.lines:
                 if ln['t0'] < seg['t0'] - .05 or ln['t1'] > seg['t1'] + .15:
                     out.append(f"{ln['key']}: thoại chồng chuyển cảnh")
+            for ten, dv in c.actors.items():             # động tác khai meta `kem` mà đạo diễn quên lệnh đi cùng: chân trượt, người bật về chỗ cũ
+                co = dict(move=[q[0] for q in dv.moves], face=[q[0] for q in dv.faces], set=[q[0] for q in dv.sets])
+                for t, ma, _ in dv.gestures:
+                    for tk, viec, *_ in registry.get(ma).meta.get('kem', ()) if isinstance(ma, str) else ():
+                        if t + tk < c.dur and not any(abs(q - t - tk) < .35 for q in co.get(viec, [t + tk])):
+                            out.append(f"{c.d['id']} giây {t:.2f}: {ten} diễn {ma} thiếu lệnh {viec!r} ở giây {t + tk:.2f}")
         return out
 
     def at(self, mark):

@@ -144,6 +144,14 @@ class FilmTime(unittest.TestCase):
         for left, right in zip(ends, tl.segments[1:]):
             self.assertAlmostEqual(left, right['at'], places=4)
 
+    def test_missing_companion_command(self):
+        kem = registry.get('HC-MOT-107').meta['kem']
+        for co, loi in ((kem, 0), ((), len(kem))):
+            s = Scene('T1', 'Thử', bg='HC-BG-990', look='trung_tinh').cast('A', 'HC-CHR-901', x=700, face=1, base='HC-MOT-901')
+            s.shot('WS', dur=9., do=[(.5, 'A', 'gesture', 'HC-MOT-107'), *((.5 + t, 'A', *lenh) for t, *lenh in co)])
+            tl = F.Timeline(F.Film('X-01', 'x', 'ALL', [s]), {})
+            self.assertEqual(sum('thiếu lệnh' in q for q in tl.problems()), loi, tl.problems())
+
     def test_score_marks(self):
         tl = F.Timeline(self.film(), {'T1.00.0': dict(dur=1.4), 'T9.00.0': dict(dur=1.4)})
         self.assertAlmostEqual(tl.at('T9'), tl.starts[1])
