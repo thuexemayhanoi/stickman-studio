@@ -101,6 +101,35 @@ Lõi là HC-SFX-001 đến 054. HC-SFX-055 đến 063 là phần mở rộng, d�
 | HC-SFX-090 | Guốc giày trên tuyết khô, lửa nổ tí tách, chuông tay | 7,1 s | không | trường làng mùa đông; `900001` bước, `900002` bếp, `900003` chuông |
 | HC-SFX-091 | Còi tàu xa, dây thừng, hành rơi lăn trên ván | 8,0 s | không | tàu cứu trợ; `900001` còi, `900002` dây, `900003` hành lăn |
 | HC-SFX-092 | Giấy phơi lao xao, giọt nước, máy xúc xa | nền | có | nhà phơi tài liệu, thành phố dọn dẹp ở xa |
+| HC-SFX-093 | Tiếng thở voi, xe đạp cót két, còi báo động | 15,5 s | không | voi ở sân nhà; `seed: 900001` hơi thở, `900002` xe đạp, `900003` còi dân phòng rất xa |
+| HC-SFX-094 | Ván giặt, nước dội, pháo rất xa như ai kê bàn | 7,4 s | không | phòng giặt; `900001` ván, `900002` dội nước, `900003` hai tiếng nặng trên gác |
+| HC-SFX-095 | Còi tàu cảng Mersey, dao dĩa, ấm nước | 11,8 s | không | bếp ở cảng; `900001` còi tàu, `900002` dao dĩa, `900003` ấm nước reo dần |
+| HC-SFX-096 | Rừng đêm, mưa trên mái lá, máy đò | nền | có | lán rừng ban đêm |
+| HC-SFX-097 | Tiếng sáo miệng giả tiếng chim, sáu câu | 11,6 s | không | sáu câu, mỗi 2 s một câu; `900001` có người, `900002` nằm im, `900003` về nhà, `900004` có đồ ăn, `900005` cẩn thận, `900006` ra đi |
+| HC-SFX-098 | Kim giây, mưa, giọng qua loa bàn | nền | có | phòng họp chờ mười một phút; mỗi giây một tích, lời loa không rõ chữ |
+| HC-SFX-099 | Nhịp bánh ray ba tốc độ và tiếng cầu sắt | 24,9 s | không | chậm, vừa, nhanh, rồi qua cầu; `900001` đến `900004` |
+| HC-SFX-100 | Bến cảng yên lặng khi không có tàu và khi có | nền | có | mặc định là bến vắng; `900001` là lúc phà vào |
+| HC-SFX-101 | Gà gáy sớm | 6,0 s | không | một con gần, hai con xa đáp lại |
+| HC-SFX-102 | Chó sủa xa | 5,8 s | không | hai con, đêm hoặc làng xa |
+| HC-SFX-103 | Mưa trên lá và sân đất | nền | có | mưa vừa ngoài sân, vườn, ruộng |
+| HC-SFX-104 | Mưa trên bạt vải | nền | có | trong lều, dưới mái bạt |
+| HC-SFX-105 | Mưa đập cửa kính | nền | có | nghe từ trong phòng |
+| HC-SFX-106 | Sấm rền xa | 7,3 s | không | sấm thật, thấp và tròn, không phải tiếng nổ |
+| HC-SFX-107 | Ếch nhái đồng đêm | nền | có | ruộng, bờ ao ban đêm |
+| HC-SFX-108 | Ve mùa hè | nền | có | trưa hè, dùng nhỏ |
+| HC-SFX-109 | Mương nước chảy | nền | có | mương, suối cạn, rãnh đồng |
+| HC-SFX-110 | Sóng biển vỗ bãi | nền | có | bãi thoải, sóng hiền |
+| HC-SFX-111 | Chim biển | 4,2 s | không | ban ngày ở bờ biển, bến cảng |
+| HC-SFX-112 | Chim sẻ, chào mào ban ngày | nền | có | vườn, sân, phố nhỏ ban ngày |
+| HC-SFX-113 | Ruồi và muỗi vo ve | nền | có | trưa nóng, chỗ bỏ hoang |
+| HC-SFX-114 | Bò rống xa | 6,1 s | không | làng, đồng cỏ |
+| HC-SFX-115 | Vó ngựa đi bước một | 5,4 s | không | một con đi ngang, 18 bước |
+| HC-SFX-116 | Ngựa phì, cựa móng | 3,5 s | không | chuồng ngựa, ngựa đứng chờ |
+| HC-SFX-117 | Lạc đà gầm gừ | 3,7 s | không | đoàn lạc đà nghỉ |
+| HC-SFX-118 | Gió đồng cỏ khô | nền | có | đồng trống, đường xa |
+| HC-SFX-119 | Gió tuyết ngoài vách | nền | có | trong nhà gỗ lúc bão tuyết |
+| HC-SFX-120 | Gió qua bụi tre | nền | có | lũy tre, vườn tre |
+| HC-SFX-121 | Cành thông trút tuyết | 3,2 s | không | rừng thông im, tuyết trút một lần |
 
 ## Nhạc
 
