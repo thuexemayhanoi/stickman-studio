@@ -107,3 +107,140 @@ SFX,Gió qua bụi tre,WW1-02,HC-SFX-120
 SFX,Gió qua bụi tre,WW2-01,HC-SFX-120
 SFX,Cành thông trút tuyết,WW1-03,HC-SFX-121
 SFX,Cành thông trút tuyết,WW2-06,HC-SFX-121
+SFX,Bút lông trên thẻ gỗ,CQ-03,HC-SFX-122
+SFX,Bút lông trên thẻ gỗ,CQ-04,HC-SFX-122
+SFX,Bút lông trên thẻ gỗ,CQ-05,HC-SFX-122
+SFX,Bút lông trên thẻ gỗ,MED-03,HC-SFX-122
+SFX,Bút lông trên thẻ gỗ,WW1-07,HC-SFX-122
+SFX,Mài mực,CQ-05,HC-SFX-123
+SFX,Mài mực,MED-03,HC-SFX-123
+SFX,Mài mực,WW1-07,HC-SFX-123
+SFX,Lật trang giấy,MED-04,HC-SFX-124
+SFX,Lật trang giấy,MED-06,HC-SFX-124
+SFX,Lật trang giấy,WW1-02,HC-SFX-124
+SFX,Lật trang giấy,WW1-08,HC-SFX-124
+SFX,Lật trang giấy,WW2-03,HC-SFX-124
+SFX,Lật trang giấy,WW2-08,HC-SFX-124
+SFX,Lật trang giấy,WW2-09,HC-SFX-124
+SFX,Lật trang giấy,WW2-12,HC-SFX-124
+SFX,Lật trang giấy,WW3-03,HC-SFX-124
+SFX,Mở cuộn giấy,MED-03,HC-SFX-125
+SFX,Mở cuộn giấy,MED-06,HC-SFX-125
+SFX,Mở cuộn giấy,WW1-07,HC-SFX-125
+SFX,Mở cuộn giấy,WW3-05,HC-SFX-125
+SFX,Đũa bát bữa cơm,CQ-01,HC-SFX-126
+SFX,Đũa bát bữa cơm,CQ-03,HC-SFX-126
+SFX,Đũa bát bữa cơm,CQ-04,HC-SFX-126
+SFX,Đũa bát bữa cơm,MED-02,HC-SFX-126
+SFX,Đũa bát bữa cơm,WW1-02,HC-SFX-126
+SFX,Đũa bát bữa cơm,WW2-02,HC-SFX-126
+SFX,Thìa và bát sắt,WW1-01,HC-SFX-127
+SFX,Thìa và bát sắt,WW1-04,HC-SFX-127
+SFX,Thìa và bát sắt,WW2-01,HC-SFX-127
+SFX,Thìa và bát sắt,WW2-03,HC-SFX-127
+SFX,Thìa và bát sắt,WW2-07,HC-SFX-127
+SFX,Nồi sôi lục bục,CQ-01,HC-SFX-128
+SFX,Nồi sôi lục bục,MED-03,HC-SFX-128
+SFX,Nồi sôi lục bục,MED-04,HC-SFX-128
+SFX,Nồi sôi lục bục,MED-06,HC-SFX-128
+SFX,Nồi sôi lục bục,WW1-01,HC-SFX-128
+SFX,Nồi sôi lục bục,WW1-03,HC-SFX-128
+SFX,Nồi sôi lục bục,WW2-05,HC-SFX-128
+SFX,Sáo diều trên gió,MED-01,HC-SFX-129
+SFX,Rót nước vào bát,CQ-02,HC-SFX-130
+SFX,Rót nước vào bát,CQ-06,HC-SFX-130
+SFX,Rót nước vào bát,MED-05,HC-SFX-130
+SFX,Rót nước vào bát,MED-08,HC-SFX-130
+SFX,Rót nước vào bát,WW1-04,HC-SFX-130
+SFX,Rót nước vào bát,WW3-03,HC-SFX-130
+SFX,Bếp củi cháy,CQ-01,HC-SFX-131
+SFX,Bếp củi cháy,MED-02,HC-SFX-131
+SFX,Bếp củi cháy,MED-07,HC-SFX-131
+SFX,Bếp củi cháy,WW1-01,HC-SFX-131
+SFX,Bếp củi cháy,WW1-03,HC-SFX-131
+SFX,Bếp củi cháy,WW1-05,HC-SFX-131
+SFX,Bếp củi cháy,WW2-06,HC-SFX-131
+SFX,Bếp củi cháy,WW2-10,HC-SFX-131
+SFX,Quẹt diêm,WW1-01,HC-SFX-132
+SFX,Quẹt diêm,WW1-03,HC-SFX-132
+SFX,Quẹt diêm,WW3-01,HC-SFX-132
+SFX,Quẹt diêm,WW3-02,HC-SFX-132
+SFX,Chổi quét sân,CQ-01,HC-SFX-133
+SFX,Chổi quét sân,CQ-02,HC-SFX-133
+SFX,Chổi quét sân,MED-02,HC-SFX-133
+SFX,Chổi quét sân,MED-03,HC-SFX-133
+SFX,Khung cửi dệt đều,CQ-03,HC-SFX-134
+SFX,Khung cửi dệt đều,MED-07,HC-SFX-134
+SFX,"Kim xuyên vải, kéo chỉ",CQ-03,HC-SFX-135
+SFX,"Kim xuyên vải, kéo chỉ",MED-02,HC-SFX-135
+SFX,"Kim xuyên vải, kéo chỉ",WW1-01,HC-SFX-135
+SFX,"Kim xuyên vải, kéo chỉ",WW2-05,HC-SFX-135
+SFX,"Kim xuyên vải, kéo chỉ",WW2-10,HC-SFX-135
+SFX,"Kim xuyên vải, kéo chỉ",WW2-11,HC-SFX-135
+SFX,Kéo cắt vải,WW1-05,HC-SFX-136
+SFX,Kéo cắt vải,WW2-02,HC-SFX-136
+SFX,Kéo cắt vải,WW2-05,HC-SFX-136
+SFX,Kéo cắt vải,WW2-08,HC-SFX-136
+SFX,Kéo cắt vải,WW2-11,HC-SFX-136
+SFX,Đục đồng gõ đều,CQ-02,HC-SFX-137
+SFX,Đục đồng gõ đều,CQ-04,HC-SFX-137
+SFX,Đục đồng gõ đều,MED-04,HC-SFX-137
+SFX,Đục đồng gõ đều,WW2-06,HC-SFX-137
+SFX,Búa đóng đinh gỗ,WW1-05,HC-SFX-138
+SFX,Búa đóng đinh gỗ,WW1-07,HC-SFX-138
+SFX,Búa đóng đinh gỗ,WW2-03,HC-SFX-138
+SFX,Búa đóng đinh gỗ,WW2-06,HC-SFX-138
+SFX,Búa đóng đinh gỗ,WW2-11,HC-SFX-138
+SFX,Búa đóng đinh gỗ,WW3-05,HC-SFX-138
+SFX,Xẻng xúc đất,MED-04,HC-SFX-139
+SFX,Xẻng xúc đất,WW1-04,HC-SFX-139
+SFX,Xẻng xúc đất,WW1-07,HC-SFX-139
+SFX,Xẻng xúc đất,WW2-03,HC-SFX-139
+SFX,Xẻng xúc đất,WW2-08,HC-SFX-139
+SFX,Bay trát vữa,MED-06,HC-SFX-140
+SFX,Bay trát vữa,WW1-02,HC-SFX-140
+SFX,"Bấc đèn xèo, nến lụp bụp",CQ-01,HC-SFX-141
+SFX,"Bấc đèn xèo, nến lụp bụp",CQ-05,HC-SFX-141
+SFX,"Bấc đèn xèo, nến lụp bụp",CQ-06,HC-SFX-141
+SFX,"Bấc đèn xèo, nến lụp bụp",MED-06,HC-SFX-141
+SFX,"Bấc đèn xèo, nến lụp bụp",MED-08,HC-SFX-141
+SFX,"Bấc đèn xèo, nến lụp bụp",WW1-03,HC-SFX-141
+SFX,Máy chữ,WW1-01,HC-SFX-142
+SFX,Máy chữ,WW1-08,HC-SFX-142
+SFX,Máy chữ,WW2-06,HC-SFX-142
+SFX,Máy chữ,WW2-08,HC-SFX-142
+SFX,Dấu nện liên tục,WW2-02,HC-SFX-143
+SFX,Dấu nện liên tục,WW2-06,HC-SFX-143
+SFX,Dấu nện liên tục,WW2-11,HC-SFX-143
+SFX,Dấu nện liên tục,WW3-02,HC-SFX-143
+SFX,Phấn viết bảng,WW2-02,HC-SFX-144
+SFX,Phấn viết bảng,WW2-05,HC-SFX-144
+SFX,Phấn viết bảng,WW2-06,HC-SFX-144
+SFX,Phấn viết bảng,WW3-01,HC-SFX-144
+SFX,Phấn viết bảng,WW3-04,HC-SFX-144
+SFX,Phấn viết bảng,WW3-05,HC-SFX-144
+SFX,Bút chì và cục tẩy,WW1-05,HC-SFX-145
+SFX,Bút chì và cục tẩy,WW1-08,HC-SFX-145
+SFX,Bút chì và cục tẩy,WW2-01,HC-SFX-145
+SFX,Bút chì và cục tẩy,WW2-03,HC-SFX-145
+SFX,Bút chì và cục tẩy,WW2-08,HC-SFX-145
+SFX,Bút chì và cục tẩy,WW3-02,HC-SFX-145
+SFX,Gầu nước và ròng rọc,CQ-05,HC-SFX-146
+SFX,Gầu nước và ròng rọc,WW2-01,HC-SFX-146
+SFX,Gầu nước và ròng rọc,WW2-02,HC-SFX-146
+SFX,Nước đổ vào chậu,CQ-03,HC-SFX-147
+SFX,Nước đổ vào chậu,MED-08,HC-SFX-147
+SFX,Nước đổ vào chậu,WW1-03,HC-SFX-147
+SFX,Nước đổ vào chậu,WW2-01,HC-SFX-147
+SFX,Nước đổ vào chậu,WW2-10,HC-SFX-147
+SFX,Đồng tiền rơi và xoay,CQ-06,HC-SFX-148
+SFX,Đồng tiền rơi và xoay,WW1-01,HC-SFX-148
+SFX,Đồng tiền rơi và xoay,WW1-07,HC-SFX-148
+SFX,Đồng tiền rơi và xoay,WW2-02,HC-SFX-148
+SFX,Đậu rơi và lăn trên ván,MED-01,HC-SFX-149
+SFX,Đậu rơi và lăn trên ván,MED-08,HC-SFX-149
+SFX,Đậu rơi và lăn trên ván,WW2-07,HC-SFX-149
+SFX,Đậu rơi và lăn trên ván,WW3-05,HC-SFX-149
+SFX,Cân đòn,WW1-03,HC-SFX-150
+SFX,Cân đòn,WW1-05,HC-SFX-150
+SFX,Cân đòn,WW2-12,HC-SFX-150

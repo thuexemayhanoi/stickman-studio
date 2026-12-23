@@ -130,6 +130,35 @@ Lõi là HC-SFX-001 đến 054. HC-SFX-055 đến 063 là phần mở rộng, d�
 | HC-SFX-119 | Gió tuyết ngoài vách | nền | có | trong nhà gỗ lúc bão tuyết |
 | HC-SFX-120 | Gió qua bụi tre | nền | có | lũy tre, vườn tre |
 | HC-SFX-121 | Cành thông trút tuyết | 3,2 s | không | rừng thông im, tuyết trút một lần |
+| HC-SFX-122 | Bút lông trên thẻ gỗ | 3,2 s | không | viết trên thẻ, nét ngắn nét dài |
+| HC-SFX-123 | Mài mực | 4,2 s | không | trước khi viết, nhịp vòng tròn đều |
+| HC-SFX-124 | Lật trang giấy | 0,9 s | không | lật một trang sách hoặc sổ |
+| HC-SFX-125 | Mở cuộn giấy | 3,1 s | không | mở thư cuộn, bản đồ, kinh |
+| HC-SFX-126 | Đũa bát bữa cơm | 4,2 s | không | bữa cơm có vài người |
+| HC-SFX-127 | Thìa và bát sắt | 3,0 s | không | bữa ăn ở lán, bếp chung |
+| HC-SFX-128 | Nồi sôi lục bục | nền | có | nồi cháo, nồi canh, vung nảy |
+| HC-SFX-129 | Sáo diều trên gió | 9,6 s | không | tiếng ngân rất cao và xa, dễ bị tưởng là tiếng ma |
+| HC-SFX-130 | Rót nước vào bát | 2,8 s | không | rót nước, rót trà |
+| HC-SFX-131 | Bếp củi cháy | nền | có | bếp trong nhà, lò gạch, lửa nhỏ |
+| HC-SFX-132 | Quẹt diêm | 2,1 s | không | châm đèn, mồi thuốc |
+| HC-SFX-133 | Chổi quét sân | 4,5 s | không | sáu nhát chổi |
+| HC-SFX-134 | Khung cửi dệt đều | nền | có | nhà dệt, nền dưới thoại, 50 nhịp một phút |
+| HC-SFX-135 | Kim xuyên vải, kéo chỉ | 3,3 s | không | ba mũi khâu |
+| HC-SFX-136 | Kéo cắt vải | 2,2 s | không | năm nhát kéo |
+| HC-SFX-137 | Đục đồng gõ đều | 4,6 s | không | khắc tên lên đồng, mười một nhát |
+| HC-SFX-138 | Búa đóng đinh gỗ | 2,4 s | không | sáu nhát, đinh ngập dần |
+| HC-SFX-139 | Xẻng xúc đất | 3,8 s | không | hai xẻng |
+| HC-SFX-140 | Bay trát vữa | 3,1 s | không | trát tường, gõ gạch |
+| HC-SFX-141 | Bấc đèn xèo, nến lụp bụp | nền | có | đêm bên đèn dầu hoặc nến |
+| HC-SFX-142 | Máy chữ | 4,7 s | không | một dòng chữ, chuông và đẩy bàn trượt |
+| HC-SFX-143 | Dấu nện liên tục | nền | có | phòng giấy tờ, một người gần hai người xa |
+| HC-SFX-144 | Phấn viết bảng | 3,9 s | không | lớp học, bảng tin |
+| HC-SFX-145 | Bút chì và cục tẩy | 4,2 s | không | viết rồi tẩy, dùng gần |
+| HC-SFX-146 | Gầu nước và ròng rọc | 5,0 s | không | thả gầu, chạm nước, kéo lên |
+| HC-SFX-147 | Nước đổ vào chậu | 2,9 s | không | đổ chậu, dội rửa |
+| HC-SFX-148 | Đồng tiền rơi và xoay | 3,8 s | không | rơi, nảy, xoay lâu rồi nằm xuống |
+| HC-SFX-149 | Đậu rơi và lăn trên ván | 2,4 s | không | đậu, gạo, hạt lăn trên ván |
+| HC-SFX-150 | Cân đòn | 3,6 s | không | cân hàng, đòn đảo rồi đứng |
 
 ## Nhạc
 
