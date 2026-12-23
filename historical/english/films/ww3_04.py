@@ -1058,8 +1058,8 @@ def s28():
     s.shot('WS', on=None, at=(940, 560, 1.12), lines=[('QUINN', "What are you staring at? I came to visit, and it doesn't stop here! Do I have to wave as well?", dict(wait=.8, space='yard'))], do=[(.6, 'WREN', 'gesture', 'HC-MOT-039'), (.4, 'BLUE', 'emo', 'HC-MOT-052'), (.3, 'TOBY', 'gesture', 'HC-MOT-039'), ('L0+2', 'WREN', 'emo', 'HC-MOT-059'), ('L0e', 'WREN', 'emo', 'HC-MOT-052')], sfx=[(.1, 'HC-SFX-099', -5, 0, 6.), (.2, 'HC-SFX-952', -5)], post=.7)
     s.hush('MCU', 'WREN', 2.8, emo='smile', do=[(0, 'WREN', 'look', (300, 520))])
     s.shot('WS', on=None, at=(960, 500, 1.02), lines=[('KE', "Four seconds. Then it was gone. And this time, it didn't come round again.", dict(wait=.8))], do=[(.2, k, 'look', (200, 560)) for k in ('WREN', 'TOBY', 'BLUE')] + [(.2, k, 'face', -1) for k in ('WREN', 'TOBY', 'BLUE')], cam=PULL, post=7.6)
-    s.text('THE END', 'E-5.6', 'E', y=890, size=96, spacing=8, plate=.6)
-    s.text('Entirely fictional. AI-generated voices.', 'E-5.2', 'E', y=970, size=46, c='#efe2c8')
+    s.text('THE END', 'E-5.6', 'E', y=210, size=96, spacing=8, plate=.6)
+    s.text('Entirely fictional. AI-generated voices.', 'E-5.2', 'E', y=290, size=46, c='#efe2c8')
     return dress(s, TOBY=1)
 
 

@@ -9,8 +9,10 @@ import numpy as np
 from ...assets.bg.batch_07 import contact, mat_nuoc, may_mem, nen_troi, stars
 from ...assets.chr import kit_nguoi as K
 from ...assets.chr.kit_nguoi import hai_quan
+from ...assets.mot.kit_dien import Fv, Nv, chan, k as key, lap
 from ...audio import dsp
 from ...audio.foley import modal, secs, shot
+from ...core import motion
 from ...core.draw import shade
 from ...core.registry import asset, get
 from ...core.stage import _do
@@ -60,6 +62,19 @@ def marsh():
 @asset('HC-CHR-991', 'The Mayor without his speech', era='WW3', basis='HC-CHR-151 (2)')
 def mayor_bare():
     return chr_('HC-CHR-151', 2, drop=('to_dien_van',))
+
+
+@asset('HC-MOT-991', 'Both hands behind the back, and kept there', era='WW3', who='HC-CHR-919', basis='the first pose of HC-MOT-131, held')
+def hands_behind():
+    back = {**Nv(-.032, -.198, 0, 'fist', -1), **Fv(-.022, -.198, 0, 'fist', -1)}
+    return lap(6., key(0, back, chan((-.045,), (.050,)), lean=-1, bend=0, neck=5, shrug=.25, breath=0, rx=0), key(1.6, breath=.8, shrug=.45), key(3.1, breath=-.5, rx=-.008, shrug=.2), key(4.4, breath=.7, rx=.006, shrug=.4), key(5.2, breath=0, rx=0))
+
+
+@asset('HC-MOT-992', 'On a very low chair, both hands behind the back', era='WW3', who='HC-CHR-919', basis='HC-MOT-007 with the arms of HC-MOT-991')
+def low_hands_behind():
+    q = {a: v for a, v in motion.sample('HC-MOT-007', 0.).items() if a[0] not in 'nf' and a not in ('hn', 'hf')}
+    back = {**Nv(-.032, -.198, 0, 'fist', -1), **Fv(-.022, -.198, 0, 'fist', -1)}
+    return lap(6., key(0, {**q, **back}, breath=0), key(3., breath=.8), key(4.6, breath=-.4))
 
 
 # ================================================================ things
@@ -156,9 +171,9 @@ def ledger(g, held=True, rot=-30.):
 
 
 @asset('HC-PRP-997', 'A rope from hand to hand', era='WW3', basis='made for this film', w=1500, h=80)
-def rope(g, w=1400, sag=26., jerk=6.):
+def rope(g, w=1400, sag=26., jerk=6., low=0.):
     n = 40
-    p = [(-w / 2 + w * i / n, sag * math.sin(math.pi * i / n) + jerk * math.sin(g.t * 3.1 + i * .5) * math.sin(math.pi * i / n)) for i in range(n + 1)]
+    p = [(-w / 2 + w * i / n, sag * math.sin(math.pi * i / n) + jerk * math.sin(g.t * 3.1 + i * .5) * math.sin(math.pi * i / n) + low * (1 - i / n) ** 3) for i in range(n + 1)]
     g.line(p, 15, INK)
     g.line(p, 9, '#c9a062')
     for i in range(0, n, 1):
@@ -527,7 +542,7 @@ KIND = dict(DOT=0, GRUBB=1, MAYOR=2, PILOT=3, BAKER=4, TALLY=6, NET=7, MIDWIFE=8
 SEA, BIRDS, WIND, STEPS, PEN, PAGE, CHALK = 'HC-SFX-110', 'HC-SFX-111', 'HC-SFX-002', 'HC-SFX-039', 'HC-SFX-004', 'HC-SFX-124', 'HC-SFX-144'
 WALTZ, LINK, YEARS, LIGHT, EMPTY, HOLD, NAMES, BED = 'HC-MUS-060', 'HC-MUS-078', 'HC-MUS-079', 'HC-MUS-068', 'HC-MUS-069', 'HC-MUS-067', 'HC-MUS-080', 'HC-MUS-066'
 TENSE = 'HC-MUS-076'
-HIDE, SQUAT, WALK, SLOW = 'HC-MOT-131', 'HC-MOT-007', 'HC-MOT-017', 'HC-MOT-018'
+HIDE, SQUAT, WALK, SLOW = 'HC-MOT-991', 'HC-MOT-007', 'HC-MOT-017', 'HC-MOT-018'
 FULL = dict(on=None, at=(960, 540, 1.))
 
 
@@ -660,14 +675,14 @@ def s9():
     s = Sc('S9', 'The jar', 'HC-BG-031', 'ww1_van_phong', 'room', bg_opts=dict(hoc=False)).amb('HC-SFX-131', -8).amb(SEA, -16)
     s.who('MARSH', MARSH, 860, 1, 'stand', V['MARSH'])
     s.prop('HC-PRP-998', 1040, 896, z=6, full=0.)
-    s.tell("Mr. Penny's rice came out of a jar in Miss Marsh's kitchen. On the thirteenth night, she put her hand in and touched the bottom.", 'MS', at=(960, 720, 1.7), do=[(0, 'MARSH', 'look', (1040, 760)), (2.6, 'MARSH', 'base', 'squat'), (5., 'MARSH', 'emo', 'HC-MOT-054')], sfx=[(5.2, 'HC-SFX-118', -14, 0, 1.4)], post=.6)
-    s.tell('So Mr. Penny was finished. She put on her coat, and went to take down the book.', 'CU', on='MARSH', do=[(0, 'MARSH', 'base', 'stand')], post=.6)
+    s.tell("Mr. Penny's rice came out of a jar in Miss Marsh's kitchen. On the thirteenth night, she put her hand in and touched the bottom.", 'MS', at=(960, 720, 1.7), do=[(0, 'MARSH', 'look', (1040, 760)), (2.6, 'MARSH', 'base', SQUAT), (5., 'MARSH', 'emo', 'HC-MOT-054')], sfx=[(5.2, 'HC-SFX-118', -14, 0, 1.4)], post=.6)
+    s.tell('So Mr. Penny was finished. She put on her coat, and went to take down the book.', 'CU', on='MARSH', do=[(0, 'MARSH', 'base', 'HC-MOT-010')], post=.6)
     s.music(EMPTY, -5, t0='S0+4', fade_in=1.5, fade_out=2.)
     return s.cut('lights')
 
 
 def s10():
-    s = school('S10', 'Twenty bags', look='ww3_ga_dem', bao_gao=20, gio='dem', cua='dong')
+    s = school('S10', 'Twenty bags', bao_gao=20, gio='dem', cua='dong')
     s.who('MARSH', MARSH, 560, 1, 'stand', V['MARSH'])
     s.tell('She had put out ten bags. There were twenty.', 'WS', at=(960, 560, 1.1), do=[(0, 'MARSH', 'move', 850, dict(dur=2.6, gait=WALK)), (2.8, 'MARSH', 'emo', 'HC-MOT-059')], sfx=[(.1, STEPS, -6, 0, 2.6)], wait=2.6, post=.7)
     s.tell('Every one of them had a piece of paper on it.', 'MS', on='MARSH', do=[(.2, 'MARSH', 'look', (1000, 860)), (.8, 'MARSH', 'gesture', 'HC-MOT-036')])
@@ -702,13 +717,13 @@ def s12():
 
 
 def s13():
-    s = quay('S13', 'Not in the book', gio='dem', look='ww3_ga_dem', mo='mo')
+    s = quay('S13', 'Not in the book', gio='dem', mo='mo')
     folk(s, ('GRUBB', 1040, -1), ('DOT', 1210, -1), ('NET', 870, -1), ('HOBB', 1370, -1), ('KEEPER', 1540, -1), ('BAKER', 1700, -1))
     s.who('BOY', KID, 700, 1, 'HC-MOT-010', y=906)
     s.q['BOY'] = 9
-    s.prop('HC-PRP-997', 1230, 706, z=8, w=1080, sag=20.)
+    s.prop('HC-PRP-997', 1230, 706, z=8, w=1080, sag=20., low=74.)
     s.vfx('HC-VFX-012', 500, 600, z=-70)
-    s.vfx('HC-VFX-034', 960, 900, z=60)
+    s.vfx('HC-VFX-004', 0, 0, z=60, screen=True)
     s.amb('HC-SFX-105', -5).amb('HC-SFX-054', -6).amb(WIND, -1)
     pull = [(0, k, 'base', 'HC-MOT-011') for k in ('GRUBB', 'DOT', 'NET', 'HOBB', 'KEEPER', 'BAKER')]
     s.tell('In the seventh month, the war came close enough to hear. The sea threw broken boats at the houses. The lower street went under.', 'WS', at=(1000, 560, 1.08), do=pull + [(0, 'BOY', 'emo', 'HC-MOT-057')], sfx=[(.4, 'HC-SFX-106', -4), (4.4, 'HC-SFX-106', -7)])
@@ -745,7 +760,8 @@ def s15():
 def s16():
     s = Sc('S16', 'Telling the blackboard', 'HC-BG-096', 'ww1_van_phong', 'hall', bg_opts=dict(lua=True, ghe_trong=0, gio='toi')).amb('HC-SFX-020', -8)
     s.who('MARSH', MARSH, 420, -1, 'stand', V['MARSH'])
-    s.talk(('MARSH', 'Ladies and gentlemen. Mr. Penny is not... Mr. Penny has never quite...', dict(emo='worried', frame='MS', on='MARSH', wait=1., post=1.)), ('MARSH', "Oh, for heaven's sake. I can't even tell the blackboard.", dict(emo='tired', frame='MCU', act='sigh', post=1.)), wide=None)
+    s.shot('MS', on=None, at=(330, 640, 1.65), lines=[('MARSH', 'Ladies and gentlemen. Mr. Penny is not... Mr. Penny has never quite...', dict(wait=1.))], do=[(0, 'MARSH', 'emo', 'HC-MOT-056'), (0, 'MARSH', 'look', (90, 420))], post=1.)
+    s.shot('MCU', on=None, at=(360, 560, 2.3), lines=[('MARSH', "Oh, for heaven's sake. I can't even tell the blackboard.", dict(wait=.5))], do=[(0, 'MARSH', 'emo', 'HC-MOT-060'), (.1, 'MARSH', 'gesture', 'HC-MOT-041')], post=1.)
     return s.cut('ripple')
 
 
@@ -806,9 +822,9 @@ def s21():
     s.prop('HC-PRP-999', 1010, 896, z=8, n=4)
     s.music(WALTZ, -4, fade_in=1., fade_out=2.)
     s.tell('He put the tiles on upside down. The first time it rained, it rained in arithmetic.', 'WS', at=(1000, 580, 1.12), do=[(.6, 'PENNY', 'gesture', 'HC-MOT-046'), (3.4, 'PENNY', 'gesture', 'HC-MOT-046')], sfx=[(.7, 'HC-SFX-162', -10), (3.5, 'HC-SFX-162', -10)])
-    s.talk(('GRUBB', "You lent rice to a whole town, and you can't put on a tile?", dict(emo='angry', to='PENNY')), ('PENNY', 'I was more on the... paper side.', dict(emo='worried', to='GRUBB', frame='MCU')), wide='MS')
+    s.talk(('GRUBB', "You lent rice to a whole town, and you can't put on a tile?", dict(emo='angry', to='PENNY')), ('PENNY', 'I was more on the... paper side.', dict(emo='worried', to='GRUBB', frame='MCU')), wide='MS', over=False)
     s.tell('At noon, six houses sent up lunch. He wrapped what was left in a handkerchief, twice, like a man who has been hungry for a long time.', 'MS', on='PENNY', do=[(0, 'PENNY', 'emo', 'HC-MOT-054'), (1.4, 'PENNY', 'gesture', 'HC-MOT-035')])
-    s.talk(('GRUBB', "Hold on tight. If you fall off, I won't know who to thank.", dict(emo='worried', to='PENNY', frame='MCU', wait=.7, post=.7)), wide=None)
+    s.talk(('GRUBB', "Hold on tight. If you fall off, I won't know who to thank.", dict(emo='worried', to='PENNY', frame='MCU', wait=.7, post=.7)), wide=None, over=False)
     return done(s)
 
 
@@ -821,13 +837,13 @@ def s22():
         s.q[k] = (2, 7, 11, 13, 19)[i]
     s.vfx('HC-VFX-995', 0, 0, z=40)
     s.tell("He couldn't swim, either. So he stood in the water with twelve children, and learned it one page ahead of them.", 'WS', at=(940, 560, 1.1), do=[(0, 'PENNY', 'emo', 'HC-MOT-057')])
-    s.talk(('TALLY', 'Three points for swimming, Mr. Penny.', dict(emo='calm', to='PENNY', act='write')), ('PENNY', 'Out of what?', dict(emo='smile', to='TALLY', frame='MCU')), ('TALLY', 'A hundred. But yesterday it was two.', dict(emo='smile', to='PENNY', frame='MCU')), ('PENNY', "In twenty years, nobody's ever given me a better mark than the day before.", dict(emo='tender', to='TALLY', frame='CU', wait=.8, post=1.3)), wide='MS')
+    s.talk(('TALLY', 'Three points for swimming, Mr. Penny.', dict(emo='calm', to='PENNY', act='write')), ('PENNY', 'Out of what?', dict(emo='smile', to='TALLY', frame='MCU')), ('TALLY', 'A hundred. But yesterday it was two.', dict(emo='smile', to='PENNY', frame='MCU')), ('PENNY', "In twenty years, nobody's ever given me a better mark than the day before.", dict(emo='tender', to='TALLY', frame='CU', wait=.8, post=1.3)), wide='MS', over=False)
     s.music(BED, -5, fade_in=1., fade_out=2.)
     return done(s)
 
 
 def s23():
-    s = Sc('S23', 'Only getting some air', 'HC-BG-994', 'ww3_ga_dem', 'yard', bg_opts=dict(dem=True, opened=.8, late=1.)).amb('HC-SFX-021', -8).amb(SEA, -10)
+    s = Sc('S23', 'Only getting some air', 'HC-BG-994', 'trung_tinh', 'yard', bg_opts=dict(dem=True, opened=.8, late=1.)).amb('HC-SFX-021', -8).amb(SEA, -10)
     folk(s, ('GRUBB', 330, -1), ('DOT', 840, -1), ('EGGS', 1330, -1))
     s.who('PENNY', PENNYCASE, -40, 1, 'stand', V['PENNY'])
     s.music(WALTZ, -6, fade_in=1.5, fade_out=2.)
@@ -841,7 +857,7 @@ def s23():
 
 
 def s24():
-    s = Sc('S24', 'The first page', 'HC-BG-991', 'ww3_ga_dem', 'outdoor').amb(SEA, -4)
+    s = Sc('S24', 'The first page', 'HC-BG-991', 'trung_tinh', 'outdoor').amb(SEA, -4)
     s.who('PENNY', PENNYCASE, 1000, 1, 'stand', V['PENNY'], hold={'n': 'HC-PRP-993'}).who('MARSH', MARSH, 330, 1, 'stand', V['MARSH'], hold={'n': 'HC-PRP-995'})
     s.prop('HC-PRP-993', 1230, 884, z=-4, n=4, held=False, t0='S5')
     s.tell("When he reached the ferry, he was carrying a suitcase, a pair of shoes, a cod, six eggs and a woolly hat. He didn't have a hand left for the rail.", 'WS', at=(960, 540, 1.06), do=[(.3, 'PENNY', 'move', 1140, dict(dur=3., gait=SLOW)), (6., 'PENNY', 'gesture', 'HC-MOT-041')], post=.4)
@@ -861,7 +877,7 @@ def s25():
     s.prop('HC-PRP-992', 800, 896, z=-6).prop('HC-PRP-992', 1110, 896, z=-6, flip=True, c='#c0603f')
     s.who('MARSH', MARSH, 806, 1, SQUAT, V['MARSH']).who('PENNY', PENNY, 1104, -1, SQUAT, V['PENNY'], hold={'n': ('HC-PRP-995', dict(rot=30.))})
     s.tell('They read the book until it was light. Every promise that had been made to him. And every one of them, kept.', 'WS', at=(960, 600, 1.2))
-    s.talk(('PENNY', 'I keep thinking that I would like to have met him.', dict(emo='tender', to='MARSH', frame='MCU', wait=.6, post=.8)), ('PENNY', "There's a name missing. The first ten bags. Where did they come from?", dict(emo='doubt', to='MARSH', frame='MS')), ('MARSH', 'From... Mr. Penny.', dict(emo='worried', to='PENNY', frame='CU', wait=.8)),
+    s.talk(('PENNY', 'I keep thinking that I would like to have met him.', dict(emo='tender', to='MARSH', frame='MCU', wait=.6, post=.8)), ('PENNY', "There's a name missing. The first ten bags. Where did they come from?", dict(emo='doubt', to='MARSH', frame='MS')), ('MARSH', 'From... Mr. Penny.', dict(do=[(0, 'MARSH', 'base', 'HC-MOT-992')], emo='worried', to='PENNY', frame='CU', wait=.8)),
            ('PENNY', "Miss Marsh. I've been lying for twenty years. You've got your hands behind your back.", dict(emo='smile', to='MARSH', frame='MCU', post=.7)), ('MARSH', 'It was wedding rice. My mother filled that jar when I was a girl. ... Nobody ever asked.', dict(emo='tears', to='PENNY', frame='CU', say='It was wedding rice. My mother filled that jar when I was a girl. . . . Nobody ever asked.', wait=.9, tone='quiet', post=2.)), wide=None)
     s.music(EMPTY, -4, t0='S3', fade_in=2., fade_out=3.)
     return s.cut('curtain')
@@ -881,7 +897,8 @@ def s26():
     s.tell("On the day of the party, they showed Mr. Penny to his chair. He didn't sit down in it.", 'WS', at=(900, 560, 1.1), do=[(0, k, 'emo', 'HC-MOT-052') for k in ('GRUBB', 'DOT', 'MAYOR', 'TALLY', 'EGGS')], sfx=[(.1, 'HC-SFX-151', -8, 0, 3.)], post=.5)
     s.talk(('PENNY', 'My name is Penny. I never lent anybody anything.', dict(emo='worried', frame='MCU', on='PENNY', wait=.8, post=.5)), ('PENNY', 'Twenty years ago I took the lifeboat money, from forty-two families, and I ran.', dict(emo='sad', frame='CU', on='PENNY', post=1.2)), wide=None)
     s.shot('MS', on=['DOT', 'GRUBB'], dur=3.6, do=[(.4, 'DOT', 'emo', 'HC-MOT-053'), (1., 'GRUBB', 'emo', 'HC-MOT-054'), (1.6, 'MAYOR', 'emo', 'HC-MOT-059'), (2., 'TALLY', 'emo', 'HC-MOT-061')])
-    s.talk(('PENNY', 'The one who lent you the rice is standing over there, with her hands behind her back.', dict(emo='tender', to='MARSH', frame='MS', on='PENNY', do=[(0, 'PENNY', 'face', 1), (0, 'MARSH', 'base', HIDE)], act='point')), ('PENNY', "She made me up. She did it so well that I'd nearly started to believe it.", dict(emo='tears', to='MARSH', frame='MCU')), wide=None)
+    s.shot('MS', on=None, at=(1190, 660, 1.7), lines=[('PENNY', 'The one who lent you the rice is standing over there, with her hands behind her back.', dict(wait=.5))], do=[(0, 'PENNY', 'face', 1), (0, 'PENNY', 'look', 'MARSH'), (0, 'PENNY', 'emo', 'HC-MOT-062'), (0, 'MARSH', 'base', HIDE), (.5, 'PENNY', 'gesture', 'HC-MOT-030'), (3.4, 'MARSH', 'emo', 'HC-MOT-057')])
+    s.talk(('PENNY', "She made me up. She did it so well that I'd nearly started to believe it.", dict(emo='tears', to='MARSH', frame='MCU')), wide=None, over=False)
     s.hush('CU', 'MARSH', 2.4, emo='afraid')
     s.talk(('DOT', 'Then who held the Mayor on his knee?', dict(emo='doubt', to='MAYOR', frame='MCU', wait=.9)), ('MAYOR', 'I... may have made that up, too.', dict(emo='worried', to='DOT', frame='CU', wait=.8, post=1.4)), wide=None)
     return done(s)
@@ -912,14 +929,14 @@ def s28():
 
 def s29():
     s = quay('S29', 'With tea', gio='nang', look='ww1_binh_minh', mo='mo', tau_=True, nguoi=True)
-    s.prop('HC-PRP-006', 860, 896, z=-8).prop('HC-PRP-006', 1110, 896, z=-8)
-    s.who('PENNY', PENNY2, 866, 1, 'HC-MOT-006', V['PENNY'], hold={'n': 'HC-PRP-921'}).who('MARSH', MARSH2, 1104, -1, 'HC-MOT-006', V['MARSH'], hold={'n': 'HC-PRP-921'})
+    s.prop('HC-PRP-006', 400, 896, z=-8).prop('HC-PRP-006', 650, 896, z=-8)
+    s.who('PENNY', PENNY2, 406, 1, 'HC-MOT-006', V['PENNY'], hold={'n': 'HC-PRP-921'}).who('MARSH', MARSH2, 644, -1, 'HC-MOT-006', V['MARSH'], hold={'n': 'HC-PRP-921'})
     folk(s, ('BAKER', 1560, -1), ('MECH', 1700, 1))
     s.amb(BIRDS, -7)
     s.shot('MS', on=['PENNY', 'MARSH'], dur=4., do=[(0, 'PENNY', 'emo', 'HC-MOT-052'), (0, 'MARSH', 'emo', 'HC-MOT-052'), (0, 'PENNY', 'look', 'MARSH'), (0, 'MARSH', 'look', 'PENNY'), (2., 'MARSH', 'look', (300, 560)), (2.6, 'PENNY', 'look', (300, 560))], sfx=[(.6, 'HC-SFX-059', -8)])
     s.shot('WS', on=None, at=(960, 520, 1.02), lines=[('KE', "For nine months, a town lived on a kind man who didn't exist. It took him a little longer to turn up.", dict(wait=.9))], cam=PULL, post=7.4)
-    s.text('THE END', 'E-5.6', 'E', y=890, size=96, spacing=8, plate=.6)
-    s.text('Entirely fictional. AI-generated voices.', 'E-5.2', 'E', y=970, size=46, c='#efe2c8')
+    s.text('THE END', 'E-5.6', 'E', y=210, size=96, spacing=8, plate=.6)
+    s.text('Entirely fictional. AI-generated voices.', 'E-5.2', 'E', y=290, size=46, c='#efe2c8')
     return done(s)
 
 
