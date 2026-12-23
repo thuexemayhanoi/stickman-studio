@@ -93,8 +93,16 @@ def entries(cue_sheet, base=Path('.')):
     for cue in sorted(cue_sheet['dialogue'], key=lambda c: c['t']):
         parts = pieces(clean(cue['text']))
         marks = _times(cue, parts, base)
+        mine = []
         for i, p in enumerate(parts):
-            rows.append([marks[i], marks[i + 1], p])
+            mine.append([marks[i], marks[i + 1], p])
+            if len(mine) > 1:                       # mẩu cụt chớp qua không kịp đọc thì ghép với mẩu bên cạnh
+                (a, b, u), (_, e, v) = mine[-2:]
+                both = f'{u} {v}'
+                if any(t1 - t0 < SHORTEST or len(t) > CPS * (t1 - t0) for t0, t1, t in mine[-2:]) \
+                        and (len(both) <= WIDTH or '\n' in wrap(both)):
+                    mine[-2:] = [[a, e, both]]
+        rows += mine
     end = float(cue_sheet['duration'])
     out = []
     for i, (a, b, text) in enumerate(rows):

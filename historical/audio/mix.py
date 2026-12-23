@@ -6,7 +6,8 @@ Ghi dialogue.wav music.wav effects.wav mix.wav report.json. Tiếng động có 
 vào ra theo `fade`, và lùi dưới lời; tiếng rời giữ nguyên.
 Mọi `gain` tính bằng dB và 0 là mức đã cân sẵn: thoại -20 LUFS, nhạc nền -27, mỗi tiếng động theo `level`
 của mã. Nhạc và nền tự lùi dưới lời nói theo cụm thoại, không thở theo từng chữ. Trong `quiet` nhạc tắt
-hẳn, nền lùi 24 dB, tiếng rời đặt bên trong khoảng lặng vẫn giữ nguyên.
+hẳn, nền lùi 12 dB (còn hơi phòng, để không tưởng mất tiếng), tiếng rời đặt bên trong khoảng lặng vẫn giữ nguyên.
+Cả bản nhắm -15 LUFS nhưng lời không vượt -13; cảnh quá ít lời sẽ nhỏ hơn mốc, `ok` thành false và có cảnh báo.
 Ba stem cộng lại đúng bằng bản trộn trước limiter.
 """
 import hashlib
@@ -22,6 +23,8 @@ from . import dsp
 SR = dsp.SR
 TARGET, CEILING = -15., -1.7            # LUFS, dBTP (chừa 0,2 dB dưới mốc -1,5)
 MUSIC_LEVEL, GAP, BED_GAP = -27., 14., 10.
+HUSH = 12.                              # dB, nền lùi trong khoảng lặng
+LOUDEST_VOICE = 2.                      # lời không to hơn mốc cả bản quá chừng này
 CTRL = 100                              # Hz, nhịp của các đường gain
 
 
@@ -160,20 +163,22 @@ def build(cue_sheet, outdir, *, target=TARGET):
     if quiet:
         hush = _ramp(n, quiet, .5, .7)
         _apply(M, np.where(hush > .985, -120., 20 * np.log10(np.maximum(1 - hush, 1e-6))))
-        _apply(B, -24 * hush)
+        _apply(B, -HUSH * hush)
     E += B
     del B
 
     pre = D + M + E
     if dsp.lufs(pre) < -90:
         raise ValueError('cue sheet không có tiếng nào')
-    gain = target - dsp.lufs(pre)
-    for _ in range(5):
+    top = target + LOUDEST_VOICE - dsp.lufs(D) if spans else 99.   # cảnh ít lời thì chịu nhỏ hơn, không ép lời to lên
+    want = min(target - dsp.lufs(pre), top)
+    for _ in range(6):
+        gain = want
         out, red = dsp.limiter(pre * dsp.undb(gain).astype(np.float32), CEILING)
         miss = target - dsp.lufs(out)
-        if abs(miss) < .1:
+        want = min(gain + miss, top)
+        if abs(want - gain) < .1:
             break
-        gain += miss
     g = np.float32(dsp.undb(gain))
     stems = {'dialogue': D, 'music': M, 'effects': E}
     for k, x in stems.items():
@@ -193,6 +198,8 @@ def build(cue_sheet, outdir, *, target=TARGET):
                         'over_1db_pct': round(float(np.mean(red < .891) * 100), 2)},
                counts={k: len(c.get(k, [])) for k in ('dialogue', 'music', 'sfx', 'quiet')},
                warnings=warn, sha256=files, human_listen='chưa duyệt')
+    if rep['lufs'] < target - .7:
+        warn.append(f"cảnh ít lời: cả bản {rep['lufs']} LUFS, giữ lời ở {target + LOUDEST_VOICE:g} LUFS thay vì ép to")
     rep['ok'] = (abs(rep['lufs'] - target) <= .7 and rep['true_peak_dbtp'] <= -1.5
                  and rep['stem_sum_error_db'] < -60 and (rep['voice_over_music_db'] or {}).get('min', 99) >= 12
                  and all(q['mix_lufs'] <= rep['lufs'] - 18 or q['has_event'] for q in rep['quiet']))

@@ -2,7 +2,7 @@
  "kind": "mus",
  "batch": 1,
  "source": "historical/assets/mus/batch_01.py",
- "source_sha256": "7ddc0d57268d5d9fef79108dcf518e1898c23cd2f1e32003452f803f89d3d700",
+ "source_sha256": "92afe43fdd25f3d00b89ee9ff58de4360608c3a02e5e577e0114a96ae7059af4",
  "sample_rate": 48000,
  "reproduce": "python -m historical.audio.qa mus 1",
  "human_listen": "chưa duyệt",
@@ -175,21 +175,21 @@
    "dur": 70.356,
    "channels": 2,
    "peak_dbfs": -1.94,
-   "lufs": -21.47,
-   "rms_dbfs": -26.01,
+   "lufs": -23.09,
+   "rms_dbfs": -27.0,
    "dc": 0.0,
    "finite": true,
    "edge_dbfs": [
     -180.0,
     -180.0
    ],
-   "pcm_sha256": "a263b8c034e480a10df9cc3dc07ffe4957a8dffb5db169375748f8e54070554e",
+   "pcm_sha256": "0943f05392f0784d2903484eb1100c8c4e63e86c32fc4a3238c0bead269f75fd",
    "nearest": {
-    "id": "HC-MUS-011",
-    "db": 3.29
+    "id": "HC-MUS-014",
+    "db": 3.77
    },
    "preview": "historical/previews/mus/HC-MUS-008.ogg",
-   "preview_sha256": "f8be72893c4922e598993c4f7853f539a41b28f6dc20f99f6d2eb6a27c141cea",
+   "preview_sha256": "54541b72279f390dcc6d944c074379b500c7c4a1368da3359f59fbdf727fed66",
    "issues": [],
    "auto": "đạt"
   },
@@ -255,7 +255,7 @@
    "pcm_sha256": "1fea2e4e4f72056f7176b86db3aade3020e4792d7092602e278e445aff441094",
    "nearest": {
     "id": "HC-MUS-008",
-    "db": 3.29
+    "db": 3.81
    },
    "preview": "historical/previews/mus/HC-MUS-011.ogg",
    "preview_sha256": "d23b9a556c7ce2c07cc071009f5217cf396815e11a97d84fdd795993f6619275",
@@ -336,21 +336,21 @@
    "dur": 59.254,
    "channels": 2,
    "peak_dbfs": -1.94,
-   "lufs": -16.39,
-   "rms_dbfs": -21.21,
-   "dc": 0.0,
+   "lufs": -17.88,
+   "rms_dbfs": -23.15,
+   "dc": 1e-06,
    "finite": true,
    "edge_dbfs": [
-    -166.5,
+    -82.9,
     -180.0
    ],
-   "pcm_sha256": "9b2f25abc55360093eb7b3001bf28a40ad596632d5e53d6691d7ebe23000424c",
+   "pcm_sha256": "98826b73c38aa7b794caff21e15ddd8a6926ea4f53c36eb1afa77c65acb827bc",
    "nearest": {
-    "id": "HC-MUS-009",
-    "db": 7.47
+    "id": "HC-MUS-013",
+    "db": 6.52
    },
    "preview": "historical/previews/mus/HC-MUS-015.ogg",
-   "preview_sha256": "68a30997b91ed95ded6748c8e223d7d9797ca58968f2d14a560f2a485a42799d",
+   "preview_sha256": "921d48739eded51eeca7d3a47bf1b10b1f3eb1ef7bf18f1b45cd1f16ea87966a",
    "issues": [],
    "auto": "đạt"
   },
@@ -462,7 +462,7 @@
    "pcm_sha256": "7f0b009fe1950de7f54cb60dfa338f8c08196043661be564ec7152049ab72002",
    "nearest": {
     "id": "HC-MUS-015",
-    "db": 9.85
+    "db": 9.35
    },
    "preview": "historical/previews/mus/HC-MUS-020.ogg",
    "preview_sha256": "91d2616e4b6f48ced5caf90ded27a155a142e7051db63d9077b9686e6664a907",

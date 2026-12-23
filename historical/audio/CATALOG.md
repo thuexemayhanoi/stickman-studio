@@ -75,7 +75,7 @@ Lõi là HC-SFX-001 đến 054. HC-SFX-055 đến 063 là phần mở rộng, d�
 
 ## Nhạc
 
-Mọi bản co giãn theo `t1 - t0`: đoạn giữa lặp với biến thể khác nhau, kết rơi đúng cuối cue. Dưới 20 s thì lấy phần đầu.
+Mọi bản co giãn theo `t1 - t0`: đoạn giữa lặp với biến thể khác nhau, kết rơi đúng cuối cue. Dưới khoảng 15 s thì lấy phần đầu rồi tắt dần.
 
 | Mã | Tên | Dài gốc | Lặp | Dùng khi nào |
 |---|---|---|---|---|

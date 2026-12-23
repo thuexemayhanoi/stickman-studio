@@ -114,7 +114,7 @@ mus('HC-MUS-008', 'Khắc thẻ', 'CQ', 'Đàn cầm từng tiếng một, khán
     intro=S(2, 'D5 D5', .5, cam='D3:4h | r:2 A3:2h', hoi='hold'),
     body=[S(2, 'D5 G5', .6, cam="D3:1 E3:1~ r:2 | G3:1 E3:.5~ D3:2.5~v", hoi='hold'),
           S(2, 'A5 A5', .6, cam='A2:2 E3:1 G3:1~ | A3:4v', khanh='r:3 D5:1- | r:4', hoi='hold'),
-          S(2, 'C5 A5', .62, cam='C3:1 D3:1~ C3:1~ A2:1~ | r:4', khanh='r:4 | A4:4-'),
+          S(2, 'C5 A5', .62, cam='C3:1 D3:1~ C3:1~ A2:1~ | r:4', khanh='r:4 | A4:4-', hoi='hold'),
           S(2, 'D5 D5', .55, cam="r:1 D3:.5' D3:.5' D3:.5'- D3:1.5- | A2:1 D3:3h", hoi='hold'),
           S(2, 'G5 E5', .62, cam='G2:1 D3:1 G3:1 A3:1~ | E3:3v D3:1~', khanh='r:4 | r:2 E5:2-', hoi='hold')],
     end=S(2, 'C5 D5', .55, cam='C3:1 A2:1 D3:2v | D2:1 A2:1 D3:2h', hoi='hold'))
@@ -195,13 +195,13 @@ mus('HC-MUS-014', 'Đường dây', 'WW3', 'Hai nốt nhấp nháy như máy đa
 TIM = 'o:.75- o:3.25-'
 mus('HC-MUS-015', 'Mất điện', 'WW3', 'Nền thấp, nhịp như tim người ngồi cạnh, đôi tiếng bồi âm', tags=('tối', 'chờ'),
     bpm=52, meter=4, natural=4, rubato=.02,
-    voices={'nen': ('nen', -2, 0, -10), 'tim': ('dai', -9, 0, -16), 'bau': ('bau', -5, .15, -6), 'cello': ('cello', -5, -.15, -10), 'hoi': ('hoi', -10, 0, -8)},
-    intro=S(2, dyn=.55, nen='E2+B2:4 | E2+B2:4', tim=f'{TIM} | {TIM}'),
-    body=[S(2, dyn=.6, nen='E2+B2:4 | E2+B2:4', tim=f'{TIM} | {TIM}', bau='r:2 F#4:2h | r:4', hoi='E4:4- | B4:4-'),
-          S(2, dyn=.65, nen='C3+G3:4 | C3+E3:4', tim=f'{TIM} | r:4', bau='r:1 G3:1 F#3:2~v | r:4'),
-          S(2, dyn=.68, nen='A2+E3:4 | B2+F#3:4', tim=f'{TIM} | {TIM}', cello='E3:3 D#3:1~ | E3:4', hoi='C4:4- | B3:4-'),
-          S(2, dyn=.55, nen='E2+B2:4 | E2+B2:4', bau='B3:4h | r:4', hoi='F#4:4- | E4:4-')],
-    end=S(2, dyn=.5, nen='E2+B2:4 | E2+B2:4', tim=f'{TIM} | r:4', bau='r:4 | E3:4h'))
+    voices={'nen': ('nen', -8, 0, -10), 'tim': ('dai', -10, 0, -16), 'bau': ('bau', -1, .15, -7), 'cello': ('cello', -3, -.15, -10), 'hoi': ('hoi', -4, 0, -9)},
+    intro=S(2, dyn=.55, nen='E2+B2+E3+B3:4 | E2+B2+E3+B3:4', tim=f'{TIM} | {TIM}'),
+    body=[S(2, dyn=.6, nen='E2+B2+E3+B3:4 | E2+B2+E3+B3:4', tim=f'{TIM} | {TIM}', bau='r:2 F#4:2h | r:4', hoi='E4:4- | B4:4-'),
+          S(2, dyn=.65, nen='C3+G3+E4:4 | C3+G3+B3:4', tim=f'{TIM} | r:4', bau='r:1 G3:1 F#3:2~v | r:4'),
+          S(2, dyn=.68, nen='A2+E3+C4:4 | B2+F#3+B3:4', tim=f'{TIM} | {TIM}', cello='E3:3 D#3:1~ | E3:4', hoi='C4:4- | B3:4-'),
+          S(2, dyn=.55, nen='E2+B2+E3+B3:4 | E2+B2+E3+B3:4', bau='B3:4h | r:4', hoi='F#4:4- | E4:4-')],
+    end=S(2, dyn=.5, nen='E2+B2+E3+B3:4 | E2+B2+E3+B3:4', tim=f'{TIM} | r:4', bau='r:4 | E3:4h'))
 
 mus('HC-MUS-016', 'Tiếng trẻ', 'WW3', 'Phím chuông nhỏ chạy nhảy trên đàn gỗ', tags=('vui',),
     bpm=96, meter=3, natural=5, rubato=.03,

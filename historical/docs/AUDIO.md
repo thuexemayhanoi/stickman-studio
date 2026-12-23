@@ -56,3 +56,59 @@ Wav là tiếng khô. Không gian do bản trộn áp, nên khẩu hình căn tr
 
 `v`: X nghỉ · M môi khép · F răng chạm môi · L đầu lưỡi · K hở hẹp · A E O U nguyên âm. `open` 0..1.
 "ông, học, không" khép môi ở cuối vần như cách đọc thật (âm cuối môi–ngạc mềm).
+
+## Tiếng động
+
+```python
+from historical.audio import sfx
+x = sfx.render('HC-SFX-007', 48000, seed=3)             # mono hoặc hai kênh, đỉnh <= 0,9
+b = sfx.render('HC-SFX-002', 48000, seed=1, dur=25.)    # nền lặp dài đúng 25 giây, nối không nghe mối
+```
+
+Lõi là 001 đến 054, mở rộng là 055 đến 063. Bộ dựng tiếng ở `foley.py`; đổi `seed` thì ra lượt khác của cùng một tiếng.
+Tiếng xa của biến cố chỉ là khối trầm và rung cửa, không mô phỏng vũ khí nào.
+
+## Nhạc
+
+```python
+from historical.audio import music
+x = music.render('HC-MUS-001', 48000, dur=42.)          # (n, 2) float32
+```
+
+Nốt nằm trong `historical/assets/mus/batch_01.py`, tự viết, không trích bản có sẵn. Có `dur` thì bộ dựng chọn số câu và
+co giãn nhịp để câu kết rơi đúng cuối cue; ngắn quá thì chơi từ đầu rồi tắt dần. Lời thoại đè lên thì chọn bản có nhãn
+"nền thoại". Đàn cầm, đàn một dây, đàn gỗ, kèn, tiêu, trống, chuông, khánh và hai lớp nền là nhạc cụ tổng hợp trong
+`music.py`, dựng theo lối cách điệu chứ không phục dựng nhạc cổ. Dương cầm, dây, kèn gỗ, ghi-ta, phím chuông lấy từ
+FluidR3_GM (MIT) và nắn lại hơi, luyến, lực.
+
+## Bản trộn và phụ đề
+
+```python
+from historical.audio import mix, srt
+r = mix.build('out/historical/WW1-01/cues.json', 'out/historical/WW1-01/stems')
+r['mix'], r['dialogue'], r['music'], r['effects']       # đường dẫn wav
+r['ok'], r['warnings']                                  # số đo cũng ghi ở stems/report.json
+srt.write('out/historical/WW1-01/cues.json', 'out/ww1.srt')   # [] là đạt
+```
+
+| Mốc | Giá trị |
+|---|---|
+| Cả bản | −15 LUFS ±0,7, đỉnh thật ≤ −1,5 dBTP |
+| Lời | −20 LUFS trước khi nâng cả bản, không vượt −13 LUFS |
+| Lời cao hơn nhạc | 14 dB theo cụm thoại, tối thiểu 12 |
+| Khoảng lặng `quiet` | nhạc tắt hẳn, nền lùi 12 dB, tiếng rời giữ nguyên |
+| Ba stem | cộng lại rồi qua bộ chặn đỉnh thì trùng bản trộn dưới −60 dB |
+| Phụ đề | tối đa 2 dòng, dưới 42 ký tự mỗi dòng, quanh 20 ký tự mỗi giây, không ghi tên người nói |
+
+Cảnh ít lời có thể không lên nổi −15 LUFS vì lời bị giữ ở −13. Khi đó `ok` là false và `warnings` nói rõ;
+cách sửa là nâng `gain` của nhạc hoặc tiếng nền, không phải ép lời.
+
+## Kiểm lại
+
+```sh
+python -m historical.audio.qa sfx 1        # hoặc mus, vox; số là batch
+python -m unittest historical.tests.test_audio
+```
+
+Biên nhận ở `historical/qa/evidence/{SFX,MUS,VOX}-batch_NN.json`. Đó là số đo máy: đỉnh, độ to, mép, khoảng cách tới mã
+gần nhất. Nghe hay không thì phải có người nghe.
