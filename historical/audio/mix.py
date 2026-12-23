@@ -94,7 +94,7 @@ def _sound(sfx, s, bed):
 
 
 def build(cue_sheet, outdir, *, target=TARGET):
-    from . import music as mus, sfx
+    from . import sfx
     base = Path('.')
     if not isinstance(cue_sheet, dict):
         base = Path(cue_sheet).resolve().parent
@@ -123,6 +123,8 @@ def build(cue_sheet, outdir, *, target=TARGET):
         if b[0] < a[1] - .05:
             warn.append(f'hai câu đè nhau quanh {b[0]:.2f}s')
 
+    if c.get('music'):
+        from . import music as mus
     for m in c.get('music', []):
         t0, t1 = max(0., m['t0']), min(dur, m['t1'])
         x = np.array(mus.render(m['id'], SR, dur=t1 - t0), np.float64)[:int((t1 - t0) * SR)]
