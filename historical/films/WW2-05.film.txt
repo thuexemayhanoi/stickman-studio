@@ -210,13 +210,10 @@ Bà ngoại: Tôi. Nhìn bóng trên rèm mà lấy. Hai năm rồi còn gì.
 Hình: Hai nhà ngồi hai bên vạch phấn đã mờ. Franzi và Tiểu Mai ngồi ngay trên vạch.
 Âm: Dịch qua dịch lại, càng lúc càng nhanh, rồi lặng.
 Shot: WS hai nhà đối diện; MCU hai đứa trẻ; MCU từng người lớn cúi mặt
-Ông Blum: Ai bán máy?
-Lotte: Em.
-Ông Blum: Ai chuộc?
-Ông Thẩm: Tôi.
-Ông Blum: Bằng gì?
+Ông Blum: Ai bán máy? Rồi ai chuộc?
+Lotte: Em bán.
+Ông Thẩm: Tôi chuộc.
 Tiểu Mai: Bằng xe ạ! Xe không sơn đâu ạ!
-Ông Thẩm: Con bé này.
 Ông Blum: Còn ai giấu gì nữa không? Nói nốt đi, tôi lạnh.
 ### 22 | Tay áo | Phòng gác hai | rạng sáng | 95s | bánh đà quay
 Ý: Hai thợ may, một ông một bà, cùng may nốt cái tay áo. Ông Blum sửa vai, chị Phượng không cho sửa.
@@ -247,7 +244,6 @@ Hình: Khung chính diện như cảnh đầu. Hai nhà bước ra từ hai bên
 Shot: ECU kéo cắt mẩu rèm; MS Tiểu Mai buộc chỉ đỏ tay Franzi; WS phòng chính diện, cửa sổ mở
 Ông Blum: Máy ấy vòng bi thứ ba hay kêu. Tra dầu.
 Chị Phượng: Tôi biết. Tôi nghe nó lâu hơn ông.
-Ông Thẩm: Cái cửa sổ này đẩy là mở.
-Ông Blum: Ba năm tôi tưởng nó là của nhà ông.
+Ông Thẩm: Cái cửa sổ này đẩy là mở. Ba năm rồi ông không thử à?
 Tiểu Mai: Pha-đen.
 Franzi: Xiàn.

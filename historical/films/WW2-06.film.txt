@@ -90,7 +90,8 @@ Kari: Tớ ghi sổ đây. Lars một. Odd một.
 Hình: Đèn bão, dăm gỗ. Cô thổi bụi, vỗ nút khít, lấy bùn bôi lên. Người xem tưởng cô làm khúc củi cho đẹp.
 Âm: Đục rất khẽ. Trên gác ván kêu. Cô nín thở.
 Shot: CU tay và dăm gỗ; MCU Solveig nghe ngóng; ECU nút gỗ bôi bùn
-Solveig: Một, hai, ba. Đủ dày rồi.
+Ông Dahl: Solveig? Con ở dưới ấy à?
+Solveig: Con lấy củi thôi ạ.
 ### 7 | Điểm danh | Sân trường | sáng 27 tháng Hai | 110s | sổ gập lại
 Ý: Solveig tới sau cùng với khúc củi. Hàng người đóng lại. Kari ghi vào sổ mọi cái tên trừ một.
 Hình: Đống củi cao. Solveig giơ khúc củi ra, tay run vì nặng. Kari cầm lấy, ném ra sau nhà kho. Cả lớp quay lưng.
@@ -138,12 +139,14 @@ Hình: Cô phủi tuyết khỏi khúc củi, ngồi xuống cạnh nó như c�
 Âm: Gió. Chuông nhà thờ sáu tiếng.
 Shot: WS sân trường xanh lạnh; CU khúc củi; MCU Solveig nhìn đèn
 Solveig: Mình đã bảo đốt trước mà.
+Solveig: Sáng mai rồi.
 ### 13 | Đêm trước | Bếp nhà Thầy Aas | đêm mười chín tháng Ba | 95s | đèn tắt, cửa sổ còn sáng
 Ý: Từ xa, qua cửa sổ, ta thấy Thầy Aas một mình xếp vali nhỏ rồi lại dỡ ra. Có cái bóng thấp rời khỏi cửa sau. Ta tưởng là mèo.
 Hình: Thầy cầm hai đôi tất, chọn đôi dày. Rồi ngồi xuống chấm nốt bài.
 Âm: Bút đỏ. Ván hiên kêu một tiếng.
 Shot: LS cửa sổ sáng; CU tay chọn tất; MS cái bóng thấp ngoài hiên
 Thầy Aas: Odd, Odd. "Buộc phải" không phải động từ.
+Thầy Aas: Đi cẩn thận nhé, mèo.
 ### 14 | Tập hợp | Đường làng | rạng sáng hai mươi tháng Ba | 100s | đèn xe quét tường
 Ý: Xe tới lúc trời chưa sáng. Không thấy cảnh bắt, chỉ thấy các cửa sổ sáng dần theo từng nhà có thầy giáo.
 Hình: Phố tối. Đèn xe quét. Một ô cửa sáng, một bóng khập khiễng bước ra với vali nhỏ, quay lại khóa cửa cẩn thận.
@@ -225,9 +228,7 @@ Hình: Hồi tưởng chèn ngắn: cái bóng thấp ngoài hiên quay lại, l
 Âm: Lửa lò. Rồi tiếng gõ cửa đêm ấy, rất nhỏ.
 Shot: MCU Kari; MCU Thầy Aas; INSERT Solveig ở cửa sau đêm mười chín; WS cả lớp quay xuống
 Kari: Tại em. Nếu em mở ra thì thầy đã trốn được.
-Thầy Aas: Tôi được báo rồi. Đêm hôm trước, tận nhà. Ủng quá cỡ, đi ba cây số.
-Kari: Thế sao thầy không trốn?
-Thầy Aas: Danh sách cần bảy người. Tôi đi thì họ điền thầy Berg con vào. Tôi dặn em ấy đừng nói với ai. Các em có hỏi không?
+Thầy Aas: Tôi được báo rồi. Đêm hôm trước, tận nhà. Ủng quá cỡ, đi ba cây số. Nhưng danh sách cần bảy người. Tôi đi thì họ điền thầy Berg con vào. Tôi dặn em ấy đừng nói với ai. Các em có hỏi không?
 Odd: Chúng em có hỏi đâu ạ.
 Thầy Aas: Thế thì em ấy không nói dối. Các em chỉ không hỏi.
 ### 24 | Điểm danh | Lớp học, sân trường | tiếp theo | 150s | chữ phấn cuối cùng trên bảng
@@ -236,8 +237,6 @@ Hình: Ba ghế trống quanh Solveig lần lượt có người ngồi vào, kh
 Âm: Từng tiếng "có". Harmonium đủ bè, vẫn lạc một giọng.
 Shot: ECU trang sổ tháng Hai; WS ba ghế trống được lấp; MCU Solveig
 Kari: Ngày hai mươi bảy tháng Hai. Củi. Lars một. Odd một. Solveig Dahl.
-Solveig: Có.
-Kari: Một khúc.
-Solveig: Đốt trước nhé.
+Solveig: Có. Đốt trước nhé.
 Odd: Lần này để tớ cầm. Nặng không?
 Solveig: Lần này đặc.

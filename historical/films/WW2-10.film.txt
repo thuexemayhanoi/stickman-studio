@@ -31,8 +31,7 @@
 @need: MOT | Dáng đứng quân nhân lộ ra trong áo dân
 @need: BG | Quảng trường làng Franken chằng chịt dây phơi trắng
 @need: BG | Nhà giặt chung có hơi nước, chậu gỗ
-@need: PRP | Ga giường trắng nhiều cỡ, kẹp gỗ
-@need: PRP | Áo sơ mi xanh cổ bẻ không người mặc
+@need: PRP | Ga giường trắng nhiều cỡ và một áo sơ mi xanh, kẹp gỗ
 @need: PRP | Tạp dề đỏ có vệt tròn sẫm màu
 @need: CAM | Theo người đi xuyên những lớp ga phơi, chỉ thấy bóng và chân
 @need: VFX | Gió lên làm cả làng trắng phồng như buồm

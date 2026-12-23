@@ -84,13 +84,15 @@ Raimundo: Báo to mà bác.
 Hình: Trên báo ảnh một ông đội mũ cười. Anh bắt chước nụ cười, thử ba giọng cho nó.
 Âm: Rừng đêm. Ba giọng một người.
 Shot: ECU ảnh ông đội mũ; MS Raimundo thử giọng; CU ánh mắt mệt
-Raimundo: Ông này... thắng. Không. Ông này buồn vì nhớ mẹ.
+Raimundo: Ông này... thắng rồi.
+Raimundo: Không. Ông này buồn vì nhớ mẹ.
 ### 7 | Hai năm sau | Kho hàng Boa Hora | 1945 | 90s | nhiều chiếc mũ hơn trên móc, không có người lấy
 Ý: Buổi đọc báo vẫn đều. Chỗ ngồi thưa đi. Mũ của những người không tới nữa vẫn treo trên móc. Raimundo đọc cả tin cho những chiếc mũ.
 Hình: Dãy móc treo mũ dài hơn dãy người.
 Âm: Lục lạc trống khẽ mỗi tên người.
 Shot: WS dãy mũ; MCU Raimundo; CU một chiếc mũ khẽ lay
 Raimundo: "Anh Chico rẽ sang nhánh sông khác, đất tốt hơn. Anh nhắn: giữ hộ cái mũ."
+Nonato: Tháng này nhiều người rẽ thế anh.
 ### 8 | Người xuống đò | Bến kho | tháng Sáu 1946 | 105s | vali buộc dây đặt lên ván
 Ý: Iracema xuống đò với đôi giày của chồng. Cô hỏi Chico. Cả kho nhìn lên cái móc mũ. Người lái đò quay thuyền đi, tiền khứ hồi đã hết.
 Hình: Giày nam quá rộng, đi tới bên cái mũ, vừa một bộ.
@@ -114,7 +116,8 @@ Nonato: Suỵt chị. Tới đoạn hay.
 Hình: Chữ to, đám đông trên ảnh đang ôm nhau cười. Đốm đèn trong rừng bắt đầu một ngày làm việc.
 Âm: Sông. Dao cạo vỏ cây từ xa.
 Shot: ECU tựa đề báo; MCU Iracema; WS đốm đèn trong rừng
-Iracema: "Hòa bình." Trời ơi. Hòa bình.
+Iracema: "Hòa bình."
+Iracema: Trời ơi. Hòa bình từ năm ngoái.
 ### 11 | Hỏi riêng | Lán của Raimundo | sáng | 125s | tờ báo xoay giữa hai bàn tay
 Ý: Cô không tố anh. Cô đưa tờ báo, nhờ anh đọc cho nghe đúng dòng tựa đề. Raimundo đọc rất hay, và sai từng chữ. Rồi anh thấy mắt cô.
 Hình: Tay cô nhẹ nhàng xoay tờ báo lại một trăm tám mươi độ. Anh nhìn tờ báo xuôi và lần đầu thấy mình xấu hổ.
@@ -235,7 +238,5 @@ Shot: WS hàng người già; ECU tờ đơn xoay xuôi; MCU Raimundo già
 ĐÁM ĐÔNG: Nó ghi gì hả ông?
 Raimundo: Ghi là bác phải có hai người làm chứng.
 ĐÁM ĐÔNG: Chết hết rồi còn đâu.
-Raimundo: Còn tôi. Bác ở nhánh sông nào?
-ĐÁM ĐÔNG: Nhánh có ông đọc báo hay lắm.
-Raimundo: Hay à? Tôi nghe bảo ông ấy đọc sai hết.
+Raimundo: Còn tôi. Nhưng tôi nghe bảo ông đọc báo bên nhánh ấy đọc sai hết.
 ĐÁM ĐÔNG: Ừ. Mà tôi dậy được là nhờ ông ấy.

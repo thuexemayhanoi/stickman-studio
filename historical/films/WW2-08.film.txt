@@ -33,8 +33,7 @@
 @need: BG | Bãi gạch vụn Muranów, móng nhà mới, máy xúc
 @need: BG | Phòng học lén dưới tầng hầm
 @need: PRP | Thùng sữa nhôm gỉ, nắp kẹp
-@need: PRP | Vỏ kẹo có chữ viết tay, viên kẹo cứng
-@need: PRP | Tờ khai tử viết tay chữ r lệch
+@need: PRP | Vỏ kẹo và tờ khai viết tay cùng một chữ r lệch
 @need: CAM | Đẩy sát vật nhỏ rồi mở ra ký ức bằng chính bề mặt nó
 @need: VFX | Chữ mực nổi lên khi giấy khô
 @need: SFX | Giấy phơi lao xao, giọt nước, máy xúc xa
@@ -170,7 +169,8 @@ Dawid: Em nhỏ. Em lọt khe nào chả được.
 Hình: Cậu bé dưới đèn đường viết địa chỉ thuộc lòng từ vỏ kẹo. Tuyết rơi vào chữ.
 Âm: Bước chân chị xa dần. Cậu huýt sáo cho chị đỡ sợ.
 Shot: LS bóng Rywa khuất; MS Dawid viết dưới đèn; ECU địa chỉ trên vỏ kẹo
-Dawid: Gửi bác làm kẹo. Chị ấy không đau đâu ạ.
+Dawid: Gửi bác làm kẹo.
+Dawid: Chị ấy không đau đâu ạ.
 ### 17 | Thực đơn | Phòng sấy giấy | tháng Ba 1951 | 100s | con dấu Giả treo trên giấy
 Ý: Cô Mira tin mình đã tìm ra tờ giả: một tờ thực đơn có gà quay. Giám đốc sắp đóng dấu Giả lên tờ thực đơn ấy. Hanna phải nói, hoặc để một người mơ gà quay bị đóng dấu nói dối.
 Hình: Con dấu đỏ hạ xuống chậm. Tay Hanna chen vào, dấu in lên găng vải của cô.
