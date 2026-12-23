@@ -18,7 +18,7 @@
    "contrast": 29.0,
    "change": 1.11,
    "notes": [],
-   "seconds": 1.07,
+   "seconds": 1.51,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -38,7 +38,7 @@
    "contrast": 28.9,
    "change": 1.12,
    "notes": [],
-   "seconds": 0.83,
+   "seconds": 1.26,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -58,7 +58,7 @@
    "contrast": 28.8,
    "change": 0.73,
    "notes": [],
-   "seconds": 1.36,
+   "seconds": 1.43,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -78,7 +78,7 @@
    "contrast": 27.2,
    "change": 0.55,
    "notes": [],
-   "seconds": 1.13,
+   "seconds": 1.29,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -98,7 +98,7 @@
    "contrast": 28.5,
    "change": 0.75,
    "notes": [],
-   "seconds": 1.23,
+   "seconds": 1.77,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -118,7 +118,7 @@
    "contrast": 28.5,
    "change": 0.41,
    "notes": [],
-   "seconds": 0.92,
+   "seconds": 1.35,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -138,7 +138,7 @@
    "contrast": 28.4,
    "change": 0.65,
    "notes": [],
-   "seconds": 1.37,
+   "seconds": 1.18,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -158,7 +158,7 @@
    "contrast": 27.9,
    "change": 0.49,
    "notes": [],
-   "seconds": 1.11,
+   "seconds": 1.4,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -178,7 +178,7 @@
    "contrast": 28.0,
    "change": 0.63,
    "notes": [],
-   "seconds": 1.24,
+   "seconds": 1.44,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -198,7 +198,7 @@
    "contrast": 29.1,
    "change": 2.5,
    "notes": [],
-   "seconds": 1.42,
+   "seconds": 1.43,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -238,7 +238,7 @@
    "contrast": 28.5,
    "change": 0.74,
    "notes": [],
-   "seconds": 1.43,
+   "seconds": 1.47,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -258,7 +258,7 @@
    "contrast": 28.9,
    "change": 0.69,
    "notes": [],
-   "seconds": 1.55,
+   "seconds": 1.17,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -278,7 +278,7 @@
    "contrast": 28.9,
    "change": 0.52,
    "notes": [],
-   "seconds": 1.54,
+   "seconds": 1.41,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -298,7 +298,7 @@
    "contrast": 28.8,
    "change": 1.5,
    "notes": [],
-   "seconds": 1.69,
+   "seconds": 1.25,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -318,7 +318,7 @@
    "contrast": 29.2,
    "change": 1.43,
    "notes": [],
-   "seconds": 1.97,
+   "seconds": 1.54,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -338,7 +338,7 @@
    "contrast": 28.8,
    "change": 6.4,
    "notes": [],
-   "seconds": 1.17,
+   "seconds": 1.25,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -358,7 +358,7 @@
    "contrast": 29.2,
    "change": 5.07,
    "notes": [],
-   "seconds": 1.12,
+   "seconds": 1.33,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -378,7 +378,7 @@
    "contrast": 29.7,
    "change": 5.38,
    "notes": [],
-   "seconds": 1.09,
+   "seconds": 1.38,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -398,7 +398,7 @@
    "contrast": 29.2,
    "change": 6.32,
    "notes": [],
-   "seconds": 0.85,
+   "seconds": 1.12,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -418,7 +418,7 @@
    "contrast": 29.6,
    "change": 3.53,
    "notes": [],
-   "seconds": 0.7,
+   "seconds": 1.47,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -438,7 +438,7 @@
    "contrast": 27.7,
    "change": 4.8,
    "notes": [],
-   "seconds": 0.79,
+   "seconds": 0.9,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -458,7 +458,7 @@
    "contrast": 29.1,
    "change": 5.1,
    "notes": [],
-   "seconds": 0.92,
+   "seconds": 1.52,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -472,13 +472,13 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/mot/batch_01.py",
-   "code": "7e0814ba8d160fa1",
+   "code": "4a535410e1cac69e",
    "preview": "historical/previews/mot/HC-MOT-024.webp",
-   "preview_sha256": "458bd66b691c088cd33d46d80107598503fc5ec5320ede2a19290af3cf61df42",
+   "preview_sha256": "cb0da722635c934a96e2f7c61c7c401cfeff740fc68957125b37c5bbabf89852",
    "contrast": 29.2,
-   "change": 6.5,
+   "change": 6.52,
    "notes": [],
-   "seconds": 0.9,
+   "seconds": 1.1,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -498,7 +498,7 @@
    "contrast": 28.9,
    "change": 5.77,
    "notes": [],
-   "seconds": 0.76,
+   "seconds": 1.27,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -518,7 +518,7 @@
    "contrast": 29.1,
    "change": 5.25,
    "notes": [],
-   "seconds": 0.81,
+   "seconds": 1.1,
    "technical": "PASS",
    "human_visual_score": null
   }

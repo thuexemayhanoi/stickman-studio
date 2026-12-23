@@ -198,7 +198,7 @@ def ron_ren():
 
 @asset('HC-MOT-024', 'Đi đĩnh đạc, thân thẳng, tay ít đung đưa', era='ALL', basis='dáng đi của người có chức phận: thân thẳng, bước đều')
 def di_dinh_dac():
-    return di(stride=.56, lift=.026, bounce=.0145, crouch=0., lean=-2.5, bend=-3., head=-1., arm=8., elbow=12., duty=.64, sway=0., speed=.48,
+    return di(stride=.53, lift=.026, bounce=.0165, crouch=.004, lean=-2.5, bend=-3., head=-1., arm=8., elbow=12., duty=.64, sway=0., speed=.48,
               pose=dict(neck=3.))
 
 
