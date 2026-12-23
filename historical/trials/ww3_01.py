@@ -52,11 +52,11 @@ def chuyen_cuoi():
 
 def may_cu():
     s = Scene('S2', 'Máy thoại cũ', bg='HC-BG-020', look='ww3_phong_day', space='room')
-    s.cast('AN', AN, x='may-10', face=1, base='HC-MOT-016', vox=V['AN'], name='An')
+    s.cast('AN', AN, x='may+80', face=1, base='HC-MOT-016', vox=V['AN'], name='An')
     s.cast('BACH', BACH, x='may-360', face=1, base='HC-MOT-002', vox=V['BACH'], name='Ông Bách')
     s.prop('HC-PRP-028', 'may-190', z=8)
     s.shot('FS', on=['AN', 'BACH'], cam='HC-CAM-001', lines=[('BACH', 'Cái máy ấy từ hồi ông mới vào nghề. Gọi cho nhau hỏi ăn cơm chưa.', dict(wait=.5))], do=[(0, 'AN', 'look', (1250, 620))])
-    s.shot('MCU', on='AN', dur=5.4, do=[(.4, 'AN', 'gesture', 'HC-MOT-047'), (1.1, 'AN', 'base', 'HC-MOT-013'), (1.1, 'AN', 'hold', {'n': ('HC-PRP-026', dict(tai=.6, day_toi=DAY_AN))}), (1.2, 'AN', 'emo', 'HC-MOT-064')], sfx=[(.8, S['nhac_ong'], 1), (1.6, S['chuong_may'], -3)])
+    s.shot('MCU', on='AN', dur=5.4, do=[(.4, 'AN', 'gesture', 'HC-MOT-047'), (1.1, 'AN', 'base', 'HC-MOT-013'), (1.1, 'AN', 'hold', {'n': ('HC-PRP-026', dict(tai=.6, day_toi=DAY_AN))}), (1.2, 'AN', 'emo', 'HC-MOT-064')], sfx=[(1.05, S['nhac_ong'], 1), (1.6, S['chuong_may'], -3)])
     s.amb(A['dien_u'], -2).amb(A['nhieu'], -7, t0='S1+3.2')
     return s
 
