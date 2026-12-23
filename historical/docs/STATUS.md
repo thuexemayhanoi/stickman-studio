@@ -5,9 +5,24 @@ Cập nhật khi khép mỗi phiên. Số liệu sống nằm ở `HISTORICAL_40
 ## Cổng duyệt đang áp dụng
 
 1. **400 mã lõi + 3 đoạn thử** trước, rồi mới mở rộng lên 1.320 mã.
-2. Ba đoạn thử chờ người duyệt. Điểm của tác nhân QA không thay điểm người duyệt.
+2. Ngưỡng hợp nhất do chủ dự án đặt: tác nhân QA độc lập chấm từ 70/100 và không còn lỗi chặn thì hợp nhất nhánh vào `main`. Điểm đó không thay điểm người duyệt; mục tiêu của người duyệt vẫn là 85/100, chưa có phiếu người thì chưa ghi Đạt.
 3. Phim dài và render hàng loạt 40 phim: **khóa**, chờ chủ dự án mở.
 4. Không tự đăng lên kênh nào.
+
+## Việc còn dở của ba đoạn thử
+
+Điểm từng vòng, mã sha256 và danh sách lỗi đầy đủ ở `docs/QA_REPORT.md`; phiếu từng vòng ở `qa/evidence/trials/rounds/`. Các việc dưới đây không chặn hợp nhất nhưng nên sửa trước khi nhắm 85 điểm.
+
+**CQ-01**
+- 205,2 s: hạt thóc hiện ra cạnh cằm Tảo trong 3 khung, trước khi thành dòng rơi. Gắn nguồn hạt vào lòng bàn tay và giữ tay với đến 205,8 s.
+- 88,5–109,1 s: váy bà Lựu vỡ ở dáng ngồi. Cần thân váy riêng cho dáng ngồi và hạ hông xuống chiếu.
+- 129,25 s nhảy hình trong cùng cú máy; 10,33 s và 74,29 s nhân vật lật gương trong một khung; 190,7–193,3 s ngọn thóc nằm sau vành giỏ; 74,8–77,0 s tay đặt lên râu; 41,5–51 s Hứa đứng quá yên.
+
+**WW3-01**
+- 98,6 s nhảy hai tuần không có chữ báo; 125,6 s bà Tuyến xuất hiện mà không ai gọi tên; 174–195 s việc Khôi đếm không được giải thích.
+- 187,2 s ống nghe nhảy góc trong một khung; 49,3–49,7 s ống nghe che miệng lúc nói; 198,9 s câu then chốt sát mức nhạc; ba khúc quá tối cho điện thoại (149,5–152,5; 165,3–173; 202,5–211,9 s).
+
+Sửa trong `historical/trials/cq_01.py` và `ww3_01.py`, dựng lại đúng phim đó, chạy lại QA kỹ thuật và chấm lại theo sha256 mới.
 
 ## Chạy tiếp từ máy mới
 
