@@ -1,0 +1,138 @@
+{
+ "film": "CQ-01",
+ "mp4_sha256": "5dff995a3fe2644210d62f319b25f144491336a08f904ceaee9f74d41197f4a4",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 17,
+  "dien_xuat": 11,
+  "nhan_vat": 6,
+  "boi_canh": 12,
+  "dien_thoai": 7,
+  "loi": 8,
+  "am": 7,
+  "lich_su": 8
+ },
+ "total": 76,
+ "blockers": [
+  "13,17–27,3 s (S1.2 và S1.3, khoảng 14 giây): búi tóc và trâm của người đàn bà địu con nằm trên mặt, che gần hết mắt trái, vì không lật theo đầu khi đầu quay ngược hướng thân. Thuộc loại vật lơ lửng hoặc xuyên người thấy rõ. Bằng chứng: khung 13,2; 14,5; 16,0; 20,0; 22,3; 23,5; 25,5; 27,0 s trích từ MP4; thấy được cả ở khổ 640 px trong out/historical/CQ-01/review/phone_01.jpg (13,7 và 23,7 s). Đối chứng đúng: 9,0–13,0 s và 72,9–76,8 s."
+ ],
+ "findings": [
+  {
+   "t": 10.2,
+   "level": "nhẹ",
+   "what": "10,0–10,3 s: cuộn dây chạm cằm và khóe miệng người đàn ông đang nói; ông già phía sau bị che nửa mặt gần hết S1.1."
+  },
+  {
+   "t": 13.17,
+   "level": "nặng",
+   "what": "LỖI CHẶN. 13,17–27,3 s (hai cỡ máy liền nhau): người đàn bà địu con quay đầu sang trái, thân hướng phải; búi tóc và trâm không lật theo đầu nên nằm trên mặt, che gần hết mắt trái, đầu trâm chạm sống mũi. Đối chứng 9,0–13,0 s búi tóc nằm đúng sau gáy ở cả hai hướng."
+  },
+  {
+   "t": 27.9,
+   "level": "vừa",
+   "what": "Tiếng bước chân lệch hình: mẫu bốn bước rơi ở 27,3; 27,9; 28,5; 29,1 s, còn Mặc bước nhanh hơn và đi tới khoảng 31,1 s. Từ khoảng 29,7 s chân đi mà chỉ còn nền kho. Đây lại là chỗ thoại dựa vào: 'Cậu nghe thấy gì?' / 'Dạ, tiếng chân con.'"
+  },
+  {
+   "t": 54.4,
+   "level": "nhẹ",
+   "what": "Dăm tre vẫn bắn ở mép trên khi lưỡi dao đã ở giữa mặt thẻ."
+  },
+  {
+   "t": 61.6,
+   "level": "nhẹ",
+   "what": "60,3–64,6 s và các cận Quan Hứa: quai mũ phía xa cắt ngang mắt, râu là các nét rời, có sợi thò sau hàm khi đầu nghiêng."
+  },
+  {
+   "t": 85.8,
+   "level": "vừa",
+   "what": "85,6–86,8 s: cánh tay chỉ của bà Lựu che miệng đúng lúc nói câu gài 'Khía cuối hơi sâu tay'."
+  },
+  {
+   "t": 89.9,
+   "level": "vừa",
+   "what": "88,5–109 s: bà Lựu ngồi, váy thu thành hai ống chân co sát, không rõ ngồi trên gì, vẫn đeo giỏ trong bữa ăn. Lời giục 'Cháu ăn đi' nhưng không ai động vào bát."
+  },
+  {
+   "t": 110.0,
+   "level": "nhẹ",
+   "what": "Phụ đề ngắt giữa cụm: 'Hôm / nay bớt bốn mươi' (110 s), 'chỉ / hơn nhau một khía' (57 s)."
+  },
+  {
+   "t": 129.8,
+   "level": "vừa",
+   "what": "Người đàn bà địu con ở S1 và S4 mặc áo nâu cam, địu xanh, váy nâu; ở S7 cùng búi tóc, cùng em bé nhưng áo xanh lá, địu tím, váy rêu. Đọc như một người bị đổi áo."
+  },
+  {
+   "t": 129.8,
+   "level": "vừa",
+   "what": "129,3–131,4 s và 133,7–137,5 s: người đeo dây đứng đè lên người đàn bà địu con, đầu và cuộn dây che gần nửa mặt chị."
+  },
+  {
+   "t": 134.0,
+   "level": "vừa",
+   "what": "Hàng người bị nhân bản: hai người đeo cuộn dây cùng mẫu đứng gần nhau ở 133,7–137,5 s và 152–155 s (lần sau chỉ khác màu khăn); hai người đàn bà cùng mẫu ở 72–77 s."
+  },
+  {
+   "t": 135.5,
+   "level": "nhẹ",
+   "what": "135,5–137,3 s: sau 'Thằng này nó bịp cả phố!' tiếng tụt còn khoảng -70 dBFS vì nền đám đông dừng và nền chim không có tiếng. Lặng có chủ ý kịch nhưng dễ bị tưởng mất tiếng."
+  },
+  {
+   "t": 137.8,
+   "level": "vừa",
+   "what": "137,5–143,4 s: tay chống hông phía xa của Khuyển chỉ lộ mẩu tay áo rồi khuất hẳn sau thân, nhìn như cụt tay ở cỡ trung cận."
+  },
+  {
+   "t": 143.9,
+   "level": "vừa",
+   "what": "143,7–151,2 s: Khuyển ôm người 'đứng cho ấm', tay phía xa vòng ra sau thân và các ngón thò ra ở mép lưng. Đúng thứ tự lớp nên chưa xếp là xuyên người, nhưng tư thế sai ý và nằm ngay ở điểm gây cười."
+  },
+  {
+   "t": 151.5,
+   "level": "nhẹ",
+   "what": "Chuyển cảnh bằng khói xám đặc dùng ba lần (khoảng 151,5; 181; 201 s), lặp và che nhân vật. Bé Tảo vào cảnh cuối từ trong đám khói này."
+  },
+  {
+   "t": 164.5,
+   "level": "vừa",
+   "what": "164,0–172,5 s và 178,5–181 s: bà Lựu duỗi thẳng tay về phía vai Mặc nhưng bàn tay dừng lưng chừng, không chạm vào người, giữ cứng nhiều giây ngay cao trào."
+  },
+  {
+   "t": 177.4,
+   "level": "nhẹ",
+   "what": "36,6; 57,8; 177,4 s: khóe miệng Mặc tràn qua viền mặt khi quay ba phần tư."
+  },
+  {
+   "t": 185.0,
+   "level": "nhẹ",
+   "what": "184–187 s: vòng sẫm mờ ở tiền cảnh dưới phải không rõ là vật gì; nửa phải khung là tường trống."
+  },
+  {
+   "t": 191.6,
+   "level": "nhẹ",
+   "what": "Điểm ngờ lịch sử: hạt vẽ dài như thóc lúa, trong khi miền Bắc Trung Quốc thời ấy chủ yếu ăn kê; khăn quấn của bà Lựu và mũ của Hứa chưa rõ có căn cứ; 'phường' là đơn vị đời sau, chấp nhận được khi Việt hóa."
+  },
+  {
+   "t": 191.8,
+   "level": "nhẹ",
+   "what": "190,8–192,6 s: đỉnh đống thóc nằm sau vành sau của thúng, tách khỏi mặt thóc bên trong; sai lớp trong cận cảnh trả ý của phim."
+  },
+  {
+   "t": 193.0,
+   "level": "nhẹ",
+   "what": "193,0–193,5 s: đuôi tiếng thóc đổ chồng lên đầu câu của bé Tảo; lời chỉ hơn nền khoảng 7 dB, thấp nhất phim (các câu khác từ 10 dB)."
+  },
+  {
+   "t": 206.6,
+   "level": "nhẹ",
+   "what": "Sau khi thả thóc, tay bé Tảo che miệng; Mặc ngủ ngồi với bàn tay cứng lưng chừng trên bàn."
+  },
+  {
+   "t": 208.0,
+   "level": "nhẹ",
+   "what": "Nhãn 'Câu chuyện và nhân vật hư cấu trên nền thời Chiến Quốc' có, đúng chính tả, nhưng chỉ hiện ở vài giây cuối."
+  }
+ ],
+ "method": "Tự tính lại sha256 trước khi chấm, khớp. Xem hết ảnh trong gói review, rồi tự trích khung từ MP4 bằng ffmpeg và phóng to các chỗ nghi ngờ; lỗi chặn và các lỗi vừa về hình được soi qua nhiều khung trong cùng cỡ máy, có khung đối chứng cho lỗi chặn. Không xem phim chạy liên tục như người: nhịp và chuyển động suy từ chuỗi khung, dải motion và hiệu số khung. Tiếng: KHÔNG nghe được như người. Mục lời và âm chấm bằng phổ, ebur128 (-15,1 LUFS, LRA 8,6 LU, đỉnh thật -1,3 dBFS trên tiếng trích từ MP4), silencedetect (-45 dB và -60 dB: một khoảng, 135,5–137,3 s), lời nhận dạng lại trong heard.json (CER trung bình 0,121; không câu nào mất tiếng), mức lời so với nhạc cộng tiếng động từng câu trên các rãnh trong stems (thấp nhất 6,8 dB), và so mốc tiếng với khung hình. Độ tự nhiên, cảm xúc và ngữ điệu của giọng, cùng chất nhạc, cần người nghe. Lịch sử chấm theo hiểu biết sẵn có, không tra mạng. Không đọc phiếu cũ, thư mục rounds, git log, STATUS hay QA_REPORT. Đây là điểm của tác nhân, không thay điểm người duyệt."
+}
