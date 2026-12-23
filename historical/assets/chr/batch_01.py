@@ -1,6 +1,7 @@
 """Nhân vật lõi 001–022: lính thợ và dân thường Thế chiến I, nửa đầu bộ Hàm Đan."""
 from ...core import parts as P
 from ...core.registry import asset
+from . import kit_ao as A
 from . import kit_su as U
 
 KAKI, KAKI_DAM, GIAY = '#a08c5e', '#6e6247', '#33291f'
@@ -190,7 +191,7 @@ def luu():
     c = '#a08a70'
     return dict(build=dict(h=.91, head=.120, neck=.040, torso=.268, shoulder=.056, hip=.060, arm_w=.030, leg_w=.036, hand=.022, hunch=13, age=.85, long=1.02, wide=.96, jaw=.78, eye=.92, nose=1.2, brow_w=.85, lip=.95),
                 skin='#d8a97b', sleeve=c, cuff=1.30, trouser='#5d5244', shoe='#4a3b2d', hair_c='#8d857c', brow_c='#5f564e', gait='HC-MOT-019',
-                wear=[('trunk', P.torso, dict(c=c, chest=.060, waist=.050, hip=.060)), ('skirt', P.skirt, dict(c=c, length=.345, top=.056, flare=.072, folds=2, hem='#6d5a47')), ('trunk', P.cross_collar, dict(c='#6d5a47', w=.024)),
+                wear=[('trunk', P.torso, dict(c=c, chest=.060, waist=.050, hip=.060)), ('skirt', A.vay, dict(c=c, dai=.425, eo=.052, hong=.062, loe=.074, nep=2, vien='#6d5a47')), ('trunk', P.cross_collar, dict(c='#6d5a47', w=.024)),
                       ('skirt', P.sash, dict(c='#6e4a3c', w=.036, half=.056, tail=.12)), ('skirt', P.basket, {}), ('hair', P.cap_hair, dict(c='#8d857c', line=54, back=-.16, volume=1.04)), ('hat', P.tall_wrap, dict(c='#7a5a66', h=.56, stripe='#b99aa0', y0=.74))])
 
 
