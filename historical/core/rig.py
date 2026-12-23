@@ -23,6 +23,7 @@ Thứ tự lớp: back, far_arm, far_leg, near_leg, trunk, skirt, collar, hair_b
 import math
 from dataclasses import dataclass, field
 
+import numpy as np
 import skia
 
 from .draw import INK, clamp, lerp, mix, rgb, shade, smooth_path, tube
@@ -499,17 +500,32 @@ def lit_group(g, box, h, chest, paint_fn):
     q = type(g)(sc, g.t, L, g.seed, g.width, g.detail)
     q.tint = (*L.ambient, 0, 0, 0)
     paint_fn(q)
+    # Vùng vẽ chừa rất rộng cho đồ cầm tay: các lượt phủ sáng chỉ chạy trên phần thật có nét, hình ra y hệt
+    pm = skia.Pixmap()
+    surf.peekPixels(pm)
+    px = np.array(pm, copy=False).reshape(y1 - y0, -1).view(np.uint32)
+    ys = np.flatnonzero(px.any(1))
+    if not len(ys):
+        return
+    xs = np.flatnonzero(px[ys[0]:ys[-1] + 1].any(0))
+    part = skia.IRect.MakeLTRB(int(xs[0]), int(ys[0]), int(xs[-1]) + 1, int(ys[-1]) + 1)
+    del px, pm
     if L.shade_strength > .02:
+        now = sc.getTotalMatrix()
+        sc.resetMatrix()
+        sc.clipRect(skia.Rect.Make(part))
+        sc.setMatrix(now)
         (cx, cy), span = chest, h * .30
         sh = skia.GradientShader.MakeLinear([(cx + L.dx * span, cy + L.dy * span * 1.4), (cx - L.dx * span, cy - L.dy * span * 2.4)],
                                             [skia.ColorSetARGB(0, *rgb(L.shade)), skia.ColorSetARGB(round(255 * L.shade_strength), *rgb(L.shade))])
-        sc.drawRect(box, skia.Paint(Shader=sh, BlendMode=skia.BlendMode.kSrcATop))
+        sc.drawRect(box, skia.Paint(Shader=sh, Dither=True, BlendMode=skia.BlendMode.kSrcATop))
     c.save()
     c.resetMatrix()
-    img = surf.makeImageSnapshot()
+    img = surf.makeImageSnapshot(part)
+    x0, y0 = x0 + part.left(), y0 + part.top()
     if L.rim_strength > .02:
         # ven sáng: phần hình không bị chính nó che khi dời về phía khuất
-        edge = skia.Surface(x1 - x0, y1 - y0)
+        edge = skia.Surface(part.width(), part.height())
         ec = edge.getCanvas()
         ec.drawImage(img, 0, 0)
         ec.drawColor(skia.ColorSetARGB(255, *rgb(L.rim)), skia.BlendMode.kSrcIn)

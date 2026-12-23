@@ -1,6 +1,7 @@
 """Three Thousand Sacks. English film from historical/films/CQ-01.film.txt. Gate, store and carving scenes reuse the staging of the reviewed trial."""
 import re
 
+from ...assets.prp.batch_01 import _ban_tay
 from ...core.registry import asset
 from ...trials.blocking import tay
 from ...trials.cq_01 import CAN, DAT_TAY, THE_CU, THE_MOI
@@ -34,6 +35,13 @@ def respell(scenes, table):
 @asset('HC-PRP-981', 'Wooden spoon with a notch cut backwards', era='CQ', basis='fiction: plain carved spoon, generic shape', held=True)
 def spoon(g, held=True, big=1.):
     """Origin at the grip, bowl towards +x."""
+    if big > 2:                                                       # insert shot: the spoon lies in an open palm, against cloth
+        g.poly([(-1400, -900), (1400, -900), (1400, 900), (-1400, 900)], '#55604f', outline=False)
+        for i in range(9):
+            g.curve([(-1400 + i * 330, -900), (-1330 + i * 330, 0), (-1420 + i * 330, 900)], 26, '#465142', .5, 8)
+        g.glow(200, -300, 1100, '#ffe2a8', .35)
+        with g.at(-330, 150, rot=-10):
+            _ban_tay(g, 235, '#c99464', '#6f6a58', 'tha', mo=1., cuff=.8)
     with g.at(0, 0, rot=-18, scale=big):
         g.limb([(-26, 0), (10, -1), (46, 0)], 7, 6, '#a9794a')
         g.ellipse(60, 1, 19, 11, '#b98a56')
@@ -259,7 +267,7 @@ def s13():
     s.who('LIU', LIU, 'hang-60', 1, 'squat', V['LIU'], emo='firm')
     s.who('ZAO', ZAO, 'hang+170', -1, 'squat', V['ZAO'], emo='afraid')
     s.crowd(FOLK + ['HC-CHR-023'], 7, 1450, 2120, 872, 905, ['HC-MOT-007', 'HC-MOT-009'], faces=-1, seed=12, dim=.25, emo='HC-MOT-057')
-    s.vfx('HC-VFX-016', 1200, 200, z=60, hits=[.8, 3.6, 7.4], h=690)
+    s.vfx('HC-VFX-016', 1200, 60, z=60, hits=[.8, 3.6, 7.4], h=830, t1='S1')
     s.tell('Some nights, the noise came over the wall. There was nothing to see. You sat under a roof and you waited for it to stop.', 'WS', on=['LIU', 'ZAO'], wait=1.4, sfx=[(.8, 'HC-SFX-054', 4), (3.6, 'HC-SFX-054', 3), (7.4, 'HC-SFX-054', 4)])
     s.talk(('ZAO', 'Granny, when will they stop?', dict(tone='quiet')),
            ('LIU', 'Count for me. If you get to a hundred and it has not stopped, start again.', dict(act='tap')),
@@ -277,7 +285,7 @@ def s14():
     s.who('MO', MO, 'giua+190', -1, 'formal', V['MO'])
     s.prop('HC-PRP-018', 'giua+20', z=20, kieu='thung', thoc=.4, roi=[1.], cao=60.)
     s.prop('HC-PRP-020', 'giua-420', z=-10)
-    s.prop('HC-WPN-112', 960, 640, z=-60, scale=1.1, t0='S3', t1='S4')
+    s.prop('HC-WPN-112', 960, 712, z=-60, scale=1.1, t0='S3', t1='S4')
     s.shot('MLS', on=['XU', 'MO'], lines=[('MO', 'Sir, that is your own rice. That is your family\'s share.', dict(wait=1.8))], do=[(.2, 'XU', 'gesture', 'HC-MOT-028'), (0, 'XU', 'look', (1060, 850)), (0, 'MO', 'look', (1060, 850)), ('L0', 'MO', 'look', 'XU')], sfx=[(1.1, GRAIN, 0)], post=.8)
     s.shot('MCU', on='XU', lines=[('XU', 'Two years ago I signed a tally for a supply train. To Changping. The tally said, full.', dict(wait=.6))], do=[(0, 'XU', 'look', (1500, 700))], post=.4)
     s.shot('MCU', on='MO', over='XU', lines=[('MO', 'And the wagons?', dict(tone='quiet', wait=.4))], do=[(0, 'MO', 'look', 'XU')])
@@ -317,7 +325,7 @@ def s16():
            ('QUAN', 'Both. Who talked them into it?', dict(emo='doubt', to='DU')),
            ('DU', 'The innkeeper\'s son. Li Tong. He told Lord Pingyuan to his face: people are splitting firewood for weapons, and your ladies wear silk.', dict(to='QUAN')),
            ('DU', 'And his lordship listened. I would not have believed it either.', dict(to='QUAN', act='shrug')), wide='MS', every=20)
-    s.shot('FS', on=['QUAN', 'DU', 'LADY'], do=[(0, 'LADY', 'show'), (0, 'LADY', 'move', 'hang+760', dict(dur=2.2)), (1., 'DU', 'face', 1), (1., 'DU', 'look', 'LADY'), (1., 'QUAN', 'face', 1), (1., 'QUAN', 'look', 'LADY')], lines=[('LADY', 'Excuse me. Where does one stand?', dict(wait=2.3))], dx=60)
+    s.shot('FS', on=['QUAN', 'DU', 'LADY'], do=[(0, 'LADY', 'show'), (0, 'LADY', 'move', 'hang+700', dict(dur=2.2)), (1., 'DU', 'face', 1), (1., 'DU', 'look', 'LADY'), (1., 'QUAN', 'face', 1), (1., 'QUAN', 'look', 'LADY')], lines=[('LADY', 'Excuse me. Where does one stand?', dict(wait=2.3))], dx=60)
     s.shot('MCU', on='LIU', lines=[('LIU', 'At the end, dear. Everybody starts at the end.', dict(wait=.5))], do=[(0, 'LIU', 'look', 'LADY'), ('L0', 'LIU', 'emo', 'HC-MOT-052')], post=1.2)
     s.amb(CROWD, -4).amb('HC-SFX-128', -6)
     return s
@@ -382,7 +390,7 @@ def s21():
     s = gate('S21', 'Since when', 'cq_som_mai', None, n=5, seed=15, snow=True, zao='cong-205', mo='cong+40', x1=330, emo='HC-MOT-062', opts=dict(the=False))
     s.d['cast']['MO'].update(base='HC-MOT-008', hold={'n': ('HC-PRP-017', THE_MOI)}, emo='HC-MOT-055')
     s.who('QUAN', QUAN, 'cong-560', 1, 'cold', V['QUAN'], z=10, hidden=True)
-    s.d['cast']['ZAO']['x'] = 'cong-480'
+    s.d['cast']['ZAO']['x'] = 'cong-330'
     s.shot('MS', on=['LIU', 'MO'], lines=[('LIU', 'We know, child.', dict(wait=2.6, tone='quiet')), ('LIU', 'We have known since the first day. The last notch was a little deep.', dict(wait=.8))],
            do=[(0, 'NU', 'hide'), (0, 'LIU', 'move', 'cong-126', dict(dur=1.75)), (1.8, 'LIU', 'base', 'HC-MOT-008', dict(fade=1.2)), ('L0+.3', 'LIU', 'set', dict(DAT_TAY), dict(fade=.6)), ('L0+.6', 'MO', 'look', 'LIU'), ('L1e-.2', 'MO', 'emo', 'HC-MOT-059')], post=1.6)
     s.shot('MCU', on='NU', lines=[('NU', 'I have known since there was chaff in it.', dict(wait=.4))], do=[(0, 'NU', 'show'), (0, 'NU', 'look', 'MO')], post=.2)
@@ -434,7 +442,8 @@ def s24():
     s.shot('MCU', on='QUAN', lines=[('QUAN', 'I have been hiding this fish since autumn. Do not ask where.', dict(wait=.4))], do=[(0, 'QUAN', 'look', 'MO')], sfx=[('L0e+.1', LAUGH, -4)], post=.7)
     s.shot('FS', on=['LIU', 'MO', 'XU'], dur=4., do=[(0, 'XU', 'show'), (0, 'QUAN', 'look', 'XU'), (0, 'MO', 'move', 'cong+190', dict(dur=.5)), (.2, 'XU', 'move', 'cong+90', dict(dur=1.4)), (1.8, 'XU', 'gesture', 'HC-MOT-044')])
     s.shot('MCU', on='XU', lines=[('XU', 'I have signed a great many tallies. Not one of them ever weighed as much as this bowl.', dict(wait=.4))], do=[(0, 'XU', 'look', 'LIU'), ('L0', 'XU', 'emo', 'HC-MOT-055')], post=.9)
-    s.shot('MS', on=['ZAO', 'LIU'], lines=[('ZAO', 'Master Mo, what is the number today?', dict(wait=.3)), ('MO', 'Today... let me count the pots first.', dict(wait=.4))], do=[(0, 'ZAO', 'look', 'MO')], post=.8)
+    s.shot('MS', on=['ZAO', 'LIU'], lines=[('ZAO', 'Master Mo, what is the number today?', dict(wait=.3))], do=[(0, 'ZAO', 'look', 'MO')], post=.2)
+    s.shot('MCU', on='MO', lines=[('MO', 'Today... let me count the pots first.', dict(wait=.4))], do=[(0, 'MO', 'look', 'ZAO'), ('L0', 'MO', 'emo', 'HC-MOT-052')], post=1.)
     s.amb('HC-SFX-128', -2).amb(CROWD, -5)
     s.music(THEME, -3, fade_in=1.5)
     return s
@@ -451,7 +460,7 @@ def s25():
            ('DU', 'That is the army of Wei. And that one is Chu.', dict(to='QUAN', wait=.8, do=[(0, 'DU', 'look', (2100, 650)), ('L0e-.8', 'DU', 'face', -1)])),
            ('DU', 'They came. They really came.', dict(tone='quiet', emo='tears', wait=.5, do=[('L0', 'DU', 'base', 'HC-MOT-007', dict(fade=1.2))], frame='MS', post=.8)), wide=None, every=20)
     s.shot('MCU', on='LIU', lines=[('LIU', 'So what time does the granary open tomorrow?', dict(wait=.6))], do=[(0, 'LIU', 'look', 'DU')])
-    s.shot('MCU', on='DU', lines=[('DU', 'Granny Liu! The siege is over!', dict(tone='laugh', wait=.2))], do=[(0, 'DU', 'look', 'LIU'), (0, 'DU', 'emo', 'HC-MOT-052')])
+    s.shot('MCU', on='DU', lines=[('DU', 'Granny Liu! The siege is over!', dict(tone='laugh', wait=.2))], do=[(0, 'DU', 'look', 'LIU'), (0, 'DU', 'emo', 'HC-MOT-052')], dx=-40)
     s.shot('MCU', on='LIU', lines=[('LIU', 'Good. That is not what I asked.', dict(wait=.6))], do=[(0, 'LIU', 'look', 'DU'), ('L0e', 'LIU', 'emo', 'HC-MOT-052')], post=1.4)
     s.amb(WIND, -3)
     s.music(QIN, -5, t0='S1', fade_in=2.)
@@ -499,7 +508,7 @@ def film():
                           ('Somebody else\'s horn', 'S25'), ('The spoon', 'S26'), ('The new tally', 'S27')])
 
 
-THUMB = dict(scene='S6', at=20., text='HIS LIE|FED A CITY', side='left', zoom=1.0, dx=250, dy=0)
+THUMB = dict(scene='S1', at=9., text='HIS LIE|FED A CITY', side='left', zoom=1.12, dx=70, dy=60)
 SEO = dict(
     title='He Lied About the Food in a Starving City. For Two Years.',
     alt_titles=['Three Thousand Sacks | A Story from the Siege of Handan', 'The Clerk Who Lied to a Starving City', 'An Empty Granary, a Fake Number and a Queue That Never Left'],

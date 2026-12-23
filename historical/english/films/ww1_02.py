@@ -101,7 +101,7 @@ def s4():
 
 def s5():
     s = shop('S5', 'A longer stick', 'ww1_nha_may')
-    s.who('BAO', BAO, 'xa_dai-60', 1, 'stand', V['BAO'], hold={'n': LAMP})
+    s.who('BAO', BAO, 'xa_dai-60', 1, 'stand', V['BAO'])
     s.who('QUAN', QUAN, 'xa_dai+240', -1, 'formal', V['QUAN'])
     ruler(s, 'do_nghe-40', TRUE, muc=338.)
     s.tell('He took the official ruler to Bao, the carpenter, and tried to ask for something without saying what it was.', 'WS', on=['BAO', 'QUAN'], cam=PUSH, sfx=[(.3, PLANE, -2)])
@@ -165,7 +165,7 @@ def s9():
     s.shot('WS', on=['OLD', 'QUAN', 'MINH'], cam=PUSH, lines=[('OLD', 'To our village! Low, and peaceful!', dict(wait=1.2, tone='laugh'))], do=[(0, 'QUAN', 'look', 'OLD'), ('L0e', 'QUAN', 'look', 'MINH')], sfx=[('L0e', 'HC-SFX-154', -4)], post=.7)
     s.talk(('QUAN', 'Minh! Come in, drink a cup with us.', dict(emo='smile')),
            ('MINH', 'No, thank you, sir. Short men get drunk quickly.', dict(emo='calm', wait=.5, hear='doubt', post=.8)), wide='FS', group=['QUAN', 'MINH'])
-    s.shot('MS', on='QUAN', lines=[('KE', 'It was the best party in years. Only one man went home sober, with a child asleep on his back.', dict(wait=.4))], do=[(0, 'QUAN', 'look', 'MINH'), ('L0', 'MINH', 'move', 1900., dict(gait='HC-MOT-142', dur=7.))], post=.9)
+    s.shot('FS', on=['QUAN', 'MINH'], lines=[('KE', 'It was the best party in years. Only one man went home sober, with a child asleep on his back.', dict(wait=.4))], do=[(0, 'QUAN', 'look', 'MINH'), ('L0', 'MINH', 'move', 1900., dict(gait='HC-MOT-142', dur=7.))], post=.9)
     s.amb('HC-SFX-126', -4).amb(NIGHT, -4)
     return s.cut('page')
 
@@ -316,6 +316,7 @@ def s18():
     s.tell(['Lower Village had come out with sticks and sickles. That spring, it happened in many places.', 'Nobody was hit. An old woman began to cry, and after that nobody knew what the sticks were for.'], 'FS', on=['LAN', 'QUAN'], post=.4)
     s.talk(('LAN', 'They want an answer. What shall I tell them?', dict(emo='sad')),
            ('QUAN', 'Nothing. I will tell them.', dict(emo='firm', tone='quiet', wait=.7, post=1.5)), wide=None)
+    s.hush('WS', ['QUAN', 'LAN'], 3., do=[(.3, 'QUAN', 'move', 'dong-120', dict(dur=2.6))])
     s.amb(CROWD, 0)
     return s
 
@@ -360,7 +361,8 @@ def s21():
            ('MINH', 'I can read, sir. I read the whole poster. My sister has been coughing for three months. Two hundred francs is medicine, and rice until the harvest.', dict(tone='quiet', wait=.4, hear='sad')),
            ('MINH', 'You measured me, sir. You wrote me down. You never asked me one question.', dict(emo='tears', wait=.6, hear='tears', cam=PUSH, post=1.8)),
            ('QUAN', 'I thought I was saving you.', dict(tone='sad', wait=.7)),
-           ('MINH', 'You saved your ledger.', dict(tone='quiet', wait=.9, post=2.8)), wide=None, every=9)
+           ('MINH', 'You saved your ledger.', dict(tone='quiet', wait=.9, post=1.6)), wide=None, every=9)
+    s.hush('CU', 'QUAN', 3., do=[(0, 'QUAN', 'look', 'MINH'), (1., 'QUAN', 'emo', 'HC-MOT-055')])
     s.amb(BAMBOO, -4)
     return s
 
@@ -407,7 +409,7 @@ def s24():
            ('BAO', 'One that had no carpenter.', dict(tone='quiet', wait=.8, emo='sad', post=2.4)), wide=None, group=['QUAN', 'BAO'])
     s.amb(BAMBOO, -5)
     s.music(SAD, -4, fade_in=2.)
-    kind(s, 'SIS', 3)
+    kind(s, 'SIS', 2)
     return s.cut('ink')
 
 
@@ -434,8 +436,9 @@ def s26():
     s.talk(('QUAN', 'Seven went. You are the fifth one home.', dict(tone='quiet', wait=.8, emo='tender')),
            ('MINH', 'The other two asked me to bring you a question.', dict(tone='quiet', emo='sad', wait=.6, hear='worried')),
            ('QUAN', 'Ask it. I have learned to listen.', dict(tone='quiet')),
-           ('MINH', 'They wanted to know if they are still tall. Here at home.', dict(tone='quiet', wait=.7, emo='tears', hear='tears', post=2.)), wide='MS', every=9)
-    s.shot('MS', on='QUAN', lines=[('QUAN', 'Bao cut a mark for every man who went. On the true one.', dict(tone='quiet', wait=.6)), ('QUAN', 'Those two are at the top.', dict(tone='quiet', wait=.8))], do=[(0, 'QUAN', 'look', 'MINH'), ('L0', 'QUAN', 'face', -1), ('L0', 'QUAN', 'look', (620, 560))], post=2.4, cam=PUSH)
+           ('MINH', 'They wanted to know if they are still tall. Here at home.', dict(tone='quiet', wait=.7, emo='tears', hear='tears', post=1.2)), wide='MS', every=9)
+    s.hush('CU', 'QUAN', 2.8, do=[(0, 'QUAN', 'look', 'MINH'), (.2, 'QUAN', 'emo', 'HC-MOT-055')])
+    s.shot('MS', on='QUAN', lines=[('QUAN', 'Bao cut a mark for every man who went. On the true one.', dict(tone='quiet', wait=.6)), ('QUAN', 'Those two are at the top.', dict(tone='quiet', wait=.8))], do=[(0, 'QUAN', 'look', 'MINH'), ('L0', 'QUAN', 'face', -1), ('L0', 'QUAN', 'look', (620, 560))], post=2.4, cam=PUSH, dx=-190)
     s.amb(BAMBOO, -5)
     return s
 
@@ -466,7 +469,7 @@ def film():
                           ('Asking every man', 'S22'), ('Four years later', 'S25')])
 
 
-THUMB = dict(scene='S12', at=12., text='THE WHOLE|VILLAGE|SHRANK', side='left', zoom=1.0, dx=250, dy=0)
+THUMB = dict(scene='S1', at=19.6, text='WAR?|TOO SHORT|TO GO', side='right', zoom=1.3, dx=-190, dy=60)
 SEO = dict(
     title='A Whole Village Shrank Overnight to Escape World War 1',
     alt_titles=['The Village That Shrank | A WW1 Story Nobody Tells', 'He Carved a Fake Ruler to Save His Village From War'],

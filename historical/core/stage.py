@@ -862,7 +862,20 @@ class Renderer:
         hide = s.actors[shot['over']] if shot['over'] else None     # người nghe đã thành bóng vai tiền cảnh
         if d.get('luat') == 3:
             items = self.flatten(items, shot)
+        baked = d.get('luat') == 3 and self.still(shot)
         for depth, _, kind, i, q in items:
+            if baked and kind == 'lamp':                    # máy đứng yên: quầng sáng là ảnh làm sẵn đúng cỡ khung, chỉ đổi độ sáng theo nhịp lập lòe
+                (x, y, r, col, al, fl, _d, seed), k = q
+                key = ('quang', shot['t0'], depth, i, k)
+                if key not in self.cache:
+                    self.cache[key] = self.bake_glow(x, y, r, col, al * k, cam, depth, truot)
+                img, x0, y0 = self.cache[key]
+                if img:
+                    c.save()
+                    c.resetMatrix()
+                    c.drawImage(img, x0, y0, skia.SamplingOptions(), skia.Paint(BlendMode=skia.BlendMode.kScreen, Alphaf=clamp(self.flicker(seed, t, fl))))
+                    c.restore()
+                continue
             if kind == 'gop':
                 self.draw_flat(c, q, cam, truot)
                 continue
@@ -904,6 +917,21 @@ class Renderer:
             self.draw_over(c, shot, t, cam)
         self.finish(c, t, cam)
         return surf.makeImageSnapshot()
+
+    def bake_glow(self, x, y, r, col, a, cam, depth, truot):
+        m, _ = self.layer_matrix(cam, depth, truot)
+        full = skia.Matrix.Scale(self.k, self.k)
+        full.preConcat(m)
+        box = full.mapRect(skia.Rect.MakeLTRB(x - r, y - r, x + r, y + r))
+        x0, y0, x1, y1 = max(0, math.floor(box.left())), max(0, math.floor(box.top())), min(self.size[0], math.ceil(box.right())), min(self.size[1], math.ceil(box.bottom()))
+        if x1 - x0 < 1 or y1 - y0 < 1:
+            return None, 0, 0
+        surf = skia.Surface(x1 - x0, y1 - y0)
+        c = surf.getCanvas()
+        c.translate(-x0, -y0)
+        c.concat(full)
+        Pen(c, 0., self.s.look.light()).glow(x, y, r, col, a, mode='SrcOver')
+        return surf.makeImageSnapshot(), x0, y0
 
     @staticmethod
     def flicker(seed, t, k):

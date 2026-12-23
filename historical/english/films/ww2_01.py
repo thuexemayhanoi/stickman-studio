@@ -14,11 +14,13 @@ FOLK = ['HC-CHR-006', 'HC-CHR-014', 'HC-CHR-007', 'HC-CHR-063', 'HC-CHR-051']
 
 
 class S(Sc):
-    """Tam is the second figure of a three-man set, so the first shot of every scene picks him."""
+    """Some codes hold a whole set of figures: the first shot of every scene picks the right one for Tam and the children."""
+    PICK = dict(TAM='1', GIRL='2', CHILD='6')
+
     def shot(self, *a, do=(), **k):
-        if 'TAM' in self.d['cast'] and not getattr(self, 'picked', False):
+        if not getattr(self, 'picked', False):
             self.picked = True
-            do = [(-1, 'TAM', 'set', {'kieu': '1'}, dict(fade=.01)), *do]
+            do = [*((-1, q, 'set', {'kieu': n}, dict(fade=.01)) for q, n in self.PICK.items() if q in self.d['cast']), *do]
         return super().shot(*a, do=do, **k)
 
     def put(self, key, x, face=1, base='stand', **k):
@@ -67,8 +69,8 @@ def s3():
     s.prop('HC-PRP-132', 960, 868, z=-10, scale=1.3, mui=0., khach=0, hang=3, sao=False, cheo=True)
     s.put('TAM', 1210, -1, y=828, z=-14)
     s.put('MINH', 930, 1, y=828, z=-14)
-    s.tell(['Three years before, the south had sent the north more than a hundred and twenty-six thousand tons of rice.', 'In 1944 it was less than seven thousand.'], 'WS', on=['MINH', 'TAM'], cam=SLIDE)
-    s.tell('The rice was still growing. But the war had cut the railway into pieces, and food cannot jump.', 'WS', on=['MINH', 'TAM'])
+    s.tell(['Three years before, the south had sent the north more than a hundred and twenty-six thousand tons of rice.', 'In 1944 it was less than seven thousand.'], 'WS', at=(980, 520, 1.42), cam=SLIDE)
+    s.tell('The rice was still growing. But the war had cut the railway into pieces, and food cannot jump.', 'WS', at=(980, 560, 1.75))
     s.talk(('MINH', 'There are more than twenty relief societies in the south now. All of them sending rice.', dict(emo='firm')),
            ('TAM', 'Twenty societies. And they gave us one boat, one old lady, and you.', dict(emo='smile', hear='surprised', post=1.)), wide=None)
     s.amb(WATER, -4).amb('HC-SFX-111', -8)
@@ -82,8 +84,8 @@ def s4():
     s.put('TAM', 1190, -1)
     s.put('SIX', 1520, -1, hidden=True)
     s.prop(SACKS, 1330, z=-20, chi=1, t1='S3')
-    s.prop(POT, 1010, z=12, scale=.9, lua_=1., muc=.8, bat=3, t0='S5')
-    s.tell(['On the sixth night they pulled up on a beach, halfway up the coast.', 'There were people sitting on the sand. Nobody begged. Nobody spoke. They looked at the sacks.'], 'WS', at=(900, 660, 1.15), cam=PUSH, post=1.)
+    s.prop(POT, 1010, z=12, scale=.9, lua_=1., muc=.8, bat=3, t0='S7')
+    s.tell(['On the sixth evening they pulled up on a beach, halfway up the coast.', 'There were people sitting on the sand. Nobody begged. Nobody spoke. They looked at the sacks.'], 'WS', at=(900, 660, 1.15), cam=PUSH, post=1.)
     s.hush('MCU', 'TAM', 2.4, emo='sad', do=[(0, 'TAM', 'look', (700, 760)), (1.4, 'TAM', 'look', (1330, 830))])
     s.shot('MS', on='TAM', dur=2.2, do=[(0, 'TAM', 'face', 1), (0, 'TAM', 'base', 'HC-MOT-007')], sfx=[(.5, POUR, 0)])
     s.shot('MS', on=['TAM', 'SIX'], lines=[('SIX', 'Who told you to open that?', dict(wait=.9))], do=[(0, 'TAM', 'base', 'HC-MOT-016'), (0, 'SIX', 'show'), (0, 'SIX', 'look', 'TAM'), (0, 'TAM', 'face', 1), ('L0', 'TAM', 'emo', 'HC-MOT-231')])
@@ -107,19 +109,19 @@ def s5():
            ('MINH', 'Rats ate a whole sack in one night?', dict(emo='doubt')),
            ('SIX', 'Many rats.', dict(emo='firm', wait=.7, post=.7)))
     s.hush('MCU', 'MINH', 5., act='write', sfx=[(.4, PENCIL, 0)])
-    s.vfx('HC-VFX-019', screen=True, z=90, t0='S4+.6', t1='E', giay='thu', cho=.3, size=120, c='#2a1a14', speed=9., lines=['Sack one: rats.', 'Many rats.'])
+    s.vfx('HC-VFX-019', screen=True, z=90, t0='S4+.6', t1='E', giay='thu', cho=.3, size=120, c='#2a1a14', speed=14., lines=['Sack one: rats.', 'Many rats.'])
     s.amb(WATER, -6).amb('HC-SFX-113', -10)
     return s
 
 
 def s6():
     s = S('S6', 'Afraid of the damp', 'HC-BG-109', 'cq_som_mai', 'outdoor', bg_opts=dict(gio='sang', nguoi=False, vong=False))
-    s.put('SIX', 1180, 1)
-    s.put('TAM', 860, 1)
-    s.prop(SACKS, 1390, z=-14, chi=12)
-    s.vfx('HC-VFX-049', 760, 880, z=20, t0=0., t1='S1', scale=.9, so=('2', '3'), start=2.4, het=6.4)
-    s.tell(['Sack two hired an ox cart. Sack three went to a man at a checkpoint, so that he would not ask questions.'], 'WS', at=(960, 660, 1.2))
-    s.tell('Sack twelve got a morning in the sun.', 'MS', on='SIX', dx=110, do=[(0, 'SIX', 'look', (1390, 800)), (.4, 'SIX', 'emo', 'HC-MOT-062')], post=.5)
+    s.put('SIX', 1230, 1)
+    s.put('TAM', 950, 1)
+    s.prop(SACKS, 1440, z=-14, chi=12, t0='S1')
+    s.vfx('HC-VFX-049', 560, 890, z=20, t0=0., t1='S1', scale=.55, so=('2', '3', '12'), start=2.4, het=6.4)
+    s.tell(['Sack two hired an ox cart. Sack three went to a man at a checkpoint, so that he would not ask questions.'], 'WS', at=(820, 690, 1.45))
+    s.tell('Sack twelve got a morning in the sun.', 'MS', on='SIX', dx=110, do=[(0, 'SIX', 'look', (1440, 800)), (.4, 'SIX', 'emo', 'HC-MOT-062')], post=.5)
     s.talk(('TAM', 'Why do you keep airing that one?', dict(emo='doubt', do=[(0, 'SIX', 'face', -1)])),
            ('SIX', "It's afraid of the damp."),
            ('TAM', "And the others aren't?", dict(emo='smile')),
@@ -181,7 +183,7 @@ def s9():
 
 
 def s10():
-    s = S('S10', 'The quiet queue', 'HC-BG-050', 'ww1_ben_cang', 'outdoor', bg_opts=dict(troi='sang'))
+    s = S('S10', 'The quiet queue', 'HC-BG-050', 'ww1_ben_cang', 'outdoor', bg_opts=dict(troi='som'))
     s.crowd(FOLK, 12, 900, 1840, 872, 905, ['HC-MOT-010', 'HC-MOT-001'], faces=-1, seed=6, emo=['HC-MOT-235', 'HC-MOT-060'], drift=-3., dim=.12)
     s.prop('HC-PRP-142', 170, z=-30, scale=.8, mo=0., tuong=False, sang=0., khoa=False)
     s.prop('HC-PRP-142', 330, z=-28, scale=.74, mo=0., tuong=False, sang=0., khoa=False, kieu='pano')
@@ -279,9 +281,9 @@ def s15():
 
 
 def s15b():
-    s = S('S15B', 'Lime on his shoulder', 'HC-BG-047', 'cq_som_mai', 'outdoor', bg_opts=dict(suong=.6, lua=0))
+    s = S('S15B', 'Lime on his shoulder', 'HC-BG-066', 'cq_som_mai', 'outdoor', bg_opts=dict(troi='sang'))
     s.put('SIX', 1120, -1)
-    s.put('TAM', 330, 1)
+    s.put('TAM', 430, 1)
     s.tell('He came back at dawn with nothing.', 'WS', on=['TAM', 'SIX'], do=[(0, 'TAM', 'move', 800, dict(dur=2.8)), (.6, 'SIX', 'look', 'TAM')])
     s.talk(('TAM', "Couldn't catch him. Fast, that boy.", dict(emo='fading_smile')),
            ('SIX', 'Then why have you got the number eight on your shoulder?', dict(emo='doubt', post=.4)), wide=None)
@@ -318,7 +320,7 @@ def s16():
 def s17():
     s = S('S17', 'Run', 'HC-BG-045', 'cq_ngay_gio', 'outdoor')
     s.put('TAM', 240, 1)
-    s.tell('He ran. It was two miles there, and two miles back with a sack on his shoulder.', 'WS', at=(960, 560, 1.), do=[(0, 'TAM', 'move', 1680, dict(dur=6.4, gait='HC-MOT-021'))], sfx=[(.2, 'HC-SFX-155', -2)], post=.2)
+    s.tell('He ran. It was two miles there, and two miles back with a sack on his shoulder.', 'WS', at=(960, 660, 1.35), do=[(0, 'TAM', 'move', 1680, dict(dur=6.4, gait='HC-MOT-021'))], sfx=[(.2, 'HC-SFX-155', -2)], post=.2)
     s.amb(CICADA, 0).amb(STEPS, -2)
     s.music(TENSE, -2)
     return s
@@ -428,8 +430,7 @@ def s23():
     s.put('SPARROW', 1330, -1)
     s.tell('At noon, Auntie Six took her fingers out of the knot.', 'WS', at=(960, 620, 1.12), cam=PUSH)
     s.shot('MS', on=['SIX', 'TAM'], lines=[('SIX', 'Go on, then. You have wanted to for six weeks.', dict(wait=.5))], do=[(0, 'SIX', 'look', 'TAM'), ('L0e', 'TAM', 'gesture', SEED)], sfx=[('L0e+.6', 'HC-SFX-024', 0)], post=1.6)
-    s.shot('MCU', on='TAM', lines=[('TAM', "This isn't rice. It's still in the husk.", dict(wait=.6)), ('TAM', "It's seed.", dict(wait=1.2))], do=[(0, 'TAM', 'look', (1010, 800)), (0, 'TAM', 'emo', 'HC-MOT-061'), ('L1', 'TAM', 'emo', 'HC-MOT-225')], post=1.2)
-    s.vfx('HC-VFX-082', 1010, 640, z=30, t0='S2', t1='S3', scale=.8)
+    s.shot('MCU', on='TAM', lines=[('TAM', "This isn't rice. It's still in the husk.", dict(wait=.6)), ('TAM', "It's seed.", dict(wait=1.2))], do=[(0, 'TAM', 'look', (1010, 800)), (.5, 'TAM', 'gesture', SEED), (0, 'TAM', 'emo', 'HC-MOT-061'), ('L1', 'TAM', 'emo', 'HC-MOT-225')], post=1.2)
     s.shot('MCU', on='MINH', lines=[('MINH', '"To the relief society. Please do not send our village any rice."', dict(wait=.5))], do=[(0, 'MINH', 'gesture', 'HC-MOT-036'), (0, 'MINH', 'look', (560, 720))], sfx=[(.2, 'HC-SFX-005', 0)], post=.5)
     s.shot('MCU', on='ELDER', cam=PUSH, lines=[('ELDER', '"There are not many of us left to eat it. If you feel for us, send seed."', dict(wait=.6)), ('ELDER', '"We still have the land, and a few children. That is still a village."', dict(wait=.6))], do=[(0, 'ELDER', 'look', 'MINH'), (0, 'ELDER', 'emo', 'HC-MOT-062')], post=1.5)
     s.shot('CU', on='HOI', lines=[('HOI', 'You knew. When I got into your boat, you knew.', dict(wait=.5))], do=[(0, 'HOI', 'look', 'SIX'), ('L0', 'HOI', 'emo', 'HC-MOT-055')], post=.7)
@@ -504,7 +505,7 @@ def s25b():
 
 
 def s26():
-    s = S('S26', 'Not finished', 'HC-BG-035', 'ww1_lan_dem', 'room')
+    s = S('S26', 'Not finished', 'HC-BG-035', 'cq_som_mai', 'room')
     s.put('MINH', 760, 1)
     s.put('SIX', 1080, -1)
     s.put('TAM', 1380, -1)
@@ -513,7 +514,7 @@ def s26():
     s.hush('MS', ['SIX', 'TAM'], 2.2, emo='smile', do=[(.4, 'SIX', 'face', 1), (.5, 'SIX', 'look', 'TAM'), (.8, 'TAM', 'emo', 'HC-MOT-227')])
     s.shot('MCU', on='SIX', lines=[('SIX', 'And twelve? What did you write for twelve?', dict(wait=.4))], do=[(0, 'SIX', 'face', -1), (0, 'SIX', 'look', 'MINH')])
     s.shot('MCU', on='MINH', lines=[('MINH', 'Sack twelve. Not finished.', dict(wait=.6))], do=[(0, 'MINH', 'look', 'SIX'), ('L0', 'MINH', 'emo', 'HC-MOT-052')], post=1.6)
-    s.amb(NIGHT, -4).amb('HC-SFX-141', -8)
+    s.amb(BIRDS, -5).amb(WIND, -8)
     s.music(QUIET, -4, fade_in=2.)
     return s.cut('rice')
 
@@ -521,10 +522,13 @@ def s26():
 def s27():
     s = S('S27', 'Up to my belly', 'HC-BG-086', 'med_lang_chieu', 'outdoor', bg_opts=dict(xanh=True))
     s.put('SPARROW', 1050, -1)
-    s.put('SIX', 700, 1)
-    s.shot('WS', on=['SIX', 'SPARROW'], cam=PUSH, lines=[('KE', 'Autumn, 1945.', dict(wait=.8)), ('SPARROW', "Auntie! It's up to my belly!", dict(wait=.8))], do=[('L1', 'SPARROW', 'gesture', 'HC-MOT-028'), (0, 'SPARROW', 'look', 'SIX'), (.4, 'SPARROW', 'emo', 'HC-MOT-240')], post=.6)
+    s.put('SIX', 640, 1)
+    for row, (y, k) in enumerate(((890, 1.35), (928, 1.45), (975, 1.6), (1030, 1.75), (1096, 1.95))):
+        for n in range(12):
+            s.prop('HC-PRP-088', 830 + 104 * n + 50 * (row % 2) - 34 * row, y, z=10 + row, scale=k, flip=(n + row) % 2 == 0, chi='ma')
+    s.shot('WS', at=(980, 690, 1.4), cam=PUSH, lines=[('KE', 'Autumn, 1945.', dict(wait=.8)), ('SPARROW', "Auntie! It's up to my belly!", dict(wait=.8))], do=[('L1', 'SPARROW', 'gesture', 'HC-MOT-028'), (0, 'SPARROW', 'look', 'SIX'), (.4, 'SPARROW', 'emo', 'HC-MOT-240')], post=.6)
     s.shot('MCU', on='SIX', lines=[('SIX', 'Then get out of its way, and let it grow.', dict(wait=.4))], do=[(0, 'SIX', 'look', 'SPARROW'), ('L0', 'SIX', 'emo', 'HC-MOT-238')], post=1.4)
-    s.tell(['Historians still argue about how many people died in that famine. They may never agree.', 'But that summer, somebody planted.'], 'WS', at=(960, 560, 1.02), cam=CRANE_UP, wait=.8, do=[(0, 'SIX', 'look', (1100, 700))], post=6.8)
+    s.tell(['Historians still argue about how many people died in that famine. They may never agree.', 'But that summer, somebody planted.'], 'WS', at=(980, 640, 1.2), cam=CRANE_UP, wait=.8, do=[(0, 'SIX', 'look', (1100, 700))], post=6.8)
     s.text('THE END', 'E-5', 'E', y=890, size=96, spacing=8, plate=.6)
     s.text('Fictional characters, real history. AI-generated voices.', 'E-4.6', 'E', y=970, size=46, c='#efe2c8')
     s.amb(BAMBOO, -3).amb(BIRDS, -5)
@@ -537,7 +541,7 @@ def film():
                 chapters=[('Eleven, and one more', 'S1'), ('Sack one', 'S4'), ('The end of the railway', 'S7'), ('It sounds different', 'S9'), ('The woman on the road', 'S12'), ('Do not touch it', 'S16'), ('A paper in the night', 'S18'), ('The village gate', 'S22'), ('The rain', 'S25')])
 
 
-THUMB = dict(scene='S16', at=16., text="DON'T OPEN|SACK TWELVE", side='left', zoom=1.0, dx=250, dy=0)
+THUMB = dict(scene='S16', at=16., text="DON'T OPEN|SACK TWELVE", side='left', zoom=1.3, dx=170, dy=60)
 SEO = dict(
     title='She Fed Everyone on the Road. But Never From Sack Twelve.',
     alt_titles=['Twelve Sacks | An Animated WW2 Story From Vietnam', 'Five Strangers, Twelve Sacks of Rice, and One She Would Not Open'],
