@@ -1,0 +1,721 @@
+{
+ "nguoi_cham": "tác nhân chấm độc lập, không phải người làm ra tài sản",
+ "cach": "xem ảnh ghép và khung dựng lại; không phải điểm của người xem, không phải xác nhận phát hành",
+ "luot": 1,
+ "tom_tat": {
+  "BG": {
+   "so_ma": 88,
+   "trung_binh": 87.3,
+   "trung_vi": 88.0,
+   "duoi_70": 0,
+   "chan": 0,
+   "nen_sua": 13
+  },
+  "TPL": {
+   "so_ma": 28,
+   "trung_binh": 82.2,
+   "trung_vi": 82.5,
+   "duoi_70": 0,
+   "chan": 0,
+   "nen_sua": 10
+  }
+ },
+ "diem": [
+  {
+   "id": "HC-BG-033",
+   "diem": 84,
+   "muc": "nên sửa",
+   "ly_do": "Trống tiền cảnh che nửa thân người đứng ở mark 'quan' khi vào MS; dời trống ra xa mark hoặc hạ thấp."
+  },
+  {
+   "id": "HC-BG-034",
+   "diem": 79,
+   "muc": "nên sửa",
+   "ly_do": "Cột lán cắt ngang mặt người ở mark 'lo' khi MS; dời cột hoặc dời mark khoảng 80-100 px."
+  },
+  {
+   "id": "HC-BG-035",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Rõ nơi chốn, chiều sâu tốt; ảnh cắt nhỏ hơi khó đoán."
+  },
+  {
+   "id": "HC-BG-036",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Sạch, đọc ngay."
+  },
+  {
+   "id": "HC-BG-037",
+   "diem": 79,
+   "muc": "nên sửa",
+   "ly_do": "Sen/lá sen tiền cảnh mờ che thân người ở cả hai mark 'trai' và 'phai' khi MS; hạ cụm sen hoặc kéo ra mép."
+  },
+  {
+   "id": "HC-BG-038",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Rất rõ nơi chốn, ánh sáng đẹp; cán mai mờ lơ lửng mép phải khi MS @mai, nhỏ."
+  },
+  {
+   "id": "HC-BG-039",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Rõ, ánh sáng có chủ đích."
+  },
+  {
+   "id": "HC-BG-040",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Rõ, bố cục có lớp."
+  },
+  {
+   "id": "HC-BG-041",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Ý mạnh; bóng tay chạm đầu người đứng ở 'giam', nhỏ."
+  },
+  {
+   "id": "HC-BG-042",
+   "diem": 80,
+   "muc": "nên sửa",
+   "ly_do": "Khi MS @cong hở dải nền trắng và mảng đen giữa bệ công đường và tường; kéo lớp nền xuống dưới chân tường cho kín."
+  },
+  {
+   "id": "HC-BG-043",
+   "diem": 76,
+   "muc": "nên sửa",
+   "ly_do": "Cột tiền cảnh che kín hẳn người đứng ở mark 'cua' khi MS; dời mark hoặc cột."
+  },
+  {
+   "id": "HC-BG-044",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Rõ, sạch."
+  },
+  {
+   "id": "HC-BG-045",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Rõ, sạch."
+  },
+  {
+   "id": "HC-BG-046",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Đẹp; tùy chọn 'suong' gần như không thấy sương."
+  },
+  {
+   "id": "HC-BG-047",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Dấu hiệu Ba Tư rõ; đầu trâu đá hơi lạ."
+  },
+  {
+   "id": "HC-BG-048",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Rõ, chiều sâu tốt."
+  },
+  {
+   "id": "HC-BG-049",
+   "diem": 92,
+   "muc": "ổn",
+   "ly_do": "Rất rõ và đẹp."
+  },
+  {
+   "id": "HC-BG-050",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Rõ."
+  },
+  {
+   "id": "HC-BG-051",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Tốt; cây ở cỡ nhỏ trông như thông Noel."
+  },
+  {
+   "id": "HC-BG-052",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Biển đêm rõ, không khí tốt."
+  },
+  {
+   "id": "HC-BG-053",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Tốt; vào MS cửa sổ mất song, thành ô trắng trống."
+  },
+  {
+   "id": "HC-BG-054",
+   "diem": 92,
+   "muc": "ổn",
+   "ly_do": "Rất rõ, bố cục mạnh."
+  },
+  {
+   "id": "HC-BG-055",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Rõ, ánh sáng có chủ đích; mép tường tròn hết sớm ở z=.8, chỉ lộ khi máy rất rộng."
+  },
+  {
+   "id": "HC-BG-056",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Rõ, đẹp."
+  },
+  {
+   "id": "HC-BG-057",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Rõ; đoàn lạc đà rất nhỏ, thành chấm ở cỡ điện thoại."
+  },
+  {
+   "id": "HC-BG-058",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Rõ."
+  },
+  {
+   "id": "HC-BG-059",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Đúng ý nhưng vân đá đều quá nên vách hang đọc thành dãy nhà gạch vòm; đêm đỉnh vách be còn sáng. Nên đổi sang vân đá thô."
+  },
+  {
+   "id": "HC-BG-060",
+   "diem": 92,
+   "muc": "ổn",
+   "ly_do": "Rất rõ, đẹp."
+  },
+  {
+   "id": "HC-BG-061",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Rõ."
+  },
+  {
+   "id": "HC-BG-062",
+   "diem": 81,
+   "muc": "nên sửa",
+   "ly_do": "Dây chão tiền cảnh cắt ngang mặt người ở mark 'cau' khi MS; hạ dây hoặc dời mark."
+  },
+  {
+   "id": "HC-BG-063",
+   "diem": 86,
+   "muc": "nên sửa",
+   "ly_do": "Tùy chọn đêm: mảng đồi và đồng phía xa vẫn xanh nhạt, không ăn màu đêm; phủ màu đêm cho lớp đồi. Bản mặc định tốt."
+  },
+  {
+   "id": "HC-BG-064",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Rõ; 'suong' không ra sương và 'thu' gần y hệt 'sang'."
+  },
+  {
+   "id": "HC-BG-065",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Rõ; tờ yết thị bị đầu người ở 'cot' che khi MS."
+  },
+  {
+   "id": "HC-BG-066",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Phóng to thì rõ sông và cầu; cỡ điện thoại nước màu cam giống đường đất vì thiếu bóng cầu. Nên thêm bóng soi và vệt sóng."
+  },
+  {
+   "id": "HC-BG-067",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Rõ."
+  },
+  {
+   "id": "HC-BG-068",
+   "diem": 92,
+   "muc": "ổn",
+   "ly_do": "Rất đẹp."
+  },
+  {
+   "id": "HC-BG-069",
+   "diem": 91,
+   "muc": "ổn",
+   "ly_do": "Đẹp."
+  },
+  {
+   "id": "HC-BG-070",
+   "diem": 84,
+   "muc": "nên sửa",
+   "ly_do": "MS @cua: phông ngoài cửa thụt vào, hở dải xanh trơn và khối tối ở mép trái cửa; kéo rộng lớp phông."
+  },
+  {
+   "id": "HC-BG-071",
+   "diem": 88,
+   "muc": "nên sửa",
+   "ly_do": "Ba thời kỳ khác nhau thật, dùng lại tốt; nhưng tùy chọn đêm thì ruộng vẫn trắng xanh sáng, không ăn màu đêm. Phủ màu đêm cho lớp ruộng."
+  },
+  {
+   "id": "HC-BG-072",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Rõ; tia nắng thành hình thang cụt lơ lửng, nhỏ."
+  },
+  {
+   "id": "HC-BG-073",
+   "diem": 86,
+   "muc": "nên sửa",
+   "ly_do": "MS @kinh: phông phố hết sớm, lộ dải xanh đen ở mép phải ô kính; kéo dài phông phố sang phải."
+  },
+  {
+   "id": "HC-BG-074",
+   "diem": 91,
+   "muc": "ổn",
+   "ly_do": "Rõ, đẹp."
+  },
+  {
+   "id": "HC-BG-075",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Rõ; 'vết kệ' trên tường trái đọc như tủ."
+  },
+  {
+   "id": "HC-BG-076",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Rõ; hai thuyền giống nhau, mũi chạm nhau."
+  },
+  {
+   "id": "HC-BG-077",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Rõ."
+  },
+  {
+   "id": "HC-BG-078",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Rõ."
+  },
+  {
+   "id": "HC-BG-079",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Rõ; chỉ khi z dưới .86 mới lộ dải tối ở nóc."
+  },
+  {
+   "id": "HC-BG-080",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Rõ; dải cát phía sau phẳng."
+  },
+  {
+   "id": "HC-BG-081",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Tuyết và lều đọc ngay, ba mức tuyết khác nhau thật."
+  },
+  {
+   "id": "HC-BG-082",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Rõ; lối đi trong tuyết ở lớp xa và lớp gần lệch mối khi MS @lan_phai, nên nối lại."
+  },
+  {
+   "id": "HC-BG-083",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Ý rất rõ, ánh sáng tốt."
+  },
+  {
+   "id": "HC-BG-084",
+   "diem": 84,
+   "muc": "nên sửa",
+   "ly_do": "Tùy chọn đêm: dải ruộng vẫn xanh lá sáng chói, không ăn màu đêm; phủ màu đêm. Dương xỉ tiền cảnh che thân người ở 'ghe' khi MS, nên hạ thấp."
+  },
+  {
+   "id": "HC-BG-085",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Đẹp; MS @mep lộ một vệt đen mảnh ở đáy khe, thung lũng hơi phẳng."
+  },
+  {
+   "id": "HC-BG-086",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Rõ, hai mùa khác nhau thật."
+  },
+  {
+   "id": "HC-BG-087",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Rõ; ba mùa dùng được."
+  },
+  {
+   "id": "HC-BG-088",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Rõ, chiều sâu tốt."
+  },
+  {
+   "id": "HC-BG-089",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Các cảnh khác nhau rõ, đọc đúng ý."
+  },
+  {
+   "id": "HC-BG-090",
+   "diem": 91,
+   "muc": "ổn",
+   "ly_do": "Rất rõ nơi chốn và thời kỳ."
+  },
+  {
+   "id": "HC-BG-091",
+   "diem": 82,
+   "muc": "nên sửa",
+   "ly_do": "Nóc nhà hở dải xanh đen ngay từ z=.95, rõ ở .88 và .8; kéo mái lên cao hơn. Giấy dán trên ván cỡ nhỏ dễ nhầm phòng triển lãm."
+  },
+  {
+   "id": "HC-BG-092",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Rõ, sạch."
+  },
+  {
+   "id": "HC-BG-093",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Rõ; mùa và giờ khác nhau thật."
+  },
+  {
+   "id": "HC-BG-094",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Rõ, ánh sáng cửa sổ tốt."
+  },
+  {
+   "id": "HC-BG-095",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Rõ phố ngõ, có chiều sâu."
+  },
+  {
+   "id": "HC-BG-096",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Rõ, ấm."
+  },
+  {
+   "id": "HC-BG-097",
+   "diem": 91,
+   "muc": "ổn",
+   "ly_do": "Rất rõ, bố cục mạnh."
+  },
+  {
+   "id": "HC-BG-098",
+   "diem": 82,
+   "muc": "nên sửa",
+   "ly_do": "MS @tuong: chân tường đá nhấc khỏi mặt nước, hở nước bên dưới; kéo chân tường xuống. Xác tàu đọc như xuồng đỏ lơ lửng, nên thêm phần chìm và bóng nước."
+  },
+  {
+   "id": "HC-BG-099",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Rõ, nhiều tùy chọn dùng được."
+  },
+  {
+   "id": "HC-BG-100",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Rõ."
+  },
+  {
+   "id": "HC-BG-101",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Rõ, đúng thời kỳ."
+  },
+  {
+   "id": "HC-BG-102",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Rõ."
+  },
+  {
+   "id": "HC-BG-103",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Ba cảnh khác nhau thật."
+  },
+  {
+   "id": "HC-BG-104",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Đẹp; người nằm ngủ trên đồi ở cỡ nhỏ đọc thành cừu hoặc bụi hoa, nên tăng tương phản và vẽ rõ đầu."
+  },
+  {
+   "id": "HC-BG-105",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Rõ; ban đêm lớp đồi hơi nhạt."
+  },
+  {
+   "id": "HC-BG-106",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Rõ, ấm."
+  },
+  {
+   "id": "HC-BG-107",
+   "diem": 92,
+   "muc": "ổn",
+   "ly_do": "Bốn thập niên khác nhau thật, dùng lại rất tốt."
+  },
+  {
+   "id": "HC-BG-108",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Đẹp; đèn lồng đè lên đầu người ở 'cua_quan' khi MS, nên nhích mark."
+  },
+  {
+   "id": "HC-BG-109",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Rõ."
+  },
+  {
+   "id": "HC-BG-110",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Rõ; người ở lối rừng hơi lơ lửng trên nền sáng khi MS, nên thêm bóng chân."
+  },
+  {
+   "id": "HC-BG-111",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Rõ, trạng thái đèn khác nhau thật."
+  },
+  {
+   "id": "HC-BG-112",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Rõ; ban đêm trăng sau tán mít thành mảnh trắng rách, nên dời trăng."
+  },
+  {
+   "id": "HC-BG-113",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Sạch, hơi khó đoán ở cỡ nhỏ."
+  },
+  {
+   "id": "HC-BG-114",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Rõ, đồng hồ dẫn mắt tốt."
+  },
+  {
+   "id": "HC-BG-115",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Rõ."
+  },
+  {
+   "id": "HC-BG-116",
+   "diem": 89,
+   "muc": "ổn",
+   "ly_do": "Rõ."
+  },
+  {
+   "id": "HC-BG-117",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Đẹp; tàu chạy qua êm, không chớp; bờ xa đêm loang nhạt nhẹ."
+  },
+  {
+   "id": "HC-BG-118",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Bốn đoạn khác nhau thật, tàu chạy tốt."
+  },
+  {
+   "id": "HC-BG-119",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Đúng ý; cầu tàu theo phối cảnh đọc thành mái rơm hoặc hình chóp, nên thêm cọc và nước hai bên."
+  },
+  {
+   "id": "HC-BG-120",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Rõ, đủ đạo cụ."
+  },
+  {
+   "id": "HC-TPL-013",
+   "diem": 77,
+   "muc": "nên sửa",
+   "ly_do": "Ý đẹp, hai không gian rõ; nhưng tay và thư của người đọc bị mép dưới khung cắt mất một nửa, cỡ nhỏ không nhận ra thư; chữ 'quạt bếp' đè lên đầu cờ (5,6-6,5 s). Nâng tay vào khung, dời dòng chữ lên."
+  },
+  {
+   "id": "HC-TPL-014",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Trao xẻng rõ, có trước có sau; cú cận 7-9 s bàn tay sau xòe ra chứ không nắm cán, nên khép lại."
+  },
+  {
+   "id": "HC-TPL-015",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Lời thì thầm lớn dần theo hàng, có đỉnh hài, không cần tên vẫn hiểu."
+  },
+  {
+   "id": "HC-TPL-016",
+   "diem": 87,
+   "muc": "ổn",
+   "ly_do": "Hai lời khai mâu thuẫn đọc ngay nhờ hai bóng; đổi sang nhà trung cổ vẫn chạy tốt."
+  },
+  {
+   "id": "HC-TPL-017",
+   "diem": 84,
+   "muc": "ổn",
+   "ly_do": "Vạch đếm và thay sáng rõ; 12,6-16 s gần như đứng yên, nên rút."
+  },
+  {
+   "id": "HC-TPL-018",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Ngày lùi dần, chỗ trống trong nhà nói được chuyện."
+  },
+  {
+   "id": "HC-TPL-019",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Sương che rồi âm vẽ ra người là ý hay; nửa đầu hơi tối, viền đầu trong đoạn âm hơi méo."
+  },
+  {
+   "id": "HC-TPL-020",
+   "diem": 74,
+   "muc": "nên sửa",
+   "ly_do": "Hai người trong vết ố chỉ đứng nói, không thấy thứ gây ra vết; tắt tiếng thì không hiểu. Cú cắt 7,75 s không đổi khung, đuôi tĩnh. Đặt bát súp vào demo bằng vat, thêm động tác đánh đổ, rút đuôi."
+  },
+  {
+   "id": "HC-TPL-021",
+   "diem": 77,
+   "muc": "nên sửa",
+   "ly_do": "Cú cận 7-9 s có hai chỏm đầu của đoàn xa nhô lên ở mép dưới như vết đen; ẩn đoàn xa trong cú này. Ở khung rộng người chỉ cao khoảng một phần mười khung, 5 s đầu và cuối ít đổi."
+  },
+  {
+   "id": "HC-TPL-022",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Ba sắc sáng đổi nghĩa cùng câu, đọc được; bụi cú đầu làm mặt mờ, nên giảm."
+  },
+  {
+   "id": "HC-TPL-023",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Ghép ván thành câu, có cười; lửa che dòng một vài giây và chữ hồng nhạt trên gỗ khó đọc ở điện thoại, nên đậm chữ."
+  },
+  {
+   "id": "HC-TPL-024",
+   "diem": 79,
+   "muc": "nên sửa",
+   "ly_do": "Chuyện khám rõ, ba người chứng tốt; cú cận 2,9-4,9 s mép trên cắt mất mắt người bệnh và trán thầy thuốc. Hạ máy hẳn xuống bàn tay hoặc lùi ra."
+  },
+  {
+   "id": "HC-TPL-025",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Đã dựng chuỗi ABAB: cử chỉ nối qua nhát cắt, hướng mặt đúng. Demo hiện chỉ có một vế 2,6 s nên ảnh mẫu không cho thấy công dụng; nên cho demo chạy cả chuỗi."
+  },
+  {
+   "id": "HC-TPL-026",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Nhìn lại từ mắt đứa trẻ thì hiểu ra hộp quà; rất rõ."
+  },
+  {
+   "id": "HC-TPL-027",
+   "diem": 74,
+   "muc": "nên sửa",
+   "ly_do": "Ý vòng lặp rất rõ, nhưng bóng giàn cầu quét ở ba chỗ nối làm khoảng 27-58% khung đổi sáng 6-9 lần mỗi giây (quanh 3,3, 5,7 và 7,4 s). Mẫu đang truyền cứng nhip=4.2 cho HC-VFX-073 dù hiệu ứng đã hạ mặc định còn 1.15; bỏ số này hoặc làm bóng nhạt và mềm hơn."
+  },
+  {
+   "id": "HC-TPL-028",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Từng người gửi thêm đồ, tay đầy dần, có duyên; lúc 12,1 s người đi che mặt cô y tá trong chốc lát."
+  },
+  {
+   "id": "HC-TPL-029",
+   "diem": 78,
+   "muc": "nên sửa",
+   "ly_do": "Ghế trống đọc được; nhưng động tác ăn đưa tay không, không thìa, lên ngang mắt, che mặt người mẹ lúc nói (0,6-4 s) và miệng đứa bé lúc hỏi (6 s). Hạ điểm tay xuống miệng, gắn thìa, ngừng tay khi nói."
+  },
+  {
+   "id": "HC-TPL-030",
+   "diem": 75,
+   "muc": "nên sửa",
+   "ly_do": "Tắt tiếng thì thấy hai người ngồi hai bên một cột sáng, không ra vách ngăn: vách cùng màu với tường sau và có hốc đèn. Vẽ mép vách đậm suốt chiều cao, cho hai bên hai màu sáng."
+  },
+  {
+   "id": "HC-TPL-031",
+   "diem": 80,
+   "muc": "nên sửa",
+   "ly_do": "Vòng đi của quả lê rất rõ; nhưng lượt đầu (2-4,2 s) lê dính trước ngực bà, không tay nào giữ, và cú mở cắt ngang mắt bà. Gắn tay vào lê, hạ khung hoặc nâng hẳn."
+  },
+  {
+   "id": "HC-TPL-032",
+   "diem": 83,
+   "muc": "ổn",
+   "ly_do": "Đi ngược dòng đọc ngay; 10,1-10,6 s người đội nón che kín nhân vật chính khoảng nửa giây."
+  },
+  {
+   "id": "HC-TPL-033",
+   "diem": 86,
+   "muc": "ổn",
+   "ly_do": "Khoảng trống trong hàng và ánh nhìn nói đủ chuyện."
+  },
+  {
+   "id": "HC-TPL-034",
+   "diem": 88,
+   "muc": "ổn",
+   "ly_do": "Tiền cảnh, hậu cảnh rõ; lật sang bên phải và đổi nhà vẫn tốt."
+  },
+  {
+   "id": "HC-TPL-035",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Lửa lớn rồi tàn, đứa trẻ ngủ, rất rõ; 14-19 s gần như tĩnh, nên rút."
+  },
+  {
+   "id": "HC-TPL-036",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Hai người khâu, mắt không gặp nhau, rồi một người dừng tay; rõ và lặng."
+  },
+  {
+   "id": "HC-TPL-037",
+   "diem": 90,
+   "muc": "ổn",
+   "ly_do": "Đèn lan dần rồi tới bếp của mình, đẹp nhất nhóm; không chớp."
+  },
+  {
+   "id": "HC-TPL-038",
+   "diem": 85,
+   "muc": "ổn",
+   "ly_do": "Nhà tối đi theo tiếng gõ, đứa bé ra mở; rõ. Đổi bối cảnh phải chỉnh lại cua."
+  },
+  {
+   "id": "HC-TPL-039",
+   "diem": 76,
+   "muc": "nên sửa",
+   "ly_do": "Người xem đi sau lưng khung trưng bày nên không ai nhìn được hiện vật; ảnh đọc thành khách qua thư viện. Cho bóng đi ở tiền cảnh trước khung, có một bóng dừng lại, thêm đèn rọi."
+  },
+  {
+   "id": "HC-TPL-040",
+   "diem": 79,
+   "muc": "nên sửa",
+   "ly_do": "Trong tay người ghi không có bút nên không thấy việc dừng bút; hàng chấm chạm ngọn đèn; 9,3-15 s gần như tĩnh. Dùng tham số but, dời khối chữ lên, rút đuôi."
+  }
+ ]
+}
