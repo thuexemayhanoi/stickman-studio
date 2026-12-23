@@ -81,7 +81,7 @@ def _dau(g, S, c, hong, tai, gio):
         q = lambda x, y: (f * x * u, -y * u)
         t = tai
         # tai xa ló sau trán
-        g.path(smooth_path([q(-.02, .080), q(-.075 * t * co, .150 * t), q(-.150 * t * co, .120 * t), q(-.135 * t * co, .020), q(-.03, .0)], True), shade(c, -.16))
+        g.path(smooth_path([q(-.022, .084), q(-.052 * t * co, .124 * t), q(-.094 * t * co, .108 * t), q(-.082 * t * co, .050), q(-.03, .02)], True), shade(c, -.16))
         # vòi
         ha = [(.070, -.022), (.128, -.070), (.140, -.165), (.122, -.236), (.146, -.282), (.180, -.268)]
         len_ = [(.070, -.022), (.150, -.052), (.205, -.030), (.228, .045), (.214, .108), (.180, .128)]
@@ -121,9 +121,9 @@ def _dau(g, S, c, hong, tai, gio):
         # chỏm lông trên đầu
         for k in (-.012, .004, .020):
             g.curve([q(k, .114), q(k + .004, .132), q(k + .014 + .004 * gio, .142)], g.width * .9, shade(c, -.45))
-        # tai gần: quạt lớn, viền trong hồng
-        g.path(smooth_path([q(.004, .082), q(-.070 * t * co, .128 * t), q(-.172 * t * co, .098 * t), q(-.196 * t * co, -.010), q(-.150 * t * co, -.118 * t), q(-.075 * t * co, -.158 * t), q(-.022, -.096), q(.006, -.020)], True), shade(c, .05))
-        g.path(smooth_path([q(-.018, .058), q(-.074 * t * co, .094 * t), q(-.144 * t * co, .070 * t), q(-.162 * t * co, -.012), q(-.122 * t * co, -.092 * t), q(-.070 * t * co, -.118 * t), q(-.034, -.070), q(-.014, -.010)], True), hong, outline=False, shade_k=0, alpha=.42)
+        # tai gần: tam giác nhỏ, chóp chúc xuống, không trùm vai; viền trong hồng
+        g.path(smooth_path([q(-.002, .070), q(-.046 * t * co, .090 * t), q(-.096 * t * co, .072 * t), q(-.104 * t * co, .024), q(-.074 * t * co, -.044 * t), q(-.048 * t * co, -.082 * t), q(-.026, -.048), q(.000, .004)], True), shade(c, .05))
+        g.path(smooth_path([q(-.016, .056), q(-.048 * t * co, .070 * t), q(-.082 * t * co, .056 * t), q(-.086 * t * co, .020), q(-.062 * t * co, -.032 * t), q(-.046 * t * co, -.058 * t), q(-.030, -.030), q(-.013, .010)], True), hong, outline=False, shade_k=0, alpha=.42)
 
 
 def het_voi(g, S):

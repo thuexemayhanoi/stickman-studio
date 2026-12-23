@@ -36,8 +36,8 @@ def nora():
                       ('skirt', Q.o_banh, {}), ('hair_back', P.side_hair, dict(c='#a8502c', length=.52, w=.40)), ('hair', P.cap_hair, dict(c='#a8502c', line=46, fringe=.3)), ('hair', M.khan_chit, dict(c='#3f6f7a', bui=False, x=.10))])
 
 
-@asset('HC-CHR-133', 'Voi con: đi rất êm, tai to phe phẩy, vòi vươn được', era='WW2', base='HC-MOT-001',
-       basis='voi châu Á non của sở thú Belfast 1941 (chuyện người đàn bà dắt voi về nhà): lưng cong, trán gồ, không ngà; vẽ khái quát, tai phóng to theo kịch bản')
+@asset('HC-CHR-133', 'Voi con: đi rất êm, tai tam giác phe phẩy, vòi vươn được', era='WW2', base='HC-MOT-001',
+       basis='voi con của sở thú Belfast 1941 (chuyện người đàn bà dắt voi về nhà); các nguồn không thống nhất về loài (WartimeNI ghi voi châu Á, Wikipedia ghi voi châu Phi không dẫn nguồn), vẽ khái quát theo dáng voi châu Á non: lưng cong, trán gồ, tai nhỏ tam giác không trùm vai, không ngà')
 def voi_con():
     return dict(build=dict(DANG), skin='#8d8f9c', sleeve='#8d8f9c', trouser='#8d8f9c', shoe='#8d8f9c', hair_c='#5b5d68', gait='HC-MOT-023', wear=[('back', voi, {}), ('over', het_voi, {})])
 
