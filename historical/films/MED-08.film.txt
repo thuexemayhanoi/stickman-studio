@@ -11,7 +11,7 @@
 @char: Alice | cô gái trốn hôn nhân ép, 22 tuổi | tóc cắt vội, váy cưới nhuộm nâu bằng vỏ cây | nữ trẻ, bướng, tò mò
 @char: Tom | nông nô bỏ trốn, 30 tuổi | to lớn, vụng, sợ gà | nam, thật thà, diễn dở
 @char: Cha Hugh | linh mục trông nhà nguyện, 64 tuổi | lưng còng, ngủ gật khi đang nói, áo vá | nam già, hiền, lơ đãng đúng lúc
-@char: Walter | thầy thuốc trong đoàn khám, 48 tuổi | gọn gàng, cặp da, găng trái không bao giờ tháo | nam trung niên, lạnh, chính xác
+@char: Walter | thầy thuốc trong đoàn khám, 48 tuổi | gọn gàng, túi da rút dây, găng trái không bao giờ tháo | nam trung niên, lạnh, chính xác
 @char: Gilbert | người thừa kế khu đất, 34 tuổi | áo len đắt, sổ tính, luôn đo bước chân | nam trẻ, lịch sự, sốt ruột
 @char: Peter | thợ gốm ở chợ, con trai Joan, 30 tuổi | tay áo xắn, tạp dề đầy đất sét, vai giống mẹ | nam trẻ, càu nhàu mà thương
 @source: S1 | The Mediaeval Hospitals of England (Rotha Mary Clay) | Project Gutenberg | https://www.gutenberg.org/ebooks/50501 | đoàn khám, vụ Peter de Nutle, lời dặn của thầy thuốc, mõ gỗ, điều lệ nhà
@@ -24,7 +24,7 @@
 @fact: Guy de Chauliac, thầy thuốc thế kỷ 14, dặn phải rất thận trọng, khám nhiều lần, ai sạch bệnh thì cấp giấy chứng nhận | S1
 @fact: Không có bằng chứng chắc chắn về một thánh lễ coi người bệnh như đã chết | S4
 @need: CHR | Bà quản nhà tạp dề trắng, chìa khóa bên hông
-@need: CHR | Thầy thuốc trung cổ, cặp da, một tay găng
+@need: CHR | Thầy thuốc trung cổ, túi da rút dây, một tay găng
 @need: CHR | Nhóm người trốn, chín dáng khác nhau
 @need: MOT | Tập đi đứng giả bệnh, sai rồi sửa, không giễu
 @need: MOT | Kiểm tra cảm giác bằng lông chim, nhắm mắt
@@ -109,10 +109,10 @@ Joan: Mẹ quen ngủ một mình rồi. Bát này bao nhiêu?
 Peter: Năm nay mẹ mua bốn mươi cái rồi đấy.
 Joan: Nhà đông người.
 ## HỒI 2 | Đoàn khám | Ba ngày, chín người giả, một người thật.
-### 9 | Ba người chứng | Sân nhà | sáng hè, trời nắng | 100s | cặp da mở ra, lông chim
+### 9 | Ba người chứng | Sân nhà | sáng hè, trời nắng | 100s | túi da mở ra, lông chim
 Ý: Đoàn khám tới: Walter, cha Hugh được mời làm chứng, Gilbert theo dõi.
 Hình: Walter đặt ghế, lông chim, sổ, nến. Ông nói ngắn, không khinh cũng không thương. Tay trái đeo găng. Cha Hugh ngồi cạnh, ngáp.
-Âm: Khóa cặp. Ruồi trưa.
+Âm: Dây túi rút. Ruồi trưa.
 Shot: MS bày đồ nghề; ECU găng trái; MCU Walter
 Walter: Thầy dạy tôi, việc này hỏng một chữ là hỏng một đời người. Nên tôi khám ba ngày.
 Gilbert: Ba ngày? Tôi tưởng nhìn là biết.
@@ -247,7 +247,7 @@ Gilbert: Tôi cần thợ giặt len.
 Alice: Chín người khỏe, tính công đủ. Bà Joan thì tính công gấp đôi, bà ấy cai.
 ### 24 | Chiếc găng | Cổng nhà Thánh Giles | đông, tuyết đầu mùa | 145s | tuyết rơi lên bàn tay trần
 Ý: Walter tới, tháo găng, và Joan hỏi lại hai câu cũ.
-Hình: Tuyết. Walter đứng cách cổng năm bước, cặp da, không đoàn khám. Ông tháo găng trái, để tay trần dưới tuyết, nhìn tuyết đậu mà không thấy lạnh. Joan ra cổng. Trên bàn bên trong đã có mười một cái bát có quai.
+Hình: Tuyết. Walter đứng cách cổng năm bước, túi da rút dây, không đoàn khám. Ông tháo găng trái, để tay trần dưới tuyết, nhìn tuyết đậu mà không thấy lạnh. Joan ra cổng. Trên bàn bên trong đã có mười một cái bát có quai.
 Âm: Tuyết. Mõ gỗ treo ở cổng khẽ lách cách vì gió.
 Shot: WS người đứng ngoài cổng tuyết; ECU tuyết trên bàn tay; MCU Joan; MCU Walter
 Walter: Tôi ký xong tờ giấy cuối rồi. Tờ ấy tên tôi.

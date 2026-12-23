@@ -127,7 +127,7 @@ def _net(g, S, ta, c, nep, vien, vat, vien_w=.016):
             q = (i + 1) / (nep + 1)
             g.curve(ta.doc(q, .10 if i % 2 else .30, .97), g.width * .55, shade(c, -.38))
         if vat:
-            g.curve([S.trunk(.12, .030), *ta.doc(.70, .0, .99)], g.width * .8, shade(c, -.55))
+            g.curve([S.trunk(.12, -.022), *ta.doc(.32, .0, .99)] if S.f > 0 else [S.trunk(.12, .030), *ta.doc(.70, .0, .99)], g.width * .8, shade(c, -.55))      # mép vạt ngoài luôn nằm bên phải người mặc
     if vien:
         g.c.save()
         g.c.clipPath(ta.path, skia.ClipOp.kIntersect, True)

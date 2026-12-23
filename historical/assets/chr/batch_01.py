@@ -1,6 +1,7 @@
 """Nhân vật lõi 001–022: lính thợ và dân thường Thế chiến I, nửa đầu bộ Hàm Đan."""
 from ...core import parts as P
 from ...core.registry import asset
+from . import kit_su as U
 
 KAKI, KAKI_DAM, GIAY = '#a08c5e', '#6e6247', '#33291f'
 
@@ -205,14 +206,14 @@ def tao():
 
 
 @asset('HC-CHR-019', 'Quan Hứa: quan coi kho, áo rộng dần', era='CQ', base='HC-MOT-002',
-       basis='quan nhỏ thời Chiến Quốc: áo dài giao lĩnh tay rộng, mũ vải thấp buộc cằm; dáng áo rộng vì người gầy đi')
+       basis='quan nhỏ thời Chiến Quốc: áo dài giao lĩnh tay rộng, mũ quan tấm dẹt ngửa ra sau, quai buộc cằm; dáng áo rộng vì người gầy đi')
 def hua():
     c = '#4a4560'
     return dict(build=dict(h=1.12, head=.102, neck=.052, torso=.290, shoulder=.064, arm_w=.032, leg_w=.034, hand=.021, hunch=4, age=.60, long=1.22, wide=.86, jaw=.56, eye=.88, nose=1.45, brow_w=.95, lip=.85),
                 skin='#dfb88e', sleeve=c, cuff=1.2, trouser='#3d3947', shoe='#26211f', hair_c='#3b3432', gait='HC-MOT-024',
                 wear=[('far_arm', P.wide_sleeve, dict(side='f', c=c, drop=.085, lining='#8a4a3c')), ('trunk', P.torso, dict(c=c, chest=.070, waist=.066, hip=.074)), ('skirt', P.skirt, dict(c=c, length=.400, top=.070, flare=.100, folds=4, hem='#8a4a3c')),
                       ('trunk', P.cross_collar, dict(c='#8a4a3c', w=.028)), ('skirt', P.sash, dict(c='#2c2834', w=.040, half=.066, tail=.24)), ('hair', P.cap_hair, dict(c='#3b3432', line=54, back=-.04, volume=1.03)),
-                      ('face', P.wisp_beard, dict(c='#4b4340', length=.75)), ('hat', P.official_cap, dict(c='#25222a')), ('near_arm', P.wide_sleeve, dict(side='n', c=c, drop=.085, lining='#8a4a3c'))])
+                      ('face', P.wisp_beard, dict(c='#4b4340', length=.75)), ('hat', U.mu_quan, dict(c='#25222a', trim='#7d3b2f', toc='#3b3432', dai=.92, ban=.42, cao=.34)), ('near_arm', P.wide_sleeve, dict(side='n', c=c, drop=.085, lining='#8a4a3c'))])
 
 
 @asset('HC-CHR-020', 'Khuyển: người bán thịt vai rộng', era='CQ', base='HC-MOT-010',

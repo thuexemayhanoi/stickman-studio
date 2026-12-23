@@ -9,7 +9,7 @@
 @fiction: Có thật: thợ Hoa dọn chiến trường Flanders năm 1919, việc dân địa phương e sợ họ, vỏ đạn khắc chữ và thơ Đường, các nghĩa trang có mộ thợ Hoa. Hư cấu: trại lê, gia đình Verhaege, hai người thợ Tào Nhị và Ngụy, chiếc bình cụ thể này và câu thơ bị sửa. Bài thơ gốc là của Lý Bạch, lời Việt trong phim do biên kịch tự dịch.
 @char: Leen | cháu ngoại, sinh viên, 20 tuổi, năm 1975 | tóc ngắn, áo len rộng, luôn ôm vật gì đó trước ngực | nữ trẻ, hỏi nhanh, dừng lâu
 @char: Godelieve | mẹ Leen, con gái ông Achiel, 55 tuổi | tạp dề, lưng thẳng, chìa khóa bên hông | nữ trung niên, gắt mà mệt
-@char: Achiel | chủ trại lê, 31 tuổi năm 1919 và 65 tuổi năm 1953 | vai rộng, mũ nồi, đi vòng qua cây lê chứ không đi thẳng | nam, trầm, nói nửa câu
+@char: Achiel | chủ trại lê, 31 tuổi năm 1919 và 65 tuổi năm 1953 | vai rộng, mũ lưỡi trai vải, đi vòng qua cây lê chứ không đi thẳng | nam, trầm, nói nửa câu
 @char: Irma | vợ Achiel, mất năm 1950 | khăn trắng, bụng bầu năm 1919 | nữ trẻ, thẳng tính
 @char: Tào Nhị | thợ Hoa, 24 tuổi, năm 1919 | mũ da có vạt tai, tay áo dài hơn tay, hay ngồi xổm | nam trẻ, cười nhiều, vài tiếng Flanders học lỏm
 @char: Ngụy | thợ Hoa, trước làm nghề khắc triện, 40 tuổi | gầy, kính gãy một gọng, đục nhỏ giắt tay áo | nam, nhỏ giọng, chậm
@@ -27,7 +27,7 @@
 @fact: Riêng nghĩa trang Lijssenthoek có 35 mộ thợ Hoa. | S1
 @fact: Thợ Hoa có khắc thơ lên vỏ đạn thành đồ mỹ nghệ. | S2
 @need: CHR | Thợ Hoa mũ da vạt tai, áo bông tay dài
-@need: CHR | Chủ trại Flanders mũ nồi, bản trẻ và bản già
+@need: CHR | Chủ trại Flanders mũ lưỡi trai vải, bản trẻ và bản già
 @need: CHR | Cô sinh viên 1975 tóc ngắn áo len rộng
 @need: MOT | Khắc chữ lên đồng, gõ nhẹ, thổi mạt
 @need: MOT | Đi vòng tránh một chỗ quen như có người đang nằm
