@@ -1600,79 +1600,86 @@ def tr_ripple(g, a, b, u, x=1140, y=580, vong=4, day=215, sang='#eefaff', nuoc=(
 
 
 @lru_cache(maxsize=12)
-def _co_trang(i):
-    """Con cò bay nhìn chếch, mười hai nhịp cánh; đầu hướng sang phải, cổ rụt chữ S, chân duỗi sau."""
+def _co_trang(i, vien='#5b7383', lot='#a9bdca'):
+    """Con cò bay nhìn chếch, mười hai nhịp cánh; đầu hướng sang phải, cổ rụt chữ S, chân duỗi sau. Lông trắng, viền và bóng xanh xám."""
     f = math.sin(i / 12 * TAU)
 
-    def canh(p, x, y, k, tip, col, lot):        # một cánh: mép trước cong, mép sau xòe lông
+    def canh(p, x, y, k, tip, col):             # một cánh: mép trước cong, mép sau xòe lông
         tx, ty = tip
         root0, root1 = (x + 74 * k, y - 14), (x - 78 * k, y + 2)
         nx, ny = -(ty - y), tx - x
         n = math.hypot(nx, ny) or 1.
         nx, ny = nx / n, ny / n
         if nx > 0:
-            nx, ny = -nx, -ny                   # phía sau cánh luôn ở bên trái
+            nx, ny = -nx, -ny                   # phía sau cánh luôn ở bên trái, không trồi lên lưng
+        ny = max(ny, -.3)
+        be = lerp(.30, 1., min(1., abs(ty - y) / 150))      # cánh ngang tầm mắt chỉ còn thấy mép
         wrist = (lerp(root0[0], tx, .50) + 40 * k, lerp(root0[1], ty, .54))
         lead = [root0, wrist, (tx, ty)]
         trail = []
         for j, v in enumerate((.92, .80, .68, .55, .42, .28, .14)):
             bx, by = lerp(root0[0] * .5 + root1[0] * .5, tx, v), lerp(y, ty, v)
-            w = 104 * math.sin(math.pi * min(1., (1 - v) * .62 + .10)) + (15 if j % 2 else -7)
+            w = (104 * math.sin(math.pi * min(1., (1 - v) * .62 + .10)) + (15 if j % 2 else -7)) * be
             trail.append((bx + nx * w, by + ny * w))
-        shape = smooth_path(lead + trail + [root1], True)
-        p.path(shape, col, width=6, shade_k=.05)
+        p.path(smooth_path(lead + trail + [root1], True), col, vien, width=6, shade_k=.05)
         for j in range(5):                      # khe lông
             q = trail[j]
             p.curve([(lerp(wrist[0], q[0], .45), lerp(wrist[1], q[1], .45)), (lerp(wrist[0], q[0], .86), lerp(wrist[1], q[1], .86))], 4, lot, .9)
 
     def draw(p):
-        c, x, y = '#fdfdf8', 330, 360
-        canh(p, x + 22, y, .8, (x + 40 + 26 * f, y - 210 - 96 * f), '#dbe3ea', '#a9b9c6')       # cánh xa luôn vươn lên
-        p.line([(x - 96, y + 10), (x - 300, y + 30)], 11, '#23282c')
-        p.line([(x - 96, y + 16), (x - 286, y + 42)], 9, '#23282c')
-        p.path(smooth_path([(x - 158, y + 6), (x - 60, y - 34), (x + 66, y - 32), (x + 128, y - 8), (x + 70, y + 30), (x - 60, y + 32)], True), c, width=6, shade_k=.10)
-        p.path(smooth_path([(x + 88, y - 26), (x + 146, y - 40), (x + 170, y - 4), (x + 196, y - 6), (x + 206, y - 32), (x + 236, y - 44), (x + 262, y - 26), (x + 238, y - 4), (x + 212, y + 28), (x + 158, y + 36), (x + 98, y + 22)], True), c, width=6, shade_k=.05)
-        p.poly([(x + 252, y - 38), (x + 338, y - 14), (x + 252, y - 16)], '#e3a72c', width=4)
-        p.curve([(x + 226, y - 44), (x + 190, y - 62), (x + 158, y - 66)], 6, '#dbe3ea')
-        p.ellipse(x + 238, y - 28, 5, 5, '#1a1a1a', outline=False, shade_k=0)
-        canh(p, x, y - 4, 1., (x - 92 - 22 * f, y - 40 - 236 * f), c, '#b7c4cf')                 # cánh gần quạt cả vòng
-    return bake(700, 700, draw, .6)
+        c, x, y = '#fefefa', 330, 360
+        canh(p, x + 22, y, .8, (x + 40 + 26 * f, y - 210 - 96 * f), '#dfe8ed')      # cánh xa luôn vươn lên
+        p.line([(x - 96, y + 10), (x - 300, y + 30)], 11, '#3a4a54')
+        p.line([(x - 96, y + 16), (x - 286, y + 42)], 9, '#3a4a54')
+        p.path(smooth_path([(x - 158, y + 6), (x - 60, y - 34), (x + 66, y - 32), (x + 128, y - 8), (x + 70, y + 30), (x - 60, y + 32)], True), c, vien, width=6, shade_k=.10)
+        p.path(smooth_path([(x + 88, y - 26), (x + 146, y - 40), (x + 170, y - 4), (x + 196, y - 6), (x + 206, y - 32), (x + 236, y - 44), (x + 262, y - 26), (x + 238, y - 4), (x + 212, y + 28), (x + 158, y + 36), (x + 98, y + 22)], True), c, vien, width=6, shade_k=.05)
+        p.poly([(x + 252, y - 38), (x + 338, y - 14), (x + 252, y - 16)], '#e8a92a', vien, width=4)
+        p.curve([(x + 226, y - 44), (x + 190, y - 62), (x + 158, y - 66)], 6, '#dfe8ed')
+        p.ellipse(x + 238, y - 28, 6, 6, '#1f262b', outline=False, shade_k=0)
+        dy = -30 - 236 * f                      # cánh gần quạt cả vòng, ngang thì duỗi về phía ống kính
+        canh(p, x, y - 4, 1., (x - 92 - 22 * f - 120 * max(0., 1 - abs(dy) / 170), y - 4 + dy), c)
+    return bake(700, 700, draw, .9)
 
 
-@asset('HC-VFX-119', 'Chuyển: đàn cò trắng bay che khung', era='ALL', basis='cò ruộng bay lên cả đàn khi có người đi qua; loài cò trắng quen ở đồng lúa', tags=('transition',), dur=2.2)
-def tr_egrets(g, a, b, u, n=40, troi=('#5f7c8c', '#7690a0'), long=('#4a6373', '#8b9fac')):
+@lru_cache(maxsize=2)
+def _troi_co(tren, duoi):
+    """Nền sau đàn: trời sương sáng dịu, vài dải mây và một hàng cò xa tít chỉ còn nét mờ."""
+    def draw(p):
+        p.c.drawRect(FULL, skia.Paint(Shader=linear((0, 0), (0, H), [(tren, 1), (duoi, 1)])))
+        for x, y, r, k, a, _ in rand('mây đàn cò', 26, 6):
+            p.ellipse(W * (1.2 * x - .1), H * (.12 + .86 * y), 260 + 340 * r, 26 + 46 * k, mix(duoi, '#ffffff', .45), outline=False, shade_k=0, alpha=.10 + .16 * a, blur=28)
+        for k in range(9):
+            x, y, s = 640 + 92 * k + 14 * math.sin(k * 2.4), 300 + 26 * abs(k - 5.2) + 9 * math.sin(k * 3.1), 17 + 4 * math.sin(k * 1.7)
+            p.curve([(x - s * 1.5, y - s * .7), (x - s * .6, y - s * .5), (x, y), (x + s * .7, y - s * .6), (x + s * 1.6, y - s * .8)], 4, mix(duoi, '#ffffff', .75), .8)
+    return bake(W, H, draw, .5)
+
+
+# (trễ, độ cao 0..1, cỡ, lệch nhịp cánh), con nhỏ trước. Bộ số này dò theo qa.chop để ít chỗ nào bị quá ba con quét qua trong một giây; đổi thì đo lại.
+DAN_CO = ((.16, .33, .45, .60), (.02, .17, .50, .01), (.10, .02, .62, .90), (.02, .54, .70, .41), (.02, 1.10, .85, .17),
+          (.38, .02, 1.00, .81), (.24, .02, 1.15, .46), (.14, .98, 1.25, .84), (.38, 1.10, 1.30, .89), (.38, .65, 1.75, .06))
+
+
+@asset('HC-VFX-119', 'Chuyển: đàn cò trắng bay che khung', era='ALL', basis='cò ruộng bay lên cả đàn khi có người đi qua; loài cò trắng quen ở đồng lúa', tags=('transition',), dur=2.8)
+def tr_egrets(g, a, b, u, dan=DAN_CO, troi=('#86a0ae', '#b0c3cb'), nhip=2.9):
     if ends(g, a, b, u):
         return
     put(g, a if u < .5 else b)
-    fill = ease((u - .14) / .20) if u < .5 else 1 - ease((u - .52) / .17)
-    if fill > 0:
-        g.c.drawRect(FULL, skia.Paint(Alphaf=fill, Shader=linear((0, 0), (0, H), [(troi[0], 1), (troi[1], 1)])))
-    q, out = rand('đàn cò', n, 6), []
-    for i in np.argsort(q[:, 0]):               # con nhỏ ở xa bay trước, con to sát ống kính bay giữa đợt
-        r, y, d, e, f, s = q[i]
-        z = .55 + 1.75 * r ** 1.4
-        t0 = .02 + .36 * d
-        v = (u - t0) / (.62 - .12 * r)
+    fill = ease((u - .16) / .20) if u < .5 else 1 - ease((u - .54) / .22)
+    if fill > 0:                                # trời sương dịu dâng lên sau đàn, đủ sẫm để lông trắng nổi
+        put(g, _troi_co(*troi), a=fill)
+    for tre, y, z, p in dan:                    # con nhỏ ở xa vẽ trước, con to sát ống kính vẽ sau
+        ln = 700 * z
+        v = (u - tre) / .60
         if not 0 < v < 1:
             continue
-        ln = 700 * z
-        x = lerp(-ln, W + ln * .2, v)
-        yy = H * (1.12 * y + .05) - 420 * (v - .4) * (.4 + .6 * e) + 26 * math.sin(v * 9 + i)
-        out.append((x, yy, -12 - 8 * e, z, int((u * (5 + 2 * f) + f) * 12) % 12))
-    if out:
-        suong = skia.Paint(ColorFilter=skia.ColorFilters.Matrix([v for i, (p, q) in enumerate(zip(*map(rgb, long))) for v in (*((q - p) / 255 if j == i else 0. for j in range(4)), p / 255)] + [0., 0., 0., 1., 0.]))     # cò trắng trong sương sớm: sát độ sáng của trời để cả đàn vỗ cánh không thành chớp
-        with veil(g, 0, 0, W, H, .5) as p:      # cả đàn vẽ nửa cỡ rồi phóng lên
-            for x, y, ang, z, ph in out:
-                p.c.save()
-                p.c.translate(x, y)
-                p.c.rotate(ang)
-                p.c.drawImageRect(_co_trang(ph), skia.Rect.MakeXYWH(0, -360 * z, 700 * z, 700 * z), LIN, suong)
-                p.c.restore()
-    for i, (x0, y0, r, s, w_, p) in enumerate(rand('lông cò', 16, 6)):       # vài sợi lông rơi lại
+        x, yy = lerp(-ln * 1.02, W + ln * .02, v), H * y - 170 * (v - .5) + 14 * math.sin(v * 6 + p * 9)
+        with g.at(x, yy, rot=-9 - 3 * math.sin(p * 20)):
+            g.c.drawImageRect(_co_trang(int((u * nhip + p) * 12) % 12), skia.Rect.MakeXYWH(0, -360 * z, ln, ln), LIN)
+    for i, (x0, y0, r, s, w_, p) in enumerate(rand('lông cò', 12, 6)):       # vài sợi lông rơi lại
         v = (u - .25 - .3 * x0) / .42
         if 0 < v < 1:
             with g.at(W * y0 + 80 * math.sin(v * 7 + i), H * (.1 + .5 * r) + 420 * v, rot=60 * math.sin(v * 8 + i) + 40):
-                g.path(smooth_path([(-46, 0), (0, -13), (50, 0), (0, 11)], True), mix(long[1], '#ffffff', .45), width=3.5, shade_k=0, alpha=min(1, (1 - v) * 4))
+                g.path(smooth_path([(-46, 0), (0, -13), (50, 0), (0, 11)], True), '#fbfcfa', '#7f95a3', width=3, shade_k=0, alpha=min(1, (1 - v) * 4))
                 g.line([(-58, 0), (46, 0)], 2.5, '#9aa8b2', min(1, (1 - v) * 4))
 
 
