@@ -1,0 +1,261 @@
+# CQ-06 | Cái hộp ở huyện đình
+@logline: Hai người lính lôi nhau lên huyện đình tranh công, ôm theo một cái hộp niêm phong không cho ai mở. Viên lại trẻ nhận ra họ không muốn thắng kiện, họ chỉ muốn vụ kiện đừng kết thúc.
+@period: Khoảng 227 TCN, trước ngày Tần diệt Sở
+@place: Huyện đình ở quận Nam, nước Tần
+@premise: Luật Tần thưởng tước cho người lập công. Hai người lính Sài và Mộc khai ngược nhau từng chữ về công trạng đựng trong cái hộp. Viên lại Phù phải lập án.
+@conflict: Càng hỏi, lời khai càng vô lý. Huyện thừa muốn mở hộp cho xong. Đội trưởng Cửu muốn bỏ vụ kiện. Hai kẻ thù nhau lại nhất định đòi gọi cả đội tới điểm danh.
+@twist: Trong hộp chỉ có đôi dép rơm, thẻ tên và cái lược của Tằm, người bạn chết bệnh dọc đường bị ghi là đào ngũ. Không ai chịu nghe họ kêu oan, nên họ kiện nhau, vì chỉ khi có tranh công thì quan mới buộc phải điểm quân.
+@theme: Luật chỉ nhìn thấy cái có người giành. Muốn một người được nhìn thấy, đôi khi phải giành nhau người ấy.
+@fiction: Có thật: sách mẫu lập án thời Tần chép vụ hai người lính tranh nhau công một thủ cấp, quan khám rồi gọi đơn vị có người lạc ngũ tới nhận, lệ niêm phong nhà cửa cử người canh, thang tước theo quân công. Hư cấu: Phù, Sài, Mộc, Tằm, mẹ Tằm, đội trưởng Cửu, huyện thừa Bạt, diễn biến vụ kiện và mọi lời thoại. Hình phạt cho nhà người đào ngũ được giản lược cho phim.
+@char: Phù | viên lại chép án, 23 tuổi | nhỏ người, lưng thẳng quá mức, hay chỉnh thẻ cho ngay hàng | nam trẻ, cẩn thận, giọng đều
+@char: Sài | lính, 30 tuổi, bên nguyên | to ngang, cổ ngắn, nói là đập tay | nam ồm, bốc
+@char: Mộc | lính, 28 tuổi, cũng là bên nguyên | cao gầy, vai lệch vì gánh, hay nhìn chân mình | nam trầm, tỉnh khô
+@char: Mẹ Tằm | bà góa trồng dâu, 55 tuổi | lưng còng, tay nải ôm trước bụng, đứng đúng một chỗ cả phim | nữ già, nhẹ, lì
+@char: Đội trưởng Cửu | người chỉ huy đội của Sài và Mộc | râu tỉa gọn, cười trước khi nói, áo sạch | nam trung niên, xởi lởi
+@char: Huyện thừa Bạt | quan phó huyện, 50 tuổi | béo, chân đau, luôn tìm chỗ ngồi | nam trung niên, càu nhàu, công bằng khi bị dồn
+@char: Tằm | người lính đã mất, 24 tuổi, chỉ có trong hồi tưởng | mảnh, tóc luôn chải gọn, lược giắt vành tai | nam trẻ, cười, hay hát sai lời
+@source: S1 | 睡虎地秦簡/封診式 | Wikisource tiếng Trung | https://zh.wikisource.org/wiki/睡虎地秦簡/封診式 | mẫu án hai người tranh công, khám, gọi người lạc ngũ, lệ niêm phong nhà
+@source: S2 | Shang Yang and the Book of Lord Shang (Yuri Pines) | Springer, bản trên trang tác giả | https://yuri-pines-sinology.com/wp-content/uploads/2024/09/Pines-1-Shang-Yang-and-the-Book-of-Lord-Shang-978-3-031-53630-4_2.pdf | thang tước và quân công
+@source: S3 | An Outline History of East Asia to 1200, 3.8 Earned Social Rank | LibreTexts | https://human.libretexts.org/Bookshelves/History/World_History/An_Outline_History_of_East_Asia_to_1200_(Schneewind)/03%3A_From_Warring_States_Two_Empire_(480_BC_-207_BC)/3.08%3A_Earned_Social_Rank | tước vị giành bằng công trạng
+@source: S4 | An Outline History of East Asia to 1200, 3.9 Surveillance and Law | LibreTexts | https://human.libretexts.org/Bookshelves/History/World_History/An_Outline_History_of_East_Asia_to_1200_(Schneewind)/03%3A_From_Warring_States_Two_Empire_(480_BC_-207_BC)/3.09%3A_Surveillance_and_Law | sổ hộ và liên đới
+@source: S5 | Bài về mộ viên lại tên Hỷ ở Thụy Hổ Địa | Báo Văn vật Trung Quốc, 2024 | http://www.zhongguowenwubao.com/portal/DigitPager/paperDetail/publishdate/2024-05-28/paperId/20747/id/105150 | mộ có 1.155 thẻ tre, phần lớn là luật
+@fact: Sách mẫu lập án thời Tần có ví dụ hai người lính cùng đòi một công, giải nhau lên quan | S1
+@fact: Sau khi khám, quan gửi lệnh cho đơn vị nào có người lạc ngũ hoặc về muộn thì cử người tới nhận mặt | S1
+@fact: Khi niêm phong một nhà, viên lại liệt kê người, vật, rồi giao hàng xóm canh giữ | S1
+@fact: Tần có hai mươi bậc tước, các bậc thấp chủ yếu có được nhờ quân công | S2,S3
+@fact: Các nhà bị buộc chung trách nhiệm tố giác và chịu tội | S4
+@fact: Bộ thẻ này tìm thấy trong mộ một viên lại tên Hỷ, tổng cộng 1.155 thẻ | S5
+@need: CHR | Viên lại chép án, dao thẻ và túi mực
+@need: CHR | Hai người lính Tần lấm bùn, một ngang một cao
+@need: CHR | Quan huyện béo chân đau, ghế kê thấp
+@need: MOT | Cãi nhau chỉ tay, bước lên bước xuống nhịp đôi
+@need: BG | Huyện đình ngày mưa, bậc đá và mái hiên
+@need: BG | Buồng giam hai ngăn có khe chung
+@need: BG | Vườn dâu và nhà góa bụa bị dán niêm
+@need: PRP | Hộp gỗ niêm phong đất sét có dấu
+@need: PRP | Dép rơm, thẻ tên và lược gỗ
+@need: VFX | Rối bóng cho lời khai mâu thuẫn
+@need: SFX | Trống thăng đường và tiếng thẻ đặt xuống
+@need: MUS | Khúc điều tra, đàn trầm và gõ gỗ
+@need: WPN | Giá giáo trước huyện đình, chỉ làm nền
+@need: TPL | Mẫu cảnh lời khai, người kể trước rối bóng
+## HỒI 1 | Hai người kiện nhau | Phù lập án, và thấy có gì không khớp.
+### 1 | Lôi nhau trong mưa | Bậc đá huyện đình | sáng mưa | 95s | trống đánh, cửa mở
+Ý: Hai người lính vật nhau tới cửa quan, không ai chịu buông cái hộp.
+Hình: Mưa. Hai bóng người, một ngang một cao, lấm bùn từ đầu tới chân, mỗi người giữ một quai hộp. Họ bước cùng nhịp mà không hay.
+Âm: Mưa, dép lép nhép. Trống thăng đường.
+Shot: WS sân mưa; CU hai bàn tay trên hai quai; MCU Phù dưới hiên
+Sài: Của tôi! Tôi lấy được trước!
+Mộc: Của tôi. Anh ta cầm hộ.
+Sài: Cầm hộ cái gì! Bốn ngày đường ai cho ngươi cầm hộ!
+Phù: Hai anh lau chân đã.
+### 2 | Lập án | Phòng án | sau đó | 85s | dấu đất sét ấn xuống
+Ý: Luật lệ rõ ràng: đã có tranh chấp thì phải có án, có án thì hộp không được mở tùy tiện.
+Hình: Phù bày thẻ thẳng tăm tắp. Anh ấn dấu lên niêm của hộp. Hai người lính cùng thở ra một hơi, rồi vội cau có trở lại.
+Âm: Dao thẻ, đất sét. Hơi thở nhẹ nhõm bị giấu đi.
+Shot: ECU dấu ấn; MCU Phù; MS hai người lính đứng cách nhau đúng một bước
+Phù: Đã lập án thì không ai được mở, trước khi khám đủ mặt.
+Sài: Đủ mặt là đủ những ai?
+Mộc: Hỏi cho biết thôi. Anh ta hay hỏi.
+### 3 | Lời khai của Sài | Phòng án | chiều | 90s | rối bóng hiện trên vách
+Ý: Câu chuyện thứ nhất, hùng hồn.
+Hình: Sài đứng trước vách kể bằng tay, bóng tay thành rối: bụi cây, người lính cao lớn, tên địch chỉ là cái bóng có sừng. Rối ngã ra ngoài khung.
+Âm: Giọng Sài tự làm tiếng gió, tiếng ngựa.
+Shot: MS Sài diễn; WS rối bóng trên vách; MCU Phù chép không kịp
+Sài: Đêm ấy trăng sáng như ban ngày! Tôi nhảy qua suối!
+Phù: Suối tên gì?
+Sài: Tên... tên Suối.
+Phù: Rồi anh lấy được cái trong hộp ở đâu?
+Sài: Ở bên kia Suối.
+### 4 | Lời khai của Mộc | Phòng án | hôm sau | 85s | rối bóng thứ hai đè lên bóng cũ
+Ý: Câu chuyện thứ hai, tỉnh bơ, trái ngược hoàn toàn.
+Hình: Mộc kể không nhúc nhích. Rối bóng lần này mưa tầm tã, không suối, có cái cầu. Phù đặt hai thẻ cạnh nhau: trái nhau từng dòng, như soi gương.
+Âm: Mưa thay gió. Tiếng gõ gỗ.
+Shot: MCU Mộc; WS rối bóng; TOP hai thẻ cạnh nhau
+Mộc: Đêm ấy mưa. Không trăng.
+Phù: Anh Sài bảo trăng sáng.
+Mộc: Anh ta nói thế à. Thế thì chắc là tôi đứng chỗ mưa.
+Phù: Hai anh đứng cách nhau bao xa?
+Mộc: Một sải tay.
+### 5 | Hòa giải | Công đường | trưa | 90s | ghế kêu cọt kẹt
+Ý: Quan muốn xong, cả hai cùng từ chối phần thắng.
+Hình: Huyện thừa Bạt gác chân đau, phán chia đôi. Không ai chịu. Phán cho Sài, Sài lắc. Phán cho Mộc, Mộc lắc.
+Âm: Ghế rên. Khoảng lặng hài.
+Shot: MS Bạt gác chân; CU hai cái lắc đầu; MCU Phù ngẩng phắt
+Huyện thừa Bạt: Thôi, công này cho anh to. Về đi.
+Sài: Không được! Thằng gầy nó chưa phục!
+Huyện thừa Bạt: Thế thì cho anh gầy.
+Mộc: Bẩm, anh ta còn cãi.
+Huyện thừa Bạt: Ta làm quan mười sáu năm, chưa thấy ai được kiện mà buồn thế.
+### 6 | Hai buồng giam | Nhà giam huyện | đêm | 90s | bàn tay chìa qua khe
+Ý: Phù thấy họ chia nhau miếng cơm.
+Hình: Nhốt riêng để khỏi đánh nhau. Ban ngày họ chửi qua vách. Đêm, Phù đi tuần, thấy một nắm cơm chuyền qua khe. Trên chiếu mỗi bên có một cái bát, và ở giữa khe có cái bát thứ ba.
+Âm: Tiếng chửi chuyển thành tiếng ngáy, thành tiếng thì thầm.
+Shot: OTS Phù qua cửa song; ECU nắm cơm qua khe; CU cái bát thứ ba
+Sài: Đồ chân dài! Ngày mai tao cãi cho mày trắng mắt!
+Mộc: Ăn đi. Lấy sức mà cãi.
+Sài: ... Mày để phần nó chưa?
+Mộc: Để rồi.
+### 7 | Người đứng ngoài cổng | Cổng huyện đình | sáng | 95s | cổng khép, bóng bà còn đó
+Ý: Mẹ Tằm chờ ngoài cổng, chẳng ai có việc với bà.
+Hình: Bà cụ ôm tay nải đứng đúng một phiến đá, chỗ đá đã khô hình hai bàn chân giữa sân ướt. Lính canh đi vòng qua bà như qua cái cột.
+Âm: Mưa phùn. Giọng bà nhỏ.
+Shot: WS cổng và bà; ECU hai vệt chân khô; MCU Phù cúi xuống hỏi
+Mẹ Tằm: Tôi hỏi về con tôi. Người ta bảo nó trốn lính.
+Phù: Bà có đơn kiện ai không?
+Mẹ Tằm: Tôi biết kiện ai. Kiện nó à?
+Phù: Không có người kiện thì không lập án được, bà ạ.
+Mẹ Tằm: Cậu trước cũng nói thế. Cậu trước nữa cũng thế.
+### 8 | Tên trong sổ | Phòng án | đêm | 85s | ngón tay dừng giữa cột tên
+Ý: Tằm cùng đội với Sài và Mộc. Phù mất ngủ.
+Hình: Phù dò sổ quân. Một đội năm mươi tên, ba tên liền nhau: Sài, Mộc, Tằm. Sau tên Tằm, một chữ trốn, nét mực mới hơn các nét khác.
+Âm: Bấc đèn. Gõ gỗ chậm.
+Shot: ECU ba cái tên; CU chữ mực mới; MCU Phù
+Phù: Sài. Mộc. Tằm. Ngủ cùng một chiếu.
+Phù: Hai anh kiện nhau. Sao không anh nào nhắc đến người thứ ba?
+## HỒI 2 | Vụ kiện không được phép xong | Càng xét càng lộ ra điều hai người thật sự cần.
+### 9 | Hai con ngựa | Công đường | sáng | 95s | rối bóng loạn cả vách
+Ý: Lời khai ngày càng vô lý, hài lên đến đỉnh.
+Hình: Lần này có ngựa. Rồi hai con. Rồi một con biết bơi. Phù để ý mỗi khi Bạt sắp phán, một trong hai lại thêm một chi tiết.
+Âm: Khúc hài gõ gỗ. Bạt rên.
+Shot: MS hai người thi nhau; WS vách đầy rối bóng; MCU Phù đếm trên ngón tay
+Huyện thừa Bạt: Khoan. Hôm qua làm gì có ngựa.
+Sài: Hôm qua quên. Ngựa nó đứng sau lưng.
+Mộc: Hai con. Một con của tôi.
+Huyện thừa Bạt: Suối, cầu, mưa, trăng, hai con ngựa. Các anh đánh giặc hay đi chợ phiên?
+### 10 | Cân hộp | Phòng án | trưa vắng | 80s | hộp đặt lên cân lệch
+Ý: Phù nhấc hộp, thấy quá nhẹ, nghe tiếng bên trong.
+Hình: Anh nhìn quanh, nhấc hộp, lắc rất khẽ. Bên trong có tiếng gỗ nhỏ chạm nhau. Niêm nguyên vẹn. Anh đặt lại đúng vệt bụi cũ.
+Âm: Lạch cạch rất nhẹ, như lược rơi.
+Shot: ECU tay Phù; CU vệt bụi vuông; MCU Phù nghiêng tai
+Phù: Nhẹ quá.
+Phù: Người ta không giết nhau vì một cái hộp nhẹ thế này.
+### 11 | Đội trưởng cười | Công đường | chiều | 100s | nụ cười tắt sau lưng người
+Ý: Cửu đến, muốn dẹp vụ kiện.
+Hình: Cửu áo sạch, vỗ vai cả hai. Sài và Mộc lần đầu đứng sát nhau. Cửu xin nhận tội dạy lính không nghiêm, xin đưa cả hai lẫn cái hộp về.
+Âm: Cười to. Tiếng cười lẻ loi.
+Shot: MS Cửu vỗ vai; CU vai Sài cứng lại; MCU Phù quan sát
+Đội trưởng Cửu: Lính tôi hay đùa. Quan bỏ quá, tôi mang về dạy.
+Huyện thừa Bạt: Mừng quá. Mang đi, mang đi.
+Sài: Không về! Chưa điểm đủ quân thì chưa biết công của ai!
+Đội trưởng Cửu: Điểm quân làm gì, mất công. Đội tôi đủ cả.
+Mộc: Đủ cả.
+### 12 | Niêm phong | Nhà mẹ Tằm | hôm sau | 100s | dải niêm vắt qua cửa
+Ý: Hậu quả thật của chữ trốn: nhà bà bị kê biên.
+Hình: Phù phải đi theo lập danh sách. Một gian nhà, mười cây dâu, một con chó cái, một khung cửi, một cái giường có hai lõm nằm. Bà cụ đứng ngoài hàng rào nhà mình.
+Âm: Giọng đọc danh sách khô khan. Chó rên.
+Shot: WS nhà và vườn dâu; Chuỗi CU đồ vật; MCU mẹ Tằm
+Phù: Một gian nhà lợp cỏ. Dâu mười cây. Một con chó cái.
+Mẹ Tằm: Nó tên Vện. Cậu ghi tên nó cho nó đỡ tủi.
+Phù: Hàng xóm canh giữ, chờ lệnh.
+Mẹ Tằm: Thế tôi có trong danh sách không, cậu?
+### 13 | Người chải đầu | Đường hành quân | hồi tưởng của Mộc | 105s | lược giắt vành tai lóe nắng
+Ý: Gặp Tằm khi còn sống, vì sao ai cũng thương.
+Hình: Tằm mảnh khảnh, lười gánh nhưng ai mệt thì cậu gánh hộ. Sáng nào cũng chải đầu bằng lược mẹ cho. Sài chê, rồi lén mượn lược.
+Âm: Tằm hát sai lời. Chân bước đều.
+Shot: MS ba người gánh; CU lược gỗ; MCU Sài lén chải đầu
+Sài: Đi đánh nhau mà chải đầu cho ai xem?
+Tằm: Cho mẹ. Lỡ hôm ấy về thì đầu gọn sẵn.
+Mộc: Bài ấy lời là trăng lên, không phải trâu lên.
+Tằm: Trâu lên cũng được. Trâu cũng phải lên chứ.
+### 14 | Phù hỏi thật | Nhà giam | đêm | 110s | bát thứ ba đặt dưới đèn
+Ý: Phù dồn họ, họ cố diễn đến cùng.
+Hình: Phù ngồi xuống giữa hai buồng, đặt cái bát thứ ba dưới đèn. Sài quay mặt vào vách. Mộc nhìn chân.
+Âm: Nước nhỏ trong nhà giam. Lặng lâu.
+Shot: MS Phù giữa hai song; ECU cái bát; MCU Mộc
+Phù: Bát này của ai?
+Sài: Của... của tao. Tao ăn hai bát!
+Phù: Hai anh quen nhau mấy năm rồi?
+Mộc: Không quen. Kiện nhau thì quen gì.
+Phù: Không quen mà biết anh ấy thích ăn cháy.
+### 15 | Lỡ một câu | Công đường | sáng | 95s | dùi trống khựng giữa không trung
+Ý: Bạt ra lệnh mở hộp ngay hôm sau. Hai người để lộ điều mình cần.
+Hình: Bạt mất kiên nhẫn, đòi mở hộp, ai khai gian thì phạt. Lần đầu hai người nói cùng một câu, cùng lúc. Cả công đường nhìn họ.
+Âm: Hai giọng trùng khít. Rồi tiếng gõ gỗ dừng.
+Shot: MCU Bạt; MS hai người đồng thanh; ECU mắt Phù
+Huyện thừa Bạt: Mai mở hộp. Khai gian thì mất tước, xong chuyện!
+Sài: Gọi cả đội tới điểm danh đã!
+Mộc: Gọi cả đội tới điểm danh đã.
+Huyện thừa Bạt: ... Hai anh vừa đồng ý với nhau đấy à?
+### 16 | Điều luật nhỏ | Phòng án | đêm | 105s | thẻ luật mở như quạt
+Ý: Phù hiểu. Chỉ tranh công mới buộc quan phải gọi người lạc ngũ.
+Hình: Phù lật thẻ mẫu án. Một dòng nhỏ: đơn vị nào có người lạc ngũ hoặc chưa về, cử người tới nhận. Anh nhìn ra cổng, bóng mẹ Tằm vẫn đứng. Anh nhìn hộp. Rồi anh viết lệnh gọi, tay không run nữa.
+Âm: Thẻ mở. Bút viết. Khúc điều tra đổi sang giọng ấm.
+Shot: ECU dòng luật; OTS Phù nhìn ra cổng; CU lệnh gọi đóng dấu
+Phù: Có người lạc ngũ, thì phải gọi. Phải gọi thì phải đếm.
+Phù: Đồ điên. Hai anh đồ điên.
+### 17 | Thiếu một thì ghi trốn | Hành lang huyện đình | khuya | 105s | đèn lồng lắc, bóng dài ngắn
+Ý: Cửu mua chuộc và dọa Phù.
+Hình: Cửu chặn Phù, vẫn cười, đặt vào tay anh một dây tiền. Phù thả dây tiền trở lại, đồng tiền rơi từng đồng.
+Âm: Đồng tiền rơi, đếm được. Đèn lồng cọt kẹt.
+Shot: MS hai người trong hành lang; ECU đồng tiền rơi; MCU Cửu hết cười
+Đội trưởng Cửu: Người chết dọc đường thì phải khai vì sao chết, ai bỏ lại. Người trốn thì một chữ là xong. Cậu làm sổ sách, cậu hiểu cái gọn.
+Phù: Tôi hiểu. Tôi thích gọn lắm.
+Đội trưởng Cửu: Thế thì...
+Phù: Cho nên tôi không chịu được sổ thiếu người.
+## HỒI 3 | Điểm danh | Hàng quân trống một chỗ, cái hộp mở ra.
+### 18 | Chỗ trống trong hàng | Sân huyện đình | sáng tạnh | 110s | hàng người thẳng, một ô nắng trống
+Ý: Phù gọi tên cả đội, đến tên Tằm thì không ai trả lời.
+Hình: Bốn mươi chín người đứng hàng, chừa một chỗ theo thói quen. Nắng lọt đúng ô trống. Mẹ Tằm ở cổng ngẩng lên khi nghe tên con.
+Âm: Tên, dạ, tên, dạ. Rồi một cái tên và im lặng.
+Shot: TOP hàng quân có ô trống; MCU Phù gọi tên; MCU mẹ Tằm
+Phù: Sài.
+Sài: Có.
+Phù: Mộc.
+Mộc: Có.
+Phù: Tằm.
+Mẹ Tằm: ... Dạ. Mẹ nó đây.
+### 19 | Mở hộp | Sân huyện đình | tiếp | 120s | nắp hộp che kín khung rồi mở
+Ý: Cú chuyển. Mọi người chờ điều ghê rợn, chỉ có đôi dép.
+Hình: Bạt lấy tay áo che mũi. Phù bẻ niêm. Bên trong: đôi dép rơm mòn vẹt một bên, thẻ tên gỗ, cái lược thiếu hai răng, một nắm đất gói lá. Không ai nói. Mẹ Tằm bước qua cổng lần đầu tiên.
+Âm: Niêm vỡ. Lược chạm gỗ, đúng tiếng lạch cạch đêm nọ. Lặng.
+Shot: LOW mặt người cúi nhìn; ECU cái lược; MCU mẹ Tằm; MS Bạt hạ tay áo
+Huyện thừa Bạt: Dép? Các anh tranh nhau một đôi dép?
+Mẹ Tằm: Lược này gãy hai cái răng. Hồi nó bảy tuổi nó đem gõ trống.
+### 20 | Bốn ngày đường | Bìa rừng ven đường | hồi tưởng thật | 130s | lá phủ lên khung
+Ý: Chuyện thật: Tằm ốm chết, hai bạn cõng tới cùng.
+Hình: Không trăng, không mưa, không ngựa. Chỉ có ba người trên đường vắng, hai người thay nhau cõng một người. Đội đã đi khuất. Dưới gốc cây, Tằm nhờ chải lại đầu. Rồi chỉ còn hai người ngồi hai bên.
+Âm: Bước chân nặng dần. Tằm hát sai lời, nhỏ dần. Lá rơi.
+Shot: XWS ba người trên đường dài; ECU lược chải tóc; WS gốc cây, hai người ngồi
+Tằm: Đội đi hết rồi à?
+Sài: Đi chậm lắm. Đuổi kịp ngay ấy mà.
+Tằm: Hai anh nói dối dở quá. Sau này đừng nói dối ai nhé.
+Mộc: Ừ. Không nói dối.
+Tằm: Về bảo mẹ em... đầu em gọn rồi.
+### 21 | Sao không kêu | Sân huyện đình | hiện tại | 120s | máy lùi dần khỏi hai người quỳ
+Ý: Giải thích vụ kiện, câu thoại trung tâm.
+Hình: Sài và Mộc quỳ cạnh nhau, không diễn nữa, trông nhỏ hẳn. Hàng quân phía sau lần lượt cúi đầu. Cửu đứng một mình.
+Âm: Không nhạc. Giọng Sài lần đầu nói nhỏ.
+Shot: MS hai người quỳ; MCU Sài; MCU Mộc; CU Cửu
+Phù: Sao hai anh không kêu lên quan?
+Sài: Kêu rồi. Ba lần. Quan nào cũng hỏi, thế kiện ai?
+Mộc: Không có người kiện thì không lập án. Chúng tôi nghĩ mãi. Chỉ có tranh công thì quan mới đếm quân.
+Sài: Cho nên bọn tôi kiện nhau. Để có người chịu nhìn nó một cái.
+### 22 | Bản án | Công đường | chiều | 110s | bút dừng trên một chữ
+Ý: Luật vẫn là luật. Người thắng kiện mất tước, người chết được trả tên.
+Hình: Bạt đứng, lần đầu không tìm ghế. Ông đọc án từng điều. Sài và Mộc nghe mất tước mà như nghe khen. Phù cạo chữ trốn trên thẻ, viết lại.
+Âm: Dao cạo tre. Giọng Bạt khàn.
+Shot: LOW Bạt đứng; ECU dao cạo chữ; MCU Sài và Mộc
+Huyện thừa Bạt: Khai gian về công trạng, mỗi người giáng một bậc. Phục không?
+Sài: Phục!
+Mộc: Phục.
+Huyện thừa Bạt: Lính Tằm, chết bệnh trên đường, không có tội. Nhà cửa trả lại. Đội trưởng Cửu ở lại, ta hỏi chuyện dài.
+Huyện thừa Bạt: Mười sáu năm, lần đầu có người thua kiện mà cười.
+### 23 | Đường về có dâu | Nhà mẹ Tằm | chiều muộn | 105s | dải niêm bay vào vườn dâu
+Ý: Hai người lính về cùng bà, tiếp tục cãi nhau thật.
+Hình: Phù gỡ dải niêm. Con Vện nhận ra mùi dép. Bà cụ đặt ba cái bát, rồi thêm một cái nữa cho Phù. Sài và Mộc cãi xem ai ngồi cạnh chó.
+Âm: Lá dâu, bát chạm. Cãi nhau vui.
+Shot: MS dải niêm gỡ xuống; CU Vện rúc vào đôi dép; WS bữa cơm trong sân
+Sài: Tại mày khai trời mưa nên mới lộ!
+Mộc: Tại anh khai con ngựa biết bơi.
+Mẹ Tằm: Thằng Tằm nhà tôi hát bài gì, hai cậu nhớ không?
+Sài: Trâu lên... trâu lên đầu núi.
+Mẹ Tằm: Ừ. Tôi dạy nó sai đấy.
+### 24 | Mẫu án | Phòng án, rồi lòng đất | đêm, rồi hai nghìn năm | 120s | thẻ tre chìm vào bùn, sáng lên dưới kính
+Ý: Vụ kiện thành một mẫu khô khan, nối với tư liệu thật.
+Hình: Phù chép vụ án thành mẫu ngắn, bỏ hết tên. Anh ngập ngừng rồi vạch cạnh lề một nét lược nhỏ. Thẻ xếp chồng, bùn dâng, rồi ánh đèn trắng và găng tay.
+Âm: Bút, bùn, rồi tiếng máy điều hòa bảo tàng rất nhẹ. Bài hát sai lời huýt sáo.
+Shot: ECU nét lược bên lề; DISSOLVE lớp bùn; CU thẻ dưới kính
+Phù: Hai người Giáp, Ất cùng giành một công. Thế là đủ rồi. Tên thì tôi nhớ.
+KỂ: Trong mộ một viên lại tên Hỷ có hơn nghìn thẻ tre. Một thẻ chép mẫu án có thật, hai người lính giành nhau một công.
+KỂ: Thẻ dặn, nơi nào có người lạc ngũ thì đến nhận. Thẻ không chép, có ai đến không.
