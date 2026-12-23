@@ -15,6 +15,7 @@ from ..core import registry
 from . import filmfmt
 
 PATH = registry.ROOT / 'matrix/NEED_MAP.csv'
+EXTRA = registry.ROOT / 'matrix/extra'          # <NHÓM>.csv: nhu cầu đọc thêm từ hình/shot/âm từng cảnh, mỗi nhóm một file để nhiều người ghi không đè nhau
 COLS = ['kind', 'need', 'film', 'code', 'cách_nối']
 TRIALS = ('WW1-01', 'CQ-01', 'WW3-01')      # mã lõi được làm theo ba phim này
 # Quyết định nối tay sau khi soát; None = trùng chữ nhưng khác việc, phải làm mã mới.
@@ -37,19 +38,27 @@ def likeness(a, b):
     return len(a & b) / max(1, min(len(a), len(b))) if len(a & b) > 1 else 0.
 
 
-def load():
-    if not PATH.exists():
+def _read(path):
+    if not path.exists():
         return []
-    with PATH.open(encoding='utf-8-sig', newline='') as f:
+    with path.open(encoding='utf-8-sig', newline='') as f:
         return list(csv.DictReader(f))
+
+
+def extra():
+    return [{**r, 'cách_nối': 'bổ sung'} for p in sorted(EXTRA.glob('*.csv')) for r in _read(p)]
+
+
+def load():
+    return _read(PATH) + extra()
 
 
 def update():
     from .registry_csv import TOTAL, core_names, is_core
-    rows, made = load(), registry.load_all()
+    rows, made = _read(PATH), registry.load_all()
     core = {**core_names(), **{i: (a.era, a.name) for i, a in made.items() if int(i[-3:]) < 900}}      # mã đã làm ngoài lõi cũng được nối, không bị cấp lại
     done = {(r['kind'], r['need'], r['film']) for r in rows}
-    used = {r['code'] for r in rows}
+    used = {r['code'] for r in load()}
     free = {k: [f'HC-{k}-{n:03d}' for n in range(1, total + 1) if not is_core(k, n) and f'HC-{k}-{n:03d}' not in used and f'HC-{k}-{n:03d}' not in made] for k, total in TOTAL.items()}
     for film in filmfmt.load_all():
         era = film['id'].split('-')[0]

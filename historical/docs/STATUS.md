@@ -4,7 +4,7 @@ Cập nhật khi khép mỗi phiên. Số liệu sống nằm ở `HISTORICAL_40
 
 ## Cổng duyệt đang áp dụng
 
-1. **400 mã lõi + 3 đoạn thử** trước, rồi mới mở rộng lên 1.320 mã.
+1. 400 mã lõi + 3 đoạn thử: xong. Chủ dự án duyệt **mở rộng 903 mã** ngày 23/12/2026, luật làm việc ở `docs/EXPANSION.md`.
 2. Ngưỡng hợp nhất do chủ dự án đặt: tác nhân QA độc lập chấm từ 70/100 và không còn lỗi chặn thì hợp nhất nhánh vào `main`. Điểm đó không thay điểm người duyệt; mục tiêu của người duyệt vẫn là 85/100, chưa có phiếu người thì chưa ghi Đạt.
 3. Phim dài và render hàng loạt 40 phim: **khóa**, chờ chủ dự án mở.
 4. Không tự đăng lên kênh nào.
