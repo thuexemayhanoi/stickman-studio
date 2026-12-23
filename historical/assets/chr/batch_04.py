@@ -8,6 +8,7 @@ from ...core.registry import asset
 from . import kit_ao as A
 from . import kit_do as D
 from . import kit_mu as M
+from . import kit_su as U
 from .kit_bo import bo
 from .kit_nguoi import BA, DA, NAM, NU, ONG, ao_khoac, ao_ngan, be, dam, giao_linh, hai_quan, hai_tay, hai_ung, ng
 
@@ -89,7 +90,7 @@ def dao_muoi(kieu=0):
 
 
 @asset('HC-CHR-075', 'Thương nhân đoàn muối: áo choàng đẹp, túi giấy tờ ôm trước ngực', era='MED', base='HC-MOT-011',
-       basis='thương nhân Maghreb thế kỷ 14: áo dài qayqab, áo choàng burnus, khăn đóng quấn dưới cằm, vòng dây thủy ngân xua chấy theo Ibn Battuta')
+       basis='thương nhân Maghreb thế kỷ 14: áo dài qamis hoặc jubba, áo choàng burnus, khăn đóng quấn dưới cằm, vòng dây thủy ngân xua chấy theo Ibn Battuta')
 def tariq():
     c, k = '#7d2f35', '#e2d3a8'
     return dict(build=ng(NAM, h=.99, head=.114, neck=.032, shoulder=.076, belly=.022, jaw=.78, nose=1.2, age=.3), skin='#c98f5e', sleeve='#e8dcc0', trouser='#d9cba8', shoe='#8a4a2c', hair_c='#1f1917', gait='HC-MOT-024',
@@ -138,7 +139,7 @@ def su():
                       ('near_arm', P.wide_sleeve, dict(side='n', c=c, drop=.14, lining='#5a4430'))])
 
 
-@asset('HC-CHR-077', 'Nữ thợ trát vữa: tay áo buộc chun, bay giắt lưng, xách thùng vữa', era='MED', base='HC-MOT-001',
+@asset('HC-CHR-077', 'Nữ thợ trát vữa: tay áo buộc dây vải, bay giắt lưng, xách thùng vữa', era='MED', base='HC-MOT-001',
        basis='thợ hang Mạc Cao có tên trong văn thư Đôn Hoàng; nữ thợ là hư cấu của kịch bản: áo ngắn, quần túm gấu, khăn bọc tóc, bay gỗ sắt, thùng vữa')
 def tho_vua():
     c = '#a8623c'
@@ -148,7 +149,7 @@ def tho_vua():
 
 
 @asset('HC-CHR-078', 'Lái buôn Con đường tơ lụa: mũ nỉ nhọn, râu xoăn, giày đường xa', era='MED', base='HC-MOT-016',
-       basis='tượng gốm và tranh tường người Sogdiana: áo kaftan ve lật, đai treo túi nhỏ, mũ nỉ nhọn, ủng da cao; vẽ như một người lịch thiệp, không phóng đại nét mặt')
+       basis='tượng gốm và tranh tường người Sogdiana: áo kaftan ve lật, đai treo túi nhỏ, mũ nỉ nhọn, ủng da cao; theo hình thế kỷ 6 đến 8, nhân vật giữ lối áo cũ của tổ tiên; vẽ như một người lịch thiệp, không phóng đại nét mặt')
 def lai_buon():
     c = '#3f6a5e'
     return dict(build=ng(NAM, h=1.0, head=.112, neck=.036, shoulder=.076, belly=.010, jaw=.78, nose=1.25, brow_w=1.4), skin='#dcab7c', sleeve=c, cuff=1.25, trouser='#7a4a34', shoe='#5a3a26', hair_c='#33241c', gait='HC-MOT-024',
@@ -158,29 +159,18 @@ def lai_buon():
 
 # ================================================================ MED-07: Novgorod
 def _novgorod(k):
-    if not k:       # Lada: tóc bện, ủng to, áo len đỏ
+    if not k:       # Lada: tóc bện, ủng to, áo vải len đỏ
         c = '#b0452f'
         return dict(build=be(9, h=.68, foot=.112), skin='#f2d0ac', blush='#e58f78', lash=True, sleeve=c, cuff=1.3, trouser='#8a7a60', shoe='#4a3322', hair_c='#c08a4a', gait='HC-MOT-022',
-                    wear=[*hai_ung('#4a3322', cao=.78, w=1.95), ('trunk', P.torso, dict(c=c, chest=.062, waist=.060, hip=.064)), ('skirt', A.vay, dict(c='#5b6b7a', dai=.24, eo=.062, hong=.068, loe=.092, vien='#d9b45a')), ('skirt', A.vay, dict(c=c, dai=.05, eo=.062, hong=.066, loe=.070, nep=0, vien='#e2cf9e')), ('collar', _co_len, dict(c='#e2cf9e')),
+                    wear=[*hai_ung('#4a3322', cao=.78, w=1.95), ('trunk', P.torso, dict(c=c, chest=.062, waist=.060, hip=.064)), ('skirt', A.vay, dict(c='#5b6b7a', dai=.24, eo=.062, hong=.068, loe=.092, vien='#d9b45a')), ('skirt', A.vay, dict(c=c, dai=.05, eo=.062, hong=.066, loe=.070, nep=0, vien='#e2cf9e')), ('collar', U.vien_det, dict(c='#e2cf9e', hoa='#4f6f8a')), *hai_tay(P.arm_ring, c='#e2cf9e', a=1.72, b=1.90, w=1.35),
                           ('hair', P.cap_hair, dict(c='#c08a4a', line=52, part=0.)), ('hair_back', M.bim, dict(c='#c08a4a', dai=1.15, w=.26, buoc='#4f6f8a')), ('hair', P.headband, dict(c='#4f6f8a', tails=False, y=42))])
     c = '#6f7f5a'   # Oleg: gầy, mũ sụp
     return dict(build=be(10, h=.74, shoulder=.044, arm_w=.027, leg_w=.033, foot=.108), skin='#efc8a2', blush='#dd8f78', sleeve=c, cuff=1.35, sleeve_len=.98, trouser='#5b4a3a', shoe='#33251c', hair_c='#a06a3a', gait='HC-MOT-017',
-                wear=[*hai_ung('#33251c', cao=.70, w=1.9), *ao_ngan(c, None, dai=.15, nguc=.056, eo=.054, hong=.056, loe=.066, lung='#a8623c', bung=.058, nep=0), ('collar', _co_len, dict(c='#a9b58a')), ('hair', M.toc_bup, dict(c='#a06a3a', dai=.30)), ('hat', M.mu_da_mem, dict(c='#7a5a3e', vanh='#c9ab7c', chop=.80, y=.40))])
+                wear=[*hai_ung('#33251c', cao=.70, w=1.9), *ao_ngan(c, '#d9c08a', dai=.15, nguc=.056, eo=.054, hong=.056, loe=.066, lung='#a8623c', bung=.058, nep=0), ('collar', U.vien_det, dict(c='#d9c08a', hoa='#7d3b2f', xe=.70)), *hai_tay(P.arm_ring, c='#d9c08a', a=1.72, b=1.90, w=1.40), ('hair', M.toc_bup, dict(c='#a06a3a', dai=.30)), ('hat', M.mu_da_mem, dict(c='#7a5a3e', vanh='#c9ab7c', chop=.80, y=.40))])
 
 
-def _co_len(g, S, c='#e2cf9e'):
-    """Cổ áo len dày và vài hàng mắt len chữ V trên thân."""
-    from ...core.draw import shade
-    P.turtleneck(g, S, c=c, h=.040)
-    if g.detail > .35:
-        for u in (.70, .46, .22):
-            for v in (-.030, -.006, .018, .040):
-                x, y = S.trunk(u, v)
-                g.line([(x - S.h * .007, y - S.h * .006), (x, y + S.h * .004), (x + S.h * .007, y - S.h * .006)], g.width * .7, c)
-
-
-@asset('HC-CHR-079', 'Trẻ em Novgorod: áo len, ủng to (hai em: bé gái tóc bện, cậu bé mũ sụp)', era='MED', base='HC-MOT-010',
-       basis='Novgorod thế kỷ 13: vải len, dây lưng dệt, ủng da khai quật cỡ trẻ con; thư vỏ cây bạch dương của cậu bé Onfim')
+@asset('HC-CHR-079', 'Trẻ em Novgorod: áo vải len viền dệt, ủng to (hai em: bé gái tóc bện, cậu bé mũ sụp)', era='MED', base='HC-MOT-010',
+       basis='vải len dệt, băng dệt viền, dây lưng dệt và ủng da cỡ trẻ con khai quật ở Novgorod, không phải áo len đan; thư vỏ bạch dương của cậu bé Onfim; hiện vật tham chiếu (thế kỷ 13) muộn hơn phim (khoảng năm 1100)')
 def tre_novgorod(kieu=0):
     return bo('HC-CHR-079', _novgorod, 2, kieu)
 
@@ -205,7 +195,7 @@ def _dai_hoa(g, S, c='#a8382f', hoa='#e2c25a'):
 
 
 @asset('HC-CHR-080', 'Bà giáo phố cổ: thấp chắc, đai dệt hoa, que xương cài tóc', era='MED', base='HC-MOT-016',
-       basis='bút que (pisalo) bằng xương và thư vỏ bạch dương Novgorod; áo dài len, đai dệt, khăn trùm nửa đầu của phụ nữ có tuổi')
+       basis='bút que (pisalo) bằng xương và thư vỏ bạch dương Novgorod; áo dài vải len, đai dệt, khăn trùm nửa đầu của phụ nữ có tuổi; hiện vật tham chiếu muộn hơn phim (khoảng năm 1100)')
 def marfa():
     c = '#4f6472'
     return dict(build=ng(BA, h=.87, head=.128, neck=.018, torso=.268, shoulder=.078, hip=.070, hunch=3, belly=.022, arm_w=.034, leg_w=.040, hand=.025, jaw=.92, wide=1.06, brow_w=1.3), skin='#e8bd94', blush='#d98468', sleeve=c, cuff=1.2, trouser='#8a7a60', shoe='#4a3322', hair_c='#c9c0b0', gait='HC-MOT-024',
@@ -214,7 +204,7 @@ def marfa():
 
 
 @asset('HC-CHR-081', 'Lái buôn da: bụng to, áo lông, túi thư nợ', era='MED', base='HC-MOT-001',
-       basis='thương nhân Novgorod buôn da và lông thú: áo khoác lông lật cổ, mũ viền lông, đai da, túi da đầy cuộn vỏ bạch dương ghi nợ')
+       basis='thương nhân Novgorod buôn da và lông thú: áo khoác lông lật cổ, mũ viền lông, đai da, túi da đầy cuộn vỏ bạch dương ghi nợ; hiện vật tham chiếu muộn hơn phim (khoảng năm 1100)')
 def fyodor():
     c, l = '#6b3a30', '#c9a77c'
     return dict(build=ng(NAM, h=.99, head=.120, neck=.008, torso=.292, thigh=.214, shin=.212, shoulder=.100, hip=.074, belly=.062, arm_w=.044, leg_w=.044, hand=.030, jaw=1.02, wide=1.08, nose=1.4, brow_w=1.6, age=.3), skin='#e8b48c', blush='#d0644c', sleeve=c, cuff=1.3, trouser='#4a4038', shoe='#3a2a20', hair_c='#7a4a2c', gait='HC-MOT-024',
@@ -257,13 +247,13 @@ def joan():
                 wear=[*dam(c, dai=.450, eo=.044, nguc=.054, hong=.058, loe=.108), ('skirt', A.tap_de, dict(c='#f2eee2', dai=.36, q0=.24, q1=1.02)), ('skirt', D.chum_khoa, dict(v=.024, n=5, big=1.2)), ('hat', M.khan_lup, dict(c='#f2eee2'))])
 
 
-@asset('HC-CHR-083', 'Thầy thuốc trung cổ: áo thụng gọn gàng, cặp da, găng tay trái không tháo', era='MED', base='HC-MOT-001',
-       basis='thầy thuốc đi khám ở Anh thế kỷ 14: áo dài cổ kín, mũ ôm đầu có nắp nhỏ, túi da đựng đồ; một tay găng da là chi tiết của vai')
+@asset('HC-CHR-083', 'Thầy thuốc trung cổ: áo thụng gọn gàng, túi da rút dây đeo hông, găng tay trái không tháo', era='MED', base='HC-MOT-001',
+       basis='thầy thuốc đi khám ở Anh thế kỷ 14: áo dài cổ kín chỉ vài cúc ở cổ, mũ ôm đầu có nắp nhỏ, túi da rút dây đeo hông (cặp da có khóa là đồ thế kỷ 19); một tay găng da là chi tiết của vai')
 def walter():
     c = '#4d2f3a'
     return dict(build=ng(NAM, h=1.0, head=.108, neck=.050, shoulder=.064, hunch=-2, arm_w=.027, leg_w=.031, hand=.022, jaw=.60, long=1.12, wide=.88, eye=.84, nose=1.2, brow_w=1.0), skin='#e6bf98', sleeve=c, cuff=1.0, trouser='#2a2428', shoe='#1f1a1c', hair_c='#5a4a40', gait='HC-MOT-024',
-                wear=[('trunk', A.ao_suong, dict(c=c, dai=.445, vai=.054, nguc=.058, eo=.052, hong=.058, loe=.094, nep=3, vien='#2a1a22')), ('trunk', P.buttons, dict(c='#c9a24a', n=6, v=.020, lo=.05, hi=.92)), ('collar', P.stand_collar, dict(c='#efe8d8', h=.036)), ('skirt', P.belt, dict(c='#1f1a1c', u=.10, w=.018, half=.056, buckle='#c9a24a')), ('hair', M.mu_coif, dict(c='#f2eee2')), ('hat', _mu_nap, {}),
-                      ('far_arm', A.gang, dict(side='f', c='#2f2420', co=1.42, w=1.25)), ('near_arm', D.cap, dict(c='#8a5230', bung=True, w=.17, h=.115))])
+                wear=[('trunk', A.ao_suong, dict(c=c, dai=.445, vai=.054, nguc=.058, eo=.052, hong=.058, loe=.094, nep=3, vien='#2a1a22')), ('trunk', P.buttons, dict(c='#c9a24a', n=3, v=.014, lo=.70, hi=.90)), ('collar', P.stand_collar, dict(c='#efe8d8', h=.036)), ('skirt', P.belt, dict(c='#1f1a1c', u=.10, w=.018, half=.056, buckle='#c9a24a')), ('hair', M.mu_coif, dict(c='#f2eee2')), ('hat', _mu_nap, {}),
+                      ('far_arm', A.gang, dict(side='f', c='#2f2420', co=1.42, w=1.25)), ('skirt', U.tui_rut, dict(c='#9a5c34', u=.10, v=-.062))])
 
 
 def _mu_nap(g, S, c='#7d2f35'):
@@ -271,7 +261,7 @@ def _mu_nap(g, S, c='#7d2f35'):
     from ...core.draw import shade
     with g.at(*S.skull(0, .56), rot=S.roll):
         r = S.r
-        g.poly([(-r * .92, 0), (-r * .84, -r * .46), (-r * .40, -r * .62), (r * .40, -r * .62), (r * .84, -r * .46), (r * .92, 0)], c, smooth=False)
+        g.poly([(-r * .92, 0), (-r * .84, -r * .46), (-r * .40, -r * .74), (r * .40, -r * .74), (r * .84, -r * .46), (r * .92, 0)], c, smooth=False)
         g.line([(-r * .94, -r * .04), (r * .94, -r * .04)], r * .14, shade(c, -.3))
 
 
@@ -504,13 +494,13 @@ def _achiel(k):
     chung = dict(sleeve=c, trouser='#4a4238', shoe='#a98a58', shoe_type='boot')
     if not k:       # bản trẻ 1919
         return dict(chung, build=ng(NAM, h=1.03, head=.108, neck=.022, torso=.286, shoulder=.108, hip=.054, arm_w=.039, leg_w=.040, hand=.031, foot=.092, jaw=.94, nose=1.2, brow_w=1.4), skin='#e6b48c', blush='#d0745a', hair_c='#7a4f30', gait='HC-MOT-017',
-                    wear=[*[(f'{t}_leg', P.clog, dict(side=t[0])) for t in ('far', 'near')], *ao_khoac(c, inner='#d9d3c2', dai=.12, nguc=.088, eo=.074, hong=.066, loe=.076, ve=.26), ('collar', P.muffler, dict(c='#a8452f', wraps=1, tail=.10, w=.042)), ('hair', P.cap_hair, dict(c='#7a4f30')), ('face', P.moustache, dict(c='#7a4f30', w=1.)), ('hat', M.beret, dict(c='#26242c', lech=.30))])
+                    wear=[*[(f'{t}_leg', P.clog, dict(side=t[0])) for t in ('far', 'near')], *ao_khoac(c, inner='#d9d3c2', dai=.12, nguc=.088, eo=.074, hong=.066, loe=.076, ve=.26), ('collar', P.muffler, dict(c='#a8452f', wraps=1, tail=.10, w=.042)), ('hair', P.cap_hair, dict(c='#7a4f30')), ('face', P.moustache, dict(c='#7a4f30', w=1.)), ('hat', P.flat_cap, dict(c='#5a4a3c', y=.52, k=1.08))])
     return dict(chung, build=ng(ONG, h=.98, head=.114, neck=.026, torso=.280, shoulder=.100, hip=.060, belly=.024, hunch=15, arm_w=.036, leg_w=.038, hand=.031, foot=.092, jaw=.94, wide=1.0, nose=1.6), skin='#dba682', blush='#c96a54', hair_c='#d3cdc2', gait='HC-MOT-019',     # bản già 1953
-                wear=[*[(f'{t}_leg', P.clog, dict(side=t[0])) for t in ('far', 'near')], *ao_khoac(c, inner='#a8452f', dai=.14, nguc=.084, eo=.080, hong=.074, loe=.084, ve=.24), ('collar', P.waistcoat, dict(c='#6d5040', shirt='#d9d3c2', chain='#c9a24a')), ('hair', P.cap_hair, dict(c='#d3cdc2', line=62)), ('face', P.moustache, dict(c='#d3cdc2', w=1.1, droop=.4)), ('hat', M.beret, dict(c='#26242c', lech=-.10, y=.66)), ('hat', P.cane, dict(length=.56, c='#6b4a30'))])
+                wear=[*[(f'{t}_leg', P.clog, dict(side=t[0])) for t in ('far', 'near')], *ao_khoac(c, inner='#a8452f', dai=.14, nguc=.084, eo=.080, hong=.074, loe=.084, ve=.24), ('collar', P.waistcoat, dict(c='#6d5040', shirt='#d9d3c2', chain='#c9a24a')), ('hair', P.cap_hair, dict(c='#d3cdc2', line=62)), ('face', P.moustache, dict(c='#d3cdc2', w=1.1, droop=.4)), ('hat', P.flat_cap, dict(c='#4a4a52', y=.56, k=1.08)), ('hat', P.cane, dict(length=.56, c='#6b4a30'))])
 
 
-@asset('HC-CHR-093', 'Chủ trại Flanders đội mũ nồi: bản trẻ 1919 (dáng 0) và bản già 1953 (dáng 1)', era='WW1', base='HC-MOT-001',
-       basis='nông dân Tây Flanders: mũ nồi, áo khoác vải bông gân, khăn cổ, guốc gỗ; hai tuổi cách nhau 34 năm')
+@asset('HC-CHR-093', 'Chủ trại Flanders đội mũ lưỡi trai vải: bản trẻ 1919 (dáng 0) và bản già 1953 (dáng 1)', era='WW1', base='HC-MOT-001',
+       basis='nông dân Tây Flanders: mũ lưỡi trai vải (chưa có nguồn cho mũ nồi), áo khoác vải bông gân, khăn cổ, guốc gỗ; hai tuổi cách nhau 34 năm')
 def achiel(kieu=0):
     return bo('HC-CHR-093', _achiel, 2, kieu)
 
@@ -623,12 +613,12 @@ def _lavalava(g, S, c='#a8382f', hoa='#f0dcb0', dai=.27):
                 g.ellipse(x + a * S.h * .012, y + b * S.h * .012, S.h * .009, S.h * .009, hoa, outline=False, shade_k=0)
 
 
-@asset('HC-CHR-098', 'Người gác biển Samoa: tóc búi, khăn vải quấn hông, mái chèo gác ngang đùi', era='WW1', base='HC-MOT-009',
-       basis='Tây và Đông Samoa 1918: vải lavalava quấn hông, tóc búi đỉnh đầu, dây vỏ ốc; hình xăm truyền thống không vẽ vì cần người trong cuộc xem')
+@asset('HC-CHR-098', 'Người gác biển Samoa: tóc cắt ngắn, khăn vải quấn hông, mái chèo gác ngang đùi', era='WW1', base='HC-MOT-009',
+       basis='Tây và Đông Samoa 1918: vải lavalava quấn hông, tóc cắt ngắn theo lệ nhà thờ từ thập niên 1870, dây vỏ ốc; hình xăm truyền thống không vẽ vì cần người trong cuộc xem')
 def tasi():
     da = '#a06a40'
     return dict(build=ng(NAM, h=1.05, head=.108, neck=.020, torso=.290, shoulder=.114, hip=.056, arm_w=.045, leg_w=.046, hand=.032, foot=.094, jaw=.92, wide=1.0, brow_w=1.4, lip=1.3, nose=1.1), skin=da, sleeve=DA(da), trouser=DA(da), shoe_type='bare', hair_c='#191416', gait='HC-MOT-017',
-                wear=[('back', A.dat_tay, dict(side='n', x=.195, y=-.080)), ('trunk', A.than_tran, dict(c=DA(da), nguc=.092, eo=.066, hong=.060)), ('skirt', _lavalava, {}), ('collar', D.trang_hat, dict(c='#efe6d0', n=13, r=.009, dai=.18)), ('hair', M.bui_lech, dict(c='#191416', x=-.10, y=1.26, r=.42, buoc='#c9a24a')), ('hat', D.cheo, {})])
+                wear=[('back', A.dat_tay, dict(side='n', x=.195, y=-.080)), ('trunk', A.than_tran, dict(c=DA(da), nguc=.092, eo=.066, hong=.060)), ('skirt', _lavalava, {}), ('collar', D.trang_hat, dict(c='#efe6d0', n=13, r=.009, dai=.18)), ('hair', U.toc_sat, dict(c='#191416', line=54, chai=.07, day=1.06)), ('hat', D.cheo, {})])
 
 
 def _sina(k):
@@ -669,7 +659,7 @@ def losa():
 
 # ================================================================ WW1-07: trại Bandō
 @asset('HC-CHR-101', 'Thợ mộc Nhật già: khăn quấn trán, bút mực giắt tai', era='WW1', base='HC-MOT-001',
-       basis='thợ mộc vùng Shikoku thời Taishō: áo hanten không chữ, yếm haragake, quần momohiki bó, tất ngón đế cao su, khăn tenugui vặn quanh trán')
+       basis='thợ mộc vùng Shikoku thời Taishō: áo hanten không chữ, yếm haragake, quần momohiki bó, tabi vải, khăn tenugui vặn quanh trán')
 def genzo():
     c = '#2f4a6b'
     return dict(build=ng(ONG, h=.87, head=.128, neck=.010, torso=.292, thigh=.200, shin=.198, shoulder=.098, hip=.058, hunch=14, arm_w=.040, leg_w=.038, hand=.031, foot=.088, jaw=.90, wide=1.04, nose=1.15, brow_w=1.6, eye=.80), skin='#c98f62', sleeve=c, sleeve_len=.62, trouser='#26303f', shoe='#1f2630', hair_c='#b9b2a8', gait='HC-MOT-018',
