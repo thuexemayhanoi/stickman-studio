@@ -1207,12 +1207,12 @@
     "HC-CAM-001",
     "HC-CAM-018",
     "HC-VFX-013",
-    "HC-SFX-026"
+    "HC-SFX-162"
    ],
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "48435a669b7fcae1",
+   "code": "0a73f84449f7d1f7",
    "uses": [
     "HC-BG-075",
     "HC-CAM-001",
@@ -1226,7 +1226,7 @@
     "HC-MOT-057",
     "HC-MOT-062",
     "HC-MOT-234",
-    "HC-SFX-026",
+    "HC-SFX-162",
     "HC-VFX-013"
    ],
    "preview": "historical/previews/tpl/HC-TPL-038.webp",
@@ -1234,7 +1234,7 @@
    "contrast": 21.4,
    "change": 22.15,
    "notes": [],
-   "seconds": 1.66,
+   "seconds": 2.18,
    "technical": "PASS",
    "human_visual_score": null
   },

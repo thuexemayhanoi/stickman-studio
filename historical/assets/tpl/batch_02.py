@@ -702,10 +702,10 @@ def den_lan_luot(ten, minh=None, id='T37', bg='HC-BG-052', look='ww3_mat_dien', 
     return s
 
 
-@asset('HC-TPL-038', 'Tiếng gõ cửa đêm, cả nhà nín lặng', deps=('HC-CHR-095', 'HC-CHR-096', 'HC-CHR-097', 'HC-CHR-118', 'HC-BG-075', 'HC-MOT-016', 'HC-MOT-042', 'HC-MOT-057', 'HC-MOT-062', 'HC-MOT-234', 'HC-CAM-001', 'HC-CAM-018', 'HC-VFX-013', 'HC-SFX-026'),
+@asset('HC-TPL-038', 'Tiếng gõ cửa đêm, cả nhà nín lặng', deps=('HC-CHR-095', 'HC-CHR-096', 'HC-CHR-097', 'HC-CHR-118', 'HC-BG-075', 'HC-MOT-016', 'HC-MOT-042', 'HC-MOT-057', 'HC-MOT-062', 'HC-MOT-234', 'HC-CAM-001', 'HC-CAM-018', 'HC-VFX-013', 'HC-SFX-162'),
        basis='ba giây không tiếng động nào dài hơn mọi câu thoại; các đầu quay từng người một, đèn hạ xuống, rồi người ngoài cửa hóa ra chỉ trả cái rổ',
        demo=dict(loi=[('BA', 'Lửa còn đủ tới sáng đấy.')], ngoai='Bà ơi, cháu trả cái rổ.', ra=('BE', 'Cháu ra mở cho.')))
-def go_cua(loi, ngoai=None, id='T38', bg='HC-BG-075', look='ww1_lan_dem', nha=(('BA', 'HC-CHR-095', 1330), ('BE', 'HC-CHR-096', 1190), ('CHU', 'HC-CHR-097', 1480)), khach=('KHACH', 'HC-CHR-118'), cua=(965, 520), tieng='Cộc. Cộc. Cộc.', go='HC-SFX-026', suyt=None, ra=None, den=(.95, .52), im=3.2, bg_opts=None, space='room'):
+def go_cua(loi, ngoai=None, id='T38', bg='HC-BG-075', look='ww1_lan_dem', nha=(('BA', 'HC-CHR-095', 1330), ('BE', 'HC-CHR-096', 1190), ('CHU', 'HC-CHR-097', 1480)), khach=('KHACH', 'HC-CHR-118'), cua=(965, 520), tieng='Cộc. Cộc. Cộc.', go='HC-SFX-162', suyt=None, ra=None, den=(.95, .52), im=3.2, bg_opts=None, space='room'):
     """loi: chuyện đang dở thì có tiếng gõ. nha: (khóa, mã, x[, dáng]) người trong nhà, đứng một bên cửa. cua: (x, y) giữa cánh cửa trên bối cảnh. tieng: chữ nhỏ báo tiếng gõ, None để chỉ dùng tiếng `go`. suyt: khóa người ra hiệu im, mặc định là người đầu.
     ngoai: câu của người ngoài cửa, làm cả nhà thở ra; None thì cảnh dừng ở quãng im. ra: (khóa, câu) người ra mở cửa. den: độ sáng trước và sau khi vặn nhỏ đèn; im: số giây không tiếng động."""
     s = Canh(id, 'Tiếng gõ cửa đêm', bg, look, bg_opts, space)
@@ -717,9 +717,9 @@ def go_cua(loi, ngoai=None, id='T38', bg='HC-BG-075', look='ww1_lan_dem', nha=((
     nhom = dict(frame='AT', at=(bx, s.san - 200, 2.2))
     chung_ = dict(frame='AT', at=((bx + cua[0]) / 2, s.san - 285, 1.5))
     goc = lambda t0, dai: s.text(tieng, t0, dai, x=960, y=930, fade=.12, **NHO) if tieng else None
-    s.shot(**nhom, cam='HC-CAM-018', pre=.8, post=1.1, lines=[cau(q) for q in loi], do=[(-.4, k, 'look', loi[0][0]) for k in K if k != loi[0][0]] + [(-.4, loi[0][0], 'look', K[1] if len(K) > 1 else cua)], sfx=[('E-.7', go, 0), ('E-.45', go, -1), ('E-.2', go, 0)])
+    s.shot(**nhom, cam='HC-CAM-018', pre=.8, post=1.1, lines=[cau(q) for q in loi], do=[(-.4, k, 'look', loi[0][0]) for k in K if k != loi[0][0]] + [(-.4, loi[0][0], 'look', K[1] if len(K) > 1 else cua)], sfx=[('E-.85', go, 0)])
     s.shot(**chung_, cam='HC-CAM-018', dur=im, do=[*((.15 + .32 * i, k, 'face', f) for i, k in enumerate(K)), *((.12 + .32 * i, k, 'look', cua) for i, k in enumerate(K)), *((.2 + .32 * i, k, 'emo', 'HC-MOT-057') for i, k in enumerate(K)), (.7 + .32 * len(K), chu, 'gesture', 'HC-MOT-042')])
-    s.shot('AT', at=(cua[0], cua[1] + 40, 2.5), cam='HC-CAM-001', cam_opts=dict(amount=.05), dur=2.3, sfx=[(1.0, go, 1), (1.28, go, 1)], do=[(-.02, k, 'hide') for k in K] + [('E-.02', k, 'show') for k in K])
+    s.shot('AT', at=(cua[0], cua[1] + 40, 2.5), cam='HC-CAM-001', cam_opts=dict(amount=.05), dur=2.3, sfx=[(1.0, go, 1)], do=[(-.02, k, 'hide') for k in K] + [('E-.02', k, 'show') for k in K])
     s.shot(**nhom, cam='HC-CAM-018', dur=2.2, pre=.7, post=.9, lines=[cau((khach[0], ngoai), space='phone')] if ngoai else [], do=[*san(chu, at=-.02), *((-.4, k, 'look', cua) for k in K), *([('L0e-.3', k, 'emo', 'HC-MOT-062') for k in K] + [('L0e+.05', chu, 'gesture', 'HC-MOT-234')] if ngoai else [])])
     if ngoai:
         s.shot(**chung_, cam='HC-CAM-018', dur=3.0, pre=.6, post=1.4, lines=[cau(ra)] if ra else [], do=[(.2, ra[0] if ra else gan, 'move', cua[0] - 70 * f, dict(speed=1.1)), *((.4, k, 'look', chu) for k in K if k != (ra[0] if ra else gan))])
