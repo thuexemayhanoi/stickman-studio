@@ -2,7 +2,7 @@
  "kind": "mus",
  "batch": 2,
  "source": "historical/assets/mus/batch_02.py",
- "source_sha256": "b925227bd63718f9c390901f1804c4de18d547ebe5c5fbb73748c0bab64a1dc9",
+ "source_sha256": "3b0cb1e15171db45be867595345b40e9036b65b16ff386c01c009e6f6f658d3e",
  "sample_rate": 48000,
  "reproduce": "python -m historical.audio.qa mus 2",
  "human_listen": "chưa duyệt",
@@ -47,8 +47,8 @@
    ],
    "pcm_sha256": "b2a113fdb0a10acfa0a1e016dc4510291914705645d84731dffe42057f1fee39",
    "nearest": {
-    "id": "HC-MUS-027",
-    "db": 5.28
+    "id": "HC-MUS-056",
+    "db": 4.95
    },
    "preview": "historical/previews/mus/HC-MUS-022.ogg",
    "preview_sha256": "7224677db5a3bb75801ad8e01237424d70b498f9030876556eba5bc8cf82e640",
@@ -71,7 +71,7 @@
    "pcm_sha256": "692779857e6e40bb85b2d35b3abbd41cedf514d1275e3c8736137b1d7c484098",
    "nearest": {
     "id": "HC-MUS-035",
-    "db": 3.66
+    "db": 3.8
    },
    "preview": "historical/previews/mus/HC-MUS-023.ogg",
    "preview_sha256": "1c6533e95e734d2e25a9a3fac7ea92961f54543c62065ca12f51ec5bc5d26e7e",
@@ -116,8 +116,8 @@
    ],
    "pcm_sha256": "e181abdd6c42aa68964d27886d1557222ae03b06c99e44f82172918d9a5b28ef",
    "nearest": {
-    "id": "HC-MUS-037",
-    "db": 4.13
+    "id": "HC-MUS-057",
+    "db": 3.18
    },
    "preview": "historical/previews/mus/HC-MUS-025.ogg",
    "preview_sha256": "c54953b0f37cdec7b49238d224110fa1aa24856f9e1ac7307fb86eaca3a305d2",
@@ -163,7 +163,7 @@
    "pcm_sha256": "2e71e1a00c77c79b5cb84ebac504b3fae13b3668a0b32f095e85a125ef6f8fd4",
    "nearest": {
     "id": "HC-MUS-035",
-    "db": 4.49
+    "db": 4.34
    },
    "preview": "historical/previews/mus/HC-MUS-027.ogg",
    "preview_sha256": "4038ab192e8895a2b3725456b6cb762420831d90ac2bef569e7e56223ed86b56",
@@ -185,8 +185,8 @@
    ],
    "pcm_sha256": "45497c2aa772a3c29e2aecabd533e4fcefa701a3528b6078ef78a26469aad6a7",
    "nearest": {
-    "id": "HC-MUS-035",
-    "db": 5.21
+    "id": "HC-MUS-065",
+    "db": 4.25
    },
    "preview": "historical/previews/mus/HC-MUS-028.ogg",
    "preview_sha256": "dddee2e4f6d9c0e69c5e60785b33f4d3727ada62a5273fec52e7cb48b273d561",
@@ -255,7 +255,7 @@
    "pcm_sha256": "31a6cc9c8fa6d7697e2bdb0eb2cb2b1e82ca02197f6980c121cc77b1b47e6463",
    "nearest": {
     "id": "HC-MUS-032",
-    "db": 2.92
+    "db": 2.85
    },
    "preview": "historical/previews/mus/HC-MUS-031.ogg",
    "preview_sha256": "58cf2b6ca316a78887c54d6ad2c6e6dbaedc012af18b874a170779a1a64705b7",
@@ -264,24 +264,24 @@
   },
   "HC-MUS-032": {
    "name": "Khúc đoàn lạc đà, đàn ngoni và trống bầu",
-   "dur": 65.583,
+   "dur": 57.348,
    "channels": 2,
    "peak_dbfs": -1.94,
-   "lufs": -23.38,
-   "rms_dbfs": -27.06,
-   "dc": 0.0,
+   "lufs": -22.3,
+   "rms_dbfs": -26.07,
+   "dc": 1e-06,
    "finite": true,
    "edge_dbfs": [
-    -82.0,
+    -95.5,
     -180.0
    ],
-   "pcm_sha256": "84b4fc16d09cafb2e9551d7942ce3f8f484d5a0b436b2f618f27fa306d59e278",
+   "pcm_sha256": "c41bf24bb11edd9a883cbcca0f7578eaf1ee4da7edb117b7fbb263457d4901bb",
    "nearest": {
     "id": "HC-MUS-031",
-    "db": 2.92
+    "db": 2.85
    },
    "preview": "historical/previews/mus/HC-MUS-032.ogg",
-   "preview_sha256": "97509b0a53e56b02fb8a68ae2ac1d0b9f596d1d16067a4ba314c548494d6a9f9",
+   "preview_sha256": "ace148a99d293f3b804a8d2eb6513ab40de12fe41adee09aaf4bcbf8191f40f4",
    "issues": [],
    "auto": "đạt"
   },
@@ -323,8 +323,8 @@
    ],
    "pcm_sha256": "8319a75f8a40b7412ac5cb2fffc5097f2f126e330e21ea2fe2ca02dda3a35dd4",
    "nearest": {
-    "id": "HC-MUS-026",
-    "db": 3.88
+    "id": "HC-MUS-060",
+    "db": 3.84
    },
    "preview": "historical/previews/mus/HC-MUS-034.ogg",
    "preview_sha256": "b15f7394ecd26f6fcf1704039c43cdb0f6b3150057bcf67f7929b2791737886b",
@@ -333,24 +333,24 @@
   },
   "HC-MUS-035": {
    "name": "Đàn vielle và sáo gỗ, điệu nhảy chậm thành điệu ru",
-   "dur": 60.263,
+   "dur": 54.725,
    "channels": 2,
    "peak_dbfs": -1.94,
-   "lufs": -17.59,
-   "rms_dbfs": -21.32,
-   "dc": 1e-06,
+   "lufs": -16.47,
+   "rms_dbfs": -20.29,
+   "dc": 0.0,
    "finite": true,
    "edge_dbfs": [
-    -81.5,
+    -138.0,
     -180.0
    ],
-   "pcm_sha256": "cc598a444e9dd19669f05a18274602070283158f8e40036092e13dc6e022d5fc",
+   "pcm_sha256": "ce57f1b11d77263976ebcf16f9b8508ee144bf75773debd6372c2ae7ab811e2e",
    "nearest": {
     "id": "HC-MUS-023",
-    "db": 3.66
+    "db": 3.8
    },
    "preview": "historical/previews/mus/HC-MUS-035.ogg",
-   "preview_sha256": "38695efccdd4461efd7015d58f53caa12d14970a4b2f6a18aa11bed3a8d426ff",
+   "preview_sha256": "cb6a4c08bbe3ddecc2dd9e4142ba7eabdf2f9c796042109c8f2c5c65d329b314",
    "issues": [],
    "auto": "đạt"
   },
@@ -369,8 +369,8 @@
    ],
    "pcm_sha256": "c5f8d96bb304d0f4dcafdaa2e460cea0f48a4bb6183df8df4e2a17a12c9d70b8",
    "nearest": {
-    "id": "HC-MUS-038",
-    "db": 10.31
+    "id": "HC-MUS-050",
+    "db": 9.3
    },
    "preview": "historical/previews/mus/HC-MUS-036.ogg",
    "preview_sha256": "fa314405d864942e537bccf3c23cd45bd840d337fab1444caf9852c1059d1157",
@@ -415,8 +415,8 @@
    ],
    "pcm_sha256": "3dd38182c9467fd2f3b953113a44ddcdcaeeb03054e87d0edb0dcd7428bdf7ba",
    "nearest": {
-    "id": "HC-MUS-037",
-    "db": 7.08
+    "id": "HC-MUS-050",
+    "db": 5.97
    },
    "preview": "historical/previews/mus/HC-MUS-038.ogg",
    "preview_sha256": "dd1711794e9371144f82cdfc6b2070cd8fb8cde1961601a41dcf7eb18af03c1b",
@@ -438,8 +438,8 @@
    ],
    "pcm_sha256": "80998f83ea506a1e1bca2eba8cc02b579969dc20e35900dc9d9030b1e601d911",
    "nearest": {
-    "id": "HC-MUS-030",
-    "db": 4.69
+    "id": "HC-MUS-048",
+    "db": 3.37
    },
    "preview": "historical/previews/mus/HC-MUS-039.ogg",
    "preview_sha256": "6c304da3cb706f6c97e6b2f2ea16cb95c58f2190faf133c459b22f16cf408cd5",
@@ -461,8 +461,8 @@
    ],
    "pcm_sha256": "a95c67cbb4c8059ecfe89c14f0425cfd8ea4cd4bbf791df3b7c4b0736d9d311f",
    "nearest": {
-    "id": "HC-MUS-002",
-    "db": 4.89
+    "id": "HC-MUS-079",
+    "db": 4.61
    },
    "preview": "historical/previews/mus/HC-MUS-040.ogg",
    "preview_sha256": "3d231144c91940cc531a40437fba47e9e20e32850ab86ca4fdfed4f9f3570449",
