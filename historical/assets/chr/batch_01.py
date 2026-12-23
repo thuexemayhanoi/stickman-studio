@@ -79,10 +79,10 @@ def ba_cu():
 def gam():
     c = '#a06c44'
     return dict(build=dict(h=.92, head=.118, neck=.050, torso=.276, shoulder=.050, hip=.056, hunch=-4, arm_w=.025, leg_w=.030, hand=.019, long=1.03, wide=.92, jaw=.60, eye=1.18, nose=.8, brow_w=.72, lip=.9),
-                skin='#efcda2', blush='#dd9678', lash=True, sleeve=c, trouser='#26221f', shoe_type='bare', hair_c='#1f1a19', gait='HC-MOT-024',
+                skin='#efcda2', blush='#dd9678', lash=True, eye_in=True, sleeve=c, trouser='#26221f', shoe_type='bare', hair_c='#1f1a19', gait='HC-MOT-024',
                 wear=[('trunk', P.torso, dict(c=c, chest=.052, waist=.035, hip=.050)), ('trunk', P.open_front, dict(inner='#efe4cb', w=.021, lo=.12)), ('skirt', P.skirt, dict(c='#2b2626', length=.350, top=.044, flare=.074, folds=2)),
-                      ('skirt', P.front_flaps, dict(c=c, length=.185)), ('skirt', P.blots, dict(c='#1d2233', at=((-.34, -.022, 1.25), (-.50, -.004, .8), (-.20, -.030, .6)))), ('skirt', P.sash, dict(c='#4f7f5a', tail=.15)),
-                      ('hair', P.vietnamese_turban, dict(c='#3a2f2c')), ('hat', P.conical_hat, dict(c='#c9ab6c', w=1.95, h=.80, y=.56)), ('hat', P.hat_wear, {}), ('hat', P.chin_strap, dict(c='#8a4a3a', w=.05))])
+                      ('skirt', P.front_flaps, dict(c=c, length=.185, muc=((-.004, .50, 1.15), (.006, .78, .8), (-.008, .24, .6)))), ('skirt', P.sash, dict(c='#4f7f5a', tail=.15)),
+                      ('hair', P.vietnamese_turban, dict(c='#3a2f2c')), ('hat', P.conical_hat, dict(c='#c9ab6c', w=1.95, h=.80, y=.62, up=9.)), ('hat', P.hat_wear, dict(y=.62, up=9.)), ('hat', P.chin_strap, dict(c='#8a4a3a', w=.05))])
 
 
 @asset('HC-CHR-008', 'Lính thợ A: áo khoác dài, mũ nỉ mềm', era='WW1', base='HC-MOT-010',

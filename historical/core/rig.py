@@ -272,7 +272,10 @@ def draw_head(g, S, spec, viseme=None, opened=0.):
             q, vis = S.face(lon, -30)
             if vis > .2:
                 g.curve([S.face(lon * .72, -16)[0], S.face(lon * .95, -28)[0], S.face(lon * .9, -40)[0]], ow * .5, line, b['age'] * .8)
-    # mắt và mày
+    # mắt và mày; eye_in: phần lòi khỏi viền mặt khi quay nghiêng bị cắt đi
+    if spec.get('eye_in'):
+        g.c.save()
+        g.c.clipPath(path, skia.ClipOp.kIntersect, True)
     for lon in (-23, 23):
         q, vis = S.face(lon, 0)
         if vis < .12:
@@ -318,6 +321,8 @@ def draw_head(g, S, spec, viseme=None, opened=0.):
         q1 = S.face(lon, up + 4 + p['sad'] * 2)[0]
         q2 = S.face(lon - inner * 15, up - 3 - ang * .45)[0]
         g.limb([q0, q1, q2], r * .105 * b['brow_w'], r * .055 * b['brow_w'], spec.get('brow_c', spec.get('hair_c', '#2b2320')), outline=False, shade_k=0)
+    if spec.get('eye_in'):
+        g.c.restore()
     # mũi
     q0, vis = S.face(-4, 0)
     yaw = math.sin(math.radians(S.yaw))

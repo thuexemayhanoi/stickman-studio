@@ -1,7 +1,7 @@
 """Phục trang và tóc dùng lại được. Mỗi hàm: part(g, S, **tham_số), bám vào S.trunk / S.skull / S.face."""
 import math
 
-from .draw import INK, clamp, lerp, shade, smooth_path
+from .draw import INK, clamp, lerp, line_path, shade, smooth_path
 
 
 def _side(S, u, v):
@@ -234,8 +234,9 @@ def brim_hat(g, S, c='#4a4038', crown=.62, brim=1.55, y=.52, band=None, tilt=0.)
             g.curve([(-r * .92, -r * .06), (0, r * .06), (r * .92, -r * .06)], r * .16, band)
 
 
-def conical_hat(g, S, c='#d8c08a', w=1.75, h=.95, y=.42):
-    with g.at(*S.skull(-.02, y), rot=S.roll):
+def conical_hat(g, S, c='#d8c08a', w=1.75, h=.95, y=.42, up=0.):
+    """up: hất vành trước lên chừng ấy độ, để vành không sập xuống mắt khi cúi đầu."""
+    with g.at(*S.skull(-.02, y), rot=S.roll - S.f * up):
         r = S.r
         g.poly([(-r * w, r * .10), (0, -r * h - r * .25), (r * w, r * .10), (r * w * .5, r * .26), (-r * w * .5, r * .26)], c)
         if g.detail > .4:
@@ -1094,14 +1095,6 @@ def hood_down(g, S, c='#e3b23c', k=1.):
 
 
 
-def blots(g, S, c='#22304f', at=((-.10, .030, 1.), (-.20, .046, .7), (-.17, .012, .45)), k=.016):
-    """Vết mực thấm trên vạt áo."""
-    for u, v, r in at:
-        x, y = S.trunk(u, v)
-        g.poly([(x + S.f * S.h * k * r * math.cos(a) * m, y + S.h * k * r * math.sin(a) * m * 1.15) for a, m in ((0, 1.), (.9, .8), (1.8, 1.1), (2.7, .8), (3.6, 1.05), (4.5, .75), (5.4, 1.1))],
-               c, outline=False, smooth=True, shade_k=0, alpha=.86)
-
-
 def tool_sheath(g, S, c='#5a3b26', grip='#c8a56a', u=.06, v=-.030, h=.105):
     """Bao da đựng dao khắc thẻ của thợ ghi chép, đeo hông; đồ nghề viết, không phải vũ khí."""
     x, y = S.trunk(u, v)
@@ -1130,23 +1123,30 @@ def tie(g, S, c='#7b3433'):
     g.ellipse(*a, S.h * .011, S.h * .010, c, width=g.width * .7)
 
 
-def front_flaps(g, S, c='#6a4630', length=.21, gap=.018, tie_c=None):
-    """Hai vạt trước áo tứ thân buông rời hai bên, lộ váy ở giữa."""
+def front_flaps(g, S, c='#6a4630', length=.21, gap=.018, tie_c=None, muc=()):
+    """Hai vạt trước áo tứ thân buông rời hai bên, lộ váy ở giữa. muc: vết mực (ngang, dọc theo vạt, cỡ) thấm trên vạt gần, đi theo vạt và không tràn ra ngoài mép."""
     sw = math.sin(g.t * 1.3 + S.x * .02) * .005
     for s, k in ((-1, 1.), (1, .92)):
         x, y = S.trunk(.10, s * gap + .006)
         q = _frame(S, x, y)
         L = length * k
-        g.poly([q(-.022 * 1., 0), q(.022, 0), q(s * .020 + .026 + sw, L * .96), q(s * .020 - .024 + sw, L)], c, width=g.width * .85)
+        edge = [q(-.022 * 1., 0), q(.022, 0), q(s * .020 + .026 + sw, L * .96), q(s * .020 - .024 + sw, L)]
+        g.poly(edge, c, width=g.width * .85)
+        if muc and s < 0:
+            with g.clip(line_path(edge)):
+                for u, v, r in muc:
+                    o = (s * .020 + sw) * v + u
+                    g.poly([q(o + .016 * r * m * math.cos(a), L * v + .018 * r * m * math.sin(a)) for a, m in ((0, 1.), (.9, .8), (1.8, 1.1), (2.7, .8), (3.6, 1.05), (4.5, .75), (5.4, 1.1))],
+                           '#1d2233', outline=False, smooth=True, shade_k=0, alpha=.86)
         if tie_c:
             g.line([q(-.02, L * .1), q(.02, L * .1)], S.h * .010, tie_c)
 
 
-def hat_wear(g, S, c='#8a6f3c', y=.56, w=1.95, h=.80):
+def hat_wear(g, S, c='#8a6f3c', y=.56, w=1.95, h=.80, up=0.):
     """Nón cũ: một mảng lá sờn và vành sứt."""
     if g.detail < .3:
         return
-    with g.at(*S.skull(-.02, y), rot=S.roll):
+    with g.at(*S.skull(-.02, y), rot=S.roll - S.f * up):
         r = S.r
         g.poly([(-r * w * .52, -r * .34), (-r * w * .30, -r * .58), (-r * w * .20, -r * .30), (-r * w * .40, -r * .10)], c, outline=shade(c, -.4), width=g.width * .5, shade_k=0)
         g.line([(r * w * .80, r * .06), (r * w * .70, r * .20)], g.width * .8)

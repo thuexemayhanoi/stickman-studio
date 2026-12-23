@@ -31,10 +31,10 @@ def _oil_lamp(g, x, y, s=1., glass='#ffe2a0', body='#6f6a58'):
 
 
 @asset('HC-BG-001', 'Lán gỗ lính thợ ban đêm', era='WW1', basis='lán gỗ tháo lắp cho lao động thuộc địa ở Pháp 1916–1918, dựng khái quát', look='ww1_lan_dem')
-def lan_dem(b, den=True, giuong=True, troi='dem', cua=None, treo=0):
+def lan_dem(b, den=True, giuong=True, troi='dem', cua=None, treo=0, tuyet=True):
     """Nhìn ngang lán: dãy giường sau quay chân ra lối đi, dãy trước chìm trong tối ở tiền cảnh.
     den=False bỏ đèn treo (khi đã có PRP-001); giuong=False bỏ chiếc giường ngang ở mặt diễn (khi dùng PRP-012);
-    troi: 'dem' | 'ngay' | 'tuyet' là màu ngoài cửa sổ.
+    troi: 'dem' | 'ngay' | 'tuyet' là màu ngoài cửa sổ. tuyet=False: ngoài cửa sổ hết tuyết, dùng cho cảnh mùa ấm.
     cua: (giây bắt đầu mở, giây sập kín) cánh cửa hồi mở ra ngoài rồi sập lại, trời tuyết hắt sáng xanh vào sàn; vách hồi khi ấy nằm ở mặt diễn,
     người đi trên vạch y=862 (cỡ .95) qua cửa ở x 1611..1787 rồi khuất sau khung cửa gần.
     treo: số px kéo ngọn đèn treo lên cao, để đèn không nằm ngay trên đầu người đứng ở x≈1076."""
@@ -51,7 +51,7 @@ def lan_dem(b, den=True, giuong=True, troi='dem', cua=None, treo=0):
     def outside(g):
         g.vgrad(-500, -300, 2920, 1100, sky)
         g.poly([(-500, 560), (300, 470), (900, 540), (1500, 462), (2420, 540), (2420, 900), (-500, 900)], shade(sky[0], -.35), outline=False, shade_k=0)
-        for x in range(-400, 2400, 240):
+        for x in range(-400, 2400, 240) if tuyet else ():
             snow_line(g, [(x, 548), (x + 190, 520)], 14, key=f'mái{x}', a=.8)
 
     def wall(g):
