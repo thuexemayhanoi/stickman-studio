@@ -13,6 +13,12 @@ Cập nhật khi khép mỗi phiên. Số liệu sống nằm ở `HISTORICAL_40
 
 Điểm từng vòng, mã sha256 và danh sách lỗi đầy đủ ở `docs/QA_REPORT.md`; phiếu từng vòng ở `qa/evidence/trials/rounds/`. Các việc dưới đây không chặn hợp nhất nhưng nên sửa trước khi nhắm 85 điểm.
 
+**WW1-01**
+- 58,42 s áo trên tay Thìn đổi sang hình áo khác trong một khung; 59,0–63,2 s Lành há miệng bất động lúc Thìn nói; 63,1–65,5 s mặt Thìn tối đột ngột giữa hai cỡ cảnh.
+- 189,17 s bút và tấm kê của Gấm biến mất qua nhát cắt; 200,08 s lá thư nhảy vào hòm trong một khung; hàng thợ ở cảnh 1 mặc áo thắt eo trông như váy và lặp mẫu.
+- Khung đầu sau nhát cắt còn dáng cũ ở 6 chỗ (18,25; 52,08; 189,17; 192,71; 202,38; 205,71 s), có vẻ cùng một nguyên nhân trong lõi: kiểm `fade` của kênh dáng tại mốc 0 của cỡ máy.
+- 66,5–162 s không có nhạc liên tục: chủ ý để lặng, cần người nghe quyết.
+
 **CQ-01**
 - 205,2 s: hạt thóc hiện ra cạnh cằm Tảo trong 3 khung, trước khi thành dòng rơi. Gắn nguồn hạt vào lòng bàn tay và giữ tay với đến 205,8 s.
 - 88,5–109,1 s: váy bà Lựu vỡ ở dáng ngồi. Cần thân váy riêng cho dáng ngồi và hạ hông xuống chiếu.

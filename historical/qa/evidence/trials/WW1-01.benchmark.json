@@ -14,28 +14,28 @@
   1080
  ],
  "fps": 24,
- "seconds_film": 213.13,
- "frames": 5115,
- "frames_rendered_now": 5115,
+ "seconds_film": 215.83,
+ "frames": 5180,
+ "frames_rendered_now": 5180,
  "reused_segments": 0,
- "wall_seconds": 563.4,
+ "wall_seconds": 719.7,
  "stage_seconds": {
   "nạp": 0.0,
-  "thoại và khẩu hình": 0.6,
-  "trộn âm": 14.4,
-  "dựng hình": 541.8,
+  "thoại và khẩu hình": 0.7,
+  "trộn âm": 16.7,
+  "dựng hình": 695.7,
   "ghép": 6.6
  },
- "realtime_factor": 2.64,
- "ms_per_frame_per_worker": 410.1,
- "peak_ram_gb": 2.63,
+ "realtime_factor": 3.33,
+ "ms_per_frame_per_worker": 527.0,
+ "peak_ram_gb": 2.66,
  "peak_ram_by_stage_gb": {
   "thoại và khẩu hình": 0.04,
-  "trộn âm": 1.5,
-  "dựng hình": 2.63,
-  "ghép": 0.26
+  "trộn âm": 1.56,
+  "dựng hình": 2.66,
+  "ghép": 0.25
  },
- "mp4_bytes": 141101052,
- "sha256": "78cadf125a7bda63c0d7201f97dfcda8d01434d85bd08e5a63e3a6f842b66958",
- "load_before": 5.5927734375
+ "mp4_bytes": 144900534,
+ "sha256": "d7017e3b782bf004070ca60cec7d62d2147d7a3fcf4bb3839797c3b2433e7995",
+ "load_before": 4.18359375
 }
