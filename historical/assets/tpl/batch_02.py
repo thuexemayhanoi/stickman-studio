@@ -34,24 +34,25 @@ def thu_troi(thu, id='T13', bg='HC-BG-036', look='cq_som_mai', doc=('ME', 'HC-CH
     mau: màu chữ, tối trên trời sáng, sáng trên nền tối (chữ sáng tự có quầng tối). sau_: lớp sâu của chữ; ngoài trời .34, trong nhà 1 để tường không che. ngoi: (mã, {tùy chọn}) vật ngồi của người viết."""
     s = Canh(id, 'Đọc thư, chữ trôi trên phong cảnh', bg, look, bg_opts, space)
     f, x = (1, 430) if ben == 'trai' else (-1, 1490)
-    D = s.nguoi((doc[0], doc[1], x), f, y=1540, scale=to, z=60, hold={'n': vat}, emo='HC-MOT-062')
+    D = s.nguoi((doc[0], doc[1], x), f, y=1490, scale=to, z=60, hold={'n': vat}, emo='HC-MOT-062')
+    s._cho += san(D, at=-9., kenh=s.tay(D, ('n', x + 205 * f, 905), ('f', x + 180 * f, 922)))     # thư nâng ngang ngực, trọn trong khung
     V = s.nguoi(viet, -f, 'HC-MOT-135', y=xa, scale=nho, z=-60)
     vx, nua = s.o(V)[0], (len(thu) + 1) // 2
     toi, sau_ = int(mau[1:3], 16) < 128, sau_ or (.34 if space == 'outdoor' else 1.)
     if ngoi:
         s.prop(ngoi[0], vx, y=xa, z=-62, scale=nho, **(ngoi[1] if len(ngoi) > 1 else {}))
-    may = [(960, 540, 1.02), (vx - 210 * f, xa - 175, 2.05), (x + 420 * f, 560, 1.2)]
+    may = [(960, 566, 1.05), (vx - 210 * f, xa - 175, 2.05), (x + 420 * f, 606, 1.2)]
     s.shot('AT', at=may[0], cam='HC-CAM-012', cam_opts=dict(amount=70., dir=-f, zoom=1.04), lines=[cau((D, q)) for q in thu[:nua]], pre=.8, post=.8, gap=.5, do=[(-.6, D, 'look', (x + 420 * f, 900))])
     if thu[nua:]:
         s.shot('AT', at=may[1], cam='HC-CAM-012', cam_opts=dict(amount=60., dir=f, zoom=1.03), lines=[cau((D, q)) for q in thu[nua:]], pre=.5, post=1., gap=.5, do=[(-.02, D, 'hide'), ('E-.02', D, 'show')])
     s.shot('AT', at=may[2], cam='HC-CAM-018', dur=3.4, lines=[cau((D, dap))] if dap else [], pre=1.5, post=.9, do=[(-.3, D, 'look', V), (.4, D, 'emo', 'HC-MOT-055')])
     cuoi = f'S{1 + bool(thu[nua:])}'
     for o, phan in enumerate((thu[:nua], thu[nua:])):           # chữ ở lớp sâu .4: máy trôi thì chữ trôi chậm hơn đất
-        Y, gio, cx = (150, .7, 860 if f > 0 else 190) if o == 0 else (170, .45, 110 if f > 0 else 900)
+        Y, gio, cx = (150, .7, 860 if f > 0 else 190) if o == 0 else (150, .45, 110)
         for j, q in enumerate(phan):
             d = min(1., sau_ + .08 * j)
             wx, wy, k = o_man(may[o], d, cx + 50 * j, Y)
-            dong = _be(q)
+            dong = _be(q, 44 if o else 28)                  # khung gần: chữ một dòng, nằm trên các đầu cờ, đầu cột
             s.vfx('HC-VFX-019', wx, wy, z=-300, depth=d, scale=1 / k, t0=f'S{o}+{gio:.2f}', t1='S1' if o == 0 and thu[nua:] else cuoi, lines=dong, size=co, gap=1.24, speed=len(q) / do_dai(q) * 1.1, pause=.1, c=mau, halo=0. if toi else .8)
             Y, gio = Y + len(dong) * co * 1.24 + 14, gio + do_dai(q) + .5
     return s
@@ -241,23 +242,34 @@ def mat_roi_tai(so, tieng, id='T19', bg='HC-BG-051', look='cq_dem_vay', nguoi=('
     return s
 
 
-@asset('HC-TPL-020', 'Mẫu cảnh một vết ố mở ra một chuyện nhỏ', era='MED', deps=('HC-CHR-069', 'HC-CHR-071', 'HC-BG-032', 'HC-MOT-016', 'HC-MOT-027', 'HC-MOT-037', 'HC-MOT-048', 'HC-MOT-061', 'HC-CAM-001', 'HC-CAM-018', 'HC-VFX-018', 'HC-VFX-019'),
+@asset('HC-TPL-020', 'Mẫu cảnh một vết ố mở ra một chuyện nhỏ', era='MED', deps=('HC-CHR-069', 'HC-CHR-071', 'HC-BG-032', 'HC-PRP-075', 'HC-MOT-016', 'HC-MOT-027', 'HC-MOT-037', 'HC-MOT-048', 'HC-MOT-061', 'HC-CAM-001', 'HC-CAM-018', 'HC-VFX-018', 'HC-VFX-019'),
        basis='trang giấy là sân khấu: vết ố loang đủ to thì người bé bằng ngón tay hiện ra trong lòng vết, cãi nhau xong thì để lại đúng vết ấy',
-       demo=dict(trang=['Chương ba, nói về đường đi của sao.', 'Sao hôm và sao mai vốn là một.'], loi=[('THAY', 'Ai lại đặt bát súp lên sách?'), ('TRO', 'Con đánh dấu trang thôi mà.')], ket='Vậy ra vết này là súp đậu.'))
+       demo=dict(trang=['Chương ba, nói về đường đi của sao.', 'Sao hôm và sao mai vốn là một.'], loi=[('THAY', 'Ai lại đặt bát súp lên sách?'), ('TRO', 'Con đánh dấu trang thôi mà.')], ket='Vậy ra vết này là súp đậu.', vat=('HC-PRP-075', dict(goc=False, hoi=.6))))
 def vet_o(trang, loi, id='T20', bg='HC-BG-032', look='med_lang_chieu', hai=(('THAY', 'HC-CHR-071'), ('TRO', 'HC-CHR-069')), ket=None, nguoi_doc='DOC', vet=(1180, 690), rong=820, mau=('#7a5428', '#b98a4c'), nho=.58, vat=None, muc='#3a2a20', bg_opts=None, space='room'):
     """trang: vài dòng chữ có sẵn trên trang. loi: chuyện của hai người trong vết ố. ket: câu người đọc thời nay nói khi nhìn lại vết. vet: tâm vết trên trang; rong: bề ngang vết; mau: (đậm, nhạt). vat: (mã đạo cụ, {tùy chọn}) nhỏ đặt giữa hai người, thứ đã làm ra vết ố."""
     s = Canh(id, 'Một vết ố mở ra một chuyện nhỏ', bg, look, bg_opts, space)
     vx, vy = vet
     a, b = (s.nguoi((k, c, vx + 14 + d * rong * .125), -1 if d > 0 else 1, y=vy + rong * .17, scale=nho, hidden=True) for (k, c), d in zip(hai, (-1, 1)))
-    s.shot('AT', at=(960, 540, 1.0), cam='HC-CAM-018', dur=3.0)
-    s.shot('AT', at=(vx, vy + 22, 2.35), cam='HC-CAM-001', cam_opts=dict(amount=.06), pre=.7, post=.8, lines=[cau(q) for q in loi],
-           do=[(-.02, a, 'show'), (-.02, b, 'show'), (-.4, a, 'look', b), (-.4, b, 'look', a), (.1, a, 'emo', 'HC-MOT-061'), ('L0', a, 'gesture', 'HC-MOT-027'), ('L0e-.2', b, 'gesture', 'HC-MOT-048'), *([('L1', b, 'gesture', 'HC-MOT-037')] if len(loi) > 1 else [])])
-    s.shot('AT', at=(vx, vy + 22, 2.35), cam='HC-CAM-018', dur=1.5, do=[(.05, a, 'look', 'cam'), (.25, b, 'look', 'cam')])
-    s.shot('AT', at=(960, 540, 1.0), cam='HC-CAM-018', dur=2.6, pre=.8, post=1., lines=[cau((nguoi_doc, ket))] if ket else [], do=[(-.02, a, 'hide'), (-.02, b, 'hide')])
+    yb, xb, may = vy + rong * .17, vx + rong * .035, (vx, vy + 22, 2.35)
+    s.shot('AT', at=(960, 540, 1.0), cam='HC-CAM-018', dur=2.6)
+    s.shot('AT', at=may, cam='HC-CAM-001', cam_opts=dict(amount=.06), pre=.7, post=.35, lines=[cau(loi[0])],
+           do=[(-.02, a, 'show'), (-.02, b, 'show'), (-.4, a, 'look', (xb, yb - 20)), (-.4, b, 'look', a), (.1, a, 'emo', 'HC-MOT-061'), ('L0-.1', a, 'look', b), ('L0', a, 'gesture', 'HC-MOT-027'), ('L0e-.1', b, 'gesture', 'HC-MOT-048')])
+    if vat:                                                     # khung chèn mở bằng đầu cỡ máy, nên lúc bát đổ không lệch dù câu thoại dài ngắn
+        s.shot('AT', at=(xb + 6, yb - 34, 5.4), cam='HC-CAM-018', dur=1.7, do=[(-.02, b, 'set', s.tay(b, ('n', xb + 34, yb - 38)), dict(fade=.01)), (.34, b, 'set', s.tay(b, ('n', xb + 78, yb - 92)), dict(fade=.16)), (.3, a, 'look', (xb, yb)), (-.02, b, 'look', (xb, yb))])
+        d = f'S{len(s.d["shots"]) - 1}'
+        op = dict(vat[1]) if len(vat) > 1 else {}
+        co_ = nho * op.pop('scale', .8)
+        for t0, t1, q, dx in (('S1', d + '+.34', 0, 0), (d + '+.34', d + '+.42', -26, -5), (d + '+.42', d + '+.5', -58, -13), (d + '+.5', d + '+.62', -100, -24), (d + '+.62', 'E', -84, -20)):
+            s.prop(vat[0], xb + dx, yb - (0 if q == 0 else 7), z=10, scale=co_, rot=q, t0=t0, t1=t1 if t1 != 'E' else None, **op)
+        s.vfx('HC-VFX-018', xb - rong * .10, yb + rong * .02, z=-150, w=rong * .34, h=rong * .13, grow=1.5, t0=d + '+.46', drops=((.72, .5, 1.2, 0.), (.45, .55, 1., .12), (.24, .5, .7, .3)), c=mau[0], wash=mau[0], paper=None)
+    s.shot('AT', at=(vx + rong * .07, vy + 14, 3.0), cam='HC-CAM-018', dur=None if loi[1:] else 1.5, pre=.45, post=.75, lines=[cau(q) for q in loi[1:]],
+           do=[(-.02, b, 'set', dict(nw=0.), dict(fade=.01)), (-.3, a, 'look', b), (-.3, b, 'look', a), *([('L0', b, 'gesture', 'HC-MOT-037'), ('L0e+.05', a, 'look', (xb, yb)), ('L0e+.2', b, 'look', (xb, yb))] if loi[1:] else [(.05, a, 'look', 'cam'), (.25, b, 'look', 'cam')])])
+    s.shot('AT', at=(960, 540, 1.0), cam='HC-CAM-018', dur=2.0, pre=.5, post=.7, lines=[cau((nguoi_doc, ket))] if ket else [], do=[(-.02, a, 'hide'), (-.02, b, 'hide')])
+    cuoi = f'S{len(s.d["shots"]) - 1}'
+    for v in (*s.d['props'], *s.d['vfx']):                       # sang trang giấy bây giờ thì chỉ còn vết, không còn bát
+        v['t1'] = v['t1'] or cuoi
     s.vfx('HC-VFX-019', 330, 330, z=-300, lines=list(trang), size=66, gap=1.6, speed=400., pause=0., c=muc, halo=0.)
     s.vfx('HC-VFX-018', vx, vy, z=-200, w=rong, h=rong * .70, grow=2.8, drops=((.5, .5, 1.2, .15), (.30, .52, 1., .35), (.70, .48, 1., .3), (.12, .26, .28, .9)), c=mau[0], wash=mau[1], paper=None)
-    if vat:
-        s.prop(vat[0], vx, vy + rong * .17, z=10, scale=nho * .8, t0='S1', t1='S3', **(vat[1] if len(vat) > 1 else {}))
     return s
 
 
@@ -265,21 +277,22 @@ def vet_o(trang, loi, id='T20', bg='HC-BG-032', look='med_lang_chieu', hai=(('TH
 @asset('HC-TPL-021', 'Mẫu cảnh đoàn người đi ngang đường chân trời', era='MED', deps=('HC-CHR-073', 'HC-CHR-074', 'HC-CHR-075', 'HC-BG-057', 'HC-MOT-016', 'HC-MOT-017', 'HC-MOT-018', 'HC-MOT-043', 'HC-MOT-060', 'HC-MOT-062', 'HC-CAM-018'),
        basis='đoàn không bao giờ dừng: khung rất rộng để người chỉ là chấm nhỏ, một chấm tụt lại, một chấm khác quay về; chỉ một câu nói cho cả cảnh',
        demo=dict(loi='Đi cạnh tôi. Đừng nhìn mặt trời.'))
-def chan_troi(loi, id='T21', bg='HC-BG-057', look='med_lang_chieu', doan=('HC-CHR-074', 'HC-CHR-073', 'HC-CHR-075'), so=13, tut=('EM', 'HC-CHR-074'), ve=('BAC', 'HC-CHR-073'), y=868, co=.25, may=(960, 640, 1.0), huong=1, dap=None, bg_opts=None, suong=None, space='outdoor'):
+def chan_troi(loi, id='T21', bg='HC-BG-057', look='med_lang_chieu', doan=('HC-CHR-074', 'HC-CHR-073', 'HC-CHR-075'), so=13, tut=('EM', 'HC-CHR-074'), ve=('BAC', 'HC-CHR-073'), y=868, co=.31, may=(960, 640, 1.0), huong=1, dap=None, bg_opts=None, suong=None, space='outdoor'):
     """loi: câu của người quay lại đón người tụt sau; dap: câu đáp, có thể bỏ. doan: mã người trong đoàn, so: số người. y, co: mặt đất và cỡ người ở đường chân trời của bối cảnh; may: khung toàn (x, y, zoom).
     huong: 1 đoàn đi sang phải, -1 sang trái. suong: màu sương đất phủ chân trời, None để bỏ."""
     s = Canh(id, 'Đoàn người ngang chân trời', bg, look, bg_opts if bg_opts is not None else (dict(doan=False) if bg == 'HC-BG-057' else {}), space)
     f, cx, nua = huong, may[0], 960 / may[2]
+    yc = y - 400 * co - 184                                     # cú cận đặt máy cao hơn mọi chỏm đầu của đoàn xa
     for (k, c), x0 in ((tut, cx - f * nua * .62), (ve, cx - f * nua * .22)):
         s.nguoi((k, c, x0), f, 'HC-MOT-016', y=y, scale=co, z=-300)
-        s.nguoi((k + '_gan', c, 960 + (-165 if k == tut[0] else 165) * f), f if k == tut[0] else -f, 'HC-MOT-016', y=s.san + 130, scale=1.5, hidden=True)
+        s.nguoi((k + '_gan', c, 960 + (-165 if k == tut[0] else 165) * f), f if k == tut[0] else -f, 'HC-MOT-016', y=s.san + 390 - y + yc, scale=1.5, hidden=True)
     A, B = tut[0], ve[0]
     s.crowd(doan, so, cx - f * nua * .12 if f > 0 else cx - nua * 1.5, cx + nua * 1.5 if f > 0 else cx + f * -nua * .12, y - 3, y + 3, ['HC-MOT-017'], faces=f, seed=5, s0=co * .96, s1=co * 1.04, drift=26. * f, dim=0.)
-    s.shot('AT', at=may, cam='HC-CAM-018', dur=5.2, do=[(0, A, 'move', cx - f * nua * .40, dict(speed=.55, gait='HC-MOT-018')), (0, B, 'move', cx + f * nua * .02, dict(speed=1.05, gait='HC-MOT-017')), ('E-1.2', B, 'face', -f), ('E-1.1', B, 'look', A)])
-    s.shot('AT', at=(960, y - 260, 3.0), cam='HC-CAM-018', pre=1.0, post=1.1, gap=.7, lines=[cau((B + '_gan', loi))] + ([cau((A + '_gan', dap))] if dap else []),
+    s.shot('AT', at=may, cam='HC-CAM-018', dur=4.4, do=[(0, A, 'move', cx - f * nua * .40, dict(speed=.55, gait='HC-MOT-018')), (0, B, 'move', cx + f * nua * .02, dict(speed=1.05, gait='HC-MOT-017')), ('E-1.2', B, 'face', -f), ('E-1.1', B, 'look', A)])
+    s.shot('AT', at=(960, yc, 3.0), cam='HC-CAM-018', pre=1.0, post=1.1, gap=.7, lines=[cau((B + '_gan', loi))] + ([cau((A + '_gan', dap))] if dap else []),
            do=[*((-.02, k, 'hide') for k in (A, B)), *((-.02, k + '_gan', 'show') for k in (A, B)), (-.4, A + '_gan', 'look', B + '_gan'), (-.4, B + '_gan', 'look', A + '_gan'), (-.4, A + '_gan', 'emo', 'HC-MOT-060'), ('L0', B + '_gan', 'emo', 'HC-MOT-062'), ('L0+.2', B + '_gan', 'gesture', 'HC-MOT-043')])
     hen = cx - f * nua * .30
-    s.shot('AT', at=may, cam='HC-CAM-018', dur=5.6,
+    s.shot('AT', at=may, cam='HC-CAM-018', dur=4.4,
            do=[*((-.02, k + '_gan', 'hide') for k in (A, B)), *((-.02, k, 'show') for k in (A, B)), (-.05, A, 'move', hen, dict(dur=.02)), (-.05, B, 'move', hen + f * 58, dict(dur=.02)), (-.01, B, 'face', f),
                (.1, A, 'move', cx + f * nua * .34, dict(speed=.95, gait='HC-MOT-017')), (.1, B, 'move', cx + f * nua * .34 + f * 58, dict(speed=.95, gait='HC-MOT-017'))])
     if suong:
@@ -355,7 +368,7 @@ def kham(tra, id='T24', bg='HC-BG-029', look='med_lang_chieu', thay=('THAY', 'HC
     s.shot('AT', at=(x, s.san - 215, 1.9), cam='HC-CAM-018', pre=.7, post=.6, lines=[cau((T, hoi))] if hoi else [], do=[(-.4, T, 'look', J), (-.4, J, 'look', T), *((-.4, k, 'look', J) for k in K), ('E-.5', T, 'set', xa, dict(fade=.4))])
     nhip = [(1.0, 2.35), (2.35, 3.8), (3.8, 5.6)]
     tay_ = [q for t0, _ in nhip for q in ((t0 - .22, T, 'set', cham, dict(fade=.18)), (t0 + .22, T, 'set', xa, dict(fade=.22)))]
-    s.shot('AT', at=(H[0] + 12, H[1] - 6, 6.2), cam='HC-CAM-018', dur=2.0, do=[*((-.02, k, 'hide') for k in K), (-.02, J, 'gesture', 'HC-MOT-088'), *tay_[:2], (-.3, T, 'look', H)])
+    s.shot('AT', at=(H[0] - 10, H[1] + 10, 9.6), cam='HC-CAM-018', dur=2.0, do=[*((-.02, k, 'hide') for k in K), (-.02, J, 'gesture', 'HC-MOT-088'), *tay_[:2], (-.3, T, 'look', H)])
     noi = [q for q in tra if q]
     s.shot('MCU', on=[J], cam='HC-CAM-018', dur=3.6, pre=.35, post=1.0, gap=.95, lines=[cau((J, q), vol=.6) for q in noi], do=[(.35, T, 'set', cham, dict(fade=.18)), (.8, T, 'set', xa, dict(fade=.22)), (1.8, T, 'set', cham, dict(fade=.18)), (2.2, T, 'set', xa, dict(fade=.22))])
     s.shot('AT', at=(x, s.san - 292, 3.1), cam='HC-CAM-018', dur=2.8, do=[*((-.02, k, 'hide') for k in (T, J)), *((-.02, k, 'show') for k in K), *((.5 + .35 * i, k, 'emo', ('HC-MOT-056', 'HC-MOT-057', 'HC-MOT-235')[i % 3]) for i, k in enumerate(K)), *((1.5 + .2 * i, k, 'look', K[(i + 1) % len(K)]) for i, k in enumerate(K)), *(('E-.02', k, 'show') for k in (T, J))])
@@ -364,24 +377,29 @@ def kham(tra, id='T24', bg='HC-BG-029', look='med_lang_chieu', thay=('THAY', 'HC
 
 
 # ================================================================ 025–028
-@asset('HC-TPL-025', 'Mẫu cảnh cắt song song hai nơi khớp động tác', era='WW3', deps=('HC-CHR-031', 'HC-CHR-035', 'HC-BG-020', 'HC-BG-022', 'HC-MOT-016', 'HC-MOT-039', 'HC-MOT-041', 'HC-MOT-045', 'HC-MOT-064', 'HC-MOT-187', 'HC-CAM-018'),
-       basis='khớp động tác: cử chỉ bắt đầu ở nơi này được nối tiếp đúng pha ở nơi kia, cùng cỡ người, cùng độ cao mắt, hai mặt hướng vào nhau qua nhát cắt',
-       demo=dict(phan='A', nhat=1, loi=('Bên đó có mưa không?',)))
+@asset('HC-TPL-025', 'Mẫu cảnh cắt song song hai nơi khớp động tác', era='WW3', deps=('HC-CHR-090', 'HC-CHR-096', 'HC-BG-070', 'HC-MOT-016', 'HC-MOT-041', 'HC-MOT-064', 'HC-MOT-187', 'HC-CAM-018'),
+       basis='khớp động tác: cử chỉ bắt đầu ở nơi này được nối tiếp đúng pha ở nơi kia, cùng cỡ người, cùng độ cao mắt, hai mặt hướng vào nhau qua nhát cắt; ảnh mẫu là chuỗi ABAB hai nơi trong cùng một bối cảnh, còn hai nơi khác bối cảnh thì nối các vế bằng kit_canh.noi_tiep vì một cảnh chỉ mang một bối cảnh',
+       demo=dict(phan='ABAB', het=True, nhip=('HC-MOT-187', 'HC-MOT-041', 'HC-MOT-187'), loi=('Giờ này chắc chị tới đèo rồi.', None, None, 'Giờ này chắc nó đóng sổ rồi.'),
+                 noi=dict(A=dict(bg='HC-BG-070', look='ww1_lan_dem', nguoi=('EM', 'HC-CHR-096'), x=560, face=1), B=dict(bg='HC-BG-070', look='ww1_lan_dem', nguoi=('CHI', 'HC-CHR-090'), x=1490, face=-1))), times=[3.4, 3.9, 8.6, 9.2])
 def khop_dong_tac(phan='A', nhat=0, id='T25', noi=None, nhip=('HC-MOT-187', 'HC-MOT-039', 'HC-MOT-045', 'HC-MOT-041'), loi=(), het=False, cat=1.0, dai=2.6, xa=3.4, lech=70):
-    """Một vế của chuỗi cắt song song; cả chuỗi: kit_canh.noi_tiep(khop_dong_tac, 'ABAB', loi=[...]) trả danh sách cảnh.
+    """phan: 'A' hoặc 'B' là một vế; hai nơi khác bối cảnh thì cả chuỗi là kit_canh.noi_tiep(khop_dong_tac, 'ABAB', loi=[...]), trả danh sách cảnh. Hai nơi cùng nằm trong một bối cảnh (trong nhà và ngoài cửa) thì phan='ABAB' dựng cả chuỗi thành một cảnh.
     noi: {'A': dict(bg, look, nguoi=(khóa, mã), x=chỗ đứng, face=1 hoặc -1, dang, bg_opts, space), 'B': ...}. nhip: cử chỉ nối qua nhát cắt thứ nhat; loi: câu nói theo thứ tự vế, None là im. cat: cử chỉ đã đi được bao nhiêu giây thì cắt.
     het: True nếu là vế cuối, giữ lâu hơn và không mở cử chỉ mới."""
     noi = noi or dict(A=dict(bg='HC-BG-020', look='ww3_ga_dem', nguoi=('AN', 'HC-CHR-031'), x=880, face=1, space='room'), B=dict(bg='HC-BG-022', look='ww3_ga_dem', nguoi=('KHOI', 'HC-CHR-035'), x=1010, face=-1, space='room'))
-    q = noi[phan]
+    q = noi[phan[0]]
+    if any((noi[p]['bg'], noi[p].get('look'), noi[p].get('bg_opts')) != (q['bg'], q.get('look'), q.get('bg_opts')) for p in phan):
+        raise ValueError(f"{id}: hai nơi khác bối cảnh hay khác sắc thái thì ghép bằng kit_canh.noi_tiep(get('HC-TPL-025').fn, {phan!r}, ...)")
     s = Canh(id, f'Cắt song song, vế {phan}', q['bg'], q.get('look', 'trung_tinh'), q.get('bg_opts'), q.get('space', 'room'))
-    f = q.get('face', 1 if phan == 'A' else -1)
-    K = s.nguoi((*q['nguoi'], q.get('x', 960)), f, q.get('dang', NGHE_), hold=q.get('hold'))
-    x, y, h, _ = s.o(K)
-    cau_ = loi[nhat] if nhat < len(loi) else None
-    vao = [(-cat, K, 'gesture', nhip[(nhat - 1) % len(nhip)])] if nhat else []
-    ra = [] if het else [(f'E-{cat}', K, 'gesture', nhip[nhat % len(nhip)])]
-    s.shot('AT', at=(x + lech * f, y - .74 * h, xa), cam='HC-CAM-018', dur=dai + (1.4 if het else 0), pre=1.5 if nhat else .8, post=cat + (.8 if het else .25), lines=[cau((K, cau_))] if cau_ else [],
-           do=[(-.4, K, 'look', (x + 700 * f, y - .8 * h)), (-.4, K, 'emo', q.get('mat', 'HC-MOT-064')), *vao, *ra])
+    F = {p: noi[p].get('face', 1 if p == 'A' else -1) for p in phan}
+    K = {p: s.nguoi((*noi[p]['nguoi'], noi[p].get('x', 960)), F[p], noi[p].get('dang', NGHE_), hold=noi[p].get('hold')) for p in F}
+    for i, p in enumerate(phan, nhat):
+        k, f, cuoi = K[p], F[p], het and i == nhat + len(phan) - 1
+        x, y, h, _ = s.o(k)
+        cau_ = loi[i] if i < len(loi) else None
+        vao = [(-cat, k, 'gesture', nhip[(i - 1) % len(nhip)])] if i else []
+        ra = [] if cuoi else [(f'E-{cat}', k, 'gesture', nhip[i % len(nhip)])]
+        s.shot('AT', at=(x + lech * f, y - .74 * h, xa), cam='HC-CAM-018', dur=dai + (1.4 if cuoi else 0), pre=1.5 if i else .8, post=cat + (.8 if cuoi else .25), lines=[cau((k, cau_))] if cau_ else [],
+               do=[(-.4, k, 'look', (x + 700 * f, y - .8 * h)), (-.4, k, 'emo', noi[p].get('mat', 'HC-MOT-064')), *vao, *ra])
     return s
 
 
@@ -429,7 +447,7 @@ def vong_lap(vong, id='T27', bg='HC-BG-023', look='ww3_ga_dem', bg_opts=None, ng
                    *((-.4, q, 'emo', ('HC-MOT-052', 'HC-MOT-064', 'HC-MOT-053', 'HC-MOT-061')[min(3, i * 4 // len(vong))]) for q in K)])
         s.vfx('HC-VFX-095', wx, wy, z=0 if d < 1 else -420, depth=d, scale=may[2] / k * (ch / 720), t0=f'S{i}', t1=None if het else f'S{i + 1}', mua=(v['mua'],), w=cw * 720 / ch, h=720)
         if bong and i:
-            s.vfx(bong, 0, 0, z=90, screen=True, t0=f'S{i}-.45', t1=f'S{i}+.75', tu=.05, den=.75, nhip=4.2)
+            s.vfx(bong, 0, 0, z=90, screen=True, t0=f'S{i}-.45', t1=f'S{i}+.75', tu=.05, den=.75, nhip=.9)          # dưới ba lần sáng tối mỗi giây, đo bằng qa/chop.py
         tong += n
     if vach:
         s.vfx('HC-VFX-098', 0, 0, z=-450, vung=vach, so=so, tu=.3, het=max(1., tong - 1.2), c='#e9efe6', co=.40)
@@ -462,12 +480,12 @@ def ca_pho_chao(chao, id='T28', bg='HC-BG-030', look='ww2_pho_mua', di=('LAM', '
 
 
 # ================================================================ 029–034
-@asset('HC-TPL-029', 'Bữa cơm còn một chỗ trống', deps=('HC-CHR-095', 'HC-CHR-134', 'HC-CHR-135', 'HC-BG-031', 'HC-PRP-009', 'HC-PRP-109', 'HC-MOT-005', 'HC-MOT-054', 'HC-MOT-061', 'HC-MOT-079', 'HC-MOT-235', 'HC-CAM-001', 'HC-CAM-018'),
+@asset('HC-TPL-029', 'Bữa cơm còn một chỗ trống', deps=('HC-CHR-095', 'HC-CHR-134', 'HC-CHR-135', 'HC-BG-031', 'HC-PRP-009', 'HC-PRP-109', 'HC-MOT-005', 'HC-MOT-054', 'HC-MOT-061', 'HC-MOT-235', 'HC-CAM-001', 'HC-CAM-018'),
        basis='chỗ trống luôn ở giữa khung, câu chuyện đi vòng qua nó; không ai nhắc tới cho đến khi đứa nhỏ nhất hỏi, rồi cả bàn cùng nhìn vào một chỗ',
        demo=dict(loi=[('ME', 'Canh hôm nay hơi nhạt.'), ('BA', 'Nhạt mới ăn được nhiều.')], hoi=('BE', 'Ghế này còn để dành ạ?'), dap=('ME', 'Ừ. Còn để dành.')))
-def cho_trong(loi, hoi, id='T29', bg='HC-BG-031', look='ww1_van_phong', quanh=(('ME', 'HC-CHR-134', -1), ('BA', 'HC-CHR-095', -2), ('BE', 'HC-CHR-135', 1)), x=960, dap=None, ban=('HC-PRP-009', dict(noi=False)), ghe='HC-PRP-109', dang='HC-MOT-005', gian=300, nang=150, dat=None, bg_opts=None, space='room'):
+def cho_trong(loi, hoi, id='T29', bg='HC-BG-031', look='ww1_van_phong', quanh=(('ME', 'HC-CHR-134', -1), ('BA', 'HC-CHR-095', -2), ('BE', 'HC-CHR-135', 1)), x=960, dap=None, ban=('HC-PRP-009', dict(noi=False)), ghe='HC-PRP-109', dang='HC-MOT-005', gian=300, nang=150, an=(118, 20), dat=None, bg_opts=None, space='room'):
     """loi: chuyện vặt nói ngang qua chỗ trống. hoi: câu của người nhỏ nhất, dap: câu đáp sau quãng im, có thể bỏ. quanh: (khóa, mã, chỗ): -1 và 1 là hai đầu bàn, -2 và 2 ngồi sau bàn hai bên chỗ trống.
-    ban, ghe: mã bàn và ghế (None nếu ngồi chiếu, khi đó dang='HC-MOT-008' và ban là mâm); nang: độ cao mặt bàn; dat: (mã đạo cụ, {tùy chọn, kể cả x, y, z}) để ở chỗ trống: bát trên mặt bàn, hay với người ngồi chiếu là cái nón, tấm áo đặt đúng chỗ người vắng."""
+    ban, ghe: mã bàn và ghế (None nếu ngồi chiếu, khi đó dang='HC-MOT-008' và ban là mâm); nang: độ cao mặt bàn; an: tay người đầu bàn cầm thìa ở đâu, (tới trước, cao hơn mặt bàn), None thì tay để yên; dat: (mã đạo cụ, {tùy chọn, kể cả x, y, z}) để ở chỗ trống: bát trên mặt bàn, hay với người ngồi chiếu là cái nón, tấm áo đặt đúng chỗ người vắng."""
     s = Canh(id, 'Bữa cơm còn một chỗ trống', bg, look, bg_opts, space)
     sau = .52 if ghe else .42
     vt = {-1: (-gian, 1, 0, 5), 1: (gian, -1, 0, 5), -2: (-gian * sau, 1, -46, -60), 2: (gian * sau, -1, -46, -60)}
@@ -487,19 +505,27 @@ def cho_trong(loi, hoi, id='T29', bg='HC-BG-031', look='ww1_van_phong', quanh=((
     ks, trong_ = list(K), (xt, s.san - nang - 70)
     be, rong = hoi[0], min(2.3, 1650 / (2 * gian + 150))
     lon = [k for k in ks if k != be]
-    s.shot('AT', at=(x, s.san - 175, rong), cam='HC-CAM-018', pre=1.1, post=.7, gap=.6, lines=[cau(q) for q in loi],
-           do=[(.2, k, 'gesture', 'HC-MOT-079') for k, _, p in quanh if abs(p) == 1] + [(f'L{i}', q[0], 'look', next((p[0] for p in loi if p[0] != q[0]), lon[0])) for i, q in enumerate(loi)] + [('E-.6', be, 'look', trong_)])
+    dau_ban = [k for k, _, p in quanh if abs(p) == 1 and k != hoi[0]] if an else []       # đứa nhỏ ngồi thấp hơn bàn, với lên là tay che miệng: để tay trên lòng
+
+    def thia(k, d=0):                                          # tay đặt trên cán thìa cắm trong bát, khuấy một vòng nhỏ, không đưa lên che mặt
+        X, Y, _, f = s.o(k)
+        return s.tay(k, ('n', X + (an[0] + d) * f, s.san - nang - an[1] - abs(d) * .4))
+    s._cho += [q for k in dau_ban for q in san(k, at=-9., kenh=thia(k))]
+    khuay = [(.25 + .32 * i, k, 'set', thia(k, (9, -7, 8, 0)[i]), dict(fade=.3)) for k in dau_ban for i in range(3)]
+    s.shot('AT', at=(x, s.san - 175, rong), cam='HC-CAM-018', pre=1.4, post=.7, gap=.6, lines=[cau(q) for q in loi],
+           do=khuay + [(f'L{i}', q[0], 'look', next((p[0] for p in loi if p[0] != q[0]), lon[0])) for i, q in enumerate(loi)] + [('E-.6', be, 'look', trong_)])
     s.shot('MCU', on=[be], cam='HC-CAM-018', pre=.7, post=.5, lines=[cau(hoi)], do=[(-.4, be, 'look', trong_), (-.4, be, 'emo', 'HC-MOT-061'), ('L0e', be, 'look', lon[0])])
     s.shot('AT', at=(xt, s.san - nang - 62, 3.9 if ghe else 3.2), cam='HC-CAM-018', dur=2.4, do=[(-.4, k, 'look', trong_) for k in ks] + [(-.4, k, 'emo', 'HC-MOT-235') for k in lon])
     s.shot('AT', at=(x, s.san - 175, rong), cam='HC-CAM-001', cam_opts=dict(amount=.09), dur=4.0, pre=1.8, post=1.7, lines=[cau(dap)] if dap else [], do=[(-.4, k, 'look', trong_) for k in ks] + [(-.4, k, 'emo', 'HC-MOT-054') for k in lon] + ([('L0e', dap[0], 'look', be)] if dap else []))
     return s
 
 
-@asset('HC-TPL-030', 'Hai người hai bên một vách ngăn', deps=('HC-CHR-049', 'HC-CHR-057', 'HC-BG-043', 'HC-MOT-009', 'HC-MOT-052', 'HC-MOT-054', 'HC-MOT-064', 'HC-CAM-002', 'HC-CAM-018'),
+@asset('HC-TPL-030', 'Hai người hai bên một vách ngăn', deps=('HC-CHR-119', 'HC-CHR-120', 'HC-BG-094', 'HC-MOT-009', 'HC-MOT-052', 'HC-MOT-054', 'HC-MOT-064', 'HC-CAM-002', 'HC-CAM-018'),
        basis='tường nằm đúng giữa khung toàn, hai người tựa lưng vào nhau mà không thấy nhau; khung cận chỉ có một bên, bên kia chỉ còn là tiếng',
        demo=dict(loi=[('A', 'Bên ấy còn thức không?'), ('B', 'Còn. Bên này nghe rõ lắm.'), ('A', 'Thế thì tôi ngủ được rồi.')]))
-def vach_ngan(loi, id='T30', bg='HC-BG-043', look='cq_dem_vay', trai=('A', 'HC-CHR-049'), phai=('B', 'HC-CHR-057/0'), x=960, day=44, dang='HC-MOT-009', tua=54, vach=None, bg_opts=None, toi=None, space='hut'):
-    """loi: lời qua vách, ai nói thì tiếng ở bên ấy; khung cận ở lại bên người NGHE khi bên kia nói. x: tim vách, day: nửa bề dày vách, tua: lưng cách mặt vách. vach: (mã đạo cụ, {tùy chọn}) nếu bối cảnh chưa có vách. dang: dáng tựa lưng."""
+def vach_ngan(loi, id='T30', bg='HC-BG-094', look='ww1_lan_dem', trai=('A', 'HC-CHR-119'), phai=('B', 'HC-CHR-120'), x=960, day=72, dang='HC-MOT-009', tua=54, vach=None, bg_opts=dict(gio='dem'), toi=None, space='hut'):
+    """loi: lời qua vách, ai nói thì tiếng ở bên ấy; khung cận ở lại bên người NGHE khi bên kia nói. x: tim vách, day: nửa bề dày vách, tua: lưng cách mặt vách. vach: (mã đạo cụ, {tùy chọn}) nếu bối cảnh chưa có vách. dang: dáng tựa lưng.
+    Chọn bối cảnh có vách khác màu hẳn tường sau và hai bên hai màu sáng (HC-BG-094; HC-BG-065 với x=1430, day=26, bg_opts={}); vách cùng màu tường như HC-BG-043 dễ đọc nhầm thành cột sáng."""
     s = Canh(id, 'Hai người hai bên vách', bg, look, bg_opts, space)
     A, B = s.nguoi((*trai, x - day - tua), -1, dang), s.nguoi((*phai, x + day + tua), 1, dang)
     if vach:
@@ -518,11 +544,11 @@ def vach_ngan(loi, id='T30', bg='HC-BG-043', look='cq_dem_vay', trai=('A', 'HC-C
     return s
 
 
-@asset('HC-TPL-031', 'Một vật đi hết vòng tay rồi về chỗ cũ', deps=('HC-CHR-115', 'HC-CHR-117', 'HC-CHR-118', 'HC-CHR-134', 'HC-BG-031', 'HC-PRP-006', 'HC-PRP-091', 'HC-MOT-016', 'HC-MOT-054', 'HC-MOT-059', 'HC-MOT-061', 'HC-MOT-062', 'HC-CAM-018'),
+@asset('HC-TPL-031', 'Một vật đi hết vòng tay rồi về chỗ cũ', deps=('HC-CHR-095', 'HC-CHR-115', 'HC-CHR-118', 'HC-CHR-134', 'HC-BG-031', 'HC-PRP-006', 'HC-PRP-091', 'HC-MOT-016', 'HC-MOT-054', 'HC-MOT-059', 'HC-MOT-061', 'HC-MOT-062', 'HC-CAM-018'),
        basis='vật luôn nằm giữa khung, người chỉ đi qua hai bên nó; mỗi tay cầm một nhịp bằng nhau, người cuối đặt nó về đúng chỗ người đầu đã nhấc lên',
        demo=dict(loi=[('N0', 'Thật đấy à?'), ('N1', 'Bằng sáp thôi.'), ('N2', 'Mà vẫn thơm.')]))
-def vong_tay(loi=(), id='T31', bg='HC-BG-031', look='ww1_lan_dem', nguoi=(('N0', 'HC-CHR-117'), ('N1', 'HC-CHR-134'), ('N2', 'HC-CHR-115'), ('N3', 'HC-CHR-118')), vat=('HC-PRP-091', {}), be_=('HC-PRP-006', {}), cao_be=88, x=720, cach=185, y_tay=.47, gan=4.2, nhip=2.3, bg_opts=None, ket=None, space='room'):
-    """nguoi: vòng người theo thứ tự chuyền, trái sang phải. loi: (khóa, câu) người đang cầm nói, thiếu ai thì người ấy im. vat: (mã đạo cụ cầm tay, tùy chọn). be_: (mã, tùy chọn) chỗ đặt vật, cao_be là độ cao mặt đặt.
+def vong_tay(loi=(), id='T31', bg='HC-BG-031', look='ww1_lan_dem', nguoi=(('N0', 'HC-CHR-095'), ('N1', 'HC-CHR-134'), ('N2', 'HC-CHR-115'), ('N3', 'HC-CHR-118')), vat=('HC-PRP-091', {}), be_=('HC-PRP-006', {}), cao_be=88, x=720, cach=185, y_tay=.47, gan=4.2, nhip=2.3, bg_opts=None, ket=None, space='room'):
+    """nguoi: vòng người theo thứ tự chuyền, trái sang phải. loi: (khóa, câu) người đang cầm nói, thiếu ai thì người ấy im. vat: (mã đạo cụ cầm tay, tùy chọn). be_: (mã, tùy chọn) chỗ đặt vật, cao_be là độ cao mặt đặt. Đừng chọn người luôn đút tay túi áo như HC-CHR-117, vật sẽ lơ lửng trước ngực.
     y_tay: độ cao trao tay theo chiều cao người; nhip: giây mỗi người cầm. ket: (khóa, câu) nói khi vật đã về chỗ cũ."""
     s = Canh(id, 'Một vật đi hết vòng tay', bg, look, bg_opts, space)
     n, ds = len(nguoi), dict((q[0], q) for q in loi)
@@ -534,21 +560,22 @@ def vong_tay(loi=(), id='T31', bg='HC-BG-031', look='ww1_lan_dem', nguoi=(('N0',
         s.prop(be_[0], xb, z=-5, **(be_[1] if len(be_) > 1 else {}))
     s.prop(v[0], *cho_, z=6, t1='S1', **v[1])
     H = [s.san - y_tay * s.o(k)[2] for k in K]
-    s.shot('AT', at=(cho_[0], cho_[1] - 20, gan), cam='HC-CAM-018', dur=2.0, do=[(-.4, K[0], 'look', cho_), (-.02, K[0], 'face', -1), ('E-.8', K[0], 'set', s.tay(K[0], ('n', cho_[0] + 12, cho_[1] - 6), face=-1), dict(fade=.7))])
+    s.shot('AT', at=(xb + 70, s.san - .5 * s.o(K[0])[2] - 14, gan * .66), cam='HC-CAM-018', dur=2.0, do=[(-.4, K[0], 'look', cho_), (-.02, K[0], 'face', -1), ('E-.8', K[0], 'set', s.tay(K[0], ('n', cho_[0] + 12, cho_[1] - 6), face=-1), dict(fade=.7))])
     for i, k in enumerate(K):
         f = 1 if i < n - 1 else -1
-        cam_ = X[i] + 34 * f, H[i]
+        cam_ = X[i] + 74 * f, H[i]                              # cầm xa thân, bàn tay kia đỡ dưới: vật không dính vào ngực
         q = ds.get(k)
         trao = X[i] + cach * .5, (H[i] + H[min(i + 1, n - 1)]) / 2
-        do = [(-.02, k, 'face', f), (-.02, k, 'hold', {'n': v}), *san(k, kenh=s.tay(k, ('n', *cam_), face=f)), (-.4, k, 'look', cam_), (.15, k, 'emo', ('HC-MOT-059', 'HC-MOT-062', 'HC-MOT-061', 'HC-MOT-054')[i % 4])]
+        do = [(-.02, k, 'face', f), (-.02, k, 'hold', {'n': v}), *san(k, kenh=s.tay(k, ('n', *cam_), ('f', cam_[0] - 4 * f, cam_[1] + 13), face=f)), (-.4, k, 'look', cam_), (.15, k, 'emo', ('HC-MOT-059', 'HC-MOT-062', 'HC-MOT-061', 'HC-MOT-054')[i % 4])]
         if i:
-            do += [(-.02, K[i - 1], 'drop', 'n'), (-.02, K[i - 1], 'set', dict(nw=0.), dict(fade=.3)), (-.3, K[i - 1], 'look', k)]
+            do += [(-.02, K[i - 1], 'drop', 'n'), (-.02, K[i - 1], 'set', dict(nw=0., fw=0.), dict(fade=.3)), (-.3, K[i - 1], 'look', k)]
         if i < n - 1:
-            do += [('E-.75', k, 'set', s.tay(k, ('n', *trao), face=f), dict(fade=.6)), ('E-.7', K[i + 1], 'face', -1), ('E-.7', K[i + 1], 'look', trao), ('E-.6', K[i + 1], 'set', s.tay(K[i + 1], ('n', trao[0] + 14, trao[1] + 8), face=-1), dict(fade=.5))]
-        s.shot('AT', at=(cam_[0], cam_[1] - 34, gan * .82), cam='HC-CAM-018', dur=nhip, pre=.6, post=.95, lines=[cau(q)] if q else [], do=do)
+            do += [('E-.75', k, 'set', s.tay(k, ('n', *trao), face=f) | dict(fw=0.), dict(fade=.6)), ('E-.7', K[i + 1], 'face', -1), ('E-.7', K[i + 1], 'look', trao), ('E-.6', K[i + 1], 'set', s.tay(K[i + 1], ('n', trao[0] + 14, trao[1] + 8), face=-1), dict(fade=.5))]
+        cao_ = max(s.o(q)[2] for q in K[max(0, i - 1):i + 2])      # người cao đứng cạnh trẻ con: nâng máy để không ai mất trán
+        s.shot('AT', at=(cam_[0], min(cam_[1] - 34, s.san - cao_ - 14 + 540 / (gan * .82)), gan * .82), cam='HC-CAM-018', dur=nhip, pre=.6, post=.95, lines=[cau(q)] if q else [], do=do)
     cu, z = K[-1], xb + 95
     s.shot('AT', at=((xb + X[-1]) / 2, s.san - 200, min(1.75, 1500 / (X[-1] - xb + 330))), cam='HC-CAM-018', dur=5.0, pre=3.4, post=1.3, lines=[cau(ket)] if ket else [],
-           do=[(-.02, cu, 'set', dict(nw=0.), dict(fade=.01)), (0, cu, 'move', z, dict(dur=2.1)), *((.1, k, 'look', cu) for k in K[:-1]), *((.1 + .3 * i, k, 'face', -1) for i, k in enumerate(K[:-1]) if i), (2.15, cu, 'set', s.tay(cu, ('n', cho_[0] + 10, cho_[1] - 4), x=z, face=-1), dict(fade=.5)), (2.75, cu, 'drop', 'n'), (2.9, cu, 'set', dict(nw=0.), dict(fade=.6)), *((2.9, k, 'look', cho_) for k in K)])
+           do=[(-.02, cu, 'set', dict(nw=0., fw=0.), dict(fade=.01)), (0, cu, 'move', z, dict(dur=2.1)), *((.1, k, 'look', cu) for k in K[:-1]), *((.1 + .3 * i, k, 'face', -1) for i, k in enumerate(K[:-1]) if i), (2.15, cu, 'set', s.tay(cu, ('n', cho_[0] + 10, cho_[1] - 4), x=z, face=-1), dict(fade=.5)), (2.75, cu, 'drop', 'n'), (2.9, cu, 'set', dict(nw=0.), dict(fade=.6)), *((2.9, k, 'look', cho_) for k in K)])
     s.prop(v[0], *cho_, z=6, t0=f'S{n + 1}+2.75', **v[1])
     return s
 
@@ -731,37 +758,39 @@ def go_cua(loi, ngoai=None, id='T38', bg='HC-BG-075', look='ww1_lan_dem', nha=((
     return s
 
 
-@asset('HC-TPL-039', 'Đồ vật cũ dưới đèn bảo tàng, người xem chỉ là bóng', deps=('HC-CHR-033', 'HC-CHR-037', 'HC-CHR-040', 'HC-CHR-042', 'HC-CHR-151', 'HC-CHR-152', 'HC-BG-053', 'HC-PRP-006', 'HC-PRP-065', 'HC-MOT-016', 'HC-MOT-017', 'HC-CAM-001', 'HC-CAM-018', 'HC-VFX-013'),
-       basis='đồ vật là thứ duy nhất rõ màu; người lớn trôi qua thành bóng, một bóng nhỏ đứng yên từ đầu và là người duy nhất hỏi',
-       demo=dict(nhan='Sáu mảnh thư vỏ cây, không rõ ai viết', hoi='Người viết có về nhà không ạ?'))
-def tu_kinh(nhan, hoi=None, id='T39', bg='HC-BG-053', look='trung_tinh', vat=('HC-PRP-065', {}), cao_vat=108, x=960, be_=('HC-PRP-006', dict(scale=1.25)), qua=('HC-CHR-152', 'HC-CHR-042', 'HC-CHR-040', 'HC-CHR-037', 'HC-CHR-151'), so=6, nho='HC-CHR-033', dap=None, gan=3.2, toc=150, den='#fff1d0', toi='#05070b', bg_opts=None, space='hall'):
-    """nhan: dòng chữ trên nhãn (ngắn hơn 45 chữ cái). hoi: câu của đứa trẻ đứng xem; dap: câu người lớn đáp, None thì chỉ có im lặng. vat: (mã đạo cụ, {tùy chọn}), đặt trên bệ be_ ở độ cao cao_vat; be_=None nếu vật tự đứng.
-    qua: mã những người xem đi qua, chọn vóc khác nhau vì chỉ còn thấy bóng, so: số bóng, toc: tốc độ. nho: mã đứa trẻ."""
+@asset('HC-TPL-039', 'Đồ vật cũ dưới đèn bảo tàng, người xem chỉ là bóng', deps=('HC-CHR-033', 'HC-CHR-040', 'HC-CHR-042', 'HC-CHR-151', 'HC-CHR-152', 'HC-BG-053', 'HC-PRP-160', 'HC-MOT-016', 'HC-MOT-017', 'HC-MOT-054', 'HC-CAM-001', 'HC-CAM-018', 'HC-VFX-013'),
+       basis='đồ vật là thứ duy nhất rõ màu; người xem chỉ còn là bóng, vài bóng dừng lại quay mặt về tủ, vài bóng đi ngang; bóng nhỏ nhất là người duy nhất hỏi',
+       demo=dict(nhan='Thư viết trên thẻ gỗ, không rõ ai viết', hoi='Người viết có về nhà không ạ?'))
+def tu_kinh(nhan, hoi=None, id='T39', bg='HC-BG-053', look='trung_tinh', vat=('HC-PRP-160', dict(vat='go')), cao_vat=262, x=960, be_=None, xem=(('HC-CHR-042', -505, 1), ('HC-CHR-152', 410, -1)), qua=('HC-CHR-040', 'HC-CHR-151'), so=2, nho=('HC-CHR-033', -352), dap=None, gan=3.2, toc=150, den='#fff1d0', toi='#05070b', bg_opts=None, space='hall'):
+    """nhan: dòng chữ trên nhãn (ngắn hơn 45 chữ cái). hoi: câu của đứa trẻ đứng xem; dap: câu người lớn đáp, None thì chỉ có im lặng. vat: (mã đạo cụ, {tùy chọn}), tủ kính đứng sẵn dưới sàn hoặc vật rời đặt trên bệ be_; cao_vat: tâm vật cao hơn sàn bao nhiêu, có bệ thì là độ cao mặt bệ.
+    xem: (mã, lệch ngang, hướng mặt) những người đã dừng lại trước tủ, quay về hiện vật; nho: (mã, lệch ngang) đứa trẻ; qua: mã những người đi ngang phía sau mà không dừng, so: số người ấy, toc: tốc độ. Mọi người chỉ còn là bóng nên chọn vóc khác nhau."""
     s = Canh(id, 'Đồ vật dưới đèn bảo tàng', bg, look, bg_opts, space)
     if be_:
         s.prop(be_[0], x, z=-30, **(be_[1] if len(be_) > 1 else {}))
     s.prop(vat[0], x, y=s.san - (cao_vat if be_ else 0), z=-20, **(vat[1] if len(vat) > 1 else {}))
-    s.cast('BE_XEM', nho, x=x - 260, hidden=True), s.cast('NGUOI', ma(qua[0])[0], x=x + 900, hidden=True)
-    bong = dict(faces=1, dim=.96)                                                                                      # mỗi bóng một đám riêng ở hàng xa nhất: chỉ hàng xa mới tối hết cỡ
+    s.cast('BE_XEM', nho[0], x=x + nho[1], hidden=True), s.cast('NGUOI', ma(xem[0][0])[0], x=x + xem[0][1], hidden=True)
+    bong = dict(dim=.96)                                                                                               # mỗi bóng một đám riêng ở hàng xa nhất: chỉ hàng xa mới tối hết cỡ
     for i in range(so):
         lech = random.Random(f'{id}{20 + i}').uniform(-.26, .26)                                                       # lõi xê dịch chỗ đứng theo hạt giống; bù lại để các bóng cách đều, không dính nhau
-        x0 = x - 330 - 330 * i - (0, 55, -25)[i % 3] - (.25 + lech) * 6000
-        s.crowd([qua[i % len(qua)]], 1, x0, x0 + 6000, s.san + 70, s.san + 6070, ['HC-MOT-017'], seed=20 + i, s0=1.45, s1=1.45, drift=toc, **bong)
-    s.crowd([nho], 1, x - 275, x - 274, s.san + 48, s.san + 230, [NGHE_], seed=2, s0=1.3, s1=1.3, **bong)
-    s.shot('AT', at=(x, s.san - 235, 1.55), cam='HC-CAM-018', dur=4.2)
-    s.shot('AT', at=(x, s.san - (cao_vat if be_ else 0) - 40, gan), cam='HC-CAM-001', cam_opts=dict(amount=.10), dur=4.4)
-    s.shot('AT', at=(x, s.san - 235, 1.55), cam='HC-CAM-018', dur=5.0, pre=1.5, post=2.6, lines=([cau(('BE_XEM', hoi))] if hoi else []) + ([cau(('NGUOI', dap), wait=1.4)] if dap else []))
-    s.text(nhan, 'S1+.5', 'S1+4.1', y=965, fade=.4, **NHO)
-    s.vfx('HC-VFX-013', 0, 0, screen=True, opts=dict(keys=((0, .80), (90, .80)), x=960, y=560, reach=760, c=den, dark=toi))
+        x0 = x - 260 - 1500 * i - (.25 + lech) * 6000
+        s.crowd([qua[i % len(qua)]], 1, x0, x0 + 6000, s.san - 34, s.san + 5966, ['HC-MOT-017'], faces=1, seed=20 + i, s0=.92, s1=.92, drift=toc, **bong)
+    for i, (c, dx, f) in enumerate((*xem, (nho[0], nho[1], 1 if nho[1] < 0 else -1))):
+        s.crowd([c], 1, x + dx, x + dx + 1, s.san + 58 - (10 if i == len(xem) else 0), s.san + 240, ['HC-MOT-016'], faces=f, seed=40 + i, s0=1.3, s1=1.3, emo=['HC-MOT-054'], **bong)
+    toan = dict(at=(x, s.san - 250, 1.5))
+    s.shot('AT', **toan, cam='HC-CAM-001', cam_opts=dict(amount=.05), dur=4.0)
+    s.shot('AT', at=(x, s.san - cao_vat - (40 if be_ else 0), gan), cam='HC-CAM-001', cam_opts=dict(amount=.10), dur=4.2)
+    s.shot('AT', **toan, cam='HC-CAM-018', dur=4.6, pre=1.3, post=2.2, lines=([cau(('BE_XEM', hoi))] if hoi else []) + ([cau(('NGUOI', dap), wait=1.4)] if dap else []))
+    s.text(nhan, 'S1+.5', 'S1+3.9', y=965, fade=.4, **NHO)
+    s.vfx('HC-VFX-013', 0, 0, screen=True, opts=dict(keys=((0, .80), (90, .80)), x=960, y=540, reach=760, c=den, dark=toi))
     return s
 
 
-@asset('HC-TPL-040', 'Người ghi sổ dừng bút trước một dòng', deps=('HC-CHR-019', 'HC-CHR-056', 'HC-BG-012', 'HC-PRP-020', 'HC-MOT-008', 'HC-MOT-031', 'HC-MOT-032', 'HC-MOT-041', 'HC-MOT-054', 'HC-CAM-018', 'HC-VFX-013', 'HC-VFX-019'),
+@asset('HC-TPL-040', 'Người ghi sổ dừng bút trước một dòng', deps=('HC-CHR-123', 'HC-CHR-140', 'HC-BG-031', 'HC-PRP-003', 'HC-PRP-009', 'HC-PRP-070', 'HC-PRP-109', 'HC-MOT-005', 'HC-MOT-031', 'HC-MOT-032', 'HC-MOT-041', 'HC-MOT-054', 'HC-CAM-018', 'HC-VFX-013', 'HC-VFX-019'),
        basis='tên hiện đều theo nhịp đọc; tới một dòng thì nhịp gãy, trang chỉ có dấu chấm mực; người đọc giục, người ghi vẫn không viết',
-       demo=dict(ten=['Sênh, có mặt.', 'Vi, có mặt.', 'Đồng, có mặt.'], dung='Nhạn.', giuc='Sao không ghi?', ket='Để tôi đếm lại đã.'))
-def dung_but(ten, dung, id='T40', bg='HC-BG-012', look='cq_kho_thoc', ghi=('GHI', 'HC-CHR-056'), doc=('DOC', 'HC-CHR-019'), x=600, giuc=None, ket=None, viet_=None, ban=('HC-PRP-020', {}), xa_ban=170, ghe=None, so_=None, nang=72, xa_so=150, but=None, dang='HC-MOT-008', chu='#fff6e2', bg_opts=None, toi='#0a0a10', space='room'):
+       demo=dict(ten=['Nhà số một, đủ.', 'Nhà số ba, đủ.', 'Nhà số năm, đủ.'], dung='Nhà số bảy.', giuc='Sao không ghi?', ket='Để tôi đếm lại đã.'))
+def dung_but(ten, dung, id='T40', bg='HC-BG-031', look='ww1_lan_dem', ghi=('GHI', 'HC-CHR-123'), doc=('DOC', 'HC-CHR-140'), x=600, giuc=None, ket=None, viet_=None, ban=('HC-PRP-009', dict(bat=0, noi=False)), xa_ban=300, ghe='HC-PRP-109', so_=('HC-PRP-070', {}), nang=150, xa_so=205, but='HC-PRP-003', dang='HC-MOT-005', chu='#fff6e2', bg_opts=None, toi='#0a0a10', space='room'):
     """ten: các dòng đã đọc và ghi xong (ba tới năm dòng ngắn). dung: dòng đọc lên mà không ghi được. giuc: câu người đọc giục; ket: câu người ghi. viet_: chữ cuối cùng ghi vào chỗ trống, None thì bỏ trắng.
-    ghi: người ghi, ngồi bên trái khung; doc: người đọc, chỉ có tiếng. ban, ghe, so_: bàn, ghế, sổ (ngồi ghế: dang='HC-MOT-005', ban=('HC-PRP-009', dict(bat=0, noi=False)), xa_ban=300, ghe='HC-PRP-109', so_=('HC-PRP-070', {}), nang=150, but='HC-PRP-003'); xa_ban: tim bàn cách người ghi, nang: độ cao mặt bàn, xa_so: sổ cách người ghi. Nửa phải khung là trang sổ: chữ viết hiện trên nền tối."""
+    ghi: người ghi, ngồi bên trái khung; doc: người đọc, chỉ có tiếng. ban, ghe, so_, but: bàn, ghế, sổ, bút cầm tay (ngồi chiếu ghi thẻ tre: dang='HC-MOT-008', ban=('HC-PRP-020', {}), xa_ban=170, ghe=None, so_=None, nang=72, xa_so=150, but='HC-PRP-016'); xa_ban: tim bàn cách người ghi, nang: độ cao mặt bàn, xa_so: sổ cách người ghi. Nửa phải khung là trang sổ: chữ viết hiện trên nền tối."""
     s = Canh(id, 'Dừng bút trước một dòng', bg, look, bg_opts, space)
     G = s.nguoi((*ghi, x), 1, dang, hold={'n': but} if but else None)
     s.cast(doc[0], ma(doc[1])[0], x=x + 1200, hidden=True)
@@ -774,22 +803,25 @@ def dung_but(ten, dung, id='T40', bg='HC-BG-012', look='cq_kho_thoc', ghi=('GHI'
         s.prop(so_[0], so_dat[0], y=so_dat[1], z=7, scale=.62, **(so_[1] if len(so_) > 1 else {}))
     h = s.o(G)[2]
     khung = dict(frame='AT', at=(x + 245, s.san - 185, 2.35), cam='HC-CAM-018')
-    n, c0, size = len(ten), 250, 86
+    n = len(ten)
+    buoc = min(108, 330 / n)                                    # càng nhiều dòng càng sít, để hàng chấm luôn nằm trên mọi thứ bày trên bàn
+    c0, size = 142, min(82, round(buoc * .8))
     nhip = [do_dai(q) + 1.0 for q in ten]
     tay_ = s.tay(G, ('n', min(so_dat[0] - 40, x + .36 * h), so_dat[1] - 22), ('f', min(so_dat[0] - 70, x + .28 * h), so_dat[1] - 8))
     s._cho += san(G, at=-9., kenh=tay_)
     s.shot(**khung, pre=.7, post=.8, gap=1.0, lines=[cau((doc[0], q), vol=.8) for q in ten], do=[(-.4, G, 'look', so_dat), *((f'L{i}+.1', G, 'gesture', 'HC-MOT-031') for i in range(n))])
-    s.shot('MCU', on=[G], cam='HC-CAM-018', dx=70, pre=.6, post=2.4, lines=[cau((doc[0], dung), vol=.8)], do=[(-.4, G, 'look', so_dat), ('L0e', G, 'gesture', 'HC-MOT-032'), ('L0e+.2', G, 'emo', 'HC-MOT-054')])
-    s.shot(**khung, dur=4.6, pre=1.7, post=1.6, gap=1.1, lines=([cau((doc[0], giuc), vol=.8)] if giuc else []) + ([cau((G, ket))] if ket else []), do=[*san(G, kenh=tay_), (-.4, G, 'look', so_dat), *([('L0e+.3', G, 'look', (x + 700, s.san - 260))] if giuc else []), ('E-1.2', G, 'gesture', 'HC-MOT-041')])
+    s.shot('MCU', on=[G], cam='HC-CAM-018', dx=70, pre=.6, post=1.9, lines=[cau((doc[0], dung), vol=.8)], do=[(-.4, G, 'look', so_dat), ('L0e', G, 'gesture', 'HC-MOT-032'), ('L0e+.2', G, 'emo', 'HC-MOT-054')])
+    s.shot(**khung, dur=4.4, pre=1.1, post=1.5, gap=.8, lines=([cau((doc[0], giuc), vol=.8)] if giuc else []) + ([cau((G, ket))] if ket else []), do=[*san(G, kenh=tay_), (-.4, G, 'look', so_dat), *([('L0e+.2', G, 'look', (x + 700, s.san - 260))] if giuc else []),
+               ('E-1.7', G, 'set', s.tay(G, ('n', so_dat[0] - 58, so_dat[1] - 7), ('f', so_dat[0] - 78, so_dat[1] - 8)), dict(fade=.5)), ('E-1.5', G, 'look', so_dat), ('E-1.2', G, 'gesture', 'HC-MOT-041')])          # bút hạ hẳn xuống mặt bàn
     if toi:
-        s.vfx('HC-VFX-013', 0, 0, z=40, screen=True, opts=dict(keys=((0, .74), (90, .74)), x=430, y=640, reach=760, c='#4a2a14', dark=toi))
-    X, chan_ = 1010, lambda i: c0 + i * 128
+        s.vfx('HC-VFX-013', 0, 0, z=40, screen=True, opts=dict(keys=((0, .84), (90, .84)), x=430, y=640, reach=760, c='#4a2a14', dark=toi))
+    X, chan_ = 1090, lambda i: c0 + i * buoc
     t = .7
     for i, q in enumerate(ten):
-        for a, b, k in (('S0+' + str(round(t + .1, 2)), 'S1', dict(speed=13.)), ('S2-.15', None, dict(speed=4000., cho=0., nib=False))):
+        for a, b, k in (('S0+' + str(round(t + .1, 2)), 'S1', dict(speed=13.)), ('S2-.155', None, dict(speed=4e5, nib=False))):
             s.vfx('HC-VFX-019', X, chan_(i), z=60, screen=True, t0=a, t1=b, lines=[q], size=size, c=chu, **k)
         t += nhip[i]
-    s.vfx('HC-VFX-019', X, chan_(n), z=60, screen=True, t0='S2-.15', t1='E-1.6' if viet_ else None, lines=['. . . . . . . .'], size=size, c=chu, speed=4000., cho=0., nib=False)
+    s.vfx('HC-VFX-019', X, chan_(n), z=60, screen=True, t0='S2-.155', t1='E-1.6' if viet_ else None, lines=['. . . . . . . .'], size=size, c=chu, speed=4e5, nib=False)          # chữ hiệu ứng chờ .15 giây mới ra: gọi sớm chừng ấy để đủ chữ ngay khung đầu sau nhát cắt
     if viet_:
         s.vfx('HC-VFX-019', X, chan_(n), z=60, screen=True, t0='E-1.6', lines=[viet_], size=size, c=chu, speed=13.)
     return s
