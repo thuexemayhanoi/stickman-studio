@@ -20,14 +20,14 @@ Sinh tự động bằng `python -m historical.qa.report` từ `qa/evidence/tria
 | CQ-01 | 4 vCPU 2.30GHz, 15,7 GB, không GPU | 4 | 4660 | 9,4 phút | 2,9 lần | 460 | 2,57 GB | 137,1 MB | 5,9 |
 | WW3-01 | 4 vCPU 2.30GHz, 15,7 GB, không GPU | 4 | 4579 | 10,0 phút | 3,1 lần | 492 | 2,55 GB | 139,4 MB | 5,9 |
 
-Số đo dựng đủ từ đầu, không dùng lại khúc cũ. Không suy từ benchmark Shorts.
+Số đo dựng đủ từ đầu, không dùng lại khúc cũ. Không suy từ benchmark Shorts. Lời thoại lấy từ kho đệm nên thời gian đọc giọng không nằm trong số này. Tải máy là trung bình một phút ngay trước khi chạy, còn dư từ việc vừa xong; trong lúc dựng không chạy việc nặng nào khác.
 
 ## QA kỹ thuật từng đoạn
 
 ### WW1-01
 
 - h264 1920x1080 24/1 yuv420p bt709, aac 48000 2ch, 4408 khung, 5,25 Mbps, 120,5 MB
-- Độ lớn -15,0 LUFS, đỉnh thật -1,7 dBTP; lời cao hơn nhạc tối thiểu {'median': 14.0, 'min': 14.0, 'phrases': 11} dB
+- Độ lớn -15,0 LUFS, đỉnh thật -1,7 dBTP; lời cao hơn nhạc ít nhất 14,0 dB (đo trên 11 đoạn có nhạc nền)
 - Khẩu hình: 27/27 câu khớp trong ±2 khung; 48 phụ đề
 - Máy nghe lại lời: CER trung bình 7,7% trên 36 câu
 - Mọi mục đều đạt
@@ -36,7 +36,7 @@ Số đo dựng đủ từ đầu, không dùng lại khúc cũ. Không suy từ
 ### CQ-01
 
 - h264 1920x1080 24/1 yuv420p bt709, aac 48000 2ch, 4660 khung, 5,65 Mbps, 137,1 MB
-- Độ lớn -15,0 LUFS, đỉnh thật -1,4 dBTP; lời cao hơn nhạc tối thiểu {'median': 14.0, 'min': 14.0, 'phrases': 9} dB
+- Độ lớn -15,0 LUFS, đỉnh thật -1,4 dBTP; lời cao hơn nhạc ít nhất 14,0 dB (đo trên 9 đoạn có nhạc nền)
 - Khẩu hình: 34/34 câu khớp trong ±2 khung; 48 phụ đề
 - Máy nghe lại lời: CER trung bình 9,7% trên 38 câu
 - Mọi mục đều đạt
@@ -45,7 +45,7 @@ Số đo dựng đủ từ đầu, không dùng lại khúc cũ. Không suy từ
 ### WW3-01
 
 - h264 1920x1080 24/1 yuv420p bt709, aac 48000 2ch, 4579 khung, 5,85 Mbps, 139,4 MB
-- Độ lớn -15,1 LUFS, đỉnh thật -1,6 dBTP; lời cao hơn nhạc tối thiểu {'median': 14.0, 'min': 14.0, 'phrases': 8} dB
+- Độ lớn -15,1 LUFS, đỉnh thật -1,6 dBTP; lời cao hơn nhạc ít nhất 14,0 dB (đo trên 8 đoạn có nhạc nền)
 - Khẩu hình: 29/29 câu khớp trong ±2 khung; 53 phụ đề
 - Máy nghe lại lời: CER trung bình 8,0% trên 43 câu
 - Mọi mục đều đạt

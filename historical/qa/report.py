@@ -16,6 +16,13 @@ ITEMS = dict(ke_chuyen=('Kể chuyện và nhịp', 20), dien_xuat=('Diễn xu�
              dien_thoai=('Bố cục điện thoại', 10), loi=('Lời và khẩu hình', 10), am=('Nhạc, tiếng động, khoảng lặng', 10), lich_su=('Nhất quán lịch sử', 10))
 
 
+def over(d):
+    """Mức lời cao hơn nhạc, viết cho người đọc."""
+    if not isinstance(d, dict):
+        return f"{d} dB"
+    return f"ít nhất {vn(d['min'])} dB (đo trên {d['phrases']} đoạn có nhạc nền)"
+
+
 def load(name):
     p = EVID / name
     return json.loads(p.read_text()) if p.exists() else None
@@ -58,14 +65,14 @@ def main():
                           f"{vn(b['peak_ram_gb'], 2)} GB", f"{vn(b['mp4_bytes'] / 1e6)} MB", vn(b['load_before'])))
         else:
             md.append(row(i, *['chưa đo'] * 9))
-    md += ['', 'Số đo dựng đủ từ đầu, không dùng lại khúc cũ. Không suy từ benchmark Shorts.', '', '## QA kỹ thuật từng đoạn', '']
+    md += ['', 'Số đo dựng đủ từ đầu, không dùng lại khúc cũ. Không suy từ benchmark Shorts. Lời thoại lấy từ kho đệm nên thời gian đọc giọng không nằm trong số này. Tải máy là trung bình một phút ngay trước khi chạy, còn dư từ việc vừa xong; trong lúc dựng không chạy việc nặng nào khác.', '', '## QA kỹ thuật từng đoạn', '']
     for i in TRIALS:
         t = tech[i]
         if not t:
             continue
         n = t['info']
         md += [f'### {i}', '', f"- {n['video']}, {n['audio']}, {n['frames']} khung, {vn(n['bitrate_mbps'], 2)} Mbps, {vn(n['bytes'] / 1e6)} MB",
-               f"- Độ lớn {vn(n['lufs'])} LUFS, đỉnh thật {vn(n['true_peak'])} dBTP; lời cao hơn nhạc tối thiểu {n['mix'].get('voice_over_music_db')} dB",
+               f"- Độ lớn {vn(n['lufs'])} LUFS, đỉnh thật {vn(n['true_peak'])} dBTP; lời cao hơn nhạc {over(n['mix'].get('voice_over_music_db'))}",
                f"- Khẩu hình: {n['lipsync']['within_2_frames']}/{n['lipsync']['lines']} câu khớp trong ±2 khung; {n['srt_cues']} phụ đề",
                f"- Máy nghe lại lời: CER trung bình {vn((n['dialogue']['cer_mean'] or 0) * 100)}% trên {n['dialogue']['lines']} câu"]
         bad = [k for k, ok in t['checks'].items() if not ok]
