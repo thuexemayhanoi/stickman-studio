@@ -219,4 +219,4 @@ def con_chuot():
 def film():
     return Film('CQ-01', 'Thẻ tre thành Hàm Đan (đoạn thử)', 'CQ', [cho_kho(), tieng_vang(), nhat_dao(), ba_nghin(), hai_cai_bat(), so_that(), kho_rong(), thu_that(), chuot_dem_thoc(), con_chuot()],
                 voices={'KE': 'HC-VOX-001', **V}, names={'KE': 'Người kể', 'NAM': 'Người trong hàng', 'NU': 'Người trong hàng'},
-                notice='Câu chuyện và nhân vật hư cấu trên nền thời Chiến Quốc.')
+                notice='Câu chuyện và nhân vật hư cấu trên nền thời Chiến Quốc.', luat=1)

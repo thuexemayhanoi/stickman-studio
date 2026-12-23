@@ -699,7 +699,7 @@ def _sheet(w, h, c):
 
 @asset('HC-VFX-019', 'Dòng chữ viết tay hiện dần theo nét', era='ALL', basis='chữ quốc ngữ viết bút sắt, phông EB Garamond nghiêng', tags=('muc', 'chu'), screen=True, at=(640, 300), dur=7., look='ww1_lan_dem')
 def handwriting(g, dur=7., lines=('Mẹ ơi, con vẫn khỏe.', 'Dạo này con tập viết, chữ còn xấu,', 'mẹ đừng cười.'), size=78, speed=15., gap=1.5, pause=.35, c='#f6ecd6', halo=.55, align='left', nib=True,
-                vung=0., tay=None, giay=None, cho=.15, moc=(), ten='Thìn', ngay=('24', '29'), thang='tháng Tư 1917'):
+                vung=0., tay=None, giay=None, cho=.15, moc=(), ten='Thìn', ngay=('24', '29'), thang='tháng Tư 1917', khoanh=False):
     """Gốc ở đầu chân dòng thứ nhất. speed: chữ mỗi giây; pause: nghỉ giữa hai dòng.
     Viết lên giấy sáng thì dùng c='#2a2230', halo=0. align='center' để mỗi dòng cân quanh gốc.
 
@@ -708,7 +708,7 @@ def handwriting(g, dur=7., lines=('Mẹ ơi, con vẫn khỏe.', 'Dạo này con
     giay: tự vẽ nền kín khung 1920x1080, khi đó gọi với screen=True và để x, y mặc định:
       'thu'    một tờ thư phủ khung, `lines` viết trên đó (speed lớn: chữ đã viết sẵn);
       'hai_to' giấy báo tử cạnh lá thư, cùng `ten`, `ngay` khác nhau; moc = (giây khoanh ngày trái, giây khoanh ngày phải);
-      'dau'    lá thư nằm trên bàn, tay cầm con dấu; moc = (giây con dấu chạm giấy,)."""
+      'dau'    lá thư nằm trên bàn, tay cầm con dấu; moc = (giây con dấu chạm giấy,). khoanh=True: đúng tờ thư bên phải của 'hai_to', còn dòng ngày và vòng khoanh xanh."""
     if vung or tay or giay:
         ink_, skin_ = '#1b1512', dict(lanh='#e8c79c', gam='#efcda2', duyet='#ecd2b8')
         cloth = dict(lanh=('#a08c5e', '#8f7c52'), gam=('#a06c44', '#8a5a38'), duyet=('#24232b', '#efe9da'))
@@ -872,13 +872,24 @@ def handwriting(g, dur=7., lines=('Mẹ ơi, con vẫn khỏe.', 'Dạo này con
         if giay == 'dau':
             nen('ban')
             hit = (moc or (1.2,))[0]
-            to_giay(330, 30, 1180, 1120, -1.2)
-            for i, line in enumerate(lines[:4]):
-                chu(line, 90, 190 + i * 132, 96, 99, '#3a2418', .9)
-            chu(ten, 210, 800, 150, 99, '#3a2418', .8)
+            if khoanh:
+                to_giay(455, 6, 1000, 1100, 1.2)
+                g.text('Ngày', 75, 200, 72, '#4a3b30', align='left', style='Italic')
+                chu(ngay[1], 262, 228, 270, 99, '#3a2418', .5, .03)
+                g.text(thang, 585, 202, 66, '#4a3b30', align='left', style='Italic')
+                for i, line in enumerate(lines[:3]):
+                    chu(line, 75, 420 + i * 118, 92, 99, '#3a2418', .9)
+                chu(ten, 610, 930, 180, 99, '#3a2418', .8)
+                a = [math.radians(-60 - 10 * k) for k in range(41)]
+                g.curve([(365 + 196 * (1 + .07 * k / 40) * math.cos(q), 142 + 128 * (1 + .10 * k / 40) * math.sin(q)) for k, q in enumerate(a)], 12, '#2f55b8', .85)
+            else:
+                to_giay(330, 30, 1180, 1120, -1.2)
+                for i, line in enumerate(lines[:4]):
+                    chu(line, 90, 190 + i * 132, 96, 99, '#3a2418', .9)
+                chu(ten, 210, 800, 150, 99, '#3a2418', .8)
             g.c.restore()
-            mx, my = 1130, 700                                                               # tâm vết dấu
-            if t >= hit + .30:
+            mx, my = (780, 900) if khoanh else (1130, 700)                                   # tâm vết dấu
+            if t >= hit + .50:                                                               # chỉ lộ vết khi con dấu đã nhấc lên
                 with g.at(mx, my, rot=-6):
                     for rx, ry, w in ((226, 112, 10), (202, 91, 4)):
                         g.c.drawPath(smooth_path([(rx * math.cos(q * TAU / 24), ry * math.sin(q * TAU / 24)) for q in range(24)], True), g.stroke_paint('#8a2436', w, .84))
@@ -892,14 +903,14 @@ def handwriting(g, dur=7., lines=('Mẹ ơi, con vẫn khỏe.', 'Dạo này con
                 up = 1.28 * (1 - clamp((t - hit + .16) / .16) ** 2)
             away = 0.
             if t > hit + .34:
-                up, away = 1.05 * ease((t - hit - .34) / .40), ease((t - hit - .42) / .55)
+                up, away = 1.05 * ease((t - hit - .34) / .40), ease((t - hit - .46) / .85)
             sink = .10 * clamp(1 - (t - hit) / .12) if t >= hit else 0.
-            hx, hy = mx + 690 * away, my + 40 * away
+            hx, hy = mx + 1650 * away, my + 90 * away                                        # nhấc xong thì tay ra hẳn khỏi khung
             g.c.drawPath(smooth_path([(hx + 70 * up + q[0], hy + 66 * up + q[1]) for q in ((-190, -30), (0, -90), (190, -30), (420, 150), (700, 420), (420, 420), (150, 160), (0, 90), (-170, 50))], True), g.paint('#140a06', .50 - .18 * min(1., up), 9 + 26 * max(0., up)))
             with g.at(hx, hy - 118 - 128 * up, rot=-5 + 3 * up, scale=1 + .07 * up, sy=(1 + .07 * up) * (1 - sink)):
                 old, g.width = g.width, 5.4
                 skin, (ao, bo) = skin_['duyet'], cloth['duyet']
-                g.limb([(150, -330), (420, -190), (760, 40), (1000, 230)], 120, 200, ao)
+                g.limb([(150, -330), (420, -190), (760, 40), (1000, 230), *([(1420, 560)] if khoanh else [])], 120, 200, ao)
                 g.line([(230, -368), (176, -238)], 34, ink_)
                 g.line([(230, -368), (176, -238)], 24, bo)
                 g.poly([(-238, 178), (-228, 92), (-150, 46), (150, 46), (228, 92), (238, 178), (182, 234), (-182, 234)], '#a5764a')      # đế dấu gỗ
@@ -1524,7 +1535,7 @@ def tr_halo(g, a, b, u, x=960., y=470., c='#ffb75e', hot='#fff1cf'):
 
 
 @asset('HC-VFX-029', 'Chuyển: tuyết trắng dày kín khung', era='ALL', basis='bão tuyết che mắt', tags=('transition',), dur=2.2)
-def tr_snow(g, a, b, u, c='#eef3f8', wind=.55):
+def tr_snow(g, a, b, u, c='#c6d0da', wind=.55):          # trắng ngả xanh: kín khung mà không chói trong phòng tối
     if ends(g, a, b, u):
         return
     put(g, a if u < .5 else b)

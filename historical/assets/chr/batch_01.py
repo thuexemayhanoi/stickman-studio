@@ -93,7 +93,7 @@ def tho_a():
     c = '#5a5648'
     return dict(build=dict(h=1.03, head=.110, torso=.280, shoulder=.074, arm_w=.036, leg_w=.038, long=1.16, wide=.92, jaw=.80, eye=.92, nose=1.35, brow_w=1.5, lip=1.05),
                 skin='#d6a878', sleeve=c, cuff=1.15, trouser='#3f3b35', shoe=GIAY, hair_c='#262020', gait='HC-MOT-018',
-                wear=[('trunk', P.torso, dict(c=c, chest=.072, waist=.064, hip=.068)), ('skirt', P.skirt, dict(c=c, length=.335, top=.066, flare=.080, folds=2, slit=True)), ('trunk', P.buttons, dict(c='#8d8466', n=4, v=.014, lo=.02)),
+                wear=[('trunk', P.torso, dict(c=c, chest=.072, waist=.071, hip=.072)), ('skirt', P.skirt, dict(c=c, length=.335, top=.071, flare=.026, folds=0, slit=True)), ('trunk', P.buttons, dict(c='#8d8466', n=4, v=.014, lo=.02)),
                       ('trunk', P.belt, dict(c='#3b3229', u=.12, half=.066, buckle='#9a8c63')), ('collar', P.lapel, dict(c='#6b6656', inner='#b9ab8c', depth=.24)), ('hair', P.cap_hair, dict(c='#262020', line=46, back=-.12)),
                       ('face', P.stubble, dict(c='#3a2f28', a=.20)), ('hat', P.felt_hat, dict(c='#7a6d53', band='#4b4232'))])
 
@@ -104,7 +104,7 @@ def tho_b():
     c = '#707b66'
     return dict(build=dict(h=.93, head=.126, neck=.022, torso=.300, thigh=.220, shin=.216, shoulder=.050, hip=.070, arm_w=.040, leg_w=.046, belly=.066, long=.96, wide=1.10, jaw=.96, eye=.90, nose=1.0, brow_w=1.0),
                 skin='#e0b484', blush='#d98a6a', sleeve=c, trouser='#4c463c', shoe=GIAY, hair_c='#241e1d', gait='HC-MOT-017',
-                wear=[('trunk', P.torso, dict(c=c, chest=.058, waist=.070, hip=.076)), ('skirt', P.skirt, dict(c=c, length=.120, top=.076, flare=.074, folds=1)), ('trunk', P.quilt, dict(c=c)),
+                wear=[('trunk', P.torso, dict(c=c, chest=.058, waist=.070, hip=.076)), ('skirt', P.skirt, dict(c=c, length=.120, top=.076, flare=.036, folds=0)), ('trunk', P.quilt, dict(c=c)),
                       ('hair', P.cap_hair, dict(c='#241e1d', line=54, back=.12, volume=1.015)), ('face', P.muffler, dict(c='#a8503f', wraps=3, high=-.22, tail=.17, w=.062))])
 
 
@@ -114,7 +114,7 @@ def tho_c():
     c = KAKI
     return dict(build=dict(h=.85, head=.138, neck=.040, torso=.262, shoulder=.056, arm_w=.040, leg_w=.040, hand=.018, long=.98, wide=.98, jaw=.70, eye=1.22, nose=.7, brow_w=.8, lip=.8),
                 skin='#ecc697', blush='#dc9474', sleeve='#8f8f78', cuff=1.55, trouser='#6a6a58', hem=1.25, shoe=GIAY, hair_c='#241d1c', gait='HC-MOT-017',
-                wear=[('trunk', P.torso, dict(c='#8f8f78', chest=.080, waist=.078, hip=.084)), ('skirt', P.skirt, dict(c='#8f8f78', length=.180, top=.080, flare=.094, folds=3)), ('trunk', P.buttons, dict(c='#55553f', n=4, v=.010)),
+                wear=[('trunk', P.torso, dict(c='#8f8f78', chest=.080, waist=.078, hip=.084)), ('skirt', P.skirt, dict(c='#8f8f78', length=.180, top=.082, flare=.050, folds=0)), ('trunk', P.buttons, dict(c='#55553f', n=4, v=.010)),
                       ('trunk', P.pockets, dict(c='#7f7f69', at=((.56, .044), (.56, -.040)), w=.044, h=.050)), ('collar', P.lapel, dict(c='#a3a38b', inner='#d8caa8', depth=.20)),
                       ('hair', P.cap_hair, dict(c='#241d1c', line=36, back=-.05, fringe=.5)), ('hat', P.flat_cap, dict(c='#5b4a3a', y=.40, k=1.30))])
 

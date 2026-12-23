@@ -253,4 +253,4 @@ def film():
                 voices={'KE': 'HC-VOX-001', **V}, names={'KE': 'Người kể', 'LOA': 'Loa ga', 'KHOI': 'Khôi', 'AN': 'An', 'NAM': 'Người trong ga', 'NU': 'Người trong ga'},
                 score=[dict(id=M['ww3_day'], t0='S4', t1='S8e-2.5', gain=-3, fade_in=2., fade_out=1.5),
                        dict(id=M['ww3_ket'], t0='S13', t1='S15e', gain=1, fade_in=1.5, fade_out=3.2)],
-                notice='Truyện giả tưởng, mọi địa danh và sự kiện đều hư cấu.')
+                notice='Truyện giả tưởng, mọi địa danh và sự kiện đều hư cấu.', luat=1)

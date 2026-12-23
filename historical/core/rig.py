@@ -399,6 +399,12 @@ def draw_head(g, S, spec, viseme=None, opened=0.):
     q, vis = S.face(1 - S.yaw * .22, -39)
     if vis > .05:
         mw = r * .30 * b['lip'] * vw * (.45 + .55 * vis)
+        o, ex = S.skull(0, 0), S.skull(1, 0)               # quay nghiêng nhiều thì kéo miệng vào trong viền cằm
+        ex = ex[0] - o[0], ex[1] - o[1]
+        at, bien = ((q[0] - o[0]) * ex[0] + (q[1] - o[1]) * ex[1]) / (ex[0] ** 2 + ex[1] ** 2), b['jaw'] * .84 * b['wide'] + .17 * abs(yaw)
+        lo = max(0., abs(at) + mw * .92 / math.hypot(*ex) - bien) * (-1 if at > 0 else 1)
+        if not p.get('mieng_cu'):
+            q = q[0] + ex[0] * lo, q[1] + ex[1] * lo
         sm = p['smile']
         with g.at(*q, rot=S.roll - p['wry'] * 7 * f):
             if gape < .07:

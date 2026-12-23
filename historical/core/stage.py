@@ -192,7 +192,14 @@ class Compiled:
             for at, who, act, val, opt in s['do']:
                 if who not in self.actors:
                     raise KeyError(f"{d['id']}: không có nhân vật {who}")
-                self.actors[who].cue(self.when(at, s), act, val, opt)
+                t = self.when(at, s)
+                if d.get('luat') == 1:
+                    pass
+                elif act == 'look' and abs(t - s['t0']) < 1e-6:
+                    t -= .5                                # đặt đúng nhát cắt: vào cỡ máy mới là đã nhìn sang rồi
+                elif act in ('set', 'yaw') and opt.get('fade', .4) <= .02:
+                    t -= .02                               # lệnh 'đặt ngay' phải xong trước khung đầu, không để lọt một khung dáng cũ
+                self.actors[who].cue(t, act, val, opt)
         for a in self.actors.values():
             a.freeze()
         self.sfx = [dict(id=q[1], t=self.when(q[0], s), gain=q[2] if len(q) > 2 else 0., pan=q[3] if len(q) > 3 else 0., dur=q[4] if len(q) > 4 else None)
@@ -314,7 +321,7 @@ class Actor:
         for t0, t1, a, b, _ in self.legs:
             if t0 <= t < t1 and abs(b - a) > 4:
                 f = 1 if b > a else -1
-            elif t >= t1 and abs(b - a) > 4 and not any(t0 < ft <= t for ft, _ in self.faces):
+            elif t >= t1 and abs(b - a) > 4 and not any(t0 < ft <= t + 1e-6 for ft, _ in self.faces):
                 f = 1 if b > a else -1
         return f
 
@@ -360,9 +367,20 @@ class Actor:
             if t0 <= t < t1:
                 p = motion.blend(p, chans, ease((t - t0) / opt.get('fade', .4)) * ease((t1 - t) / .4))
         # nhìn theo mục tiêu
-        target = self.last(self.looks, t)
         f = self.facing(t)
-        if target is not None:
+        goc = {k: p.get(k, d) for k, d in (('lookx', 0.), ('looky', 0.), ('yaw', .36))}
+        cu = self.scene.d.get('luat') == 1                 # phim đã chấm theo bản lõi trước: chỉ tính hướng nhìn cuối
+        looks = [q for q in self.looks if q[0] <= t + 1e-6][-1:] if cu else self.looks
+        if cu:
+            p['mieng_cu'] = 1.
+            looks = [q for q in looks if q[1] is not None]
+        for t0, target in looks:                           # nối tiếp từng hướng nhìn: hướng mới đi từ hướng đang nhìn, không giật về dáng gốc
+            if t0 > t + 1e-6:
+                break
+            if target is None:                             # thôi nhìn: về hướng của dáng gốc
+                for k, v in goc.items():
+                    p[k] = lerp(p.get(k, v), v, ease((t - t0) / .4))
+                continue
             if isinstance(target, str) and target in self.scene.actors:
                 other = self.scene.actors[target]
                 dx, dy = other.x_at(t) - self.x_at(t), (other.y - other.h) - (self.y - self.h)
@@ -370,7 +388,6 @@ class Actor:
                 dx, dy = 0., 0.
             else:
                 dx, dy = target[0] - self.x_at(t), target[1] - (self.y - self.h * .9)
-            t0 = max(q[0] for q in self.looks if q[0] <= t + 1e-6)
             k = ease((t - t0) / .22)
             ahead = clamp(dx * f / 260., -1.1, 1.1)
             p['lookx'] = lerp(p.get('lookx', 0.), ahead, k)
@@ -672,6 +689,8 @@ class Renderer:
                 tx = self.s.actors[q['look']].x_at(t) if isinstance(q['look'], str) else q['look'][0]
                 p['lookx'] = clamp((tx - x) * f / 260, -1, 1)
                 f = f if q['faces'] else (1 if tx > x else -1)
+            if self.s.d.get('luat') == 1:
+                p['mieng_cu'] = 1.
             S = rig.solve(m['spec'], p, x, m['y'], f, m['scale'])
             if not g.c.quickReject(rig.bounds(S)):
                 rows.setdefault(round(m['v'] * 8), []).append((m, S))

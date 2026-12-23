@@ -18,6 +18,7 @@ class Film:
     notice: str = ''            # dòng ghi hư cấu
     names: dict = field(default_factory=dict)       # {'KE': 'Người kể'} tên hiện trong phụ đề
     score: list = field(default_factory=list)       # nhạc chạy xuyên nhiều cảnh: [dict(id=, t0='S4', t1='S9e-2', gain=0., fade_in=, fade_out=)]
+    luat: int = 2               # 1 = cách nhìn, cách đặt miệng của bản lõi trước; chỉ dùng cho phim đã dựng và đã chấm, để mã vẫn dựng lại đúng MP4 ấy
 
 
 def load(name):
@@ -28,6 +29,8 @@ def load(name):
 def breathe(film):
     """Chừa chỗ cho chuyển cảnh: câu đầu chờ hình cũ tan hết, câu cuối dứt trước khi hình mới vào."""
     for i, sc in enumerate(film.scenes):
+        if film.luat == 1:
+            sc.d['luat'] = 1
         head = film.scenes[i - 1].d['into'] if i else None
         first, last = sc.d['shots'][0], sc.d['shots'][-1]
         if head and first['lines']:
