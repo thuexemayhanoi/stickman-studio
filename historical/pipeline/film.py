@@ -113,6 +113,11 @@ class Timeline:
                                        gain=m['gain'], fade_in=m['fade_in'], fade_out=m['fade_out']))
             for a in d['amb']:
                 t0, t1 = c.when(a['t0'] or 0.), c.when(a['t1']) if a['t1'] is not None else end
+                over = min(.6, a['fade'] / 2 if isinstance(a['fade'], (int, float)) else .6)     # nền hai cảnh gối nhau: chỗ nối không rơi về im lặng
+                if i and t0 < .05:
+                    t0 -= over
+                if i < len(self.comps) - 1 and t1 > end - .05:
+                    t1 += over
                 q['sfx'].append(dict(id=a['id'], t=round(at + t0, 4), dur=round(t1 - t0, 4), gain=a['gain'], pan=0., fade=a['fade'], bed=True))
             for s in c.sfx:
                 q['sfx'].append(dict(id=s['id'], t=round(at + s['t'], 4), gain=s['gain'], pan=s['pan'], **({'dur': s['dur']} if s['dur'] else {})))

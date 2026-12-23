@@ -374,6 +374,7 @@ class Actor:
             p['lookx'] = lerp(p.get('lookx', 0.), ahead, k)
             p['looky'] = lerp(p.get('looky', 0.), clamp(-dy / 420., -.9, .9), k)
             p['yaw'] = lerp(p.get('yaw', .36), .5 if ahead > .5 else .05 if ahead > -.5 else -.35, ease((t - t0 - .06) / .4))
+        self.react(p, t, seed)
         alive = motion.life(seed, t)
         for k, v in alive.items():
             p[k] = p.get(k, rig.REST[k]) + v
@@ -393,7 +394,44 @@ class Actor:
             if got:
                 (x, y), _, k = got
                 p[side + 'x'], p[side + 'y'], p[side + 'w'] = lerp(p[side + 'x'], x / S.h, k), lerp(p[side + 'y'], -y / S.h, k), lerp(p[side + 'w'], 1., k)
+                reach = math.dist((x, y), S.pts['sh_' + side]) / S.h          # tai ở sát vai: rút ngắn bắp tay theo phối cảnh để bàn tay vẫn tới ống
+                up, fore = S.b['upper'], S.b['fore']
+                p[side + 'k'] = lerp(p[side + 'k'], 1 - clamp(up * (1 - p[side + 'k']), fore - reach * .92, fore + reach * .92) / up, k)
         return p, vis, opened
+
+    def react(self, p, t, seed):
+        """Lớp diễn tự nhiên cộng thêm vào tư thế: người nói đưa thân và tay rảnh theo nhịp câu, người nghe ngả tới rồi gật nhẹ khi câu sắp hết."""
+        def pulse(t0, dur):
+            u = (t - t0) / dur
+            return math.sin(math.pi * u) ** 1.4 if 0 < u < 1 else 0.
+        if p.get('lid', 1.) < .3 or any(a - .2 < t < b + .3 for a, b, *_ in self.legs):
+            return                                                          # đang ngủ, đang đi: giữ nguyên
+        p['rx'] = p.get('rx', 0.) + .006 * motion.noise(f'w{seed}', t, .21)
+        busy = any(t0 <= t < t0 + o.get('dur', motion.info(c)['dur']) for t0, c, o in self.gestures)
+        held = self.last(self.holds, t, {})
+        for q in self.talk:
+            if not q['t0'] - .1 < t < q['t1'] + 1.:
+                continue
+            n = max(1, round((q['t1'] - q['t0']) / 1.45))
+            for i in range(n):
+                r = motion.hash_unit(f"{seed}{q['t0']:.2f}{i}")
+                b = pulse(q['t0'] + (i + .25 * r) * (q['t1'] - q['t0']) / n, 1.) * (.6 + .4 * r)
+                p['lean'] += 2.3 * b
+                p['roll'] = p.get('roll', 0.) + 2.2 * b * (1 if r > .5 else -1)
+                for side in 'nf':
+                    if not busy and not held.get(side) and p.get(side + 'w', 0.) < .5 and (n > 1 or side == 'f'):
+                        k = b if (side == 'n') == (i % 2 == 0) else .35 * b
+                        p[side + '1'] += 8. * k
+                        p[side + '2'] += 17. * k
+        for other in self.scene.actors.values():
+            if other is self:
+                continue
+            for q in other.talk:
+                if not q['t0'] < t < q['t1'] + .6:
+                    continue
+                p['lean'] += 1.3 * ease((t - q['t0'] - .2) / .5) * ease((q['t1'] + .5 - t) / .5)
+                if q['t1'] - q['t0'] > .9 and motion.hash_unit(f"g{seed}{q['t0']:.2f}") < .65:
+                    p['head'] += 5. * (pulse(q['t1'] - .35, .42) + .6 * pulse(q['t1'] + .02, .36))
 
     def at_ear(self, S, side, t):
         """(điểm nắm, góc xoay, độ khóa 0..1) của ống nghe áp tai: ống theo đầu, tay theo ống. Khóa dần sau `tai` giây kể từ lúc cầm."""
@@ -403,9 +441,10 @@ class Actor:
         if wait is None:
             return None
         lock = 1. if t0 < 0 else ease((t - t0 - wait) / .4)
-        ear, rot = S.face(-84., 2.)[0], S.roll - 103. * S.f
+        ear, rot = S.face(-90., -4., 1.13)[0], S.roll - 116. * S.f
         u = S.f * math.cos(math.radians(rot)), S.f * math.sin(math.radians(rot))        # từ ống nói lên loa tai
-        return (ear[0] - 36 * u[0], ear[1] - 36 * u[1]), rot, lock
+        dip = .55 * S.h * lock * (1 - lock) if lock < 1 else 0.                          # đưa ống vòng dưới cằm lên tai, không quét ngang mắt
+        return (ear[0] - 27 * u[0], ear[1] - 27 * u[1] + dip), rot, lock
 
     def skeleton(self, t):
         p, vis, opened = self.pose(t)
@@ -585,15 +624,19 @@ class Renderer:
             face = rnd.choice(q['faces']) if q['faces'] else rnd.choice((-1, 1))
             out.append(dict(x=x, tall=rnd.uniform(.94, 1.05), y=lerp(q['y0'], q['y1'], v) + rnd.uniform(-4, 4), scale=lerp(q['s0'], q['s1'], v), v=v,
                             base=rnd.choice(q['bases']), face=face, seed=f"{q['seed']}{j}", off=rnd.uniform(0, 9), emo=rnd.choice(q['emo']) if q['emo'] else None))
+        if not q['drift']:
+            spread(out, q)
         # chia mẫu người theo thứ tự trái sang phải, hết một lượt mới lặp lại: không ai đứng cạnh bản sao của mình
-        deck, last = [], []
+        deck, last, seen = [], [], {}
         for m in sorted(out, key=lambda m: m['x']):
             if not deck:
                 deck = rnd.sample(q['chars'], len(q['chars']))
             pick = next((c for c in deck if c not in last), deck[0])
             deck.remove(pick)
             last = [*last, pick][-min(2, len(set(q['chars'])) - 1):] if len(set(q['chars'])) > 1 else []
-            spec = dict(get(pick)())
+            spec, seen[pick] = dict(get(pick)()), seen.get(pick, -1) + 1
+            if seen[pick]:
+                spec = revary(spec, f"{pick}{seen[pick]}")
             spec['build'] = {**spec.get('build', {}), 'h': spec.get('build', {}).get('h', 1.) * m['tall']}
             m.update(spec=spec, chr=pick)
         out.sort(key=lambda m: m['y'])
@@ -757,8 +800,19 @@ class Renderer:
         ear = a.at_ear(S, side, t)
         if ear:
             (x, y), to_rot, k = ear
+            q = math.radians(to_rot)
+            ex, ey = x + 27 * S.f * math.cos(q), y + 27 * S.f * math.sin(q)
+            far = math.hypot(ex - ha[0], ey - ha[1])
+            if k > .99 and 8 < far:                      # tay chưa tới đúng chỗ nắm: xoay ống cho thân ống đi qua lòng bàn tay, không bao giờ rời tay
+                ux, uy = (ex - ha[0]) / far, (ey - ha[1]) / far
+                x, y, to_rot = ex - 27 * ux, ey - 27 * uy, math.degrees(math.atan2(uy * S.f, ux * S.f))
             at = lerp(ha[0], x, k), lerp(ha[1], y, k)
             turn = rot + ((to_rot - rot + 180) % 360 - 180) * k
+            hung = item[1].get('tu')
+            if hung:                                    # vừa nhấc khỏi máy: ống từ chỗ treo dọc theo vào tay
+                q = ease((t - max(v for v, _ in a.holds if v <= t + 1e-6)) / .4)
+                at = lerp(hung[0], at[0], q), lerp(hung[1], at[1], q)
+                turn = lerp(-90. * S.f, turn - 360 * round((turn + 90. * S.f) / 360), q)
             move = ha, rot, at, turn, S.f
         to = None if isinstance(item, str) else item[1].get('day_toi')
         if to is None:
@@ -824,9 +878,62 @@ class Renderer:
                 g.text(q['s'], q['x'], q['y'], q['size'], q['c'], a, q['style'], q['align'], q['spacing'])
 
 
+def spread(members, q, least=116.):
+    """Giãn người trong đám đông theo chiều ngang để không ai úp mặt vào ai. Giữ thứ tự và giữ khoảng trống của vai chính."""
+    lo, hi = q['gap'] or (q['x1'], q['x1'])
+    zones = ((q['x0'], lo - 10), (lo, hi), (hi + 10, q['x1'])) if q['gap'] else ((q['x0'], q['x1']),)
+    for a, b in zones:
+        row = sorted((m for m in members if a <= m['x'] <= b or (a == q['x0'] and m['x'] < a) or (b == q['x1'] and m['x'] > b)), key=lambda m: m['x'])
+        for m in row:
+            m['x'] = min(max(m['x'], a), b)
+        if len(row) < 2:
+            continue
+        gap = min(least * (q['s0'] + q['s1']) / 2, (b - a) / (len(row) - 1))
+        for p, m in zip(row, row[1:]):
+            m['x'] = max(m['x'], p['x'] + gap)
+        if row[-1]['x'] > b:
+            row[-1]['x'] = b
+            for p, m in zip(row[-2::-1], row[:0:-1]):
+                p['x'] = min(p['x'], m['x'] - gap)
+
+
+HAIRY = ('hair', 'shaggy', 'beard', 'stache', 'brow', 'bald', 'bun', 'braid', 'wig')
+
+
+def revary(spec, seed):
+    """Người thứ hai cùng mẫu trong một đám đông: đổi màu vải và tóc, đầu và thân khác chút. Chỉ để đám đông bớt trùng, không phải tài sản mới."""
+    import colorsys
+    import random
+    rnd = random.Random(seed)
+    turn, lum, sat = rnd.choice((-1, 1)) * rnd.uniform(.05, .13), rnd.uniform(.74, 1.22), rnd.uniform(.7, 1.05)
+
+    def dye(c):
+        r, g, b = (int(c[i:i + 2], 16) / 255 for i in (1, 3, 5))
+        h, li, s = colorsys.rgb_to_hls(r, g, b)
+        if s < .10 or li > .86 or li < .12:
+            return c
+        h += turn * (3. if s > .38 else 1.)              # vải nhuộm đậm đổi hẳn màu, vải thô chỉ ngả sắc
+        return '#%02x%02x%02x' % tuple(round(255 * clamp(v)) for v in colorsys.hls_to_rgb(h % 1, clamp(li * lum, .1, .8), clamp(s * sat)))
+
+    def walk(v):
+        if isinstance(v, str):
+            return dye(v) if re.fullmatch('#[0-9a-fA-F]{6}', v) else v
+        if isinstance(v, dict):
+            return {k: walk(x) for k, x in v.items()}
+        return type(v)(walk(x) for x in v) if isinstance(v, (list, tuple)) else v
+    out = dict(spec)
+    for k in ('sleeve', 'trouser'):
+        if k in out:
+            out[k] = walk(out[k])
+    out['wear'] = [(slot, fn, opt if any(w in fn.__name__ for w in HAIRY) else walk(opt)) for slot, fn, opt in spec.get('wear', ())]
+    b = spec.get('build', {})
+    out['build'] = {**b, 'head': b.get('head', .113) * rnd.uniform(.95, 1.05), 'wide': b.get('wide', .95) * rnd.uniform(.93, 1.06), 'nose': b.get('nose', 1.) * rnd.uniform(.8, 1.2)}
+    return out
+
+
 def _held(item, more, move=None):
     pid, opts = (item, {}) if isinstance(item, str) else item
-    opts = {k: v for k, v in opts.items() if k not in ('day_toi', 'tai')} | more
+    opts = {k: v for k, v in opts.items() if k not in ('day_toi', 'tai', 'tu')} | more
 
     def fn(g):
         g.c.save()

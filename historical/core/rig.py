@@ -404,8 +404,10 @@ def lit_group(g, box, h, chest, paint_fn):
     m = c.getTotalMatrix()
     dev = m.mapRect(box)
     clip = c.getDeviceClipBounds()
-    x0, y0 = max(clip.left(), math.floor(dev.left())), max(clip.top(), math.floor(dev.top()))
-    x1, y1 = min(clip.right(), math.ceil(dev.right())), min(clip.bottom(), math.ceil(dev.bottom()))
+    w = max(1.2, h * .0062 * m.getScaleX())
+    pad = math.ceil(w) + 2 if L.rim_strength > .02 else 0       # vẽ dư ra ngoài khung: chỗ hình bị mép khung cắt không được tính là ven sáng
+    x0, y0 = max(clip.left() - pad, math.floor(dev.left())), max(clip.top() - pad, math.floor(dev.top()))
+    x1, y1 = min(clip.right() + pad, math.ceil(dev.right())), min(clip.bottom() + pad, math.ceil(dev.bottom()))
     if x1 - x0 < 2 or y1 - y0 < 2:
         return
     surf = skia.Surface(x1 - x0, y1 - y0)
@@ -425,7 +427,6 @@ def lit_group(g, box, h, chest, paint_fn):
     img = surf.makeImageSnapshot()
     if L.rim_strength > .02:
         # ven sáng: phần hình không bị chính nó che khi dời về phía khuất
-        w = max(1.2, h * .0062 * m.getScaleX())
         edge = skia.Surface(x1 - x0, y1 - y0)
         ec = edge.getCanvas()
         ec.drawImage(img, 0, 0)

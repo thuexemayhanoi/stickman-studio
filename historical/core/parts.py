@@ -610,9 +610,14 @@ def turtleneck(g, S, c='#3f4d5c', h=.060):
 
 def ledger(g, S, c='#7a3b34', page='#eee6d0', k=1.):
     """Sổ kẹp nách tay gần. Đặt ở lớp hat để tay gần đè lên."""
-    x, y = S.trunk(.60, -.030)
-    with g.at(x, y, rot=-14 * S.f):
-        w, h = S.h * .150 * k, S.h * .088 * k
+    a, b = S.pts['sh_n'], S.pts['el_n']                  # kẹp giữa bắp tay và sườn: bìa ló ra trước và sau cánh tay
+    x, y = lerp(a[0], b[0], .72) + S.f * S.h * .012, lerp(a[1], b[1], .72)
+    rot = (math.degrees(math.atan2(b[1] - a[1], b[0] - a[0])) - 90) * .6 + 8 * S.f
+    out = clamp(((b[0] - a[0]) * S.f / S.h - .02) / .05)      # tay vươn ra trước: sổ nằm lại bên sườn, không theo tay lên mặt
+    at = S.trunk(.34, -.030)
+    x, y, rot = lerp(x, at[0], out), lerp(y, at[1], out), lerp(rot, -6. * S.f, out)
+    with g.at(x, y, rot=rot):
+        w, h = S.h * .150 * k, S.h * .104 * k
         g.rect(-w * .5, -h * .5, w, h, c, r=3)
         g.rect(-w * .5 + S.f * w * .03 - (0 if S.f > 0 else -w * .0), h * .26, w * .96, h * .16, page, width=g.width * .6, shade_k=0)
 

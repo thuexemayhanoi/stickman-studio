@@ -63,7 +63,7 @@ Khôi: A lô? Ai đấy? Nói đi, tôi tưởng máy này để trang trí.
 An: Tôi ở Ga 9. Anh ở ga nào?
 Khôi: Ga tôi... biển rơi mất rồi. Chỗ tôi có một trăm ba người với một con vẹt.
 An: Chỗ tôi trăm hai mươi. Không có vẹt.
-Khôi: Vậy bên cô hơn.
+Khôi: Thế thì bên cô hơn rồi.
 ### 5 | Lịch canh đèn | Phòng kỹ thuật | đêm thứ sáu | 95s | hai bóng đèn sáng so le
 Ý: Hai người lập giao ước giữ đèn.
 Hình: An kéo cần cũ, đèn ga cô mờ xuống. Khôi đọc nhịp, đèn sáng lên. Hai nửa khung sáng tối so le như hai người chuyền một cái đèn.

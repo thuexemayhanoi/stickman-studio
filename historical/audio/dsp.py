@@ -201,14 +201,14 @@ def space(x, name, wet=None, sr=SR):
 def line(x, kind='phone', sr=SR):
     """Đường dây cũ: bóp dải, méo hạt than, nén, chút xì chỉ khi có lời. Không trễ, không đuôi."""
     rng = np.random.default_rng(len(x))
-    lo, hi, drive, hiss = {'phone': (330, 3100, 3.2, -43), 'radio': (180, 4300, 2.0, -40)}[kind]
+    lo, hi, drive, hiss, squeeze, order = {'phone': (200, 4600, 1.2, -60, .2, 2), 'radio': (180, 4300, 2.0, -40, .45, 4)}[kind]
     ref = np.sqrt(np.mean(x ** 2)) + 1e-9
-    y = bp(x / ref, lo, hi, 4)
+    y = bp(x / ref, lo, hi, order)
     env = np.sqrt(np.maximum(smooth(y ** 2, 25), 1e-9))
-    y = y / (env ** .45 + .12)                      # nén kiểu đường dây
+    y = y / (env ** squeeze + .12)                      # nén kiểu đường dây
     y = np.tanh(y * drive * .5) + .06 * np.tanh(y * drive * .5) ** 2
     y = bp(y, lo, hi, 2)
-    y = eq(y, [('peak', 1500 if kind == 'phone' else 1100, 4.5, 1.1)])
+    y = eq(y, [('peak', 1500 if kind == 'phone' else 1100, 3. if kind == 'phone' else 4.5, 1.1)])
     crackle = noise(rng, len(x), -3) * undb(hiss) * (1 + (env > .15) * 1.5)
     y = y + bp(crackle, lo, hi, 2) * 3
     return y * ref / (np.sqrt(np.mean(y ** 2)) + 1e-9)
