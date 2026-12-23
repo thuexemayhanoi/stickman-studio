@@ -65,7 +65,7 @@ def may_ao():
        basis='đi gánh: bước ngắn nhún theo nhịp đòn, một tay vịn đầu đòn trước, tay kia đánh dài giữ nhịp')
 def ganh_duong():
     return di(stride=.43, lift=.030, bounce=.026, crouch=.010, dip=.06, lean=5., bend=5., head=-3., arm=34., elbow=10., duty=.60, sway=.18, speed=.56,
-              pose=dict(shrug=.30, nw=1., nx=.240, ny=.772, hn='fist', hf='relax', roll=-.28))
+              pose=dict(shrug=.30, nw=1., nx=.240, ny=.692, hn='fist', hf='relax', roll=-.28))
 
 
 @asset('HC-MOT-069', 'Xúc đất, hất đất, chuyền sọt theo dây người', era='CQ', who='HC-CHR-020', hit=.72, trao=4.62,
@@ -156,7 +156,7 @@ def di_ngay_dem():
 def gac_ngu():
     return lap(8.4, tre=1.7, *[k(0, N(.150, .560, h='fist'), F(.158, .640, h='fist'), chan((-.06,), (.05,)), lean=3, bend=5, neck=7, head=5, lid=.55, brow=.1, rx=0, ry=0, shrug=0, yaw=.36, lookx=0, roll=0, mouth=0, breath=0, fb=-1),
                k(.6, lid=.30, head=8), k(.8, lid=.62, brow=.4, head=4), k(1.4, lid=.0, brow=0, head=10, shrug=-.4, neck=10), k(2.1, breath=1.2, lean=5, rx=.010), k(2.9, breath=-.6, lean=7, bend=11, head=15, mouth=.12, roll=.2),
-               k(3.7, N(.150, .545), F(.158, .625), breath=1.1, lean=10, rx=.034, head=19, neck=13), k(4.45, chan((-.06, 0, 18), (.05,)), N(.150, .520), F(.158, .600), lean=17, bend=17, rx=.062, head=27, neck=19, ry=-.016, mouth=.2, roll=.45, breath=-.4),
+               k(3.7, N(.150, .545), F(.158, .625), breath=1.1, lean=10, rx=.034, head=19, neck=13), k(4.45, chan((-.06, 0, 18), (.05,)), N(.150, .520), F(.158, .600), lean=17, bend=17, rx=.062, head=27, neck=19, lid=0., ry=-.016, mouth=.2, roll=.45, breath=-.4),
                k(4.62, chan((-.06,), (.05,)), N(.150, .585), F(.158, .665), lean=-5, bend=-3, rx=-.022, head=-10, neck=1, lid=1.35, brow=1., ry=.006, shrug=.95, mouth=.34, roll=0, breath=1.4),
                k(4.80, lean=-2, rx=-.012, head=-5), k(5.15, yaw=.85, lookx=.7, mouth=.05, shrug=.6), k(5.55, yaw=-.55, lookx=.5, lid=1.25), k(5.95, yaw=.36, lookx=0, brow=.2, lid=1.05, shrug=.3),
                k(6.4, lean=-3, bend=-4, neck=3, head=-4, shrug=.05, smile=-.25, breath=.6, lid=1.), k(7.3, lid=.95), k(7.7, lid=.50, smile=0, head=2), k(7.9, lid=.8)])

@@ -7,7 +7,7 @@ Sinh tự động bằng `python -m historical.qa.report` từ `qa/evidence/tria
 | Đoạn | SHA-256 | Dài | QA kỹ thuật (máy đo) | Tác nhân QA độc lập | Người duyệt |
 | --- | --- | --- | --- | --- | --- |
 | WW1-01 | `d7017e3b782bf004…` | 215,8 giây | 16/16 | 77/100, không lỗi chặn | **CHỜ NGƯỜI DUYỆT** |
-| CQ-01 | `e68fb8c59e02cd37…` | 212,4 giây | 17/17 | chưa chấm | **CHỜ NGƯỜI DUYỆT** |
+| CQ-01 | `e68fb8c59e02cd37…` | 212,4 giây | 17/17 | 79/100, không lỗi chặn | **CHỜ NGƯỜI DUYỆT** |
 | WW3-01 | `b4e95e201a02cf62…` | 211,9 giây | 16/16 | 78/100, không lỗi chặn | **CHỜ NGƯỜI DUYỆT** |
 
 Điểm của tác nhân là máy chấm: xem khung hình và số đo âm thanh, không nghe được như người. Điểm này chỉ quyết định việc đẩy và hợp nhất mã. Chưa có người duyệt thì chưa đoạn nào được ghi "Đạt".
@@ -16,14 +16,14 @@ Sinh tự động bằng `python -m historical.qa.report` từ `qa/evidence/tria
 
 | Mục | Tối đa | WW1-01 | CQ-01 | WW3-01 |
 | --- | --- | --- | --- | --- |
-| Kể chuyện và nhịp | 20 | 17 | – | 15 |
-| Diễn xuất | 15 | 10 | – | 11 |
-| Nhận ra nhân vật | 10 | 8 | – | 8 |
-| Bối cảnh, ánh sáng, máy quay | 15 | 12 | – | 13 |
-| Bố cục điện thoại | 10 | 8 | – | 7 |
-| Lời và khẩu hình | 10 | 7 | – | 7 |
-| Nhạc, tiếng động, khoảng lặng | 10 | 7 | – | 8 |
-| Nhất quán lịch sử | 10 | 8 | – | 9 |
+| Kể chuyện và nhịp | 20 | 17 | 17 | 15 |
+| Diễn xuất | 15 | 10 | 11 | 11 |
+| Nhận ra nhân vật | 10 | 8 | 8 | 8 |
+| Bối cảnh, ánh sáng, máy quay | 15 | 12 | 12 | 13 |
+| Bố cục điện thoại | 10 | 8 | 8 | 7 |
+| Lời và khẩu hình | 10 | 7 | 7 | 7 |
+| Nhạc, tiếng động, khoảng lặng | 10 | 7 | 8 | 8 |
+| Nhất quán lịch sử | 10 | 8 | 8 | 9 |
 
 ## Benchmark thật trên máy này
 
@@ -82,6 +82,31 @@ Số đo dựng đủ từ đầu, không dùng lại khúc cũ. Không suy từ
 - 40,7 s, nhẹ: Thư gửi tháng Giêng, thư trả lời tới nơi trong tháng Ba: khá gấp cho đường biển hai chiều Pháp – Bắc Kỳ năm 1917.
 
 Cách chấm: Tách khung từ đúng tệp MP4 có mã băm trên. Xem toàn phim ở 1 và 4 khung/giây; xem 6–24 khung/giây ở các chỗ khoác áo, đi vòng bàn, hạ thư, mở và đóng cửa, đặt tay lên vai, trao thư, cất thư, đóng dấu, chuyển cảnh đen; so khung liền kề toàn phim bằng máy để tìm chỗ nhảy hình rồi xem lại bằng mắt các chỗ nghi. Xem cỡ 640 điểm ảnh cho điện thoại. Âm thanh chỉ đo, không nghe được: độ to, lời so với nền theo từng câu, thời điểm va chạm, quãng không nhạc, heard.json. Vì vậy điểm lời và âm là tạm, cần người nghe. QA kỹ thuật của máy ghi riêng, không cộng vào điểm. Chờ người duyệt.
+
+### CQ-01
+
+- 28,1 s, vừa: Mặc bước qua kho ngay trên đống bao thóc (28.1-29.4, khung 28.5): giày vẽ đè lên lớp bao dưới cùng và cao hơn đáy đống bao, trông như giẫm lên bao hoặc đi xuyên qua bao; ở bề ngang 640 vẫn thấy. Không xếp lỗi chặn vì nhân vật nhỏ, chân không bị bao che hay cắt. Gợi ý: hạ đường đi xuống thấp hơn đáy đống bao hoặc dời đống bao ra sau.
+- 129,2 s, vừa: Vẫn còn quay người bằng lật gương trong đúng một khung: Khuyến 129.20-129.25, người mẹ địu con 10.28-10.32, chú vác thừng 74.29-74.33 (cuộn thừng nhảy sang vai kia), đầu Mặc 35.91-35.95. Gợi ý: thêm 2-4 khung quay, đầu quay trước, giữ cuộn thừng đúng vai.
+- 47,0 s, vừa: Hứa đứng gần như yên và nhắm mắt lâu ngay khi đang nói (41.6-42.7, 47.3-48.8, 50.0-51.1), đúng những câu nặng nhất của ông. Gợi ý: mở mắt nhìn Mặc ở chữ chốt, thêm một cử động tay hoặc đầu.
+- 95,5 s, vừa: Váy bà Lựu khi ngồi giờ là khối liền nhưng cứng như hộp: cảnh ăn 88.5-109 mép trên và gấu cắt thẳng, có khe nhọn giữa hông và gối, hông cao hơn chiếu nên đọc ra ngồi xổm; cảnh quỳ 163.5-181 cạnh trước váy cắt thẳng đứng, sau cạnh ấy lòi ra hai mẩu tròn tối (khung 176.0), váy che một đầu thẻ và gối Mặc. Gợi ý: bo cong phần gối, cho váy phủ xuống sàn.
+- 138,0 s, nhẹ: Khuyến giữ nguyên một dáng và nhìn về phía Mặc suốt lúc bà Lựu nói với anh (137.7-143.3); tới sau cắt cảnh 143.4 mới quay lại.
+- 13,2 s, nhẹ: Người mẹ địu con đang quay trái (13.0), sau cắt cảnh lại quay phải (13.2), rồi gần như yên tới khoảng 22 giây.
+- 34,0 s, nhẹ: Đầu nghiêng quá mức so với cổ: Hứa 34.05 và 123.0 (đầu gần nằm ngang), bà Lựu 105.3-105.9 (khăn xô, lộ mảng tóc xám).
+- 3,0 s, nhẹ: Trong hàng người mở đầu có hai ông cụ cùng một mẫu, chỉ khác màu áo và gậy, đứng cách nhau hai người (khung 3.0); dễ nhận ra là bản sao.
+- 53,1 s, nhẹ: Vòng chuôi dao chạm cằm Mặc khi khắc (khung 53.15); chỉ là nét chồng 2D.
+- 64,7 s, nhẹ: Cận khắc: vết khía sáng đã có sẵn trên thẻ từ khung đầu 64.66, lưỡi dao tới khoảng 65.0 mới chạm. Thẻ nằm phẳng trên mặt gỗ ở cận này trong khi các cảnh rộng trước và sau đều đặt trên đùi.
+- 73,7 s, nhẹ: Bàn tay người mẹ với tới chọc sát cổ, hàm bà Lựu (73.25-74.3), chưa ra cái vỗ vai. Ở 75.3-76.9 cẳng tay cô dựng thẳng trước mặt khi quệt mắt, bắp tay rất ngắn.
+- 92,0 s, nhẹ: Suốt bữa ăn 88-109 không ai chạm vào bát hay đũa, dù có câu "Cháu ăn đi".
+- 163,1 s, nhẹ: Bà Lựu quỳ xuống giờ đủ chậm (162.7-163.7), nhưng giữa chừng 163.0-163.3 bà chỉ còn chạm đất bằng hai mũi giày, gối và hông treo lưng chừng.
+- 186,9 s, nhẹ: Vệt cong tối mờ ở góc phải dưới (183.5-187.1) to dần khi máy lia, không rõ là quai giỏ hay cành cây; dễ tưởng lỗi hình.
+- 195,3 s, nhẹ: Gậy của Tảo vung ngang ra sau khi em dang tay (195.0-196.4), hút mắt khỏi câu hỏi; ở cảnh cuối 202-212 em không còn gậy.
+- 205,4 s, nhẹ: Hạt thóc giờ rơi đúng từ bàn tay, nhưng tay Tảo tối gần như chìm vào nền và em nhìn thẳng ra người xem thay vì nhìn giỏ hay Mặc; cỡ cảnh rộng nên hành động chốt phim nhỏ trên điện thoại. Gợi ý: sáng viền bàn tay, cho em nhìn xuống giỏ.
+- 110,0 s, nhẹ: Phụ đề ngắt dòng giữa cụm từ: "Ba trăm với ba nghìn chỉ / hơn nhau" (57.11), "Hôm / nay" (110.03), "dậy / sớm" (138.05), "thằng bé / coi kho" (177.13); câu "Số thật mới lạ." (117.06) chỉ hiện 0,92 giây.
+- 94,7 s, nhẹ: Người xem lần đầu có thể không hiểu "Nó đi Trường Bình" là đi trận và không về; ngoài Thạch, không nhân vật nào được gọi tên trong lời.
+- 72,8 s, nhẹ: Máy nghe lại sai nhiều ở 72.80 (CER 0,36), 89.89 (0,30), 146.68 (0,29), 131.81 (0,28), 127.12 (0,24), 61.04 (0,22). Phần lớn là thanh điệu và phụ âm đầu, chưa kết luận là lỗi giọng; cần người nghe lại, nhất là "Ba nghìn!" vì là cú chuyển của truyện.
+- 98,9 s, nhẹ: Một số câu nhỏ hơn mặt bằng lời khoảng 4 dB (RMS -20 đến -21 so với -16 đến -17): 57.11, 94.71, 98.86, 117.06, 144.21, 169.75, 193.77, 199.29. Không bị che, có thể chủ ý nói khẽ, nhưng loa điện thoại dễ hụt; cần người nghe.
+
+Cách chấm: Kiểm sha256 khớp trước khi chấm. Chấm lại từ đầu; phiếu bản b8a12f128e07 chỉ dùng để đối chiếu từng lỗi cũ. Xem gói ảnh rút sẵn (shots, motion, phone), rồi tự rút dải khung từ chính MP4 bằng ffmpeg phủ cả phim (2-24 khung/giây, dày hơn ở chỗ chạm, cầm, khắc, quay người, quỳ, đổ thóc, chuyển cảnh) và khung đơn phóng to. Xem ở bề ngang 640 qua ảnh phone và năm khung tự rút; đọc phụ đề như người xem lần đầu. Phụ đề là luồng rời, không ghi cứng lên hình. Khớp miệng: đối chiếu mức âm với khung ở 8 khung/giây tại bốn đoạn thấy rõ miệng (73.0, 156.2, 174.0, 194.2), lệch thấy được không quá khoảng 0,1 giây. Âm thanh đo bằng máy: ebur128 -15,1 LUFS, LRA 9,7 LU, đỉnh thật -1,4 dBFS; silencedetect -45 dB (lặng 135.5-137.3, 159.3-160.2 và đuôi 211.8-212.4); lời cao hơn tổng nhạc và tiếng động ít nhất 10 dB ở mọi câu (tính từ stems); tiếng đổ thóc 187.3-193.3 RMS -23,0 dB so với câu Tảo ngay sau -20,6 dB; cao độ F0 trung vị từng giọng; heard.json (CER trung bình 0,128, đủ 38 câu). Tôi KHÔNG nghe bằng tai người và không xem phim chạy liên tục, chỉ xem khung và dải khung; điểm lời và âm dựa trên số đo, còn thanh điệu, cảm xúc giọng và nhịp thật cần người nghe, người xem. Khi tra cách viết tên nhân vật có lướt thấy vài dòng mã dựng cảnh, không dùng để chấm. Đây là điểm của tác nhân, không thay điểm của người.
 
 ### WW3-01
 
