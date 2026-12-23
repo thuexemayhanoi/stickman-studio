@@ -31,8 +31,7 @@ Cập nhật khi khép mỗi phiên. Số liệu sống nằm ở `HISTORICAL_40
 
 **WW1-01**
 - CHƯA QUA: bản `ff4664297e43` được 74/100 nhưng có một lỗi chặn (192,46–194,96 s: chân người đưa thư xuyên hòm thư).
-- Mã đã sửa lỗi chặn và các lỗi mức vừa ở `a3452ab`; bản MP4 mới đang dựng lại, chưa có phiếu chấm. Chưa hợp nhất vào `main` cho tới khi bản mới đạt từ 70 điểm và không còn lỗi chặn.
-- Dựng tiếp nếu phiên đứt: `python3 -m historical.pipeline.build WW1-01 --jobs 4`, rồi `python3 -m historical.qa.technical WW1-01`, `python3 -m historical.qa.reviewpack WW1-01`, chấm độc lập.
+- Bản mới `2a25061589eb` (220,17 s) đã dựng lại, kỹ thuật 17/17, đang chờ phiếu chấm độc lập. Chưa hợp nhất vào `main` cho tới khi bản này đạt từ 70 điểm và không còn lỗi chặn.
 
 **CQ-01** (79/100)
 - 28,1–29,4 s: Mặc bước ngay trên đống bao thóc, giày đè lên lớp bao dưới, trông như đi xuyên bao.
