@@ -77,6 +77,14 @@ def _duck(voice, bed, phrases, n, gap, least, most, before, after):
     return curve
 
 
+def _seat(x):
+    """Hạ đỉnh từng câu trước khi trộn, giữ nguyên độ to, để bộ chặn đỉnh tổng gần như không phải làm việc."""
+    was = dsp.lufs(x)
+    y = dsp.compress(x, was + 2, 2.)
+    y = dsp.limiter(y * dsp.undb(was - dsp.lufs(y)), was + 11.5)[0]
+    return y * dsp.undb(was - dsp.lufs(y))
+
+
 def _sound(sfx, s, bed):
     """Một tiếng động đúng độ dài cần. Mã không lặp mà dùng làm nền thì nối nhiều lượt khác hạt giống."""
     seed, dur = s.get('seed', int(s['t'] * 10)), s.get('dur')
@@ -116,7 +124,7 @@ def build(cue_sheet, outdir, *, target=TARGET):
         end = d['t'] + len(x) / SR
         if end > dur + .01:
             warn.append(f"thoại {d['key']} tràn quá cuối {end - dur:.2f}s")
-        y = dsp.space(x * dsp.undb(d.get('gain') or 0), d.get('space', 'room'))
+        y = dsp.space(_seat(x) * dsp.undb(d.get('gain') or 0), d.get('space', 'room'))
         _mix_in(D, dsp.pan(y, d.get('pan') or 0), d['t'])
         spans.append((d['t'], min(end, dur)))
     for a, b in zip(sorted(spans), sorted(spans)[1:]):
@@ -136,9 +144,10 @@ def build(cue_sheet, outdir, *, target=TARGET):
         x = _sound(sfx, s, loop)
         x *= dsp.undb(sfx.trim(s['id']) + (s.get('gain') or 0))
         if loop:
-            x = dsp.fade(x, *[min(s['fade'] if s.get('fade') is not None else .7, len(x) / SR / 2)] * 2)
-        elif s.get('dur'):
-            x = dsp.fade(x, .002, .08)
+            fade = s['fade'] if s.get('fade') is not None else .7            # một số, hoặc [vào, ra]
+            x = dsp.fade(x, *np.minimum(np.broadcast_to(fade, 2), len(x) / SR / 2))
+        else:
+            x = dsp.limiter(dsp.fade(x, .001, .08) if s.get('dur') else x, -9.)[0]     # va chạm gọn lại, không ép cả bản trộn
         if s.get('space'):
             x = dsp.space(x, s['space'])
         _mix_in(B if loop else E, dsp.pan(x, s.get('pan') or 0), s['t'])
