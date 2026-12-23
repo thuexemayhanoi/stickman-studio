@@ -149,6 +149,12 @@ def limb(g, S, a, b_, c, w0, w1, fill, outline=True):
     a, b_, c = S.pts[a], S.pts[b_], S.pts[c]
     q1 = lerp(a[0], b_[0], .55), lerp(a[1], b_[1], .55)
     q2 = lerp(b_[0], c[0], .45), lerp(b_[1], c[1], .45)
+    u, v = (b_[0] - a[0], b_[1] - a[1]), (c[0] - b_[0], c[1] - b_[1])
+    if u[0] * v[0] + u[1] * v[1] < -.42 * math.hypot(*u) * math.hypot(*v):      # gập quá 115 độ: một ống sẽ tự cắt mình, vẽ hai đoạn chồng nhau
+        wm = lerp(w0, w1, .5) * S.h
+        g.limb([a, q1, b_], w0 * S.h, wm, fill, outline)
+        g.limb([b_, q2, c], wm, w1 * S.h, fill, outline)
+        return
     g.limb([a, q1, b_, q2, c], w0 * S.h, w1 * S.h, fill, outline)
 
 
