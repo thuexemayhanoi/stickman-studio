@@ -11,6 +11,7 @@ Kênh tay:   n1 n2 tay gần, f1 f2 tay xa: n1 góc bắp tay từ phương thõ
 Kênh chân:  lnx lny lfx lfy vị trí bàn chân gần/xa; tnp tfp độ nhón (độ)
 Kênh mặt:   brow (−1 cau … +1 nhướn), wry (lệch hai mày: + mày gần nhướn, mày xa cau; miệng nhếch theo), sad (đầu mày trong nhấc lên 0..1), lid (0 nhắm, 1 thường, 1.3 trợn),
             smile (−1..1), mouth (hé 0..1), lookx looky (−1..1), tear (0..1)
+Mặt thêm:   press môi mím lượn sóng, puff má phồng, crinkle nhăn mũi, wink nhắm một mắt (>0 mắt gần, <0 mắt xa); mặc định 0 thì mặt vẽ y như không có kênh
 Kênh rời:   hn, hf: dáng bàn tay 'relax' 'open' 'fist' 'point' 'hold' 'flat', 'so0'…'so5' giơ số ngón đếm được; v: khẩu hình khi nói
 
 build['tilt']: vai gần thấp hơn vai xa (vì đeo nặng), theo H.
@@ -29,7 +30,8 @@ H = 330.
 REST = dict(rx=0., ry=0., lean=2., bend=3., neck=6., head=0., roll=0., yaw=.36, breath=0., shrug=0.,
             n1=6., n2=16., f1=10., f2=18., nx=0., ny=0., nw=0., fx=0., fy=0., fw=0., nk=0., fk=0., nb=0., fb=0.,
             lnx=-.05, lny=0., lfx=.055, lfy=0., tnp=0., tfp=0.,
-            brow=0., wry=0., sad=0., lid=1., smile=0., mouth=0., lookx=0., looky=0., tear=0.)
+            brow=0., wry=0., sad=0., lid=1., smile=0., mouth=0., lookx=0., looky=0., tear=0.,
+            press=0., puff=0., crinkle=0., wink=0.)
 BUILD = dict(h=1., head=.113, neck=.040, torso=.275, thigh=.232, shin=.232, upper=.152, fore=.148,
              shoulder=.068, hip=.05, arm_w=.031, leg_w=.037, hand=.022, foot=.078, hunch=0., belly=0.,
              long=1.06, wide=.95, jaw=.74, eye=1., nose=1., age=0., brow_w=1., lip=1., tilt=0.)
@@ -252,6 +254,10 @@ def head_path(S, drop=0.):
     W, L, J = b['wide'], b['long'], b['jaw']
     pts = [(-.02, L), (.62 * W, .80 * L), (W, .18), (.93 * W + side * .4, -.32), (J * .78 * W + side, -.74 * L - drop * .5),
            (side * 1.4, -L - drop), (-J * .78 * W + side * .6, -.74 * L - drop * .4), (-.93 * W, -.30), (-W, .20), (-.64 * W, .80 * L)]
+    puff = S.p['puff']
+    if puff > .01:                                        # má phồng đẩy viền má ra hai bên, cằm rút lên một chút
+        for i, dx, dy in ((3, .16, -.04), (4, .25, .15), (6, -.25, .15), (7, -.16, -.04)):
+            pts[i] = (pts[i][0] + dx * puff, pts[i][1] + dy * puff)
     return smooth_path([S.skull(*q) for q in pts], True)
 
 
@@ -303,6 +309,8 @@ def draw_head(g, S, spec, viseme=None, opened=0.):
             continue
         rx, ry = r * .200 * b['eye'] * (.35 + .65 * vis), r * .205 * b['eye']
         lid = clamp(p['lid'], 0., 1.35)
+        if p['wink'] * lon < 0:                           # nháy hoặc nheo một mắt: wink > 0 là mắt gần, < 0 là mắt xa
+            lid *= 1 - clamp(abs(p['wink']))
         squint = clamp(p['smile'], 0., 1.) * .22
         with g.at(*q, rot=S.roll):
             if lid < .10:
@@ -344,11 +352,28 @@ def draw_head(g, S, spec, viseme=None, opened=0.):
         g.limb([q0, q1, q2], r * .105 * b['brow_w'], r * .055 * b['brow_w'], spec.get('brow_c', spec.get('hair_c', '#2b2320')), outline=False, shade_k=0)
     if spec.get('eye_in'):
         g.c.restore()
+    cri = clamp(p['crinkle'])
+    if cri > .03:                                         # mũi nhăn: ba nếp ngang sống mũi, hai rãnh kéo từ cánh mũi xuống mép
+        line = shade(skin, -.52)
+        for lat, w in ((3, 6), (-5, 8)):
+            g.curve([S.face(-w, lat - 2)[0], S.face(0, lat + 2.5)[0], S.face(w, lat - 2)[0]], ow * .5, line, cri)
+        for lon in (-1, 1):
+            q, vis = S.face(lon * 26, -26)
+            if vis > .2:
+                g.curve([S.face(lon * 13, -16)[0], S.face(lon * 23, -22)[0], S.face(lon * 27, -34)[0]], ow * .5, line, cri)
+    if p['puff'] > .03:                                   # má phồng: vòng má căng và ửng hai bên miệng
+        for lon in (-40, 40):
+            q, vis = S.face(lon, -33)
+            if vis > .2:
+                k = clamp(p['puff'])
+                g.glow(*q, r * .36, '#e0785f', .42 * vis * k, mode='Multiply')
+                a = 1 if lon > 0 else -1
+                g.curve([S.face(lon * .60, -22)[0], S.face(lon * .60 - a * 6, -34)[0], S.face(lon * .66, -47)[0]], ow * .6, shade(skin, -.45), k)
     # mũi
     q0, vis = S.face(-4, 0)
     yaw = math.sin(math.radians(S.yaw))
-    tip = S.skull(math.sin(math.radians(S.yaw)) * b['wide'] * (1 + .20 * b['nose'] * abs(yaw)) + .02, -.20)
-    base = S.face(-7 if yaw >= 0 else 7, -21)[0]
+    tip = S.skull(math.sin(math.radians(S.yaw)) * b['wide'] * (1 + .20 * b['nose'] * abs(yaw)) + .02, -.20 + .07 * cri)
+    base = S.face(-7 if yaw >= 0 else 7, -21 + 4 * cri)[0]
     if abs(yaw) > .8:
         g.poly([q0, tip, base], skin, outline=False, shade_k=0)
     g.curve([S.face(2, -2)[0], tip, base], ow * .72, shade(skin, -.62))
@@ -361,6 +386,13 @@ def draw_head(g, S, spec, viseme=None, opened=0.):
             if gape < .07:
                 dy = -sm * r * .13
                 press = 1.25 if viseme == 'M' else 1.
+                mim = clamp(p['press'])
+                if mim > .03:                             # môi mím: đường miệng dày, lượn sóng, hai mép ghim chặt
+                    w, a = mw * (1 + .10 * mim), r * .055 * mim
+                    g.curve([(-w, dy), (-w * .52, dy * .2 + a), (0, -dy * .28 - a * .5), (w * .52, dy * .2 + a), (w, dy)], ow * (.9 + .15 * mim), '#4a2226')
+                    for e in (-1, 1):
+                        g.curve([(e * w * 1.0, dy - r * .075 * mim), (e * w * 1.10, dy), (e * w * 1.0, dy + r * .075 * mim)], ow * .6, shade(skin, -.55), mim)
+                    return
                 g.curve([(-mw, dy), (-mw * .5, dy * .25 + r * .01), (0, -dy * .28), (mw * .5, dy * .25 + r * .01), (mw, dy)], ow * .9 * press, '#4a2226')
                 g.line([(-mw * .35, r * .13), (mw * .35, r * .13)], ow * .5, shade(skin, -.38), .7)
             else:
