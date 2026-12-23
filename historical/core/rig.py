@@ -27,7 +27,7 @@ from .draw import INK, clamp, lerp, mix, rgb, shade, smooth_path, tube
 
 H = 330.
 REST = dict(rx=0., ry=0., lean=2., bend=3., neck=6., head=0., roll=0., yaw=.36, breath=0., shrug=0.,
-            n1=6., n2=16., f1=10., f2=18., nx=0., ny=0., nw=0., fx=0., fy=0., fw=0., nk=0., fk=0.,
+            n1=6., n2=16., f1=10., f2=18., nx=0., ny=0., nw=0., fx=0., fy=0., fw=0., nk=0., fk=0., nb=0., fb=0.,
             lnx=-.05, lny=0., lfx=.055, lfy=0., tnp=0., tfp=0.,
             brow=0., wry=0., sad=0., lid=1., smile=0., mouth=0., lookx=0., looky=0., tear=0.)
 BUILD = dict(h=1., head=.113, neck=.040, torso=.275, thigh=.232, shin=.232, upper=.152, fore=.148,
@@ -126,8 +126,8 @@ def solve(spec, pose, x, y, facing=1, scale=1.):
         w = clamp(p[side + 'w'])
         if w:
             target = lerp(ha[0], p[side + 'x'], w), lerp(ha[1], p[side + 'y'], w)
-            # khuỷu luôn trĩu xuống/ra sau
-            el, ha = _ik(sh, target, up, b['fore'], -1 if target[0] >= sh[0] else 1)
+            # khuỷu luôn trĩu xuống/ra sau; kênh nb/fb khóa hẳn một phía (−1 ra sau, +1 ra trước) cho động tác đưa tay qua lại dưới vai, kẻo cẳng tay lật trong một khung
+            el, ha = _ik(sh, target, up, b['fore'], math.copysign(1, p[side + 'b']) if abs(p[side + 'b']) > .01 else -1 if target[0] >= sh[0] else 1)
         P['el_' + side], P['ha_' + side] = el, ha
     for side, off in (('n', -1), ('f', 1)):
         hip = pelvis[0] + off * b['hip'] * .42, pelvis[1]
