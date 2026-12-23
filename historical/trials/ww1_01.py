@@ -81,7 +81,7 @@ def giuong_trong():
     s.shot('AT', at=('giuong', 790, 3.4), dur=4.4, cam='HC-CAM-001')
     s.shot('MCU', on='KEN', lines=[('KEN', 'Người ta bảo sưng phổi. Đi lúc gà gáy.', dict(tone='khẽ')), ('KEN', 'Mà ở đây làm gì có gà.', dict(tone='buồn', wait=.7))], do=[(0, 'KEN', 'look', 'LANH'), ('L1', 'KEN', 'look', (300, 900))])
     s.shot('CU', on='LANH', lines=[('LANH', 'Ca ấy là ca của tôi.', dict(tone='buồn', wait=1.0))], do=[('L0e', 'LANH', 'emo', 'HC-MOT-055')], cam='HC-CAM-001', post=1.2)
-    s.shot('MS', on=['LANH', 'KEN'], lines=[('KEN', 'Ừ. Nhưng nói câu đó với ai bây giờ.', dict(tone='khẽ', wait=.4))], do=[('L0', 'KEN', 'gesture', 'HC-MOT-043'), ('L0e', 'LANH', 'gesture', 'HC-MOT-041')], post=1.6)
+    s.shot('MS', on=['LANH', 'KEN'], lines=[('KEN', 'Ừ. Nhưng nói câu đó với ai bây giờ.', dict(tone='khẽ', wait=.4))], do=[('L0', 'KEN', 'gesture', 'HC-MOT-043'), ('L0e', 'LANH', 'gesture', 'HC-MOT-041')], post=2.4)
     s.amb(A['gio_van'], -1)
     s.quiet(0., 'S2')
     return s
@@ -96,7 +96,7 @@ def ken_khong_thoi():
     s.shot('FS', on=['LANH', 'KEN'], cam='HC-CAM-001', lines=[('KEN', 'Tôi thổi cho người chết ba mươi năm. Chưa ai thuê tôi thổi cho người chết giả vờ sống.', dict(wait=1.0))], do=[('L0+2', 'KEN', 'look', 'LANH')])
     s.shot('CU', on='LANH', lines=[('LANH', 'Bà cụ chỉ có mỗi anh ấy.', dict(tone='khẽ', wait=.5))], cam='HC-CAM-001')
     s.shot('CU', on='KEN', over='LANH', lines=[('KEN', 'Thế bao giờ anh cho bà ấy hết có?', dict(wait=.4))], do=[(0, 'KEN', 'look', 'LANH'), (0, 'KEN', 'emo', 'HC-MOT-061')])
-    s.shot('MCU', on='LANH', lines=[('LANH', 'Hết chiến tranh.', dict(tone='buồn', wait=1.1))], do=[(0, 'LANH', 'look', (980, 860)), ('L0', 'LANH', 'look', (1500, 500))], cam='HC-CAM-001', post=1.6)
+    s.shot('MCU', on='LANH', lines=[('LANH', 'Hết chiến tranh.', dict(tone='buồn', wait=1.1))], do=[(0, 'LANH', 'look', (980, 860)), ('L0', 'LANH', 'look', (1500, 500))], cam='HC-CAM-001', post=2.6)
     s.amb(A['gio_van'], -1).amb(A['xuong_xa'], -8)
     s.quiet('S2', 'S3+1.2')
     return s
@@ -115,7 +115,7 @@ def kiem_duyet():
     s = Scene('S7', 'Hai tờ cùng tên', bg='HC-BG-004', look='ww1_van_phong', space='office')
     s.cast('DUYET', DUYET, x='ban-40', y=805, face=1, base='HC-MOT-005', vox=V['DUYET'], name='Viên kiểm duyệt', hold={'f': 'HC-PRP-002'})
     s.prop('HC-PRP-004', 'ban+150', z=14)
-    s.shot('WS', on='DUYET', dur=4.4, cam='HC-CAM-001')
+    s.shot('WS', on='DUYET', dur=5.4, cam='HC-CAM-001')
     s.text('Phòng kiểm duyệt thư, Marseille', .8, 'S1-.2', x=110, y=880, size=58, align='left', c='#efe2c8', plate=.4)
     s.shot('MCU', on='DUYET', lines=[('DUYET', 'Chết ngày hai mươi tư. Viết thư ngày hai mươi chín.', dict(wait=.4))], do=[(0, 'DUYET', 'emo', 'HC-MOT-061'), (0, 'DUYET', 'look', (980, 760))], post=.6)
     s.shot('ECU', on='DUYET', dur=4.8, do=[(.8, 'DUYET', 'look', (1300, 300)), (0, 'DUYET', 'emo', 'HC-MOT-062')], cam='HC-CAM-001')

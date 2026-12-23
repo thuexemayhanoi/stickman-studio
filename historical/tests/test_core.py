@@ -99,6 +99,13 @@ class Stage(unittest.TestCase):
         with self.assertRaises(KeyError):
             Compiled(Scene('T3', '', bg='HC-BG-901').cast('A', 'HC-CHR-901', x='khongco').shot('MS', on='A', dur=1.).d)
 
+    def test_no_one_stands_next_to_their_copy(self):
+        s = scene().crowd(['HC-CHR-901', 'HC-CHR-902'], 9, 100, 1800, 850, 880, ['HC-MOT-901'], seed=3)
+        r = Renderer(Compiled(s.d), SMALL)
+        row = [m['chr'] for m in sorted(r.crowd_members(0, s.d['crowds'][0]), key=lambda m: m['x'])]
+        self.assertEqual(len(row), 9)
+        self.assertTrue(all(a != b for a, b in zip(row, row[1:])), row)
+
     def test_transition_starts_and_ends_on_its_pictures(self):
         from historical.core.draw import Pen
         r = Renderer(Compiled(scene().d))

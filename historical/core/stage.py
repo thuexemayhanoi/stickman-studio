@@ -582,12 +582,20 @@ class Renderer:
             if q['gap'] and q['gap'][0] < x < q['gap'][1] and v > .3:
                 side = -1 if x - q['gap'][0] < q['gap'][1] - x else 1
                 x = (q['gap'][0] if side < 0 else q['gap'][1]) + side * rnd.uniform(10, 90)
-            chr_ = q['chars'][(j * 7 + rnd.randrange(len(q['chars']))) % len(q['chars'])]
-            spec = dict(get(chr_)())
-            spec['build'] = {**spec.get('build', {}), 'h': spec.get('build', {}).get('h', 1.) * rnd.uniform(.94, 1.05)}
             face = rnd.choice(q['faces']) if q['faces'] else rnd.choice((-1, 1))
-            out.append(dict(spec=spec, x=x, y=lerp(q['y0'], q['y1'], v) + rnd.uniform(-4, 4), scale=lerp(q['s0'], q['s1'], v), v=v,
+            out.append(dict(x=x, tall=rnd.uniform(.94, 1.05), y=lerp(q['y0'], q['y1'], v) + rnd.uniform(-4, 4), scale=lerp(q['s0'], q['s1'], v), v=v,
                             base=rnd.choice(q['bases']), face=face, seed=f"{q['seed']}{j}", off=rnd.uniform(0, 9), emo=rnd.choice(q['emo']) if q['emo'] else None))
+        # chia mẫu người theo thứ tự trái sang phải, hết một lượt mới lặp lại: không ai đứng cạnh bản sao của mình
+        deck, last = [], []
+        for m in sorted(out, key=lambda m: m['x']):
+            if not deck:
+                deck = rnd.sample(q['chars'], len(q['chars']))
+            pick = next((c for c in deck if c not in last), deck[0])
+            deck.remove(pick)
+            last = [*last, pick][-min(2, len(set(q['chars'])) - 1):] if len(set(q['chars'])) > 1 else []
+            spec = dict(get(pick)())
+            spec['build'] = {**spec.get('build', {}), 'h': spec.get('build', {}).get('h', 1.) * m['tall']}
+            m.update(spec=spec, chr=pick)
         out.sort(key=lambda m: m['y'])
         self.cache[key] = out
         return out

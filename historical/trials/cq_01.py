@@ -139,7 +139,7 @@ def thu_that():
     s.shot('WS', on=['MAC', 'LUU'], lines=[('MAC', 'Hết rồi. Kho hết thóc rồi.', dict(wait=1.2, tone='buồn'))], cam='HC-CAM-018')
     s.shot('CU', on='MAC', lines=[('MAC', 'Những số con treo... con bịa ra cả. Từ hôm đầu tiên.', dict(tone='buồn', wait=.3))], do=[(0, 'MAC', 'look', (900, 950)), ('L0e-.5', 'MAC', 'emo', 'HC-MOT-055')], cam='HC-CAM-001', post=1.6)
     s.shot('MS', on=['LUU', 'MAC'], lines=[('LUU', 'Biết rồi. Biết từ hôm cậu khắc cái khía sâu tay.', dict(wait=1.3))],
-           do=[(.1, 'LUU', 'move', 'cong-105'), ('L0+1.', 'LUU', 'gesture', 'HC-MOT-043'), ('L0+.6', 'MAC', 'look', 'LUU'), ('L0e', 'MAC', 'emo', 'HC-MOT-059'), ('L0e-.7', 'LUU', 'base', 'HC-MOT-008')], post=1.)
+           do=[(.1, 'LUU', 'move', 'cong-105'), ('L0+.2', 'LUU', 'base', 'HC-MOT-008'), ('L0+1.2', 'LUU', 'set', dict(nw=1., nx=.33, ny=.415, hn='flat'), dict(dur=3.4, fade=.6)), ('L0+.6', 'MAC', 'look', 'LUU'), ('L0e', 'MAC', 'emo', 'HC-MOT-059')], post=1.2)
     s.shot('CU', on='MAC', lines=[('MAC', 'Vậy... sao sáng nào bà con cũng đến?', dict(tone='khẽ', wait=.4))], do=[(0, 'MAC', 'emo', 'HC-MOT-055'), (0, 'MAC', 'look', 'LUU')])
     s.shot('MCU', on=['LUU', 'MAC'], cam='HC-CAM-001', lines=[('LUU', 'Sáng nào mở mắt ra cũng nghĩ, phải dậy.', dict(wait=.4)), ('LUU', 'Không thì thằng bé coi kho nó đứng một mình.', dict(wait=.4))], do=[(0, 'LUU', 'look', 'MAC'), (0, 'LUU', 'emo', 'HC-MOT-062')], post=1.3)
     s.amb(A['chim_som'], 0)
