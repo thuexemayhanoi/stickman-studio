@@ -1,0 +1,220 @@
+{
+ "nguoi_cham": "tác nhân chấm độc lập, không phải người làm ra tài sản",
+ "cach": "Chấm lại 34 mã nhân vật, đạo cụ, đạo cụ vũ khí đã sửa sau lượt 1. Xem ảnh tĩnh và khung ghép người.",
+ "luot": 2,
+ "tom_tat": {
+  "so_ma": 34,
+  "tb_luot1": 71.4,
+  "tb_luot2": 78.3,
+  "chan": [],
+  "duoi_70": [
+   "HC-PRP-156"
+  ]
+ },
+ "diem": [
+  {
+   "id": "HC-CHR-067",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Đàn nay có bầu quả lê, cổ gập, trục và dây, đọc ra tì bà ở cả hai hướng và khi ngồi, quỳ. Tay kia cầm gậy, mắt nhắm đúng người mù."
+  },
+  {
+   "id": "HC-CHR-082",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Khăn trùm liền một khối với yếm cổ, hết vẻ râu trắng; chùm chìa khóa đọc rõ ở cỡ nhỏ. Ngồi, quỳ đều gọn."
+  },
+  {
+   "id": "HC-CHR-087",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Ô ôm dọc ngực, cẳng tay vắt qua, đọc rõ hai hướng. Còn nhược: khi ngồi ghế hai tay đưa ra trước mà ô vẫn dính ngực; móc ô sát cằm."
+  },
+  {
+   "id": "HC-CHR-092",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Vạt mũ phủ má, buộc dưới cằm, hết giống tai khỉ; nhìn nghiêng vẫn là vạt mũ. Găng và áo bông đọc rõ."
+  },
+  {
+   "id": "HC-CHR-099",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Khăn vắt chéo ngực, tay tự do, đuôi khăn rủ sau lưng; quỳ không còn đứt gấu váy. Vạt váy khi quỳ hơi vuông như hộp."
+  },
+  {
+   "id": "HC-CHR-100",
+   "diem": 73,
+   "muc": "ổn",
+   "ly_do": "Chăn thành áo choàng mở, vòng vỏ ốc rõ. Còn nhược: ngồi đất (009) mông váy thò thấp hơn bàn chân vài px, ngồi xổm (007) viền chăn gập thành vệt đỏ giữa lưng."
+  },
+  {
+   "id": "HC-CHR-113",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Khăn vắt vai có miếng vá cam làm điểm nhận, tay giơ lên áp tường. Không có tường trong cảnh thì giống đang vẫy tay."
+  },
+  {
+   "id": "HC-CHR-139",
+   "diem": 75,
+   "muc": "ổn",
+   "ly_do": "Tóc đã ra sau vai, cằm thoáng. Còn nhược: nhìn thẳng mặt, mảng tóc phía xa phình và cắt ngang, lệch hẳn với phía gần; quỳ thì vạt áo nhọn như mũi."
+  },
+  {
+   "id": "HC-CHR-148",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Mũ lưỡi trai liền một khối ở mọi hướng, chùm chìa khóa rõ; kiểu 0, 2, 3 ngồi và quỳ đều sạch, kiểu 1 chỉ xem đứng và đi."
+  },
+  {
+   "id": "HC-CHR-157",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Ô treo cẳng tay, cặp ở tay kia, mũ quả dưa rõ. Quỳ và ngồi xổm thì ô nằm ngang dưới đất, thò xa trước mặt: dáng thấp nên bỏ ô."
+  },
+  {
+   "id": "HC-CHR-160",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Ria đủ hai bên, miệng thấy được, râu và khăn xếp đọc rõ cả hai hướng; gậy theo tay ở mọi dáng."
+  },
+  {
+   "id": "HC-PRP-079",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Mặc định là một thuyền có phao buộc dây, đứng chắc trên đất; co=0 cho ba thuyền cùng một mặt cát, không còn chiếc nào lơ lửng. Bản ba thuyền rộng 1450, chỉ dùng cảnh rộng."
+  },
+  {
+   "id": "HC-PRP-092",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Dấu tay trái đủ năm ngón, ngón út cong đúng chi tiết phim, giấy sờn mép; cầm tay hai hướng không che mặt."
+  },
+  {
+   "id": "HC-PRP-106",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Thân đèn, nút đỏ, nửa mặt kính bị che và luồng sáng chúc xuống đều rõ; cầm đúng cả hai hướng."
+  },
+  {
+   "id": "HC-PRP-115",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Dù nhiều múi, dây dù thấy rõ và chụm về khóa trên thùng; bản mắc cây mít và bản nằm đất đều liền mạch."
+  },
+  {
+   "id": "HC-PRP-156",
+   "diem": 69,
+   "muc": "nên sửa",
+   "ly_do": "Đặt đất và đứng yên đã đúng, nhưng đi gánh thật (HC-MOT-068, CQ-03) thì đòn đè ngang miệng và cằm, nhịp thấp che hết miệng, cả hai hướng, thử trên CHR-030 và CHR-002. Sửa: hạ đòn khoảng .06 H ở thế 'vai', hoặc hạ ny của MOT-068 từ .772 xuống quanh .70, hoặc vẽ đòn sau đầu."
+  },
+  {
+   "id": "HC-WPN-039",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Dải mái nhà vuốt thấp dần hai đầu, hết vết cắt đứng; đàn khí cầu neo dây đọc ngay ở cỡ nhỏ."
+  },
+  {
+   "id": "HC-WPN-041",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Tấm ga có sọc, kẹp phơi và dây phơi nên không còn giống tuyết; đoàn xe trùm bạt vẫn là bóng xa."
+  },
+  {
+   "id": "HC-WPN-044",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Vành mũ, quai da có khóa và màu xanh lính cho thấy là mũ sắt lật ngửa làm nồi. Hàng tam giác lót mũ hơi giống răng khi phóng lớn."
+  },
+  {
+   "id": "HC-WPN-049",
+   "diem": 82,
+   "muc": "ổn",
+   "ly_do": "Dáng quỳ và vòng hoa giấy đọc ngay, thân tách nền rõ hơn lượt trước."
+  },
+  {
+   "id": "HC-WPN-051",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Viền sáng tách bạt khỏi nền, cánh quạt thò hai bên đủ gợi thiết bị bay đang ngủ."
+  },
+  {
+   "id": "HC-WPN-052",
+   "diem": 75,
+   "muc": "ổn",
+   "ly_do": "Sọc cảnh báo và chân chạc đọc ra khối chắn, cuộn cáp rõ. Khe tay cầm vẫn làm khối hơi giống va li."
+  },
+  {
+   "id": "HC-WPN-053",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Dây néo trái chạm cọc, dây phải tuột nằm cuộn cạnh cọc, đúng tên; không còn dây dừng giữa trời."
+  },
+  {
+   "id": "HC-WPN-057",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Có giá chữ T, đế và tay chống hông nên đọc là khung giáp trong kho, hết gợi người treo."
+  },
+  {
+   "id": "HC-WPN-059",
+   "diem": 81,
+   "muc": "ổn",
+   "ly_do": "Bảy mũ tách nền rõ, màu khác nhau, đọc được ở cỡ nhỏ."
+  },
+  {
+   "id": "HC-WPN-061",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Ba hình trừu tượng và ô sao trống, không còn dáng súng hay máy sấy; tương phản tốt."
+  },
+  {
+   "id": "HC-WPN-062",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Xe đẩy ba tầng và hộp niêm phong rõ; đơn giản, không lỗi."
+  },
+  {
+   "id": "HC-WPN-068",
+   "diem": 80,
+   "muc": "ổn",
+   "ly_do": "Thân máy sáng, tách nền; mèo và dây leo đọc ngay ở cỡ nhỏ."
+  },
+  {
+   "id": "HC-WPN-074",
+   "diem": 77,
+   "muc": "ổn",
+   "ly_do": "Mũi giáo lộ rõ trên áo có tay và viền lông, hết giống chổi rơm."
+  },
+  {
+   "id": "HC-WPN-083",
+   "diem": 79,
+   "muc": "ổn",
+   "ly_do": "Năm cánh cung cong đều, có dây và chuôi quấn, đọc ra cung treo trên giá dáng đàn hạc."
+  },
+  {
+   "id": "HC-WPN-091",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Bãi triều vuốt nhọn hai đầu, hết khối chữ nhật; thuyền nghiêng và lưới phơi rõ."
+  },
+  {
+   "id": "HC-WPN-097",
+   "diem": 78,
+   "muc": "ổn",
+   "ly_do": "Bó kích rõ, tường có sạn và vết nứt nên ra đất nện hơn, cỡ nhỏ vẫn hơi giống tấm ván. Bản mot=True trên MOT-075: hai tay nắm đúng cán cả vòng, cả hai hướng; lúc gật sâu chân cán thò dưới giày khoảng 5 px."
+  },
+  {
+   "id": "HC-WPN-104",
+   "diem": 75,
+   "muc": "ổn",
+   "ly_do": "Tường răng và lỗ châu mai nay đọc được, sạn và nứt ra đất nện. Còn nhược: quầng đèn để lại dải sáng chữ nhật mờ dọc mép tường giữa."
+  },
+  {
+   "id": "HC-WPN-113",
+   "diem": 76,
+   "muc": "ổn",
+   "ly_do": "Chân đồi vuốt thấp, hết giống ổ bánh; rừng kích có cờ đọc rõ. Kích hơi đều."
+  }
+ ]
+}
