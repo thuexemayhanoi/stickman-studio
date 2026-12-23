@@ -1,8 +1,8 @@
 {
  "film": "WW3-01",
  "mp4_sha256": "b4e95e201a02cf62f1b65fbcc3f9ca75ad06eb488a60d55468c8c276105569db",
- "passed": 16,
- "total": 16,
+ "passed": 17,
+ "total": 17,
  "ok": true,
  "checks": {
   "1920×1080, 24 fps, H.264, yuv420p": true,
@@ -11,6 +11,7 @@
   "tiếng và hình dài bằng nhau": true,
   "không khung đen ngoài ý": true,
   "không đứng hình quá 2,5 giây": true,
+  "không chớp sáng quá 3 lần/giây trên 25% một vùng nhìn": true,
   "giải mã sạch": true,
   "âm lượng −15 ±0,7 LUFS, đỉnh ≤ −1 dBTP": true,
   "ba stem cộng lại đúng bản trộn": true,
@@ -35,6 +36,15 @@
   "freeze": [],
   "lufs": -15.1,
   "true_peak": -1.6,
+  "flash": {
+   "qua": 0.001736111111111111,
+   "sat": 0.020833333333333332,
+   "o10": 0.015151515151515152,
+   "o10sat": 0.09090909090909091,
+   "giay": 98.20833333333333,
+   "max": 3.5,
+   "vuot": []
+  },
   "mix": {
    "lufs": -15.07,
    "true_peak_dbtp": -1.7,

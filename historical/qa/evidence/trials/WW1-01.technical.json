@@ -1,8 +1,8 @@
 {
  "film": "WW1-01",
- "mp4_sha256": "d7017e3b782bf004070ca60cec7d62d2147d7a3fcf4bb3839797c3b2433e7995",
- "passed": 16,
- "total": 16,
+ "mp4_sha256": "ff4664297e439981889bd5e0f7a35213684e5b2b3b88d10e77ecd05930eba17e",
+ "passed": 17,
+ "total": 17,
  "ok": true,
  "checks": {
   "1920×1080, 24 fps, H.264, yuv420p": true,
@@ -11,6 +11,7 @@
   "tiếng và hình dài bằng nhau": true,
   "không khung đen ngoài ý": true,
   "không đứng hình quá 2,5 giây": true,
+  "không chớp sáng quá 3 lần/giây trên 25% một vùng nhìn": true,
   "giải mã sạch": true,
   "âm lượng −15 ±0,7 LUFS, đỉnh ≤ −1 dBTP": true,
   "ba stem cộng lại đúng bản trộn": true,
@@ -23,39 +24,48 @@
   "mọi mã tài sản có biên nhận kiểm": true
  },
  "info": {
-  "duration": 215.833,
-  "planned": 215.833,
-  "frames": 5180,
-  "planned_frames": 5180,
-  "bitrate_mbps": 5.37,
-  "bytes": 144900534,
+  "duration": 218.125,
+  "planned": 218.125,
+  "frames": 5235,
+  "planned_frames": 5235,
+  "bitrate_mbps": 5.34,
+  "bytes": 145644785,
   "video": "h264 1920x1080 24/1 yuv420p bt709",
   "audio": "aac 48000 2ch",
   "black": [],
   "freeze": [],
-  "lufs": -15.1,
-  "true_peak": -1.5,
+  "lufs": -15.0,
+  "true_peak": -1.6,
+  "flash": {
+   "qua": 0.024305555555555556,
+   "sat": 0.08506944444444445,
+   "o10": 0.18181818181818182,
+   "o10sat": 0.5606060606060606,
+   "giay": 146.33333333333334,
+   "max": 6.0,
+   "vuot": []
+  },
   "mix": {
-   "lufs": -15.08,
+   "lufs": -15.02,
    "true_peak_dbtp": -1.7,
    "voice_over_music_db": {
     "median": 14.0,
     "min": 14.0,
     "phrases": 17
    },
-   "stem_sum_error_db": -126.9,
+   "stem_sum_error_db": -125.3,
    "quiet": [
     {
-     "t0": 126.625,
-     "t1": 131.4917,
+     "t0": 127.75,
+     "t1": 132.6167,
      "mix_lufs": -14.0,
      "music_dbfs": -120.0,
      "has_event": true
     },
     {
-     "t0": 148.75,
-     "t1": 152.9583,
-     "mix_lufs": -43.8,
+     "t0": 149.875,
+     "t1": 154.0833,
+     "mix_lufs": -44.9,
      "music_dbfs": -120.0,
      "has_event": true
     }
@@ -114,8 +124,8 @@
     "psnr": {
      "-3": 35.2,
      "-1": 39.0,
-     "0": 40.7,
-     "1": 39.2,
+     "0": 40.8,
+     "1": 39.3,
      "3": 37.3
     },
     "ok": true
@@ -134,35 +144,35 @@
    },
    {
     "line": "S3.02.0",
-    "t": 54.292,
+    "t": 55.417,
     "psnr": {
-     "-3": 32.5,
-     "-1": 34.0,
-     "0": 40.5,
+     "-3": 32.4,
+     "-1": 33.7,
+     "0": 40.6,
      "1": 33.2,
-     "3": 31.6
+     "3": 31.9
     },
     "ok": true
    },
    {
     "line": "S4.02.0",
-    "t": 86.083,
+    "t": 87.208,
     "psnr": {
      "-3": 31.3,
      "-1": 37.6,
      "0": 40.1,
-     "1": 37.5,
+     "1": 37.4,
      "3": 31.1
     },
     "ok": true
    },
    {
     "line": "S5.01.0",
-    "t": 107.875,
+    "t": 109.0,
     "psnr": {
      "-3": 20.9,
      "-1": 22.6,
-     "0": 40.7,
+     "0": 40.3,
      "1": 22.9,
      "3": 20.8
     },
@@ -170,11 +180,11 @@
    },
    {
     "line": "S6.02.0",
-    "t": 125.292,
+    "t": 126.417,
     "psnr": {
      "-3": 27.6,
-     "-1": 31.9,
-     "0": 38.4,
+     "-1": 31.8,
+     "0": 38.3,
      "1": 31.4,
      "3": 27.1
     },
