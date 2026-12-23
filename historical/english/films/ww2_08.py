@@ -227,11 +227,12 @@ def paper_item(g, kind='note', marks=0, desk=False):
         for i in range(12):
             g.rect(-900, -620 + i * 74, 1800, 74, kb.shade('#6b4c38', (.05, -.04, 0, -.08)[i % 4]), outline=False)
             g.line([(-900, -620 + i * 74), (900, -620 + i * 74)], 3, '#432e22', .7)
-        g.poly([(-300, 26), (300, 30), (310, -300), (-290, -300)], '#3a281e', False, alpha=.35)
 
     def sheet(w, h, c='#e6d3a6'):
         r = g.rng(kind)
         p = [(-w / 2, 0), (w / 2, r.uniform(-4, 4)), (w / 2 + r.uniform(-4, 4), -h * .5), (w / 2, -h), (0, -h + r.uniform(-5, 5)), (-w / 2, -h), (-w / 2 + r.uniform(-5, 5), -h * .5)]
+        if desk:
+            g.poly([(x + 9, y + 11) for x, y in p], '#2a1c14', False, smooth=False, alpha=.4)
         g.poly(p, c, width=2.4, smooth=False)
         g.line([(-w / 2 + 6, -h * .5), (w / 2 - 6, -h * .5 + 2)], 1.6, kb.shade(c, -.2), .7)
 
@@ -621,7 +622,7 @@ def s8():
     s.prop('HC-PRP-006', 1060, z=-6, scale=.66)
     s.put('RIVKA', 760, 1, 'sit_table')
     s.put('DAVID', 1060, -1, 'sit_table')
-    s.item([('KE', 'Rivka did have candy. Two pieces. Her father had gone overseas before the war to make candy for a living, and he had sent her a bag from there.')], 'HC-PRP-958', zoom=2., dy=150, y=860)
+    s.item([('KE', 'Rivka did have candy. Two pieces. Her father had gone overseas before the war to make candy for a living, and he had sent her a bag from there.')], 'HC-PRP-958', zoom=2.7, dy=80, y=860)
     s.talk(('RIVKA', 'When he has found a place for us, he will send for me.', dict(emo='tender', to='DAVID', do=s.back())),
            ('DAVID', 'Is there a sea?', dict(emo='HC-MOT-240', to='RIVKA')),
            ('RIVKA', 'There is a sea. And a lighthouse. Come on, we share one.', dict(emo='HC-MOT-052', to='DAVID', act=GIVE)),
@@ -673,7 +674,7 @@ def s12():
     s = rubble('S12', 'Milk', 'ww1_ben_cang')
     s.prop('HC-PRP-102', 930, 930, z=14, the='dat', mo=0, sang=0, scale=1.25)
     s.put('ADAM', 520, 1)
-    s.crowd(['HC-CHR-010', 'HC-CHR-057', 'HC-CHR-138', 'HC-CHR-093'], 5, 1280, 1720, 846, 862, ['stand', 'HC-MOT-001'], faces=-1, seed=5, s0=.9, s1=.98, dim=.1)
+    s.crowd(['HC-CHR-010', 'HC-CHR-057', 'HC-CHR-138', 'HC-CHR-093'], 5, 1280, 1720, 846, 862, ['HC-MOT-016', 'HC-MOT-001'], faces=-1, seed=5, s0=.9, s1=.98, dim=.1)
     s.tell('Then, on the first of December 1950, a man called Adam was digging the foundations of a new house. And his digger went clonk.', 'WS', at=(960, 560, 1.12), sfx=[(6.4, 'HC-SFX-063', 0), (6.4, LID, -2)], do=[(6.6, 'ADAM', 'emo', 'HC-MOT-059')])
     s.shot('MS', on='ADAM', lines=[('ADAM', 'Milk?', dict(wait=1.2))], do=[(0, 'ADAM', 'move', 700, dict(dur=1., gait=SNEAK)), (1.1, 'ADAM', 'look', (930, 860))], post=.7)
     s.shot('WS', at=(1130, 640, 1.45), lines=[('CREW', 'Go on, open it!', dict(wait=.3)), ('CREW', 'Maybe it is gold!', dict(wait=.3))], do=[(0, 'ADAM', 'look', (1300, 640))])
@@ -843,7 +844,7 @@ def s23():
     s.put('ADAM', 1240, -1)
     s.tell('Everyone went home. Adam did not. He had been thinking about the second half of that message.', 'WS', at=(980, 610, 1.3))
     s.shot('MS', on=['ADAM', 'HANNA'], lines=[('ADAM', 'Whoever finds it gets the candy. And a boy like that pays his debts.', dict(wait=.6))], do=[(0, 'ADAM', 'look', (980, 860)), (0, 'ADAM', 'emo', 'HC-MOT-063')], sfx=[(.2, LID, -2), (4.6, COIN, 0)])
-    s.item([('KE', 'It had been under a double layer of newspaper, at the very bottom.')], 'HC-PRP-958', wrapper=False, zoom=2.4, dy=130, y=860)
+    s.item([('KE', 'It had been under a double layer of newspaper, at the very bottom.')], 'HC-PRP-958', wrapper=False, zoom=3., dy=60, y=860)
     s.talk(('ADAM', 'You found the lie. So this is yours.', dict(emo='tender', to='HANNA', act=GIVE, do=s.back())),
            ('HANNA', 'He has kept it since 1941.', dict(emo='HC-MOT-238', to='ADAM', wait=1.)),
            ('ADAM', 'Where is he now?', dict(emo='HC-MOT-056', to='HANNA', wait=.7)),

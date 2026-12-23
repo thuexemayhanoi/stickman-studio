@@ -1,0 +1,353 @@
+{
+ "film": "EN-WW1-01",
+ "mp4_sha256": "f3ba137eac49f9289eed84f89a35c216e23841866f281d94bc52d851beef36b6",
+ "passed": 15,
+ "total": 17,
+ "ok": false,
+ "checks": {
+  "1920×1080, 24 fps, H.264, yuv420p": true,
+  "đủ số khung theo bảng thời gian": true,
+  "thời lượng 12–15 phút": true,
+  "tiếng và hình dài bằng nhau": true,
+  "không khung đen ngoài ý": true,
+  "không đứng hình quá 2,5 giây": true,
+  "không chớp sáng quá 3 lần/giây trên 25% một vùng nhìn": true,
+  "giải mã sạch": true,
+  "âm lượng −15 ±0,7 LUFS, đỉnh ≤ −1 dBTP": true,
+  "ba stem cộng lại đúng bản trộn": true,
+  "bản trộn đạt mốc tự kiểm": true,
+  "SRT UTF-8 đúng khuôn": true,
+  "chữ trên hình không đè phụ đề": false,
+  "máy nhận dạng lại lời: CER trung bình dưới 0,15": true,
+  "khẩu hình khớp tiếng trong ±2 khung ở ít nhất 90% câu": true,
+  "khung trong MP4 trùng bảng thời gian": false,
+  "mọi mã tài sản có biên nhận kiểm": true
+ },
+ "info": {
+  "duration": 784.042,
+  "planned": 784.042,
+  "frames": 18817,
+  "planned_frames": 18817,
+  "bitrate_mbps": 1.81,
+  "bytes": 177553901,
+  "video": "h264 1920x1080 24/1 yuv420p bt709",
+  "audio": "aac 48000 2ch",
+  "black": [],
+  "freeze": [],
+  "lufs": -15.1,
+  "true_peak": -1.5,
+  "flash": {
+   "qua": 0.008680555555555556,
+   "sat": 0.008680555555555556,
+   "o10": 0.07575757575757576,
+   "o10sat": 0.07575757575757576,
+   "giay": 67.66666666666667,
+   "max": 4.0,
+   "vuot": []
+  },
+  "mix": {
+   "lufs": -15.02,
+   "true_peak_dbtp": -1.7,
+   "voice_over_music_db": {
+    "median": 14.7,
+    "min": 14.0,
+    "phrases": 25
+   },
+   "stem_sum_error_db": -132.0,
+   "quiet": [],
+   "warnings": [
+    "stem dialogue đỉnh 1.0 dBFS, đã ghi bằng float"
+   ]
+  },
+  "srt_issues": [],
+  "srt_cues": 220,
+  "text_clash": [
+   {
+    "scene": "S1",
+    "title": "THE HIRED LETTER WRITER",
+    "y": 880,
+    "subtitle": "beside the powder works\nat Angouleme, in France.",
+    "at": 16.41
+   },
+   {
+    "scene": "S1",
+    "title": "A story of the First World War",
+    "y": 968,
+    "subtitle": "January, 1917.",
+    "at": 12.24
+   },
+   {
+    "scene": "S1",
+    "title": "A story of the First World War",
+    "y": 968,
+    "subtitle": "A camp for Vietnamese workers,",
+    "at": 13.67
+   },
+   {
+    "scene": "S1",
+    "title": "A story of the First World War",
+    "y": 968,
+    "subtitle": "beside the powder works\nat Angouleme, in France.",
+    "at": 16.41
+   },
+   {
+    "scene": "S3",
+    "title": "The censor's office, Marseille",
+    "y": 930,
+    "subtitle": "Every letter had a first reader,\nand it was not the mother.",
+    "at": 105.62
+   },
+   {
+    "scene": "S16",
+    "title": "Autumn, 1918",
+    "y": 930,
+    "subtitle": "Then an envelope slipped from his bag,\nin front of everyone.",
+    "at": 451.73
+   },
+   {
+    "scene": "S19",
+    "title": "The influenza winter",
+    "y": 930,
+    "subtitle": "Listen. A debt made of words\nhas to be paid in person.",
+    "at": 514.22
+   },
+   {
+    "scene": "S21",
+    "title": "Marseille, 1919. Before the ship",
+    "y": 930,
+    "subtitle": "He went to meet the man\nwho had read every word.",
+    "at": 562.97
+   }
+  ],
+  "dialogue": {
+   "lines": 158,
+   "cer_mean": 0.008,
+   "doubtful": []
+  },
+  "lipsync": {
+   "lines": 117,
+   "within_2_frames": 115,
+   "median_r": 0.7,
+   "worst": [
+    {
+     "line": "S25.08.0",
+     "r_at_zero": 0.26,
+     "best_lag_frames": -2,
+     "r_best": 0.45
+    },
+    {
+     "line": "S3.02.0",
+     "r_at_zero": 0.33,
+     "best_lag_frames": 1,
+     "r_best": 0.44
+    },
+    {
+     "line": "S3.02.1",
+     "r_at_zero": 0.39,
+     "best_lag_frames": 4,
+     "r_best": 0.6
+    },
+    {
+     "line": "S16.02.0",
+     "r_at_zero": 0.41,
+     "best_lag_frames": -1,
+     "r_best": 0.51
+    },
+    {
+     "line": "S221.01.0",
+     "r_at_zero": 0.43,
+     "best_lag_frames": 0,
+     "r_best": 0.43
+    }
+   ]
+  },
+  "picture_sync": [
+   {
+    "line": "S1.03.0",
+    "t": 27.708,
+    "psnr": {
+     "-3": 32.8,
+     "-1": 37.2,
+     "0": 40.8,
+     "1": 36.9,
+     "3": 32.2
+    },
+    "ok": true
+   },
+   {
+    "line": "S3.02.2",
+    "t": 122.375,
+    "psnr": {
+     "-3": 32.8,
+     "-1": 40.8,
+     "0": 31.4,
+     "1": 28.2,
+     "3": 24.7
+    },
+    "ok": false
+   },
+   {
+    "line": "S8.02.0",
+    "t": 239.125,
+    "psnr": {
+     "-3": 32.8,
+     "-1": 39.6,
+     "0": 35.5,
+     "1": 33.8,
+     "3": 32.8
+    },
+    "ok": false
+   },
+   {
+    "line": "S14.00.0",
+    "t": 380.25,
+    "psnr": {
+     "-3": 31.3,
+     "-1": 39.4,
+     "0": 32.8,
+     "1": 30.8,
+     "3": 28.0
+    },
+    "ok": false
+   },
+   {
+    "line": "S19.03.0",
+    "t": 529.542,
+    "psnr": {
+     "-3": 25.8,
+     "-1": 30.1,
+     "0": 38.4,
+     "1": 32.4,
+     "3": 30.5
+    },
+    "ok": true
+   },
+   {
+    "line": "S23.01.0",
+    "t": 638.0,
+    "psnr": {
+     "-3": 29.8,
+     "-1": 37.2,
+     "0": 39.9,
+     "1": 38.7,
+     "3": 34.4
+    },
+    "ok": true
+   }
+  ],
+  "assets": [
+   "HC-BG-001",
+   "HC-BG-002",
+   "HC-BG-003",
+   "HC-BG-004",
+   "HC-BG-005",
+   "HC-BG-008",
+   "HC-BG-009",
+   "HC-BG-066",
+   "HC-BG-086",
+   "HC-CAM-001",
+   "HC-CAM-002",
+   "HC-CAM-003",
+   "HC-CAM-004",
+   "HC-CAM-005",
+   "HC-CHR-001",
+   "HC-CHR-002",
+   "HC-CHR-003",
+   "HC-CHR-004",
+   "HC-CHR-005",
+   "HC-CHR-007",
+   "HC-CHR-008",
+   "HC-CHR-009",
+   "HC-CHR-010",
+   "HC-CHR-012",
+   "HC-CHR-014",
+   "HC-CHR-085",
+   "HC-CHR-109",
+   "HC-MOT-001",
+   "HC-MOT-003",
+   "HC-MOT-005",
+   "HC-MOT-006",
+   "HC-MOT-008",
+   "HC-MOT-009",
+   "HC-MOT-010",
+   "HC-MOT-011",
+   "HC-MOT-014",
+   "HC-MOT-016",
+   "HC-MOT-017",
+   "HC-MOT-018",
+   "HC-MOT-019",
+   "HC-MOT-022",
+   "HC-MOT-024",
+   "HC-MOT-027",
+   "HC-MOT-035",
+   "HC-MOT-036",
+   "HC-MOT-037",
+   "HC-MOT-041",
+   "HC-MOT-043",
+   "HC-MOT-050",
+   "HC-MOT-051",
+   "HC-MOT-052",
+   "HC-MOT-053",
+   "HC-MOT-054",
+   "HC-MOT-055",
+   "HC-MOT-056",
+   "HC-MOT-057",
+   "HC-MOT-059",
+   "HC-MOT-060",
+   "HC-MOT-061",
+   "HC-MOT-062",
+   "HC-MOT-063",
+   "HC-MOT-064",
+   "HC-MUS-001",
+   "HC-MUS-002",
+   "HC-MUS-004",
+   "HC-MUS-005",
+   "HC-MUS-036",
+   "HC-PRP-001",
+   "HC-PRP-002",
+   "HC-PRP-003",
+   "HC-PRP-004",
+   "HC-PRP-005",
+   "HC-PRP-006",
+   "HC-PRP-012",
+   "HC-SFX-001",
+   "HC-SFX-002",
+   "HC-SFX-004",
+   "HC-SFX-005",
+   "HC-SFX-007",
+   "HC-SFX-009",
+   "HC-SFX-012",
+   "HC-SFX-014",
+   "HC-SFX-017",
+   "HC-SFX-020",
+   "HC-SFX-021",
+   "HC-SFX-026",
+   "HC-SFX-027",
+   "HC-SFX-031",
+   "HC-SFX-040",
+   "HC-SFX-041",
+   "HC-SFX-107",
+   "HC-SFX-110",
+   "HC-SFX-127",
+   "HC-SFX-148",
+   "HC-SFX-157",
+   "HC-VFX-002",
+   "HC-VFX-003",
+   "HC-VFX-014",
+   "HC-VFX-015",
+   "HC-VFX-019",
+   "HC-VFX-021",
+   "HC-VFX-026",
+   "HC-VFX-028",
+   "HC-VFX-029",
+   "HC-VFX-030",
+   "HC-VFX-105",
+   "HC-VFX-107",
+   "HC-VFX-108",
+   "HC-VFX-118"
+  ],
+  "assets_without_receipt": []
+ },
+ "visual_audio_score": null,
+ "human_review": "CHỜ NGƯỜI DUYỆT"
+}

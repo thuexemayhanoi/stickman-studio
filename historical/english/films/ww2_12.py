@@ -488,7 +488,7 @@ def office_table(g, chair=True):
     g.rect(28, -146, 30, 14, '#2b3f63', width=2, r=3)
 
 
-@asset('HC-PRP-990', 'A folded white shirt', era='WW2', basis='made for this film', w=70, h=50, held=True)
+@asset('HC-PRP-996', 'A folded white shirt', era='WW2', basis='made for this film', w=70, h=50, held=True)
 def folded_shirt(g, held=True):
     with g.at(14, 0, rot=-6):
         g.rect(-34, -26, 68, 48, '#f4efe2', width=3, r=5)
@@ -587,10 +587,10 @@ def s4():
 
 def s5():
     s = Sc('S5', 'The old spelling', 'HC-BG-118', 'med_lang_chieu', 'outdoor', bg_opts=dict(doan=1, mua='thu', gio='chieu'))
-    s.prop('HC-PRP-984', 300, 850, z=-30, scale=.94)
+    s.prop('HC-PRP-984', 140, 850, z=-30, scale=.94)
     s.prop('HC-PRP-988', 1000, 896, z=6, flip=True, chair=False)
     s.who('CLERK', 'HC-CHR-125', 1130, -1, 'stand', V['CLERK'], z=-2).who('BENTO', BENTO, 800, 1, 'stand', V['BENTO'])
-    for i, (c, x) in enumerate(((TITO, 640), (NINO, 520), (RED_, 390), (BLUE_, 250))):
+    for i, (c, x) in enumerate(((TITO, 650), (NINO, 540), (RED_, 430), (BLUE_, 320))):
         s.who(f'Q{i}', c, x, 1, 'stand', y=886 + 4 * (i % 2), z=-6)
     s.amb('HC-SFX-118', -4).amb('HC-SFX-108', -8)
     s.place('Three months earlier. The dry northeast of Brazil', t1=5.)
@@ -638,7 +638,7 @@ def s8():
     s.amb(WATER, -10).amb('HC-SFX-108', -10).music('HC-MUS-069', -5, fade_in=1.5, fade_out=2.)
     s.place('1945')
     s.tell("Two years go by. The news never misses a Sunday. But there is more room to sit.", 'WS', at=(960, 560, 1.1))
-    s.tell("When a man doesn't come any more, his hat stays on the hook.", 'MS', at=(300, 660, 2.), cam=SLIDE, post=.6)
+    s.tell("When a man doesn't come any more, his hat stays on the hook.", 'MS', at=(330, 690, 2.9), cam=SLIDE, post=.6)
     s.talk(('BENTO', 'Chico has moved to another branch of the river. Better land. He says: look after my hat.', dict(emo='calm', frame='MCU', act='read')),
            ('NINO', 'A lot of people are moving there.', dict(emo='doubt', to='TITO', frame='MCU')), ('TITO', 'Must be very good land.', dict(emo='sad', to='NINO', frame='CU', tone='quiet', post=1.8)), wide=None, over=False)
     return s.cut('mist')
@@ -647,7 +647,7 @@ def s8():
 def s9():
     s = Sc('S9', 'Shoes that are too big', 'HC-BG-084', 'trung_tinh', 'outdoor', bg_opts=dict(gio='sang'))
     s.who('DORA', DORA, 1150, -1, 'stand', V['DORA']).who('NINO', NINO, 640, 1, 'stand', V['NINO']).who('BOAT', BOATMAN, 1420, -1, 'stand', V['BOAT'], y=880, z=-10).who('TITO', TITO, 480, 1, 'stand', y=890, z=-8)
-    s.prop('HC-PRP-153' if False else CRATE, 1290, 896, z=-4)
+    s.prop(CRATE, 1290, 896, z=-4)
     s.amb(WATER, -5).amb('HC-SFX-111', -14).amb(BIRDS, -9)
     s.place('June 1946')
     s.tell('The boat brings salt, lamp oil, and a woman in shoes that are much too big.', 'WS', at=(960, 560, 1.08), do=[(.4, 'DORA', 'move', 890, dict(dur=4.6, gait='HC-MOT-157'))])
@@ -664,7 +664,7 @@ def s10():
     s.who('DORA', DORA, 760, -1, 'stand', V['DORA']).who('BENTO', BENTO, 1080, -1, 'stand', V['BENTO'])
     s.amb(WATER, -10).amb('HC-SFX-108', -9).music('HC-MUS-069', -6, fade_in=1.5, fade_out=2.)
     s.tell("The shoes were Chico's. He had left his good pair at home, to save them.", 'FS', on='DORA', dx=-120, do=[(1., 'DORA', 'move', 630, dict(dur=3., gait='HC-MOT-157'))])
-    s.tell('The hat was his too.', 'MCU', on='DORA', do=[(.2, 'DORA', 'gesture', 'HC-MOT-185'), (1.1, 'DORA', 'set', dict(chr=DORA_HAT))] if False else [(.2, 'DORA', 'gesture', 'HC-MOT-039')], post=1.2)
+    s.tell('The hat was his too.', 'MCU', on='DORA', do=[(.2, 'DORA', 'gesture', 'HC-MOT-039')], post=1.2)
     s.talk(('BENTO', "He's doing well there, they say.", dict(emo='worried')), ('DORA', 'Who says?', dict(emo='firm', do=[(0, 'DORA', 'face', 1)])), ('BENTO', 'The paper.', dict(emo='afraid', frame='CU', wait=.7)),
            ('DORA', "Then I'd like to hear it read.", dict(emo='firm', frame='MCU', post=.8)), wide=None)
     return s.cut('ink')
@@ -685,7 +685,7 @@ def s11():
     s.shot('WS', on=None, at=(960, 540, 1.), lines=[('BENTO', 'This is a general. Big hat. Small beard.', dict(wait=.6))], post=.7)
     s.talk(('BENTO', 'He has won something.', dict(emo='smile', frame='MCU')), ('BENTO', "No. He's sad. He misses his mother.", dict(emo='sad', frame='CU', tone='sad')), ('BENTO', 'No. He needs rubber.', dict(emo='firm', frame='CU', act='nod', wait=.8)), wide=None, over=False)
     s.tell('The general always needed rubber.', 'WS', at=(900, 600, 1.2), post=.8)
-    return s.cut('lamp') if False else s
+    return s
 
 
 def s12():
@@ -718,7 +718,7 @@ def s13():
     s.shot('WS', on=None, at=(1180, 560, 1.1), lines=[('KE', 'The war had been over for fourteen months.', dict(wait=.5)), ('KE', 'And out in the forest the lamps were lighting up again. It was two in the morning, and the general needed rubber.', dict(wait=.5))], cam=PULL, post=1.4,
            do=[(.3, 'DORA', 'look', (1900, 560)), (.3, 'DORA', 'emo', 'HC-MOT-054')])
     s.music('HC-MUS-019', -4, t0='S4', fade_in=1.5, fade_out=2.)
-    return s.cut('light')
+    return s.cut('lights')
 
 
 def s14():
@@ -750,7 +750,6 @@ def s15():
         if q['id'] == 'HC-PRP-151':
             q['t1'] = 'S2'
     s.prop('HC-PRP-151', 700, 880, z=-30, scale=.92, dua=.6, nam=0., mu=.3, t0='S2')
-    s.tell if False else None
     return s
 
 
@@ -907,7 +906,7 @@ def s27():
     s.amb(WATER, -5).amb('HC-SFX-169', -15)
     s.talk(('BOAT', "Who's paying?", dict(emo='doubt', frame='MCU', to='BENTO')), wide=None)
     s.tell('Bento looked down at his one white shirt.', 'MS', on='BENTO', do=[(.4, 'BENTO', 'look', (870, 800)), (1., 'BENTO', 'gesture', 'HC-MOT-032')], post=.8)
-    s.shot('FS', on=['BENTO', 'BOAT'], lines=[('BOAT', 'Where to?', dict(wait=1.2))], do=[(0, 'BENTO', 'hide', None), (0, 'BARE', 'show', None), (0, 'BOAT', 'hold', {'n': 'HC-PRP-990'}), (.3, 'BOAT', 'emo', 'HC-MOT-052')])
+    s.shot('FS', on=['BENTO', 'BOAT'], lines=[('BOAT', 'Where to?', dict(wait=1.2))], do=[(0, 'BENTO', 'hide', None), (0, 'BARE', 'show', None), (0, 'BOAT', 'hold', {'n': 'HC-PRP-996'}), (.3, 'BOAT', 'emo', 'HC-MOT-052')])
     s.talk(('TITO', 'Where it rains just enough.', dict(emo='smile', to='BOAT', frame='MCU', post=1.2)), wide=None, over=False)
     return s.cut('ripple')
 
@@ -943,7 +942,7 @@ def s29():
     s.talk(('BENTO', 'NO... FISHING.', dict(emo='firm', frame='MS', say='No. . . fishing.', do=[(0, 'BENTO', 'face', -1), (0, 'BENTO', 'look', (640, 660))])), ('BENTO', 'SHOES!', dict(emo='smile', frame='MS', say='Shoes!', do=[(0, 'BENTO', 'face', 1), (.1, 'BENTO', 'look', (1160, 660)), (.2, 'BENTO', 'gesture', 'HC-MOT-030')])),
            ('BENTO', 'BREAD!', dict(emo='smile', frame='MCU', say='Bread!', do=[(0, 'BENTO', 'look', (1480, 520))])), ('DORA', "That's right.", dict(emo='smile', to='BENTO', frame='MCU')),
            ('BENTO', "It's all true. It's a bit dull, though.", dict(emo='doubt', to='DORA', frame='MCU', do=[(0, 'BENTO', 'face', -1)])), ('DORA', 'You get used to it.', dict(emo='smile', to='BENTO', frame='CU', post=1.2)), wide=None, over=False)
-    return s.cut('snow') if False else s.cut('light')
+    return s.cut('lights')
 
 
 def s30():
