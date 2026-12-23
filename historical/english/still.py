@@ -11,6 +11,7 @@ from ..core.stage import Renderer
 from ..pipeline import film as F
 from ..pipeline.build import OUT
 from ..pipeline.rehearse import voices
+from .alive import PUSHED
 
 LIMIT = .0004                                               # như freezedetect trong qa.technical
 
@@ -21,7 +22,7 @@ def look(name):
     for c in tl.comps:
         r = Renderer(c, (480, 270))
         for n, s in enumerate(c.shots):
-            if s['t1'] - s['t0'] < 2.45 or not r.still(s):
+            if s['t1'] - s['t0'] < 2.45 or not (r.still(s) or n in PUSHED.get(name, {}).get(c.d['id'], ())):
                 continue
             a, *rest = (r.frame(t).toarray(colorType=skia.kRGBA_8888_ColorType)[..., :3].astype(np.int16) for t in (s['t0'] + .5, s['t0'] + 1.3, s['t1'] - .25))
             if max(np.abs(a - b).mean() for b in rest) / 255 < LIMIT:

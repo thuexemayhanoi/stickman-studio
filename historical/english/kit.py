@@ -7,6 +7,7 @@
     s.hush('CU', 'LANH', 2.5, emo='sad')
 talk() covers a conversation by itself: opening two-shot, then singles that cut to whoever speaks, eyelines set both ways, back to the two-shot now and then.
 """
+from .alive import PUSHED
 from ..core.stage import Scene
 from ..pipeline.film import Film
 
@@ -100,5 +101,8 @@ class Sc(Scene):
 
 def film(id, title, scenes, voices=None, names=None, score=(), notice='', chapters=()):
     """chapters: [('Name for viewers', 'S1'), ...], first one must be S1, at least 3, each 10 s or longer (YouTube rule)."""
+    for q in scenes:                                        # cảnh cận đồ vật không có gì nhúc nhích: máy tiến nhẹ vào
+        for n in PUSHED.get(id, {}).get(q.d['id'], ()):
+            q.d['shots'][n]['cam'] = q.d['shots'][n]['cam'] or PUSH
     return Film('EN-' + id, title, id.split('-')[0], scenes, voices={'KE': 'EN-01', **(voices or {})}, names={'KE': 'Narrator', **(names or {})}, score=list(score), notice=notice,
                 marks=list(chapters), luat=3, lang='en')
