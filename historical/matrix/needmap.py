@@ -25,6 +25,9 @@ HAND = {
     ('CQ-07', 'Cổng thành đất nện có mái hiên hẹp, vọng lâu gỗ'): 'HC-BG-018',
     ('WW2-06', 'Bếp nhà dân thành lớp học lén'): 'HC-BG-031',
     ('WW3-04', 'Khoang toa ngủ trẻ em có dây phơi và tranh dán'): 'HC-BG-023',
+    ('CQ-05', 'Kích nghi lễ của lính gác hòm, cán quấn vải'): 'HC-WPN-097',
+    ('CQ-06', 'Giá giáo trước huyện đình, chỉ làm nền'): 'HC-WPN-105',
+    ('CQ-07', 'Mộc gỗ xếp chân tường, giáo dựng hàng, không ai dùng'): 'HC-WPN-098',
 }
 STOP = set('và của là có cho với trong trên dưới một hai ba bốn các bộ mẫu cảnh chủ đề tiếng cái kiểu máy đèn người nhỏ lớn cũ mới dáng áo mũ tay để khi về ra vào không theo từ đến'.split())
 
@@ -77,7 +80,8 @@ def update():
                 code, how = near[1], 'soát'
             elif k == 'WPN' and era in ('WW1', 'WW3', 'CQ'):
                 pack = [i for i, (e, _) in core.items() if i.split('-')[1] == 'WPN' and e == era]
-                code, how = max(pack, key=lambda i: (len(words(core[i][1]) & words(n['name'])), i not in used)), 'soát'
+                code = max(pack, key=lambda i: (len(words(core[i][1]) & words(n['name'])), i not in used))
+                code, how = (code, 'soát') if len(words(core[code][1]) & words(n['name'])) > 1 else ('', 'chọn tay')      # không đủ chữ chung thì bỏ trống cho người chọn, đừng đoán: đã từng gán hàng khiên cho 'kích nghi lễ'
                 used.add(code)
             else:
                 pool = [c for c in free[k] if k != 'WPN' or (int(c[-3:]) - 1) // 24 == ['WW1', 'WW2', 'WW3', 'MED', 'CQ'].index(era)]
