@@ -1,0 +1,256 @@
+# MED-08 | Nhà ngoài tường thành
+@logline: Một căn nhà dành cho người bệnh phong ngoài thành sắp bị đóng vì không còn ai bệnh. Những kẻ chạy trốn đang nấp trong đó phải học cách giả bệnh, còn người dạy họ thì cả đời giả vờ khỏe.
+@period: Khoảng năm 1315
+@place: Nhà Thánh Giles, ngoài một thị trấn nhỏ ở miền nam nước Anh
+@premise: Alice trốn một cuộc hôn nhân ép buộc, gõ cửa căn nhà mà không ai dám đến gần. Bên trong là tám người khỏe mạnh có lý do để trốn, và một bà quản nhà rất khó tính.
+@conflict: Điều lệ nói nhà chỉ được giữ khi có người bệnh. Gilbert, người thừa kế khu đất, xin lập đoàn khám. Bị vạch trần thì chín người mất chỗ trốn, mà nếu nhận bệnh thì người nhận sẽ mất cả đời ngoài kia.
+@twist: Bà quản nhà Joan là người bệnh thật duy nhất, giấu bệnh để còn được vào chợ nhìn con trai. Bà công khai nhận bệnh, vì điều lệ chỉ đòi một người bệnh mà không giới hạn bao nhiêu người chăm. Và ông thầy thuốc cấp giấy, người không bao giờ tháo găng trái, chính là người bệnh thứ hai.
+@theme: Tường thành xây để ngăn người bệnh, hóa ra lại che cho người khỏe.
+@fiction: Có thật: ở Anh thời trung cổ có hàng trăm nhà cho người bệnh phong, có đoàn khám gồm giáo sĩ, thầy thuốc hoặc bồi thẩm, có người bị vu oan là bệnh và được tuyên là lành như Peter de Nutle ở Winchester, sách thầy thuốc thế kỷ 14 dặn phải khám rất thận trọng. Ý nghĩ rằng mọi người bệnh đều bị xua đuổi như người chết là hiểu lầm về sau. Bệnh phong ngày nay chữa khỏi được. Hư cấu: nhà Thánh Giles này, Joan, Alice, Tom, Walter, Gilbert, cha Hugh, điều lệ với kẽ hở, và mọi lời thoại.
+@char: Joan | bà quản nhà, 55 tuổi | cao, tạp dề trắng, đi rất cẩn thận, luôn để người khác nhấc nồi | nữ già, nghiêm, hài khô
+@char: Alice | cô gái trốn hôn nhân ép, 22 tuổi | tóc cắt vội, váy cưới nhuộm nâu bằng vỏ cây | nữ trẻ, bướng, tò mò
+@char: Tom | nông nô bỏ trốn, 30 tuổi | to lớn, vụng, sợ gà | nam, thật thà, diễn dở
+@char: Cha Hugh | linh mục trông nhà nguyện, 64 tuổi | lưng còng, ngủ gật khi đang nói, áo vá | nam già, hiền, lơ đãng đúng lúc
+@char: Walter | thầy thuốc trong đoàn khám, 48 tuổi | gọn gàng, cặp da, găng trái không bao giờ tháo | nam trung niên, lạnh, chính xác
+@char: Gilbert | người thừa kế khu đất, 34 tuổi | áo len đắt, sổ tính, luôn đo bước chân | nam trẻ, lịch sự, sốt ruột
+@char: Peter | thợ gốm ở chợ, con trai Joan, 30 tuổi | tay áo xắn, tạp dề đầy đất sét, vai giống mẹ | nam trẻ, càu nhàu mà thương
+@source: S1 | The Mediaeval Hospitals of England (Rotha Mary Clay) | Project Gutenberg | https://www.gutenberg.org/ebooks/50501 | đoàn khám, vụ Peter de Nutle, lời dặn của thầy thuốc, mõ gỗ, điều lệ nhà
+@source: S2 | The Lost Hospitals of London: Leprosaria | Gresham College | https://www.gresham.ac.uk/node/12407 | nhà cho người bệnh phong ngoài thành
+@source: S3 | Living with leprosy in late medieval England | The National Archives (Anh) | https://blog.nationalarchives.gov.uk/living-with-leprosy-in-late-medieval-england | đời sống người bệnh và hồ sơ khám
+@source: S4 | Bài điểm sách về bệnh phong ở Anh trung cổ | The Medieval Review, Indiana University | https://scholarworks.iu.edu/journals/index.php/tmr/article/view/16376 | số nhà cho người bệnh, phản bác nghi lễ coi như người chết
+@fact: Ở Anh từ cuối thế kỷ 11 đến năm 1350 có ít nhất khoảng ba trăm nhà cho người bệnh phong | S4
+@fact: Người bị nghi mắc bệnh được giáo sĩ, thầy thuốc hoặc bồi thẩm khám | S1
+@fact: Peter de Nutle, từng là thị trưởng Winchester, bị vu mắc bệnh và được khám lại, kết luận là lành | S1
+@fact: Guy de Chauliac, thầy thuốc thế kỷ 14, dặn phải rất thận trọng, khám nhiều lần, ai sạch bệnh thì cấp giấy chứng nhận | S1
+@fact: Không có bằng chứng chắc chắn về một thánh lễ coi người bệnh như đã chết | S4
+@need: CHR | Bà quản nhà tạp dề trắng, chìa khóa bên hông
+@need: CHR | Thầy thuốc trung cổ, cặp da, một tay găng
+@need: CHR | Nhóm người trốn, chín dáng khác nhau
+@need: MOT | Tập đi đứng giả bệnh, sai rồi sửa, không giễu
+@need: MOT | Kiểm tra cảm giác bằng lông chim, nhắm mắt
+@need: BG | Nhà Thánh Giles, vườn rau và nhà nguyện nhỏ
+@need: BG | Cổng thành ngày chợ và con đường ở giữa
+@need: PRP | Mõ gỗ ba thanh của người bệnh
+@need: PRP | Cuộn điều lệ có dấu triện và giấy chứng nhận lành
+@need: VFX | Mưa rửa trôi phấn hóa trang trong vườn
+@need: SFX | Mõ gỗ lách cách từ xa, chuông nhà nguyện
+@need: MUS | Đàn vielle và sáo gỗ, điệu nhảy chậm thành điệu ru
+@need: TPL | Mẫu cảnh khám bệnh, ghế đối mặt, ba người chứng
+## HỒI 1 | Trường dạy giả bệnh | Nơi ai cũng sợ là nơi trốn tốt nhất.
+### 1 | Tiếng mõ | Con đường ngoài thành | bình minh sương | 95s | sương mở ra theo tiếng mõ
+Ý: Người ta tránh tiếng mõ. Alice chạy về phía nó.
+Hình: Cô dâu trong váy cưới bẩn chạy trong sương, ba người đàn ông đuổi. Tiếng mõ gỗ lách cách. Ba người khựng lại. Alice đi thẳng tới căn nhà có vườn rau.
+Âm: Mõ gỗ. Chó sủa rồi im.
+Shot: XWS đường sương; ECU mõ gỗ; WS ba người dừng bước
+ĐÁM ĐÔNG: Dừng! Nhà ấy là nhà Thánh Giles đấy!
+Alice: Tôi biết. Tôi đọc được biển.
+ĐÁM ĐÔNG: Thế thì... thế thì ông ấy không lấy cô nữa đâu!
+Alice: Vâng. Nhờ các ông nhắn hộ.
+### 2 | Bà quản nhà | Cổng nhà Thánh Giles | tiếp | 95s | chùm chìa khóa xoay
+Ý: Joan không cho vào ngay. Bà hỏi hai câu.
+Hình: Joan đứng cách đúng năm bước, tay trong tạp dề. Bà hỏi Alice biết làm gì. Sau lưng bà, Tom mang nồi, nhìn trộm.
+Âm: Chìa khóa. Gà.
+Shot: MS hai người qua cổng; MCU Joan; CU váy cưới bùn
+Joan: Cô có nấu ăn được không?
+Alice: Không ạ.
+Joan: Có biết giữ mồm không?
+Alice: ...
+Joan: Được. Vào.
+### 3 | Tám người khỏe | Nhà ăn | trưa | 100s | nắp nồi nhấc lên, hơi nước tan
+Ý: Bí mật của nhà: chẳng ai bệnh cả.
+Hình: Bàn dài. Tám người: nông nô trốn, người hát rong mắc nợ, hai chị em góa, một thầy dòng bỏ dòng, đứa trẻ không ai nhận. Người bệnh cuối cùng, cụ Agnes, mất mùa đông trước, ghế cụ vẫn để trống có cái gối.
+Âm: Thìa bát, chuyện cười. Vielle vui.
+Shot: WS bàn ăn; MCU Alice ngạc nhiên; CU ghế trống có gối
+Alice: Người bệnh đâu ạ?
+Tom: Chúng tôi đây. Từ xa thì chúng tôi bệnh lắm.
+Alice: Còn gần?
+Tom: Gần thì tôi trốn chủ.
+### 4 | Luật của căn nhà | Nhà nguyện | chiều | 90s | con dấu trên cuộn da
+Ý: Điều lệ do ông tổ nhà Gilbert lập. Cài kẽ hở.
+Hình: Cha Hugh mở cuộn điều lệ, đọc tới đâu ngủ gật tới đó. Alice đọc nốt. Đất này thuộc về người bệnh chừng nào còn người bệnh. Dưới nữa là các mục về gà, nến, súp.
+Âm: Da cuộn sột soạt. Ngáy khẽ.
+Shot: ECU con dấu; MCU cha Hugh gật gù; MCU Alice đọc
+Cha Hugh: Nhà này giữ cho... cho...
+Alice: Cho người bệnh, chừng nào còn người bệnh ở. Cha ơi. Cha ngủ rồi.
+Cha Hugh: Cha đang cầu nguyện.
+Alice: Nó còn ghi mỗi người được nuôi bao nhiêu gà. Không ghi bao nhiêu người.
+### 5 | Chỗ trốn có người tới | Sân nhà | sáng | 95s | sợi dây đo đất căng ra
+Ý: Gilbert đến đo đất, rất lịch sự.
+Hình: Gilbert đứng ngoài cổng, khăn che mũi, đếm bước quanh tường, ghi sổ. Ông muốn dựng xưởng giặt len ở con suối. Ông báo sẽ có đoàn khám: nhà không còn người bệnh thì đất về với ông.
+Âm: Bước chân đếm. Bút.
+Shot: WS Gilbert đếm bước; MCU Gilbert; MCU Joan
+Gilbert: Tôi không ghét ai cả, thưa bà. Tôi chỉ thấy khói bếp nhiều quá so với người ốm.
+Joan: Người ốm cũng ăn súp.
+Gilbert: Vâng. Nhưng người ốm ít khi trồng được bắp cải to thế kia.
+### 6 | Bài học đầu tiên | Nhà kho | tối | 110s | chín bóng người tập tễnh trên vách
+Ý: Joan dạy cả nhà giả bệnh. Hài, nhưng bà nổi giận khi họ làm trò.
+Hình: Tom rên rỉ, lết, lè lưỡi. Mọi người cười. Joan không cười. Bà bắt Tom đứng thẳng. Bà dạy những thứ rất nhỏ: nhìn trước khi chạm, thử nước bằng khuỷu tay, không bao giờ đi chân đất.
+Âm: Tiếng cười tắt dần.
+Shot: MS Tom diễn quá; MCU Joan; CU khuỷu tay chạm nước
+Tom: Ôi! Ôi đời tôi!
+Joan: Im. Không ai rên cả. Người ta còn phải nấu cơm.
+Alice: Thế thì diễn thế nào?
+Joan: Diễn như người đang cố không cho ai biết.
+### 7 | Cô ấy biết nhiều quá | Bếp | đêm | 100s | hơi nóng bốc khỏi quai nồi
+Ý: Alice nghi. Joan nhấc nồi nóng không nhăn mặt.
+Hình: Nồi súp sôi trào. Joan nhấc quai bằng tay không, đặt xuống bình thản. Alice nhìn quai nồi đỏ, nhìn mặt bà. Joan nhận ra ánh mắt ấy, giấu tay vào tạp dề, bỗng kêu ái một tiếng, chậm hai nhịp.
+Âm: Súp trào. Chữ ái muộn.
+Shot: ECU tay trên quai nồi; MCU Alice; MCU Joan
+Joan: ... Ái.
+Alice: Bà kêu muộn thế.
+Joan: Già rồi. Cái gì cũng muộn.
+### 8 | Phiên chợ | Chợ thị trấn | sáng thứ bảy | 105s | trứng chuyền tay qua quầy
+Ý: Joan vào chợ mỗi tuần, chỉ để mua một thứ ở một quầy.
+Hình: Joan bán trứng, rồi ghé quầy gốm. Người thợ gốm, Peter, là con trai bà. Anh trách mẹ sống ở cái nhà ấy. Bà mua một cái bát, tuần nào cũng một cái bát. Khi anh nắm tay bà, bà nhìn xuống để biết là anh đang nắm.
+Âm: Chợ rộn. Vielle dịu đi.
+Shot: WS chợ; ECU hai bàn tay và ánh mắt Joan; MCU Alice nhìn từ xa
+Peter: Mẹ về ở với con đi. Ở đấy mãi rồi lây thật thì sao.
+Joan: Mẹ quen ngủ một mình rồi. Bát này bao nhiêu?
+Peter: Năm nay mẹ mua bốn mươi cái rồi đấy.
+Joan: Nhà đông người.
+## HỒI 2 | Đoàn khám | Ba ngày, chín người giả, một người thật.
+### 9 | Ba người chứng | Sân nhà | sáng hè, trời nắng | 100s | cặp da mở ra, lông chim
+Ý: Đoàn khám tới: Walter, cha Hugh được mời làm chứng, Gilbert theo dõi.
+Hình: Walter đặt ghế, lông chim, sổ, nến. Ông nói ngắn, không khinh cũng không thương. Tay trái đeo găng. Cha Hugh ngồi cạnh, ngáp.
+Âm: Khóa cặp. Ruồi trưa.
+Shot: MS bày đồ nghề; ECU găng trái; MCU Walter
+Walter: Thầy dạy tôi, việc này hỏng một chữ là hỏng một đời người. Nên tôi khám ba ngày.
+Gilbert: Ba ngày? Tôi tưởng nhìn là biết.
+Walter: Nhìn mà biết thì ông cựu thị trưởng Winchester đã không bị đồn là phong trong khi khỏe như vâm.
+### 10 | Lông chim | Phòng khám tạm | ngày thứ nhất | 115s | lông chim chạm mu bàn tay
+Ý: Khám Tom. Hài hồi hộp.
+Hình: Tom nhắm mắt, phải nói không thấy gì khi lông chim chạm. Tom rất buồn. Môi giật giật. Cha Hugh ho đè lên tiếng cười. Walter ghi, không ngẩng.
+Âm: Lông chim gần như không có tiếng. Tom nín thở.
+Shot: ECU lông chim; MCU Tom sắp bật cười; MCU cha Hugh ho
+Walter: Có thấy gì không?
+Tom: Không... hí... không ạ.
+Walter: Tôi chưa chạm.
+Tom: À. Thế thì đúng là không.
+### 11 | Mưa | Vườn rau | chiều, trời đổ mưa | 105s | phấn trắng chảy thành sữa trên bùn
+Ý: Mưa rửa trôi hóa trang trước mặt Gilbert.
+Hình: Chín người đang giả ốm giữa vườn. Mưa ào. Bột phấn, bồ hóng chảy ròng. Họ quay lưng lại đồng loạt, đi giật lùi vào nhà như một điệu múa. Gilbert chỉ thấy lưng, và những bắp cải.
+Âm: Mưa. Vielle nhảy nhót.
+Shot: WS chín người đi giật lùi; ECU phấn trôi; MCU Gilbert nheo mắt
+Gilbert: Sao họ đi giật lùi thế?
+Cha Hugh: Phép lịch sự của nhà này. Không quay lưng với khách.
+Gilbert: Nhưng họ đang quay lưng với tôi.
+Cha Hugh: Thế à? Mắt cha kém.
+### 12 | Sổ của Walter | Phòng khách trọ của nhà | đêm | 95s | ngọn nến soi trang sổ
+Ý: Walter biết hết ngay từ ngày đầu, nhưng chưa nói.
+Hình: Alice mang súp, liếc sổ: chín tên, chín chữ, lành. Walter không che sổ. Ông uống súp nóng rất nhanh, không thổi. Alice nhìn hơi nước, nhìn ông.
+Âm: Mưa ngoài hiên.
+Shot: OTS Alice nhìn sổ; ECU bát súp bốc hơi; MCU Walter
+Alice: Súp nóng đấy ạ.
+Walter: ... Ừ. Nóng.
+Alice: Ở nhà này hay có người nói nóng chậm.
+Walter: Cô để ý kỹ quá. Có định học nghề y không?
+### 13 | Hai người biết nhau | Bếp | nửa đêm | 135s | hai bàn tay trên cùng một ngọn nến
+Ý: Joan và Walter đối mặt. Hai người cùng bí mật.
+Hình: Joan lau bếp, Walter vào xin nước. Ông rót nước sôi lên bát, bắn vào tay bà. Không ai kêu. Hai người nhìn chỗ nước bắn. Lâu. Bà nhìn chiếc găng trái. Ông kéo ghế ngồi.
+Âm: Nước nhỏ giọt. Không nhạc.
+Shot: ECU nước bắn lên tay; MCU Joan; MCU Walter; MS hai người dưới một ngọn nến
+Joan: Mấy năm rồi?
+Walter: Sáu. Bà?
+Joan: Mười một. Ông giấu bằng găng, tôi giấu bằng tạp dề.
+Walter: Tôi cấp giấy lành cho người ta cả vùng này. Bà thấy có buồn cười không?
+Joan: Có. Nhưng mà ông cười trước đi.
+### 14 | Mặc cả không ai mặc cả | Bếp | tiếp | 110s | ngọn nến ngắn lại một đốt
+Ý: Không ai dọa ai. Chỉ còn sự thật và luật.
+Hình: Walter nói thẳng: chín người lành, ông không ký dối, vì ký dối một lần thì mọi tờ giấy ông từng cấp thành vô giá trị, những người ông đã minh oan sẽ bị đuổi lại. Muốn nhà còn thì phải có một người bệnh thật. Bà có quyền không nói.
+Âm: Nến lụp bụp.
+Shot: MCU Walter; MCU Joan; CU bốn mươi cái bát trên giá
+Walter: Tôi không ký dối được. Ngoài kia có bốn mươi người đang sống nhờ chữ ký của tôi là thật.
+Joan: Thế ông có định khám tôi không?
+Walter: Trong danh sách bà là quản nhà. Tôi chỉ khám người trong danh sách.
+Joan: Mai tôi còn đi chợ.
+Walter: Vâng. Mai là thứ bảy.
+### 15 | Phiên chợ cuối | Chợ thị trấn | sáng thứ bảy | 115s | bát gốm xoay trong nắng
+Ý: Joan đi chợ lần cuối, không nói với con.
+Hình: Bà đi chậm qua từng quầy, chào từng người. Peter đang nặn bát, tay dính đất. Bà ngồi nhìn anh làm lâu hơn mọi khi. Bà để anh nắm tay, lần này nhắm mắt, cố nhớ cảm giác. Alice đứng sau, hiểu hết.
+Âm: Chợ mờ đi, chỉ còn bàn xoay gốm.
+Shot: MCU Joan nhắm mắt; ECU tay dính đất nắm tay bà; MCU Alice
+Joan: Tuần này làm bát có quai nhé.
+Peter: Bát ai lại có quai hả mẹ?
+Joan: Cho người ta dễ cầm. Có người cầm mà không biết mình đang cầm.
+### 16 | Alice hỏi | Con đường ở giữa | trưa, trên đường về | 105s | hai bóng người trên đường trắng
+Ý: Alice bảo Joan đừng làm. Joan kể về ghế trống của cụ Agnes.
+Hình: Giữa thành và nhà có một tảng đá, Joan ngồi nghỉ, nhìn chân trước khi cởi giày. Alice quỳ xuống nhặt viên sỏi trong giày bà, sỏi đã ở đó từ sáng.
+Âm: Gió lúa. Chuông thành xa.
+Shot: WS tảng đá giữa đường; ECU viên sỏi; MCU hai người
+Alice: Bà im là được. Chúng cháu đi chỗ khác.
+Joan: Đi đâu?
+Alice: ... Chỗ khác.
+Joan: Mười năm trước tôi cũng đi chỗ khác. Bà Agnes hỏi tôi có nấu ăn được không. Tôi bảo không. Bà ấy bảo, được, vào.
+## HỒI 3 | Một người là đủ | Luật nói gì, và không nói gì.
+### 17 | Ngày thứ ba | Nhà ăn | sáng | 105s | cuốn sổ mở trước chín chiếc ghế
+Ý: Kết luận sắp công bố. Gilbert mang theo hai người mua đất.
+Hình: Chín người ngồi hàng, thôi giả vờ. Walter đọc từng tên, từng chữ lành. Mỗi chữ lành rơi xuống như bản án. Gilbert gấp sổ, không vui như ông tưởng.
+Âm: Chín lần chữ lành. Ghế kẹt.
+Shot: WS chín chiếc ghế; Chuỗi CU từng gương mặt; MCU Gilbert
+Walter: Tom, thợ cày. Lành.
+Tom: Tôi xin lỗi ạ.
+Walter: Lần đầu có người xin lỗi vì câu ấy.
+Gilbert: Vậy là không còn người bệnh. Điều lệ ghi rõ rồi.
+### 18 | Joan ngồi xuống | Nhà ăn | tiếp | 140s | chiếc ghế trống có người ngồi
+Ý: Joan ngồi vào ghế của Agnes.
+Hình: Joan cởi tạp dề, gấp lại. Bà đi tới chiếc ghế trống có cái gối, ngồi xuống, đặt hai tay lên bàn, nhắm mắt. Phòng im. Walter cầm lông chim. Tay ông run. Ông chạm ba lần. Bà nói không cả ba lần, và lần này là thật.
+Âm: Im. Nghe được cả lông chim.
+Shot: MCU Joan; ECU lông chim ba lần; MCU Walter; MCU Alice khóc không tiếng
+Joan: Ông khám thiếu một người.
+Walter: Bà không có trong danh sách.
+Joan: Thì ông viết thêm vào. Chữ J.
+Walter: Có thấy gì không?
+Joan: Không. ... Không. ... Ông chạm chưa?
+### 19 | Kẽ hở | Nhà ăn | tiếp | 120s | cuộn điều lệ lăn dài trên bàn
+Ý: Có một người bệnh, nhà được giữ. Nhưng Gilbert đòi đuổi chín người khỏe. Alice đọc điều lệ.
+Hình: Cuộn điều lệ lăn hết bàn. Alice dò: có mục người chăm sóc, không có con số. Cha Hugh tỉnh hẳn, lần đầu nói một câu dài không ngủ. Gilbert đếm trên ngón tay, chịu.
+Âm: Da cuộn lăn. Vielle trở lại một câu.
+Shot: TOP cuộn điều lệ lăn; MCU Alice; MCU cha Hugh; MCU Gilbert
+Gilbert: Được, một người bệnh ở lại. Còn chín người này?
+Alice: Mục bảy. Người bệnh được có người chăm sóc.
+Gilbert: Chín người chăm một người?
+Cha Hugh: Cụ tổ ông viết số gà, số nến, số lát bánh. Số người chăm thì cụ không viết. Cha đọc bốn mươi năm rồi, cha chờ mãi mới có người hỏi.
+### 20 | Giấy và cổng | Cổng thành | chiều | 115s | cánh cổng khép còn một khe
+Ý: Cái giá. Joan trả lại chìa khóa vào chợ.
+Hình: Joan đưa thẻ bán trứng cho người gác cổng. Người gác lúng túng, đã mua trứng bà mười năm. Bà lùi lại đúng năm bước. Peter chạy tới, dừng ở vạch, tay đầy đất.
+Âm: Cổng gỗ. Mõ trong tay Joan, chưa gõ.
+Shot: WS cổng thành và vạch năm bước; MCU Peter; MCU Joan; ECU cái mõ
+Peter: Mười năm mẹ mua bát của con là để...
+Joan: Thì bát con đẹp.
+Peter: Sao mẹ không nói?
+Joan: Nói thì ai cho mẹ vào mua.
+### 21 | Tuần trống | Nhà Thánh Giles | mấy tuần sau | 105s | bốn mươi cái bát xếp hàng chờ
+Ý: Thứ bảy không có chợ. Cả nhà vụng về chăm bà, làm bà phát cáu.
+Hình: Chín người tranh nhau nhấc nồi, bê ghế. Joan quát. Thứ bảy bà rửa bốn mươi cái bát dù chúng đã sạch. Tom bưng cho bà một con gà để bà nguôi, mặt tái vì sợ gà.
+Âm: Bát chạm nhau. Gà kêu.
+Shot: MS chín người xúm quanh; CU bát; MCU Tom và gà
+Joan: Tôi bệnh chứ tôi có hỏng đâu! Trả cái chổi đây!
+Tom: Điều lệ ghi là chúng tôi phải chăm.
+Joan: Điều lệ không ghi là phải chăm dở thế này.
+### 22 | Quầy ở giữa đường | Tảng đá giữa thành và nhà | thứ bảy | 130s | bàn xoay gốm quay trên cỏ
+Ý: Peter dời quầy ra giữa đường. Hai mẹ con ngồi quay lưng, cách năm bước.
+Hình: Trên tảng đá, Peter đặt bàn xoay. Anh nặn cái bát có quai. Joan ngồi bên kia vạch, bóc đậu. Họ không nhìn nhau vì nhìn thì khóc. Người đi chợ phải đi vòng qua, dần dần dừng lại mua.
+Âm: Bàn xoay. Đậu rơi vào bát. Vielle ấm.
+Shot: XWS con đường và tảng đá; MS hai lưng người; ECU bát có quai
+Peter: Quai to thế này được chưa mẹ?
+Joan: Đẩy sang đây mẹ xem.
+Peter: Mẹ có cầm chắc không?
+Joan: Mẹ đang nhìn đây. Chắc.
+### 23 | Gilbert mua bát | Tảng đá giữa đường | cuối thu | 100s | bước chân thôi đếm
+Ý: Gilbert ghé, mua một cái bát, đổi ý về con suối.
+Hình: Gilbert đi ngang, vẫn đếm bước, tới vạch thì dừng. Ông mua bát. Ông nói xưởng len có thể đặt ở dưới suối, thuê người. Alice mặc cả thay cả nhà, rất ác. Ông thở dài, ghi sổ.
+Âm: Suối. Bút.
+Shot: MS Gilbert trước vạch; MCU Alice mặc cả; ECU cuốn sổ
+Gilbert: Cha tôi bảo đất này để không là phí.
+Alice: Có mười người ở, sao lại để không.
+Gilbert: Tôi cần thợ giặt len.
+Alice: Chín người khỏe, tính công đủ. Bà Joan thì tính công gấp đôi, bà ấy cai.
+### 24 | Chiếc găng | Cổng nhà Thánh Giles | đông, tuyết đầu mùa | 145s | tuyết rơi lên bàn tay trần
+Ý: Walter tới, tháo găng, và Joan hỏi lại hai câu cũ.
+Hình: Tuyết. Walter đứng cách cổng năm bước, cặp da, không đoàn khám. Ông tháo găng trái, để tay trần dưới tuyết, nhìn tuyết đậu mà không thấy lạnh. Joan ra cổng. Trên bàn bên trong đã có mười một cái bát có quai.
+Âm: Tuyết. Mõ gỗ treo ở cổng khẽ lách cách vì gió.
+Shot: WS người đứng ngoài cổng tuyết; ECU tuyết trên bàn tay; MCU Joan; MCU Walter
+Walter: Tôi ký xong tờ giấy cuối rồi. Tờ ấy tên tôi.
+Joan: Ông có nấu ăn được không? Có biết giữ mồm không?
+Walter: Không. ... Sáu năm.
+Joan: Được. Vào. Súp nóng đấy, tôi nghe người ta bảo thế.

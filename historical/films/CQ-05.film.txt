@@ -209,7 +209,6 @@ Tích: Trị nước như giữ nhà, người trên có lành thì người dư
 Thầy Quách: Phải là chữ an! Ai lại đọc là...
 Tích: Thưa thầy, trên thẻ viết chữ yên. Thầy vừa bảo chữ này sai ạ?
 Thầy Quách: ... Ta... không. Không! Ai bảo sai? Yên là yên. Từ xưa vẫn yên!
-Tích: Vậy là đúng. Con xin thầy nói to cho cả chợ nghe.
 ### 20 | Không thêm không bớt | Dưới mành thẻ | tiếp | 100s | que cá cược đổ
 Ý: Tích từ chối nghìn vàng trước mặt mọi người.
 Hình: Tích ngước nhìn hòm vàng, nhìn chữ. Rồi cậu cúi chào mành thẻ. Người cá cược hai phe không biết ai thắng.
@@ -224,6 +223,7 @@ Bà Dần: Nó dám nói, mà nó nói là không sai. Thôi, vịt đẻ trứn
 Hình: Miên ôm dây đứng sau cổng, nghe Tích đọc. Khi chữ yên vang lên, cuộn dây rơi, lăn qua khe cổng ra nắng, lăn mãi tới chân Tích.
 Âm: Giọng Tích lọt qua gỗ. Dây lăn. Khúc cha cười.
 Shot: OTS Miên sau cổng; ECU cuộn dây lăn; MCU Miên bịt miệng
+Tích: ... người trên có lành thì người dưới mới yên.
 Miên: Đọc lại đi. Đọc lại một lần nữa thôi.
 ### 22 | Đuôi phải cong | Chân mành thẻ | hoàng hôn | 145s | hai cái bóng chập làm một
 Ý: Cú chuyển trọn vẹn. Cả cuốn sách là bức thư của Miên.

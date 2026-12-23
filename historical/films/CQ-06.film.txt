@@ -201,9 +201,7 @@ Hình: Bốn mươi chín người đứng hàng, chừa một chỗ theo thói 
 Shot: TOP hàng quân có ô trống; MCU Phù gọi tên; MCU mẹ Tằm
 Phù: Sài.
 Sài: Có.
-Phù: Mộc.
-Mộc: Có.
-Phù: Tằm.
+Phù: Tằm. ... Tằm.
 Mẹ Tằm: ... Dạ. Mẹ nó đây.
 ### 19 | Mở hộp | Sân huyện đình | tiếp | 120s | nắp hộp che kín khung rồi mở
 Ý: Cú chuyển. Mọi người chờ điều ghê rợn, chỉ có đôi dép.

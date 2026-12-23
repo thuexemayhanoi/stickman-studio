@@ -153,8 +153,7 @@ Lâm: ... Có. Chắc là có.
 Hình: Hai người ngồi trên ghế học trò quá thấp, đầu gối ngang tai. Hạnh thẩm vấn như chấm bài. Lâm trả lời thật mà nghe như nói dối.
 Âm: Đèn, biển. Im lặng ngượng.
 Shot: MS hai người trên ghế nhỏ; MCU Hạnh; MCU Lâm
-Hạnh: Ông không phải ông Lâm.
-Lâm: Tôi phải.
+Lâm: Tôi là Lâm.
 Hạnh: Không thể. Vì ông Lâm là do...
 Lâm: Do gì?
 Hạnh: Do... tôi quen. Tôi biết rõ ông ấy. Ông ấy tử tế.
@@ -201,9 +200,7 @@ Hình: Hạnh đứng trên cầu ván, ôm sổ, thở dốc. Lâm đặt mọi
 Âm: Nước dưới ván. Giấy khớp vào nhau, một tiếng rất nhỏ.
 Shot: MS hai người trên cầu ván; ECU mép giấy khớp; MCU Hạnh; MCU Lâm
 Hạnh: Ông Lâm là do tôi bịa ra. Tôi lấy cái tên trong sổ cũ, vì tưởng chẳng còn ai nhớ.
-Lâm: Đúng là chẳng còn ai nhớ. Tôi xé đi mà.
-Hạnh: Ông... là Lâm này thật.
-Lâm: Cô chọn cả cảng này được đúng một thằng ăn cắp.
+Lâm: Đúng là chẳng còn ai nhớ. Tôi xé đi mà. Cô chọn cả cảng này được đúng một thằng ăn cắp.
 Hạnh: Ông về làm gì?
 Lâm: Để trả. Tôi dành dụm được bốn nhà. Còn ba mươi tám.
 ### 21 | Đọc sổ | Lớp học | đến sáng | 115s | đêm phai trên trang giấy

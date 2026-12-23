@@ -73,13 +73,15 @@ Cụ Sần: Thì người ta sẽ nhớ ra là ông ấy họ Trần.
 Hình: Sương ngang gối. Lửa xanh lập lòe, rồi một hàng bóng trắng gánh vật gì nặng, đi không tiếng động. Khoan nấp sau trâu đá. Một bóng quay lại, không có mặt, chỉ có khăn trắng.
 Âm: Tiếng khóc hời rất nhỏ. Đòn gánh kẽo kẹt.
 Shot: XWS hàng bóng trắng; MCU Khoan; CU khăn trắng không mặt
-Khoan: Nam mô... Ma mà cũng phải gánh.
+Khoan: Nam mô... nam mô...
+Khoan: Ma mà cũng phải gánh.
 ### 6 | Cái lỗ | Móng tường | rạng sáng | 90s | dây dọi thả vào bóng tối
 Ý: Dưới móng có hố đào, vuông vắn.
 Hình: Khoan thả dây dọi vào khe móng, dây xuống mãi. Anh thò tay lấy lên một nắm đất mới và một mảnh sành cong. Trên đất có vết chân trẻ con, chân sáo.
 Âm: Dây trượt, quả dọi chạm đáy.
 Shot: ECU dây dọi trôi xuống; CU mảnh sành; ECU vết chân sáo
-Khoan: Ma gì đào vuông thế này. Ma thợ mộc à?
+Khoan: Ma gì đào vuông thế này.
+Khoan: Ma thợ mộc à?
 ### 7 | Vừng lỡ mồm | Bãi thả trâu | trưa | 90s | diều rơi giữa hai người
 Ý: Thằng bé suýt lộ hết.
 Hình: Khoan ngồi cạnh Vừng, khen diều. Anh hỏi chuyện ma, Vừng kể say sưa, chi tiết quá. Rồi nó nhìn chân mình còn dính đất sét móng.
@@ -147,7 +149,8 @@ Khoan: Không, ma nó có giúp ai đâu!
 Hình: Người vợ đặt rổ cơm lên một phiến đá, sửa lại áo cho chồng từ xa. Bà mời Khoan một nắm cơm bằng cử chỉ. Anh cầm mà không ăn nổi. Ta không nghe bà nói câu nào.
 Âm: Hoa gạo rơi bịch. Gió.
 Shot: WS gốc gạo; CU nắm cơm trong tay Khoan; MCU Khoan
-Khoan: Dạ... quan nhà ta tốt lắm ạ. Tường... tường sắp yên rồi ạ.
+Khoan: Dạ... quan nhà ta tốt lắm ạ.
+Khoan: Tường... tường sắp yên rồi ạ.
 ### 15 | Đêm thứ hai | Chân tường đông | khuya | 110s | mưa xối trôi dấu chân
 Ý: Mưa phá kế hoạch, một đoạn móng lở, suýt mất Vừng.
 Hình: Mưa làm đất nhão. Vừng chui xuống lấy cái tiểu bé nhất, đất ụp. Khoan và cụ Sần dùng đòn gánh nâng phiến đá một gang. Thằng bé chui ra, ôm chặt cái tiểu.

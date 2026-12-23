@@ -1,0 +1,246 @@
+# MED-06 | Ba lần bịt hang
+@logline: Đầu thế kỷ 11, ở hang đá ngoài Đôn Hoàng, có người bịt kín một căn phòng nhỏ chứa hàng vạn cuộn giấy rồi vẽ tranh che đi. Phim kể ngày hôm ấy ba lần, với ba lý do khác nhau.
+@period: Khoảng đầu thế kỷ 11 và năm 1900
+@place: Hang đá Mạc Cao, Đôn Hoàng, trên Con đường tơ lụa
+@premise: Cùng một buổi sáng, cùng năm con người, cùng một thùng vữa. Mỗi hồi phim bắt đầu lại từ đầu và mọi cử chỉ đổi nghĩa.
+@conflict: Sư Pháp Tín phải bịt phòng trước hoàng hôn. Trong phòng có một thứ mà mỗi người muốn giữ, muốn giấu, hoặc muốn chôn, tùy theo lần kể.
+@twist: Người kể cả ba lần là Mãn, đứa bé in tay lên vữa ướt năm bảy tuổi, giờ đã ngoài bảy mươi. Bà thú nhận mỗi lần kể là một câu trả lời người ta muốn nghe. Điều duy nhất bà thật sự nhớ là vữa hôm ấy mát tay.
+@theme: Lịch sử giữ được dấu tay nhưng không giữ được lý do.
+@fiction: Có thật: căn phòng nhỏ chứa hàng vạn văn bản ở hang Mạc Cao bị bịt khoảng đầu thế kỷ 11 và được tìm lại năm 1900, trong đó có kinh sách, khế ước, bài tập học trò, quy ước hội tương trợ của phụ nữ. Các giả thuyết có thật: giấu vì sợ quân lạ, cất giấy thiêng đã hỏng, hay kho của một ngôi chùa. Chưa ai biết chắc. Hư cấu: Pháp Tín, Diệu, Mãn, bà Lý, ông An, lý do thứ ba và mọi lời thoại.
+@char: Mãn | đứa bé 7 tuổi in tay lên vữa, và bà già kể chuyện 74 tuổi | bé tóc chỏm, tay luôn bẩn, về già lưng còng mà ngón tay vẫn dính phấn | nữ, hai giọng trẻ em và già khàn
+@char: Pháp Tín | sư coi hang, 50 tuổi | gầy, áo nâu vá, đi vòng quanh phòng theo chiều kim đồng hồ | nam trung niên, trầm, kìm nén
+@char: Diệu | người thợ trát vữa, 35 tuổi | tay áo buộc chun, bay thợ giắt lưng, đi cà nhắc nhẹ | nữ, thẳng, ít cười
+@char: Bà Lý | trưởng hội phụ nữ trong phường, 60 tuổi | béo tốt, giọng to, luôn mang một vò dầu | nữ già, quán xuyến
+@char: Ông An | người lái buôn ngoại quốc, 45 tuổi | mũ nhọn, râu xoăn, giày đường xa | nam, giọng lơ lớ, lịch thiệp
+@char: Cháu gái | cháu của Mãn, 7 tuổi | tóc chỏm giống bà hồi nhỏ | trẻ em, hỏi thẳng
+@source: S1 | Bản nghiên cứu về phòng kinh Đôn Hoàng (Terzi, Whitfield, 2024) | University of East Anglia | https://ueaeprints.uea.ac.uk/97822/1/Terzi_Whitfield_2024_SilkRoads.pdf | thảo luận về căn phòng và lý do bịt
+@source: S2 | Dunhuang manuscripts | Wikipedia | https://www.wikipedia.org/wiki/Dunhuang_manuscript | bịt đầu thế kỷ 11, các giả thuyết, tìm lại năm 1900
+@source: S3 | The Old Man and the Book | Fairbank Center, Harvard University | https://fairbank.fas.harvard.edu/research/blog/the-old-man-and-the-book/ | ông già ngoài tám mươi chép kinh, có bản cầu cho con bò già
+@source: S4 | Dunhuang documents on she associations (Galambos) | École française d'Extrême-Orient | https://localsources-china.efeo.fr/index.php/dunhuang-documents-on-she-galambos/ | hội tương trợ, quy ước hội phụ nữ năm 959
+@source: S5 | Nghiên cứu của Galambos về sách học trò chép | CORE, kho học liệu mở | https://core.ac.uk/download/35280025.pdf | học trò ở chùa chép sách
+@fact: Căn phòng nhỏ ở hang Mạc Cao bị bịt khoảng đầu thế kỷ 11, được tìm lại năm 1900 | S2,S3
+@fact: Có nhiều giả thuyết về lý do bịt: sợ chiến tranh, cất giấy thiêng không dùng nữa, kho sách của chùa. Chưa có kết luận | S1,S2
+@fact: Trong các bản chép có kinh do một ông già ngoài tám mươi tuổi chép, có bản cầu cho con bò già của ông | S3
+@fact: Có quy ước của một hội phụ nữ tương trợ lập năm 959 | S4
+@fact: Có nhiều bản do học trò trong chùa chép | S5
+@need: CHR | Sư coi hang áo nâu vá, tràng hạt gỗ
+@need: CHR | Nữ thợ trát vữa, bay và thùng
+@need: CHR | Lái buôn mũ nhọn râu xoăn trên Con đường tơ lụa
+@need: MOT | Trát vữa, miết phẳng, tay trẻ in lên
+@need: BG | Vách đá Mạc Cao nhiều cửa hang, sông cạn
+@need: BG | Căn phòng nhỏ chất cuộn giấy tới trần
+@need: PRP | Cuộn kinh, bó khế ước và bài tập học trò
+@need: PRP | Thùng vữa, bay, sàng cát
+@need: CAM | Ba cú máy y hệt cho ba lần kể
+@need: VFX | Màu phim đổi theo từng giả thuyết, đỏ, nâu, xanh
+@need: SFX | Gió qua vách hang và giấy cuộn cọ nhau
+@need: MUS | Một chủ đề, ba cách hòa âm
+@need: WPN | Cờ hiệu và giáo lính xa trên đường chân trời, chỉ trong hồi một
+@need: TPL | Mẫu cảnh lặp cùng thoại đổi nghĩa
+## HỒI 1 | Vì sợ | Lần kể thứ nhất: quân lạ đang đến.
+### 1 | Cái tường rỗng | Hang Mạc Cao | hè năm 1900 | 95s | vết nứt sáng dần
+Ý: Nhiều thế kỷ sau, vách tường kêu rỗng.
+Hình: Bóng một người quét cát gõ tẩu vào vách. Tiếng rỗng. Lớp vữa rơi, lộ ra năm vết ngón tay trẻ con in từ mặt trong ra. Ngọn đèn đưa vào bóng tối đầy cuộn giấy.
+Âm: Gõ cộc, rỗng. Cát chảy.
+Shot: ECU vết ngón tay; WS bóng người và đèn; TOP cuộn giấy chất tới trần
+KỂ: Người ta hỏi, ai bịt căn phòng này, và vì sao. Có ba câu trả lời. Tôi kể cả ba.
+ĐÁM ĐÔNG: Có dấu tay trẻ con. Ở mặt trong.
+### 2 | Buổi sáng ấy, lần thứ nhất | Trước cửa hang | bình minh | 100s | cờ xa trên đường chân trời
+Ý: Mở đầu vòng kể một. Mọi cử chỉ dưới ánh đỏ của nỗi sợ.
+Hình: Pháp Tín đi vòng quanh sân. Diệu trộn vữa. Mãn sàng cát. Bà Lý ôm vò dầu chạy tới. Trên đường chân trời có bụi. Khung hình ám đỏ.
+Âm: Trống xa, có thể là tim.
+Shot: WS sân hang; CU vữa trộn; MCU Pháp Tín nhìn bụi
+Pháp Tín: Phải xong trước hoàng hôn.
+Diệu: Vữa thì xong. Người thì chưa chắc.
+Mãn: Sao phải xong hôm nay ạ?
+Pháp Tín: Vì ngày mai không phải của mình.
+### 3 | Người mang tin | Sân hang | sáng | 95s | mũ nhọn đổ bóng dài
+Ý: Ông An đem tin chiến tranh từ phía tây.
+Hình: Ông An xuống lạc đà, uống ba bát nước mới nói được. Ông vẽ trên cát những thành phố đã mất. Bà Lý xóa đi bằng chân.
+Âm: Nước nuốt vội. Gió.
+Shot: MS ông An vẽ cát; CU thành phố trên cát bị xóa; MCU bà Lý
+Ông An: Chùa ở phía tây cháy cả rồi. Sách họ đem nhóm bếp.
+Bà Lý: Ông đừng nói to, trẻ con nó nghe.
+Ông An: Tôi nói nhỏ thì lửa có nhỏ đi không?
+### 4 | Mang vào | Hành lang hang | trưa | 100s | cuộn giấy chuyền tay như gạch
+Ý: Cả phường chuyền sách vào phòng nhỏ.
+Hình: Hàng người chuyền cuộn kinh, sổ sách, cả bài tập học trò. Mãn đọc lỏm một bài tập: một dòng chửi thầy. Pháp Tín thấy, vẫn cất vào.
+Âm: Giấy cọ, chân chạy. Hơi thở gấp.
+Shot: WS dây người; ECU dòng chữ học trò; MCU Pháp Tín
+Mãn: Cái này là bài chép phạt, thầy cũng giấu ạ?
+Pháp Tín: Giấu. Họ đốt không phân biệt thì mình giấu cũng không phân biệt.
+Diệu: Phòng này chứa được bao nhiêu?
+Pháp Tín: Chứa được đến lúc đóng cửa.
+### 5 | Cuốn kinh cho con bò | Trong phòng nhỏ | trưa | 90s | nét chữ run của người già
+Ý: Pháp Tín dừng lại vì một cuốn nhỏ.
+Hình: Một cuốn kinh nhỏ, nét run, lời ghi cuối của một ông già cầu cho con bò cày. Pháp Tín định để riêng mang theo, rồi đặt lên trên cùng.
+Âm: Ngoài kia trống, trong này im.
+Shot: ECU nét chữ run; MCU Pháp Tín; CU cuốn kinh đặt xuống
+Mãn: Cầu cho bò ạ?
+Pháp Tín: Bò cày cho ông ấy cả đời. Ông ấy không biết trả ơn kiểu gì.
+Mãn: Quân lạ có biết trả ơn không thầy?
+Pháp Tín: Có. Trả cho bò của họ.
+### 6 | Người ở lại | Cửa phòng nhỏ | chiều | 100s | viên gạch đặt giữa hai người
+Ý: Pháp Tín định tự nhốt mình trong đó để giữ.
+Hình: Diệu xây được nửa vách thì thấy sư ngồi bên trong với cây đèn. Cô không xây nữa. Hai người nhìn nhau qua lỗ hổng.
+Âm: Bay gõ gạch rồi dừng.
+Shot: OTS Diệu nhìn vào phòng; MCU Pháp Tín dưới đèn; MCU Diệu
+Diệu: Thầy ra đi.
+Pháp Tín: Phải có người giữ.
+Diệu: Bịt rồi thì ai lấy được mà giữ. Thầy ở trong thì tôi thành người chôn sống thầy, tay tôi không sạch được nữa.
+Pháp Tín: ... Đỡ tôi ra. Chân tê rồi.
+### 7 | Bàn tay trong vữa | Vách mới trát | hoàng hôn | 95s | năm ngón tay chìm vào vữa
+Ý: Mãn in tay. Lần thứ nhất: để đánh dấu mà tìm lại.
+Hình: Vữa ướt. Mãn luồn tay qua lỗ cuối, áp từ mặt trong. Diệu bịt lỗ. Pháp Tín phác vội một bức vẽ che đi. Bụi trên đường chân trời gần hơn.
+Âm: Vữa ép, trống dồn.
+Shot: ECU bàn tay trên vữa; MS ba người trước vách; WS bụi đỏ
+Mãn: Cháu in dấu cho dễ tìm.
+Pháp Tín: Ai tìm?
+Mãn: Cháu. Khi nào hết sợ thì cháu mở ra.
+### 8 | Không ai đến | Sân hang | đêm, rồi bà già kể | 110s | màu đỏ rút khỏi khung
+Ý: Kết vòng một, và người kể tự phá câu chuyện.
+Hình: Đêm. Bụi tan: đó chỉ là một đoàn lạc đà muối. Màu đỏ rút đi. Chuyển sang bà Mãn già ngồi vá áo trước một nhóm lính trẻ thời sau. Họ gật gù rất thích.
+Âm: Trống hóa ra là chân lạc đà.
+Shot: XWS đoàn lạc đà; DISSOLVE bà già và lính; MCU Mãn già
+Mãn: Đấy, vì sợ. Các chú là lính, các chú hiểu ngay.
+ĐÁM ĐÔNG: Đúng rồi! Giặc đến thì phải giấu!
+Mãn: Giặc có đến đâu. Nhưng mà thôi, các chú thích thế.
+## HỒI 2 | Vì kính | Lần kể thứ hai: đám tang của giấy.
+### 9 | Buổi sáng ấy, lần thứ hai | Trước cửa hang | bình minh | 90s | cùng khung hình, ánh nâu ấm
+Ý: Cùng cảnh, cùng lời, nghĩa khác hẳn.
+Hình: Khung hình y hệt cảnh hai, nay màu nâu. Pháp Tín đi vòng, nhưng là đi nhiễu như đưa tang. Vữa trộn chậm. Vò dầu của bà Lý là dầu thắp đèn lễ.
+Âm: Mõ thay trống.
+Shot: WS lặp khung cảnh hai; CU vữa; MCU Pháp Tín
+Pháp Tín: Phải xong trước hoàng hôn.
+Diệu: Vữa thì xong. Người thì chưa chắc.
+Mãn: Sao phải xong hôm nay ạ?
+Pháp Tín: Vì ngày mai không phải của mình.
+### 10 | Giấy cũng già | Phòng kinh rách | sáng | 95s | mảnh giấy vá chồng mảnh giấy
+Ý: Kinh rách không được vứt, không được đốt.
+Hình: Kinh mủn, thủng, chuột gặm. Pháp Tín vá một trang đã vá sáu lần, giấy mới nhiều hơn giấy cũ. Ông đặt bút, chịu thua.
+Âm: Giấy vỡ như lá khô.
+Shot: ECU trang vá sáu lớp; MCU Pháp Tín; MS Mãn hứng mảnh vụn
+Mãn: Rách thì vứt ạ?
+Pháp Tín: Bà con ốm thì có vứt không?
+Mãn: Không ạ. Nhưng bà con thì biết đau.
+Pháp Tín: Có chữ là biết đau. Con cứ thử xé tên mình xem.
+### 11 | Ông An mua giấy | Sân hang | trưa | 95s | đồng bạc đặt lên cuộn kinh
+Ý: Ông An ra giá, sư từ chối.
+Hình: Ông An lần này đến mua, muốn giấy cũ để gói hàng và lót giày. Ông thử nhét một tờ vào giày. Mãn trợn mắt. Pháp Tín quỳ xuống, xin lại tờ giấy, vuốt phẳng.
+Âm: Bạc chạm gỗ. Mõ.
+Shot: MS ông An thử giày; ECU tờ giấy nhăn; MCU Pháp Tín quỳ
+Ông An: Giấy tốt. Lót giày đi được tới tận kinh đô.
+Pháp Tín: Chân ông đi trên lời người ta khấn đấy.
+Ông An: ... Thảo nào tôi thấy nặng.
+### 12 | Bà Lý đếm cỗ | Bếp chùa | trưa | 85s | bát xếp hàng dài
+Ý: Phường góp cỗ đưa tang cho giấy, hài ấm.
+Hình: Bà Lý đi quyên từng nhà cho đám tang. Người ta hỏi ai mất. Bà không biết trả lời thế nào. Mỗi nhà vẫn đưa một bát, kèm một tờ giấy cũ của nhà mình.
+Âm: Nồi, chuyện trò. Sáo nhẹ.
+Shot: Chuỗi MS từng nhà; CU bát kèm giấy cũ; MCU bà Lý
+ĐÁM ĐÔNG: Ai mất đấy bà Lý?
+Bà Lý: Giấy.
+ĐÁM ĐÔNG: Thọ không?
+Bà Lý: Ba trăm tuổi. Thôi, góp đi.
+### 13 | Giấy của dân | Hành lang hang | chiều | 100s | chồng giấy có thêm những thứ không thiêng
+Ý: Người dân gửi cả giấy nợ, thư, bài học vào đám tang.
+Hình: Người xếp hàng đưa giấy: khế ước đã trả, thư người xa, bài chép phạt của đứa con đã mất. Pháp Tín nhận hết. Diệu cũng đưa một mảnh gấp nhỏ, không ai hỏi.
+Âm: Giấy đặt xuống, mỗi tờ một nốt.
+Shot: WS hàng người; CU bài chép phạt; MCU Diệu đưa mảnh giấy
+ĐÁM ĐÔNG: Thưa thầy, thư này không phải kinh. Nhưng vứt thì con không nỡ.
+Pháp Tín: Để vào đây. Trong này không ai hỏi giấy tờ.
+Mãn: Cô Diệu gửi gì đấy ạ?
+Diệu: Giấy.
+### 14 | Đám tang | Trước phòng nhỏ | chiều muộn | 110s | khói đèn dâng kín trần
+Ý: Lễ đưa giấy vào phòng.
+Hình: Từng cuộn được bế vào như bế người già. Ông An bỏ giày, đi chân đất, bế một cuộn. Đứa trẻ con nào ngáp cũng bị cấu. Phòng đầy, đèn tắt.
+Âm: Tụng khẽ. Giấy thở khi bị nén.
+Shot: WS đoàn người bế cuộn giấy; LOW ông An chân đất; TOP phòng đầy dần
+Ông An: Ở xứ tôi, giấy cũ cũng đem chôn. Chôn ở nghĩa địa hẳn hoi.
+Bà Lý: Thế à. Thế thì xứ ông tử tế.
+Ông An: Có lót giày nữa. Người ta mỗi người một kiểu.
+### 15 | Bàn tay trong vữa, lần thứ hai | Vách mới trát | hoàng hôn | 95s | năm ngón tay, ánh nâu
+Ý: Lần này dấu tay là lời tiễn.
+Hình: Y hệt cảnh bảy, màu nâu. Mãn luồn tay qua lỗ cuối, áp vào mặt trong. Pháp Tín vẽ tranh không vội, vẽ hàng Bồ Tát dâng hoa.
+Âm: Vữa ép, mõ dứt.
+Shot: ECU bàn tay trên vữa; MS ba người; WS bức vẽ
+Mãn: Cháu in dấu cho giấy đỡ sợ tối.
+Pháp Tín: Ừ. Trẻ con thì hay sợ hộ người khác.
+Diệu: Xong chưa? Vữa sắp khô.
+### 16 | Các thầy gật đầu | Giảng đường chùa | nhiều năm sau | 100s | màu nâu rút khỏi khung
+Ý: Người kể lại phá câu chuyện thứ hai.
+Hình: Mãn trung niên kể cho một hàng sư trẻ. Họ chắp tay, xúc động. Mãn nhìn tay mình.
+Âm: Lặng, một tiếng ho.
+Shot: MS Mãn giữa hàng sư; MCU Mãn; CU ngón tay dính phấn
+Mãn: Đấy, vì kính. Các thầy tu hành, các thầy hiểu ngay.
+ĐÁM ĐÔNG: Mô Phật. Thật là đẹp.
+Mãn: Đẹp chứ. Tôi kể mà tôi cũng thấy đẹp. Có điều sao cô Diệu hôm ấy tay lại run, thì chuyện này không giải thích được.
+## HỒI 3 | Vì một người | Lần kể thứ ba, và điều còn lại khi thôi kể.
+### 17 | Buổi sáng ấy, lần thứ ba | Trước cửa hang | bình minh | 95s | cùng khung hình, ánh xanh
+Ý: Lần này nhìn Diệu.
+Hình: Khung y hệt, màu xanh lạnh. Máy lệch sang Diệu: tay run khi trộn vữa, mắt nhìn ra đường. Bà Lý chạy tới với vò dầu, bên trong vò có một cuộn giấy.
+Âm: Gió qua vách, tiếng sáo xa.
+Shot: WS lặp khung, lệch trục; CU tay Diệu run; ECU miệng vò dầu có giấy
+Pháp Tín: Phải xong trước hoàng hôn.
+Diệu: Vữa thì xong. Người thì chưa chắc.
+Bà Lý: Người đang tới đấy. Nhanh lên con.
+### 18 | Tờ giấy bán người | Bếp nhà Diệu | hôm trước | 115s | chữ khế ước thành dây trói
+Ý: Lý do thứ ba: một tờ khế ước bán đứa bé.
+Hình: Chồng Diệu mất, nhà chồng đem Mãn gán nợ, có khế ước đóng dấu. Ông An, lần này là người đi lấy người, mai sẽ tới. Bà Lý mở quy ước của hội phụ nữ: có việc thì cùng gánh.
+Âm: Giọng bà Lý thấp hẳn. Nồi sôi.
+Shot: ECU dấu tay trên khế ước; MCU Diệu; MS vòng các bà quanh bếp
+Diệu: Không có tờ này thì họ không có cớ. Có thì chạy đâu cũng thế.
+Bà Lý: Đốt đi.
+Diệu: Đốt thì họ bảo tôi hủy giấy, tội nặng gấp đôi. Mất thì... mất thì không ai có tội.
+Bà Lý: Hội mình có mười lăm người. Mười lăm người thì làm mất được một tờ giấy.
+### 19 | Giấu một chiếc lá | Phòng Pháp Tín | đêm | 110s | ngọn đèn giữa núi giấy
+Ý: Muốn giấu một tờ giấy thì chôn nó giữa vạn tờ giấy. Pháp Tín phải quyết.
+Hình: Các bà quỳ trước sư. Ông vốn đã định cất kinh rách, chưa biết bao giờ. Ông nhìn Mãn ngủ trên vai mẹ. Ông gấp sổ, tắt đèn.
+Âm: Đèn thổi tắt. Trong tối, tiếng ông thở dài.
+Shot: MCU Pháp Tín; CU Mãn ngủ; WS bóng mười lăm người
+Pháp Tín: Mấy bà bảo tôi bịt cả một phòng kinh vì một tờ giấy?
+Bà Lý: Vì một đứa bé ạ.
+Pháp Tín: ... Kinh nào chẳng dạy thế. Mai làm.
+### 20 | Người đến lấy | Sân hang | trưa | 120s | bóng mũ nhọn đổ trên vữa ướt
+Ý: Ông An đến đòi, cả phường diễn cùng một vở.
+Hình: Ông An chìa bản sao, đòi bản chính có dấu. Bà Lý bảo ở chùa. Chùa bảo ở kho. Kho đang chuyển, hàng nghìn cuộn đi qua trước mắt ông như sông. Diệu trát tường, không quay lại. Tờ giấy ấy đi ngang mặt ông, nằm trong một cuộn kinh cho con bò.
+Âm: Giấy cọ thành tiếng suối. Tim.
+Shot: MS ông An giữa dòng giấy; ECU cuộn kinh cho bò; MCU Diệu sau vai
+Ông An: Tôi chỉ xin một tờ thôi mà.
+Pháp Tín: Vâng. Ở trong này. Mời ông tìm.
+Ông An: Bao nhiêu tờ?
+Pháp Tín: Bốn, năm vạn. Trời tối thì tôi bịt.
+### 21 | Ông An tìm | Trong phòng nhỏ | chiều | 120s | ngón tay trên hai cuộn giấy
+Ý: Ông An tìm thấy và chọn.
+Hình: Ông bới. Tay ông dừng ở cuốn kinh cho con bò, giấy phồng lên. Ông thấy mép khế ước. Mãn đứng ở cửa nhìn ông, tay dính vữa. Ông hỏi em một câu. Rồi ông cuộn chặt cuốn kinh lại, đặt vào chỗ sâu nhất.
+Âm: Gió. Không nhạc.
+Shot: ECU mép khế ước; MCU ông An; MCU Mãn ở cửa
+Ông An: Cháu mấy tuổi?
+Mãn: Bảy.
+Ông An: Con gái tôi cũng bảy. Từ lúc tôi đi.
+Mãn: Ông tìm thấy chưa?
+Ông An: Chưa. Nhiều giấy quá.
+### 22 | Bàn tay trong vữa, lần thứ ba | Vách mới trát | hoàng hôn | 115s | năm ngón tay, ánh xanh ấm dần
+Ý: Dấu tay lần này là của người vừa được tự do.
+Hình: Y hệt hai lần trước. Nhưng máy ở phía trong phòng: ta thấy bàn tay bé xíu thò vào bóng tối, áp lên vữa, và tay mẹ nắm cổ tay em từ ngoài. Lỗ bịt kín. Tối.
+Âm: Vữa ép. Rồi tiếng Diệu khóc sau tường, rất nhỏ.
+Shot: Từ trong phòng tối nhìn ra bàn tay; ECU cổ tay được nắm; đen hẳn
+Mãn: Sao mẹ nắm chặt thế?
+Diệu: Vữa... vữa trơn.
+Mãn: Cháu in dấu để làm gì hả thầy?
+Pháp Tín: Để trong ấy có một chỗ ghi con là của con.
+### 23 | Thế chuyện nào thật | Bếp nhà Mãn | nhiều chục năm sau, đêm | 130s | ba màu phim chồng lên nhau rồi mất
+Ý: Cú chuyển. Mãn thú nhận với cháu gái.
+Hình: Mãn bảy mươi tư tuổi kể cho cháu gái bảy tuổi. Bé hỏi thẳng. Bà nhìn bàn tay nhăn, áp lên bàn tay cháu. Ba màu đỏ, nâu, xanh lướt qua tường bếp rồi tắt, còn ánh lửa thường.
+Âm: Lửa bếp. Chủ đề nhạc còn một nốt.
+Shot: MS hai bà cháu; CU hai bàn tay; MCU Mãn già
+Cháu gái: Bà ơi, thế chuyện nào mới thật?
+Mãn: Lính hỏi thì bà kể chuyện giặc. Sư hỏi thì bà kể chuyện kinh. Còn chuyện thứ ba thì bà kể cho mẹ cháu, lúc mẹ cháu hỏi bà ngoại có thương bà không.
+Cháu gái: Nhưng mà hôm ấy vì sao?
+Mãn: Bà bảy tuổi, bà có biết gì đâu. Người lớn làm gì cũng vội. Bà chỉ nhớ vữa mát tay.
+### 24 | Mặt trong | Căn phòng nhỏ, bóng tối chín trăm năm rồi đèn năm 1900 | không thời gian | 145s | ngọn đèn dừng trước dấu tay, tắt
+Ý: Quay lại dấu tay. Phim không chọn hộ người xem.
+Hình: Bóng tối. Giấy lún xuống một chút theo từng thế kỷ. Một tia sáng rạch vào. Đèn lướt qua kinh, sổ, bài chép phạt, cuốn kinh cho con bò có gì cồm cộm bên trong. Không ai mở. Đèn dừng trước năm dấu ngón tay bé xíu.
+Âm: Im rất dài. Cát chảy. Một hơi thở của người vừa tìm ra.
+Shot: Đen hẳn mười giây; ECU cuốn kinh cồm cộm; ECU dấu tay; WS người cầm đèn bé nhỏ
+KỂ: Vì sợ, vì kính, vì một người. Các nhà nghiên cứu còn đang cãi nhau, và cãi rất hay.
+KỂ: Căn phòng thì thật, giấy thì thật. Dấu tay là tôi thêm vào. Tôi nghĩ hôm ấy thế nào chẳng có một đứa trẻ.
