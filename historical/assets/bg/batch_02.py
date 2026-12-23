@@ -274,14 +274,16 @@ def _conduits(g, pts_list, key='ống'):
 
 
 @asset('HC-BG-020', 'Phòng dây của An', era='WW3', basis='hư cấu: phòng kỹ thuật ga ngầm, tủ dây và máy thoại bảo trì kiểu cũ', look='ww3_phong_day')
-def phong_an(b, den=True, may=True):
+def phong_an(b, den=True, may=True, ong=False):
     """Phòng hẹp, chật, dây rối: tủ dây choán bên TRÁI, máy thoại gắn vách bên PHẢI, cửa hé sang sân ga ở mép trái.
     Người nghe máy đứng/ngồi ở mark 'may' quay mặt sang PHẢI. Cặp cắt đối của HC-BG-022 (lật ngược).
-    Máy thoại thật là HC-PRP-025 đặt tại mark 'ong' (tâm máy trên vách); may=False để vẽ trống vách cho prop. den=False: đèn khẩn cấp tắt."""
+    Máy thoại thật là HC-PRP-025 đặt tại mark 'ong' (tâm máy trên vách); may=False để vẽ trống vách cho prop. den=False: đèn khẩn cấp tắt.
+    ong=False (mặc định): ống nghe đã nhấc khỏi máy vì nhân vật thường đang cầm HC-PRP-026; ong=True: ống nghe còn treo."""
     b.floor = 900
     b.mark('may', 1120)
     b.mark('ghe', 760)
     b.mark('ong', 1330, 590)
+    b.mark('day', 1312, 676)                                                      # cổ cắm dây dưới đáy máy: dùng cho day_toi của HC-PRP-026
     LX, LY = 1010, 236
     wall_c = '#8f9a95'
 
@@ -370,7 +372,7 @@ def phong_an(b, den=True, may=True):
         g.rect(1236, 420, 188, 310, '#8a7355', outline=False, r=3)
         tex(g, R(1226, 410, 208, 330), 'go', 1., .3, 'Overlay')
         if may:
-            _wall_phone(g, 1330, 590)
+            wall_phone(g, 1330, 590, ong=ong)
         for x, y, r in ((1452, 446, 4), (1462, 540, -5), (1450, 640, 3)):
             with g.at(x, y, rot=r):
                 g.rect(0, 0, 62, 76, '#e3dcc4', outline=False, shade_k=0)
@@ -563,37 +565,17 @@ def duong_ham(b, den=True, tat=0):
                 b.light(x, y + 80, 520 / lz ** .7, '#ff8a2a', .34, flicker=.05, depth=(1., .98, .98, .95)[i])
 
 
-def _wall_phone(g, x, y, s=1., c='#3c464a'):
-    """Máy thoại bảo trì quay số gắn vách, ống nghe treo bên trái; (x, y) là tâm máy. Cùng dáng với HC-PRP-025."""
-    with g.at(x, y, scale=s):
-        soft(g, R(-56, -84, 124, 182, 8), '#0a0c10', .5, 8)
-        fill(g, R(-58, -90, 116, 176, 12), [shade(c, .22), c, shade(c, -.25)])
-        g.rect(-46, -78, 92, 44, shade(c, .10), outline=False, r=6)
-        for i in range(5):
-            g.line([(-34, -70 + i * 7), (34, -70 + i * 7)], 2.6, shade(c, -.55), .8)
-        g.ellipse(6, 18, 40, 40, '#c9c6b6', outline=False)
-        g.ellipse(6, 18, 40, 40, '#c9c6b6', outline=shade(c, -.5), width=2.4, shade_k=0)
-        for i in range(10):
-            a = math.radians(-60 + i * 30)
-            g.ellipse(6 + 29 * math.cos(a), 18 + 29 * math.sin(a), 5.4, 5.4, '#3a4246', outline=False, shade_k=0)
-        g.ellipse(6, 18, 15, 15, '#e6e2d0', outline=False, shade_k=0)
-        g.rect(-46, 66, 92, 10, shade(c, -.3), outline=False, r=3)
-        for yy in (-70, 44):                                                     # hai chấu treo ống nghe
-            g.rect(-74, yy, 20, 10, '#8f979a', outline=False, r=3)
-        g.limb([(-78, -64), (-86, -8), (-78, 52)], 15, 15, '#22292c', outline=False)
-        g.ellipse(-76, -66, 17, 13, '#2a3235', outline=False)
-        g.ellipse(-76, 54, 17, 13, '#2a3235', outline=False)
-
-
 @asset('HC-BG-022', 'Phòng dây ở đầu bên kia (Khôi)', era='WW3', basis='hư cấu: cùng đời thiết bị với HC-BG-020, ga ngầm phía bên kia sông', look='ww3_phong_day')
-def phong_khoi(b, den=True, may=True, bien=False):
+def phong_khoi(b, den=True, may=True, ong=False, bien=False):
     """Lật ngược của HC-BG-020: máy thoại gắn vách bên TRÁI, tủ dây gọn ở bên PHẢI, người nghe ở mark 'may' quay mặt sang TRÁI.
     Phòng cao và ngăn nắp hơn: tường ốp gạch men màu đất nung (mảng gạch lạ), vòm trần, bàn gỗ có bếp nhỏ, chậu cây.
-    bien=True: lộ tấm biển ga dài trên tường (chỉ vạch, chữ do cảnh tự ghi). Máy thoại thật: HC-PRP-025 tại mark 'ong'."""
+    bien=True: lộ tấm biển ga dài trên tường (chỉ vạch, chữ do cảnh tự ghi). Máy thoại thật: HC-PRP-025 (lat=True) tại mark 'ong'.
+    ong=False (mặc định): ống nghe đã nhấc; ong=True: ống nghe còn treo."""
     b.floor = 900
     b.mark('may', 800)
     b.mark('ghe', 1150)
     b.mark('ong', 590, 590)
+    b.mark('day', 608, 676)                                                       # cổ cắm dây dưới đáy máy
     LX, LY = 910, 250
     wall_c = '#a39a8c'
 
@@ -683,7 +665,7 @@ def phong_khoi(b, den=True, may=True, bien=False):
         for i in range(1, 8):
             g.line([(490, 422 + i * 39), (690, 422 + i * 39)], 2, '#5f7a75', .8)
         if may:
-            _wall_phone(g, 590, 590, c='#4c423a')
+            wall_phone(g, 590, 590, c='#4c423a', ong=ong, lat=True)
         timber(g, [(464, 746), (716, 746)], 16, c='#8d6c4d')
         g.rect(650, 712, 30, 27, '#d9d0b8', outline=False, r=3)
         # lịch gạch ngày: hàng vạch đếm
@@ -739,3 +721,76 @@ def phong_khoi(b, den=True, may=True, bien=False):
     if den:
         b.light(LX, LY, 460, AMBER, .50, flicker=.16, depth=.93)
         b.light(LX, 640, 720, AMBER, .18, flicker=.14)
+
+
+@asset('HC-BG-032', 'Mặt giấy thư cũ phủ kín khung cho tiêu đề và chữ hiện', era='ALL', basis='giấy viết thư kẻ tay gấp tư, ngả vàng; vết ố và nếp gấp vẽ tay', look='ww1_lan_dem')
+def giay_thu(b, den=True, vet=True):
+    """Vùng x 440..1480, y 380..820 để sạch cho chữ. den: ánh đèn dầu chập chờn quét lên giấy; vet: vết mực, vết ố ở mép."""
+    b.floor = 880
+    b.mark('chu', 960, 600)
+    c = '#efe0bd'
+
+    def paper(g):
+        fill(g, R(-500, -300, 2920, 1700), [shade(c, .10), c, shade(c, -.10)], (0, -300), (2420, 1400))
+        for kind, sc, a in (('may', 3.2, .34), ('dat', 1.1, .20), ('min', .8, .22)):
+            tex(g, R(-500, -300, 2920, 1700), kind, sc, a, 'Overlay')
+        rnd = g.rng('xơ giấy')
+        for _ in range(420):                                                     # xơ giấy
+            x, y, t = rnd.uniform(-500, 2420), rnd.uniform(-300, 1400), rnd.uniform(0, 6.28)
+            n = rnd.uniform(8, 30)
+            g.curve([(x, y), (x + n * .5 * math.cos(t) + 3, y + n * .5 * math.sin(t)), (x + n * math.cos(t), y + n * math.sin(t))], 1.3, rnd.choice(('#b89d6c', '#fffaf0', '#a88a5a')), rnd.uniform(.12, .34))
+
+    def folds(g):
+        """Nếp gấp tư: mỗi nếp một mép sáng một mép tối, giao nhau sờn thủng nhẹ."""
+        for y in (236, 912):
+            fill(g, R(-500, y, 2920, 90), [('#6b4f2c', .26), ('#6b4f2c', 0)])
+            fill(g, R(-500, y - 60, 2920, 60), [('#fff8e6', 0), ('#fff8e6', .36)])
+            g.line([(-500, y), (300, y + 1), (960, y - 2), (1500, y + 1), (2420, y)], 2.6, '#8f7142', .75)
+        for x in (330, 1610):
+            fill(g, R(x, -300, 80, 1700), [('#6b4f2c', .22), ('#6b4f2c', 0)], (x, 0), (x + 80, 0))
+            fill(g, R(x - 50, -300, 50, 1700), [('#fff8e6', 0), ('#fff8e6', .32)], (x - 50, 0), (x, 0))
+            g.line([(x, -300), (x + 1, 240), (x - 2, 900), (x, 1400)], 2.4, '#8f7142', .65)
+        for x in (330, 1610):
+            for y in (236, 912):
+                g.ellipse(x, y, 15, 10, '#7a5c34', outline=False, shade_k=0, alpha=.5, blur=5)
+                g.poly([(x - 7, y - 1), (x + 2, y - 5), (x + 8, y + 1), (x + 1, y + 4)], '#3a2a1a', outline=False, shade_k=0, alpha=.8)
+
+    def marks(g):
+        """Vết ố, giọt mực và nét chữ mặt sau hằn qua, chỉ nằm ngoài vùng chữ."""
+        if not vet:
+            return
+        for x, y, r, w in ((1850, 190, 118, 10), (1836, 204, 112, 4)):                # vòng cốc
+            g.c.drawPath(O(x, y, r, r * .97), g.stroke_paint('#a8814c', w, .34))
+        for x, y, rx, ry, a in ((60, 1010, 330, 190, .26), (2120, 960, 280, 330, .24), (120, 60, 240, 150, .20)):
+            soft(g, O(x, y, rx, ry), '#a87f46', a, 40)
+        rnd = g.rng('mực rơi')
+        for x, y, r in ((1712, 948, 17), (1752, 972, 7), (1690, 984, 4), (214, 958, 9), (240, 940, 4)):
+            q = [(x + r * rnd.uniform(.8, 1.15) * math.cos(t * .785), y + r * rnd.uniform(.8, 1.15) * math.sin(t * .785)) for t in range(8)]
+            g.poly(q, '#2c2230', outline=False, smooth=True, shade_k=0, alpha=.82)
+        for y in (46, 104, 162, 980, 1040, 1100):                                  # chữ mặt sau hằn qua
+            x = 420
+            while x < 1530:
+                w = rnd.uniform(36, 120)
+                g.curve([(x + i * w / 6, y + rnd.uniform(-8, 8)) for i in range(7)], 3.4, '#8a6f52', .17)
+                x += w + rnd.uniform(18, 40)
+
+    def lamp(g):
+        k = 1 + .05 * math.sin(g.t * 5.1) + .03 * math.sin(g.t * 12.7)
+        g.glow(1240 + 14 * math.sin(g.t * .7), 300, 1500 * k, '#ffd08a', .26 * k)
+
+    def dark(g):
+        falloff(g, 1010, 560, 1420, '#2a180c', .62, inner=.42, sy=.72)
+
+    def corner(g):
+        """Cán bút và mép tờ giấy khác ở góc gần máy, mờ."""
+        fill(g, L([(-700, 1010), (120, 1120), (60, 1500), (-700, 1500)]), ['#dccba2', '#b09a6c'])
+        g.limb([(1880, 1190), (2160, 1030), (2560, 800)], 20, 36, '#8a3f2a', outline=False)
+        g.limb([(1820, 1225), (1880, 1190)], 12, 22, '#a68a4c', outline=False)
+
+    b.layer(.90, paper)
+    b.layer(.94, folds)
+    b.layer(1., marks)
+    if den:
+        b.layer(1., lamp, live=True)
+    b.layer(1., dark)
+    b.layer(1.35, corner, blur=9)

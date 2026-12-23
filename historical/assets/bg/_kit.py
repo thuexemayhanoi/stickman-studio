@@ -565,6 +565,60 @@ def rope(g, a, b, w=5, c='#9a855f', sag=0.):
     g.curve([(a[0] - w * .12, a[1] - w * .15), (mx - w * .12, my - w * .15), (b[0] - w * .12, b[1] - w * .15)], w * .55, c)
 
 
+# ================================================================ dùng chung giữa bối cảnh và đạo cụ
+def ground_dir(g):
+    """(hướng rơi, hướng trước mặt) tính trong hệ tọa độ hiện tại: vật cầm tay nhờ vậy vẫn buông thẳng dù tay xoay hay lật mặt."""
+    m = g.c.getTotalMatrix()
+    a, b, c, d = m.getScaleX(), m.getSkewX(), m.getSkewY(), m.getScaleY()
+    det = (a * d - b * c) or 1e-6
+    s = math.sqrt(abs(det))
+    f = 1 if det > 0 else -1
+    return (-b / det * s, a / det * s), (d / det * s * f, -c / det * s * f)
+
+
+def coil(g, a, e, down=(0., 1.), sag=60., turns=30, r=5.2, c='#5a686e', ink='#12181b'):
+    """Dây điện thoại xoắn lò xo từ a tới e, võng theo hướng down."""
+    pts, n = [], turns * 9 // 2
+    for i in range(n + 1):
+        u = i / n
+        q = 4 * u * (1 - u) * sag
+        t = math.tau * turns * u
+        k = r * min(1, 12 * u, 12 * (1 - u))
+        pts.append((lerp(a[0], e[0], u) + down[0] * q + k * math.cos(t), lerp(a[1], e[1], u) + down[1] * q + k * math.sin(t)))
+    g.line(pts, 4.6, ink)
+    g.line(pts, 2.2, c)
+
+
+def wall_phone(g, x, y, s=1., c='#3c464a', ong=True, rung=0., lat=False):
+    """Máy thoại bảo trì quay số gắn vách, ống nghe treo bên trái; (x, y) là tâm máy. Dùng chung cho HC-BG-020, HC-BG-022 và HC-PRP-025.
+    ong=False: ống nghe đã nhấc; rung: 0..1 máy đang reo; lat: lật ngang, ống nghe treo bên phải.
+    Cổ cắm dây nằm dưới đáy máy, phía ống nghe: (x − 18·s, y + 86·s), hoặc (x + 18·s, y + 86·s) khi lat."""
+    with g.at(x, y, scale=-s if lat else s, sy=s):
+        soft(g, R(-56, -84, 124, 182, 8), '#0a0c10', .5, 8)
+        fill(g, R(-58, -90, 116, 176, 12), [shade(c, .22), c, shade(c, -.25)])
+        g.rect(-46, -78, 92, 44, shade(c, .10), outline=False, r=6)
+        for i in range(5):
+            g.line([(-34, -70 + i * 7), (34, -70 + i * 7)], 2.6, shade(c, -.55), .8)
+        g.ellipse(6, 18, 40, 40, '#c9c6b6', outline=False)
+        g.ellipse(6, 18, 40, 40, '#c9c6b6', outline=shade(c, -.5), width=2.4, shade_k=0)
+        for i in range(10):
+            a = math.radians(-60 + i * 30)
+            g.ellipse(6 + 29 * math.cos(a), 18 + 29 * math.sin(a), 5.4, 5.4, '#3a4246', outline=False, shade_k=0)
+        g.ellipse(6, 18, 15, 15, '#e6e2d0', outline=False, shade_k=0)
+        g.rect(-46, 66, 92, 10, shade(c, -.3), outline=False, r=3)
+        g.rect(-29, 76, 22, 15, shade(c, -.40), outline=False, r=3)                # cổ cắm dây dưới đáy máy
+        for yy in (-70, 44):                                                     # hai chấu treo ống nghe
+            g.rect(-74, yy, 20, 10, '#8f979a', outline=False, r=3)
+        if ong:
+            with g.at(0, 0, rot=1.6 * rung):
+                g.limb([(-78, -64), (-86, -8), (-78, 52)], 15, 15, '#22292c', outline=False)
+                g.ellipse(-76, -66, 17, 13, '#2a3235', outline=False)
+                g.ellipse(-76, 54, 17, 13, '#2a3235', outline=False)
+        g.ellipse(38, -56, 6, 6, '#ff9a3c' if rung > .1 else '#6d4a34', outline=False, shade_k=0)
+        if rung > .1:
+            g.glow(38, -56, 34, '#ff9a3c', .8 * rung)
+
+
 __all__ = ['math', 'np', 'skia', 'clamp', 'color', 'lerp', 'mix', 'rgb', 'shade', 'R', 'L', 'S', 'O', 'cut', 'fill', 'soft', 'contact', 'tex', 'smoke_tex', 'Persp', 'planks_v', 'planks_h',
            'timber', 'post', 'floor_planks', 'ground', 'rammed', 'bricks', 'rubble', 'tiles', 'thatch', 'bare_tree', 'foliage', 'grass', 'mist', 'snow_line', 'stars', 'shaft',
-           'falloff', 'fade_top', 'warm', 'pool', 'flame', 'steam', 'smoke', 'drift', 'rope']
+           'falloff', 'fade_top', 'warm', 'ground_dir', 'coil', 'wall_phone', 'pool', 'flame', 'steam', 'smoke', 'drift', 'rope']

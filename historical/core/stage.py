@@ -765,6 +765,7 @@ class Renderer:
             return {}, move
         if isinstance(to, str):
             to = self.s.bg.marks[to]
+        S.pts['day_' + side] = to       # để khung vẽ nhân vật (rig.bounds) phủ hết dây, dây không bị cắt cụt
         return dict(day=((to[0] - at[0]) * S.f, to[1] - at[1])), move
 
     def draw_over(self, c, shot, t, cam):
