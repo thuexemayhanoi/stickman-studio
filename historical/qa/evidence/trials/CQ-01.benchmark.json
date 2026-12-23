@@ -8,7 +8,7 @@
   "ffmpeg": "6.1.1-3ubuntu5",
   "gpu": false
  },
- "jobs": 4,
+ "jobs": 3,
  "size": [
   1920,
   1080
@@ -18,24 +18,24 @@
  "frames": 5097,
  "frames_rendered_now": 5097,
  "reused_segments": 0,
- "wall_seconds": 694.9,
+ "wall_seconds": 1262.7,
  "stage_seconds": {
   "nạp": 0.0,
-  "thoại và khẩu hình": 0.6,
-  "trộn âm": 15.4,
-  "dựng hình": 672.2,
-  "ghép": 6.6
+  "thoại và khẩu hình": 6.6,
+  "trộn âm": 23.4,
+  "dựng hình": 1224.6,
+  "ghép": 8.0
  },
- "realtime_factor": 3.27,
- "ms_per_frame_per_worker": 519.1,
- "peak_ram_gb": 2.68,
+ "realtime_factor": 5.95,
+ "ms_per_frame_per_worker": 714.3,
+ "peak_ram_gb": 2.07,
  "peak_ram_by_stage_gb": {
-  "thoại và khẩu hình": 0.04,
-  "trộn âm": 1.51,
-  "dựng hình": 2.68,
-  "ghép": 0.25
+  "thoại và khẩu hình": 0.09,
+  "trộn âm": 1.67,
+  "dựng hình": 2.07,
+  "ghép": 0.24
  },
- "mp4_bytes": 142860796,
- "sha256": "b8a12f128e07e38516dc86b005822a93c22500333d447788665b690ab6154939",
- "load_before": 5.13330078125
+ "mp4_bytes": 143393280,
+ "sha256": "e68fb8c59e02cd37d1fdf18476ed0fce14025a1600e9385db40758399ca18a86",
+ "load_before": 6.79150390625
 }
