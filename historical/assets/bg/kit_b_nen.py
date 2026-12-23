@@ -208,7 +208,7 @@ def khung_vang(g, x, y, w, h, day=30, trong=None, c='#c9a24e'):
             E(g, a - 2, b - 3, day * .36, day * .28, shade(c, .5))
             E(g, a, b, day * .15, day * .12, shade(c, -.4))
     if trong:
-        fill(g, R(x, y, w, h), [shade(trong, .06), shade(trong, -.12)])
+        fill(g, R(x, y, w, h), trong if isinstance(trong, list) else [shade(trong, .06), shade(trong, -.12)])
 
 
 # ================================================================ sắt thép, bến cảng
@@ -377,12 +377,16 @@ def bang_hoa(g, x, y, w, h, key='băng hoa', c='#f3f8fc', a=.85, n=7):
 
 
 def tuyet_san(g, x, y, rx, ry, c='#f0f4f8', key='tuyết sàn', a=.95):
-    """Đống tuyết mỏng thổi vào sàn: mép loang."""
-    r = g.rng(f'{key}{x:.0f}')
-    soft(g, O(x, y + ry * .2, rx * 1.05, ry * 1.1), '#8fa2bc', .35 * a, ry * .4)
-    n = 14
-    p = [(x + rx * r.uniform(.78, 1.08) * math.cos(2 * math.pi * i / n), y + ry * r.uniform(.72, 1.05) * math.sin(2 * math.pi * i / n)) for i in range(n)]
-    fill(g, S(p), [(shade(c, .1), a), (mix(c, '#a9bcd4', .45), a)])
+    """Đống tuyết mỏng thổi vào sàn: mép lượn không đều, vụn tuyết lác đác quanh mép."""
+    r = g.rng(key)
+    q = [r.uniform(.72, 1.18) for _ in range(18)]
+    pt = lambda k, dy=0: [(x + rx * k * v * math.cos(2 * math.pi * i / 18), y + dy + ry * k * v * (1.25 if i > 9 else 1.) * math.sin(2 * math.pi * i / 18)) for i, v in enumerate(q)]
+    soft(g, S(pt(1.02, 7)), '#4a3a44', .28 * a, 6)
+    fill(g, S(pt(1.)), [shade(c, .35), c, '#c3d2e2'], (0, y - ry), (0, y + ry), a=a)
+    fill(g, S(pt(.62, -ry * .16)), [('#ffffff', .85 * a), ('#ffffff', .1 * a)])
+    for _ in range(26):
+        t, k = r.uniform(0, 6.28), r.uniform(1.02, 1.5)
+        E(g, x + rx * k * math.cos(t), y + ry * k * 1.2 * math.sin(t), r.uniform(3, 13), r.uniform(1.6, 4), c, a * .8)
 
 
 def bang_viet(g, x, y, w, h, c='#33443c', khung='#8a6a48', phan=5, key='bảng'):
@@ -476,3 +480,137 @@ def dua_nuoc(g, x, y, h, lech, c='#5f8f42', key=0, n=26):
             m = (px + s * e * .5 + lech * .04, py - e * (.44 * up + .02))
             fill(g, S([(px, py + h * .010), m, q, (m[0], m[1] + h * .030)]), [shade(c, k + .10), shade(c, k - .10)])
     g.curve([pt(k / 7) for k in range(8)], max(2., h * .020), shade(c, .12))
+
+
+# ================================================================ con vật nền, vòm gạch, khung tranh
+def ngua(g, x, y, h, c='#ece8dc', f=1, gam=False, bom='#d2ccbc', key='ngựa'):
+    """Ngựa đứng nghiêng: (x, y) mặt đất giữa thân, h cao tới vai; f hướng đầu; gam: cúi gặm cỏ."""
+    k = h
+    with g.at(x, y, scale=f * k, sy=k):
+        toi = shade(c, -.32)
+        for X, q in ((-.40, .02), (.30, -.02)):                                  # hai chân phía khuất
+            fill(g, L([(X - .05, -.56), (X + .055, -.56), (X + .022 + q, -.30), (X + .030 + q, -.26), (X + .012 + q, -.07), (X + .04 + q, 0), (X - .025 + q, 0), (X - .018 + q, -.26), (X - .024 + q, -.30)]), toi)
+        tail = S([(-.55, -.86), (-.66, -.74), (-.68, -.44), (-.63, -.18), (-.58, -.30), (-.56, -.62), (-.50, -.80)])
+        fill(g, tail, [bom, shade(bom, -.3)])
+        fill(g, S([(-.55, -.84), (-.40, -.95), (-.12, -.90), (.16, -.98), (.34, -.92), (.41, -.70), (.32, -.50), (.05, -.44), (-.22, -.47), (-.44, -.56), (-.57, -.68)]), [shade(c, .22), c, shade(c, -.30)])
+        if gam:
+            co = [(.12, -.97), (.42, -.86), (.66, -.50), (.74, -.20), (.60, -.14), (.48, -.42), (.30, -.62), (.24, -.70)]
+            dau = [(.56, -.36), (.70, -.38), (.79, -.22), (.84, -.04), (.78, .0), (.70, -.02), (.60, -.18)]
+            tai, mat = [(.60, -.36), (.61, -.47), (.67, -.37)], (.70, -.25)
+            bm = [(.14, -.99), (.40, -.90), (.64, -.54), (.60, -.44), (.46, -.62), (.28, -.80)]
+        else:
+            co = [(.10, -.96), (.30, -1.10), (.42, -1.34), (.52, -1.44), (.62, -1.34), (.56, -1.14), (.45, -.86), (.38, -.70), (.22, -.74)]
+            dau = [(.44, -1.40), (.53, -1.47), (.64, -1.38), (.80, -1.20), (.85, -1.12), (.80, -1.06), (.70, -1.09), (.58, -1.18), (.50, -1.22)]
+            tai, mat = [(.47, -1.43), (.48, -1.56), (.55, -1.45)], (.63, -1.31)
+            bm = [(.10, -.97), (.26, -1.14), (.38, -1.38), (.50, -1.48), (.47, -1.32), (.40, -1.12), (.28, -.92)]
+        fill(g, S(co), [shade(c, .22), c, shade(c, -.22)])
+        fill(g, S(dau), [shade(c, .18), shade(c, -.16)])
+        fill(g, S(bm), [shade(bom, .1), shade(bom, -.2)])
+        fill(g, L(tai), c)
+        E(g, mat[0], mat[1], .014, .016, '#2a221e')
+        for X in (-.47, .24):                                                    # hai chân phía máy
+            fill(g, L([(X - .06, -.62), (X + .10, -.62), (X + .045, -.31), (X + .052, -.26), (X + .026, -.07), (X + .062, 0), (X - .022, 0), (X - .012, -.26), (X - .020, -.31)]), [c, shade(c, -.24)])
+            fill(g, L([(X - .014, -.035), (X + .044, -.035), (X + .062, 0), (X - .022, 0)]), '#6d6258')
+
+
+def dau_ngua(g, x, y, s, c='#ece8dc', f=1, bom='#cfc8b8', nghieng=0.):
+    """Đầu và cổ ngựa ló qua vách chuồng: (x, y) chân cổ, s cao từ chân cổ tới đỉnh tai."""
+    with g.at(x, y, scale=f * s, sy=s, rot=nghieng):
+        fill(g, S([(-.30, .06), (-.26, -.38), (-.10, -.74), (.06, -.90), (.20, -.84), (.24, -.62), (.20, -.38), (.26, .06)]), [shade(c, .2), c, shade(c, -.28)])
+        fill(g, L([(.02, -.86), (.04, -1.04), (.13, -.88)]), [c, shade(c, -.2)])
+        fill(g, S([(.0, -.84), (.10, -.93), (.24, -.86), (.42, -.62), (.60, -.42), (.63, -.32), (.55, -.25), (.42, -.29), (.26, -.42), (.10, -.52), (.02, -.66)]), [shade(c, .24), c, shade(c, -.22)])
+        fill(g, L([(.12, -.88), (.16, -1.05), (.22, -.86)]), [shade(c, .1), shade(c, -.15)])
+        fill(g, S([(.03, -.95), (-.14, -.80), (-.30, -.42), (-.36, .0), (-.24, .02), (-.16, -.36), (-.02, -.68), (.08, -.80)]), [shade(bom, .12), shade(bom, -.22)])
+        fill(g, S([(.10, -.95), (.24, -.80), (.27, -.68), (.18, -.72), (.12, -.82)]), bom)
+        E(g, .25, -.71, .026, .024, '#1e1816')
+        E(g, .258, -.718, .008, .008, '#ffffff', .9)
+        E(g, .565, -.36, .018, .012, '#5a4a48', rot=40)
+        g.curve([(.44, -.30), (.52, -.32), (.58, -.29)], .010, '#7a6a64', .8)
+
+
+def co_trang(g, x, y, h, c='#fbf8f0', f=1, bay=None):
+    """Cò trắng: đứng một dáng, hoặc bay với pha vỗ cánh bay (0..1)."""
+    with g.at(x, y, scale=f * h, sy=h):
+        if bay is None:
+            for q in (-.03, .05):
+                g.line([(q, 0), (q + .01, -.42)], .022, '#4a4640')
+            fill(g, S([(-.30, -.40), (-.08, -.58), (.12, -.56), (.16, -.46), (.02, -.38), (-.18, -.36)]), [c, shade(c, -.16)])
+            g.curve([(.10, -.52), (.20, -.62), (.10, -.76), (.16, -.90), (.24, -.92)], .055, c)
+            fill(g, L([(.24, -.96), (.44, -.90), (.24, -.885)]), '#d9a23c')
+        else:
+            u = math.sin(bay * 2 * math.pi)
+            fill(g, S([(-.34, .02), (0., -.07), (.26, -.04), (.30, .02), (.0, .07)]), c)
+            for q, k in ((.10, .82), (-.04, 1.)):                                # cánh xa rồi cánh gần, cùng nhịp
+                v = -.16 - .52 * u
+                fill(g, L([(-.10 + q, 0), (-.30 + q, v * .62 * k), (-.44 + q, v * 1.15 * k), (-.14 + q, v * .92 * k), (.12 + q, 0)]), [shade(c, -.10 if q > 0 else 0), shade(c, -.16)])
+            g.line([(-.30, .02), (-.62, .04)], .03, '#4a4640')
+            fill(g, L([(.28, -.04), (.48, .0), (.28, .03)]), '#d9a23c')
+
+
+def vom_gach(g, P, R_, Y0, s0, s1, c='#a5674a', key='vòm gạch', mach=26, hang=9, sang=.2):
+    """Vòm nôi gạch một điểm tụ: vách đứng cao Y0 rồi nửa vòm bán kính R_, từ s0 (xa) tới s1 (gần). Vẽ theo từng dải dọc có mạch so le."""
+    r = g.rng(key)
+    n = 12
+    an = [math.pi * i / n for i in range(n + 1)]
+    prof = [(-R_, 0), (-R_, Y0 * .33), (-R_, Y0 * .66)] + [(-R_ * math.cos(t), Y0 + R_ * math.sin(t)) for t in an] + [(R_, Y0 * .66), (R_, Y0 * .33), (R_, 0)]
+    S_ = P.depth(s0, s1, mach)
+    for i in range(len(prof) - 1):
+        a, b_ = prof[i], prof[i + 1]
+        u = (i + .5) / (len(prof) - 1)
+        k = -.34 + .30 * abs(2 * u - 1) + sang * (1 - abs(2 * u - 1)) * .2
+        fill(g, L([P(*a, s0), P(*b_, s0), P(*b_, s1), P(*a, s1)]), [shade(c, k - .16), shade(c, k + .10)], P(*a, s0), P(*a, s1))
+        for j in range(mach):
+            sa, sb = S_[j], S_[j + 1]
+            m = 2 if i < 3 or i > len(prof) - 5 else 3
+            for q in range(m):
+                u0, u1 = q / m, (q + 1) / m
+                A = (lerp(a[0], b_[0], u0), lerp(a[1], b_[1], u0))
+                B_ = (lerp(a[0], b_[0], u1), lerp(a[1], b_[1], u1))
+                if r.random() < .22:
+                    fill(g, L([P(*A, sa), P(*B_, sa), P(*B_, sb), P(*A, sb)]), shade(c, k + r.uniform(-.16, .20)), a=.6)
+                if (j + q) % 2 == 0:
+                    g.line([P(*A, sb), P(*B_, sb)], max(.9, 2.4 * sb), shade(c, -.55), .5)
+        g.line([P(*a, s0), P(*a, s1)], 1.8, shade(c, -.55), .45)
+
+
+def lat_da(g, P, X0, X1, s0, s1, c, w=150, ns=8, key='lát đá', a=1.):
+    """Nền lát đá phiến theo phối cảnh: hàng so le, mỗi phiến một sắc."""
+    r = g.rng(key)
+    S_ = P.depth(s0, s1, ns)
+    for j in range(ns):
+        X = X0 - r.uniform(0, w)
+        while X < X1:
+            ww = w * r.uniform(.7, 1.35)
+            k = r.uniform(-.13, .13)
+            q = [P(X + 3, 0, S_[j] * 1.004), P(X + ww - 3, 0, S_[j] * 1.004), P(X + ww - 3, 0, S_[j + 1] * .994), P(X + 3, 0, S_[j + 1] * .994)]
+            fill(g, L(q), [shade(c, k + .05), shade(c, k - .08)], a=a)
+            g.line([q[0], q[1]], max(1., 2 * S_[j]), shade(c, k + .24), .5 * a)
+            X += ww
+
+
+def canh(g, pts, w0, w1, c='#5a4436', van=True):
+    """Thân hoặc cành cây cong qua nhiều điểm, thon dần từ w0 tới w1, có vệt sáng dọc."""
+    q = []
+    n = len(pts)
+    for i in range(n - 1):
+        p0, p1, p2, p3 = pts[max(0, i - 1)], pts[i], pts[i + 1], pts[min(n - 1, i + 2)]
+        for k in range(6):
+            t = k / 6
+            q.append(tuple(.5 * (2 * p1[j] + (p2[j] - p0[j]) * t + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * t * t + (3 * p1[j] - p0[j] - 3 * p2[j] + p3[j]) * t ** 3) for j in (0, 1)))
+    q.append(pts[-1])
+    a, d = [], []
+    for i, (x, y) in enumerate(q):
+        x0, y0 = q[max(0, i - 1)]
+        x1, y1 = q[min(len(q) - 1, i + 1)]
+        l = math.hypot(x1 - x0, y1 - y0) or 1.
+        w = lerp(w0, w1, i / (len(q) - 1)) / 2
+        nx, ny = -(y1 - y0) / l * w, (x1 - x0) / l * w
+        a.append((x + nx, y + ny))
+        d.append((x - nx, y - ny))
+    xs = [p[0] for p in a + d]
+    ys = [p[1] for p in a + d]
+    doc = max(ys) - min(ys) > max(xs) - min(xs)
+    fill(g, L(a + d[::-1]), [shade(c, .16), c, shade(c, -.30)], (min(xs), 0) if doc else (0, min(ys)), (max(xs), 0) if doc else (0, max(ys)))
+    if van and w0 > 14:
+        for u in (-.45, .1, .5):
+            g.curve([(lerp(p[0], r[0], .5 + u / 2), lerp(p[1], r[1], .5 + u / 2)) for p, r in zip(a[::3], d[::3])], max(1.4, w0 * .05), shade(c, -.4 if u > 0 else .3), .5)
