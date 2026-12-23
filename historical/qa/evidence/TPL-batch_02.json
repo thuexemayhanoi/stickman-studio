@@ -24,7 +24,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "d728a094e8f59633",
+   "code": "ff6ed7ce15279198",
    "uses": [
     "HC-BG-036",
     "HC-CAM-012",
@@ -43,7 +43,7 @@
    "contrast": 39.3,
    "change": 14.6,
    "notes": [],
-   "seconds": 3.72,
+   "seconds": 4.14,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -68,7 +68,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "b8bd79f378dbc5d3",
+   "code": "b513aa3b6d9bb251",
    "uses": [
     "HC-BG-038",
     "HC-CAM-001",
@@ -82,11 +82,11 @@
     "HC-VFX-008"
    ],
    "preview": "historical/previews/tpl/HC-TPL-014.webp",
-   "preview_sha256": "06058325820adf5290accea3e504e8ff0c77abf36b893b4d453b5c539e60d0e8",
+   "preview_sha256": "abef378a60ef9df5683409ac58fec8135f338e0409896499a6e3e281f1c67ee0",
    "contrast": 32.8,
    "change": 32.47,
    "notes": [],
-   "seconds": 7.49,
+   "seconds": 7.26,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -114,7 +114,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "cabd7b586d315438",
+   "code": "da9a6fc955cb6535",
    "uses": [
     "HC-BG-010",
     "HC-CAM-018",
@@ -135,7 +135,7 @@
    "contrast": 36.4,
    "change": 30.4,
    "notes": [],
-   "seconds": 6.35,
+   "seconds": 7.42,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -163,7 +163,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "47d3d774f3dfe491",
+   "code": "168ed7fd9c0150ba",
    "uses": [
     "HC-BG-041",
     "HC-CAM-001",
@@ -184,7 +184,7 @@
    "contrast": 38.4,
    "change": 15.16,
    "notes": [],
-   "seconds": 3.72,
+   "seconds": 4.42,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -210,7 +210,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "c62fc9b75f901909",
+   "code": "9fecad60a27b4e48",
    "uses": [
     "HC-BG-010",
     "HC-CAM-018",
@@ -229,7 +229,7 @@
    "contrast": 28.4,
    "change": 7.72,
    "notes": [],
-   "seconds": 2.53,
+   "seconds": 3.22,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -257,7 +257,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "a5de5ea9d58b1870",
+   "code": "7a6e57797b7e9ba4",
    "uses": [
     "HC-BG-017",
     "HC-CAM-001",
@@ -278,7 +278,7 @@
    "contrast": 25.6,
    "change": 21.18,
    "notes": [],
-   "seconds": 4.62,
+   "seconds": 5.13,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -311,7 +311,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "d9a210641a47db43",
+   "code": "9cd32c75afdfb820",
    "uses": [
     "HC-BG-051",
     "HC-CAM-006",
@@ -337,7 +337,7 @@
    "contrast": 30.4,
    "change": 48.95,
    "notes": [],
-   "seconds": 3.58,
+   "seconds": 3.67,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -365,7 +365,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "1f00643e1b4e716d",
+   "code": "28f62ae1333c66fc",
    "uses": [
     "HC-BG-032",
     "HC-CAM-001",
@@ -382,11 +382,11 @@
     "HC-VFX-019"
    ],
    "preview": "historical/previews/tpl/HC-TPL-020.webp",
-   "preview_sha256": "574db99df6781ca5cb03a52a6a253e5c4b2aa5e1dce53b439712d8e897d12d3d",
+   "preview_sha256": "e9011431956ce224c2cd1e4ff28f496d228cb2042e3b318b95383eb550570bf3",
    "contrast": 24.1,
-   "change": 33.39,
+   "change": 33.43,
    "notes": [],
-   "seconds": 2.89,
+   "seconds": 2.86,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -412,7 +412,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "0b366c15e482be90",
+   "code": "20316d2df5d83657",
    "uses": [
     "HC-BG-057",
     "HC-CAM-018",
@@ -431,7 +431,7 @@
    "contrast": 36.5,
    "change": 26.57,
    "notes": [],
-   "seconds": 1.6,
+   "seconds": 2.07,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -460,7 +460,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "9f4f127502d59176",
+   "code": "8c9b34a22bb9922e",
    "uses": [
     "HC-BG-060",
     "HC-CAM-023",
@@ -482,7 +482,7 @@
    "contrast": 34.3,
    "change": 15.0,
    "notes": [],
-   "seconds": 5.59,
+   "seconds": 5.05,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -510,7 +510,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "281b1744aa27fc68",
+   "code": "1d9bfdf253b5e9e6",
    "uses": [
     "HC-BG-061",
     "HC-CAM-001",
@@ -531,7 +531,7 @@
    "contrast": 36.4,
    "change": 14.3,
    "notes": [],
-   "seconds": 2.4,
+   "seconds": 2.63,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -560,7 +560,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "18e3e211ea20902f",
+   "code": "81a2435bb234ed47",
    "uses": [
     "HC-BG-029",
     "HC-CAM-018",
@@ -578,11 +578,11 @@
     "HC-PRP-109"
    ],
    "preview": "historical/previews/tpl/HC-TPL-024.webp",
-   "preview_sha256": "f852bf9115c49310b79785560ff0a11521b6acac69a311aecacb6efd52628dea",
-   "contrast": 30.9,
-   "change": 30.55,
+   "preview_sha256": "53d04e66bf03899ec9aad20c2b6c0457867556a0fe8d2eee7113e7b6ea7c45cd",
+   "contrast": 30.3,
+   "change": 30.11,
    "notes": [],
-   "seconds": 6.48,
+   "seconds": 6.25,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -605,7 +605,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "09dff6bea38c7344",
+   "code": "d8119133bd034c57",
    "uses": [
     "HC-BG-070",
     "HC-CAM-018",
@@ -621,7 +621,7 @@
    "contrast": 41.4,
    "change": 47.23,
    "notes": [],
-   "seconds": 2.84,
+   "seconds": 3.14,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -647,7 +647,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "8f1a6707387b5747",
+   "code": "d7c4afbb329a704f",
    "uses": [
     "HC-BG-027",
     "HC-CAM-018",
@@ -666,7 +666,7 @@
    "contrast": 30.1,
    "change": 21.91,
    "notes": [],
-   "seconds": 7.57,
+   "seconds": 9.51,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -693,7 +693,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "310bf44b059fb1a3",
+   "code": "e8d01bd29f5327bb",
    "uses": [
     "HC-BG-023",
     "HC-CAM-018",
@@ -713,7 +713,7 @@
    "contrast": 51.5,
    "change": 19.3,
    "notes": [],
-   "seconds": 3.62,
+   "seconds": 5.56,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -742,7 +742,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "fef731dfba05cceb",
+   "code": "bbe8c92692d5d4ba",
    "uses": [
     "HC-BG-030",
     "HC-CAM-002",
@@ -760,11 +760,11 @@
     "HC-PRP-101"
    ],
    "preview": "historical/previews/tpl/HC-TPL-028.webp",
-   "preview_sha256": "239ee41ef317859eb01fed14b694950d2407baa6c786238a61defaf438b928cf",
+   "preview_sha256": "9010a47049059253c16ec3d9808106f83edfcdf69c3f96655809d28dfcef8a39",
    "contrast": 27.5,
    "change": 26.99,
    "notes": [],
-   "seconds": 4.25,
+   "seconds": 6.15,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -791,7 +791,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "ddd8f3a1ddbfddce",
+   "code": "41f4bdb9eef05a24",
    "uses": [
     "HC-BG-031",
     "HC-CAM-001",
@@ -811,7 +811,7 @@
    "contrast": 28.3,
    "change": 22.37,
    "notes": [],
-   "seconds": 7.19,
+   "seconds": 8.5,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -835,7 +835,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "87052b02e1fa692d",
+   "code": "f31068d1f6d40fe5",
    "uses": [
     "HC-BG-094",
     "HC-CAM-002",
@@ -852,7 +852,7 @@
    "contrast": 22.3,
    "change": 15.16,
    "notes": [],
-   "seconds": 4.73,
+   "seconds": 6.08,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -880,7 +880,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "9edff45339433995",
+   "code": "1558c52c78d7864e",
    "uses": [
     "HC-BG-031",
     "HC-CAM-018",
@@ -901,7 +901,7 @@
    "contrast": 23.6,
    "change": 19.82,
    "notes": [],
-   "seconds": 6.65,
+   "seconds": 6.42,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -927,7 +927,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "9d5cd2c097a7777e",
+   "code": "0c7b0b16628de46c",
    "uses": [
     "HC-BG-018",
     "HC-CAM-002",
@@ -946,7 +946,7 @@
    "contrast": 35.5,
    "change": 33.81,
    "notes": [],
-   "seconds": 5.69,
+   "seconds": 6.25,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -969,7 +969,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "dd40dd552519008a",
+   "code": "25af75c4e18dcdf5",
    "uses": [
     "HC-BG-065",
     "HC-CAM-018",
@@ -985,7 +985,7 @@
    "contrast": 26.3,
    "change": 27.73,
    "notes": [],
-   "seconds": 3.1,
+   "seconds": 3.7,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -1014,7 +1014,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "a84dbe70ec730a02",
+   "code": "9779ecdaefce6f80",
    "uses": [
     "HC-BG-029",
     "HC-CAM-001",
@@ -1036,7 +1036,7 @@
    "contrast": 30.7,
    "change": 12.96,
    "notes": [],
-   "seconds": 2.18,
+   "seconds": 2.48,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -1066,7 +1066,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "662a5997a4904db9",
+   "code": "89f4210fd8524d31",
    "uses": [
     "HC-BG-047",
     "HC-CAM-001",
@@ -1089,7 +1089,7 @@
    "contrast": 40.2,
    "change": 30.93,
    "notes": [],
-   "seconds": 2.78,
+   "seconds": 3.22,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -1115,7 +1115,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "7699b37ae99f7f32",
+   "code": "6f171a1fac7bdc47",
    "uses": [
     "HC-BG-028",
     "HC-CAM-001",
@@ -1134,7 +1134,7 @@
    "contrast": 36.8,
    "change": 26.68,
    "notes": [],
-   "seconds": 4.15,
+   "seconds": 6.35,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -1161,7 +1161,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "fa8c3eb9045bf177",
+   "code": "c38bb42ae901a9b3",
    "uses": [
     "HC-BG-052",
     "HC-CAM-002",
@@ -1181,7 +1181,7 @@
    "contrast": 34.0,
    "change": 25.3,
    "notes": [],
-   "seconds": 1.39,
+   "seconds": 1.79,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -1210,7 +1210,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "0a73f84449f7d1f7",
+   "code": "10ea445973391a88",
    "uses": [
     "HC-BG-075",
     "HC-CAM-001",
@@ -1232,7 +1232,7 @@
    "contrast": 21.4,
    "change": 22.15,
    "notes": [],
-   "seconds": 1.58,
+   "seconds": 2.31,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -1260,7 +1260,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "e9aa86c74a6de392",
+   "code": "f6fda5e3db55c47c",
    "uses": [
     "HC-BG-053",
     "HC-CAM-001",
@@ -1277,11 +1277,11 @@
     "HC-VFX-013"
    ],
    "preview": "historical/previews/tpl/HC-TPL-039.webp",
-   "preview_sha256": "8743cffe1c32896b679c363bb3600c8eb79b56073455f6fedbf2e6eaeab151c8",
-   "contrast": 42.6,
-   "change": 17.85,
+   "preview_sha256": "007703632d71ba4da5cff09f861c2ddd48847c0815814955cdff1c65fca4fcf4",
+   "contrast": 42.0,
+   "change": 18.4,
    "notes": [],
-   "seconds": 2.67,
+   "seconds": 3.07,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -1311,7 +1311,7 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/tpl/batch_02.py",
-   "code": "c00cef0897d56cc6",
+   "code": "561b35f741921011",
    "uses": [
     "HC-BG-031",
     "HC-CAM-018",
@@ -1334,7 +1334,7 @@
    "contrast": 15.4,
    "change": 1.91,
    "notes": [],
-   "seconds": 3.51,
+   "seconds": 3.25,
    "technical": "PASS",
    "human_visual_score": null
   }
