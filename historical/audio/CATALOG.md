@@ -256,3 +256,23 @@ Mọi bản co giãn theo `t1 - t0`: đoạn giữa lặp với biến thể kh�
 | HC-MUS-058 | Mười một phút, một nốt giữ và năm nhạc cụ vào dần | khoảng 69 s | giữa | WW3-03; nốt giữ không dứt suốt bản, có tiếng kim giây khẽ |
 | HC-MUS-059 | Khúc ru theo nhịp ray, hộp nhạc và kèn nhỏ | khoảng 55 s | giữa | WW3-04; có nhịp ray sẵn trong nhạc, đừng chồng thêm nền ray to |
 | HC-MUS-060 | Khúc hài phong cầm cảng Sậy, có bản buồn | khoảng 57 s | giữa | WW3-05; ba câu vui, hai câu buồn, cần cue từ 45 giây để tới bản buồn |
+| HC-MUS-061 | Bên bếp lửa Trung cổ, nền thoại thưa | khoảng 69 s | giữa | MED nền thoại, rất thưa |
+| HC-MUS-062 | Trống xa có thể là tim, khúc căng Trung cổ | khoảng 66 s | giữa | MED căng, chờ, đi trốn; không có tiếng nện bất ngờ |
+| HC-MUS-063 | Cãi nhau quanh nồi cháo, sáo gỗ và kèn trầm | khoảng 54 s | giữa | MED hài nhẹ, cãi vặt, bữa ăn |
+| HC-MUS-064 | Đọc tên người đã khuất, đàn kéo và bè trầm | khoảng 76 s | giữa | MED mất mát, đọc tên |
+| HC-MUS-065 | Kết phim Trung cổ: trời sáng trên đường về | khoảng 57 s | giữa | MED kết phim |
+| HC-MUS-066 | Đèn che vải, nền thoại thưa Thế chiến II | khoảng 66 s | giữa | WW2 nền thoại, rất thưa |
+| HC-MUS-067 | Nín thở nghe tiếng giày trên gác | khoảng 51 s | giữa | WW2 căng, nín thở, lục soát |
+| HC-MUS-068 | Xếp tem phiếu, khúc hài nhẹ | khoảng 48 s | giữa | WW2 hài nhẹ, xếp hàng, giấy tờ |
+| HC-MUS-069 | Chỗ ngồi còn trống, đàn viola và dương cầm cũ | khoảng 75 s | giữa | WW2 mất mát, người vắng mặt |
+| HC-MUS-070 | Dương cầm bằng cả hai tay, khúc kết Thế chiến II | khoảng 59 s | giữa | WW2 kết phim; nhắc lại giai điệu của HC-MUS-051 bằng hai tay |
+| HC-MUS-071 | Tứ tấu, một cây đàn thiếu dây | khoảng 56 s | giữa | WW2-08; vĩ cầm thứ nhất hẫng ở mỗi nốt la, viola đỡ hộ từ câu ba |
+| HC-MUS-072 | Kèn đồng hụt hơi vì nhạc công đói | khoảng 44 s | giữa | WW1-05; ban kèn thưa dần còn một người |
+| HC-MUS-073 | Đường tuyết lúc nửa đêm, khúc căng Thế chiến I | khoảng 55 s | giữa | WW1 căng, đi đêm; có nhịp chân sẵn trong nhạc, câu bốn đứng im |
+| HC-MUS-074 | Khúc về nhà gõ trên lòng bàn tay, không có chuông | khoảng 57 s | giữa | CQ-02; nhắc lại chủ đề HC-MUS-022 bằng tay gõ và giọng ngân |
+| HC-MUS-075 | Thẻ tre bỏ lại, khúc mất mát cho tiêu và đàn cầm | khoảng 76 s | giữa | CQ mất mát |
+| HC-MUS-076 | Đếm trong bóng tối, khúc căng Thế chiến III | khoảng 73 s | giữa | WW3 căng, đếm giờ, mất tín hiệu |
+| HC-MUS-077 | Câu sáo xa, khoảng trống, rồi nốt trả lời | khoảng 80 s | giữa | WW3-02; khoảng im dài là chủ ý, dùng cho cảnh chờ tiếng đáp |
+| HC-MUS-078 | Nối hồi, một câu ngắn để sang cảnh | khoảng 19 s | giữa | chuyển cảnh, để tự nhiên khoảng 18 giây là đủ |
+| HC-MUS-079 | Lật sang năm khác, chuyển thời gian | khoảng 45 s | giữa | chuyển thời gian, mỗi câu sang một giọng khác |
+| HC-MUS-080 | Khúc kết chung: đọc tên người | khoảng 92 s | giữa | chữ cuối phim, mọi thời kỳ; dài nhất kho |

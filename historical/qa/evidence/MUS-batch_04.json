@@ -1,0 +1,473 @@
+{
+ "kind": "mus",
+ "batch": 4,
+ "source": "historical/assets/mus/batch_04.py",
+ "source_sha256": "c0259cccee6a7e1f717b5a436733eb98d37931904c04d88dda23386b359fb92b",
+ "sample_rate": 48000,
+ "reproduce": "python -m historical.audio.qa mus 4",
+ "human_listen": "chưa duyệt",
+ "count": 20,
+ "auto_pass": 20,
+ "items": {
+  "HC-MUS-061": {
+   "name": "Bên bếp lửa Trung cổ, nền thoại thưa",
+   "dur": 68.711,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -22.56,
+   "rms_dbfs": -26.6,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -142.9,
+    -180.0
+   ],
+   "pcm_sha256": "c6d8e396a3f9ad691a47dff77eae54ea98295e39792a289ed8d4cbd512b7e54a",
+   "nearest": {
+    "id": "HC-MUS-001",
+    "db": 4.84
+   },
+   "preview": "historical/previews/mus/HC-MUS-061.ogg",
+   "preview_sha256": "6853983ee26e9e63a6279416f37ec1aae457791af3d234b2d2372bdfa08f64d2",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-062": {
+   "name": "Trống xa có thể là tim, khúc căng Trung cổ",
+   "dur": 66.437,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -21.96,
+   "rms_dbfs": -25.17,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "74ff67775351c4aa47918633495e738a161b6f123275fa74194410ce8da8f9dd",
+   "nearest": {
+    "id": "HC-MUS-073",
+    "db": 4.96
+   },
+   "preview": "historical/previews/mus/HC-MUS-062.ogg",
+   "preview_sha256": "361fd754d775d85187c22e23b04d73d37ee79397890793dced38b5f993d9d679",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-063": {
+   "name": "Cãi nhau quanh nồi cháo, sáo gỗ và kèn trầm",
+   "dur": 53.568,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -17.85,
+   "rms_dbfs": -22.56,
+   "dc": 1e-06,
+   "finite": true,
+   "edge_dbfs": [
+    -82.6,
+    -180.0
+   ],
+   "pcm_sha256": "125da4a41481308fbd7e11f568238f57fb88feb7a3179d15da9729d81aba42a6",
+   "nearest": {
+    "id": "HC-MUS-023",
+    "db": 3.96
+   },
+   "preview": "historical/previews/mus/HC-MUS-063.ogg",
+   "preview_sha256": "6a32b4e597ec121b99d5ae7f23846d1470b654b52d900230582ab44b15c5dd70",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-064": {
+   "name": "Đọc tên người đã khuất, đàn kéo và bè trầm",
+   "dur": 75.618,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -15.41,
+   "rms_dbfs": -19.65,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -79.7,
+    -180.0
+   ],
+   "pcm_sha256": "c474eea4a69065982d24471c4bd7071ec39575c1eb6c0c6eefadd5a3ba360765",
+   "nearest": {
+    "id": "HC-MUS-041",
+    "db": 4.38
+   },
+   "preview": "historical/previews/mus/HC-MUS-064.ogg",
+   "preview_sha256": "ad823643d0e8c1eab23ac6f0da49494fd8aa89cc9a9c9de897d86294b050f518",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-065": {
+   "name": "Kết phim Trung cổ: trời sáng trên đường về",
+   "dur": 56.597,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -19.65,
+   "rms_dbfs": -23.83,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "c91dce4547de275ed48e19d1edf39e93e1297f6a14c681b1af37737ee4a79987",
+   "nearest": {
+    "id": "HC-MUS-032",
+    "db": 3.26
+   },
+   "preview": "historical/previews/mus/HC-MUS-065.ogg",
+   "preview_sha256": "b27605c7bb89ac53fea88940fb08254ca3a023ab16b44fa45d3bece8e668073d",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-066": {
+   "name": "Đèn che vải, nền thoại thưa Thế chiến II",
+   "dur": 66.195,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -16.94,
+   "rms_dbfs": -22.74,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -173.6,
+    -180.0
+   ],
+   "pcm_sha256": "b844fbab793cf4ef54c0c79cd6387cc05a26d490958b6ffdda8bbf281b2258a3",
+   "nearest": {
+    "id": "HC-MUS-017",
+    "db": 4.49
+   },
+   "preview": "historical/previews/mus/HC-MUS-066.ogg",
+   "preview_sha256": "2474bd1c8ffe168ec88fe59431b2fe1c824b32de23f2b6cab531c6930f4e3b1d",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-067": {
+   "name": "Nín thở nghe tiếng giày trên gác",
+   "dur": 51.323,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -21.1,
+   "rms_dbfs": -25.97,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "217cdfb10bae0f85b55a9d13a1f9baaf652bbf1a36496d51a42e72ba2c27a218",
+   "nearest": {
+    "id": "HC-MUS-068",
+    "db": 5.95
+   },
+   "preview": "historical/previews/mus/HC-MUS-067.ogg",
+   "preview_sha256": "539e85597dc0b0b71097b9dd2d8a0f36b68eee39d14178bc187ab010fb26043f",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-068": {
+   "name": "Xếp tem phiếu, khúc hài nhẹ",
+   "dur": 48.097,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -19.96,
+   "rms_dbfs": -24.04,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "8b8a99d4468d91e6299572dbe623b0e7e101e54278196287e81e780f7714aef0",
+   "nearest": {
+    "id": "HC-MUS-026",
+    "db": 4.31
+   },
+   "preview": "historical/previews/mus/HC-MUS-068.ogg",
+   "preview_sha256": "d0e96d103fb6e6cae611a27bcb7f6cebc68caaf23dc1b7034e72a72c1b1c22ff",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-069": {
+   "name": "Chỗ ngồi còn trống, đàn viola và dương cầm cũ",
+   "dur": 74.802,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -16.97,
+   "rms_dbfs": -23.67,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "86473a2c5656a73b08e07ea612fb29960d99bf947eae10d69ceec789868afe3b",
+   "nearest": {
+    "id": "HC-MUS-070",
+    "db": 3.09
+   },
+   "preview": "historical/previews/mus/HC-MUS-069.ogg",
+   "preview_sha256": "fa71efb2edf5416a9a3589a8c699c76bd624e96b5a489d2f3a861fef5a4c7396",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-070": {
+   "name": "Dương cầm bằng cả hai tay, khúc kết Thế chiến II",
+   "dur": 59.065,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -17.58,
+   "rms_dbfs": -23.73,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "7cb65ca9a4f20b4cf3333fc222374e748aa7a2826c74807ad1c1991a96b3e235",
+   "nearest": {
+    "id": "HC-MUS-069",
+    "db": 3.09
+   },
+   "preview": "historical/previews/mus/HC-MUS-070.ogg",
+   "preview_sha256": "5794fddaebfe200479c0906e0142267861626c630ab5b7606644f0e3ffba6187",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-071": {
+   "name": "Tứ tấu, một cây đàn thiếu dây",
+   "dur": 56.013,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -16.57,
+   "rms_dbfs": -22.91,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "352c31e058fbcec95421b6d356c99f6517e3b57ffaf3d9e9011940fe08460c0c",
+   "nearest": {
+    "id": "HC-MUS-039",
+    "db": 3.39
+   },
+   "preview": "historical/previews/mus/HC-MUS-071.ogg",
+   "preview_sha256": "475f15947e31cdd1063100b2295696b805422e0f03e6556d3c6d27f1e2246eda",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-072": {
+   "name": "Kèn đồng hụt hơi vì nhạc công đói",
+   "dur": 44.398,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -17.84,
+   "rms_dbfs": -23.94,
+   "dc": 1e-06,
+   "finite": true,
+   "edge_dbfs": [
+    -78.3,
+    -180.0
+   ],
+   "pcm_sha256": "21be196f9cb0f4e58658f9bd2cfaf62d60b82f00ed96a6f5bba5255c6c391c6f",
+   "nearest": {
+    "id": "HC-MUS-054",
+    "db": 4.29
+   },
+   "preview": "historical/previews/mus/HC-MUS-072.ogg",
+   "preview_sha256": "8b9a08ed4afbace8fcb938cd5190b78592e982f19bed24eb01d902d3df1eeefe",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-073": {
+   "name": "Đường tuyết lúc nửa đêm, khúc căng Thế chiến I",
+   "dur": 55.307,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -19.13,
+   "rms_dbfs": -24.2,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -176.4,
+    -180.0
+   ],
+   "pcm_sha256": "7fb5607173c04683ce3208beb354da4a8456c127720eab3a28ae19969cecffa5",
+   "nearest": {
+    "id": "HC-MUS-062",
+    "db": 4.96
+   },
+   "preview": "historical/previews/mus/HC-MUS-073.ogg",
+   "preview_sha256": "3916d42573c3e51cca42979a1b5adb8830c01bd5cda96f29e830ab231089a6c5",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-074": {
+   "name": "Khúc về nhà gõ trên lòng bàn tay, không có chuông",
+   "dur": 56.889,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -28.03,
+   "rms_dbfs": -33.4,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "c662e0a09a0f2c8078aa58712df0b28470ff33c868da15c346cbc5cdcf6d7eb0",
+   "nearest": {
+    "id": "HC-MUS-053",
+    "db": 3.43
+   },
+   "preview": "historical/previews/mus/HC-MUS-074.ogg",
+   "preview_sha256": "e1f06b3d7dec83a7d00afdb893fb1e5dfc375c3acd4144980e7620a66c9230d0",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-075": {
+   "name": "Thẻ tre bỏ lại, khúc mất mát cho tiêu và đàn cầm",
+   "dur": 76.307,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -14.9,
+   "rms_dbfs": -20.39,
+   "dc": 1e-06,
+   "finite": true,
+   "edge_dbfs": [
+    -80.8,
+    -180.0
+   ],
+   "pcm_sha256": "1a380c72499134ad8a934c41eb72d9bd4ebd7acf3cc9a0120620d2d1e17784a5",
+   "nearest": {
+    "id": "HC-MUS-012",
+    "db": 4.23
+   },
+   "preview": "historical/previews/mus/HC-MUS-075.ogg",
+   "preview_sha256": "4239e4fcb3835349ffffe272baeb1a0da3d2ee72efd08c00d3b1a100ce30a5d7",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-076": {
+   "name": "Đếm trong bóng tối, khúc căng Thế chiến III",
+   "dur": 72.97,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -15.37,
+   "rms_dbfs": -19.46,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "48f8841d9c01503adf4ab78951c38d06061b6a722d448afed903f4bdca190c4d",
+   "nearest": {
+    "id": "HC-MUS-015",
+    "db": 6.09
+   },
+   "preview": "historical/previews/mus/HC-MUS-076.ogg",
+   "preview_sha256": "b4de7b03450df3edcb46cae2a8c62ce312396a86566f8c4d50822314267ccacb",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-077": {
+   "name": "Câu sáo xa, khoảng trống, rồi nốt trả lời",
+   "dur": 80.497,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -14.87,
+   "rms_dbfs": -21.32,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "b24c8e2dd286f5baa16952609677822f13730c6f7ac4d1972623cf85099d19d8",
+   "nearest": {
+    "id": "HC-MUS-017",
+    "db": 5.84
+   },
+   "preview": "historical/previews/mus/HC-MUS-077.ogg",
+   "preview_sha256": "8fb5aa1ef2efd39010cdf7891616299dc2acd63b13d5c8bdf284f44cfbb82954",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-078": {
+   "name": "Nối hồi, một câu ngắn để sang cảnh",
+   "dur": 18.718,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -16.44,
+   "rms_dbfs": -21.75,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "1b50c8a97ff8c348e08a03f107ea813f86ec8cf80001b8aad17a2b443fce4824",
+   "nearest": {
+    "id": "HC-MUS-014",
+    "db": 3.84
+   },
+   "preview": "historical/previews/mus/HC-MUS-078.ogg",
+   "preview_sha256": "29bb8f012c22c631e6dd7c0abc88843805a895a39d07bc7e02a1fce566472439",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-079": {
+   "name": "Lật sang năm khác, chuyển thời gian",
+   "dur": 45.212,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -15.59,
+   "rms_dbfs": -20.37,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -103.4,
+    -180.0
+   ],
+   "pcm_sha256": "40bebd6e0badca7d0a17c0e58b85a4536bc99e404a6b2db96fdbbb96f5ddd1a2",
+   "nearest": {
+    "id": "HC-MUS-016",
+    "db": 3.58
+   },
+   "preview": "historical/previews/mus/HC-MUS-079.ogg",
+   "preview_sha256": "7266d648741b534218174221f74d99e6558dead1e351db5e77a855398b900d1f",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-080": {
+   "name": "Khúc kết chung: đọc tên người",
+   "dur": 91.868,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -17.21,
+   "rms_dbfs": -22.33,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "48a92ecd8f921b398b590a3406ba037c15664dd49f8a3d74178222a4dd537d4a",
+   "nearest": {
+    "id": "HC-MUS-069",
+    "db": 4.24
+   },
+   "preview": "historical/previews/mus/HC-MUS-080.ogg",
+   "preview_sha256": "2f5e113740bae45db105e765ab84f000fe70cb4500cc1d22884aa7dd0be04426",
+   "issues": [],
+   "auto": "đạt"
+  }
+ }
+}
