@@ -36,7 +36,7 @@ def chuyen_cuoi():
     s.vfx('HC-VFX-013', 0, 0, screen=True, z=80, t0='S3', keys=[(0, 1.), (.5, .55), (.8, .9), (1.5, .35), (3., .6)])
     s.vfx('HC-VFX-016', 960, 180, z=60, t0='S3')
     s.shot('WS', on=['BACH', 'NHIM'], cam='HC-CAM-005', dur=11., lines=[('KE', 'Một thành phố không có thật. Một mùa đông chưa từng xảy ra. Điện và mạng mất cùng một đêm.', dict(wait=2.2))])
-    s.text('TRUYỆN GIẢ TƯỞNG · mọi địa danh và sự kiện đều hư cấu', .5, 'S1-.3', y=1000, size=44, c='#ffd9a0', plate=.4)
+    s.text('TRUYỆN GIẢ TƯỞNG · mọi địa danh và sự kiện đều hư cấu', .5, 'S1-.3', y=985, size=58, c='#ffd9a0', plate=.4)
     s.text('GA SỐ 9', 1.0, 'S1-.3', y=215, size=130, spacing=14, plate=.62)
     s.shot('AT', at=(1500, 560, 1.9), dur=5.4, cam='HC-CAM-013', lines=[('LOA', 'Chuyến tàu tiếp theo sẽ đến sau hai phút. Cảm ơn quý khách đã kiên nhẫn.', dict(wait=.7, space='radio'))], sfx=[(0., S['loa_chuong'], -4)])
     s.shot('MS', on=['BACH', 'NHIM'], lines=[('NHIM', 'Hai phút là bao lâu hả ông?'), ('BACH', 'Hôm nay thì hơi lâu.', dict(wait=.6))],

@@ -25,7 +25,7 @@ def cho_kho():
     s.vfx('HC-VFX-002', 960, 890, z=40).vfx('HC-VFX-003', 0, 0, screen=True, z=70)
     s.shot('WS', on=['LUU', 'TAO'], cam='HC-CAM-005', dur=8.4, lines=[('KE', 'Năm 259 trước Công nguyên, quân Tần vây Hàm Đan. Trong thành, sáng nào cũng có một hàng người đứng chờ thóc.', dict(wait=1.2))])
     s.text('THẺ TRE', .9, 'S1-.3', x=100, y=150, size=100, spacing=6, c='#33251b', align='left').text('THÀNH HÀM ĐAN', 1.2, 'S1-.3', x=100, y=256, size=100, spacing=6, c='#33251b', align='left')
-    s.text('Kinh thành nước Triệu · năm 259 trước Công nguyên', 1.8, 'S1-.3', x=104, y=322, size=40, c='#3d2d20', align='left')
+    s.text('Kinh thành nước Triệu · năm 259 trước Công nguyên', 1.8, 'S1-.3', x=104, y=330, size=54, c='#3d2d20', align='left')
     s.shot('AT', at=(430, 650, 2.0), cam='HC-CAM-003', dur=4.6, lines=[('NAM', 'Sao hôm nay mở muộn? Hết rồi phải không?', dict(wait=.5))])
     s.shot('MS', on=['LUU', 'TAO'], lines=[('TAO', 'Bà ơi, người ta bảo số trên thẻ là số thóc. Thế số nào là số người?', dict(wait=.2)), ('LUU', 'Số người thì khỏi ghi. Cứ ngoái lại mà đếm.', dict(wait=.4))],
            do=[(0, 'TAO', 'look', (1300, 520)), ('L0+1.5', 'TAO', 'look', 'LUU'), ('L1', 'LUU', 'look', 'TAO'), ('L1', 'LUU', 'emo', 'HC-MOT-052'), ('L1+1.2', 'TAO', 'gesture', 'HC-MOT-040')], cam='HC-CAM-006')

@@ -80,6 +80,19 @@ def lipsync(tl, stems):
     return rows
 
 
+def passed_receipts():
+    """Mã có biên nhận đạt, và mã nguồn của nó chưa đổi từ lúc kiểm."""
+    from ..matrix.registry_csv import receipts
+    got = receipts()
+    now = registry.fingerprint([i for i, r in got.items() if r['code'] and i in registry.load_all()])
+    return {i for i, r in got.items() if r['ok'] and (not r['code'] or r['code'] == now.get(i))}
+
+
+def in_sync(r):
+    """Khớp khi tương quan rõ và đỉnh nằm trong ±2 khung, hoặc đỉnh bằng phẳng mà tại 0 vẫn rất cao."""
+    return r['r_best'] >= .35 and (abs(r['best_lag_frames']) <= 2 or r['r_at_zero'] >= max(.6, r['r_best'] - .05))
+
+
 def check(film_id):
     from ..audio import srt
     folder = OUT / film_id
@@ -95,7 +108,8 @@ def check(film_id):
                 bytes=mp4.stat().st_size, video=f"{v['codec_name']} {v['width']}x{v['height']} {v['r_frame_rate']} {v['pix_fmt']} {v.get('color_space')}", audio=f"{a['codec_name']} {a['sample_rate']} {a['channels']}ch")
     checks['1920×1080, 24 fps, H.264, yuv420p'] = (v['width'], v['height'], v['r_frame_rate'], v['codec_name'], v['pix_fmt']) == (W, HGT, '24/1', 'h264', 'yuv420p')
     checks['đủ số khung theo bảng thời gian'] = info['frames'] == tl.frames
-    checks['thời lượng 3–5 phút'] = 180 <= info['duration'] <= 300 or film_id.startswith('KIEM')
+    if not film_id.startswith('KIEM'):      # phim kiểm vài giây: không áp mục này, cũng không tính là đạt
+        checks['thời lượng 3–5 phút'] = 180 <= info['duration'] <= 300
     checks['tiếng và hình dài bằng nhau'] = abs(float(a['duration']) - float(v['duration'])) < .1
     _, err = sh(['ffmpeg', '-hide_banner', '-nostats', '-i', str(mp4), '-vf', 'scale=480:-2,blackdetect=d=0.6:pix_th=0.06,freezedetect=n=0.0004:d=2.5', '-af', 'ebur128=peak=true', '-f', 'null', '-'])
     info['black'] = [dict(start=float(x), duration=float(y)) for x, y in re.findall(r'black_start:([\d.]+).*?black_duration:([\d.]+)', err)]
@@ -119,7 +133,7 @@ def check(film_id):
     info['dialogue'] = dict(lines=len(heard), cer_mean=round(float(np.mean(cer)), 3) if cer else None, doubtful=[dict(key=k, text=w['text'], heard=w['heard'], cer=w['cer']) for k, w in heard.items() if (w.get('cer') or 0) > .2])
     checks['máy nhận dạng lại lời: CER trung bình dưới 0,15'] = bool(cer) and float(np.mean(cer)) < .15
     lips = lipsync(tl, folder / 'stems')
-    good = [r for r in lips if abs(r['best_lag_frames']) <= 2 or r['r_at_zero'] >= r['r_best'] - .1]
+    good = [r for r in lips if in_sync(r)]
     info['lipsync'] = dict(lines=len(lips), within_2_frames=len(good), median_r=round(float(np.median([r['r_at_zero'] for r in lips])), 2) if lips else None, worst=sorted(lips, key=lambda r: r['r_at_zero'])[:5])
     checks['khẩu hình khớp tiếng trong ±2 khung ở ít nhất 90% câu'] = bool(lips) and len(good) >= .9 * len(lips)
     pics = sync_picture(tl, mp4)
@@ -127,7 +141,7 @@ def check(film_id):
     checks['khung trong MP4 trùng bảng thời gian'] = all(p['ok'] for p in pics)
     used = tl.assets()
     info['assets'] = used
-    receipts = {r['id'] for p in (registry.ROOT / 'qa/evidence').glob('*.json') for r in json.loads(p.read_text()).get('assets', [])}
+    receipts = passed_receipts()
     info['assets_without_receipt'] = [i for i in used if i not in receipts and int(i[-3:]) < 900]
     checks['mọi mã tài sản có biên nhận kiểm'] = not info['assets_without_receipt']
     EVID.mkdir(parents=True, exist_ok=True)
