@@ -73,7 +73,6 @@ MOT,"Chạy ôm vật trước ngực, ngoái lại",WW2-08,HC-MOT-154
 MOT,"Bước duyệt binh vụng, tay chân cùng bên",WW2-02,HC-MOT-155
 MOT,"Bước duyệt binh vụng, tay chân cùng bên",WW2-10,HC-MOT-155
 MOT,Nhảy lò cò qua các ô,WW3-04,HC-MOT-156
-MOT,Nhảy lò cò qua các ô,MED-01,HC-MOT-156
 MOT,"Đi giày quá rộng, lẹp kẹp",WW1-03,HC-MOT-157
 MOT,"Đi giày quá rộng, lẹp kẹp",WW2-12,HC-MOT-157
 MOT,"Đi giày quá rộng, lẹp kẹp",MED-02,HC-MOT-157
@@ -86,7 +85,6 @@ MOT,Ngồi quạt bếp,WW2-05,HC-MOT-159
 MOT,Khuấy nồi lớn bằng hai tay,CQ-04,HC-MOT-160
 MOT,Khuấy nồi lớn bằng hai tay,WW2-01,HC-MOT-160
 MOT,Khuấy nồi lớn bằng hai tay,WW3-01,HC-MOT-160
-MOT,Khuấy nồi lớn bằng hai tay,WW2-08,HC-MOT-160
 MOT,"Múc cháo chia bát, chìa ra từng người",CQ-04,HC-MOT-161
 MOT,"Múc cháo chia bát, chìa ra từng người",WW1-01,HC-MOT-161
 MOT,"Múc cháo chia bát, chìa ra từng người",WW2-01,HC-MOT-161
@@ -105,7 +103,6 @@ MOT,"Quét chổi, vun lại, đứng nhìn chỗ vừa sạch",MED-06,HC-MOT-16
 MOT,Thắt nút dây đếm ngày,WW3-02,HC-MOT-166
 MOT,Thắt nút dây đếm ngày,WW1-06,HC-MOT-166
 MOT,"Giặt vò trong chậu, vắt nước",WW2-10,HC-MOT-167
-MOT,"Giặt vò trong chậu, vắt nước",WW2-05,HC-MOT-167
 MOT,"Phơi vải lên dây, kẹp hai đầu",WW2-10,HC-MOT-168
 MOT,"Phơi vải lên dây, kẹp hai đầu",WW2-08,HC-MOT-168
 MOT,"Phơi vải lên dây, kẹp hai đầu",WW2-03,HC-MOT-168
@@ -116,7 +113,6 @@ MOT,"Đóng đinh, đinh ngậm môi",WW2-03,HC-MOT-171
 MOT,"Đóng đinh, đinh ngậm môi",WW3-05,HC-MOT-171
 MOT,"Leo thang, tay chân thay nhau",WW1-05,HC-MOT-172
 MOT,"Leo thang, tay chân thay nhau",CQ-05,HC-MOT-172
-MOT,"Leo thang, tay chân thay nhau",WW3-05,HC-MOT-172
 MOT,"Xắt rau, gạt vào rổ, nếm trộm",CQ-03,HC-MOT-173
 MOT,"Xắt rau, gạt vào rổ, nếm trộm",MED-02,HC-MOT-173
 MOT,"Gõ phím, đọc lại, xóa, gõ tiếp",WW1-08,HC-MOT-174
@@ -166,7 +162,6 @@ MOT,"Tháo giày đổ sỏi, xỏ lại",WW3-04,HC-MOT-186
 MOT,Hà hơi xoa tay,WW1-05,HC-MOT-187
 MOT,Hà hơi xoa tay,WW2-06,HC-MOT-187
 MOT,Hà hơi xoa tay,WW1-03,HC-MOT-187
-MOT,"Cúi gập, tay áp đùi kiểu Nhật",WW1-07,HC-MOT-188
 MOT,"Cúi gập, tay áp đùi kiểu Nhật",WW2-04,HC-MOT-188
 MOT,"Cúi gập, tay áp đùi kiểu Nhật",MED-03,HC-MOT-188
 MOT,Ôm chầm rồi mới tin là thật,CQ-04,HC-MOT-189
