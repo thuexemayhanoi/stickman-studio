@@ -1,0 +1,247 @@
+# WW2-03 | Những khung tranh rỗng
+@logline: Trong bảo tàng Leningrad bị vây hãm, một người dẫn khách tả lại những bức tranh đã đi sơ tán cho lính nghe, rành rọt đến mức không ai nhận ra bà đang mất dần ánh sáng.
+@period: Tháng Sáu 1941 đến tháng Mười Một 1945
+@place: Bảo tàng Hermitage, Leningrad, các phòng tranh lạnh giá và căn hầm trú ẩn
+@premise: Tranh đã đi sơ tán, khung vẫn treo trên tường. Mùa xuân 1942 Vera dẫn một nhóm thủy thủ và học viên đi xem những khung trống. Bà tả từng bức như đang đứng trước nó. Cậu thủy thủ Lyosha nhớ mãi bức Bữa ăn trong vườn, có cô bé cầm quả lê ở góc trái.
+@conflict: Vera phải tiếp tục đi, đếm bước, tả tranh, vì ngày nào bà còn làm việc thì còn khẩu phần, còn lý do sống. Bà giấu đồng nghiệp rằng mắt bà mờ dần. Zoya, cô bảo quản trẻ, bắt đầu nghi.
+@twist: Vera đã gần như mù từ mùa đông đầu. Khi tranh trở về năm 1945, đến lượt Lyosha tả cho bà nghe. Anh đứng trước bức tranh thật và nhận ra góc trái không hề có cô bé nào. Cô bé cầm quả lê là con gái Vera. Anh im một nhịp, rồi tả cả cô bé.
+@theme: Có những thứ chỉ còn nguyên vẹn khi có người chịu kể lại, kể cả phần không có thật.
+@fiction: Có thật: cuộc sơ tán hơn một triệu hiện vật, khung rỗng để lại trên tường, người dân trú trong hầm bảo tàng, một chuyến tham quan khung rỗng mùa xuân 1942, tranh về tháng Mười 1945 và ngày mở cửa lại. Hư cấu: Vera, Lyosha, Zoya, Stepan, bệnh mắt, bức Bữa ăn trong vườn và cô bé cầm quả lê. Người dẫn khách có thật trong lịch sử không phải là Vera và không có lời thoại trong phim.
+@char: Vera | người dẫn khách bảo tàng, 47 tuổi | áo choàng dài, khăn len vá, tay trái luôn lướt trên tường | nữ, trầm ấm, rõ từng chữ
+@char: Lyosha | thủy thủ, 19 tuổi, về sau 22 tuổi | mũ thủy thủ, tai to, vụng tay vụng chân | nam trẻ, thật thà, hay hỏi ngốc
+@char: Zoya | cô bảo quản, 23 tuổi | tóc ngắn, áo bông thùng thình, bút sau tai | nữ trẻ, nhanh, sắc
+@char: Stepan | thợ mộc của bảo tàng, 65 tuổi | râu, tạp dề, đinh ngậm miệng | nam già, lầm bầm, hài khô
+@char: Học viên | nhóm học viên sĩ quan nói đồng thanh hoặc lẻ | áo khoác dài, gậy gỗ | nam trẻ
+@source: S1 | The Siege of Leningrad: Evacuation | The State Hermitage Museum | https://www.hermitagemuseum.org/blocada/evacuation?lng=en | việc đóng gói và hai chuyến tàu sơ tán mùa hè 1941
+@source: S2 | The Siege of Leningrad: Return | The State Hermitage Museum | https://www.hermitagemuseum.org/blocada/return | hiện vật trở về tháng 10 năm 1945
+@source: S3 | The Hermitage in wartime | UNESCO Digital Library | https://unesdoc.unesco.org/ark:/48223/pf0000063912 | tổng số hiện vật, khung rỗng, ngày mở lại 69 phòng
+@source: S4 | Images That Move | SAR Press | https://sarpress.org/wp-content/uploads/2017/07/sar_press_images_that_move.pdf | chuyến tham quan khung rỗng tháng 4 năm 1942
+@source: S5 | Siege of Leningrad and the Hermitage | ermitazh.org | https://ermitazh.org/en/siege-of-leningrad | khung cố ý để lại, bom đạn trúng nhà
+@source: S6 | Art of war, war on art | The Tretyakov Gallery Magazine | https://www.tretyakovgallerymagazine.com/articles/1-2020-66/ars-vs-bellum-art-war-war-art-great-patriotic-war-russian-culture | khoảng 2.000 người trú trong hầm bảo tàng
+@fact: Hơn một triệu hiện vật rời bảo tàng bằng hai chuyến tàu trong tháng 6 và tháng 7 năm 1941. | S1, S3
+@fact: Khung tranh được cố ý để lại trên tường để đánh dấu chỗ từng bức. | S3, S5
+@fact: Tháng 4 năm 1942 một nhân viên bảo tàng đã dẫn nhóm học viên sĩ quan đi xem các khung rỗng và tả lại tranh. | S4
+@fact: Khoảng 2.000 người từng trú trong các căn hầm của bảo tàng. | S6
+@fact: Hiện vật sơ tán trở về vào tháng 10 năm 1945. | S2
+@fact: Ngày 8 tháng 11 năm 1945 bảo tàng mở lại 69 phòng cho khách. | S3
+@need: CHR | Người dẫn khách áo choàng dài, tay lướt tường
+@need: CHR | Thủy thủ trẻ mũ dải băng
+@need: CHR | Thợ mộc già râu, đinh ngậm miệng
+@need: MOT | Đếm bước đi dọc hành lang, dừng đúng chỗ không nhìn
+@need: MOT | Tay tả một bức tranh trong không khí
+@need: BG | Phòng tranh lớn, khung rỗng mạ vàng, kính vỡ, tuyết trên sàn gỗ
+@need: BG | Hầm trú ẩn vòm gạch, giường san sát, đèn dầu
+@need: PRP | Khung tranh rỗng nhiều cỡ, thùng gỗ đánh dấu
+@need: PRP | Quả lê sáp nhỏ
+@need: CAM | Đẩy xuyên khung rỗng vào không gian bức tranh
+@need: VFX | Bức tranh hiện dần theo lời tả rồi tan
+@need: VFX | Viền khung hình mờ dần theo thị lực nhân vật
+@need: SFX | Bước chân vang phòng lớn, băng rơi từ trần, máy đếm nhịp phát thanh
+@need: MUS | Đàn dây thưa, một chủ đề ngắn lặp mỗi lần tả tranh
+## HỒI 1 | Đóng thùng | Tranh ra đi, khung ở lại
+### 1 | Bảy ngày | Phòng tranh lớn | tháng Sáu 1941, đêm trắng | 95s | nắp thùng đóng
+Ý: Cả bảo tàng đóng gói suốt đêm. Vera được giao gỡ bức bà yêu nhất.
+Hình: Trời sáng cả đêm. Người chạy, mùn cưa, giấy. Vera tháo bức Bữa ăn trong vườn khỏi khung như dắt trẻ qua đường.
+Âm: Đinh, búa, giấy sột soạt.
+Shot: WS phòng tranh rối rít; MS Vera và bức tranh; CU khung vàng rỗng lần đầu
+Zoya: Khung để đâu cô?
+Vera: Để nguyên. Tranh đi xa, khi về còn biết đường.
+Stepan: Tôi đóng thùng cho nó như đóng giường cho con. Có đệm.
+### 2 | Dấu bút chì | Phòng tranh lớn | tiếp theo | 80s | tay viết trên tường trong lòng khung
+Ý: Vera ghi tên từng bức vào khoảng tường trống trong khung. Riêng bức kia bà viết thêm một chữ rồi xóa.
+Hình: Bút chì trên vữa. Chữ bị xóa còn mờ. Ngón tay bà sờ nó.
+Âm: Bút chì.
+Shot: ECU chữ bút chì; CU ngón tay xóa; MCU Vera
+Zoya: Cô viết gì thêm thế?
+Vera: Ghi nhầm.
+Zoya: Cô có bao giờ nhầm đâu.
+### 3 | Tàu đi | Sân ga hàng | đêm trắng | 80s | toa tàu trượt hết khung
+Ý: Tàu đi không còi. Cùng ga ấy, tàu trẻ em đi hướng khác. Vera vẫy một tay, tay kia cầm quả lê sáp.
+Hình: Hai đoàn tàu hai chiều. Một bàn tay trẻ con ấn lên kính rồi trôi mất.
+Âm: Bánh sắt, không còi.
+Shot: WS hai đoàn tàu; CU bàn tay trên kính; MCU Vera
+Stepan: Tranh đi hướng nào?
+Vera: Người ta không nói.
+Stepan: Còn con bé nhà cô?
+Vera: Người ta có nói.
+### 4 | Hầm vòm | Hầm bảo tàng | mùa thu 1941 | 90s | đèn dầu chuyền tay
+Ý: Hai nghìn người dọn xuống hầm. Các giáo sư ngủ cạnh thợ lò, vẫn thuyết trình về Ba Tư.
+Hình: Giường san sát dưới vòm. Bóng người đọc bài trước mười người trùm chăn.
+Âm: Rì rầm, máy đếm nhịp từ loa.
+Shot: WS hầm vòm; MS buổi thuyết trình trong chăn; MCU Stepan
+Zoya: Ngày mai nói về gì cô?
+Vera: Ánh sáng trong tranh xứ thấp.
+Stepan: Ánh sáng thì tôi xin nghe. Còn xứ thấp thì ta đang ở đây rồi.
+### 5 | Đếm bước | Hành lang dài | đầu đông 1941 | 85s | nhịp chân thành nhịp đếm
+Ý: Vera đi tuần các phòng. Bà bắt đầu đếm bước. Người xem tưởng vì trời tối.
+Hình: Hành lang tối, tuyết lọt qua kính vỡ. Tay trái bà lướt tường. Viền khung hình hơi mờ.
+Âm: Bước chân, đếm thầm.
+Shot: WS hành lang; CU tay lướt tường; POV viền mờ
+Vera: Bốn mươi hai. Cửa. Chín. Bậc thềm.
+Zoya: Cô đếm gì đấy?
+Vera: Đếm cho ấm.
+### 6 | Bánh | Hầm | giữa đông | 85s | mẩu bánh trên giấy
+Ý: Khẩu phần xuống thấp nhất. Stepan cho Zoya xem khẩu phần hồ dán. Không ai than, chỉ nói nhỏ hơn.
+Hình: Những bàn tay gom vụn bánh. Khung tranh nhỏ rỗng dùng làm khay chia bánh.
+Âm: Gần như không có tiếng.
+Shot: ECU vụn bánh; MS ba người quanh khay khung tranh; MCU Vera nhắm mắt nhai
+Stepan: Tĩnh vật. Bánh mì trên khung vàng. Trường phái đói.
+Zoya: Ông vẽ thêm giăm bông đi.
+Stepan: Thêm giăm bông thì thành tranh thần thoại.
+### 7 | Đạn rơi vào phòng tranh | Phòng tranh lớn | đêm | 85s | bụi vữa thành tuyết
+Ý: Một tiếng rung. Kính vỡ, tuyết vào. Không khung nào rơi, vì chúng nhẹ quá.
+Hình: Chỉ thấy bụi rơi và khung đung đưa. Vera đứng giữa phòng, tay giữ khung Bữa ăn trong vườn.
+Âm: Một tiếng trầm, rồi kính rơi rất lâu.
+Shot: WS phòng đầy bụi; MS Vera giữ khung; CU mảnh kính trên sàn
+Zoya: Cô buông ra đi, khung không có gì!
+Vera: Có chứ.
+### 8 | Mùa đông mắt | Hầm | tháng Hai 1942 | 90s | ngọn đèn thành quầng tròn
+Ý: Vera thấy đèn có quầng, rồi quầng nuốt đèn. Bà học thuộc mặt mọi người bằng giọng.
+Hình: Ống kính theo mắt bà: ngọn đèn nở ra, nhòe. Bà bảo Zoya đọc hộ sổ vì mỏi.
+Âm: Các giọng nói bỗng rõ hơn mọi vật.
+Shot: POV quầng sáng; MCU Vera; CU cuốn sổ bà cầm ngược
+Zoya: Sổ cô cầm ngược kìa.
+Vera: Cô thử em xem có để ý không.
+Zoya: Em có để ý.
+## HỒI 2 | Tả tranh | Chuyến tham quan không có tranh
+### 9 | Lính quét tuyết | Phòng tranh lớn | tháng Tư 1942 | 90s | xẻng xúc tuyết trong nhà
+Ý: Một nhóm học viên và thủy thủ tới giúp dọn tuyết, vụn kính. Làm xong, họ hỏi xem tranh.
+Hình: Lính xúc tuyết trong phòng dát vàng. Lyosha va vào khung, xin lỗi cái khung.
+Âm: Xẻng, giày, tiếng cười sợ sệt.
+Shot: WS xúc tuyết trong phòng dát vàng; MCU Lyosha; MCU Vera
+Lyosha: Thưa bác, bọn cháu làm xong rồi. Được xem tranh không ạ?
+Zoya: Tranh đi hết rồi, các cậu ơi.
+Vera: Ai bảo đi hết? Xếp hàng đôi vào.
+### 10 | Bức thứ nhất | Phòng tranh lớn | tiếp theo | 110s | máy đẩy vào khung rỗng, mở ra biển
+Ý: Vera tả một bức biển. Lính cười khúc khích, rồi thôi cười, rồi có người rụt chân sợ ướt.
+Hình: Trong khung rỗng, sóng hiện theo từng chữ. Tay bà vẽ trong không khí.
+Âm: Chủ đề đàn dây. Sóng rất nhẹ.
+Shot: CAM đẩy xuyên khung; VFX biển hiện theo lời; MS lính ngả người
+Vera: Con thuyền ở bên phải, nghiêng. Người cầm lái không nhìn ta. Ông ấy bận.
+Học viên: Có bão không ạ?
+Vera: Sắp. Nên ông ấy mới bận.
+### 11 | Hỏi ngốc | Phòng tranh lớn | tiếp theo | 85s | mây trong khung tan
+Ý: Lyosha hỏi con thuyền có tới bờ không. Vera chưa bao giờ được hỏi câu ấy.
+Hình: Cả nhóm quay sang nhìn Lyosha, rồi quay sang chờ câu trả lời thật.
+Âm: Im. Giọt nước từ trần.
+Shot: MCU Lyosha; MCU Vera; WS cả nhóm chờ
+Lyosha: Nó có tới bờ không bác?
+Vera: Ba trăm năm nay chưa ai hỏi.
+Lyosha: Thế là chưa tới.
+Vera: Là vẫn còn đi.
+### 12 | Bữa ăn trong vườn | Phòng tranh lớn | tiếp theo | 125s | vườn nở ra khỏi khung, tràn phòng
+Ý: Bức bà yêu nhất. Bánh, rượu, bà cụ ngủ gật, con chó, và ở góc trái, một cô bé cầm quả lê mà chưa ăn.
+Hình: Vườn tràn ra ngoài khung, phủ lên tuyết. Lính đói đứng giữa bữa tiệc. Cô bé hiện sau cùng, rõ hơn mọi thứ khác.
+Âm: Ong, bát đĩa, tiếng cười trẻ con. Zoya nhìn Vera chăm chăm.
+Shot: VFX vườn tràn ra; WS lính giữa bữa tiệc; ECU quả lê; MCU Zoya cau mày
+Vera: Cô bé đứng góc trái. Áo vàng. Cầm quả lê đã một lúc lâu, vì người ta dặn đợi đủ người mới được ăn.
+Lyosha: Nó đợi ai ạ?
+Vera: Đợi các cậu ngồi xuống.
+Học viên: Trời ơi, ngồi xuống mau đi các cậu.
+### 13 | Góc trái | Hành lang | sau chuyến tham quan | 95s | hai bóng dừng dưới khung cửa
+Ý: Zoya nói nhỏ: em nhớ bức ấy, góc trái chỉ có cái giếng. Vera đáp như không.
+Hình: Hai người đứng ngược sáng. Zoya quơ tay trước mặt Vera. Vera không chớp.
+Âm: Bước chân lính xa dần, họ đang cãi nhau về quả lê.
+Shot: MS hai người ngược sáng; ECU bàn tay quơ trước mắt; MCU Vera
+Zoya: Cô Vera, bây giờ em đang giơ mấy ngón tay?
+Vera: Em đang vẫy tôi. Vô lễ.
+Zoya: Cô nhìn thấy à?
+Vera: Tôi thấy gió.
+### 14 | Không nói với ai | Kho đồ | tối | 95s | cửa kho khép
+Ý: Zoya hiểu. Báo lên thì Vera mất việc, mất thẻ ăn loại công nhân. Hai người giao kèo.
+Hình: Giữa các khung rỗng xếp chồng, hai người ngồi như ngồi trong những ô cửa.
+Âm: Thì thầm.
+Shot: WS kho khung chồng nhau; MCU Zoya; MCU Vera
+Zoya: Từ bao giờ ạ?
+Vera: Từ hồi tháng Hai chỉ còn quầng. Giờ thì chỉ còn sáng với tối. Bác sĩ bảo tại đói, no lại thì may ra.
+Zoya: May ra mấy phần?
+Vera: Đừng hỏi như thủy thủ thế.
+### 15 | Đôi mắt mượn | Các phòng | mùa hè 1942 | 90s | tay hai người trên cùng sợi dây
+Ý: Zoya và Stepan bí mật căng dây, đóng đinh mốc dọc tường để Vera đi. Stepan giả vờ đấy là để phơi khung.
+Hình: Sợi dây chạy qua các phòng. Khung nhỏ phơi trên dây như quần áo.
+Âm: Búa, ruồi mùa hè.
+Shot: WS dây chạy qua phòng; CU tay Vera trên dây; MCU Stepan
+Vera: Ông Stepan, đinh này để làm gì?
+Stepan: Phơi khung. Khung cũng mốc.
+Vera: Ông đóng đúng tầm tay tôi.
+Stepan: Tình cờ thôi. Tôi lùn.
+### 16 | Các chuyến tham quan | Phòng tranh lớn | 1942–1943 | 100s | nhóm người thay nhau trước cùng một khung
+Ý: Tin lan đi. Y tá, thợ lò, trẻ con tới xem khung rỗng. Mỗi người thấy cô bé cầm quả lê giống một người mình biết.
+Hình: Khung cố định. Người xem thay đổi, vườn trong khung thay đổi theo mắt họ, chỉ cô bé không đổi.
+Âm: Chủ đề đàn dây dày lên từng lớp.
+Shot: WS khung cố định; MCU từng khuôn mặt; VFX vườn đổi mùa
+ĐÁM ĐÔNG: Nó giống em tôi.
+ĐÁM ĐÔNG: Giống con bé hàng xóm nhà tôi hồi trước.
+Vera: Nó giống tất cả những ai đang đợi.
+### 17 | Thư của tàu trẻ em | Hầm | mùa đông 1943 | 110s | phong bì chưa mở
+Ý: Có thư. Zoya đọc hộ, đọc tới nửa thì giọng đổi. Vera nghe giọng là đủ.
+Hình: Tay Zoya giữ tờ giấy. Tay Vera giữ quả lê sáp. Không ai khóc trước.
+Âm: Máy đếm nhịp từ loa. Zoya ngừng.
+Shot: ECU tờ thư; MCU Zoya; CU quả lê sáp
+Zoya: "Chúng tôi lấy làm tiếc."
+Vera: Đọc chậm thôi. Lần sau đọc cho khách thì cũng chậm như thế.
+Zoya: Cô Vera.
+Vera: Áo vàng. Tôi may cho nó hôm đi. Sợ lạc nên chọn màu dễ thấy.
+### 18 | Lyosha trở lại | Phòng tranh lớn | tháng Một 1944 | 95s | pháo hoa trên kính vỡ
+Ý: Vòng vây tan. Lyosha ghé qua, chống nạng, xin nghe lại bức vườn. Anh thuộc lòng nó.
+Hình: Ánh pháo hoa hắt vào khung rỗng. Lyosha tả, Vera nghe, và anh tả đúng từng chữ của bà.
+Âm: Pháo hoa xa, đục.
+Shot: WS phòng lóe màu; MCU Lyosha; MCU Vera nghe
+Lyosha: Cháu tả nó cho cả tàu. Lúc rét nhất. Có thằng xin một miếng lê.
+Vera: Cậu cho không?
+Lyosha: Cháu bảo phải đợi đủ người.
+## HỒI 3 | Treo lại | Tranh về, và người tả đổi chỗ
+### 19 | Tàu về | Sân ga hàng | tháng Mười 1945 | 90s | cửa toa mở
+Ý: Tranh về. Stepan mở thùng do chính mình đóng, vẫn còn nguyên đinh.
+Hình: Thùng gỗ xếp dài. Stepan áp tai lên thùng như nghe trẻ ngủ. Vera đứng xa, hỏi có sương không.
+Âm: Bánh sắt, nắp thùng bật.
+Shot: WS sân ga đầy thùng; MCU Stepan; MCU Vera
+Stepan: Đủ cả. Có đứa còn béo ra vì ẩm.
+Vera: Bức vườn?
+Zoya: Đây rồi cô. Thùng số chín mươi mốt.
+Vera: Đừng mở vội. Cho tôi sợ thêm một lúc.
+### 20 | Xin nghỉ | Văn phòng | hôm sau | 90s | tờ đơn trắng
+Ý: Tranh có rồi thì không cần người tả. Vera đưa đơn nghỉ việc cho Zoya viết hộ.
+Hình: Hai người bên bàn. Zoya cầm bút, không viết. Ngoài cửa sổ người ta lắp kính.
+Âm: Kính được miết matít.
+Shot: MS hai người; ECU ngòi bút không chạm giấy; MCU Vera
+Vera: Giờ khách có mắt, họ tự nhìn được.
+Zoya: Lý do nghỉ ghi gì ạ?
+Vera: Ghi: tranh đã về.
+### 21 | Khung nhận lại tranh | Phòng tranh lớn | đêm trước ngày mở cửa | 105s | tranh lấp vào khung
+Ý: Bức vườn được đặt vào khung. Zoya nhìn thấy góc trái: một cái giếng. Cô không nói gì.
+Hình: Tranh trượt khít vào khung. Ta chưa thấy tranh, chỉ thấy mặt Zoya và Stepan. Stepan nhổ đinh khỏi miệng, nhìn sang Vera đang chờ.
+Âm: Một tiếng cạch rất gọn.
+Shot: CU mép tranh khít khung; MCU Zoya; MCU Stepan
+Vera: Nó thế nào?
+Stepan: Vẫn thế.
+Vera: Con bé vẫn ở góc trái chứ?
+Stepan: Tôi già rồi, mắt kém. Hỏi người trẻ.
+### 22 | Ngày mở cửa | Các phòng tranh | 8 tháng Mười Một 1945 | 95s | đám đông tràn vào ánh sáng
+Ý: Người ta đổ vào. Nhiều người đi thẳng tới bức vườn để tìm cô bé, rồi bối rối.
+Hình: Đám đông đứng trước khung, người này nhìn người kia. Có người dụi mắt. Có đứa trẻ nói to điều mọi người đang nghĩ và bị mẹ bịt miệng.
+Âm: Trăm bước chân, thì thào.
+Shot: WS đám đông; MCU các khuôn mặt bối rối; CU tay mẹ bịt miệng con
+ĐÁM ĐÔNG: Con bé đâu? Hồi ấy có mà.
+ĐÁM ĐÔNG: Suỵt. Bà ấy đứng kia.
+### 23 | Người tả là Lyosha | Phòng tranh lớn | chiều muộn | 150s | vườn tràn ra lần cuối
+Ý: Lyosha đến. Vera nhờ anh tả hộ. Anh nhìn tranh thật lần đầu. Góc trái chỉ có cái giếng. Anh ngừng đúng một nhịp thở.
+Hình: Ta thấy bức tranh thật: bàn ăn, bà cụ, con chó, cái giếng. Rồi theo lời Lyosha, cô bé áo vàng bước ra từ sau giếng, đứng vào chỗ của mình. Quanh đó mọi người im lặng, rồi gật.
+Âm: Nhịp ngừng của Lyosha dài như một hành lang. Rồi chủ đề đàn dây đủ bè.
+Shot: ECU bức tranh thật, cái giếng; MCU Lyosha ngừng; VFX cô bé bước ra; MCU Vera
+Vera: Đủ người rồi. Cậu tả đi.
+Lyosha: Có bánh. Có rượu. Bà cụ vẫn ngủ. Con chó thì hơi béo hơn bác nói.
+Vera: Còn góc trái?
+Lyosha: Góc trái... có cái giếng. Bác chưa kể cái giếng. Con bé đứng ngay cạnh giếng. Áo vàng.
+Vera: Nó còn cầm quả lê không?
+Lyosha: Nó cắn một miếng rồi bác ạ.
+### 24 | Vết bút chì | Phòng tranh lớn | tối, hết khách | 140s | đèn tắt từng phòng, khung hình nét trở lại
+Ý: Vera biết. Tay bà lần sau khung, sờ chữ bút chì từng xóa: tên con gái. Bà rút đơn xin nghỉ. Từ mai bà dẫn khách khiếm thị và ai muốn nhắm mắt.
+Hình: Tay bà trên vữa tường sau khung. Quả lê sáp đặt lên gờ. Zoya và Lyosha đứng ở cửa. Viền mờ của khung hình tan đi, lần đầu cảnh sáng rõ.
+Âm: Bốn mươi hai bước, chín bước, bậc thềm. Lần này có ba người đếm.
+Shot: ECU chữ bút chì bị xóa; CU quả lê sáp trên gờ khung; WS ba bóng đi qua các phòng
+Vera: Cậu tả dở lắm.
+Lyosha: Dạ.
+Vera: Giếng thì phải nói trước. Người ta còn biết mà tránh cho con bé khỏi ngã.
+Zoya: Đơn của cô em xé nhé?
+Vera: Lấy mặt sau mà ghi. Mai mấy giờ có đoàn?
