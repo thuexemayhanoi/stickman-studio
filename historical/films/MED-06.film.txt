@@ -9,7 +9,7 @@
 @fiction: Có thật: căn phòng nhỏ chứa hàng vạn văn bản ở hang Mạc Cao bị bịt khoảng đầu thế kỷ 11 và được tìm lại năm 1900, trong đó có kinh sách, khế ước, bài tập học trò, quy ước hội tương trợ của phụ nữ. Các giả thuyết có thật: giấu vì sợ quân lạ, cất giấy thiêng đã hỏng, hay kho của một ngôi chùa. Chưa ai biết chắc. Hư cấu: Pháp Tín, Diệu, Mãn, bà Lý, ông An, lý do thứ ba và mọi lời thoại.
 @char: Mãn | đứa bé 7 tuổi in tay lên vữa, và bà già kể chuyện 74 tuổi | bé tóc chỏm, tay luôn bẩn, về già lưng còng mà ngón tay vẫn dính phấn | nữ, hai giọng trẻ em và già khàn
 @char: Pháp Tín | sư coi hang, 50 tuổi | gầy, áo nâu vá, đi vòng quanh phòng theo chiều kim đồng hồ | nam trung niên, trầm, kìm nén
-@char: Diệu | người thợ trát vữa, 35 tuổi | tay áo buộc chun, bay thợ giắt lưng, đi cà nhắc nhẹ | nữ, thẳng, ít cười
+@char: Diệu | người thợ trát vữa, 35 tuổi | tay áo buộc dây vải, bay thợ giắt lưng, đi cà nhắc nhẹ | nữ, thẳng, ít cười
 @char: Bà Lý | trưởng hội phụ nữ trong phường, 60 tuổi | béo tốt, giọng to, luôn mang một vò dầu | nữ già, quán xuyến
 @char: Ông An | người lái buôn ngoại quốc, 45 tuổi | mũ nhọn, râu xoăn, giày đường xa | nam, giọng lơ lớ, lịch thiệp
 @char: Cháu gái | cháu của Mãn, 7 tuổi | tóc chỏm giống bà hồi nhỏ | trẻ em, hỏi thẳng

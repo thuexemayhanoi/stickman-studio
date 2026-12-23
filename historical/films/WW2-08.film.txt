@@ -32,7 +32,7 @@
 @need: BG | Phòng sấy giấy, dây phơi hàng trăm tờ, cửa sổ lớn
 @need: BG | Bãi gạch vụn Muranów, móng nhà mới, máy xúc
 @need: BG | Phòng học lén dưới tầng hầm
-@need: PRP | Thùng sữa nhôm gỉ, nắp kẹp
+@need: PRP | Thùng sữa kim loại hoen gỉ, nắp kẹp
 @need: PRP | Vỏ kẹo và tờ khai viết tay cùng một chữ r lệch
 @need: CAM | Đẩy sát vật nhỏ rồi mở ra ký ức bằng chính bề mặt nó
 @need: VFX | Chữ mực nổi lên khi giấy khô
@@ -190,7 +190,7 @@ Hanna: Rywa Zylber. Con chưa chết.
 Giám đốc: Có bằng chứng không?
 Hanna: Con là bằng chứng.
 Giám đốc: Tốt. Tôi hỏi vì thói quen thôi. Ngồi xuống đi con.
-### 19 | Đáy thùng | Phòng sấy giấy | đêm | 100s | đèn soi đáy thùng nhôm
+### 19 | Đáy thùng | Phòng sấy giấy | đêm | 100s | đèn soi đáy thùng gỉ
 Ý: Janek dốc ngược thùng sữa cho chắc. Dưới đáy có lớp giấy báo lót kép. Viên kẹo ở đó. Cậu bé giữ của giỏi thật.
 Hình: Tay to của Janek thò vào thùng tới vai. Viên kẹo cứng trong lòng bàn tay, đục như thủy tinh cũ.
 Âm: Nhôm rền. Rồi tiếng tách của kẹo chạm gỗ.

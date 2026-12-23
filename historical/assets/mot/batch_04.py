@@ -168,7 +168,7 @@ def keo_da():
                k(2.60, chan((-.150, 0, 14), (.080,)), rx=.015, lean=25), k(2.95, chan((-.205, 0, 18), (.080,)), rx=.004, breath=-.9, shrug=0, mouth=.22, head=2), k(3.2, chan((-.260, 0, 22), (.080,))))
 
 
-@asset('HC-MOT-077', 'Gánh tiểu sành rón rén qua ruộng đêm', era='MED', who='HC-CHR-024',
+@asset('HC-MOT-077', 'Gánh hũ cốt rón rén qua ruộng đêm', era='MED', who='HC-CHR-024',
        basis='gánh vật thiêng trong đêm: đòn không được kêu, tay trước đỡ quang cho khỏi lắc, đặt mũi chân trước')
 def ganh_ron_ren():
     return di(stride=.30, lift=.070, bounce=.004, crouch=.040, lean=9., bend=11., head=-3., arm=0., elbow=0., duty=.70, toe=17., sway=.05, speed=.20,

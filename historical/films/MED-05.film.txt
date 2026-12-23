@@ -17,7 +17,7 @@
 @source: S3 | The Salt Trade of Ancient West Africa | World History Encyclopedia | https://worldhistory.org/article/1342 | buôn muối xuyên Sahara
 @source: S4 | Journey to Mali: 1350 - 1351 | ORIAS, UC Berkeley | https://orias.berkeley.edu/node/176 | hành trình năm 1351-1353
 @source: S5 | Al-Kaffarah | Wikipedia | https://en.wikipedia.org/wiki/Al-Kaffarah | thả nô lệ là một cách chuộc lời thề và lỗi
-@fact: Ở Taghaza nhà và nhà nguyện xây bằng khối muối, mái lợp da lạc đà, nước lợ và nhiều ruồi | S1
+@fact: Ở Taghaza nhà và thánh đường Hồi giáo xây bằng khối muối, mái lợp da lạc đà, nước lợ và nhiều ruồi | S1
 @fact: Người sống ở đó là nô lệ đào muối, ăn chà là, thịt lạc đà và kê chở từ nơi khác tới | S1
 @fact: Từ Taghaza đi tiếp là chặng mười đêm thường không có nước | S1
 @fact: Một người đi trước mang thư đến Walata để dân thành ra đón đoàn với nước cách bốn đêm đường | S1

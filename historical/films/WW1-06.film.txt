@@ -7,7 +7,7 @@
 @twist: Sina không tới để xin lên bờ. Chị canh từ phía bên kia, khuyên những thuyền khác quay về. Tiếng vọng trong lời hát của chị là con gái chị, ở một chiếc thuyền thứ hai buộc xa ba mươi sải: chị tách con ra và đếm đủ mười ngày để trao cho em một đứa trẻ sạch bệnh.
 @theme: Hai người gác đứng đối mặt nhau, cùng quay lưng về phía thứ mình thương.
 @fiction: Có thật: tàu Talune mang cúm tới Apia, tỷ lệ chết rất cao ở Tây Samoa, lệnh cách ly và việc dân Tutuila tự tuần tra biển, chặn cả họ hàng. Hư cấu: Tasi, Sina, ngôi làng, mọi cuộc gặp ngoài rạn và cách tự cách ly bằng hai thuyền. Lời hát trong phim là lời mới viết, không lấy từ bài hát nghi lễ nào.
-@char: Tasi | người gác biển, 23 tuổi | vai rộng, tóc búi, mái chèo luôn gác ngang đùi | nam trẻ, ít lời, nói xong hay nhìn xuống nước
+@char: Tasi | người gác biển, 23 tuổi | vai rộng, tóc cắt ngắn, mái chèo luôn gác ngang đùi | nam trẻ, ít lời, nói xong hay nhìn xuống nước
 @char: Sina | chị Tasi, 30 tuổi | khăn quấn vai, ngồi thẳng, chỉ thấy bóng đen trước trăng | nữ, ấm, đùa cả khi mệt
 @char: Bà Mele | mẹ hai người, 58 tuổi | tóc bạc, quạt lá, ngồi quay mặt ra biển | nữ già, hỏi nhẹ mà không buông
 @char: Trưởng họ Faleafa | người đứng đầu canh biển, 60 tuổi | gậy dài, dây chuỗi, bước chậm | nam già, trầm, công bằng

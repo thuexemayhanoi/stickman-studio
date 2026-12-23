@@ -59,7 +59,7 @@ CHR,"Người chợ Hàm Dương, gánh hàng và khách mua",CQ-05,HC-CHR-055,m
 MOT,"Đọc dò từng thẻ, ngón tay lướt không chạm",CQ-05,HC-MOT-071,mở rộng
 MOT,Đám đông giả vờ không quan tâm rồi cùng ngoái lại,CQ-05,HC-MOT-072,mở rộng
 BG,Cửa chợ Hàm Dương treo mành thẻ tre cao hai tầng,CQ-05,HC-BG-040,mở rộng
-BG,"Phòng xâu thẻ trong phủ, vách ngăn giấy cỏ",CQ-05,HC-BG-041,mở rộng
+BG,"Phòng xâu thẻ trong phủ, vách khung gỗ căng lụa thô",CQ-05,HC-BG-041,mở rộng
 PRP,Mành thẻ tre khổng lồ có dây xâu,CQ-05,HC-PRP-048,mở rộng
 PRP,Hòm nghìn vàng có khóa đồng,CQ-05,HC-PRP-049,mở rộng
 SFX,"Mành tre va gió, nghìn thẻ lách cách",CQ-05,HC-SFX-023,soát
@@ -69,7 +69,7 @@ CAM,Đẩy máy từ mành thẻ khổng lồ vào một chữ,CQ-05,HC-CAM-021,
 TPL,Mẫu cảnh nhiều người cùng thì thầm một bí mật,CQ-05,HC-TPL-015,mở rộng
 CHR,"Viên lại chép án, dao thẻ và túi mực",CQ-06,HC-CHR-056,mở rộng
 CHR,"Hai người lính Tần lấm bùn, một ngang một cao",CQ-06,HC-CHR-057,mở rộng
-CHR,"Quan huyện béo chân đau, ghế kê thấp",CQ-06,HC-CHR-058,mở rộng
+CHR,"Quan huyện béo chân đau, kỷ tựa thấp",CQ-06,HC-CHR-058,mở rộng
 MOT,"Cãi nhau chỉ tay, bước lên bước xuống nhịp đôi",CQ-06,HC-MOT-073,mở rộng
 BG,"Huyện đình ngày mưa, bậc đá và mái hiên",CQ-06,HC-BG-042,mở rộng
 BG,Buồng giam hai ngăn có khe chung,CQ-06,HC-BG-043,mở rộng
@@ -98,7 +98,7 @@ TPL,"Mẫu cảnh đếm ngày chờ, cùng một khung hình đổi ánh sáng"
 CHR,"Thợ đá Đại Việt cởi trần đóng khố, khăn đầu rìu",MED-01,HC-CHR-062,mở rộng
 CHR,"Dân làng gánh trắng ban đêm, 8 dáng",MED-01,HC-CHR-063,mở rộng
 MOT,"Kéo khối đá trên con lăn, tốp mười người",MED-01,HC-MOT-076,mở rộng
-MOT,Gánh tiểu sành rón rén qua ruộng đêm,MED-01,HC-MOT-077,mở rộng
+MOT,Gánh hũ cốt rón rén qua ruộng đêm,MED-01,HC-MOT-077,mở rộng
 BG,"Chân tường thành đá đang xây, giàn tre và đường đất đắp",MED-01,HC-BG-046,mở rộng
 BG,Cánh đồng đêm có lửa ma trơi xa,MED-01,HC-BG-047,mở rộng
 BG,Mỏ đá núi An Tôn với vách đục dở,MED-01,HC-BG-048,mở rộng
@@ -419,7 +419,7 @@ MOT,"Chạy giao giấy, trượt qua khe tường",WW2-08,HC-MOT-118,mở rộn
 BG,"Phòng sấy giấy, dây phơi hàng trăm tờ, cửa sổ lớn",WW2-08,HC-BG-100,mở rộng
 BG,"Bãi gạch vụn Muranów, móng nhà mới, máy xúc",WW2-08,HC-BG-101,mở rộng
 BG,Phòng học lén dưới tầng hầm,WW2-08,HC-BG-102,mở rộng
-PRP,"Thùng sữa nhôm gỉ, nắp kẹp",WW2-08,HC-PRP-102,mở rộng
+PRP,"Thùng sữa kim loại hoen gỉ, nắp kẹp",WW2-08,HC-PRP-102,mở rộng
 PRP,Vỏ kẹo và tờ khai viết tay cùng một chữ r lệch,WW2-08,HC-PRP-103,mở rộng
 CAM,Đẩy sát vật nhỏ rồi mở ra ký ức bằng chính bề mặt nó,WW2-08,HC-CAM-039,mở rộng
 VFX,Chữ mực nổi lên khi giấy khô,WW2-08,HC-VFX-057,mở rộng

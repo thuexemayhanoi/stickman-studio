@@ -21,7 +21,7 @@ TRIALS = ('WW1-01', 'CQ-01', 'WW3-01')      # mã lõi được làm theo ba phi
 # Quyết định nối tay sau khi soát; None = trùng chữ nhưng khác việc, phải làm mã mới.
 HAND = {
     ('WW2-09', 'Voi đi rón rén qua phố đêm'): None,                                     # dáng voi, không dùng dáng người
-    ('MED-01', 'Gánh tiểu sành rón rén qua ruộng đêm'): None,                           # hai người gánh chung một đòn
+    ('MED-01', 'Gánh hũ cốt rón rén qua ruộng đêm'): None,                           # hai người gánh chung một đòn
     ('CQ-07', 'Cổng thành đất nện có mái hiên hẹp, vọng lâu gỗ'): 'HC-BG-018',
     ('WW2-06', 'Bếp nhà dân thành lớp học lén'): 'HC-BG-031',
     ('WW3-04', 'Khoang toa ngủ trẻ em có dây phơi và tranh dán'): 'HC-BG-023',
