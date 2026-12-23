@@ -115,7 +115,7 @@ def dau_trung_hanh(g, do=0., chi='ca', day_=1., lan=0., held=True):
 
 
 # ================================================================ Warsaw 1950
-@asset('HC-PRP-102', 'Thùng sữa nhôm gỉ, nắp kẹp', era='WW2', basis='hai thùng sữa đựng phần hai kho lưu trữ bí mật ghetto Warsaw, đào thấy ngày 1/12/1950 (hiện vật Viện Lịch sử Do Thái và USHMM), cao chừng 60 cm', w=350, h=190)
+@asset('HC-PRP-102', 'Thùng sữa nhôm gỉ, nắp kẹp', era='WW2', basis='hai thùng sữa đựng phần hai kho lưu trữ bí mật ghetto Warsaw, đào thấy ngày 1/12/1950 (hiện vật Viện Lịch sử Do Thái và USHMM), cỡ thùng ước theo người đứng cạnh, chưa đối chiếu số đo', w=350, h=190)
 def thung_sua(g, the='dat', mo=.55, sang=1., giay=1., chi='ca', do=0.):
     """the='dat': hai thùng nằm nghiêng trong hố đất như hai người ngủ; 'dung': hai thùng đứng trên sàn phòng sấy. mo: 0 nắp kẹp … 1 nắp bật ngửa; sang: ánh ấm từ lòng thùng;
     giay: cuộn giấy lộ ở miệng. chi='mot': một thùng đứng, gốc giữa đáy; do: 0..1 thùng bị dốc ngược về phía phải (dùng với chi='mot')."""
@@ -726,7 +726,7 @@ def buu_thiep(g, chi='ca', mat='chu', sang_=0., held=True):
     g.curve([(-114, -16), (-102, -10), (-86, -14)], 2.2, '#4a6f9a', .9)
 
 
-@asset('HC-PRP-111', 'Giấy đăng ký ngoại kiều của mẹ', era='WW2', basis='Certificate of Registration theo Aliens Order 1920 của Anh: sổ bìa cứng xám gấp nhiều tấm, có ảnh chân dung, dấu tròn, dấu ngón tay; chữ là vạch, không quốc huy; phóng 2 lần', w=230, h=140, held=True)
+@asset('HC-PRP-111', 'Giấy đăng ký ngoại kiều của mẹ', era='WW2', basis='Certificate of Registration theo Aliens Order 1920 của Anh: sổ bìa cứng gấp nhiều tấm (màu bìa xám là chọn của tranh, hiện vật còn giữ có bìa xanh lục và đen), có ảnh chân dung, dấu tròn, dấu ngón tay; chữ là vạch, không quốc huy; phóng 2 lần', w=230, h=140, held=True)
 def so_ngoai_kieu(g, mo=1., dau=1., held=True):
     """Gốc ở lòng bàn tay dưới gáy sổ. mo: 0 gập … 1 xòe ba tấm như đàn phong cầm; dau: 0..1 con dấu úp lên tên."""
     c = '#b8b09a'

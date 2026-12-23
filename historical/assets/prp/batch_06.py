@@ -733,13 +733,14 @@ def khung_cua(g, mo=.45, kieu='van', sang=.8, khoa=False, tuong=True, mau=''):
         ob(g, R(-W / 2 - 6, -H * (1 - v) - 13, 9, 26, 2), ['#6b7276', '#33393c'], 2)
 
 
-@asset('HC-PRP-143', 'Cổng thành hai cánh đóng đinh, then ngang', era='CQ', basis='cổng thành đất nện vòm đá, cánh gỗ dày đóng đinh mũ đồng, then gỗ cài ngang, thời Chiến Quốc đến Trung cổ; không biển chữ; lầu gỗ mái ngói kiểu Đông Á (lau=False: cổng trơn dùng cho Âu châu Trung cổ)', w=760, h=850)
+@asset('HC-PRP-143', 'Cổng thành hai cánh đóng đinh, then ngang', era='CQ', basis='cổng thành đất nện Đông Á thời cổ: lối đi hình thang chống cột và xà gỗ (vòm xây chỉ có về sau), lầu gỗ mái ngói, cánh gỗ đóng đinh mũ đồng, then ngang; lau=False: cổng vòm đá cho Âu châu Trung cổ; không biển chữ', w=760, h=850)
 def cong_thanh(g, mo=0., then=1., rung=0., duoc=0., sang=.5, lau=True):
-    """Gốc ở ngưỡng cổng; lòng cổng rộng 380, cao 440. mo: 0 đóng … 1 mở toang; then: 0..1 then ngang đã cài (0 dựng bên cạnh); rung: 0..1 cánh rung khi bị đập; duoc: 0..1 hai đuốc trên tường cháy; sang: ánh ngoài cổng khi mở; lau: lầu canh gỗ mái ngói trên mặt thành."""
+    """Gốc ở ngưỡng cổng; lòng cổng rộng 380, cao 440. mo: 0 đóng … 1 mở toang; then: 0..1 then ngang đã cài (0 dựng bên cạnh); rung: 0..1 cánh rung khi bị đập; duoc: 0..1 hai đuốc trên tường cháy; sang: ánh ngoài cổng khi mở; lau: True cổng Đông Á khung gỗ có lầu, False cổng vòm đá trơn."""
     d = '#b39a72'
     contact(g, 0, 2, 340, 12, .42)
     W, H = 190., 440.
-    vom = L([(-W, 0), (-W, -H * .66)] + [(-W * math.cos(math.radians(a)), -H * .66 - H * .34 * math.sin(math.radians(a))) for a in range(0, 181, 12)] + [(W, -H * .66), (W, 0)])
+    go_ = lau                                                                      # cổng Đông Á cổ: lối đi hình thang chống cột và xà gỗ, vòm đá chỉ có về sau
+    vom = L([(-W, 0), (-W * .80, -H), (W * .80, -H), (W, 0)]) if go_ else L([(-W, 0), (-W, -H * .66)] + [(-W * math.cos(math.radians(a)), -H * .66 - H * .34 * math.sin(math.radians(a))) for a in range(0, 181, 12)] + [(W, -H * .66), (W, 0)])
     tg = L([(-336, 0), (-316, -520), (-316, -580), (-262, -580), (-262, -546), (-196, -546), (-196, -580), (-128, -580), (-128, -546), (-62, -546), (-62, -580), (6, -580), (6, -546), (72, -546), (72, -580), (140, -580), (140, -546), (206, -546), (206, -580), (262, -580), (262, -546), (316, -546), (316, -520), (336, 0)])
     if lau:
         go = '#7d3f2c'
@@ -768,16 +769,25 @@ def cong_thanh(g, mo=0., then=1., rung=0., duoc=0., sang=.5, lau=True):
             g.curve([(-340, y + r.uniform(-3, 3)), (-120, y + r.uniform(-4, 4)), (120, y + r.uniform(-4, 4)), (340, y + r.uniform(-3, 3))], 2.6, shade(d, -.42), .55)
         for _ in range(40):
             g.ellipse(r.uniform(-320, 320), r.uniform(-540, -10), 3.4, 3.4, shade(d, -.5), outline=False, shade_k=0, alpha=.7)      # lỗ giàn
-        for a in range(-6, 187, 13):                                               # đá vòm
-            x0, y0 = -math.cos(math.radians(a)), math.sin(math.radians(a))
-            z = [(W * x0 * k, -H * .66 - H * .34 * y0 * k - 0) for k in (1., 1.2)]
-            g.line([(z[0][0], z[0][1]), (z[1][0], z[1][1])], 3, shade(d, -.55), .8)
-        g.c.drawPath(L([(-W * 1.2 * math.cos(math.radians(a)), -H * .66 - H * .41 * math.sin(math.radians(a))) for a in range(0, 181, 9)], False), g.stroke_paint(shade(d, -.55), 3.4))
-        for s in (-1, 1):
-            for i in range(7):
-                g.line([(s * W, -i * 42), (s * W * 1.2, -i * 42)], 3, shade(d, -.55), .7)
-            g.line([(s * W * 1.2, 0), (s * W * 1.2, -H * .66)], 3.4, shade(d, -.55))
+        if not go_:
+            for a in range(-6, 187, 13):                                               # đá vòm
+                x0, y0 = -math.cos(math.radians(a)), math.sin(math.radians(a))
+                z = [(W * x0 * k, -H * .66 - H * .34 * y0 * k - 0) for k in (1., 1.2)]
+                g.line([(z[0][0], z[0][1]), (z[1][0], z[1][1])], 3, shade(d, -.55), .8)
+            g.c.drawPath(L([(-W * 1.2 * math.cos(math.radians(a)), -H * .66 - H * .41 * math.sin(math.radians(a))) for a in range(0, 181, 9)], False), g.stroke_paint(shade(d, -.55), 3.4))
+            for s in (-1, 1):
+                for i in range(7):
+                    g.line([(s * W, -i * 42), (s * W * 1.2, -i * 42)], 3, shade(d, -.55), .7)
+                g.line([(s * W * 1.2, 0), (s * W * 1.2, -H * .66)], 3.4, shade(d, -.55))
     fill(g, vom, [mix('#2a2522', '#f2dca8', sang * clamp(mo * 1.6)), mix('#171412', '#c9a46a', sang * clamp(mo * 1.6))])
+    if go_:                                                                        # khung gỗ: cột nghiêng, hàng cột phụ, xà chồng
+        gk = '#6d4a30'
+        for s in (-1, 1):
+            for k, w_ in ((1.17, 17), (1.055, 24)):
+                x0, x1 = s * W * k, s * W * (.80 + (k - 1) * .9)
+                ob(g, tube([(x0, 0), ((x0 + x1) / 2, -H / 2), (x1, -H - 8)], w_, w_ - 3), [shade(gk, .24), shade(gk, -.36)], 2.8, kind='go')
+        for i, (hw, y) in enumerate(((.98, -H - 10), (1.10, -H - 34))):
+            ob(g, R(-W * hw, y - 20, 2 * W * hw, 22, 3), [shade(gk, .30 - .1 * i), shade(gk, -.24)], 2.8, kind='go', rot=90)
     e = ease(clamp(mo))
     z = rung * 2.4 * math.sin(g.t * 41) * math.exp(-((g.t * 1.4) % 1) * 5)
     with g.clip(vom):
@@ -1202,7 +1212,7 @@ def tu_thu(g, day_=1., rut=-1, rut_k=0., thang_go=True, nhan=True):
             net(g, [(x, y), (x + 60, y)], 9, '#c79a5c', 2.6, smooth=False)
 
 
-@asset('HC-PRP-150', 'Giá sách hốc vòm, sách xếp nằm', era='MED', basis='thư viện Hồi giáo thế kỷ 13 (al-Wasiti 1237): hốc tường vòm nhọn, sách bìa da xếp nằm chồng nhau; Baghdad và Maragha 1258–1262; chữ là vạch', w=520, h=560)
+@asset('HC-PRP-150', 'Giá sách hốc vòm, sách xếp nằm', era='MED', basis='giá sách chia ngăn trong tranh thư viện của al-Wasiti 1237, sách bìa da xếp nằm chồng nhau; hốc vòm nhọn là cách điệu; Baghdad và Maragha 1258–1262; chữ là vạch', w=520, h=560)
 def gia_sach(g, voi=0., bui=0., den_=1., roi=0., cot=3):
     """Gốc ở sàn giữa giá. voi: 0 đầy … 1 đã chuyển đi hết; bui: 0..1 bụi phủ; den_: đĩa đèn dầu ở hốc giữa; roi: 0..1 vài cuốn đổ nghiêng, rơi xuống chân giá; cot: số cột hốc (2..4)."""
     n = int(clamp(cot, 2, 4))
@@ -1408,7 +1418,7 @@ def khung_cui(g, det=1., vai_=.55, mau='do', go_=0., dut_=0.):
     ob(g, R(-186, -52, 372, 14, 3), [shade(w, .16), shade(w, -.34)], 2.7, kind='go', rot=90)
 
 
-@asset('HC-PRP-153', 'Bàn xoay gốm và cái bát có quai', era='MED', basis='bàn xoay đạp chân của thợ gốm thị trấn Anh cuối thế kỷ 14 (Luttrell Psalter và gốm men xanh lục); bát có quai theo kịch bản', w=330, h=270)
+@asset('HC-PRP-153', 'Bàn xoay gốm và cái bát có quai', era='MED', basis='bàn xoay đạp chân của thợ gốm thị trấn Anh cuối thế kỷ 14: loại bàn xoay thời này không biết chắc, dựng theo giả thuyết bánh đà đạp chân; gốm men lục; bát có quai theo kịch bản', w=330, h=270)
 def ban_xoay(g, nan_=1., quay=1., quai=1., chi='ca', men=0.):
     """Gốc ở đất giữa bàn xoay; mặt xoay ở y=-150. nan_: 0 cục đất … 1 thành bát; quay: 0..1 tốc độ; quai: 0..1 quai gắn dần; men: 0 đất ướt … 1 đã nung men xanh lục. chi='bat': riêng cái bát, gốc giữa đáy."""
     w = '#8f6a42'
