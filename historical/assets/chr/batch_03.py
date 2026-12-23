@@ -6,6 +6,7 @@ Kiểu dáng phục trang theo tượng đất, thẻ tre, tranh cuộn và mô 
 from ...core import parts as P
 from ...core.registry import asset
 from . import kit_ao as A
+from . import kit_cham as C
 from . import kit_do as D
 from . import kit_mu as M
 from . import kit_su as U
@@ -624,7 +625,7 @@ def biwa():
     c = '#5b5a66'
     da = '#e2b588'
     return dict(build=ng(NAM, h=.99, head=.114, neck=.050, shoulder=.052, hunch=9, arm_w=.024, leg_w=.029, hand=.024, jaw=.62, long=1.12, wide=.92, eye=1.0, nose=1.1, brow_w=.9, tilt=.010), skin=da, sleeve=c, trouser='#8a8272', shoe='#c2a468', hair_c='#57504c', gait='HC-MOT-018',
-                wear=[('back', D.dan_lung, {}), *[(f'{t}_leg', P.leg_wrap, dict(side=t[0], c='#cfc6b0', a=1.2)) for t in ('far', 'near')], ('far_arm', P.wide_sleeve, dict(side='f', c=c, drop=.13, lining='#8a8272')), *giao_linh(c, '#e6dfcc', dai=.33, eo=.048, nguc=.054, hong=.056, loe=.076, that='ban', lung='#8a5a34', co=.022), ('trunk', P.strap, dict(c='#8a5a34', w=.020)),
+                wear=[('back', C.ty_ba, {}), *[(f'{t}_leg', P.leg_wrap, dict(side=t[0], c='#cfc6b0', a=1.2)) for t in ('far', 'near')], ('far_arm', P.wide_sleeve, dict(side='f', c=c, drop=.13, lining='#8a8272')), *giao_linh(c, '#e6dfcc', dai=.33, eo=.048, nguc=.054, hong=.056, loe=.076, that='ban', lung='#8a5a34', co=.022), ('trunk', P.strap, dict(c='#8a5a34', w=.020)),
                       ('hair', M.dau_troc, dict(da=da)), ('face', M.mat_duc, dict(ben=(), nham=(-1, 1), da=da)), ('hat', P.cane, dict(length=.72, crook=False, c='#a98a58')), ('near_arm', P.wide_sleeve, dict(side='n', c=c, drop=.13, lining='#8a8272'))])
 
 

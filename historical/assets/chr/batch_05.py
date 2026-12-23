@@ -9,6 +9,7 @@ from ...core import parts as P
 from ...core.draw import lerp, shade, smooth_path
 from ...core.registry import asset
 from . import kit_ao as A
+from . import kit_cham as C
 from . import kit_do as D
 from . import kit_moi as K
 from . import kit_mu as M
@@ -205,18 +206,7 @@ def vicente():
 def vera():
     c = '#3a3f52'
     return dict(build=ng(NU, h=1.03, head=.106, neck=.050, torso=.276, shoulder=.060, hunch=-3, arm_w=.027, leg_w=.032, jaw=.62, long=1.12, wide=.88, eye=.92, age=.5, nose=1.1), skin='#ecc8a8', sleeve=c, cuff=1.25, trouser='#5b564e', shoe='#6d6458', hair_c='#6b6058', gait='HC-MOT-018',
-                wear=[('back', A.dat_tay, dict(side='f', x=.205, y=.045, form='flat')), *hai_ung('#6d6458', cao=.55, w=1.6), *ao_khoac(c, inner='#7d7468', dai=.40, nguc=.060, eo=.052, hong=.058, loe=.106, ve=0, cuc='#1f1e28', n=5, nep=2), ('hair_back', P.bun, dict(c='#6b6058', x=-.86, y=.06, r=.36)), ('hair', P.cap_hair, dict(c='#6b6058', line=52, part=.3)), ('over', A.khan_vai, dict(c='#a08a78', dai=.17, rong=.086, tua=True)), ('over', _va_khan, {})])
-
-
-def _va_khan(g, S):
-    """Hai miếng vá trên khăn len, đường mạng thô."""
-    for u, v, s, c in ((.62, -.060, .024, '#6f7f8a'), (.52, .010, .020, '#b56a4a')):
-        x, y = S.trunk(u, v)
-        r = s * S.h
-        g.poly([(x - r, y - r), (x + r, y - r * .9), (x + r * .9, y + r), (x - r * .9, y + r * .9)], c, width=g.width * .7)
-        if g.detail > .3:
-            for d in (-.6, 0, .6):
-                g.line([(x - r * 1.25, y + r * d), (x - r * .75, y + r * d)], g.width * .8, '#efe6d0')
+                wear=[('back', A.dat_tay, dict(side='f', x=.205, y=.045, form='flat')), *hai_ung('#6d6458', cao=.55, w=1.6), *ao_khoac(c, inner='#7d7468', dai=.40, nguc=.060, eo=.052, hong=.058, loe=.106, ve=0, cuc='#1f1e28', n=5, nep=2), ('hair_back', P.bun, dict(c='#6b6058', x=-.86, y=.06, r=.36)), ('hair', P.cap_hair, dict(c='#6b6058', line=52, part=.3)), ('back', C.khan_tam_giac, dict(lop='sau')), ('hat', C.khan_tam_giac, {}), ('over', C.khan_tam_giac, dict(lop='vai'))])
 
 
 @asset('HC-CHR-114', 'Thủy thủ trẻ: mũ dải băng, áo sọc, tai to vểnh', era='WW2', base='HC-MOT-010',
