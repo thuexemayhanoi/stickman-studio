@@ -400,7 +400,7 @@ def bounds(S, pad=.35):
 
 def draw_lit(g, spec, S, **k):
     """Vẽ nhân vật rồi phủ ánh sáng cảnh: nhuốm môi trường, khối tối phía khuất, ven sáng."""
-    lit_group(g, bounds(S), S.h, S.pts['chest'], lambda q: draw(q, spec, S, **k))
+    lit_group(g, bounds(S, 1.2 if k.get('held') else .35), S.h, S.pts['chest'], lambda q: draw(q, spec, S, **k))      # vật cầm tay dài, quầng đèn: nới vùng vẽ kẻo bị cắt vuông
 
 
 def lit_group(g, box, h, chest, paint_fn):
