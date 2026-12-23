@@ -1292,7 +1292,7 @@ def mam_go(g, long_='dung', com=(1., .8, 1., .6, 1.), up=(), dua=5, hoi=True, bu
         _long_ban(g, 6, -156, 108, 76, -7)
 
 
-@asset('HC-PRP-057', 'Khăn chàm có hoa văn ba con cá', era='MED', basis='vải bông nhuộm chàm in hoa văn chừa trắng (sáp ong), Bắc Bộ, thế kỷ 13; mẫu ba con cá là dấu riêng của nhân vật', w=108, h=152, held=True)
+@asset('HC-PRP-057', 'Khăn chàm có hoa văn ba con cá', era='MED', basis='vải bông nhuộm chàm in hoa văn chừa trắng (sáp ong), Bắc Bộ; in sáp ong thế kỷ 13 chưa có nguồn chắc (docs/SU_LIEU.md); mẫu ba con cá là dấu riêng của nhân vật', w=108, h=152, held=True)
 def khan_cham(g, held=True, mo=1., gio=.4, uot=0.):
     """Cầm tay: gốc ở chỗ nắm giữa mép trên, khăn buông xuống. held=False: khăn phơi, gốc ở giữa sợi dây. mo: 0 gấp gọn thành xấp trong tay … 1 buông hết; gio: gió lay; uot: 0..1 sũng nước, đậm màu và nhỏ giọt."""
     c = mix('#2f4f7c', '#1c3050', .6 * clamp(uot))

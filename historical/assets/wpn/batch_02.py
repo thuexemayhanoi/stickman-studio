@@ -9,7 +9,7 @@ from .kit_kho import *
 
 WOOD, WOOD2, PINE, STEEL, CONC, CANVAS, LINEN, RED, EARTH, LEATHER = '#8a6844', '#6b4e34', '#b48c5c', '#5d646e', '#9b9c98', '#a2946f', '#efeadd', '#a8392d', '#6b5a47', '#6a4630'
 FAR, FAR2, FAR3 = '#55606e', '#3a4350', '#707b89'
-BASIS = 'đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: '
+BASIS = 'đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: '
 
 
 def boardgun(g, L=228., c=PINE, strap=True):
@@ -580,7 +580,7 @@ def vitrine(g):
 
 
 # ---- [bóng xa ở chân trời]
-@asset('HC-WPN-039', 'Khí cầu chắn neo trên mái phố như đàn voi ngủ đứng, bóng xa', era='WW2', basis=BASIS + 'khí cầu neo dây trên phố cảng, đảo Anh, 1940–1941; bóng xa', tags=('bong_xa',), w=1500, h=780)
+@asset('HC-WPN-039', 'Khí cầu chắn neo trên mái phố như đàn voi ngủ đứng, bóng xa', era='WW2', basis=BASIS + 'khí cầu neo dây trên phố cảng, đảo Anh, 1940–1941; bóng xa', tags=('bong_xa',), w=1620, h=780)
 def balloon_herd(g):
     def blimp(x, y, s, c, face, ground):
         q = 6 * math.sin(g.t * .5 + x)
@@ -595,7 +595,7 @@ def balloon_herd(g):
             g.c.drawPath(smooth_path([(-100, -28), (-30, -46), (44, -34), (20, -22), (-50, -26)], True), g.paint('#ffffff', .16))
     blimp(330, -600, .62, FAR3, 1, -120)
     blimp(-120, -540, .74, FAR3, 1, -150)
-    for x, y, w, h in ((-740, 0, 260, 120), (-520, 0, 220, 170), (-320, 0, 250, 140), (-90, 0, 230, 190), (120, 0, 260, 150), (360, 0, 190, 210), (530, 0, 210, 140)):           # dãy nhà xa
+    for x, y, w, h in ((-700, 0, 220, 76), (-520, 0, 220, 170), (-320, 0, 250, 140), (-90, 0, 230, 190), (120, 0, 260, 150), (360, 0, 190, 210), (530, 0, 180, 92)):           # dãy nhà xa
         flat(g, [(x, 8), (x, -h + 40), (x + w * .5, -h - 10), (x + w, -h + 40), (x + w, 8)], FAR3, False)
         g.c.drawRect(rect_(x + w * .7, -h - 14, 20, 50), g.paint(FAR3))
     blimp(-480, -610, 1.0, FAR, 1, -100)
@@ -605,12 +605,14 @@ def balloon_herd(g):
     x = -750
     while x < 740:                      # mái phố gần, ống khói đôi
         w = rnd.choice((118, 134, 150))
-        h = rnd.uniform(74, 112)
-        flat(g, [(x, 12), (x, -h), (x + w * .5, -h - 44), (x + w, -h), (x + w, 12)], FAR2, False)
+        k = min(1., (770 - abs(x + w / 2)) / 330)            # phố thấp dần rồi tan vào mặt đất ở hai đầu
+        h = rnd.uniform(74, 112) * k
+        flat(g, [(x, 12), (x, -h), (x + w * .5, -h - 44 * k), (x + w, -h), (x + w, 12)], FAR2, False)
         for q in (.14, .80):
-            g.c.drawRect(rect_(x + w * q - 9, -h - 48, 22, 52), g.paint(FAR2))
-            g.c.drawRect(rect_(x + w * q - 12, -h - 52, 28, 7), g.paint(FAR2))
+            g.c.drawRect(rect_(x + w * q - 9, -h - 48 * k, 22, 52 * k), g.paint(FAR2))
+            g.c.drawRect(rect_(x + w * q - 12, -h - 52 * k, 28, 7), g.paint(FAR2))
         x += w
+    ridge(g, -800, 800, [(-600, -14), (-200, -20), (240, -20), (620, -14)], FAR2, 14)
     g.c.drawRect(rect_(-214, -86, 15, 18), g.paint('#e8c66f', .85))      # một ô cửa còn sáng đèn
 
 
@@ -682,8 +684,14 @@ def tarped_column(g):
                     g.curve([(a, b + 6), (a - 7, -92), (a + 4, -46)], 3, FAR, .9)
                 if sheetd:              # tấm ga trắng quấn vào mũi xe, bay về sau
                     w = 9 * math.sin(g.t * 2.2)
-                    flat(g, [(-130, -80), (-100, -98), (-50, -118 + w * .4), (10, -112 + w), (34, -90 + w), (-20, -78 + w * .6), (-70, -66), (-122, -46)], '#e9e7e0')
-                    g.curve([(-118, -70), (-60, -92 + w * .4), (6, -98 + w)], 2.4, '#9da6b0', .8)
+                    ga = smooth_path([(-130, -84), (-100, -104), (-46, -128 + w * .4), (20, -126 + w), (92, -150 + w * 1.4), (104, -112 + w * 1.4), (40, -90 + w), (-20, -72 + w * .6), (-70, -58), (-122, -40)], True)
+                    g.path(ga, '#f1ede2', outline=False, shade_k=0)
+                    with g.clip(ga):    # ga kẻ sọc xanh của nhà quê, để không lẫn với tuyết
+                        for q in range(-2, 9):
+                            g.curve([(-160 + q * 34, -20), (-138 + q * 34, -84 + w * .5), (-108 + q * 34, -170 + w)], 7, '#6f8fae')
+                    g.curve([(-150, -92), (-60, -146 + w * .4), (40, -146 + w), (128, -176 + w * 1.4)], 3, FAR2)          # sợi dây phơi đứt kéo theo
+                    for u, v in ((-100, -112), (-6, -140 + w * .8), (86, -160 + w * 1.4)):
+                        g.c.drawRect(rect_(u - 3, v, 7, 18), g.paint('#c9874f'))
         for i in range(5):              # bụi đường
             k = (i / 5 + g.t * .35) % 1
             g.ellipse(x + (120 + 120 * k) * s, -14 - 26 * k, 28 + 34 * k, 13 + 16 * k, FAR3, outline=False, shade_k=0, alpha=.34 * (1 - k))
@@ -804,13 +812,34 @@ def porridge_helmet(g):
     beam(g, 164, 6, -28, -374, 15, shade(WOOD2, .12), 'q2')
     for y in (-332, -322):
         rope(g, [(-20, y), (2, y + 5), (24, y)], 6)
-    cord(g, [(-60, -158), (-34, -236), (0, -318)], 4, '#7a8088')
-    cord(g, [(60, -158), (34, -236), (0, -318)], 4, '#7a8088')
-    helmet(g, 0, -156, 1.34, '#6b6f62', kind=1, flip=True)
-    g.path(smooth_path([(-66, -78 - 70), (-40, -90), (0, -70), (40, -90), (66, -148)], False), '#2f2c2a', outline=False, shade_k=0, alpha=.35)      # muội khói đáy nồi
-    g.ellipse(0, -162, 68, 14, '#4c5046')
-    g.ellipse(0, -162, 58, 9.5, '#efe4c6', width=2.4, shade_k=0)
-    beam(g, 14, -164, 56, -232, 9, '#c49a62', 'thìa')
+    # mũ sắt lật ngửa: đúng dáng mũ trên cọc rào của mã 045, treo bằng chính quai cằm da
+    quai = [(-72, -168), (-40, -244), (-4, -318)], [(74, -176), (42, -248), (6, -318)]
+    cord(g, quai[0], 9, '#8a5a36')
+    with g.at(0, -150, rot=-5, scale=1.62):
+        vo = smooth_path([(-50, -8), (-52, 18), (-37, 50), (0, 64), (37, 52), (53, 20), (51, -8)], True)
+        g.path(vo, '#6d7a5c')
+        with g.clip(vo):                # sơn tróc, vết lõm, muội khói dưới đáy
+            g.c.drawOval(rect_(-44, 40, 88, 44), g.paint('#25241f', .55, 8))
+            for x, y, w in ((-34, 14, 13), (24, 26, 10), (2, 8, 7)):
+                g.c.drawOval(rect_(x, y, w, w * .6), g.paint('#a9aa9a', .75))
+            g.curve([(18, 10), (28, 16), (40, 14)], 2.6, '#434c39', .9)
+        g.curve([(-45, 4), (-41, 26), (-27, 45)], 3.2, '#aab795', .7)
+        for x in (-30, 32):             # đinh tán giữ lòng mũ
+            g.ellipse(x, 4, 3.4, 3.4, '#4b5540', width=1.8, shade_k=0)
+        g.path(smooth_path([(-50, -8), (-54, -9), (-54, -1), (-46, 2), (0, 8), (50, 1), (66, -4), (71, -13), (51, -8), (0, 2)], True), '#7d8b6a', width=3)          # vành ngắn, lưỡi trai chìa ra một bên
+        g.ellipse(0, -9, 50, 11, '#3b3229', width=3, shade_k=0)
+        for x, k in ((-35, -16), (-18, -8), (0, 0), (18, 8), (35, 16)):          # lòng lót da: các múi tam giác quanh miệng
+            y = -9 - 11 * math.sqrt(1 - (x / 50) ** 2)
+            g.poly([(x - 9, y + 1), (x + 9, y + 1), (x - k * .35, y + 11)], '#b98a57', width=2, shade_k=0)
+        g.ellipse(0, -4.6, 41, 5.6, '#f3e8ca', width=2, shade_k=0)
+        for x, y in ((-20, -5), (6, -3), (22, -6)):
+            g.c.drawCircle(x, y, 1.8, g.paint('#8fa35a'))
+    cord(g, quai[1], 9, '#8a5a36')
+    with g.at(46, -240, rot=-27):       # khóa quai
+        g.rect(-10, -13, 20, 26, '#d9b45e', r=3, width=3)
+        g.rect(-5, -7, 10, 14, '#8a5a36', r=1, width=2, shade_k=0)
+    cord(g, [(8, -314), (26, -296), (22, -268)], 7, '#8a5a36')      # đầu quai thừa thò xuống
+    beam(g, 10, -160, 60, -236, 9, '#c49a62', 'thìa')
     for i in range(3):                  # hơi nóng
         k = (i / 3 + g.t * .3) % 1
         g.curve([(-34 + i * 16, -176 - 50 * k), (-42 + i * 16, -196 - 50 * k), (-30 + i * 16, -218 - 50 * k)], 5, '#ffffff', .55 * (1 - k))

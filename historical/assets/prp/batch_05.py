@@ -1089,6 +1089,15 @@ def du_hang(g, the='roi', cao=0., gio=.4, mo=0., chon=0.):
     v = '#eceae2'
     lac = (4 * math.sin(g.t * 1.1) + 1.5 * math.sin(g.t * 2.3)) * gio * 1.6
 
+    def ddu(pts, w=5.):
+        """Dây dù: lõi vải sáng, viền tối, đủ dày để thấy từ xa."""
+        g.curve(pts, w + 3.4, '#3d372c')
+        g.curve(pts, w, '#f6ecd0')
+
+    def moc(x, y):
+        """Khoen nối dây với đai thùng."""
+        ob(g, O(x, y, 7, 7), ['#e6c06a', '#a97f35'], 2.4)
+
     def thung(x, y, rot=0.):
         with g.at(x, y, rot=rot):
             c = '#a98352'
@@ -1100,8 +1109,8 @@ def du_hang(g, the='roi', cao=0., gio=.4, mo=0., chon=0.):
                 g.line([F(u, 0), F(u, 1)], 12, shade(c, -.5))
                 g.line([F(u, .01), F(u, .99)], 8.4, shade(c, .2))
             for u in (.30, .70):                                                   # đai vải
-                g.line([F(u, 0), F(u, 1)], 8, '#3b4a45')
-                g.line([F(u, 0), A[1](u + .02, 0)], 8, '#3b4a45')
+                for w, cc in ((12, '#3d372c'), (8, '#f0e2bd')):
+                    g.line([F(u, 1), F(u, 0), A[1](u + .02, 0)], w, cc)
             for i, (a, b) in enumerate(((.40, .60), (.38, .62), (.44, .56))):
                 g.line([F(a, .3 + i * .17), F(b, .3 + i * .17)], 4.4, '#4a3522', .85)
             if mo > .02:
@@ -1119,7 +1128,8 @@ def du_hang(g, the='roi', cao=0., gio=.4, mo=0., chon=0.):
         for i, u in enumerate(us):                                                 # dây dù
             x = cx + rx * u
             y = cy + 12 * math.sqrt(max(0, 1 - u * u))
-            g.curve([(x, y), (lerp(x, treo[0], .5) + 5 * u, lerp(y, treo[1], .52)), treo], 2.4, '#6a6558', .95)
+            g.curve([(x, y), (lerp(x, treo[0], .5) + 5 * u, lerp(y, treo[1], .52)), treo], 5.6, '#3d372c')
+            g.curve([(x, y), (lerp(x, treo[0], .5) + 5 * u, lerp(y, treo[1], .52)), treo], 3.4, '#f6ecd0')
         tan = skia.Path()
         tan.moveTo(cx - rx, cy)
         tan.cubicTo(cx - rx * 1.02, cy - ry * 1.28, cx + rx * 1.02, cy - ry * 1.28, cx + rx, cy)
@@ -1145,10 +1155,11 @@ def du_hang(g, the='roi', cao=0., gio=.4, mo=0., chon=0.):
         with g.at(0, -cao):
             with g.at(0, -560, rot=lac):                                            # cả hệ đung đưa quanh đỉnh dù
                 mui(0, 130, 212, 178, (0, 420))
-                for x, y in ((-44, 478), (40, 478), (66, 464)):
-                    g.line([(0, 418), (x, y)], 3.4, '#6a6558')
-                ob(g, O(0, 418, 6, 6), ['#9aa0a2', '#5c6264'], 2)
                 thung(0, 560)
+                for x, y in ((-25, 478), (17, 478)):            # hai dây chính xuống thẳng đai thùng
+                    ddu([(0, 418), (x, y)], 6.)
+                    moc(x, y)
+                moc(0, 418)
         return
     if the == 'dat':
         contact(g, 10, 0, 130, 9, .42)
@@ -1157,9 +1168,11 @@ def du_hang(g, the='roi', cao=0., gio=.4, mo=0., chon=0.):
         ob(g, p, ['#ffffff', v, shade(v, -.28)], 3, kind='min', a=.2)
         for pts in ([(64, 0), (96, -28), (110, -44)], [(110, 4), (140, -18), (166, -40)], [(160, 6), (186, -10), (204, -20)]):
             nep(g, pts, 3.4, v, -.4)
-        for q in (60, 84, 108):
-            g.curve([(-10, -82), (q * .6, -62), (q, -28)], 2.4, '#6a6558')
         thung(-34, 0, 3)
+        for x, q in ((-54, 66), (-12, 88), (-12, 112)):         # dây chùng từ đai thùng sang mép dù
+            ddu([(x, -82), (lerp(x, q, .45), -92), (lerp(x, q, .75), -60), (q, -30)], 4.4)
+        for x in (-54, -12):
+            moc(x, -82)
         if chon > .02:
             c = '#7d6447'
             h = 96 * chon
@@ -1191,10 +1204,12 @@ def du_hang(g, the='roi', cao=0., gio=.4, mo=0., chon=0.):
                 nep(g, pts, 4, v, -.4, .7)
     with g.at(92, -372, rot=lac):
         for q in (-26, -4, 22):
-            g.curve([(q, 0), (q * .4, 70), (0, 132)], 2.6, '#6a6558')
-        for x, y in ((-44, 190), (40, 190), (66, 176)):
-            g.line([(0, 130), (x, y)], 3.4, '#6a6558')
+            ddu([(q, 0), (q * .4, 70), (0, 132)], 4.6)
         thung(0, 272)
+        for x, y in ((-25, 190), (17, 190)):
+            ddu([(0, 130), (x, y)], 6.)
+            moc(x, y)
+        moc(0, 130)
 
 
 @asset('HC-PRP-116', 'Chuỗi nút dây đếm ngày', era='WW3', basis='hư cấu, gợi lối thắt nút đếm ngày của nhiều vùng; sợi gai se tay; phóng 1,8 lần', w=130, h=190, held=True)

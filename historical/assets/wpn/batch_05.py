@@ -15,6 +15,7 @@ from ...core.registry import asset
 TAU = math.tau
 WOOD, WOOD2, BRONZE, LACQ, RED, EARTH, BAMBOO, STRAW, HIDE, CLAY = '#8f6a45', '#6d4c33', '#a9935a', '#33272a', '#a63a2c', '#b4946a', '#c0a55d', '#d0b26c', '#7a4c33', '#a86f4c'
 FAR, FAR2, FAR3 = '#8d7762', '#574637', '#a8927a'
+BASIS = 'đạo cụ sân khấu cách điệu, không vận hành: '
 
 
 # ---- bút phụ
@@ -99,22 +100,35 @@ def halberd(g, x, y, L, rot=0., c=WOOD, metal=BRONZE, tassel=True, k=1., flip=1)
             g.line([(0, -4), (0, -48)], 2, shade(metal, .5), .8)
 
 
-def rammed(g, p, box, c=EARTH, key='', step=34.):
-    """Tường đất nện: tô khối rồi kẻ lớp nện ngang và lỗ cọc."""
+def rammed(g, p, box, c='#9d8056', key='', cracks=()):
+    """Tường đất nện: lớp nện dày mỏng không đều, mép gợn, sẫm nhạt loang; sỏi, sành, rơm trộn đất; cracks: (x, y, tỉ lệ) chỗ rạn chân chim."""
     x0, y0, x1, y1 = box
+    W, H = x1 - x0, y1 - y0
     rnd = random.Random(f'nện{key}')
     g.path(p, c, shade_k=.08)
     with g.clip(p):
-        y, i = y1, 0
+        y = y1
         while y > y0:
-            if i % 2:
-                g.rect(x0, y - step, x1 - x0, step, shade(c, -.07), outline=False, shade_k=0)
-            pts = [(x0 + (x1 - x0) * q / 8, y - step + rnd.uniform(-3, 3)) for q in range(9)]
-            g.curve(pts, 2.2, shade(c, -.42), .6)
-            y, i = y - step, i + 1
-        for _ in range(int((x1 - x0) * (y1 - y0) / 26000)):
-            px, py = rnd.uniform(x0, x1), rnd.uniform(y0, y1)
-            g.c.drawOval(skia.Rect.MakeXYWH(px, py, rnd.uniform(5, 13), rnd.uniform(4, 8)), g.paint(shade(c, rnd.choice((-.35, .25))), .7))
+            h = rnd.uniform(17, 34)
+            m = max(5, int(W / 58))
+            q = [(x0 - 20 + (W + 40) * i / m, y + rnd.uniform(-6, 6)) for i in range(m + 1)]
+            g.path(smooth_path([*q, (x1 + 20, y - h), ((x0 + x1) / 2, y - h + rnd.uniform(-7, 7)), (x0 - 20, y - h)], True), shade(c, rnd.uniform(-.09, .08)), outline=False, shade_k=0, alpha=.75)
+            for _ in range(max(2, int(W / 240))):       # vết nện đứt quãng
+                x, w = rnd.uniform(x0, x1 - 60), rnd.uniform(24, 100)
+                g.curve([(x, y + rnd.uniform(-3, 3)), (x + w * .5, y + rnd.uniform(-5, 5)), (x + w, y + rnd.uniform(-3, 3))], 2.2, shade(c, -.4), rnd.uniform(.2, .45))
+            y -= h
+        for _ in range(int(W * H / 3600)):
+            x, y, k = rnd.uniform(x0, x1), rnd.uniform(y0, y1), rnd.random()
+            if k < .8:
+                g.c.drawOval(skia.Rect.MakeXYWH(x, y, rnd.uniform(4, 16), rnd.uniform(4, 10)), g.paint(shade(c, rnd.choice((-.40, -.28, .32, .48))), .85))
+            else:
+                g.line([(x, y), (x + rnd.uniform(-16, 16), y + rnd.uniform(-9, 9))], 2.4, '#e0cb95', .75)
+        for x, y, k in cracks:
+            for i in range(2):
+                pts = [(x, y)]
+                for _ in range(6):
+                    pts.append((pts[-1][0] + rnd.uniform(-20, 20) + (i * 14 - 7), pts[-1][1] + rnd.uniform(14, 34) * k))
+                g.line(pts, 3.4 - i, shade(c, -.62), .85)
     g.c.drawPath(p, g.stroke_paint(INK, 4))
 
 
@@ -145,10 +159,16 @@ def flat(g, pts, c, smooth=True):
 
 
 # ---- [dựng tiền cảnh]
-@asset('HC-WPN-097', 'Bó kích dựng tựa tường đất nện, buộc thừng', era='CQ', basis='kích đồng cán dài và tường đất nện, dáng chung, thế kỷ V–III TCN', tags=('tien_canh',), w=820, h=800)
-def tied_halberds(g):
+@asset('HC-WPN-097', 'Bó kích dựng tựa tường đất nện, buộc thừng', era='CQ', basis=BASIS + 'kích đồng cán dài và tường đất nện, dáng chung, thế kỷ V–III TCN', tags=('tien_canh',), w=820, h=800)
+def tied_halberds(g, mot=False, cao=205., nghieng=7.):
+    """Mặc định: bó kích tựa tường, gốc ở mặt đất. mot=True: MỘT cây kích nghi lễ cán quấn vải, đầu bọc kín trong túi vải, làm vật cầm tay để ôm; gốc ở chỗ nắm, luôn đứng thẳng dù tay xoay.
+    Cho người gác ngủ gật (HC-MOT-075) cầm bằng tay xa, hold={'f': ('HC-WPN-097', {'mot': True})}: cán đi sau đầu, gục xuống cũng không cắt ngang mặt; cầm tay gần thì lúc gục cán che má.
+    cao: từ chỗ nắm xuống chân cán (tay xa đứng gác ở 205, tay gần 180; cao=0 thì gốc ở chân cán, dựng như vật để đất); nghieng: độ ngả đầu cán về phía trước mặt."""
+    if mot:
+        _kich_nghi_le(g, cao, nghieng)
+        return
     p = line_path([(-96, 4), (-84, -396), (-60, -424), (40, -416), (150, -430), (262, -410), (372, -420), (384, 4)])
-    rammed(g, p, (-110, -440, 390, 4), key='097')
+    rammed(g, p, (-110, -440, 390, 4), key='097', cracks=((20, -412, 1.2), (330, -416, 1), (-60, -170, .8)))
     for L, r, c, f in ((640, 1, WOOD, -1), (560, 6.5, '#a07a4e', -1), (690, 11, shade(WOOD, -.15), 1), (590, 17, WOOD, -1), (700, 21.5, '#a07a4e', 1), (610, 28, shade(WOOD, -.1), 1)):       # bó xòe trên nút buộc
         t = math.tan(math.radians(r))
         halberd(g, -160 - 262 * t * .55, 0, L, r * .86, c, k=1.32, flip=f)
@@ -159,7 +179,44 @@ def tied_halberds(g):
     tuft(g, 330, 4, 9, 62, key='097b')
 
 
-@asset('HC-WPN-098', 'Hàng khiên sơn mài dựng sát nhau, thiếu một tấm', era='CQ', basis='khiên gỗ da sơn mài vẽ xoáy mây, vùng Sở, thế kỷ IV–III TCN', tags=('tien_canh',), w=1180, h=430)
+def _kich_nghi_le(g, cao, nghieng):
+    m = g.c.getTotalMatrix()
+    a, b, c, d = m.getScaleX(), m.getSkewX(), m.getSkewY(), m.getScaleY()
+    det = (a * d - b * c) or 1e-6
+    k, f = math.sqrt(abs(det)), 1 if det > 0 else -1
+    thang = skia.Matrix()               # hệ thẳng đứng tại bàn tay, x về trước mặt
+    thang.setAll(d / det * k * f, -b / det * k, 0, -c / det * k * f, a / det * k, 0, 0, 0, 1)
+    g.c.save()
+    g.c.concat(thang)
+    with g.at(0, 0, rot=nghieng):
+        L = 440.                        # chân cán tới cổ túi vải
+        cloth_, day_ = '#8f4538', '#d9b777'
+        g.rect(-6.5, cao - L - 40, 13, L + 40, '#8f6a45', r=5, width=3.2)
+        g.rect(-8.5, cao - 24, 17, 24, BRONZE, r=4, width=3)
+        with g.clip(skia.Path().addRect(skia.Rect.MakeLTRB(-8.5, cao - L + 60, 8.5, cao - 70))):         # vải quấn cán, hai màu chéo nhau
+            g.rect(-9, cao - L + 60, 18, L - 130, cloth_, outline=False, shade_k=.1)
+            y = cao - L + 60
+            while y < cao - 60:
+                g.line([(-10, y + 9), (10, y)], 2.4, shade(cloth_, -.5))
+                g.line([(-10, y + 12), (10, y + 3)], 2, shade(cloth_, .4), .8)
+                y += 17
+        for x in (-8.5, 8.5):
+            g.line([(x, cao - L + 60), (x, cao - 70)], 3)
+        for y in (cao - L + 60, cao - 70):
+            rope(g, [(-10, y), (0, y + 3), (10, y)], 5, day_)
+        with g.at(0, cao - L):          # túi vải trùm kín đầu, buộc cổ: chỉ còn một bọc mềm lệch một bên
+            w = 2.5 * math.sin(g.t * 1.2)
+            g.path(smooth_path([(-9, 6), (-17, -22), (-17, -66), (-8, -104), (1, -118), (10, -104), (15, -78), (44, -74), (68, -62), (62, -48), (32, -42), (16, -24), (10, 6)], True), '#e4d6b4')
+            g.curve([(-8, 0), (-10, -36), (-2, -84)], 3, '#a8946a', .8)
+            g.curve([(5, 0), (8, -34), (44, -58)], 3, '#a8946a', .8)
+            g.path(smooth_path([(-9, 6), (-16, 26), (-6, 30), (0, 14), (8, 32), (17, 24), (10, 6)], True), '#e4d6b4', width=3)
+            rope(g, [(-12, 5), (0, 9), (13, 5)], 6, cloth_)
+            for s_, h in ((1, 62), (-1, 48)):               # hai dải lụa
+                g.path(smooth_path([(s_ * 6, 8), (s_ * 18 + w, 8 + h * .5), (s_ * 12 + w * 2, 8 + h), (s_ * 4 + w * 2, 4 + h), (s_ * 8 + w, 8 + h * .5), (0, 12)], True), cloth_, width=2.6)
+    g.c.restore()
+
+
+@asset('HC-WPN-098', 'Hàng khiên sơn mài dựng sát nhau, thiếu một tấm', era='CQ', basis=BASIS + 'khiên gỗ da sơn mài vẽ xoáy mây, vùng Sở, thế kỷ IV–III TCN', tags=('tien_canh',), w=1180, h=430)
 def shield_row(g):
     for x in (-540, -10, 540):          # hàng rào gỗ phía sau
         plank(g, x - 13, -300, 26, 302, WOOD2, f'098{x}')
@@ -175,7 +232,7 @@ def shield_row(g):
             shield(g, 1.16, (LACQ, '#40272a', LACQ, '#2b2a33', LACQ, '#40272a')[i], (RED, '#d09a4a', RED, '#c25a3c', RED, '#d09a4a')[i])
 
 
-@asset('HC-WPN-099', 'Xe ngựa bánh lớn không ngựa, càng chống xuống đất', era='CQ', basis='xe hai bánh một càng, mộ xe ngựa thế kỷ V–III TCN', tags=('tien_canh',), w=1240, h=470)
+@asset('HC-WPN-099', 'Xe ngựa bánh lớn không ngựa, càng chống xuống đất', era='CQ', basis=BASIS + 'xe hai bánh một càng, mộ xe ngựa thế kỷ V–III TCN', tags=('tien_canh',), w=1240, h=470)
 def lone_chariot(g):
     wheel(g, 250, -186, 176, shade(WOOD2, -.25), 20)
     shaft = [(330, -186), (120, -186), (-120, -196), (-330, -160), (-470, -60), (-560, -8)]        # càng đơn cong
@@ -201,7 +258,7 @@ def lone_chariot(g):
     tuft(g, 420, 2, 9, 56, key='099b')
 
 
-@asset('HC-WPN-100', 'Trống lớn treo giữa hai chim gỗ đứng trên lưng hổ', era='CQ', basis='trống treo giá chim đậu trên hổ phục, vùng Sở, thế kỷ IV–III TCN', tags=('tien_canh',), w=900, h=700)
+@asset('HC-WPN-100', 'Trống lớn treo giữa hai chim gỗ đứng trên lưng hổ', era='CQ', basis=BASIS + 'trống treo giá chim đậu trên hổ phục, vùng Sở, thế kỷ IV–III TCN', tags=('tien_canh',), w=900, h=700)
 def bird_drum(g):
     for s in (-1, 1):
         with g.at(s * 268, 0):
@@ -240,7 +297,7 @@ def bird_drum(g):
     g.ellipse(0, -330, 26, 26, '#cbb283', outline=False, shade_k=0)
 
 
-@asset('HC-WPN-101', 'Cự mã cọc gỗ chắn đường, vướng một dải khăn', era='CQ', basis='chướng ngại cọc gỗ đan chéo, dáng chung thời cổ', tags=('tien_canh',), w=1140, h=400)
+@asset('HC-WPN-101', 'Cự mã cọc gỗ chắn đường, vướng một dải khăn', era='CQ', basis=BASIS + 'chướng ngại cọc gỗ đan chéo, dáng chung thời cổ', tags=('tien_canh',), w=1140, h=400)
 def cheval(g):
     rnd = random.Random('cự mã')
     stakes = [(-430 + i * 108, s) for i in range(9) for s in (-1, 1)]
@@ -273,7 +330,7 @@ def cheval(g):
     tuft(g, 60, 6, 8, 44, key='101b')
 
 
-@asset('HC-WPN-102', 'Giá cắm ba cột phướn trơn đuôi rách, gió thổi', era='CQ', basis='phướn dài cắm giá gỗ, dáng chung; không chữ, không hiệu', tags=('tien_canh',), w=900, h=960)
+@asset('HC-WPN-102', 'Giá cắm ba cột phướn trơn đuôi rách, gió thổi', era='CQ', basis=BASIS + 'phướn dài cắm giá gỗ, dáng chung; không chữ, không hiệu', tags=('tien_canh',), w=900, h=960)
 def bare_banners(g):
     beam(g, -230, -14, 210, -14, 34, WOOD2, '102')
     for x in (-200, 180):
@@ -298,7 +355,7 @@ def bare_banners(g):
             g.line([(x - 9, -H + 44 + q * 38), (x + 12, -H + 48 + q * 38)], 5, '#d9c08a')
 
 
-@asset('HC-WPN-103', 'Ba ống tên mây đan cao ngang ngực', era='CQ', basis='ống tên và giỏ mây đan, dáng chung, thế kỷ V–III TCN', tags=('tien_canh',), w=700, h=500)
+@asset('HC-WPN-103', 'Ba ống tên mây đan cao ngang ngực', era='CQ', basis=BASIS + 'ống tên và giỏ mây đan, dáng chung, thế kỷ V–III TCN', tags=('tien_canh',), w=700, h=500)
 def quivers(g):
     rnd = random.Random('ống tên')
     for i, (x, H, W, rot, c) in enumerate(((-190, 258, 62, -7, BAMBOO), (8, 296, 70, 2, '#a9834b'), (208, 226, 66, 9, '#b8974f'))):
@@ -331,35 +388,45 @@ def quivers(g):
             g.path(smooth_path([(0, -136), (s * 12, -142), (s * 13, -104), (0, -90)], True), '#e6dcc4', width=2.6, shade_k=0)
 
 
-@asset('HC-WPN-104', 'Khung lỗ châu mai đất nện và khiên gỗ lăn', era='CQ', basis='tường thành đất nện có tường răng, tấm chắn gỗ có bánh, dáng chung, thế kỷ V–III TCN', tags=('tien_canh', 'khung'), w=1700, h=940)
+@asset('HC-WPN-104', 'Khung lỗ châu mai đất nện và khiên gỗ lăn', era='CQ', basis=BASIS + 'tường thành đất nện có tường răng, tấm chắn gỗ có bánh, dáng chung, thế kỷ V–III TCN', tags=('tien_canh', 'khung'), w=1700, h=760)
 def crenel(g):
-    p = line_path([(-850, 6), (-850, -930), (-560, -938), (-392, -920), (-404, -560), (-396, -262), (-200, -254), (60, -262), (330, -254), (520, -262), (528, -600), (516, -880), (700, -896), (850, -884), (850, 6)])
-    rammed(g, p, (-850, -940, 850, 6), key='104', step=52)
-    for a, b, y in ((-408, 532, -262),):        # gờ gạch mòn
-        g.curve([(a, y + 4), (-200, y - 2), (60, y + 6), (330, y - 1), (b, y + 4)], 6, shade(EARTH, .35), .8)
-    with g.at(-196, -258):              # đĩa đèn dầu trên bệ tường
+    # răng tường: răng mép, khe hẹp, răng lớn có lỗ nhìn, khoảng mở giữa, rồi đối xứng
+    tren = [(-850, -700), (-792, -716), (-716, -708), (-706, -604), (-712, -292), (-640, -276), (-566, -290), (-572, -600), (-560, -706), (-440, -722), (-318, -704), (-308, -560), (-316, -290),
+            (-160, -270), (20, -280), (180, -268), (316, -288), (306, -580), (320, -708), (446, -720), (560, -704), (572, -590), (564, -292), (640, -274), (712, -290), (704, -610), (718, -710), (790, -718), (850, -700)]
+    tuong = line_path([(-850, 6), *tren, (850, 6)])
+    for x in (-440, 440):               # lỗ châu mai: miệng loe xuống
+        tuong.addPath(line_path([(x - 26, -560), (x + 26, -560), (x + 40, -430), (x - 40, -430)]))
+    tuong.setFillType(skia.PathFillType.kEvenOdd)
+    c = '#9d8056'
+    rammed(g, tuong, (-850, -730, 850, 6), c, '104', ((-806, -690, 1), (-520, -700, 1), (-120, -266, .8), (400, -712, .8), (660, -270, 1), (800, -500, .9)))
+    with g.clip(tuong):
+        g.poly([(-316, -290), (-160, -270), (20, -280), (180, -268), (316, -288), (316, -250), (-316, -250)], shade(c, .24), outline=False, shade_k=0, alpha=.7)        # mặt tường được nắng
+    g.c.drawPath(tuong, g.stroke_paint(INK, 4.4))
+    for x0, x1, y in ((-572, -306, -712), (306, 574, -712), (-862, -704, -708), (704, 862, -708)):          # gờ đất vuốt tròn trên đầu răng
+        g.path(smooth_path([(x0 - 10, y + 16), (x0 - 4, y - 16), ((x0 + x1) / 2, y - 26), (x1 + 4, y - 16), (x1 + 10, y + 16), ((x0 + x1) / 2, y + 10)], True), shade(c, -.16))
+    with g.at(-110, -272):              # đĩa đèn dầu trên bệ tường
         g.path(smooth_path([(-40, -26), (40, -26), (20, -4), (22, 2), (-22, 2), (-20, -4)], True), CLAY)
         f = 1 + .12 * math.sin(g.t * 7) * math.sin(g.t * 3.1)
         g.glow(18, -44, 130, '#ffb45c', .5 * f)
         g.path(smooth_path([(10, -26), (8, -42), (18, -62 * f), (28, -42), (26, -26)], True), '#ffd27a', width=2.6, shade_k=0)
-    with g.at(360, 0, rot=0):           # khiên gỗ lăn dựng sát bên phải
-        for x in (-104, 120):
+    with g.at(638, 4, scale=.86):       # khiên gỗ lăn đứng bịt khe răng bên phải
+        for x in (-104, 104):
             wheel(g, x, -52, 52, WOOD2, 8)
-        plank(g, -170, -104, 340, 30, WOOD2, 'trục')
-        for i in range(6):
-            plank(g, -162 + i * 54, -470 + (i * 37) % 28, 54, 382, shade(WOOD, (-.05, .07, -.12, .03, -.08, .05)[i]), f'104{i}')
+        plank(g, -160, -104, 320, 30, WOOD2, 'trục')
+        for i in range(5):
+            plank(g, -135 + i * 54, -470 + (i * 37) % 28, 54, 382, shade(WOOD, (-.05, .07, -.12, .03, -.08)[i]), f'104{i}')
         for y in (-404, -180):
-            plank(g, -172, y, 344, 30, WOOD2, f'104n{y}')
+            plank(g, -148, y, 296, 30, WOOD2, f'104n{y}')
         g.rect(-34, -330, 68, 42, '#2a1d18', r=4, shade_k=0)
-        for x, y in ((-134, -389), (134, -389), (-134, -165), (134, -165), (0, -389), (0, -165)):
+        for x, y in ((-108, -389), (108, -389), (-108, -165), (108, -165), (0, -389), (0, -165)):
             g.ellipse(x, y, 7, 7, BRONZE, width=2.4, shade_k=0)
-    tuft(g, -520, -936, 8, 46, key='104')
-    tuft(g, 640, -888, 7, 40, key='104b')
+    tuft(g, -500, -730, 8, 46, key='104')
+    tuft(g, 380, -730, 7, 40, key='104b')
     tuft(g, -640, 6, 10, 70, key='104c')
 
 
 # ---- [giá trưng bày trong kho]
-@asset('HC-WPN-105', 'Giá ngang ba tầng gác cán dài, đầu bọc vải', era='CQ', basis='giá gác vũ khí cán dài trong kho, dáng chung', tags=('gia_kho',), w=1240, h=470)
+@asset('HC-WPN-105', 'Giá ngang ba tầng gác cán dài, đầu bọc vải', era='CQ', basis=BASIS + 'giá gác vũ khí cán dài trong kho, dáng chung', tags=('gia_kho',), w=1240, h=470)
 def shaft_rack(g):
     for y, n in ((-104, 3), (-238, 4), (-372, 3)):
         for i in range(n):
@@ -379,7 +446,7 @@ def shaft_rack(g):
             g.rect(-20 + i * 14, 22, 12, 66, BAMBOO, r=2, width=2.6)
 
 
-@asset('HC-WPN-106', 'Vách treo nỏ úp mặt, một móc trống còn in vệt bụi', era='CQ', basis='nỏ gỗ sơn, chỉ dáng ngoài, thế kỷ IV–III TCN', tags=('gia_kho',), w=1020, h=520)
+@asset('HC-WPN-106', 'Vách treo nỏ úp mặt, một móc trống còn in vệt bụi', era='CQ', basis=BASIS + 'nỏ gỗ sơn, chỉ dáng ngoài, thế kỷ IV–III TCN', tags=('gia_kho',), w=1020, h=520)
 def crossbow_wall(g):
     for x in (-470, 446):
         plank(g, x, -500, 26, 504, WOOD2, f'106{x}')
@@ -408,7 +475,7 @@ def crossbow_wall(g):
         g.line([(x, -386 + (i % 2) * 34), (x, -356 + (i % 2) * 34)], 5, '#c6a763')
 
 
-@asset('HC-WPN-107', 'Ba bộ giáp da tấm mặc trên giá chữ thập, một bộ rất nhỏ', era='CQ', basis='giáp tấm da sơn xâu dây, vùng Sở, thế kỷ V–IV TCN', tags=('gia_kho',), w=900, h=440)
+@asset('HC-WPN-107', 'Ba bộ giáp da tấm mặc trên giá chữ thập, một bộ rất nhỏ', era='CQ', basis=BASIS + 'giáp tấm da sơn xâu dây, vùng Sở, thế kỷ V–IV TCN', tags=('gia_kho',), w=900, h=440)
 def lamellar(g):
     for i, (x, s, c, lace) in enumerate(((-270, 1.08, '#4a2f2b', RED), (42, 1.18, '#5e3b2a', '#d09a4a'), (302, .72, '#3e3532', '#c25a3c'))):
         with g.at(x, 0, scale=s):
@@ -440,7 +507,7 @@ def lamellar(g):
             g.path(smooth_path([(q - 14, 6), (q - 14, -10), (q, -14), (q + 14, -6), (q + 18, 6)], True), '#b5543f', width=3)
 
 
-@asset('HC-WPN-108', 'Hộp sơn mài mở nắp, kiếm đồng nằm trên lụa cạnh một rãnh trống', era='CQ', basis='kiếm đồng và hộp sơn mài, thế kỷ V–III TCN', tags=('gia_kho',), w=820, h=360)
+@asset('HC-WPN-108', 'Hộp sơn mài mở nắp, kiếm đồng nằm trên lụa cạnh một rãnh trống', era='CQ', basis=BASIS + 'kiếm đồng và hộp sơn mài, thế kỷ V–III TCN', tags=('gia_kho',), w=820, h=360)
 def sword_box(g):
     for s in (-1, 1):                   # án thấp chân cong
         g.path(smooth_path([(s * 316, -92), (s * 360, -92), (s * 350, -50), (s * 372, -4), (s * 330, 2), (s * 318, -44)], True), LACQ)
@@ -466,7 +533,7 @@ def sword_box(g):
     rope(g, [(300, -190), (336, -150), (344, -96), (330, -60), (340, -30)], 5, RED)
 
 
-@asset('HC-WPN-109', 'Chum gốm lớn cắm giáo gãy như cắm chổi', era='CQ', basis='chum gốm in văn thừng, thế kỷ V–III TCN', tags=('gia_kho',), w=640, h=560)
+@asset('HC-WPN-109', 'Chum gốm lớn cắm giáo gãy như cắm chổi', era='CQ', basis=BASIS + 'chum gốm in văn thừng, thế kỷ V–III TCN', tags=('gia_kho',), w=640, h=560)
 def jar_of_shafts(g):
     rnd = random.Random('chum')
     for x, a, L, k in ((-50, -16, 330, 0), (-22, -7, 420, 1), (8, 2, 372, 2), (34, 9, 452, 0), (58, 17, 316, 2), (-6, -2, 300, 0), (44, 24, 270, 1)):
@@ -498,7 +565,7 @@ def jar_of_shafts(g):
         g.poly([(x, 6), (x + 26, 1), (x + 30, 7), (x + 4, 11)], WOOD, width=2.4, shade_k=0)
 
 
-@asset('HC-WPN-110', 'Mũ da xếp chồng như bát trên sạp tre, một chiếc ngửa đựng kê', era='CQ', basis='mũ tấm da ghép, dáng chung, thế kỷ V–III TCN', tags=('gia_kho',), w=860, h=440)
+@asset('HC-WPN-110', 'Mũ da xếp chồng như bát trên sạp tre, một chiếc ngửa đựng kê', era='CQ', basis=BASIS + 'mũ tấm da ghép, dáng chung, thế kỷ V–III TCN', tags=('gia_kho',), w=860, h=440)
 def bowl_helmets(g):
     for x in (-350, 0, 350):
         g.rect(x - 15, -112, 30, 114, BAMBOO, r=6)
@@ -533,7 +600,7 @@ def bowl_helmets(g):
 
 
 # ---- [bóng xa]
-@asset('HC-WPN-111', 'Bóng xa: thành lũy dài và chòi canh mái cong', era='CQ', basis='tường thành đất nện có chòi, dáng chung, thế kỷ V–III TCN', tags=('bong_xa',), w=1500, h=420)
+@asset('HC-WPN-111', 'Bóng xa: thành lũy dài và chòi canh mái cong', era='CQ', basis=BASIS + 'tường thành đất nện có chòi, dáng chung, thế kỷ V–III TCN', tags=('bong_xa',), w=1500, h=420)
 def far_rampart(g):
     flat(g, [(-750, 12), (-560, -30), (-200, -46), (240, -34), (560, -44), (750, 12)], FAR)
     pts = [(-690, 0), (-676, -96)]
@@ -561,7 +628,7 @@ def far_rampart(g):
     g.curve([(40, -8), (90, 6), (60, 22)], 6, FAR3, .7)
 
 
-@asset('HC-WPN-112', 'Bóng xa: đoàn xe bò rỗng quay về', era='CQ', basis='xe thồ hai bánh do bò kéo, dáng chung thời cổ', tags=('bong_xa',), w=1500, h=260)
+@asset('HC-WPN-112', 'Bóng xa: đoàn xe bò rỗng quay về', era='CQ', basis=BASIS + 'xe thồ hai bánh do bò kéo, dáng chung thời cổ', tags=('bong_xa',), w=1500, h=260)
 def far_carts(g):
     flat(g, [(-750, 12), (-600, -14), (-100, -30), (400, -16), (750, 12)], FAR)
     for i, (x, s) in enumerate(((-560, .86), (-240, .96), (100, 1.04), (450, 1.12))):
@@ -587,7 +654,7 @@ def far_carts(g):
                 flat(g, [(-72, -128), (-44, -148), (-18, -128)], FAR2, False)
 
 
-@asset('HC-WPN-113', 'Bóng xa: rừng kích nhô sau đồi', era='CQ', basis='kích cán dài, dáng chung, thế kỷ V–III TCN', tags=('bong_xa',), w=1340, h=460)
+@asset('HC-WPN-113', 'Bóng xa: rừng kích nhô sau đồi', era='CQ', basis=BASIS + 'kích cán dài, dáng chung, thế kỷ V–III TCN', tags=('bong_xa',), w=1340, h=460)
 def far_forest(g):
     rnd = random.Random('rừng kích')
     ridge = lambda x: -110 - 96 * math.exp(-((x + 60) / 330) ** 2) - 40 * math.exp(-((x - 430) / 160) ** 2)
@@ -595,7 +662,7 @@ def far_forest(g):
         for i in range(30 if row else 26):
             x = -540 + i * (37 if row else 42) + rnd.uniform(-12, 12)
             L, a = rnd.uniform(110, 168) + row * 34, rnd.uniform(-5, 5)
-            with g.at(x, ridge(x) + 26, rot=a):
+            with g.at(x, ridge(x) * min(1., (670 - abs(x)) / 420) ** 1.4 + 26, rot=a):
                 g.line([(0, 0), (0, -L)], 5 - row, c)
                 flat(g, [(-5, -L + 4), (0, -L - 32), (5, -L + 4)], c, False)
                 s = 1 if i % 3 else -1
@@ -603,14 +670,15 @@ def far_forest(g):
                 if i % 9 == 4:
                     w = 5 * math.sin(g.t * 2 + i)
                     flat(g, [(0, -L + 12), (36, -L + 14 + w), (72, -L + 28 + w), (36, -L + 32 + w), (0, -L + 42)], c, False)
-    flat(g, [(-670, 12), *((x, ridge(x) if abs(x) < 640 else -40) for x in range(-630, 631, 70)), (670, 12)], FAR)
-    flat(g, [(-670, 14), (-400, -34), (-60, -22), (300, -44), (670, 14)], shade(FAR, -.14))
+    thoai = lambda x: ridge(x) * min(1., ((670 - abs(x)) / 420)) ** 1.4      # hai đầu đồi vuốt thoải xuống đất
+    flat(g, [(-670, 8), *((x, thoai(x)) for x in range(-630, 631, 70)), (670, 8), (0, 14)], FAR)
+    flat(g, [(-670, 10), (-400, -20), (-60, -24), (300, -30), (670, 10), (0, 14)], shade(FAR, -.14))
     for x in (-250, -228, 300):         # chim bay lên khỏi đồi
         y = -390 + (x * 3) % 40
         g.curve([(x - 13, y - 5), (x - 5, y - 9), (x, y), (x + 6, y - 9), (x + 14, y - 5)], 3.4, FAR2)
 
 
-@asset('HC-WPN-114', 'Bóng xa: tháp gỗ công thành đứng im, chim làm tổ', era='CQ', basis='tháp gỗ có bánh, dáng chung thời cổ', tags=('bong_xa',), w=860, h=820)
+@asset('HC-WPN-114', 'Bóng xa: tháp gỗ công thành đứng im, chim làm tổ', era='CQ', basis=BASIS + 'tháp gỗ có bánh, dáng chung thời cổ', tags=('bong_xa',), w=860, h=820)
 def far_tower(g):
     flat(g, [(-430, 12), (-280, -20), (0, -30), (260, -18), (430, 12)], FAR)
     c = FAR2
@@ -651,7 +719,7 @@ def far_tower(g):
         g.line([(x, -14), (x + 5, -46)], 4, tuft_c)
 
 
-@asset('HC-WPN-115', 'Bóng xa: lều trại và khói bếp chiều', era='CQ', basis='lều vải dựng cọc, dáng chung thời cổ', tags=('bong_xa',), w=1460, h=560)
+@asset('HC-WPN-115', 'Bóng xa: lều trại và khói bếp chiều', era='CQ', basis=BASIS + 'lều vải dựng cọc, dáng chung thời cổ', tags=('bong_xa',), w=1460, h=560)
 def far_camp(g):
     for i, (x, h) in enumerate(((-330, 300), (60, 360), (420, 270))):     # khói bay chậm, tan dần
         for k in range(11):
@@ -679,7 +747,7 @@ def far_camp(g):
 
 
 # ---- [bỏ lại sau biến cố]
-@asset('HC-WPN-116', 'Khiên nứt đôi tựa gốc cây đang nảy chồi', era='CQ', basis='khiên gỗ da sơn mài, vùng Sở, thế kỷ IV–III TCN', tags=('bo_lai',), w=700, h=520)
+@asset('HC-WPN-116', 'Khiên nứt đôi tựa gốc cây đang nảy chồi', era='CQ', basis=BASIS + 'khiên gỗ da sơn mài, vùng Sở, thế kỷ IV–III TCN', tags=('bo_lai',), w=700, h=520)
 def split_shield(g):
     bark = '#7a5d47'
     g.path(smooth_path([(-250, 6), (-150, -26), (-96, -110), (-100, -300), (-70, -330), (-30, -304), (20, -340), (74, -310), (92, -200), (110, -90), (180, -30), (290, 6), (60, 12), (-60, 12)], True), bark)
@@ -709,7 +777,7 @@ def split_shield(g):
     tuft(g, -210, 6, 8, 44, '#93a04c', key='116c')
 
 
-@asset('HC-WPN-117', 'Đôi giày cỏ và cây kích gãy trong tuyết, dấu chân đi mất', era='CQ', basis='giày cỏ bện và kích đồng, dáng chung, thế kỷ V–III TCN', tags=('bo_lai',), w=1040, h=330)
+@asset('HC-WPN-117', 'Đôi giày cỏ và cây kích gãy trong tuyết, dấu chân đi mất', era='CQ', basis=BASIS + 'giày cỏ bện và kích đồng, dáng chung, thế kỷ V–III TCN', tags=('bo_lai',), w=1040, h=330)
 def snow_sandals(g):
     snow = '#e9edf0'
     g.path(smooth_path([(-510, 10), (-400, -20), (-230, -54), (-60, -40), (120, -62), (320, -30), (510, 10), (200, 20), (-200, 20)], True), snow, shade_k=.10)
@@ -740,7 +808,7 @@ def snow_sandals(g):
             g.line([(x, -6), (x + rnd.uniform(-16, 20), -rnd.uniform(48, 86))], 3.6, '#8f7b52')
 
 
-@asset('HC-WPN-118', 'Bánh xe lớn chôn nửa, dây bầu leo kín và ra quả', era='CQ', basis='bánh xe nhiều nan, mộ xe ngựa thế kỷ V–III TCN', tags=('bo_lai',), w=680, h=430)
+@asset('HC-WPN-118', 'Bánh xe lớn chôn nửa, dây bầu leo kín và ra quả', era='CQ', basis=BASIS + 'bánh xe nhiều nan, mộ xe ngựa thế kỷ V–III TCN', tags=('bo_lai',), w=680, h=430)
 def gourd_wheel(g):
     with g.clip(line_path([(-400, -600), (400, -600), (400, -4), (-400, -4)])):
         wheel(g, 0, -96, 236, '#7d6a56', 20, rot=9, lost=(3, 4, 11))
@@ -772,7 +840,7 @@ def gourd_wheel(g):
     tuft(g, 280, 2, 8, 50, key='118')
 
 
-@asset('HC-WPN-119', 'Trống thủng mặt thành ổ gà mái', era='CQ', basis='trống gỗ bịt da, dáng chung, thế kỷ V–III TCN', tags=('bo_lai',), w=720, h=420)
+@asset('HC-WPN-119', 'Trống thủng mặt thành ổ gà mái', era='CQ', basis=BASIS + 'trống gỗ bịt da, dáng chung, thế kỷ V–III TCN', tags=('bo_lai',), w=720, h=420)
 def hen_drum(g):
     g.path(smooth_path([(-190, -8), (-214, -120), (-190, -232), (-70, -276), (90, -276), (150, -230), (150, -20), (80, 6), (-90, 6)], True), RED)       # tang trống nằm ngang
     for a in (-140, -84):
@@ -816,7 +884,7 @@ def hen_drum(g):
     tuft(g, -236, 4, 9, 58, key='119')
 
 
-@asset('HC-WPN-120', 'Lưỡi qua cũ tra cán thành cuốc, bên luống mầm và nón', era='CQ', basis='qua đồng tái dùng làm nông cụ, ý dàn dựng', tags=('bo_lai',), w=1000, h=440)
+@asset('HC-WPN-120', 'Lưỡi qua cũ tra cán thành cuốc, bên luống mầm và nón', era='CQ', basis=BASIS + 'qua đồng tái dùng làm nông cụ, ý dàn dựng', tags=('bo_lai',), w=1000, h=440)
 def hoe_garden(g):
     for r, (y, h) in enumerate(((-26, 26), (4, 30))):       # hai luống đất
         soil(g, -470 + r * 40, 440 + r * 40, h, shade('#7d5c3d', -.08 * r), f'120{r}', y)

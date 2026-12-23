@@ -658,11 +658,11 @@ def _paopao(g, dai, key, cheo=True, lop='ca', bat=0., tuoi=0.):
                 g.line([(x + q, yp - h * .08), (x + q + 1, yp + h * .17)], 2.4, '#ddc58c')
 
 
-@asset('HC-PRP-079', 'Thuyền độc mộc có phao, ba cỡ', era='WW1', basis='paopao, thuyền độc mộc Samoa một phao buộc dây dừa, đầu thế kỷ 20; ba cỡ người lớn, vừa và trẻ em', w=624, h=286)
-def thuyen_paopao(g, co=0, nuoc=0., lac=1., cheo=True, lop='ca'):
-    """co: 0 cả ba kéo lên bãi (gốc ở cát, dưới chiếc nhỏ); 1 nhỏ (300), 2 vừa (450), 3 lớn (620): một chiếc, gốc ở mặt nước giữa phao. nuoc: 0 trên cạn … 1 nổi, có vạt nước và lắc theo sóng; lop: 'sau' rồi 'truoc' để kẹp người ngồi giữa hai lớp."""
+@asset('HC-PRP-079', 'Thuyền độc mộc có phao, ba cỡ', era='WW1', basis='paopao, thuyền độc mộc Samoa một phao buộc dây dừa, đầu thế kỷ 20; ba cỡ người lớn, vừa và trẻ em', w=330, h=130)
+def thuyen_paopao(g, co=1, nuoc=0., lac=1., cheo=True, lop='ca'):
+    """co: 1 nhỏ (300, mặc định), 2 vừa (450), 3 lớn (620): một chiếc, gốc ở mặt nước giữa phao; 0 cả ba nằm thành hàng trên cùng một mặt cát, rộng 1450, gốc ở giữa hàng. nuoc: 0 trên cạn … 1 nổi, có vạt nước và lắc theo sóng; lop: 'sau' rồi 'truoc' để kẹp người ngồi giữa hai lớp."""
     if not co:
-        for dai, x, y, k in ((620, 0, -118, 'a'), (450, -80, -54, 'b'), (300, 98, 0, 'c')):
+        for dai, x, y, k in ((620, -400, 0, 'a'), (450, 170, 0, 'b'), (300, 570, 0, 'c')):
             contact(g, x - 10, y, dai * .36, 8, .36)
             contact(g, x, y - (20 + .078 * dai) * .46, dai * .30, 7, .34)
             with g.at(x, y):

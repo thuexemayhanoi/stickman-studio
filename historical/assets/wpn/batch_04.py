@@ -9,7 +9,7 @@ from .kit_kho import *
 
 WOOD, WOOD2, ASH, IRON, STONE, HIDE, LINEN, RED, INDIGO, OCHRE, EARTH, LEATHER = '#8a6844', '#694c33', '#b08d5e', '#7a7f87', '#a39c8e', '#b98f5f', '#e9e0c8', '#a8432f', '#3f5a7a', '#c99a3f', '#75604a', '#6a4630'
 FAR, FAR2, FAR3 = '#86705f', '#544439', '#a48e7b'
-BASIS = 'đạo cụ sân khấu cách điệu, dựng khái quát từ dáng hiện vật trưng bày: '
+BASIS = 'đạo cụ sân khấu cách điệu, không vận hành; dựng khái quát từ dáng hiện vật trưng bày: '
 
 
 def spear(g, x, y, L, rot=0., c=ASH, tip=IRON, w=9., ink=True, tassel=None, head=1.):
@@ -113,13 +113,16 @@ def porch_spears(g):
         spear(g, x + 30, -84, L * .74, rot, shade(ASH, -.12 + (x % 3) * .06), tassel=RED if L > 418 else None)
     rope(g, [(18, -292), (50, -284), (82, -290)], 7)
     # áo khoác lông trùm lên bó giáo như người ngồi ngủ
-    cloth(g, [(38, -292), (76, -282), (96, -224), (112, -140), (118, -84), (44, -76), (-52, -80), (-90, -84), (-66, -150), (-26, -232), (4, -280)], '#7c6a55',
-          [[(26, -268), (-4, -190), (-20, -92)], [(60, -266), (66, -180), (60, -90)], [(84, -230), (92, -160), (94, -92)]])
-    for i in range(13):                 # viền lông
-        t = i / 12
-        g.ellipse(-86 + 204 * t, -80 - 3 * math.sin(i * 2), 11, 9, '#cbb898', width=2.6, shade_k=0)
-    for i in range(5):
-        g.ellipse(14 + i * 15, -290 + abs(i - 2) * 3, 11, 9, '#cbb898', width=2.6, shade_k=0)
+    cloth(g, [(30, -262), (72, -262), (112, -238), (128, -170), (106, -166), (98, -196), (98, -122), (40, -114), (-30, -122), (-22, -196), (-38, -164), (-58, -172), (-28, -238)], '#7c6a55',
+          [[(18, -246), (4, -190), (6, -126)], [(58, -246), (62, -180), (58, -124)]])
+    for i in range(9):                  # viền lông: gấu áo, cổ áo, hai cửa tay
+        g.ellipse(-28 + 126 * i / 8, -119 - 3 * math.sin(i * 2), 11, 9, '#cbb898', width=2.6, shade_k=0)
+    for i in range(6):
+        g.ellipse(16 + i * 13, -264 + abs(i - 2.5) * 3, 11, 9, '#cbb898', width=2.6, shade_k=0)
+    for x, a in ((-48, -28), (117, 12)):
+        for q in (-8, 6):
+            u, v = turn(q, 0, a)
+            g.ellipse(x + u, -166 + v, 9, 8, '#cbb898', width=2.6, shade_k=0)
     g.ellipse(150, -88, 30, 9, '#5a4a3c', width=3)                              # bát cơm úp cạnh chân cột
     g.path(smooth_path([(124, -90), (132, -112), (150, -117), (168, -112), (176, -90), (150, -86)], True), '#d8d2bf', width=3.2)
     g.rect(142, -122, 16, 8, '#d8d2bf', r=2, width=2.6)
@@ -468,17 +471,31 @@ def bow_harp(g):
     g.curve([(-272, -342), (-196, -400), (-88, -376), (44, -300)], 4, shade(WOOD, .45), .6)
     g.path(smooth_path([(-300, -330), (-318, -356), (-300, -382), (-272, -376), (-268, -350), (-284, -342)], True), WOOD)
     m = skia.PathMeasure(crown, False)
-    for i in range(7):                  # bảy cây cung cao thấp dần như dây đàn
-        q, _ = m.getPosTan(m.getLength() * (.17 + i * .122))
-        x, h = q.x() + 8, -q.y() - 46
-        y1 = -30
-        c = ('#9a5b34', '#7c4a2c', '#b07a48', '#6b4632', '#9a5b34', '#b07a48', '#7c4a2c')[i]
-        b = 30 - i * 1.4
-        g.line([(x, y1 - 4), (x, y1 - h)], 2.8, '#efe5cb')
-        pts = [(x, y1 - 4), (x + 10, y1 - h * .10), (x + b, y1 - h * .28), (x + b * .72, y1 - h * .5), (x + b, y1 - h * .72), (x + 10, y1 - h * .90), (x, y1 - h)]
-        g.curve(pts, 12, INK)
-        g.curve(pts, 7, c)
-        g.line([(x + b * .74, y1 - h * .44), (x + b * .74, y1 - h * .56)], 11, RED if i % 2 else INDIGO, cap='butt')
+    for i in range(5):                  # năm cây cung: một chiều cong rõ như chữ D, dây căng thẳng hai đầu, tay nắm quấn đậm
+        q, _ = m.getPosTan(m.getLength() * (.155 + i * .163))
+        x, y0, y1 = q.x() - 14, q.y() + 24, -34.
+        h, b = y1 - y0, 74 - i * 5
+        c = ('#a5622f', '#6f4129', '#c08a4c', '#7f3f2c', '#a5622f')[i]
+        g.line([(x, y1 - 6), (x, y0 + 6)], 6, INK)
+        g.line([(x, y1 - 6), (x, y0 + 6)], 3.2, '#f6ecd0')
+        n = 22
+        giua = [(x - 9 + (b + 9) * math.sin(math.pi * k / n) ** .72, y1 - h * k / n) for k in range(n + 1)]
+        ngoai, trong = [], []
+        for k, (u, v) in enumerate(giua):       # cánh cung dày ở giữa, thuôn về hai đầu
+            d = 3.4 + 7.4 * math.sin(math.pi * k / n)
+            (u0, v0), (u1, v1) = giua[max(0, k - 1)], giua[min(n, k + 1)]
+            L = math.dist((u0, v0), (u1, v1)) or 1.
+            nx, ny = -(v1 - v0) / L, (u1 - u0) / L
+            ngoai.append((u + nx * d, v + ny * d))
+            trong.append((u - nx * d, v - ny * d))
+        g.path(smooth_path([*ngoai, *trong[::-1]], True), c, width=3.6)
+        g.curve([(u + 1, v) for u, v in giua[4:9]], 2.6, shade(c, .5), .7)
+        gx, gy = giua[n // 2]
+        g.rect(gx - 13, gy - h * .085, 26, h * .17, RED if i % 2 else INDIGO, r=5)
+        for k in (-1, 0, 1):
+            g.line([(gx - 12, gy + k * h * .045 + 3), (gx + 12, gy + k * h * .045 - 3)], 2.6, '#efe0bd')
+        for v in (y1 - 6, y0 + 6):      # núm giữ dây
+            g.ellipse(x - 4, v, 7, 6, '#e8dcc0', width=2.8, shade_k=0)
     bird(g, -86, -388, 1.15, '#b0683c', '#ead9b8', 1)
     with g.at(228, -30):                # cuộn dây thay để dưới chân giá
         for k in (0, 1, 2):
@@ -858,13 +875,13 @@ def castle_mill(g):
 
 @asset('HC-WPN-091', 'Xác chiến thuyền nghiêng trên bãi triều, lưới cá phơi cột buồm', era='MED', basis=BASIS + 'thuyền gỗ lớn mắc cạn sau trận biển, eo Dan-no-ura, Nhật Bản, thế kỷ XII–XIV; bóng xa', tags=('bong_xa',), w=1600, h=560)
 def tide_wreck(g):
-    p = skia.Path()
-    p.addRect(rect_(-790, -74, 1580, 86))
-    g.c.drawPath(p, g.paint('#a99a8c', .75))
-    ridge(g, -790, 790, [(-640, -120), (-420, -150), (-200, -104), (100, -88), (420, -140), (660, -112)], FAR3, -70)
-    for i in range(16):
-        x = -760 + (i * 211) % 1460
-        g.line([(x, -62 + (i % 4) * 13), (x + 84, -62 + (i % 4) * 13)], 2.6, '#e2d3bd', .7)
+    ridge(g, -790, 790, [(-600, -86), (-420, -136), (-200, -104), (100, -88), (420, -132), (620, -80)], FAR3, 6)
+    nuoc = smooth_path([(-800, 8), (-640, -40), (-430, -70), (-120, -76), (240, -75), (500, -66), (680, -38), (800, 8)], False)          # mặt nước vuốt nhọn hai đầu như các bóng xa khác
+    g.c.drawPath(nuoc, g.paint('#c3b5a2'))
+    with g.clip(nuoc):
+        for i in range(16):
+            x = -700 + (i * 211) % 1340
+            g.line([(x, -62 + (i % 4) * 13), (x + 84, -62 + (i % 4) * 13)], 2.6, '#efe3cf', .8)
     top = skia.Path()
     top.addRect(rect_(-790, -600, 1580, 598))
     with g.clip(top), g.at(-60, -40, rot=-15):       # thân thuyền nghiêng, sườn hở

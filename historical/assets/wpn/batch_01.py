@@ -16,6 +16,7 @@ from ...core.registry import asset
 TAU = math.tau
 WOOD, WOOD2, IRON, CANVAS, TARP, STRAW, EARTH, LEATHER, RED = '#8a6844', '#6b4e34', '#62666f', '#a2946f', '#7b7a5c', '#cdb06c', '#6e5a44', '#6a4630', '#a8432f'
 FAR, FAR2, FAR3 = '#5b6371', '#3f4654', '#717a89'
+BASIS = 'đạo cụ sân khấu cách điệu, không vận hành: '
 
 
 # ---- bút phụ
@@ -270,7 +271,7 @@ def bare_tree(g, x, y, h, c=FAR2, key='', w=16.):
 
 
 # ---- [dựng tiền cảnh]
-@asset('HC-WPN-001', 'Ba khẩu súng dài dựng chụm, đầu bọc vải, mũ sắt treo', era='WW1', basis='súng trường bộ binh dài, nói chung, đầu thế kỷ XX; cách dựng chụm khi nghỉ chân', tags=('tien_canh',), w=560, h=640)
+@asset('HC-WPN-001', 'Ba khẩu súng dài dựng chụm, đầu bọc vải, mũ sắt treo', era='WW1', basis=BASIS + 'súng trường bộ binh dài, nói chung, đầu thế kỷ XX; cách dựng chụm khi nghỉ chân', tags=('tien_canh',), w=560, h=640)
 def stack_of_arms(g):
     soil(g, -270, 290, 16, key='001')
     longgun(g, 34, -10, 588, rot=-1.5, c=shade(WOOD, -.22), wrap=True)
@@ -291,7 +292,7 @@ def stack_of_arms(g):
     tuft(g, -262, 2, 7, 52, key='b')
 
 
-@asset('HC-WPN-002', 'Tường bao cát chữ U chừa khe nhìn', era='WW1', basis='bao cát đắp công sự, thế kỷ XX, nói chung', tags=('tien_canh',), w=1420, h=470)
+@asset('HC-WPN-002', 'Tường bao cát chữ U chừa khe nhìn', era='WW1', basis=BASIS + 'bao cát đắp công sự, thế kỷ XX, nói chung', tags=('tien_canh',), w=1420, h=470)
 def sandbag_wall(g):
     rnd = random.Random('u')
     soil(g, -710, 710, 20, key='002')
@@ -312,7 +313,7 @@ def sandbag_wall(g):
         tuft(g, x, -346, 9, h, key=k, spread=44)
 
 
-@asset('HC-WPN-003', 'Cọc chữ X và dây rối, chiếc khăn mắc lại', era='WW1', basis='hàng rào dây cọc gỗ, đầu thế kỷ XX', tags=('tien_canh',), w=1240, h=420)
+@asset('HC-WPN-003', 'Cọc chữ X và dây rối, chiếc khăn mắc lại', era='WW1', basis=BASIS + 'hàng rào dây cọc gỗ, đầu thế kỷ XX', tags=('tien_canh',), w=1240, h=420)
 def wire_posts(g):
     soil(g, -610, 610, 16, key='003')
     crosses = ((-430, 1.), (40, 1.16), (470, .94))
@@ -343,7 +344,7 @@ def wire_posts(g):
     tuft(g, 200, 2, 10, 78, key='r', spread=40)
 
 
-@asset('HC-WPN-004', 'Khẩu pháo cũ ngủ dưới tấm bạt', era='WW1', basis='pháo dã chiến bánh gỗ, nói chung; phủ kín, chỉ thấy khối', tags=('tien_canh',), w=1120, h=520)
+@asset('HC-WPN-004', 'Khẩu pháo cũ ngủ dưới tấm bạt', era='WW1', basis=BASIS + 'pháo dã chiến bánh gỗ, nói chung; phủ kín, chỉ thấy khối', tags=('tien_canh',), w=1120, h=520)
 def sleeping_gun(g):
     soil(g, -540, 540, 16, key='004')
     beam(g, 60, -150, 500, -14, 44, WOOD2, 'càng')
@@ -363,7 +364,7 @@ def sleeping_gun(g):
         poppy(g, x, 0, h, le, size=13)
 
 
-@asset('HC-WPN-005', 'Bánh xe pháo gãy, cỏ đã cao', era='WW1', basis='bánh gỗ nan hoa của xe kéo, đầu thế kỷ XX', tags=('tien_canh',), w=640, h=540)
+@asset('HC-WPN-005', 'Bánh xe pháo gãy, cỏ đã cao', era='WW1', basis=BASIS + 'bánh gỗ nan hoa của xe kéo, đầu thế kỷ XX', tags=('tien_canh',), w=640, h=540)
 def broken_wheel(g):
     soil(g, -310, 310, 26, key='005')
     with g.at(-10, -236, rot=-9):
@@ -377,7 +378,7 @@ def broken_wheel(g):
         poppy(g, x, 2, h, le, size=14)
 
 
-@asset('HC-WPN-006', 'Khung cửa hầm gỗ, bao cát và ngọn đèn bão', era='WW1', basis='cửa hầm trú ẩn chống gỗ, nói chung, 1914–1918', tags=('tien_canh', 'khung'), w=1800, h=1000)
+@asset('HC-WPN-006', 'Khung cửa hầm gỗ, bao cát và ngọn đèn bão', era='WW1', basis=BASIS + 'cửa hầm trú ẩn chống gỗ, nói chung, 1914–1918', tags=('tien_canh', 'khung'), w=1800, h=1000)
 def dugout_door(g):
     earth = shade(EARTH, -.35)
     rnd = random.Random('mép đất')
@@ -413,7 +414,7 @@ def dugout_door(g):
         cloth(g, [(-24, 0), (22, -4), (46, 40), (54, 150), (60, 236), (6, 226), (-46, 240), (-52, 120), (-44, 36)], '#5c6350', [[(-8, 30), (-14, 130), (-18, 222)], [(22, 40), (28, 140), (32, 224)]])
 
 
-@asset('HC-WPN-007', 'Chồng hòm gỗ buộc dây, bạt rủ', era='WW1', basis='hòm gỗ quân nhu đóng nan, đầu thế kỷ XX; không ký hiệu', tags=('tien_canh',), w=960, h=640)
+@asset('HC-WPN-007', 'Chồng hòm gỗ buộc dây, bạt rủ', era='WW1', basis=BASIS + 'hòm gỗ quân nhu đóng nan, đầu thế kỷ XX; không ký hiệu', tags=('tien_canh',), w=960, h=640)
 def crates_l(g):
     crate(g, -440, 0, 300, 190, WOOD, 'a', True)
     crate(g, -128, 0, 300, 170, shade(WOOD, -.1), 'b', True)
@@ -429,7 +430,7 @@ def crates_l(g):
     tag(g, 60, -128, 1.7, 5)
 
 
-@asset('HC-WPN-008', 'Ghế băng nhà ga: áo khoác, khẩu súng, chiếc ba lô chờ chủ', era='WW1', basis='hành trang bộ binh, nói chung, đầu thế kỷ XX', tags=('tien_canh',), w=820, h=420)
+@asset('HC-WPN-008', 'Ghế băng nhà ga: áo khoác, khẩu súng, chiếc ba lô chờ chủ', era='WW1', basis=BASIS + 'hành trang bộ binh, nói chung, đầu thế kỷ XX', tags=('tien_canh',), w=820, h=420)
 def bench(g):
     for x in (-330, 330):
         g.path(smooth_path([(x - 26, 0), (x - 20, -110), (x + 4, -128), (x + 24, -110), (x + 30, 0), (x + 14, 0), (x + 4, -96), (x - 10, 0)], True), IRON)
@@ -461,7 +462,7 @@ def bench(g):
 
 
 # ---- [giá trưng bày trong kho]
-@asset('HC-WPN-009', 'Giá gỗ mười chỗ, chín khẩu súng dài và một chỗ trống', era='WW1', basis='giá súng kho quân nhu, nói chung, đầu thế kỷ XX', tags=('gia_kho',), w=880, h=430)
+@asset('HC-WPN-009', 'Giá gỗ mười chỗ, chín khẩu súng dài và một chỗ trống', era='WW1', basis=BASIS + 'giá súng kho quân nhu, nói chung, đầu thế kỷ XX', tags=('gia_kho',), w=880, h=430)
 def rack_ten(g):
     plank(g, -430, -400, 30, 400, WOOD2, 'trụ trái')
     plank(g, 400, -400, 30, 400, WOOD2, 'trụ phải')
@@ -479,7 +480,7 @@ def rack_ten(g):
     tag(g, 120, -232, 1.8, -5)
 
 
-@asset('HC-WPN-010', 'Tủ ba tầng xếp mũ sắt', era='WW1', basis='mũ sắt bộ binh, vài dáng nói chung, 1915–1918', tags=('gia_kho',), w=620, h=620)
+@asset('HC-WPN-010', 'Tủ ba tầng xếp mũ sắt', era='WW1', basis=BASIS + 'mũ sắt bộ binh, vài dáng nói chung, 1915–1918', tags=('gia_kho',), w=620, h=620)
 def helmet_shelf(g):
     g.rect(-292, -596, 584, 580, shade(WOOD2, -.5), shade_k=0)
     for i in range(7):
@@ -501,7 +502,7 @@ def helmet_shelf(g):
     plank(g, -300, -34, 600, 34, shade(WOOD2, .06), 'chân')
 
 
-@asset('HC-WPN-011', 'Bàn kiểm kê: lưỡi lê trong bao, nhãn giấy, sổ và đèn', era='WW1', basis='lưỡi lê để trong bao, dáng chung, đầu thế kỷ XX', tags=('gia_kho',), w=860, h=500)
+@asset('HC-WPN-011', 'Bàn kiểm kê: lưỡi lê trong bao, nhãn giấy, sổ và đèn', era='WW1', basis=BASIS + 'lưỡi lê để trong bao, dáng chung, đầu thế kỷ XX', tags=('gia_kho',), w=860, h=500)
 def inventory_table(g):
     for x in (-372, 332):
         plank(g, x, -196, 40, 196, WOOD2, f'chân{x}')
@@ -539,7 +540,7 @@ def inventory_table(g):
     g.ellipse(214, -226, 34, 9, '#b7995c')
 
 
-@asset('HC-WPN-012', 'Ba thùng mở nắp lót rơm, xếp bậc thang', era='WW1', basis='thùng gỗ lót rơm chở mũ, bi đông, đầu thế kỷ XX', tags=('gia_kho',), w=980, h=520)
+@asset('HC-WPN-012', 'Ba thùng mở nắp lót rơm, xếp bậc thang', era='WW1', basis=BASIS + 'thùng gỗ lót rơm chở mũ, bi đông, đầu thế kỷ XX', tags=('gia_kho',), w=980, h=520)
 def straw_crates(g):
     crate(g, 60, 0, 380, 190, shade(WOOD, -.14), 'đế', lid=False)
     crate(g, 90, -200, 300, 130, shade(WOOD, -.05), 'đế2', lid=False)
@@ -563,7 +564,7 @@ def straw_crates(g):
         tag(g, x + w * .5, y - h * .55, 1.2, 4)
 
 
-@asset('HC-WPN-013', 'Giá móc mặt nạ phòng độc, sáu khuôn mặt trống', era='WW1', basis='mặt nạ vải phòng hơi độc, dáng ngoài, 1915–1918', tags=('gia_kho',), w=840, h=520)
+@asset('HC-WPN-013', 'Giá móc mặt nạ phòng độc, sáu khuôn mặt trống', era='WW1', basis=BASIS + 'mặt nạ vải phòng hơi độc, dáng ngoài, 1915–1918', tags=('gia_kho',), w=840, h=520)
 def mask_rail(g):
     for x in (-376, 376):
         s = 1 if x > 0 else -1
@@ -587,7 +588,7 @@ def mask_rail(g):
             g.rect(10 * (-1) ** i - 19, 186, 38, 46, '#737a6a', r=7)
 
 
-@asset('HC-WPN-014', 'Ống trụ gỗ cắm gươm trong vỏ, gậy và ô', era='WW1', basis='gươm sĩ quan để trong vỏ, dáng chung, đầu thế kỷ XX', tags=('gia_kho',), w=340, h=640)
+@asset('HC-WPN-014', 'Ống trụ gỗ cắm gươm trong vỏ, gậy và ô', era='WW1', basis=BASIS + 'gươm sĩ quan để trong vỏ, dáng chung, đầu thế kỷ XX', tags=('gia_kho',), w=340, h=640)
 def sword_barrel(g):
     def sword(x, rot, c, L=470, knuckle=True):
         with g.at(x, -120, rot=rot):
@@ -627,7 +628,7 @@ def ridge(g, x0, x1, tops, c, base=12.):
     g.rect(x0, base - 2, x1 - x0, 3, c, outline=False, shade_k=0)
 
 
-@asset('HC-WPN-015', 'Bóng xa: đoàn xe ngựa phủ bạt trên sống đồi', era='WW1', basis='xe ngựa tiếp tế mui bạt, đầu thế kỷ XX', tags=('bong_xa',), look='ww1_ben_cang', w=1500, h=250)
+@asset('HC-WPN-015', 'Bóng xa: đoàn xe ngựa phủ bạt trên sống đồi', era='WW1', basis=BASIS + 'xe ngựa tiếp tế mui bạt, đầu thế kỷ XX', tags=('bong_xa',), look='ww1_ben_cang', w=1500, h=250)
 def wagon_ridge(g):
     def top(x):
         return -58 - 34 * math.sin((x + 760) / 1500 * math.pi) - 12 * math.sin(x * .011)
@@ -652,7 +653,7 @@ def wagon_ridge(g):
         g.c.drawCircle(5, -66, 9, g.paint(FAR2))
 
 
-@asset('HC-WPN-016', 'Bóng xa: dãy nòng pháo phủ bạt dưới hàng cây trụi', era='WW1', basis='pháo phủ bạt xếp hàng, nói chung, 1914–1918', tags=('bong_xa',), look='ww1_ben_cang', w=1360, h=440)
+@asset('HC-WPN-016', 'Bóng xa: dãy nòng pháo phủ bạt dưới hàng cây trụi', era='WW1', basis=BASIS + 'pháo phủ bạt xếp hàng, nói chung, 1914–1918', tags=('bong_xa',), look='ww1_ben_cang', w=1360, h=440)
 def covered_row(g):
     for i, (x, h) in enumerate(((-590, 330), (-330, 420), (-60, 350), (230, 400), (520, 370))):
         bare_tree(g, x, 0, h, FAR3, f'{i}', 18)
@@ -669,7 +670,7 @@ def covered_row(g):
             g.curve([(40, -90), (50, -76), (46, -58)], 3, FAR3, .7)
 
 
-@asset('HC-WPN-017', 'Bóng xa: khí cầu quan sát neo dây', era='WW1', basis='khí cầu quan sát neo dây, dáng chung, đầu thế kỷ XX', tags=('bong_xa',), look='ww1_ben_cang', w=640, h=900)
+@asset('HC-WPN-017', 'Bóng xa: khí cầu quan sát neo dây', era='WW1', basis=BASIS + 'khí cầu quan sát neo dây, dáng chung, đầu thế kỷ XX', tags=('bong_xa',), look='ww1_ben_cang', w=640, h=900)
 def balloon(g):
     sway = 8 * math.sin(g.t * .5)
     with g.at(-30 + sway, -690, rot=-9):
@@ -693,7 +694,7 @@ def balloon(g):
             g.c.drawCircle(q, -9, 11, g.paint(FAR2))
 
 
-@asset('HC-WPN-018', 'Bóng xa: chòi canh gỗ và hàng cọc dây', era='WW1', basis='chòi canh gỗ dã chiến, nói chung', tags=('bong_xa',), look='ww1_ben_cang', w=1180, h=600)
+@asset('HC-WPN-018', 'Bóng xa: chòi canh gỗ và hàng cọc dây', era='WW1', basis=BASIS + 'chòi canh gỗ dã chiến, nói chung', tags=('bong_xa',), look='ww1_ben_cang', w=1180, h=600)
 def watchtower(g):
     ridge(g, -590, 590, [(-480, -18), (-220, -34), (60, -28), (330, -40), (520, -16)], FAR)
     x = -250
@@ -721,7 +722,7 @@ def watchtower(g):
                 g.curve([(px, y + q), (px + 45, y + q + 14), (px + 90, y + q - 4)], 2.6, FAR2)
 
 
-@asset('HC-WPN-019', 'Bóng xa: đoàn toa sàn phủ bạt, đầu máy nhả khói', era='WW1', basis='tàu hơi nước chở hàng, nói chung, đầu thế kỷ XX', tags=('bong_xa',), look='ww1_ben_cang', w=1420, h=330)
+@asset('HC-WPN-019', 'Bóng xa: đoàn toa sàn phủ bạt, đầu máy nhả khói', era='WW1', basis=BASIS + 'tàu hơi nước chở hàng, nói chung, đầu thế kỷ XX', tags=('bong_xa',), look='ww1_ben_cang', w=1420, h=330)
 def covered_train(g):
     g.rect(-700, -14, 1340, 26, FAR, outline=False, shade_k=0)
     for i in range(33):
@@ -756,7 +757,7 @@ def covered_train(g):
 
 
 # ---- [bỏ lại sau biến cố]
-@asset('HC-WPN-020', 'Mũ sắt úp ngửa, cỏ và hoa mọc trong lòng', era='WW1', basis='mũ sắt bộ binh, dáng chung, 1915–1918', tags=('bo_lai',), w=300, h=250)
+@asset('HC-WPN-020', 'Mũ sắt úp ngửa, cỏ và hoa mọc trong lòng', era='WW1', basis=BASIS + 'mũ sắt bộ binh, dáng chung, 1915–1918', tags=('bo_lai',), w=300, h=250)
 def helmet_garden(g):
     soil(g, -140, 146, 18, key='020')
     tuft(g, -6, -58, 11, 96, key='h1', spread=54, c='#7d8a42')
@@ -774,7 +775,7 @@ def helmet_garden(g):
     tuft(g, 116, 2, 6, 36, key='h3', spread=22)
 
 
-@asset('HC-WPN-021', 'Khẩu súng cắm xuống đất, mũ đội trên báng, đôi giày xếp ngay ngắn', era='WW1', basis='mộ tạm ngoài đồng, nói chung, 1914–1918', tags=('bo_lai',), w=300, h=400)
+@asset('HC-WPN-021', 'Khẩu súng cắm xuống đất, mũ đội trên báng, đôi giày xếp ngay ngắn', era='WW1', basis=BASIS + 'mộ tạm ngoài đồng, nói chung, 1914–1918', tags=('bo_lai',), w=300, h=400)
 def field_marker(g):
     soil(g, -140, 140, 30, key='021')
     with g.at(0, -14, rot=183):         # báng lên trời, nòng xuống đất
@@ -790,7 +791,7 @@ def field_marker(g):
     poppy(g, -46, -4, 74, -10, size=11)
 
 
-@asset('HC-WPN-022', 'Đôi giày há mõm cạnh hòm trống, lá thư ướt', era='WW1', basis='giày bộ binh đinh, hòm gỗ, thư nhà, nói chung', tags=('bo_lai',), w=720, h=300)
+@asset('HC-WPN-022', 'Đôi giày há mõm cạnh hòm trống, lá thư ướt', era='WW1', basis=BASIS + 'giày bộ binh đinh, hòm gỗ, thư nhà, nói chung', tags=('bo_lai',), w=720, h=300)
 def empty_box(g):
     g.path(smooth_path([(-280, 8), (-180, -8), (60, -10), (300, -4), (345, 8), (150, 18), (-140, 18)], True), '#5b6a75', outline=False, shade_k=0, alpha=.45)       # vũng nước
     beam(g, -346, 2, -284, -196, 20, shade(WOOD, .1), 'nắp')
@@ -813,7 +814,7 @@ def empty_box(g):
         g.c.drawOval(skia.Rect.MakeXYWH(6, -7, 30, 13), g.paint('#7c88a4', .55, 2))
 
 
-@asset('HC-WPN-023', 'Cửa hầm sập, ba lô, cà mèn và chiếc tẩu gãy', era='WW1', basis='hầm trú ẩn chống gỗ, nói chung, 1914–1918', tags=('bo_lai',), w=1080, h=460)
+@asset('HC-WPN-023', 'Cửa hầm sập, ba lô, cà mèn và chiếc tẩu gãy', era='WW1', basis=BASIS + 'hầm trú ẩn chống gỗ, nói chung, 1914–1918', tags=('bo_lai',), w=1080, h=460)
 def collapsed(g):
     dirt = shade(EARTH, -.12)
     g.path(smooth_path([(-520, 6), (-470, -110), (-360, -236), (-190, -330), (-20, -352), (160, -300), (300, -186), (420, -76), (520, 6)], True), dirt)
@@ -848,7 +849,7 @@ def collapsed(g):
         g.line([(39, -1), (59, -7.6)], 2.6, '#8c5a38')
 
 
-@asset('HC-WPN-024', 'Khẩu pháo gỉ giữa ruộng, tổ chim ở miệng nòng', era='WW1', basis='pháo dã chiến bỏ hoang, dáng chung; không vận hành', tags=('bo_lai',), w=960, h=440)
+@asset('HC-WPN-024', 'Khẩu pháo gỉ giữa ruộng, tổ chim ở miệng nòng', era='WW1', basis=BASIS + 'pháo dã chiến bỏ hoang, dáng chung', tags=('bo_lai',), w=960, h=440)
 def nest(g):
     rust, dark = '#8d5f44', '#6e4a38'
     soil(g, -440, 440, 26, key='024')

@@ -1628,10 +1628,11 @@ def may_ghi(g, quay=1., den_=1., kim=.4, tay_=0., ong=True, bang_=.5):
         g.curve([(24, -210), (12, -190), (17, -160), (10, -138)], 3.4, '#1d2022')
 
 
-@asset('HC-PRP-156', 'Quang gánh hai thúng, đòn tre cong', era='CQ', basis='đòn gánh tre và quang thúng Đông Á, dáng gần như không đổi từ Tần Hán tới thế kỷ 20; người mang thư thuê, bà bán bánh, người tản cư', w=460, h=230)
-def quang_ganh(g, the='dat', trai='thu', phai='goi', nang=.6, di=0., held=False):
-    """the: 'dat' hai thúng đặt đất, đòn gác ngang miệng, gốc ở đất giữa; 'vai': gốc ở vai người gánh (giữa đòn), thúng treo hai bên cách vai 170, đáy thúng ở y≈+190.
+@asset('HC-PRP-156', 'Quang gánh hai thúng, đòn tre cong', era='CQ', basis='đòn gánh tre và quang thúng Đông Á, dáng gần như không đổi từ Tần Hán tới thế kỷ 20; người mang thư thuê, bà bán bánh, người tản cư', w=460, h=230, held=True)
+def quang_ganh(g, the=None, trai='thu', phai='goi', nang=.6, di=0., held=False):
+    """the: bỏ trống thì tự chọn: cầm hoặc gánh (stage truyền held=True) là 'vai', đặt bằng s.prop là 'dat'; 'dat' hai thúng đặt đất, đòn gác ngang miệng, gốc ở đất giữa; 'vai': gốc ở vai người gánh (giữa đòn), thúng treo hai bên cách vai 170, đáy thúng ở y≈+190.
     trai, phai: thứ trong mỗi thúng: 'thu' bó thư thẻ gỗ, 'goi' gói vải, 'thoc', 'rau', 'gom' chum hũ, 'vit' vịt con thò đầu, '' trống (đòn tự lệch khi một bên trống); nang: 0..1 đòn võng; di: quãng đi (px) để thúng nhún theo bước."""
+    the = the or ('vai' if held else 'dat')
     tre = '#c9a25c'
 
     def trong_thung(k, key):

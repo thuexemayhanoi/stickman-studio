@@ -4,21 +4,38 @@ Mọi dáng máy đều tưởng tượng, đã tắt hoặc bị phủ kín, KH
 Gốc (0, 0) là điểm chạm sàn; y âm đi lên; người đứng cao 330 đơn vị.
 Tags: tien_canh = mô-đun lớn làm khung hình; gia_kho = nhiều món xếp trật tự; bong_xa = bóng nhỏ ở chân trời; bo_lai = vật nằm lại sau khi người đã đi.
 """
+import functools
 import math
 import random
 
 import skia
 
-from ...core.draw import INK, line_path, mix, shade, smooth_path
+from ...core.draw import INK, color, line_path, mix, shade, smooth_path
 from ...core.registry import asset
 
 TAU = math.tau
 SHELL, SHELL2, DARK, RUBBER, GLASS, AMBER, CANVAS, STEEL, SOIL = '#8d9a9a', '#66747a', '#3a444c', '#2b3037', '#a9cdd0', '#e39a44', '#8f9180', '#7a858c', '#5f5a50'
 FAR, FAR2, FAR3 = '#34424f', '#1d2630', '#5a6b79'
-FIC = 'hư cấu'
+FIC = 'hư cấu; đạo cụ sân khấu cách điệu, không vận hành'
 
 
 # ---- bút phụ
+def vien_sang(c='#c9eef2', a=.85, dx=-4., dy=-5.):
+    """Viền sáng hắt từ trên trái: vẽ trước một lượt cả vật thành bóng một màu, lệch lên, rồi vẽ vật đè lên. Tách vật khỏi nền xanh đậm của gói này; không dùng cho mã có quầng sáng."""
+    def boc(fn):
+        @functools.wraps(fn)
+        def ve(g, *q, **k):
+            g.c.saveLayer(None, skia.Paint(ColorFilter=skia.ColorFilters.Blend(color(c, a), skia.BlendMode.kSrcIn)))
+            try:
+                with g.at(dx, dy):
+                    fn(g, *q, **k)
+            finally:
+                g.c.restore()
+            return fn(g, *q, **k)
+        return ve
+    return boc
+
+
 def turn(x, y, deg):
     r = math.radians(deg)
     return x * math.cos(r) - y * math.sin(r), x * math.sin(r) + y * math.cos(r)
@@ -160,6 +177,7 @@ def sentinel(g, legs, tilt=0., head=(-196, -150, 0), c=SHELL, body=(0, -210), le
 
 # ---- [dựng tiền cảnh]
 @asset('HC-WPN-049', 'Cỗ máy gác bốn chân quỳ gối, đã tắt đèn, ai đó quàng cho vòng hoa giấy', era='WW3', basis=FIC, tags=('tien_canh',), w=900, h=560)
+@vien_sang()
 def kneeling_guard(g):
     with g.at(40, 0, scale=1.45):
         sentinel(g, (((-86, -176), (-172, -104), (-150, 0)), ((126, -226), (196, -142), (140, 0)), ((-116, -160), (-190, -26), (-96, -2)), ((96, -214), (176, -118), (112, 0))), tilt=-13, head=(-228, -88, -24), body=(0, -200))
@@ -198,6 +216,7 @@ def clear_shields(g):
 
 
 @asset('HC-WPN-051', 'Thiết bị bay sáu cánh ngủ dưới bạt, trên xe đẩy', era='WW3', basis=FIC, tags=('tien_canh',), w=960, h=440)
+@vien_sang()
 def covered_flyer(g):
     for x, y in ((-396, -232), (398, -246), (-330, -196), (336, -204)):       # đầu cần thò ra khỏi bạt
         far = abs(x) < 340
@@ -219,6 +238,7 @@ def covered_flyer(g):
 
 
 @asset('HC-WPN-052', 'Khối chắn chân chạc và cuộn cáp lớn', era='WW3', basis=FIC, tags=('tien_canh',), w=1240, h=440)
+@vien_sang()
 def fork_barrier(g):
     for i, (x, r) in enumerate(((-420, -1.5), (-70, 1.), (276, -.5))):
         with g.at(x, 0, rot=r):
@@ -250,19 +270,25 @@ def fork_barrier(g):
 
 
 @asset('HC-WPN-053', 'Cột cảm biến nghiêng, vành đĩa lặng im, một dây néo đã tuột', era='WW3', basis=FIC, tags=('tien_canh',), w=760, h=920)
+@vien_sang()
 def leaning_mast(g):
-    g.line([(-330, -4), (-20, -520)], 6)
-    cable(g, [(40, -540), (130, -300), (196, -120), (300, -8), (346, -26)], 5, STEEL, False)
-    for x in (-330,):
-        g.poly([(x - 26, 2), (x - 10, -40), (x + 10, -40), (x + 26, 2)], DARK)
+    # dây trái căng từ khuy đất lên đúng đai cột; dây phải tuột khỏi đất, còn treo ở đai và nằm vắt trên cỏ
+    cable(g, [(-330, -36), (-142, -290), (48, -548)], 6, '#d9dccf', False)
+    cable(g, [(112, -548), (146, -330), (178, -130), (214, -22), (256, -2), (276, -20), (254, -32), (234, -14), (262, 4), (296, 0)], 6, '#d9dccf', False)
+    g.poly([(-360, 2), (-342, -40), (-318, -40), (-300, 2)], '#8b949a')
+    g.ellipse(-330, -40, 9, 9, '#d9dccf', width=3, shade_k=0)
+    g.poly([(322, 4), (338, -36), (360, -36), (376, 4)], '#8b949a')          # khuy phải trống
+    g.ellipse(349, -36, 9, 9, '#3f484e', width=3, shade_k=0)
     g.path(smooth_path([(-120, 4), (-104, -46), (0, -64), (104, -46), (122, 4)], True), shade(SHELL2, -.1))
     with g.at(0, -36, rot=9):
-        g.poly([(-34, 0), (-24, -640), (24, -640), (34, 0)], SHELL2)
+        g.poly([(-34, 0), (-24, -640), (24, -640), (34, 0)], '#a3b1b4')
         for y in range(-90, -640, -110):
             k = 34 + 10 * y / 640
-            g.rect(-k - 5, y, 2 * k + 10, 18, shade(SHELL2, -.25), r=4, width=3)
+            g.rect(-k - 5, y, 2 * k + 10, 18, shade(SHELL2, -.1), r=4, width=3)
+        for q in (-33, 33):             # hai khuyên giữ dây trên đai cao nhất
+            g.ellipse(q, -521, 8, 8, '#e4dcc0', width=3, shade_k=0)
         for y, s in ((-250, 1), (-400, -1)):        # hộp nhỏ hai bên, đèn tắt
-            g.rect(s * 30 - (0 if s > 0 else 62), y, 62, 74, SHELL, r=8)
+            g.rect(s * 30 - (0 if s > 0 else 62), y, 62, 74, '#d5d3c2', r=8)
             g.ellipse(s * 61, y + 24, 9, 9, '#4a2f24', width=2.6, shade_k=0)
         ring = skia.Path()
         ring.addOval(skia.Rect.MakeLTRB(-210, -800, 210, -640))
@@ -272,10 +298,10 @@ def leaning_mast(g):
             px, py = 188 * math.cos(math.radians(a)), 66 * math.sin(math.radians(a))
             g.line([(-px, -720 - py), (px, -720 + py)], 12)
             g.line([(-px, -720 - py), (px, -720 + py)], 7, STEEL)
-        g.path(ring, SHELL)
+        g.path(ring, '#cfd8d4')
         for a in range(0, 360, 30):
             g.ellipse(188 * math.cos(math.radians(a)), -720 + 66 * math.sin(math.radians(a)), 7, 5, DARK, width=2, shade_k=0)
-        g.path(smooth_path([(-54, -690), (-46, -752), (0, -776), (46, -752), (54, -690), (0, -674)], True), shade(SHELL, .1))
+        g.path(smooth_path([(-54, -690), (-46, -752), (0, -776), (46, -752), (54, -690), (0, -674)], True), '#e2b878')
         for x, s in ((-150, 1), (-112, -1)):         # hai con chim đậu trên vành
             with g.at(x, -782 + abs(x + 130) * .1, scale=.95):
                 g.c.scale(s, 1)
@@ -381,33 +407,47 @@ def cable_arch(g):
 
 
 # ---- [giá trưng bày trong kho]
-@asset('HC-WPN-057', 'Giá treo bốn khung giáp ngoài, tay buông thõng', era='WW3', basis=FIC, tags=('gia_kho',), w=1060, h=560)
+@asset('HC-WPN-057', 'Bốn khung giáp ngoài đứng trên giá chữ T, tay chống hông, có nhãn kho', era='WW3', basis=FIC, tags=('gia_kho',), w=1080, h=560)
+@vien_sang()
 def exo_rail(g):
-    for x in (-490, 490):
-        g.line([(x - 46, 0), (x, -70), (x + 46, 0)], 24)
-        g.line([(x - 46, 0), (x, -70), (x + 46, 0)], 17, STEEL)
-        g.rect(x - 11, -540, 22, 480, STEEL, r=4)
-    g.rect(-520, -556, 1040, 28, STEEL, r=8)
-    for i, x in enumerate((-338, -112, 114, 340)):
-        c, tone = (SHELL, '#9a9382', '#7f939c', SHELL2)[i], (0, 4, -3, 2)[i]
-        with g.at(x, -528, rot=tone * .6):
-            g.curve([(0, 0), (8, 10), (0, 22), (-6, 30)], 7, INK)
-            g.path(smooth_path([(-56, 44), (0, 26), (56, 44), (60, 74), (0, 62), (-60, 74)], True), c)             # đòn vai
-            g.path(smooth_path([(-13, 60), (13, 60), (17, 150), (12, 230), (-12, 230), (-17, 150)], True), shade(c, -.15))
-            for q in range(5):
-                g.line([(-13, 86 + q * 28), (13, 86 + q * 28)], 3, INK, .7)
-            g.path(smooth_path([(-46, 226), (0, 214), (46, 226), (40, 258), (0, 266), (-40, 258)], True), c)
+    g.rect(-530, -16, 1060, 18, '#7d7462', r=5)                 # bục gỗ dài sát sàn
+    for i, x in enumerate((-384, -128, 128, 384)):
+        c, wood = ('#b3c0c0', '#cdbf9b', '#9fb8c2', '#a8b3a2')[i], '#c7924f'
+        with g.at(x, -16):
+            g.path(smooth_path([(-88, 0), (-76, -16), (0, -24), (76, -16), (88, 0)], True), shade(wood, -.3))         # đế tròn nặng
+            g.rect(-9, -520, 18, 504, wood, r=4)                    # cột giá chạy suốt từ đế lên quá vai
+            g.ellipse(0, -524, 17, 17, shade(wood, .15))
+            g.rect(-102, -442, 204, 20, wood, r=9)                  # thanh ngang chữ T thò ra hai vai
             for s in (-1, 1):
-                sh, el, ha = (s * 58, 60), (s * (72 + tone), 156), (s * (60 + 2 * tone), 244)
-                bone(g, el, ha, 15, 12, shade(c, -.1), 10)
-                bone(g, sh, el, 18, 15, c, 13)
-                g.path(smooth_path([(ha[0] - 11, ha[1] - 4), (ha[0] + 11, ha[1] - 4), (ha[0] + 8, ha[1] + 26), (ha[0] - 8, ha[1] + 26)], True), RUBBER, width=3)
-                hip, kn, ft = (s * 34, 254), (s * (40 - tone), 366), (s * 34, 470)
-                bone(g, kn, ft, 17, 13, shade(c, -.1), 12)
-                bone(g, hip, kn, 21, 16, c, 14)
-                g.path(smooth_path([(ft[0] - 15, ft[1] - 8), (ft[0] + 13, ft[1] - 8), (ft[0] + 26, ft[1] + 14), (ft[0] - 18, ft[1] + 14)], True), RUBBER, width=3)
-            if i == 2:                  # người mặc cũ buộc lại sợi khăn
-                g.path(smooth_path([(-20, 40), (16, 36), (22, 58), (30, 130), (12, 134), (2, 64), (-18, 60)], True), '#b5543f', width=3)
+                g.ellipse(s * 102, -432, 13, 13, shade(wood, .15), width=3.4)
+        with g.at(x, -500):             # khung giáp khoác lên giá, bàn chân đặt trên đế
+            g.path(smooth_path([(-66, 40), (0, 24), (66, 40), (72, 74), (0, 62), (-72, 74)], True), c)
+            g.path(smooth_path([(-15, 60), (15, 60), (19, 150), (14, 230), (-14, 230), (-19, 150)], True), shade(c, -.15))
+            for q in range(5):
+                g.line([(-15, 86 + q * 28), (15, 86 + q * 28)], 3, INK, .7)
+            for s in (-1, 1):
+                sh, el, ha = (s * 66, 60), (s * 104, 152), (s * 52, 226)          # tay chống hông: dáng đứng, không buông
+                hip, kn, ft = (s * 34, 254), (s * 42, 360), (s * 40, 452)
+                bone(g, kn, ft, 18, 14, shade(c, -.1), 12)
+                bone(g, hip, kn, 22, 17, c, 14)
+                g.path(smooth_path([(ft[0] - 18, ft[1] - 4), (ft[0] + 16, ft[1] - 4), (ft[0] + 30, ft[1] + 22), (ft[0] - 22, ft[1] + 22)], True), '#4a545a', width=3)
+                bone(g, el, ha, 16, 13, shade(c, -.1), 11)
+                bone(g, sh, el, 19, 16, c, 14)
+                g.ellipse(*ha, 15, 13, '#4a545a', width=3)
+            g.path(smooth_path([(-52, 226), (0, 214), (52, 226), (46, 260), (0, 268), (-46, 260)], True), c)
+            with g.at(-90, 70, rot=(5, -4, 3, -6)[i]):     # nhãn kho buộc ở đầu thanh ngang
+                g.line([(0, -2), (0, 14)], 2.6, '#efe6cc')
+                g.poly([(-17, 24), (0, 12), (17, 24), (17, 66), (-17, 66)], '#efe6cc', width=3, shade_k=0)
+                for q in range(i + 1):
+                    g.line([(-9, 34 + q * 8), (9, 34 + q * 8)], 3, '#8a4b36')
+            if i == 2:                  # người mặc cũ để lại chiếc khăn len
+                g.path(smooth_path([(-34, 26), (0, 38), (34, 26), (36, 46), (0, 58), (-36, 46)], True), '#c95f45', width=3)
+                g.path(smooth_path([(12, 46), (34, 44), (40, 128), (16, 132)], True), '#c95f45', width=3)
+                g.line([(17, 116), (39, 112)], 4, '#efe0c0')
+            if i == 0:                  # chim nhỏ làm quen với cái giá
+                g.path(smooth_path([(-22, -38), (-12, -56), (4, -66), (16, -62), (18, -50), (8, -40), (-6, -34), (-36, -28)], True), '#e2b878', width=3)
+                g.poly([(17, -60), (28, -55), (17, -51)], AMBER, width=2, shade_k=0)
+                g.c.drawCircle(10, -57, 2, g.paint(INK))
 
 
 @asset('HC-WPN-058', 'Tủ ô vòm như chuồng chim câu, mỗi ô một thiết bị bay gập cánh', era='WW3', basis=FIC, tags=('gia_kho',), w=860, h=680)
@@ -440,18 +480,19 @@ def dovecote(g):
     g.ellipse(0, -610, 22, 18, '#1b2329', shade_k=0)
 
 
-@asset('HC-WPN-059', 'Cây treo mũ kính liền, bảy khuôn mặt tối', era='WW3', basis=FIC, tags=('gia_kho',), w=700, h=720)
+@asset('HC-WPN-059', 'Cây treo mũ kính liền, bảy khuôn mặt tối', era='WW3', basis=FIC, tags=('gia_kho',), w=700, h=740)
+@vien_sang()
 def helmet_tree(g):
-    g.path(smooth_path([(-150, 4), (-120, -26), (0, -40), (120, -26), (150, 4)], True), DARK)
-    g.rect(-12, -690, 24, 664, STEEL, r=6)
+    g.path(smooth_path([(-150, 4), (-120, -26), (0, -40), (120, -26), (150, 4)], True), '#8a7a5e')
+    g.rect(-12, -690, 24, 664, '#c29a5c', r=6)
     arms = ((-1, -120, 196), (1, -196, 214), (-1, -300, 236), (1, -388, 220), (-1, -486, 206), (1, -574, 178))
     for i, (s, y, L) in enumerate(arms):
-        cable(g, [(0, y - 20), (s * L * .55, y - 34), (s * L, y - 6), (s * L, y + 8)], 12, STEEL)
+        cable(g, [(0, y - 20), (s * L * .55, y - 34), (s * L, y - 6), (s * L, y + 8)], 12, '#c29a5c')
     for i, (s, y, L) in enumerate(arms):
-        fullhelm(g, s * L, y + 34, 1.12, (SHELL, '#a7a08c', '#7b8f98', '#8f6f5c', SHELL2, '#9aa79c')[i], rot=s * (2 + i % 3), face=-s if i != 3 else s)
+        fullhelm(g, s * L, y + 34, 1.12, ('#c4d0cf', '#e0d3ab', '#9fc0cc', '#d08a66', '#b2bfc4', '#b9cba9')[i], rot=s * (2 + i % 3), face=-s if i != 3 else s)
         if i == 2:
             crack(g, s * L + 26, y - 18, 34, '059', n=5)
-    fullhelm(g, 0, -640, 1.2, '#b0a98f', face=1)
+    fullhelm(g, 0, -640, 1.2, '#ece2c4', face=1)
 
 
 @asset('HC-WPN-060', 'Dãy ống năng lượng rỗng, còn một ống sáng thoi thóp', era='WW3', basis=FIC, tags=('gia_kho',), w=1040, h=400)
@@ -481,39 +522,69 @@ def spent_tubes(g):
 
 
 @asset('HC-WPN-061', 'Hộp lót xốp mở nắp: ba dáng lạ và một ô trống', era='WW3', basis=FIC, tags=('gia_kho',), w=900, h=560)
+@vien_sang()
 def foam_case(g):
+    foam, lo = '#e3d7b4', '#7c7259'
     for x in (-330, 330):               # giá xếp chữ X
         g.line([(x - 70, 0), (x + 70, -150)], 22)
         g.line([(x + 70, 0), (x - 70, -150)], 22)
-        g.line([(x - 70, 0), (x + 70, -150)], 15, STEEL)
-        g.line([(x + 70, 0), (x - 70, -150)], 15, shade(STEEL, -.2))
+        g.line([(x - 70, 0), (x + 70, -150)], 15, '#b9a27a')
+        g.line([(x + 70, 0), (x - 70, -150)], 15, '#cdb78e')
     with g.at(0, -164):
-        g.poly([(-400, -190), (-372, -386), (372, -386), (400, -190)], shade(SHELL2, -.05))      # nắp ngả sau
-        g.poly([(-366, -204), (-344, -366), (344, -366), (366, -204)], '#3b4146', width=3)
+        g.poly([(-400, -196), (-372, -386), (372, -386), (400, -196)], '#9fb0b2')      # nắp ngả sau
+        g.poly([(-366, -208), (-344, -366), (344, -366), (366, -208)], shade(foam, -.12), width=3)
         for i in range(9):
             for j in range(3):
-                g.c.drawOval(skia.Rect.MakeXYWH(-318 + i * 72, -350 + j * 48, 44, 26), g.paint('#30363b'))
-        g.poly([(-400, -186), (400, -186), (430, 0), (-430, 0)], SHELL2)
-        g.poly([(-374, -174), (374, -174), (400, -18), (-400, -18)], '#4a5157', width=3)
-        # dáng tưởng tượng: vỏ trơn như hạt đậu có tay cầm, không nòng, không chi tiết
-        blobs = (((-260, -96), 1., SHELL), ((-84, -92), .92, '#a09a86'), ((92, -96), 1.02, None), ((268, -94), .9, '#7f939c'))
-        for (x, y), s, c in blobs:
-            with g.at(x, y, scale=s):
-                p = smooth_path([(-78, -18), (-52, -42), (20, -46), (70, -34), (82, -12), (60, 4), (18, 8), (14, 40), (-4, 58), (-28, 50), (-26, 14), (-62, 8)], True)
-                if c is None:
-                    g.path(p, '#262c31', width=3, shade_k=0)
-                else:
-                    g.path(p, c)
-                    g.ellipse(44, -18, 12, 12, DARK, width=3, shade_k=0)
-                    g.curve([(-52, -26), (-10, -34), (18, -33)], 3, shade(c, .5), .7)
-        with g.at(92, -70, rot=-6):     # mẩu giấy gấp thay chỗ món đã đi
-            g.poly([(-22, -10), (20, -13), (24, 8), (-20, 11)], '#e9e2ca', width=2.6, shade_k=0)
-        g.rect(-60, 0, 120, 24, DARK, r=10)
+                g.c.drawOval(skia.Rect.MakeXYWH(-318 + i * 72, -350 + j * 46, 44, 24), g.paint(shade(foam, -.28)))
+        g.poly([(-400, -192), (400, -192), (430, 0), (-430, 0)], '#b7c5c5')
+        g.poly([(-378, -182), (378, -182), (404, -14), (-404, -14)], foam, width=3)
+
+        def hoc(x, r):                  # hốc xốp tròn trũng
+            g.ellipse(x, -98, r, r * .86, lo, width=3, shade_k=0)
+        # một: vòng khuyên dẹt lồng viên bi
+        hoc(-288, 80)
+        ring = skia.Path()
+        ring.addOval(skia.Rect.MakeLTRB(-356, -160, -220, -40))
+        ring.addOval(skia.Rect.MakeLTRB(-324, -131, -252, -69))
+        ring.setFillType(skia.PathFillType.kEvenOdd)
+        g.path(ring, '#6fc0bd')
+        g.curve([(-342, -112), (-326, -142), (-290, -152)], 5, '#e6fbf8', .85)
+        g.ellipse(-288, -100, 17, 16, '#f2c46a', width=3)
+        # hai: viên sỏi ba thùy
+        hoc(-96, 82)
+        with g.at(-96, -98):
+            pts = []
+            for i in range(24):
+                a = i / 24 * TAU
+                k = 49 + 17 * math.cos(3 * a)
+                pts.append((k * math.sin(a), -k * .9 * math.cos(a)))
+            g.path(smooth_path(pts, True), '#e0835f')
+            for i in range(3):
+                x, y = turn(0, -34, i * 120)
+                g.ellipse(x, y * .9, 11, 10, '#f6d9b0', width=2.6, shade_k=0)
+            g.ellipse(0, 0, 8, 8, '#8f4531', width=2.6, shade_k=0)
+        # ba: ô trống hình sao, mẩu giấy gấp thay chỗ món đã đi
+        sao = [turn(0, -(84 if i % 2 == 0 else 46), i * 36) for i in range(10)]
+        g.path(smooth_path([(98 + x, -98 + y * .84) for x, y in sao], True), lo, width=3, shade_k=0)
+        with g.at(100, -84, rot=-9):
+            g.poly([(-32, -14), (28, -18), (33, 13), (-28, 17)], '#fbf5df', width=3, shade_k=0)
+            g.line([(-2, -16), (3, 15)], 2.4, '#b8a77e')
+            g.line([(-24, -4), (-8, -5)], 2.6, '#8a4b36')
+            g.line([(10, -6), (24, -7)], 2.6, '#8a4b36')
+        # bốn: vỏ ốc cuộn
+        hoc(290, 80)
+        with g.at(290, -98):
+            g.path(smooth_path([(-64, 20), (-58, -30), (-18, -56), (34, -50), (62, -12), (54, 32), (14, 50), (-34, 48)], True), '#b99ad0')
+            xoan = [((8 + 5.6 * i) * math.cos(i * .72), (7 + 4.6 * i) * math.sin(i * .72)) for i in range(9)]
+            g.curve(xoan, 9, INK)
+            g.curve(xoan, 4.4, '#efe2f7')
+        g.rect(-60, 0, 120, 24, '#6d5a3f', r=10)
         for q in (-200, 200):
-            g.rect(q - 24, -8, 48, 22, STEEL, r=5, width=3)
+            g.rect(q - 24, -8, 48, 22, '#d9c48f', r=5, width=3)
 
 
 @asset('HC-WPN-062', 'Xe đẩy ba tầng chở hộp niêm phong', era='WW3', basis=FIC, tags=('gia_kho',), w=720, h=560)
+@vien_sang()
 def sealed_cart(g):
     for x in (-272, 252):
         g.rect(x, -470, 20, 440, STEEL, r=5)
@@ -690,8 +761,9 @@ def fallen_giant(g):
 
 # ---- [bỏ lại sau biến cố]
 @asset('HC-WPN-068', 'Cỗ máy gác nằm nghiêng, dây leo phủ, mèo ngủ trên hông', era='WW3', basis=FIC, tags=('bo_lai',), w=820, h=400)
+@vien_sang()
 def cat_guard(g):
-    moss = '#87968c'
+    moss = '#c0cdb8'
     with g.at(20, 0):
         sentinel(g, (((-70, -120), (-150, -196), (-226, -150)), ((110, -128), (206, -214), (290, -196)), ((-110, -70), (-196, -40), (-272, -8)), ((120, -70), (224, -46), (318, -10))), tilt=4, head=(-262, -56, 28), c=moss, body=(10, -98), lens='#1b2527')
     vine(g, [(-250, 0), (-180, -60), (-120, -130), (-30, -160), (60, -126), (120, -70), (160, 0)], 15, key='068')
