@@ -236,3 +236,23 @@ Mọi bản co giãn theo `t1 - t0`: đoạn giữa lặp với biến thể kh�
 | HC-MUS-038 | Bài hát lao động nữ hợp xướng thì thầm, không nhạc cụ | khoảng 55 s | giữa | WW1-03, giọng ngân không lời |
 | HC-MUS-039 | Phong cầm Flanders và sáo trúc cùng một giai điệu | khoảng 55 s | giữa | WW1-04; dừng lửng ở nốt trước nốt cuối |
 | HC-MUS-040 | Đàn thùng quay tay chơi thiếu nốt | khoảng 45 s | giữa | WW1-05; câu kết là lần duy nhất đủ nốt |
+| HC-MUS-041 | Một giai điệu ru hai bè, bè hai đến trễ nửa nhịp | khoảng 79 s | giữa | WW1-06; giọng ngân không lời, câu thứ tư bè hai không đến |
+| HC-MUS-042 | Giai điệu Khải hoàn ca do vài nhạc cụ tự chế chơi, rồi dày dần | khoảng 70 s | giữa | WW1-07; khúc đồng ca mới viết đứng vào chỗ Khải hoàn ca, không phải giai điệu có thật |
+| HC-MUS-043 | Sarangi và phím dương cầm lạc, thưa | khoảng 75 s | giữa | WW1-08, nền thoại hoặc phòng vắng |
+| HC-MUS-044 | Hò miền Nam đổi dần thành hát ru miền Bắc | khoảng 74 s | giữa | WW2-01; hò mới viết, không trích điệu nào; cần cue từ 50 giây để nghe đủ chỗ đổi |
+| HC-MUS-045 | Phong cầm miền nam chơi nhại quân nhạc, có đàn nguyệt đáp | khoảng 38 s | giữa | WW2-02; câu kết mỗi bên một nửa cho cảnh chia tay |
+| HC-MUS-046 | Đàn dây thưa, một chủ đề ngắn lặp mỗi lần tả tranh | khoảng 67 s | giữa | WW2-03; mỗi lần quay lại dày thêm một lớp |
+| HC-MUS-047 | Bài hát thiếu nữ hát sai lời, đảo ngược giai điệu ở hồi đầu | khoảng 50 s | giữa | WW2-04; hai câu đầu chạy ngược, cần cue từ 45 giây để tới lúc xuôi |
+| HC-MUS-048 | Vĩ cầm quán cà phê Vienna và đàn nhị đối đáp | khoảng 47 s | giữa | WW2-05; vĩ cầm và nhị nói từng câu rồi cùng nhau |
+| HC-MUS-049 | Harmonium trường làng, một câu đồng ca thiếu bè | khoảng 67 s | giữa | WW2-06; câu ba chỉ còn bè trầm, câu bốn mới đủ bè |
+| HC-MUS-050 | Một điệu hát Crete dùng chung hai lời | khoảng 46 s | giữa | WW2-07; điệu mới viết, hai giọng hai lối ngắt chữ |
+| HC-MUS-051 | Đàn dương cầm một ngón, mỗi món đồ một nốt | khoảng 67 s | giữa | WW2-08; mỗi câu thêm một nốt, cần cue từ 45 giây để đủ |
+| HC-MUS-052 | Kèn tuba nhỏ và sáo thiếc, bước đi vụng | khoảng 52 s | giữa | WW2-09, cảnh đi vụng về |
+| HC-MUS-053 | Accordion chậm, nhịp chày giặt | khoảng 62 s | giữa | WW2-10; có tiếng chày giặt sẵn trong nhạc |
+| HC-MUS-054 | Bản nhạc phòng khiêu vũ 1940 chơi chậm dần theo năm | khoảng 65 s | giữa | WW2-11; muốn nghe chậm dần cần cue từ 60 giây, câu kết đúng nhịp trở lại |
+| HC-MUS-055 | Đàn viola và trống lục lạc vùng đông bắc Brazil | khoảng 47 s | giữa | WW2-12 |
+| HC-MUS-056 | Chủ đề hai đầu dây, đàn gỗ và tiếng chuông tàu chậm | khoảng 64 s | giữa | WW3-01; hai cây đàn gỗ ở hai tai, đừng gộp đơn kênh nếu tránh được |
+| HC-MUS-057 | Hai chủ đề đan chéo, bút chì gõ và sáo lá | khoảng 45 s | giữa | WW3-02, cảnh sửa bản đồ; hai chủ đề chạm nhau từ câu thứ năm |
+| HC-MUS-058 | Mười một phút, một nốt giữ và năm nhạc cụ vào dần | khoảng 69 s | giữa | WW3-03; nốt giữ không dứt suốt bản, có tiếng kim giây khẽ |
+| HC-MUS-059 | Khúc ru theo nhịp ray, hộp nhạc và kèn nhỏ | khoảng 55 s | giữa | WW3-04; có nhịp ray sẵn trong nhạc, đừng chồng thêm nền ray to |
+| HC-MUS-060 | Khúc hài phong cầm cảng Sậy, có bản buồn | khoảng 57 s | giữa | WW3-05; ba câu vui, hai câu buồn, cần cue từ 45 giây để tới bản buồn |

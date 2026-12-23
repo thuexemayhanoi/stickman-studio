@@ -412,7 +412,7 @@ NGO_1 = 'A2:1 E3:1 A3:1 G3:1 E3:1 D3:1 | C3:1 G3:1 C4:1 A3:1 G3:1 E3:1 | '
 NGO_2 = 'D3:1 A3:1 D4:1 C4:1 A3:1 G3:1 | A2:1 E3:1 G3:1 A3:2 E3:1 | '
 BAU = 'o:2 x:1- o:1 x:2- | o:2 x:1- o:1 x:1- k:1- | '
 mus('HC-MUS-032', 'Khúc đoàn lạc đà, đàn ngoni và trống bầu', 'MED', 'Sáu nhịp nhỏ lắc như lưng lạc đà, ngoni chạy vòng, câu hát đáp sau', tags=('đi đường', 'chủ đề'),
-    bpm=172, meter=6, natural=6, rubato=.012, lean=.015,
+    bpm=172, meter=6, natural=5, rubato=.012, lean=.015,
     voices={'ngoni': ('ngoni', 0, -.15, -15), 'bau': ('trongbau', -4, .1, -14), 'ho': ('ho', -4, .15, -11), 'dong': ('dong', -5, 0, -10), 'ngoni2': ('ngoni', -6, .35, -14), 'nen': ('nen', -14, 0, -10)},
     intro=S(4, dyn=.65, bau=(BAU * 2)[:-3], ngoni='r:6 | r:6 | ' + NGO_1[:-3]),
     body=[S(4, dyn=.72, ngoni=(NGO_1 + NGO_2)[:-3], bau=(BAU * 2)[:-3]),
@@ -448,7 +448,7 @@ mus('HC-MUS-034', 'Đàn gusli, một điệu bốn cách kể', 'MED', 'Cùng m
 NHAY = 'A4:1 B4:.5 A4:.5 G4:1 | F4:1 E4:1 G4:1 | F4:.5 E4:.5 D4:1 C4:1 | D4:3'
 NHAY_2 = "D5:1 C5:.5 B4:.5 A4:1 | C5:1 B4:.5 A4:.5 G4:1 | A4:1 F4:.5 G4:.5 E4:1 | D4:3"
 mus('HC-MUS-035', 'Đàn vielle và sáo gỗ, điệu nhảy chậm thành điệu ru', 'MED', 'Điệu nhảy vòng ba phách trên dây ù; cùng giai điệu ấy giãn gấp đôi thì thành ru', tags=('chủ đề', 'ru'),
-    bpm=126, meter=3, natural=6, rubato=.02,
+    bpm=126, meter=3, natural=5, rubato=.02,
     voices={'vielle': ('vielle', -1, -.15, -11), 'u': ('vielle', -13, -.15, -11), 'sao': ('recorder', -2, .2, -10), 'trong': ('trongbau', -8, 0, -14), 'harp': ('harp', -6, .1, -12)},
     intro=S(4, 'D5 D5 D5 D5', .6, u='D3+A3:12', trong='o:2 x:1- | o:2 x:1- | o:2 x:1- | o:1 x:1- x:1-'),
     body=[S(4, 'D5 D5 D5 D5', .7, vielle=NHAY, u='D3+A3:12', trong='o:2 x:1- | o:2 x:1- | o:2 x:1- | o:1 x:1- x:1-'),
