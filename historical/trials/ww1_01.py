@@ -19,8 +19,8 @@ def hang_nguoi():
     s.crowd(THO, 10, 850, 1620, 872, 905, ['HC-MOT-010', 'HC-MOT-003', 'HC-MOT-001'], faces=-1, seed=4, s0=.93, s1=1.02, dim=.12)
     s.vfx('HC-VFX-002', 960, 880, z=40)
     s.shot('WS', on=['KEN', 'LANH'], dur=8.6, cam='HC-CAM-005', lines=[('KE', 'Tháng Giêng năm 1917. Một khu lán thợ người Việt, cạnh nhà máy thuốc súng ở Angoulême, nước Pháp.', dict(wait=1.2))])
-    s.text('NGƯỜI VIẾT THƯ THUÊ', 1.0, 'S1-.3', y=170, size=96, spacing=6, plate=.45)
-    s.text('Angoulême, nước Pháp · tháng Giêng 1917', 1.6, 'S1-.3', y=250, size=54, c='#efe2c8', plate=.45)
+    s.text('NGƯỜI VIẾT THƯ THUÊ', 1.0, 'S1-.3', y=822, size=104, spacing=6, plate=.5)
+    s.text('Angoulême, nước Pháp · tháng Giêng 1917', 1.6, 'S1-.3', y=892, size=54, c='#efe2c8', plate=.5)
     s.shot('AT', at=(1080, 650, 1.9), dur=6.2, cam='HC-CAM-003', lines=[('KE', 'Sáng nào cũng có một hàng người. Họ không chờ cơm. Họ chờ chữ.', dict(wait=.5))])
     s.shot('MS', on=['KEN', 'LANH'], lines=[('LANH', 'Một hào một lá. Khóc thì tính riêng, vì nhòe giấy.')],
            do=[(0, 'LANH', 'gesture', 'HC-MOT-031'), ('L0', 'LANH', 'look', 'KEN'), (0, 'KEN', 'look', 'LANH')], cam='HC-CAM-006', sfx=[(0., S['but'], -3)])
@@ -36,7 +36,7 @@ def doc_thu():
     s.cast('LANH', LANH, x='ban', face=-1, base='HC-MOT-006', hold={'n': 'HC-PRP-003', 'f': 'HC-PRP-002'}, vox=V['LANH'], name='Lành')
     s.cast('THIN', THIN, x='ban-420', face=1, base='HC-MOT-016', vox=V['THIN'], name='Cả Thìn')
     s.prop('HC-PRP-006', 'ban', z=-6).prop('HC-PRP-001', 'ban-150', z=12)
-    s.crowd(THO, 5, 1180, 1880, 850, 866, ['HC-MOT-009', 'HC-MOT-012'], seed=11, depth=.92, s0=.88, s1=.94, dim=.5)
+    s.crowd(THO, 5, 1180, 1880, 850, 866, ['HC-MOT-009', 'HC-MOT-012'], seed=11, s0=.88, s1=.94, dim=.5)
     s.vfx('HC-VFX-014', 0, 0, screen=True, z=70, opts=dict(x=1000., y=330.), amount=.7)
     s.shot('FS', on=['THIN', 'LANH'], dur=5.4, cam='HC-CAM-001', lines=[('THIN', 'Viết là con ăn ngày ba bữa, có thịt.', dict(wait=1.4))],
            do=[(.2, 'THIN', 'move', 'ban-330'), ('L0', 'THIN', 'gesture', 'HC-MOT-027'), (0, 'LANH', 'gesture', 'HC-MOT-031')], sfx=[(1., S['but'], -5)])
@@ -52,16 +52,16 @@ def doc_thu():
 def me_hoi():
     s = Scene('S3', 'Mẹ hỏi lại', bg='HC-BG-001', look='ww1_lan_dem', space='hut')
     s.cast('LANH', LANH, x='ban', face=-1, base='HC-MOT-006', hold={'n': 'HC-PRP-002'}, vox=V['LANH'], name='Lành')
-    s.cast('THIN', THIN, x='ban-250', face=1, base='HC-MOT-007', vox=V['THIN'], name='Cả Thìn')
+    s.cast('THIN', THIN, x='ban-440', face=1, base='HC-MOT-007', vox=V['THIN'], name='Cả Thìn')
     s.prop('HC-PRP-006', 'ban', z=-6).prop('HC-PRP-001', 'ban-150', z=12)
-    s.crowd(THO, 6, 1160, 1860, 852, 872, ['HC-MOT-009', 'HC-MOT-007'], faces=-1, seed=12, depth=.95, s0=.9, s1=.96, dim=.4, look='LANH')
+    s.crowd(THO, 6, 1160, 1860, 852, 872, ['HC-MOT-009', 'HC-MOT-007'], faces=-1, seed=12, s0=.9, s1=.96, dim=.4, look='LANH')
     s.vfx('HC-VFX-014', 0, 0, screen=True, z=70, opts=dict(x=1000., y=330.), amount=.7)
     s.shot('MS', on=['THIN', 'LANH'], cam='HC-CAM-001', lines=[('ME', 'Con bảo chăn ấm phải đạp ra. Mày nằm với mẹ hai mươi năm, có đạp chăn bao giờ đâu.', dict(space='narrator', wait=.6))],
            do=[(0, 'LANH', 'gesture', 'HC-MOT-036'), (0, 'THIN', 'look', 'LANH'), (0, 'THIN', 'emo', 'HC-MOT-064'), ('L0e-.6', 'THIN', 'emo', 'HC-MOT-059')], sfx=[(.8, S['giay'], -4)])
     s.shot('CU', on='THIN', lines=[('THIN', 'Đấy! Giấu bà ấy bằng trời!', dict(tone='cười', wait=.2))], over='LANH', do=[('L0', 'THIN', 'emo', 'HC-MOT-052'), ('L0', 'THIN', 'look', 'LANH'), ('L0e+.6', 'THIN', 'emo', 'HC-MOT-053')], post=1.5, sfx=[('L0e+.7', S['coi_ca'], -7)])
     s.shot('MCU', on='LANH', lines=[('LANH', 'Còn mười mấy lá nữa. Mà sắp đến ca đêm của tôi.', dict(wait=.4))], do=[(.1, 'LANH', 'emo', 'HC-MOT-060'), ('L0+1.4', 'LANH', 'look', 'THIN')])
     s.shot('MCU', on='THIN', lines=[('THIN', 'Viết đi. Mười mấy bà mẹ đang đợi, tôi thì chỉ có một.', dict(tone='khẽ', wait=.5))],
-           do=[(0, 'THIN', 'base', 'HC-MOT-016'), (.1, 'THIN', 'move', 'ban-205'), ('L0', 'THIN', 'gesture', 'HC-MOT-043'), (0, 'THIN', 'look', 'LANH')])
+           do=[(0, 'THIN', 'base', 'HC-MOT-016'), (.1, 'THIN', 'move', 'ban-350'), ('L0', 'THIN', 'gesture', 'HC-MOT-030'), (0, 'THIN', 'look', 'LANH')])
     s.shot('MCU', on='LANH', lines=[('LANH', 'Áo đâu?')], do=[(0, 'LANH', 'look', 'THIN'), (0, 'LANH', 'emo', 'HC-MOT-056')], over='THIN')
     s.shot('WS', on='LANH', lines=[('THIN', 'Tôi đạp chăn quen rồi.', dict(wait=.7))], dur=6.4, cam='HC-CAM-002',
            do=[(.3, 'THIN', 'move', 'cua'), ('L0e+.2', 'LANH', 'look', 'THIN')], sfx=[('L0e+1.1', S['cua_go'], -2)])
@@ -73,7 +73,7 @@ def me_hoi():
 def giuong_trong():
     s = Scene('S4', 'Giường gấp chăn', bg='HC-BG-001', look='ww1_van_phong', space='hut')
     s.cast('LANH', LANH, x='giuong+330', face=-1, base='HC-MOT-001', vox=V['LANH'], name='Lành', emo='HC-MOT-054')
-    s.cast('KEN', KEN, x='giuong+590', face=-1, base='HC-MOT-001', vox=V['KEN'], name='Bác Tư Kèn', emo='HC-MOT-060')
+    s.cast('KEN', KEN, x='giuong+540', face=-1, base='HC-MOT-001', vox=V['KEN'], name='Bác Tư Kèn', emo='HC-MOT-060')
     s.prop('HC-PRP-012', 'giuong', z=4)
     s.crowd(THO, 7, 1150, 1840, 868, 896, ['HC-MOT-001', 'HC-MOT-008'], faces=-1, seed=21, s0=.92, s1=1., dim=.25, emo='HC-MOT-054')
     s.vfx('HC-VFX-015', 820, 905, z=35, strength=.3)
@@ -116,7 +116,7 @@ def kiem_duyet():
     s.cast('DUYET', DUYET, x='ban-40', y=805, face=1, base='HC-MOT-005', vox=V['DUYET'], name='Viên kiểm duyệt', hold={'f': 'HC-PRP-002'})
     s.prop('HC-PRP-004', 'ban+150', z=14)
     s.shot('WS', on='DUYET', dur=4.4, cam='HC-CAM-001')
-    s.text('Phòng kiểm duyệt thư, Marseille', .8, 'S1-.2', x=110, y=980, size=58, align='left', c='#efe2c8', plate=.4)
+    s.text('Phòng kiểm duyệt thư, Marseille', .8, 'S1-.2', x=110, y=880, size=58, align='left', c='#efe2c8', plate=.4)
     s.shot('MCU', on='DUYET', lines=[('DUYET', 'Chết ngày hai mươi tư. Viết thư ngày hai mươi chín.', dict(wait=.4))], do=[(0, 'DUYET', 'emo', 'HC-MOT-061'), (0, 'DUYET', 'look', (980, 760))], post=.6)
     s.shot('ECU', on='DUYET', dur=4.8, do=[(.8, 'DUYET', 'look', (1300, 300)), (0, 'DUYET', 'emo', 'HC-MOT-062')], cam='HC-CAM-001')
     s.shot('MS', on='DUYET', lines=[('DUYET', 'Không lộ bí mật quân sự. Không chê bai nhà nước.', dict(wait=.3)), ('DUYET', 'Cho qua.', dict(tone='khẽ', wait=1.5))],
@@ -146,7 +146,7 @@ def dau_kia():
     s.cast('TRAM', 'HC-CHR-014', x='chong+560', face=-1, base='HC-MOT-016', vox='HC-VOX-020', name='Phu trạm')
     s.prop('HC-PRP-006', 'chong', z=-6).prop('HC-PRP-005', 'chong+130', z=14)
     s.shot('WS', on='GAM', cam='HC-CAM-005', lines=[('KE', 'Bà cụ mất từ mùa xuân năm trước. Trước cả lá thư đầu tiên.', dict(wait=1.4))], do=[(0, 'GAM', 'gesture', 'HC-MOT-031')], post=1.)
-    s.text('Một làng ven sông, Thái Bình', .8, 'S1-.3', x=110, y=980, size=58, align='left', c='#fff3da', plate=.4)
+    s.text('Một làng ven sông, Thái Bình', .8, 'S1-.3', x=110, y=880, size=58, align='left', c='#fff3da', plate=.4)
     s.shot('MCU', on='GAM', lines=[('TRAM', 'Lại thư cho anh Thìn à cô?', dict(wait=.6)), ('GAM', 'Vâng.', dict(wait=.5)), ('GAM', 'Bên ấy vẫn còn người viết.', dict(wait=.5))],
            do=[(0, 'GAM', 'gesture', 'HC-MOT-031'), ('L0e', 'GAM', 'look', 'TRAM'), ('L2', 'GAM', 'emo', 'HC-MOT-062')], cam='HC-CAM-001', post=1.)
     s.shot('MS', on='GAM', dur=5.4, do=[(.2, 'GAM', 'gesture', 'HC-MOT-035')], sfx=[(.5, S['giay'], -1)])

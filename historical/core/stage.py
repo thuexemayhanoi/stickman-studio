@@ -770,7 +770,9 @@ class Renderer:
             if t0 <= t < t1:
                 a = ease((t - t0) / q['fade']) * ease((t1 - t) / q['fade'])
                 if q['plate']:
-                    g.vgrad(0, q['y'] - q['size'] * 2.4, W, q['size'] * 4.6, ['#000000', '#000000', '#000000'], alpha=q['plate'] * a * .5)
+                    top, tall, k = q['y'] - q['size'] * 2.4, q['size'] * 4.6, q['plate'] * a * .55      # nền tối tan dần hai mép, không để lại vạch
+                    shade = skia.GradientShader.MakeLinear([(0, top), (0, top + tall)], [color('#000000', v * k) for v in (0., .8, 1., .8, 0.)], [0., .32, .5, .68, 1.])
+                    c.drawRect(skia.Rect.MakeXYWH(0, top, W, tall), skia.Paint(Shader=shade, AntiAlias=True))
                 g.text(q['s'], q['x'] + 2, q['y'] + 3, q['size'], '#000000', a * .55, q['style'], q['align'], q['spacing'])
                 g.text(q['s'], q['x'], q['y'], q['size'], q['c'], a, q['style'], q['align'], q['spacing'])
 
