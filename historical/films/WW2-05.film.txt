@@ -1,0 +1,253 @@
+# WW2-05 | Tấm rèm
+@logline: Trong một căn phòng ở Thượng Hải ngăn đôi bằng tấm rèm, gia đình thợ may Vienna mất chiếc máy khâu và nghi ngay nhà bên kia, còn tấm rèm thì mỗi tháng một ngắn đi.
+@period: Mùa xuân 1943 đến mùa đông 1945
+@place: Một phòng gác hai trong ngõ nhỏ khu Hồng Khẩu, Thượng Hải
+@premise: Người tị nạn Do Thái bị dồn vào một khu nhỏ ở Hồng Khẩu, sống chen với dân Hoa vốn đã chật. Nhà ông Blum thuê nửa phòng, nửa kia là nhà ông Thẩm. Giữa hai nhà là một tấm rèm xanh.
+@conflict: Chiếc máy khâu biến mất đúng lúc cả hai nhà cùng đói. Không ai có tiếng chung để hỏi cho ra lẽ. Hai đứa trẻ hiểu nhau thì lại bị cấm nói chuyện.
+@twist: Lotte, vợ ông Blum, đã bán máy để mua thuốc cho con gái nhà họ Thẩm và giấu chồng. Ông Thẩm biết, đã cầm chiếc xe kéo của mình để chuộc máy về, giấu dưới gầm giường vì không biết trả thế nào cho bà khỏi lộ. Còn tấm rèm ngắn đi vì chị Phượng cắt dần để may áo rét cho ông Blum, người đã bán áo mua cháo cho cả hai nhà.
+@theme: Hai nhà suýt ghét nhau vì ai cũng giấu một việc tốt.
+@fiction: Có thật: tuyên cáo khu hạn chế năm 1943, cảnh chen chúc trong ngõ, giấy thông hành, dịch viêm màng não từ xuân 1944 và thuốc sulfa, trận bom tháng 7 năm 1945 và ngày bỏ lệnh cấm. Hư cấu: hai gia đình, căn phòng, chiếc máy khâu và tấm rèm. Viên chức cấp giấy có thật không xuất hiện và không có thoại.
+@char: Ông Blum | thợ may Vienna, 48 tuổi | cao gầy, áo choàng dài lúc đầu phim, thước dây quàng cổ | nam trung niên, mỉa mai, sĩ diện
+@char: Lotte | vợ ông Blum, 43 tuổi | khăn trùm, tay luôn bận, hay đứng sát rèm nghe | nữ, nhỏ nhẹ, quyết đoán ngầm
+@char: Franzi | con gái nhà Blum, 12 tuổi | hai bím, tất lệch, học tiếng rất nhanh | trẻ con, lanh, thích sửa lỗi người lớn
+@char: Ông Thẩm | kéo xe, 45 tuổi | chân gân, nón, ngồi xổm hút thuốc cạnh cửa sổ | nam, ít nói, tự trọng
+@char: Chị Phượng | vợ ông Thẩm, 37 tuổi | áo vá, kim cài ngực áo, bước rất êm | nữ, khéo, thẳng
+@char: Tiểu Mai | con gái nhà Thẩm, 6 tuổi | đầu tròn, chui qua chui lại dưới rèm | trẻ con, giọng tí hon
+@char: Bà ngoại | mẹ chị Phượng, 72 tuổi | nằm giường trong, chỉ thấy bóng trên rèm, quạt nan | nữ già, gắt, thấy hết
+@source: S1 | Proclamation of Restricted Zone in Shanghai for Refugees | United States Holocaust Memorial Museum | https://encyclopedia.ushmm.org/content/en/document/proclamation-of-restricted-zone-in-shanghai-for-refugees | tuyên cáo ngày 18 tháng 2 năm 1943
+@source: S2 | The Designated Area | Shanghai History Map | https://shanghaistorymap.com/stories/the-designated-area | số người trong khu, dân Hoa sống cùng phố, giấy thông hành
+@source: S3 | Improvised Care: Jewish Refugee Medicine and Public Health in Wartime Shanghai | Medical History, Cambridge University Press | https://www.cambridge.org/core/journals/medical-history/article/improvised-care-jewish-refugee-medicine-and-public-health-in-wartime-shanghai-19381945/6CDC2554A9F0DFC9AB8BA5694FE9FBE8 | số người tị nạn và số phải chuyển vào khu
+@source: S4 | Nghiên cứu về viêm màng não ở Thượng Hải thời chiến | Kyushu University Library | https://api.lib.kyushu-u.ac.jp/opac_download_md/7148424/45_p085.pdf | dịch từ mùa xuân 1944, hơn 1.000 ca, chữa bằng thuốc sulfa
+@source: S5 | Nghiên cứu về người tị nạn ở Thượng Hải | OAPEN Library | https://library.oapen.org/bitstream/handle/20.500.12657/44046/external_content.pdf | trận bom 17 tháng 7 năm 1945, bỏ lệnh hạn chế tháng 8 năm 1945
+@source: S6 | Polish Jewish Refugees in the Shanghai Ghetto | United States Holocaust Memorial Museum | https://encyclopedia.ushmm.org/content/en/article/polish-jewish-refugees-in-the-shanghai-ghetto-19411945 | điều kiện ở trong ngõ
+@fact: Ngày 18 tháng 2 năm 1943 nhà cầm quyền Nhật ra tuyên cáo buộc người tị nạn không quốc tịch dọn vào một khu ở Hồng Khẩu. | S1
+@fact: Khoảng 16.000 người tị nạn phải chuyển vào khu này. | S3
+@fact: Trong cùng những con phố ấy có chừng 100.000 dân Hoa sinh sống. | S2
+@fact: Ra khỏi khu phải có giấy thông hành. | S2
+@fact: Từ mùa xuân 1944 có dịch viêm màng não kéo dài chừng một năm, hơn một nghìn ca, chữa bằng thuốc sulfa. | S4
+@fact: Ngày 17 tháng 7 năm 1945 Hồng Khẩu bị trúng bom; tháng 8 năm 1945 lệnh hạn chế đi lại được bỏ. | S5
+@need: CHR | Thợ may Vienna áo choàng dài, về sau thay bằng áo chắp vải rèm
+@need: CHR | Người kéo xe Thượng Hải nón, ống quần xắn
+@need: CHR | Bé gái chui dưới rèm
+@need: MOT | Đạp máy khâu, tay lái vải
+@need: MOT | Nghe trộm qua rèm, nín thở
+@need: BG | Phòng gác hai chia đôi bằng rèm, hai nửa hai màu sáng
+@need: BG | Ngõ nhỏ Hồng Khẩu, dây phơi chằng chịt
+@need: PRP | Máy khâu đạp chân đầu đen chữ vàng
+@need: PRP | Tấm rèm xanh sáu độ dài khác nhau
+@need: PRP | Xe kéo tay và tờ giấy cầm đồ
+@need: CAM | Khung chính diện cắt đôi bởi mép rèm
+@need: VFX | Bóng đổ của nhà bên lên rèm như rối bóng
+@need: SFX | Máy khâu, dép lê, tiếng rao ngõ
+@need: MUS | Vĩ cầm quán cà phê Vienna và đàn nhị đối đáp
+## HỒI 1 | Rèm chấm đất | Hai nhà chỉ nghe thấy nhau
+### 1 | Vạch phấn | Phòng gác hai | mùa xuân 1943 | 95s | rèm kéo ngang khung
+Ý: Chủ nhà vạch một đường phấn trên sàn. Đường phấn chạy qua giữa cửa sổ duy nhất.
+Hình: Khung chính diện, phòng trống. Vạch phấn. Hai gia đình bước vào từ hai bên, mang theo tất cả những gì có. Rèm xanh treo lên, chấm đất.
+Âm: Phấn rít, vòng rèm trượt.
+Shot: WS phòng chính diện; ECU vạch phấn; MS rèm kéo
+ĐÁM ĐÔNG: Bên này nhà ông. Bên kia nhà ông. Cửa sổ mỗi nhà một nửa.
+Ông Blum: Nửa nào mở được?
+ĐÁM ĐÔNG: Nửa kia.
+### 2 | Máy khâu lên gác | Cầu thang hẹp | tiếp theo | 85s | bánh đà quay tít
+Ý: Chiếc máy khâu là cả gia tài nhà Blum. Kẹt ở cầu thang, phải có người bên kia rèm ra khiêng hộ.
+Hình: Ông Blum kéo trên, một đôi chân gân guốc đẩy dưới. Hai người không nhìn thấy mặt nhau vì máy ở giữa.
+Âm: Gỗ kẽo kẹt, hai thứ tiếng cùng chửi cầu thang.
+Shot: MS máy kẹt cầu thang; CU hai đôi tay; MCU Ông Thẩm ló ra
+Ông Blum: Sang trái! Trái! Links!
+Ông Thẩm: Phải nữa. Phải.
+Franzi: Hai người nói cùng một phía đấy ạ.
+### 3 | Rối bóng | Phòng gác hai | đêm | 90s | bóng tắt theo đèn
+Ý: Đêm, mỗi nhà thành một vở rối bóng trên rèm cho nhà kia xem.
+Hình: Bóng bà ngoại quạt, bóng ông Thẩm rửa chân, từ phía bên kia là bóng ông Blum may, tay to như cánh.
+Âm: Máy khâu, quạt nan.
+Shot: WS rèm sáng hai mặt; MCU Tiểu Mai xem bóng; MCU Franzi xem bóng
+Bà ngoại: Ông tây gầy ấy ngồi may cả đêm. Trông như con châu chấu.
+Lotte: Bà cụ bên ấy lại quạt. Tháng Ba mà quạt.
+Ông Blum: Bà ấy quạt ta đi.
+### 4 | Chui rèm | Dưới mép rèm | sáng | 80s | mép rèm lay
+Ý: Tiểu Mai chui qua xin sợi chỉ đỏ. Franzi học từ đầu tiên: chỉ.
+Hình: Máy sát sàn. Hai đôi mắt trẻ con hai bên mép rèm.
+Âm: Thì thầm.
+Shot: ECU hai đôi mắt; CU sợi chỉ đỏ; MS hai đứa nằm sấp
+Tiểu Mai: Xiàn.
+Franzi: Xiàn. Chỉ. Faden.
+Tiểu Mai: Pha-đen. Nghe như cái gáo.
+### 5 | Giấy thông hành | Cổng khu | trưa hè 1943 | 90s | con dấu bấm giờ
+Ý: Ông Blum xin ra ngoài giao com lê. Được ba giờ. Ông Thẩm kéo xe ngang, kéo ông đi, không lấy tiền.
+Hình: Hàng người chờ, nắng. Ông Blum ngồi xe kéo lần đầu, ngượng, cứ nhấp nhổm định đẩy hộ.
+Âm: Đồng hồ, bánh xe.
+Shot: WS hàng người ở cổng; MS xe kéo; MCU Ông Blum nhấp nhổm
+Ông Blum: Tôi xuống chạy cùng nhé?
+Ông Thẩm: Ngồi im. Nặng hơn đấy.
+### 6 | Bà vợ và người đàn bà bên kia | Bếp than ngoài cầu thang | chiều | 85s | khói lẫn khói
+Ý: Hai người đàn bà chung một cái bếp. Lotte nêm bột ớt nhầm. Chị Phượng ăn, chảy nước mắt, gật đầu lịch sự.
+Hình: Hai cái nồi trên một bếp. Hai cái tay cùng với một nắp vung.
+Âm: Dầu nổ, ho.
+Shot: CU hai nồi; MCU Chị Phượng nước mắt; MCU Lotte
+Lotte: Ngon không?
+Chị Phượng: Cay.
+Franzi: Chị ấy bảo ngon ạ.
+Chị Phượng: Con bé này dịch giỏi.
+### 7 | Máy dừng | Phòng gác hai | mùa đông 1943 | 85s | bánh đà quay chậm rồi đứng
+Ý: Không còn khách may. Máy im. Nửa phòng bên kia cũng thấy trống vì thiếu tiếng nó.
+Hình: Ông Blum lau máy không. Bên kia rèm, ông Thẩm nghiêng tai.
+Âm: Lần đầu ta nghe rõ gió.
+Shot: CU bánh đà đứng; MCU Ông Thẩm nghe; MCU Ông Blum
+Ông Thẩm: Sao hôm nay nó không kêu?
+Chị Phượng: Hết vải.
+Ông Thẩm: Thế thì khó ngủ.
+### 8 | Áo đổi cháo | Phòng gác hai | Tết 1944 | 95s | móc áo trống lắc
+Ý: Ông Blum bán áo choàng Vienna, mang về một nồi cháo to quá mức cho ba người. Ông bảo: họ đong nhầm.
+Hình: Móc áo trống. Nồi cháo chia hai, một nửa đẩy qua mép rèm bằng mũi giày.
+Âm: Nồi trượt trên sàn, chạm vạch phấn, đi qua.
+Shot: CU móc áo; ECU nồi trượt qua mép rèm; MCU Ông Blum cắn môi
+Lotte: Áo anh đâu?
+Ông Blum: Nóng. Ở đây xuân đến sớm.
+Bà ngoại: Châu chấu cởi cánh rồi.
+## HỒI 2 | Rèm ngang gối | Cái máy mất, tấm rèm ngắn đi
+### 9 | Sốt | Nửa phòng nhà Thẩm | tháng Ba 1944 | 100s | bóng người cúi trên rèm
+Ý: Tiểu Mai sốt cao, cứng cổ. Ngõ có dịch. Qua rèm Lotte thấy bóng người mẹ cúi mãi không ngẩng.
+Hình: Bóng trên rèm: người mẹ, đứa bé, bà ngoại thôi quạt. Lotte đứng sát mặt vải, tay chạm vải.
+Âm: Tiếng bé rên. Lotte thở cùng nhịp.
+Shot: WS rối bóng; MCU Lotte sát rèm; CU tay hai người đàn bà chạm hai mặt vải
+Franzi: Mẹ ơi, họ bảo cần thuốc. Thuốc tây. Mà đắt bằng cái nhà.
+Lotte: Đắt bằng cái gì nữa?
+Franzi: Bằng cái máy của bố.
+### 10 | Sáng ra thì mất | Nửa phòng nhà Blum | hai hôm sau | 95s | vệt bốn chân máy trên sàn
+Ý: Ông Blum dậy, chỗ máy khâu trống trơn. Lotte nói không biết. Bà nhìn đi chỗ khác.
+Hình: Bốn vết lõm trên sàn. Ông Blum đứng giữa, thước dây rơi khỏi cổ.
+Âm: Không có gì để nghe, và đó là vấn đề.
+Shot: ECU bốn vết lõm; WS chỗ trống; MCU Lotte
+Ông Blum: Bốn mươi cân! Ai vác bốn mươi cân xuống thang mà ta không hay?
+Lotte: Anh ngủ say.
+Ông Blum: Tôi không ngủ từ năm ba mươi tám.
+### 11 | Ai khỏe nhất nhà | Phòng gác hai | tiếp theo | 90s | mắt nhìn qua khe rèm
+Ý: Trong nhà chỉ có một người vác nổi máy xuống thang. Ông Blum nhìn đôi chân gân guốc dưới mép rèm.
+Hình: Mép rèm nay cách sàn một gang. Đôi chân ông Thẩm đứng đó. Ông Blum nhìn mãi.
+Âm: Dép lê bên kia khựng lại.
+Shot: CU đôi chân dưới rèm; MCU Ông Blum; MS hai người hai bên rèm
+Ông Blum: Hỏi ông ấy xem đêm qua ông ấy ở đâu.
+Franzi: Con không dịch câu đó.
+### 12 | Tiểu Mai ngồi dậy | Nửa phòng nhà Thẩm | tuần sau | 90s | nắng trên chăn
+Ý: Bé qua khỏi. Chị Phượng tìm người đưa thuốc để tạ. Lotte lắc đầu, bảo chắc thầy thuốc thương tình.
+Hình: Tiểu Mai đòi sợi chỉ đỏ. Chị Phượng nhìn vết bấm trên ngón tay Lotte, vết của người vừa ký giấy bán đồ.
+Âm: Bà ngoại lại quạt.
+Shot: MCU Tiểu Mai; CU ngón tay Lotte dính mực; MCU Chị Phượng
+Chị Phượng: Ai cho thuốc?
+Lotte: Không biết. Người tốt.
+Chị Phượng: Người tốt tay dính mực tím.
+### 13 | Chuột Hồng Khẩu | Phòng gác hai | tháng Tư | 85s | mép rèm nhích lên
+Ý: Rèm ngắn thêm một gang. Ông Blum buộc tội chuột, rồi buộc tội nhà bên cắt rèm đem bán.
+Hình: Đường cắt rất thẳng, thợ may nhìn là biết không phải chuột.
+Âm: Kéo cắt rất khẽ trong đêm, ta nghe được mà ông thì ngáy.
+Shot: ECU đường cắt; MCU Ông Blum cúi xem; WS rèm ngang mắt cá
+Ông Blum: Chuột dùng kéo. Đường cắt đẹp đấy. Thuận canh sợi.
+Lotte: Anh khen hay chê?
+Ông Blum: Tôi điều tra.
+### 14 | Tiếng máy trong đêm | Nửa phòng nhà Blum | đêm tháng Năm | 100s | bóng tối có nhịp
+Ý: Ông Blum nghe tiếng máy khâu của mình ở phía bên kia rèm. Nhịp thưa, vụng, đúng là nó.
+Hình: Ông ngồi bật dậy. Trên rèm không có bóng, vì người may không thắp đèn. Lotte giữ tay ông.
+Âm: Máy khâu, chậm, bị bóp nghẹt dưới chăn.
+Shot: MCU Ông Blum nghe; CU tay Lotte níu; WS rèm tối
+Ông Blum: Vòng bi thứ ba kêu tắc. Máy tôi.
+Lotte: Anh mơ rồi.
+Ông Blum: Máy tôi, Lotte. Tôi nhận ra nó như nhận ra em ho.
+### 15 | Người kéo xe đi bộ | Ngõ | sáng | 90s | hai càng xe của người khác
+Ý: Franzi để ý ông Thẩm không còn xe. Ông đi vác thuê, về muộn, chân sưng. Hỏi thì ông bảo xe đem sơn.
+Hình: Ông Thẩm vác bao hàng qua chính chiếc xe kéo cũ của mình, giờ có người khác kéo.
+Âm: Chuông xe quen.
+Shot: MS ông Thẩm vác bao; WS xe cũ lướt qua; MCU Franzi
+Franzi: Xe bác sơn màu gì ạ?
+Ông Thẩm: Xanh.
+Franzi: Người kia đang kéo xe đỏ có vết xước của bác.
+Ông Thẩm: Cháu đừng dịch cái này.
+### 16 | Cấm nói | Mép rèm | hè 1944 | 85s | sợi chỉ đỏ đứt
+Ý: Ông Blum cấm Franzi sang. Hai đứa trẻ vẫn nằm hai bên rèm, chuyền sợi chỉ, nay phải nói thật nhỏ.
+Hình: Rèm đã ngắn, hai đứa gần như thấy mặt nhau. Đứa nào cũng giữ một điều của người lớn.
+Âm: Thì thầm.
+Shot: MS hai đứa dưới mép rèm; ECU sợi chỉ; MCU Tiểu Mai
+Tiểu Mai: Dưới giường em có con thú sắt.
+Franzi: Thú gì?
+Tiểu Mai: Mẹ em cho nó ăn vải. Ban đêm thôi.
+Franzi: Em đừng nói với bố chị.
+### 17 | Tờ giấy cầm đồ | Cầu thang | mùa thu 1944 | 100s | tờ giấy trong lòng bàn tay
+Ý: Lotte tới tiệm cầm đồ định hỏi chuộc trả góp. Người ta bảo máy đã có người chuộc từ lâu, trả bằng một chiếc xe kéo.
+Hình: Quầy cao như bục tòa. Lotte ngước lên. Tờ giấy chuộc có dấu ngón cái to bè.
+Âm: Bàn tính.
+Shot: WS quầy cao; ECU dấu ngón cái; MCU Lotte
+ĐÁM ĐÔNG: Chuộc rồi. Ông kéo xe. Đổi cả xe.
+Lotte: Từ bao giờ?
+ĐÁM ĐÔNG: Ngay tuần bà bán.
+## HỒI 3 | Rèm ngang mắt | Không còn gì để che
+### 18 | Hai người đàn bà | Bếp cầu thang | tối | 110s | hai cái bóng thành một
+Ý: Lotte và chị Phượng nói với nhau gần hết, chỉ bằng dăm chữ. Rồi cả hai quyết định vẫn phải giấu, vì hai ông chồng.
+Hình: Lửa bếp. Chị Phượng lật vạt áo cho xem mảnh rèm xanh khâu dở. Lotte bịt miệng cười rồi khóc.
+Âm: Nồi sôi.
+Shot: MS hai người bên bếp; CU mảnh vải xanh; MCU từng người
+Lotte: Máy. Dưới giường. Tại sao không trả?
+Chị Phượng: Trả, ông ấy hỏi. Ông ấy hỏi, chị khổ.
+Lotte: Còn rèm?
+Chị Phượng: Mùa đông. Ông ấy không có áo. Vẫn hát.
+### 19 | Đêm rét | Phòng gác hai | tháng Giêng 1945 | 90s | hơi thở trắng
+Ý: Ông Blum run cầm cập mà vẫn khăng khăng xuân sớm. Ông nghe tiếng máy lại chạy và lần này ông đứng dậy.
+Hình: Nước trong chậu đóng váng. Ông tay cầm đèn, tay nắm mép rèm.
+Âm: Máy khâu nhanh hơn, như chạy đua.
+Shot: MCU Ông Blum run; CU tay nắm rèm; WS căn phòng tối và quầng đèn
+Lotte: Đừng, anh.
+Ông Blum: Tôi chỉ muốn nhìn mặt người ngồi vào máy tôi.
+### 20 | Kéo rèm | Phòng gác hai | tiếp theo | 130s | rèm giật tung
+Ý: Ông giật rèm. Chị Phượng ngồi máy, trên bàn là cái áo khoác nam bằng vải rèm, đúng số đo của ông, thiếu một cái tay.
+Hình: Cả hai nhà lần đầu nhìn thấy nhau trọn vẹn. Áo xanh nằm giữa. Rèm trên tay ông có đúng hình cái tay áo còn thiếu.
+Âm: Máy dừng. Vòng rèm rơi lách cách từng cái.
+Shot: WS phòng không rèm; ECU cái áo xanh; MCU Ông Blum; MCU Ông Thẩm
+Ông Blum: Vai lệch một phân.
+Franzi: Bố!
+Ông Blum: Một phân thôi. Ai lấy số đo?
+Bà ngoại: Tôi. Nhìn bóng trên rèm mà lấy. Hai năm rồi còn gì.
+### 21 | Hỏi cung | Phòng gác hai | tiếp theo | 120s | ngọn đèn đứng giữa vạch phấn
+Ý: Hai đứa trẻ dịch, không giấu câu nào nữa. Mỗi câu đáp lại lòi ra một việc tốt khác.
+Hình: Hai nhà ngồi hai bên vạch phấn đã mờ. Franzi và Tiểu Mai ngồi ngay trên vạch.
+Âm: Dịch qua dịch lại, càng lúc càng nhanh, rồi lặng.
+Shot: WS hai nhà đối diện; MCU hai đứa trẻ; MCU từng người lớn cúi mặt
+Ông Blum: Ai bán máy?
+Lotte: Em.
+Ông Blum: Ai chuộc?
+Ông Thẩm: Tôi.
+Ông Blum: Bằng gì?
+Tiểu Mai: Bằng xe ạ! Xe không sơn đâu ạ!
+Ông Thẩm: Con bé này.
+Ông Blum: Còn ai giấu gì nữa không? Nói nốt đi, tôi lạnh.
+### 22 | Tay áo | Phòng gác hai | rạng sáng | 95s | bánh đà quay
+Ý: Hai thợ may, một ông một bà, cùng may nốt cái tay áo. Ông Blum sửa vai, chị Phượng không cho sửa.
+Hình: Hai người tranh nhau vô lăng máy. Ông Thẩm giữ đèn. Phần rèm còn lại vừa đủ.
+Âm: Vĩ cầm và đàn nhị cùng bài.
+Shot: CU bốn bàn tay trên vải; MS hai người cãi; MCU Ông Thẩm giữ đèn
+Chị Phượng: Vai này đúng. Ông gầy đi, không phải áo rộng.
+Ông Blum: Vậy may cho tôi của năm sau. Tôi định béo lại.
+### 23 | Trời rung | Ngõ Hồng Khẩu | trưa 17 tháng Bảy 1945 | 105s | bụi trắng lấp khung rồi tan
+Ý: Trưa ấy đất rung. Ta chỉ thấy bụi và đèn đung đưa. Sau đó cả ngõ thành một trạm cứu thương, không ai còn hỏi ai nhà nào.
+Hình: Bụi. Tấm rèm cuối cùng xé làm băng. Áo xanh của ông Blum đắp cho một ông cụ Hoa. Xe kéo mượn chở người.
+Âm: Một tiếng trầm dài. Tai ù. Rồi trăm giọng gọi trăm tên.
+Shot: WS ngõ đầy bụi; CU rèm xé thành băng; MS ông Thẩm và ông Blum cùng kéo xe
+Ông Blum: Lần này tôi chạy cùng.
+Ông Thẩm: Trái! Links!
+Lotte: Ai còn vải? Vải sạch!
+### 24 | Cổng mở | Cổng khu | cuối tháng Tám 1945 | 90s | cổng không người gác
+Ý: Không còn ai gác. Ông Blum bước ra bước vào ba lần cho biết. Người quanh ông cười mà không ai bảo ông thôi.
+Hình: Cổng trống, nắng. Ông mặc áo rèm xanh giữa tháng Tám.
+Âm: Ngõ ồn trở lại.
+Shot: WS cổng trống; MS ông bước ra bước vào; MCU Ông Blum
+Franzi: Bố, tháng Tám mà.
+Ông Blum: Xuân tới sớm.
+### 25 | Nửa tấm vải | Phòng gác hai | mùa đông 1945 | 150s | phòng trống, vạch phấn, nắng cả hai nửa cửa sổ
+Ý: Nhà Blum có giấy lên tàu. Máy khâu để lại cho chị Phượng. Hai nhà cãi nhau xem ai nợ ai, và cắt mẩu rèm cuối làm hai.
+Hình: Khung chính diện như cảnh đầu. Hai nhà bước ra từ hai bên, để lại vạch phấn mờ. Cửa sổ mở được cả hai cánh: hóa ra nửa nhà Blum trước giờ chỉ kẹt vì sơn.
+Âm: Máy khâu chạy đều một đường dài rồi cắt chỉ.
+Shot: ECU kéo cắt mẩu rèm; MS Tiểu Mai buộc chỉ đỏ tay Franzi; WS phòng chính diện, cửa sổ mở
+Ông Blum: Máy ấy vòng bi thứ ba hay kêu. Tra dầu.
+Chị Phượng: Tôi biết. Tôi nghe nó lâu hơn ông.
+Ông Thẩm: Cái cửa sổ này đẩy là mở.
+Ông Blum: Ba năm tôi tưởng nó là của nhà ông.
+Tiểu Mai: Pha-đen.
+Franzi: Xiàn.

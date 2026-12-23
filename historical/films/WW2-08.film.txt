@@ -1,0 +1,241 @@
+# WW2-08 | Tờ giấy nói dối
+@logline: Năm 1950, giữa kho giấy tờ vừa đào lên ở Warsaw, người ta tìm thấy một vỏ kẹo ghi "Trong thùng này có một tờ nói dối", và người đi tìm nó là một phụ nữ đang sống dưới tên người khác.
+@period: Tháng Chín 1946 đến mùa hè 1951, xen những năm 1940 đến 1943
+@place: Warsaw, phòng sấy giấy của một viện lịch sử và khu ghetto cũ
+@premise: Hanna làm việc phơi và phân loại từng mảnh giấy của kho lưu trữ bí mật chôn trong ghetto. Mỗi cảnh mở ra từ một món nhỏ: vé tàu điện, thẻ khẩu phần, bài văn học trò. Khi hai thùng sữa được đào lên, trong đó có một vỏ kẹo viết tay báo rằng có một tờ giả.
+@conflict: Nếu một tờ giả thì cả kho bị nghi. Giám đốc muốn tìm ra trước khi có người dùng nó để phủ nhận tất cả. Hanna nhận ra nét chữ trên vỏ kẹo và không nói với ai, vì nói ra thì phải nói luôn mình là ai.
+@twist: Tờ nói dối là tờ khai rằng Rywa Zylber, 17 tuổi, đã chết vì sốt. Rywa chính là Hanna. Dawid, cậu bé đưa giấy, đã khai cho cô chết để không ai đi tìm khi cô trốn ra ngoài. Tờ khai ấy được gửi một bản cho cha cô ở Montevideo, nên suốt mấy năm ông không trả lời những lá thư mà ông tưởng là của kẻ lừa. Cô dùng chính tờ giấy đó để chứng minh mình còn sống.
+@theme: Có một lời nói dối được chôn cùng sự thật để giữ cho một người được thật.
+@fiction: Có thật: kho lưu trữ bí mật trong ghetto Warsaw, vé tàu, vỏ kẹo và thẻ khẩu phần được gom lại, mười hộp tìm thấy tháng 9 năm 1946, hai thùng sữa do thợ xây đào trúng tháng 12 năm 1950, phần thứ ba chưa tìm ra. Hư cấu: Hanna, Dawid, Giám đốc, Janek, vỏ kẹo có dòng chữ, tờ khai và câu chuyện người cha. Những người lập kho và sống sót có thật không xuất hiện và không có thoại.
+@char: Hanna | nhân viên phơi giấy, 21 tuổi năm 1946, 25 tuổi năm 1950 | áo blouse xám, găng vải, tóc cắt ngắn, luôn ngồi quay mặt ra cửa | nữ, khẽ, dừng trước mỗi tên riêng
+@char: Dawid | cậu bé đưa giấy, 12 đến 13 tuổi | mũ lưỡi trai to, cặp học trò, chạy nhiều hơn đi | trẻ con, lém, hay ra điều kiện
+@char: Giám đốc | trưởng nhóm phân loại, 52 tuổi | kính hai tròng, tay áo ghim, ho khan | nam, mệt mỏi, chính xác
+@char: Janek | thợ lái máy xúc rồi thành người khuân vác của viện, 28 tuổi | quần yếm, tay to, đi rón rén quanh giấy | nam, chân chất, hỏi đúng chỗ
+@char: Cô Mira | đồng nghiệp đánh máy, 30 tuổi | son môi đỏ, khăn cổ, gõ rất nhanh | nữ, nhanh nhảu, tốt bụng tới mức nguy hiểm
+@char: Người cha | thợ làm kẹo ở Montevideo, 55 tuổi | tạp dề trắng, chỉ thấy lưng và tay tới cảnh cuối | nam, giọng qua thư, chậm
+@source: S1 | The Oneg Shabbat Archive | United States Holocaust Memorial Museum | https://encyclopedia.ushmm.org/content/en/article/the-oneg-shabbat-archive | các loại giấy tờ được gom, ngày tìm thấy từng phần
+@source: S2 | 68th anniversary of discovering the second part of the Ringelblum Archive | Jewish Historical Institute | https://www.jhi.pl/en/articles/68th-anniversary-of-discovering-the-second-part-of-the-ringelblum-archive,404 | thợ xây đào trúng hai thùng sữa ngày 1 tháng 12 năm 1950
+@source: S3 | The Anniversary of Discovering the Ringelblum Archive | POLIN Museum | https://polin.pl/en/ringelblum-archive-discovering | mười hộp kim loại ngày 18 tháng 9 năm 1946, vé tàu điện và vỏ kẹo
+@source: S4 | Ringelblum, Emanuel | YIVO Encyclopedia | https://encyclopedia.yivo.org/article/998 | chỉ ba thành viên của nhóm sống sót, phần ba vẫn mất
+@source: S5 | Warsaw Ghetto: The story of its secret archive | BBC News | https://www.bbc.com/news/magazine-21178079 | giấy còn đọc được dù bị nước làm hỏng một phần, thùng sữa năm 1950
+@fact: Nhóm lưu trữ bí mật gom cả vé tàu điện, vỏ kẹo, thẻ khẩu phần, tranh vẽ và truyện thơ. | S1, S3
+@fact: Mười hộp kim loại của phần đầu được lấy lên từ đống đổ nát số 68 phố Nowolipki ngày 18 tháng 9 năm 1946. | S1, S3
+@fact: Giấy trong mười hộp vẫn đọc được, dù một phần bị nước làm hỏng. | S5
+@fact: Ngày 1 tháng 12 năm 1950 thợ xây khu nhà ở Muranów gặp hai thùng sữa chứa phần thứ hai. | S2
+@fact: Phần thứ ba của kho đến nay chưa tìm thấy. | S1, S4
+@fact: Chỉ ba thành viên của nhóm lưu trữ sống qua chiến tranh. | S4
+@need: CHR | Nhân viên phơi giấy blouse xám, găng vải
+@need: CHR | Cậu bé đưa giấy mũ lưỡi trai, cặp học trò
+@need: CHR | Thợ máy xúc quần yếm đi rón rén
+@need: MOT | Nhấc một tờ giấy ướt bằng hai que tre
+@need: MOT | Chạy giao giấy, trượt qua khe tường
+@need: BG | Phòng sấy giấy, dây phơi hàng trăm tờ, cửa sổ lớn
+@need: BG | Bãi gạch vụn Muranów, móng nhà mới, máy xúc
+@need: BG | Phòng học lén dưới tầng hầm
+@need: PRP | Thùng sữa nhôm gỉ, nắp kẹp
+@need: PRP | Vỏ kẹo có chữ viết tay, viên kẹo cứng
+@need: PRP | Tờ khai tử viết tay chữ r lệch
+@need: CAM | Đẩy sát vật nhỏ rồi mở ra ký ức bằng chính bề mặt nó
+@need: VFX | Chữ mực nổi lên khi giấy khô
+@need: SFX | Giấy phơi lao xao, giọt nước, máy xúc xa
+@need: MUS | Đàn dương cầm một ngón, mỗi món đồ một nốt
+## HỒI 1 | Mười hộp | Mỗi món đồ là một người
+### 1 | Vé tàu điện | Phòng sấy giấy | tháng Mười 1946 | 100s | tấm vé khô dần, mực nổi
+Ý: Phòng đầy giấy phơi như quần áo. Hanna gỡ một tấm vé tàu điện dính vào một tờ khác. Tuyến ấy đã không còn.
+Hình: Hàng trăm tờ giấy trên dây. Que tre nhấc tấm vé. Chữ nổi dần.
+Âm: Giọt nước. Giấy lao xao. Một nốt dương cầm.
+Shot: WS phòng giấy phơi; ECU tấm vé và que tre; MCU Hanna
+Giám đốc: Ghi gì?
+Hanna: Vé tàu điện. Một lượt.
+Giám đốc: Đi đâu?
+Hanna: Không ghi. Chỉ ghi một lượt.
+### 2 | Thẻ khẩu phần | Phòng sấy giấy | tiếp theo | 90s | ô vuông trên thẻ thành ô cửa sổ
+Ý: Cô Mira đánh máy danh mục, hỏi quê Hanna. Hanna trả lời bằng một câu học thuộc. Trên thẻ còn ba ô chưa cắt.
+Hình: Thẻ có ô nhỏ. Kéo cắt không bao giờ tới. Hanna ngồi quay mặt ra cửa.
+Âm: Máy chữ nhanh, dừng đúng lúc Hanna trả lời.
+Shot: ECU ba ô chưa cắt; MCU Cô Mira; MCU Hanna
+Cô Mira: Cậu người đâu nhỉ?
+Hanna: Lublin. Nhà cạnh nhà thờ.
+Cô Mira: Nhà thờ nào?
+Hanna: Cái có chuông.
+### 3 | Bài văn học trò | Hầm nhà, lớp học lén | mùa xuân 1941 | 100s | nét chữ trẻ con dẫn vào căn hầm
+Ý: Đề bài: Em nhìn thấy gì qua cửa sổ. Lớp học trong hầm không có cửa sổ. Dawid xin được tả cửa sổ của nhà khác.
+Hình: Trẻ con chen quanh một ngọn đèn. Rywa mười lăm tuổi, tóc dài, coi lớp thay cô giáo ốm. Ta nhận ra dáng ngồi quay ra cửa.
+Âm: Bút chì. Chân đi trên đầu.
+Shot: VFX chữ dẫn vào cảnh; WS hầm học; MCU Dawid
+Dawid: Chị Rywa, em tả cửa sổ bịa được không?
+Hanna: Bịa thì phải bịa cho đúng.
+Dawid: Thế em cho nó có rèm.
+### 4 | Thiệp mời hòa nhạc | Phòng sấy giấy và phòng hòa nhạc nhỏ | 1946, 1941 | 90s | nốt nhạc in hiện lên
+Ý: Tấm thiệp ghi giờ biểu diễn. Giám đốc nghe trong đầu. Ông từng ngồi hàng ghế ấy.
+Hình: Bên trái ghế trống phủ bụi, bên phải ghế kín người mặc áo khoác ngồi nghe.
+Âm: Tứ tấu, một cây đàn thiếu dây.
+Shot: ECU tấm thiệp; WS chia đôi quá khứ hiện tại; MCU Giám đốc
+Giám đốc: Hôm đó rét. Không ai cởi áo. Vỗ tay bằng găng, nghe như chim bay.
+Hanna: Bản cuối là gì ạ?
+Giám đốc: Mọi người ngồi lại cho hết. Tôi không nhớ là bản gì.
+### 5 | Đồng xu công | Khe tường ghetto | mùa hè 1941 | 95s | bóng chạy sát tường
+Ý: Dawid làm chân chạy giấy cho những người lớn đang gom chuyện. Cậu ra giá: một mẩu giấy một viên kẹo.
+Hình: Cậu trượt qua khe, cặp học trò sột soạt giấy vụn. Rywa đi sau, sợ hơn cậu.
+Âm: Chân chạy, thở. Tiếng rao bánh mì.
+Shot: tracking theo Dawid; CU cặp đầy giấy; MCU Rywa đứng thở
+Dawid: Họ trả tiền để nhặt rác đấy chị ạ.
+Hanna: Không phải rác.
+Dawid: Em biết. Nên em mới lấy giá cao.
+### 6 | Vỏ kẹo thứ nhất | Hầm nhà | mùa thu 1941 | 95s | giấy bóng kính vò rồi duỗi
+Ý: Dawid giữ vỏ kẹo Montevideo mà cha Rywa gửi trước chiến tranh. Cậu bảo giấy kẹo phải ghi thật: hôm nay còn hai viên.
+Hình: Vỏ kẹo có hình ngọn hải đăng. Hai viên kẹo trên tay chị. Họ chia một, để dành một.
+Âm: Giấy bóng kính.
+Shot: ECU vỏ kẹo hải đăng; MS hai chị em chia kẹo; MCU Rywa
+Hanna: Bố chị làm kẹo ở đấy. Bố bảo xong việc thì gọi chị sang.
+Dawid: Ở đấy có biển không?
+Hanna: Có cả hải đăng.
+Dawid: Viên kia để em giữ. Em giữ của giỏi lắm.
+### 7 | Phong bì gửi trả | Phòng sấy giấy | mùa thu 1947 | 100s | dấu đỏ đóng ngang phong bì
+Ý: Hanna gửi thư tìm cha ở Montevideo, ký tên thật lần đầu. Thư trả về với một dòng viết tay: con gái tôi mất năm 1943, xin đừng lấy tên nó mà viết cho tôi nữa.
+Hình: Cô bóc thư trong nhà kho, dưới những tờ giấy phơi. Dấu đỏ. Cô cất nó vào túi áo blouse, đi làm tiếp.
+Âm: Giấy lao xao dày lên như mưa.
+Shot: ECU dấu đỏ; MCU Hanna; WS cô đi giữa hàng giấy phơi
+Cô Mira: Thư tình à?
+Hanna: Gửi nhầm người.
+### 8 | Không có phần hai | Bãi gạch vụn phố Nowolipki | mùa thu 1949 | 90s | xẻng dựng vào nhau
+Ý: Họ đào tìm phần hai. Không thấy. Tiền hết. Giám đốc cho nghỉ. Hanna đào thêm một giờ nữa một mình, trong bóng tối.
+Hình: Bãi gạch. Tấm bản đồ vẽ theo trí nhớ của những người sống sót. Khu nhà mới cắm cọc sát bên.
+Âm: Xẻng. Gió.
+Shot: WS bãi gạch và cọc móng; CU bản đồ trí nhớ; MS Hanna đào
+Giám đốc: Về thôi. Dưới ấy nếu có thì nó đợi được.
+Hanna: Đợi thì ai cũng đợi được.
+## HỒI 2 | Hai thùng sữa | Tìm một tờ giả
+### 9 | Gầu xúc | Công trường khu Muranów | 1 tháng Mười Hai 1950 | 100s | gầu dừng giữa không trung
+Ý: Janek đang xúc đất thì nghe tiếng kim loại rỗng. Anh tắt máy, trèo xuống, phủi đất khỏi hai cái thùng sữa. Anh hét người khác đứng xa.
+Hình: Hai thùng sữa nằm nghiêng trong đất như hai người ngủ. Janek cởi mũ.
+Âm: Keng một tiếng. Động cơ tắt. Tuyết rơi nghe được.
+Shot: CU gầu chạm kim loại; WS công trường im; MCU Janek
+Janek: Sữa à?
+ĐÁM ĐÔNG: Mở ra đi!
+Janek: Không. Cái này có người cất.
+### 10 | Mở thùng | Phòng sấy giấy | hai hôm sau | 110s | nắp thùng xoay
+Ý: Thùng mở. Giấy khô gần như mới, mùi hầm nhà ùa ra. Hanna nhận ra mùi ấy và phải ngồi xuống. Trên cùng là một vỏ kẹo có hình ngọn hải đăng.
+Hình: Bốn người quanh thùng. Ánh sáng từ trong thùng hắt lên như lửa.
+Âm: Kẹp nắp bật. Cả phòng nín.
+Shot: ECU kẹp nắp; WS bốn người quanh thùng; ECU vỏ kẹo hải đăng
+Cô Mira: Ai ăn kẹo rồi vứt vỏ vào đây thế?
+Giám đốc: Đọc đi. Có chữ.
+Janek: "Giấy trong thùng này là thật, trừ một tờ. Ai tìm ra thì được viên kẹo."
+### 11 | Tường giấy | Phòng sấy giấy | tháng Mười Hai 1950 | 95s | chồng giấy cao dần che người
+Ý: Giám đốc lo hơn là vui. Một tờ giả đủ để người ta bảo tất cả là giả. Phải soát từng tờ. Hanna nhận ra chữ, và im.
+Hình: Bàn dài, chồng giấy thành tường. Hanna sau bức tường ấy.
+Âm: Lật giấy, lật giấy.
+Shot: WS tường giấy; MCU Giám đốc; MCU Hanna giữa hai chồng giấy
+Giám đốc: Trẻ con đùa cũng phải tìm. Không thì ngày sau có người lấy câu này ra mà cười.
+Hanna: Nó không đùa đâu ạ.
+Giám đốc: Cô biết nó?
+Hanna: Trẻ con thôi. Trẻ con đứa nào chả thế.
+### 12 | Bản đồ kho báu | Phòng sấy giấy | tháng Một 1951 | 90s | nét vẽ thành phố chuyển động
+Ý: Janek nghi tấm bản đồ vẽ đường ra biển từ sân nhà. Hanna bảo tấm ấy thật: có đứa trẻ thật sự định đi như thế.
+Hình: Bản đồ hoạt hình lên: một sân, một bức tường, rồi biển ngay sau tường, có hải đăng.
+Âm: Sóng biển từ một tờ giấy.
+Shot: ECU bản đồ; VFX đường đi hoạt hình; MCU Janek
+Janek: Làm gì có biển sau tường.
+Hanna: Người vẽ đâu có bảo là có. Người vẽ bảo là sẽ đi.
+Janek: Thế là thật à?
+Hanna: Thật hơn bản đồ anh dùng để xúc.
+### 13 | Lịch bóc | Phòng sấy giấy | tháng Hai 1951 | 90s | tờ lịch rơi ngược
+Ý: Một quyển lịch bóc thiếu đúng một tờ: 14 tháng Một 1943. Cô Mira ghép với danh mục, thấy cùng ngày có một tờ khai. Hanna giành lấy tờ khai đọc trước.
+Hình: Tờ khai nửa trang, dấu ngón tay. Hanna quay lưng che.
+Âm: Kim đồng hồ.
+Shot: ECU chỗ thiếu của quyển lịch; CU tay Hanna giành tờ giấy; MCU Cô Mira
+Cô Mira: Tờ gì đấy?
+Hanna: Khai tử. Bình thường.
+Cô Mira: Bình thường mà cậu xanh mặt.
+### 14 | Tờ khai | Nhà kho sau phòng sấy | tối | 125s | mực nổi tên từng chữ
+Ý: Hanna đọc một mình. Rywa Zylber, mười bảy tuổi, sốt, không còn người nhà. Người làm chứng: Dawid, mười ba tuổi. Chữ r lệch.
+Hình: Tên cô hiện từng chữ. Bóng cô trên tường, bóng một cô gái tóc dài đứng cạnh.
+Âm: Không có gì. Rồi nốt dương cầm lần đầu có hợp âm.
+Shot: ECU tên hiện từng chữ; MCU Hanna; WS hai cái bóng trên tường
+Hanna: Mình chết hôm nào nhỉ?
+Hanna: Mười bốn tháng Một. Hôm ấy tuyết mà. Hôm ấy mình còn ăn một củ cà rốt.
+### 15 | Củ cà rốt | Hầm nhà | 14 tháng Một 1943 | 130s | cửa hầm khép
+Ý: Đêm ấy Rywa phải ra ngoài bằng một cái tên khác. Dawid gọt nửa củ cà rốt làm tiệc tiễn, rồi viết tờ khai trước mặt chị, còn hỏi sốt viết thế nào.
+Hình: Hai người, một ngọn nến. Cậu viết chăm chú như làm bài văn. Chị cắt tóc.
+Âm: Kéo cắt tóc. Bút chì.
+Shot: MS hai chị em bên nến; CU kéo và tóc; ECU chữ r lệch
+Dawid: Sốt viết hai chữ t à?
+Hanna: Một thôi. Em viết gì thế?
+Dawid: Chị chết rồi thì không ai đếm thiếu chị. Bịa thì phải bịa cho đúng, chị dạy thế.
+Hanna: Còn em?
+Dawid: Em nhỏ. Em lọt khe nào chả được.
+### 16 | Bản thứ hai | Cổng ghetto | cùng đêm | 95s | phong bì trong tay áo
+Ý: Dawid chép thêm một bản tờ khai, nhờ người gửi ra ngoài cho cha Rywa ở Montevideo. Cậu nghĩ người cha thì nên biết. Cậu không kịp nghĩ là đang nói dối cả ông.
+Hình: Cậu bé dưới đèn đường viết địa chỉ thuộc lòng từ vỏ kẹo. Tuyết rơi vào chữ.
+Âm: Bước chân chị xa dần. Cậu huýt sáo cho chị đỡ sợ.
+Shot: LS bóng Rywa khuất; MS Dawid viết dưới đèn; ECU địa chỉ trên vỏ kẹo
+Dawid: Gửi bác làm kẹo. Chị ấy không đau đâu ạ.
+### 17 | Thực đơn | Phòng sấy giấy | tháng Ba 1951 | 100s | con dấu Giả treo trên giấy
+Ý: Cô Mira tin mình đã tìm ra tờ giả: một tờ thực đơn có gà quay. Giám đốc sắp đóng dấu Giả lên tờ thực đơn ấy. Hanna phải nói, hoặc để một người mơ gà quay bị đóng dấu nói dối.
+Hình: Con dấu đỏ hạ xuống chậm. Tay Hanna chen vào, dấu in lên găng vải của cô.
+Âm: Dấu đập.
+Shot: ECU con dấu; CU găng tay in chữ Giả; MCU Hanna
+Giám đốc: Gà quay, mùa đông năm bốn hai? Đây chứ đâu.
+Hanna: Không. Người ta viết thực đơn vì đói. Tờ này thật.
+Cô Mira: Thế tờ nào giả?
+Hanna: Em.
+## HỒI 3 | Viên kẹo | Dùng tờ giả để nói thật
+### 18 | Người tên Hanna | Phòng sấy giấy | tiếp theo | 125s | khung hình đứng yên giữa hàng giấy phơi
+Ý: Cô đặt tờ khai lên bàn, đặt tay mình bên cạnh. Không ai kêu lên. Cô Mira thôi gõ lần đầu tiên. Giám đốc hỏi một câu của người làm lưu trữ.
+Hình: Bốn người, một tờ giấy. Hanna ngồi quay lưng ra cửa lần đầu.
+Âm: Máy chữ im. Giấy lao xao.
+Shot: WS bốn người; ECU tay Hanna cạnh tờ khai; MCU Giám đốc
+Hanna: Rywa Zylber. Con chưa chết.
+Giám đốc: Có bằng chứng không?
+Hanna: Con là bằng chứng.
+Giám đốc: Tốt. Tôi hỏi vì thói quen thôi. Ngồi xuống đi con.
+### 19 | Đáy thùng | Phòng sấy giấy | đêm | 100s | đèn soi đáy thùng nhôm
+Ý: Janek dốc ngược thùng sữa cho chắc. Dưới đáy có lớp giấy báo lót kép. Viên kẹo ở đó. Cậu bé giữ của giỏi thật.
+Hình: Tay to của Janek thò vào thùng tới vai. Viên kẹo cứng trong lòng bàn tay, đục như thủy tinh cũ.
+Âm: Nhôm rền. Rồi tiếng tách của kẹo chạm gỗ.
+Shot: MS Janek thò tay vào thùng; ECU viên kẹo; MCU Hanna
+Janek: Cô tìm ra tờ nói dối. Của cô.
+Hanna: Nó để dành từ năm bốn mốt.
+Janek: Cậu ấy... giờ ở đâu?
+Hanna: Nó bảo lọt khe nào chả được.
+### 20 | Cái tên trong danh sách | Phòng sấy giấy | cùng tuần | 100s | danh sách cuộn dài khỏi bàn
+Ý: Hanna tìm tờ của Dawid. Không có tờ khai nào cho Dawid. Không ai còn lại để viết. Cô viết tờ ấy, bằng mực tím, sai một chữ r cho giống.
+Hình: Tờ giấy mới giữa những tờ cũ, cùng phơi trên một sợi dây.
+Âm: Bút. Một nốt dương cầm, rồi thôi.
+Shot: ECU ngòi bút; MCU Hanna; WS tờ giấy mới trên dây phơi
+Hanna: Dawid. Mười ba tuổi. Nghề nghiệp: giữ của.
+Giám đốc: Ghi vào danh mục số mấy?
+Hanna: Số tiếp theo ạ.
+### 21 | Thư gửi Montevideo | Phòng sấy giấy | tháng Tư 1951 | 105s | phong bì dày niêm lại
+Ý: Lần này không viết "con là con của bố". Cô gửi bản sao tờ khai, viết bên dưới: tờ này nói dối. Kèm viên kẹo.
+Hình: Cô ghi bên lề từng lỗi như chấm bài. Janek cân viên kẹo, trả tiền tem.
+Âm: Bút đỏ. Tem đóng dấu.
+Shot: ECU lời phê bên lề; CU viên kẹo bọc vào vỏ hải đăng; MCU Hanna
+Hanna: "Sốt viết một chữ t. Mười bốn tháng Một, sai. Nguyên nhân, sai. Tên, đúng."
+Janek: Nhỡ ông ấy ăn mất viên kẹo thì sao?
+Hanna: Bố tôi làm kẹo. Ông ấy không ăn đâu, ông ấy sẽ nhìn.
+### 22 | Xưởng kẹo | Montevideo | tháng Năm 1951 | 110s | vỏ kẹo duỗi trên mặt đá
+Ý: Ta chỉ thấy lưng và tay một ông thợ kẹo. Ông mở phong bì, lấy từ ngăn kéo ra tờ kia, bản đầu tiên, gấp đã mòn. Hai chữ r lệch cạnh nhau.
+Hình: Chảo đường, ngọn hải đăng ngoài cửa sổ. Tay ông run. Ông lấy viên kẹo soi lên ánh sáng.
+Âm: Đường sôi. Biển thật.
+Shot: CU hai tờ khai cạnh nhau; ECU viên kẹo soi sáng; MS lưng Người cha
+Người cha: Tôi vẫn bán mấy viên này. Tám năm nay không ăn nổi một viên.
+Người cha: Tên, đúng.
+### 23 | Thư trả lời | Phòng sấy giấy | mùa hè 1951 | 120s | hộp thiếc mở, giấy bóng kính tràn ra
+Ý: Một hộp thiếc tới. Kẹo hải đăng đầy hộp, mỗi vỏ kẹo có một dòng chữ: những câu ông đã định nói trong tám năm. Cả phòng im, rồi mỗi người lấy một viên.
+Hình: Nắng qua giấy bóng kính, đốm màu trên tường, trên những tờ giấy phơi.
+Âm: Giấy bóng kính của năm người mở một lúc.
+Shot: ECU vỏ kẹo có chữ; WS đốm màu khắp phòng; MCU Hanna đọc
+Người cha: "Chị ấy không đau đâu ạ. Bố đọc câu ấy mỗi tối."
+Người cha: "Tay thằng bé này viết đẹp. Nó đâu? Bố muốn trả công nó."
+Hanna: Thưa bố, nó lấy giá cao lắm.
+### 24 | Thùng thứ ba | Công trường khu Muranów | mùa thu 1951 | 150s | cẩu quay chậm trên thành phố
+Ý: Nhà mới mọc. Phần thứ ba vẫn chưa thấy. Hanna dúi một vỏ kẹo xuống kẽ móng trước khi người ta đổ xi măng. Janek giữ máy, đợi.
+Hình: Thành phố giàn giáo. Vỏ kẹo trong kẽ gạch. Bản đồ có biển sau bức tường hiện lên trời rồi tan.
+Âm: Cẩu. Dương cầm bằng cả hai tay.
+Shot: WS công trường; ECU vỏ kẹo và chữ viết; CRANE lên thành phố
+Janek: Cô viết gì trong đó?
+Hanna: "Trong thành phố này tờ nào cũng thật."
+Janek: Không trừ tờ nào?
+Hanna: Trừ một tờ. Tờ ấy tôi giữ.

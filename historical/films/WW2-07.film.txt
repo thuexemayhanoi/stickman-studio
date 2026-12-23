@@ -1,0 +1,244 @@
+# WW2-07 | Năm chuyến tàu
+@logline: Mùa đông đói ở Piraeus, một thư ký cảng Hy Lạp và một phu tàu Thổ làm việc cạnh nhau qua năm chuyến hàng, ai cũng tin là người kia không hiểu tiếng mình.
+@period: Tháng Mười 1941 đến tháng Hai 1942
+@place: Bến cảng Piraeus, Hy Lạp, và con tàu chở lương thực từ Istanbul
+@premise: Nạn đói đè lên Athens và Piraeus. Tàu Kurtuluş từ Istanbul chở đậu, hành, trứng sang cứu. Thanasis kiểm hàng phía Hy Lạp, Hasan vác hàng phía Thổ. Người ta bảo hai bên chỉ được dùng tay ra hiệu. Mỗi chuyến tàu là một chương.
+@conflict: Thanasis sinh ở Ayvalık, bị đuổi khỏi đó năm 1922, giữ chìa khóa nhà cũ và nỗi giận. Hasan sinh ở Crete, bị đưa sang Ayvalık năm 1924, và đang ở trong một ngôi nhà không phải của mình. Hàng thì hụt dần, Thanasis ghi sổ từng củ hành và nghi Hasan ăn cắp.
+@twist: Cả hai hiểu tiếng nhau từ ngày đầu và ai cũng nghe hết những điều người kia lẩm bẩm về mình. Hasan nhận ra chiếc chìa khóa vì ổ khóa ấy ở trên cửa nhà ông. Chỗ hàng hụt là do Hasan bỏ vào túi áo khoác của chính Thanasis mỗi chuyến. Thanasis tưởng vợ xoay được, còn vợ ông tưởng ông xoay được.
+@theme: Hai người bị đổi chỗ cho nhau thì cùng nhớ một ngôi nhà.
+@fiction: Có thật: tàu Kurtuluş và năm chuyến hàng tới Piraeus, chuyến thứ sáu chìm ở biển Marmara tháng 1 năm 1942 không thiệt mạng thủy thủ, tàu Dumlupınar thay thế, nạn đói, cuộc trao đổi dân cư, người Hồi giáo Crete nói tiếng Hy Lạp. Hư cấu: Thanasis, Hasan, gia đình họ, ngôi nhà, chìa khóa, cách phân công phu và thư ký trên bến. Số tấn hàng chênh nhau giữa các nguồn nên phim không đọc số.
+@char: Thanasis | thư ký kiểm hàng, 45 tuổi | áo khoác xám quá rộng vì sụt cân, sổ cái, chìa khóa đeo cổ | nam, khô, lẩm bẩm liên tục
+@char: Hasan | phu vác hàng, 47 tuổi | vai rộng, khăn quấn đầu, ria muối tiêu | nam, trầm, hát nho nhỏ
+@char: Eleni | vợ Thanasis, 40 tuổi | khăn đen, dáng nghiêng vì mệt, mắt sáng | nữ, mềm, sắc sảo
+@char: Myrto | con gái, 9 tuổi | váy cắt từ rèm, đầu gối to hơn bắp chân | trẻ con, khàn, hỏi thẳng
+@char: Cemal | thủy thủ trẻ, 20 tuổi | mũ len, răng trắng, chụp ảnh bằng tay không | nam trẻ, vô tư
+@char: Viên giám sát | người của ủy ban cứu trợ, 50 tuổi | áo dạ, bảng kẹp, giày bóng | nam, lịch sự, lạnh
+@source: S1 | Turkish Area Studies Review No. 43 | British Association for Turkish Area Studies | https://batas.org.uk/wp-content/uploads/2024/07/TASR-No43.pdf | năm chuyến tàu, vụ chìm ở đảo Marmara, tàu Dumlupınar thay thế
+@source: S2 | A Savior Sent by an Old Foe, Notes on the Great Famine in Greece | DergiPark | https://dergipark.org.tr/tr/download/article-file/558628 | hàng hóa trên từng chuyến
+@source: S3 | Turkish Ship Sinks With Aid for Greece | The New York Times, 23 tháng 1 năm 1942 | https://www.nytimes.com/1942/01/23/archives/turkish-ship-sinks-with-aid-for-greece-1800-tons-of-foodstuffs-lost.html | tàu mắc cạn ở Marmara và chìm cùng 1.800 tấn hàng
+@source: S4 | Folder 9, Foreign Economic Administration | Franklin D. Roosevelt Presidential Library | http://www.fdrlibrary.marist.edu/_resources/images/wrb/wrb1256.pdf | ngày của năm chuyến và ngày 25 tháng 2 năm 1942
+@source: S5 | The language of the Cretan Muslims | 100sources | https://100sources.gr/en/entry/the-language-of-the-cretan-muslims | người Hồi giáo Crete nói tiếng Hy Lạp, không nói tiếng Thổ
+@source: S6 | Ayvalık and the 1923 Mübadele | Duke University Libraries | https://blogs.library.duke.edu/blog/2025/02/11/ayvalik-and-the-1923-mubadele-%E1%BC%80%CE%BD%CF%84%CE%B1%CE%BB%CE%BB%CE%B1%CE%B3%CE%AE-population-exchange/ | dân Ayvalık rời đi và người Crete, Midilli tới ở
+@fact: Tàu Kurtuluş tới Piraeus năm chuyến, từ tháng 10 năm 1941 tới đầu tháng 1 năm 1942. | S1, S4
+@fact: Chuyến thứ sáu mắc cạn ở đảo Marmara vì thời tiết xấu ngày 20 tháng 1 năm 1942 rồi chìm với 1.800 tấn hàng. | S1, S3
+@fact: Tàu Dumlupınar thay thế và tới Piraeus ngày 25 tháng 2 năm 1942. | S1, S4
+@fact: Hàng gồm đậu, đậu gà, hành, khoai tây, trứng và cá muối. | S2
+@fact: Người Hồi giáo Crete bị trao đổi sang Tiểu Á nói tiếng Hy Lạp thổ ngữ Crete và nhiều người không biết tiếng Thổ. | S5
+@fact: Ước chừng 23.000 cư dân Chính thống giáo của Ayvalık phải chạy hoặc bị đưa đi, và người từ Crete, Midilli tới ở thay. | S6
+@need: CHR | Thư ký cảng áo khoác rộng, chìa khóa đeo cổ
+@need: CHR | Phu khuân vác vai rộng khăn quấn đầu
+@need: CHR | Bé gái váy may từ rèm
+@need: MOT | Vác bao theo hàng, nhịp chân chung
+@need: MOT | Giả vờ không hiểu, ngón tay ra hiệu vụng
+@need: BG | Bến cảng Piraeus mùa đông, cần cẩu im, xác tàu nghiêng xa
+@need: BG | Ngôi nhà Ayvalık có cây lựu, tưởng tượng và thật
+@need: PRP | Chìa khóa sắt cũ và ổ khóa cùng hoa văn
+@need: PRP | Sổ cái có cột "Hụt"
+@need: PRP | Bao đậu, giỏ trứng, bó hành
+@need: CAM | Cảnh cập bến lặp năm lần cùng một góc
+@need: VFX | Hai phụ đề song song hai màu cho lời độc thoại lẩm bẩm
+@need: SFX | Còi tàu xa, dây thừng, hành rơi lăn trên ván
+@need: MUS | Một điệu hát Crete dùng chung hai lời
+## HỒI 1 | Chuyến một, chuyến hai | Hai người không hiểu nhau
+### 1 | Khói tàu | Bến cảng Piraeus | tháng Mười 1941 | 95s | khói thành chữ Chuyến một
+Ý: Cảng đói nhìn thấy khói. Không ai reo, vì reo tốn sức. Thanasis mở cuốn sổ mới.
+Hình: Bến xám, người ngồi dọc tường. Khói ở chân trời. Con tàu cũ có vầng trăng đỏ vẽ trên mạn.
+Âm: Sóng. Còi tàu rất xa. Bụng ai đó réo.
+Shot: ELS con tàu nhỏ; WS người ngồi dọc tường; MCU Thanasis
+Myrto: Tàu gì đấy bố?
+Thanasis: Tàu Thổ.
+Myrto: Chở gì ạ?
+Thanasis: Chờ đếm xong đã.
+### 2 | Luật bến | Cầu tàu | tiếp theo | 90s | thang hạ xuống
+Ý: Viên giám sát phổ biến: hai bên không trò chuyện, chỉ ra hiệu. Hàng thiếu thì chuyến sau bớt đi.
+Hình: Hàng phu Thổ một bên, thư ký Hy Lạp một bên. Ở giữa là vạch vôi.
+Âm: Giọng giám sát vang như nhà ga.
+Shot: WS hai hàng người; CU vạch vôi; MCU Viên giám sát
+Viên giám sát: Không nói chuyện. Không cho, không nhận. Chỉ đếm.
+Thanasis: Đếm cả củ thối ạ?
+Viên giám sát: Nhất là củ thối.
+### 3 | Độc thoại một | Cầu tàu | tiếp theo | 110s | hai dòng phụ đề chồng nhau
+Ý: Thanasis lẩm bẩm tiếng Hy Lạp về anh phu ria rậm. Hasan lẩm bẩm tiếng Thổ về ông thư ký gầy. Cả hai mặt tỉnh như không.
+Hình: Phụ đề hai màu hiện trên đầu mỗi người. Hasan vác bao đi qua vạch, Thanasis gạch sổ.
+Âm: Bao rơi phịch. Tiếng lầm bầm đan nhau.
+Shot: MS hai người qua lại; VFX phụ đề hai màu; MCU từng khuôn mặt tỉnh bơ
+Thanasis: Ria như cái chổi. Chắc giấu được nửa cân đậu trong đó.
+Hasan: Ông này gầy đến mức cái áo đang mặc ông ta.
+Thanasis: Bốn mươi mốt bao. Đi chậm thế, bao thứ bốn hai mai mới tới.
+Hasan: Viết nhiều thế, no bằng mực chắc.
+### 4 | Củ hành lăn | Cầu tàu | tiếp theo | 90s | củ hành dừng ở mũi giày
+Ý: Một củ hành lăn tới chân Myrto. Con bé không nhặt. Hasan nhìn, rồi quay lưng rất lâu để buộc dây giày.
+Hình: Anh phu đi ủng, ủng không có dây.
+Âm: Củ hành lăn. Rồi không lăn nữa.
+Shot: CU củ hành; MCU Myrto; MS Hasan cúi buộc ủng không dây
+Myrto: Bố, chú kia buộc cái gì thế?
+Thanasis: Đừng nhìn. Nhặt đi.
+Thanasis: Hụt một. Thối.
+### 5 | Hụt | Nhà Thanasis | tối | 90s | bát đậu đặt giữa bàn
+Ý: Về nhà có một bát đậu. Eleni hỏi khéo, Thanasis tưởng vợ đổi nhẫn. Vợ tưởng chồng lấy trộm. Không ai nói ra.
+Hình: Bát đậu ở giữa, hai người nhìn nó, rồi nhìn tay nhau.
+Âm: Thìa khẽ.
+Shot: MS bàn ăn; CU ngón tay còn nhẫn; MCU Eleni
+Eleni: Hôm nay việc nặng không anh?
+Thanasis: Bình thường. Em có ra ngoài không?
+Eleni: Bình thường.
+Myrto: Đậu này bình thường mà ngon.
+### 6 | Chuyến hai | Bến cảng Piraeus | đầu tháng Mười Một 1941 | 90s | cùng một góc máy, bến đông hơn
+Ý: Cùng góc máy cảnh một. Người ngồi dọc tường nhiều hơn, có chỗ người ngồi rồi không dậy. Tàu vào.
+Hình: Tường dài. Vài tấm khăn trùm. Khói tàu.
+Âm: Còi. Lần này có tiếng ai khóc nhỏ.
+Shot: ELS cùng góc cảnh một; WS dọc tường; MCU Hasan trên boong bỏ khăn xuống
+Cemal: Năm ngoái chỗ này đông vui lắm hả bác?
+Hasan: Bác có tới bao giờ đâu.
+Cemal: Thế sao bác nhìn như về nhà?
+### 7 | Điệu hát | Cầu tàu | trưa | 100s | tiếng huýt nối sang tiếng hát
+Ý: Hasan hát nhỏ khi vác. Thanasis khựng lại: đó là điệu hát Crete, lời Hy Lạp. Rồi ông tự nhủ mình nghe nhầm vì đói.
+Hình: Bút dừng trên sổ. Hasan thấy bút dừng, đổi ngay sang ậm ừ không lời.
+Âm: Điệu hát mandolin gợi trong đầu, chỉ hai câu.
+Shot: ECU bút dừng; MCU Hasan khựng; MCU Thanasis
+Thanasis: Đói quá nghe gì cũng ra tiếng nhà.
+Hasan: Suýt nữa.
+### 8 | Chìa khóa | Cầu tàu | chiều | 95s | chìa khóa lắc trên cổ
+Ý: Thanasis cúi xuống, chìa khóa trượt khỏi áo. Hasan thấy hoa văn trên cán chìa, và đánh rơi cả bao đậu.
+Hình: Đậu đổ vỡ ra cầu tàu như mưa. Hasan không nhìn đậu. Ông nhìn chìa khóa.
+Âm: Đậu lăn, lăn, lăn.
+Shot: ECU chìa khóa; MS bao đậu vỡ; MCU Hasan
+Thanasis: Trời đất ơi, tay với chân!
+Hasan: Allah ơi, cái ổ khóa nhà mình.
+Viên giám sát: Hụt bao nhiêu?
+Thanasis: Để tôi đếm. Từng hạt.
+## HỒI 2 | Chuyến ba, chuyến bốn | Hai người bắt đầu nói to hơn mức cần
+### 9 | Chuyến ba | Bến cảng Piraeus | cuối tháng Mười Một 1941 | 90s | cùng góc máy, mưa
+Ý: Lần này, khi lẩm bẩm, Thanasis cố ý chọn câu để thử. Hasan không chớp. Quá là không chớp.
+Hình: Mưa. Hai người dưới một tấm bạt. Phụ đề hai màu tiến sát nhau.
+Âm: Mưa trên bạt.
+Shot: MS hai người dưới bạt; VFX phụ đề; ECU mắt Hasan
+Thanasis: Sau lưng ông có con bò cạp.
+Hasan: Mưa này hỏng hành mất.
+Thanasis: Không quay lại. Hoặc là điếc, hoặc là giỏi.
+### 10 | Nhà cũ | Cầu tàu | chiều | 105s | mái ngói hiện dưới mưa
+Ý: Thanasis đọc cho không khí nghe về ngôi nhà ở Ayvalık: cửa xanh, bậc thềm mẻ, cây lựu mẹ trồng. Để người kia phải nghe.
+Hình: Ngôi nhà hiện mờ trong mưa phía sau cần cẩu. Hasan vác bao đi xuyên qua nó, cúi đầu ở đúng chỗ khung cửa thấp.
+Âm: Mưa nhỏ dần theo lời kể.
+Shot: VFX nhà hiện dần; MS Hasan cúi đầu qua cửa không có thật; MCU Thanasis thấy
+Thanasis: Cửa thấp lắm. Ai lạ vào cũng cộc đầu.
+Thanasis: Ông vừa cúi xuống tránh cái gì đấy?
+Hasan: Đau lưng, đau lưng.
+### 11 | Trả lời không khí | Cầu tàu | tối | 100s | tẩu thuốc lập lòe
+Ý: Đến lượt Hasan đứng quay lưng, nói với biển bằng tiếng Thổ: về làng bên Crete, vườn ô liu, con lừa tên Kapetan để lại cho hàng xóm. Thanasis viết sổ mà tay không ghi gì.
+Hình: Hai lưng. Biển đen. Trang sổ trắng.
+Âm: Sóng. Giọng Hasan lần đầu dài hơn một câu.
+Shot: WS hai lưng người và biển; CU trang sổ trắng; MCU Thanasis
+Hasan: Người ta bảo mày là người Thổ, về Thổ đi. Tao hỏi về bằng tiếng gì. Tao chỉ biết tiếng Hy Lạp.
+Hasan: Sang bên ấy họ gọi tao là thằng Hy Lạp.
+Thanasis: Bên này họ gọi tôi là dân Thổ gội dầu.
+Hasan: Gió hôm nay cũng biết nói cơ đấy.
+### 12 | Sổ hụt | Văn phòng cảng | hôm sau | 95s | cột số đỏ dài ra
+Ý: Viên giám sát chỉ vào cột Hụt: mỗi chuyến đều mất một ít, đúng ca của anh phu ria. Ông muốn tên.
+Hình: Cột đỏ. Ngón tay gõ. Thanasis nhìn ra cửa sổ thấy Hasan cho mèo ngửi tay.
+Âm: Đồng hồ, bút gõ.
+Shot: ECU cột đỏ; MCU Viên giám sát; POV qua cửa sổ
+Viên giám sát: Một người ăn cắp thì cả tàu mang tiếng.
+Thanasis: Có thể tôi đếm sai.
+Viên giám sát: Ông đếm từng hạt.
+### 13 | Vợ hỏi | Nhà Thanasis | tối | 100s | nồi trống, bát đầy
+Ý: Eleni và Thanasis rốt cuộc phải hỏi nhau: đồ ăn ở đâu ra. Không ai trong hai người. Myrto đưa áo khoác của bố cho cả nhà ngửi: mùi hành.
+Hình: Áo khoác quá rộng trải trên bàn. Túi trong có vỏ hành, hai hạt đậu gà.
+Âm: Im. Rồi Myrto cười.
+Shot: MS áo trên bàn; ECU vỏ hành trong túi; MCU Thanasis
+Eleni: Em tưởng anh.
+Thanasis: Anh tưởng em.
+Myrto: Con tưởng cái áo.
+### 14 | Bắt quả tang | Cầu tàu | chuyến bốn, giữa tháng Mười Hai 1941 | 115s | cánh áo khoác phồng lên
+Ý: Thanasis treo áo lên cọc, rình sau thùng. Hasan đi qua, thả vào túi áo bốn củ khoai, vuốt phẳng túi, đi tiếp và hát.
+Hình: Bàn tay to thả từng củ như thả chim về tổ. Thanasis ngồi thụp xuống sau thùng, bịt miệng.
+Âm: Khoai rơi vào vải. Điệu hát Crete đủ lời.
+Shot: POV từ sau thùng; CU tay Hasan và túi áo; MCU Thanasis ngồi thụp
+Hasan: Áo này rộng thế, bỏ cả sân vào cũng vừa.
+### 15 | Người khai | Văn phòng cảng | tiếp theo | 105s | con dấu lơ lửng
+Ý: Viên giám sát bắt được khoai trong áo Thanasis. Tội thuộc về một trong hai người. Thanasis chưa kịp nói thì Hasan bước vào, nói tiếng Hy Lạp: tôi bỏ vào.
+Hình: Căn phòng nhỏ. Mọi người quay ra cửa. Hasan cúi đầu tránh khung cửa thấp thật.
+Âm: Câu tiếng Hy Lạp giọng Crete, rất rõ.
+Shot: WS văn phòng; MCU Hasan ở cửa; MCU Thanasis
+Hasan: Khoai của tôi. Phần ăn của tôi. Tôi không ăn thì tôi cho.
+Viên giám sát: Ông nói được tiếng Hy Lạp?
+Hasan: Tôi chỉ nói được mỗi tiếng đó cho ra hồn.
+### 16 | Thanasis phiên dịch | Văn phòng cảng | tiếp theo | 100s | tờ biên bản gập đôi
+Ý: Viên thuyền phó tới, chỉ biết tiếng Thổ. Không có phiên dịch. Thanasis thở dài rồi dịch, tiếng Thổ Ayvalık trơn tru. Hasan há miệng, rồi cả hai cùng nhớ lại từng câu mình đã lẩm bẩm.
+Hình: Hồi tưởng chớp: phụ đề hai màu của cảnh ba, giờ gạch chân từng câu. Hai người đỏ mặt.
+Âm: Im rất dài, rồi Cemal phì cười.
+Shot: MCU Thanasis nói tiếng Thổ; INSERT phụ đề cảnh ba; MCU Hasan
+Hasan: Cái chổi à?
+Thanasis: Cái áo mặc tôi à?
+Cemal: Hai bác nói xấu nhau có hai tháng mà nhanh thật.
+### 17 | Ăn chung | Mạn tàu | tối | 110s | hai cái thìa một nồi
+Ý: Hai người ngồi hai bên vạch vôi, một nồi đậu ở giữa. Nói đủ thứ, trừ chuyện chìa khóa. Hasan định nói ba lần.
+Hình: Vạch vôi chạy dưới đáy nồi. Cemal làm hiệu chụp ảnh bằng hai ngón tay.
+Âm: Điệu hát, mỗi người hát lời của mình, khớp.
+Shot: WS hai người và vạch vôi; CU nồi đậu; MCU Hasan định nói rồi thôi
+Thanasis: Ông ở phố nào bên ấy?
+Hasan: Phố... gần biển.
+Thanasis: Phố nào chả gần biển.
+Hasan: Ừ. Gần biển lắm.
+## HỒI 3 | Chuyến năm và chuyến sáu | Cái cửa xanh
+### 18 | Chuyến năm | Bến cảng Piraeus | đầu tháng Một 1942 | 95s | cùng góc máy, dọc tường thưa người
+Ý: Cùng góc máy. Dọc tường giờ thưa, và ai cũng hiểu vì sao thưa. Hasan đứng ở mũi tàu tìm đúng một người.
+Hình: Tường dài trống từng quãng. Myrto đứng một mình vẫy, tay nhỏ xíu.
+Âm: Còi tàu ngắn, như hỏi.
+Shot: ELS cùng góc cảnh một; WS tường thưa; MCU Hasan thấy Myrto
+Myrto: Bố cháu ốm. Bố dặn cháu đếm hộ.
+Hasan: Cháu biết đếm tới bao nhiêu?
+Myrto: Tới lúc hết.
+### 19 | Nhà Thanasis | Nhà Thanasis | tối | 130s | chìa khóa đặt vào lòng bàn tay
+Ý: Hasan tới nhà. Thanasis yếu, đưa chìa khóa: ông về bên ấy, đi qua thì xem hộ, cây lựu còn không. Hasan nói: còn, sai quả lắm.
+Hình: Tay gầy trong tay to. Hasan nhìn chìa khóa mà không dám khép tay. Eleni đứng ở cửa, nghe giọng ông, hiểu trước chồng.
+Âm: Bếp lửa nhỏ. Điệu hát rất chậm.
+Shot: ECU chìa khóa trao tay; MCU Hasan; MCU Eleni ở cửa
+Thanasis: Cửa xanh. Bậc thứ ba mẻ. Có cây lựu.
+Hasan: Bậc thứ ba, đúng rồi. Tối nào tôi chả vấp.
+Thanasis: Ông vấp?
+Hasan: Cây lựu còn. Sai quả lắm. Trẻ con hàng xóm hái trộm suốt.
+### 20 | Bên ngoài cửa | Cầu thang | tiếp theo | 105s | hai người trên một bậc thang
+Ý: Eleni hỏi thẳng. Hasan nói thật với bà: cây lựu chết rét từ năm hai mươi chín, ông chặt làm củi, và ông khóc như chặt tay. Nhà ấy ông ở mười tám năm chưa hề đóng một cái đinh.
+Hình: Cầu thang tối, hai người ngồi hai bậc. Hasan để chìa khóa giữa.
+Âm: Giọng rất nhỏ, vì cửa mỏng.
+Shot: MS hai người trên cầu thang; ECU chìa khóa giữa hai bậc; MCU Hasan
+Eleni: Sao ông không đóng đinh?
+Hasan: Nhà người ta. Đóng vào, lỡ người ta về.
+Eleni: Đừng nói cho anh ấy biết chuyện cây.
+Hasan: Tôi nói rồi còn gì. Sai quả lắm.
+### 21 | Người vẫy | Cầu tàu | hai hôm sau | 90s | dây neo rời cọc
+Ý: Tàu đi. Thanasis đứng được, tựa Myrto. Ông gọi với bằng tiếng Thổ, Hasan đáp bằng tiếng Hy Lạp, viên giám sát giả vờ kiểm bảng.
+Hình: Vạch vôi đã mờ hết vì chân người.
+Âm: Hai thứ tiếng bắt chéo qua nước.
+Shot: WS tàu rời bến; MCU Thanasis; MCU Viên giám sát nhìn xuống
+Thanasis: Chuyến sau nhớ mang quả lựu!
+Hasan: Mùa này làm gì có lựu!
+Thanasis: Thì mang cái hạt!
+### 22 | Chuyến sáu | Bến cảng Piraeus | cuối tháng Một 1942 | 120s | cùng góc máy, chân trời trống
+Ý: Cùng góc máy. Không có khói. Tin tới bằng loa: tàu mắc cạn ở biển Marmara, hàng mất hết. Không ai nói về người.
+Hình: Chân trời trống. Thanasis mở sổ, viết Chuyến sáu, để cột Hụt trống, không biết ghi gì.
+Âm: Loa rè. Gió.
+Shot: ELS chân trời trống; ECU trang sổ; MCU Thanasis
+Viên giám sát: Một nghìn tám trăm tấn.
+Thanasis: Tôi hỏi người.
+Viên giám sát: Điện tín không ghi.
+Thanasis: Đi mà đếm lại.
+### 23 | Tàu khác | Bến cảng Piraeus | 25 tháng Hai 1942 | 135s | cùng góc máy, khói mới
+Ý: Một con tàu khác vào. Hàng phu bước xuống, Thanasis nhìn từng bộ ria. Người cuối cùng cạo nhẵn mặt, cúi đầu tránh một cái khung cửa không có ở đó.
+Hình: Cùng góc máy cảnh một. Hasan không còn ria. Thủy thủ đều về được cả. Ông xòe tay: một cái ổ khóa, tháo từ cánh cửa xanh, và trong ổ khóa nhét một hạt lựu.
+Âm: Thang hạ. Rồi ổ khóa ăn chìa, một tiếng tách.
+Shot: ELS cùng góc cảnh một; MCU Hasan cạo ria; ECU chìa vào ổ
+Thanasis: Cái chổi đâu?
+Hasan: Biển lấy rồi. Người thì biển chê.
+Hasan: Nhà tôi giờ không khóa được. Ông về lúc nào cũng vào được.
+### 24 | Hạt lựu | Nhà Thanasis | tối | 135s | đất phủ hạt, khung hình ấm dần
+Ý: Bốn người gieo hạt lựu vào cái chậu mẻ. Thanasis hỏi sao cây sai quả mà chỉ mang được một hạt. Hasan nhìn Eleni. Thanasis nói ông biết từ hôm nghe ông ấy tả, vì lựu mẹ ông trồng chưa bao giờ ra quả.
+Hình: Chậu đất trên bậu cửa. Bóng cây lựu lớn dần trên tường theo lửa bếp. Ngoài kia cảng im.
+Âm: Điệu hát, hai lời, bốn giọng.
+Shot: ECU hạt lựu vào đất; MCU Thanasis; WS bóng cây trên tường
+Thanasis: Cây ấy hai mươi năm chẳng ra nổi một quả. Mẹ tôi chửi nó suốt.
+Hasan: Sao ông không nói?
+Thanasis: Ông nói dối hay quá. Tôi muốn nghe thêm.
+Myrto: Thế hạt này của cây nào?
+Hasan: Mua ở chợ, cháu ạ.
