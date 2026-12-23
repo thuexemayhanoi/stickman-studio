@@ -30,18 +30,34 @@ Tất cả chạy offline bằng CPU. Chưa có người nghe duyệt mã nào; 
 | HC-VOX-022 | Đám đông nữ | Chiến Quốc | Một người đàn bà bất kỳ trong hàng, đứng xa, không nổi hơn vai chính | Ngọc Trân | yard |
 | HC-VOX-023 | Nữ trầm ấm, rõ chữ | mọi phim | Nữ ngoài 30, giọng Bắc, ấm, rõ từng chữ, tả cái không còn đó như đang nhìn thấy | Ngọc Huyền | room |
 | HC-VOX-024 | Nam trầm miền Nam | mọi phim | Nam ngoài 40, giọng Nam, trầm, chậm, thật thà, đùa mà mặt không đổi | Adam | room |
+| HC-VOX-025 | Cậu bé lý sự | Trung cổ | Bé trai chừng 9 tuổi, nói gì cũng như đang làm chứng trước tòa | Đoan Trang (chung với 004) | hut |
+| HC-VOX-026 | Cô bé ít lời | WW2 | Bé gái chừng 10 tuổi, giọng thấp hơn tuổi, hỏi một câu rồi chờ | Quỳnh Anh (chung với 009) | room |
+| HC-VOX-027 | Bà cụ khẽ mà dai | WW2 | Nữ ngoài 70, giọng Nam, nhẹ, hỏi mãi một chuyện không buông | Thục Đoan (chung với 019) | room |
+| HC-VOX-028 | Bà già gắt, giấu mềm | Trung cổ | Nữ ngoài 60, giọng Nam, chua, ngắn, mắng xong mới gắp thức ăn cho | Mỹ Duyên (chung với 017) | hut |
+| HC-VOX-029 | Người đàn bà mệt mà chua | WW1 | Nữ ngoài 40, trầm, khô, thương người nhà bằng cách giục | Ngọc Linh (chung với 016) | room |
+| HC-VOX-030 | Cô gái nhỏ mà cứng | Trung cổ | Nữ 20, nói nhỏ, không nhường | Trúc Ly (chung với 007) | hut |
+| HC-VOX-031 | Người đàn bà giọng khàn | WW3 giả tưởng | Nữ ngoài 40, giọng Trung, thấp, ngại nhận ơn | Ngọc Trân (chung với 022) | station |
+| HC-VOX-032 | Cụ già thủng thẳng | Trung cổ | Nam ngoài 70, giọng Trung, hóm, câu nào cũng đến muộn một nhịp | Quang Sơn (chung với 021) | yard |
+| HC-VOX-033 | Ông già cằn nhằn | WW2 | Nam ngoài 60, giọng Nam, lầm bầm, tinh mắt | Minh Triết (chung với 020) | room |
+| HC-VOX-034 | Ông thầy già mỉa mai | Trung cổ | Nam ngoài 60, giọng cao, sắc, khen nghe như mắng | Thanh Bình (chung với 012) | store |
+| HC-VOX-035 | Cậu trai vỡ giọng | WW2 | Nam 16, cao, lễ phép, cố nói như người lớn | Hải Đăng (chung với 005) | room |
+| HC-VOX-036 | Chàng trai dễ hoảng | Trung cổ | Nam 20, nói nhanh, tưởng tượng ra chuyện xấu trước khi nó tới | Quốc Tuấn (chung với 002) | yard |
+| HC-VOX-037 | Người đàn ông hay mỉa | WW2 | Nam ngoài 40, lưu loát, sĩ diện, đùa để khỏi phải than | Xuân Vĩnh (chung với 008) | room |
 
 Giọng gốc là giọng mẫu đi kèm model VieNeu-TTS v3 Turbo (Apache-2.0). Không nhân bản giọng ai, không dùng
 giọng v2 (CC BY-NC). Giọng mẫu "Phạm Tuyên" bị bỏ vì trùng tên người có thật. Khi phát hành phải ghi rõ lời thoại do AI đọc.
 
-Hết giọng gốc ở mã 024 (24 giọng dùng được), nên HC-VOX-025 đến 040 để trống. Cột "Phim" không khóa mã theo thời kỳ:
+Hết giọng gốc ở mã 024 (24 giọng dùng được). Từ 025 đến 037, chủ dự án duyệt ngày 23/12/2026 cho dùng lại giọng gốc với cao độ,
+cộng hưởng, tuổi và nhịp khác; mỗi giọng gốc chỉ dùng lại một lần. **Đừng cho hai mã chung giọng gốc vào cùng một phim.**
+HC-VOX-038 đến 040 để trống vì chưa tìm được giọng đủ khác. Cột "Phim" không khóa mã theo thời kỳ:
 phim nào cũng mượn được giọng của phim khác, miễn một phim không dùng một mã cho hai vai.
 
 Đã đo thử dùng lại một giọng gốc với cao độ, cộng hưởng, tuổi, nhịp khác (cosine của bộ nhận người nói, hai câu lạ).
 Cùng một người đọc hai câu: từ 0,71, trung vị 0,80. Hai người khác nhau: trung vị 0,30, 99% dưới 0,60.
 So với chính giọng gốc của nó, đổi nhẹ dưới hai nửa cung còn 0,57 (trung vị), đổi cỡ ba nửa cung còn 0,47. Trong 240 lượt
 thử trên 22 giọng, 40 lượt vừa rời được giọng gốc vừa không trùng giọng nào khác (cùng dưới 0,50): giọng trẻ em hay dồn về
-007, 011, giọng nam hạ trầm hay dồn về 001. Kho vẫn giữ luật mỗi hồ sơ một giọng gốc (`test_audio.test_voices`).
+007, 011, giọng nam hạ trầm hay dồn về 001. `test_audio.test_voices` giữ các luật trên.
+Trong kho, giọng 025–037 gần nhất với một mã khác ở 0,55; đây là số máy, chưa có người nghe.
 
 ## Đọc thoại
 

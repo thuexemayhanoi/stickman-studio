@@ -4,7 +4,7 @@ Cập nhật khi khép mỗi phiên. Số liệu sống nằm ở `HISTORICAL_40
 
 ## Cổng duyệt đang áp dụng
 
-1. 400 mã lõi + 3 đoạn thử: xong. Chủ dự án duyệt **mở rộng 903 mã** ngày 23/12/2026; đã làm xong trừ 16 giọng, luật làm việc ở `docs/EXPANSION.md`.
+1. 400 mã lõi + 3 đoạn thử: xong. Chủ dự án duyệt **mở rộng 903 mã** ngày 23/12/2026; đã làm xong trừ 3 giọng, luật làm việc ở `docs/EXPANSION.md`.
 2. Ngưỡng hợp nhất do chủ dự án đặt: tác nhân QA độc lập chấm từ 70/100 và không còn lỗi chặn thì hợp nhất nhánh vào `main`. Điểm đó không thay điểm người duyệt; mục tiêu của người duyệt vẫn là 85/100, chưa có phiếu người thì chưa ghi Đạt.
 3. Phim dài và render hàng loạt 40 phim: **khóa**, chờ chủ dự án mở.
 4. Không tự đăng lên kênh nào.
@@ -12,8 +12,8 @@ Cập nhật khi khép mỗi phiên. Số liệu sống nằm ở `HISTORICAL_40
 
 ## Kho tài sản sau đợt mở rộng
 
-- 1.304 / 1.320 mã đã có trong renderer và qua kiểm máy: CHR 160, MOT 240, BG 120, PRP 160, CAM 60, VFX 120, SFX 180, MUS 80, TPL 40, WPN 120 đều đủ; VOX 24/40. 400 mã lõi đủ 400.
-- Mã để trống, không độn: HC-VOX-025 đến 040. 13 giọng đề nghị (025–037) nằm ở `docs/de_nghi/vox_025_037.txt`, chờ chủ dự án nghe và quyết; 038–040 chưa tìm được giọng đủ khác.
+- 1.317 / 1.320 mã đã có trong renderer và qua kiểm máy: CHR 160, MOT 240, BG 120, PRP 160, CAM 60, VFX 120, SFX 180, MUS 80, TPL 40, WPN 120 đều đủ; VOX 37/40. 400 mã lõi đủ 400.
+- Mã để trống, không độn: HC-VOX-038 đến 040, chưa tìm được giọng đủ khác. 025–037 dùng lại giọng gốc của mã khác, chủ dự án duyệt ngày 23/12/2026; đừng cho hai mã chung giọng gốc vào cùng một phim, xem `docs/AUDIO.md`.
 - Cả 780 mã hình mở rộng đã qua tác nhân độc lập chấm; mã yếu được sửa rồi chấm lại lượt 2, 3. Bảng điểm và danh sách mã dưới 75 ở `docs/QA_REPORT.md`, phiếu ở `qa/evidence/cham_doc_lap/`.
 - Mã cần đạo cụ, lệnh kèm hoặc chỉ hợp một cỡ khung: `docs/DUNG_MA.md`. Đọc trang này trước khi viết shot.
 - 400 mã lõi chỉ qua kiểm máy và ba đoạn thử, chưa được chấm từng mã.
