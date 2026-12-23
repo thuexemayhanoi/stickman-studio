@@ -318,7 +318,7 @@ def xuong_moc(b, mua='he', mua_roi=False, xa=True):
 
 
 # ================================================================ HC-BG-079
-@asset('HC-BG-079', 'Nhà gỗ dài trong trại, sân khấu dựng dở rồi hoàn chỉnh', era='WW1', basis='lán số 1 trại Bandō, Tokushima, được cải thành phòng nhạc và sân khấu: nhà gỗ một tầng dài 72,9 m rộng 7,5 m, cửa sổ kính hai vách, dãy kèo hở; rèm và phông vẽ tay do người trong trại làm', look='ww1_van_phong')
+@asset('HC-BG-079', 'Nhà gỗ dài trong trại, sân khấu dựng dở rồi hoàn chỉnh', era='WW1', basis='lán số 1 trại Bandō, Tokushima, được cải thành phòng nhạc và sân khấu: nhà gỗ một tầng dài 72,9 m rộng 7,5 m, cửa sổ kính hai vách, dãy kèo hở; rèm và phông vẽ tay do người trong trại làm', look='trung_tinh')
 def lan_san_khau(b, san_khau='xong', dem=False, khach=False, ghe_=True):
     """Nhìn dọc lán về phía sân khấu, dãy kèo lùi dần dồn mắt vào khung rèm. Mark: 'giua', 'trai', 'phai', 'mep_san' (chân sân khấu, xa).
     san_khau: 'do' khung sườn, ván, thang | 'xong' đủ rèm và phông; dem: đèn dầu chân sân khấu sáng, cửa sổ tối; khach: kín người xem nhìn từ sau lưng; ghe_: dãy ghế băng."""
@@ -395,7 +395,7 @@ def lan_san_khau(b, san_khau='xong', dem=False, khach=False, ghe_=True):
                 B(g, q(sg * 730, 0)[0] - 17, y0 - 8, 34, q(0, Ys)[1] - y0 + 8, '#c9b48a', k=.25)
             B(g, x0 - 20, y0 - 34, x1 - x0 + 40, 32, '#c9b48a', k=.25)
             fill(g, S([(x0 + 160, y0 - 32), (960, y0 - 86), (x1 - 160, y0 - 32)]), ['#d9c49a', '#b59c70'])
-            E(g, 960, y0 - 50, 16, 14, '#a5463c')
+            E(g, 960, y0 - 50, 15, 15, '#8a6a44', rot=45)
             T((-X, Ys), (X, Ys), 30, .35)
             for i in range(9):                                                  # hàng đèn chân sân khấu
                 B(g, q(-560 + i * 140, 0)[0] - 7, q(0, Ys + 20)[1], 14, 11, '#8f9a94', r=3)
@@ -482,7 +482,7 @@ def lan_san_khau(b, san_khau='xong', dem=False, khach=False, ghe_=True):
 
 
 # ================================================================ HC-BG-080
-@asset('HC-BG-080', 'Bãi biển xám, gò cát và một cọc gỗ, trong ký ức', era='WW1', basis='bờ biển gần Thanh Đảo, tháng 11 năm 1914, dựng như ký ức: chỉ bãi, gò cát, cỏ biển và một cọc gỗ trơ; không vẽ công sự hay giao tranh', look='ww1_ben_cang')
+@asset('HC-BG-080', 'Bãi biển xám, gò cát và một cọc gỗ, trong ký ức', era='WW1', basis='bờ biển gần Thanh Đảo, tháng 11 năm 1914, dựng như ký ức: chỉ bãi, gò cát, cỏ biển và một cọc gỗ trơ; không vẽ công sự hay giao tranh', look='trung_tinh')
 def bai_xam(b, coc=True, suong=1., gio_cat=1.):
     """Rất ít vật: gò cát lớn quét chéo từ trái, cọc gỗ đứng một mình bên phải, mép khung nhòa trắng như nhớ lại. Mark: 'coc' cạnh cọc, 'giua', 'mep_nuoc'.
     coc=False: chỉ còn lỗ cát; suong 0..1.5 độ nhòa mép; gio_cat 0..1.5 cát bay."""
@@ -491,12 +491,12 @@ def bai_xam(b, coc=True, suong=1., gio_cat=1.):
         b.mark(k, x)
 
     def sky(g):
-        nen_troi(g, ['#8c97a3', '#aab2b8', '#c9cbc8', '#dcd8cc'], [0, .45, .8, 1], -300, 600)
+        nen_troi(g, ['#566878', '#8494a0', '#b9c0c0', '#e6dcc4'], [0, .45, .8, 1], -300, 600)
         B(g, -500, 598, 2920, 310, '#c4c6c0')
         for i, (x, y, w, h) in enumerate(((300, 40, 1900, 210), (1500, 160, 2100, 190), (500, 270, 1700, 130), (1500, 400, 1800, 120))):
-            may_mem(g, x, y, w, h, '#76828f' if i % 2 == 0 else '#f0ece0', .8, 1.3, 5., (i * 140, i * 77))
+            may_mem(g, x, y, w, h, '#4a5a6a' if i % 2 == 0 else '#e6e0d0', .8, 1.3, 5., (i * 140, i * 77))
         g.glow(1360, 470, 420, '#f6efdc', .55, sy=.5)
-        mat_nuoc(g, 566, 905, ['#a9b2b6', '#94a2a8', '#b5bab6'], 'biển xám', a=.3)
+        mat_nuoc(g, 566, 905, ['#6d8894', '#4f7280', '#8aa0a2'], 'biển xám', a=.3)
         g.line([(-500, 566), (2420, 566)], 3, '#dfe2de', .7)
 
     def surf(g):
@@ -508,20 +508,20 @@ def bai_xam(b, coc=True, suong=1., gio_cat=1.):
 
     def flat(g):
         """Bãi ướt phẳng và gò cát lớn quét từ trái xuống."""
-        fill(g, L([(-500, 760)] + [(x, 752 + 10 * math.sin(x * .004)) for x in range(-500, 2421, 60)] + [(2420, 905), (-500, 905)]), ['#b0ab9c', '#c2baa4'])
+        fill(g, L([(-500, 760)] + [(x, 752 + 10 * math.sin(x * .004)) for x in range(-500, 2421, 60)] + [(2420, 905), (-500, 905)]), ['#8f8a7c', '#b0a68c'])
         g.curve([(x, 757 + 10 * math.sin(x * .004)) for x in range(-500, 2421, 60)], 5, '#e9e8de', .6)
-        don_cat(g, (-700, 1240, 905), [(-700, 250), (-420, 262), (-60, 330), (250, 452), (560, 600), (860, 742), (1240, 872)], [(250, 452), (330, 560), (250, 680), (420, 790), (370, 905)], '#d2c7aa', '#8d897e', 1)
+        don_cat(g, (-700, 1240, 905), [(-700, 250), (-420, 262), (-60, 330), (250, 452), (560, 600), (860, 742), (1240, 872)], [(250, 452), (330, 560), (250, 680), (420, 790), (370, 905)], '#cdb98c', '#6d6a66', 1)
         r = g.rng('cỏ gò')
         for i in range(90):                                                      # cỏ biển trên sống gò, ngả theo gió
             u = r.random() ** 1.6
             x = lerp(-420, 640, u)
             y = np.interp(x, [-420, -60, 250, 560, 860], [262, 330, 452, 600, 742]) + r.uniform(0, 26)
             for k in range(4):
-                g.curve([(x + k * 5, y + 5), (x + 10 + k * 6, y - 24 - 6 * k), (x + 40 + k * 8, y - 28 + 3 * k)], 3, shade('#8a8a68', r.uniform(-.3, .2)), .85)
+                g.curve([(x + k * 5, y + 5), (x + 10 + k * 6, y - 24 - 6 * k), (x + 40 + k * 8, y - 28 + 3 * k)], 3, shade('#7a8450', r.uniform(-.3, .2)), .85)
 
     def stake(g):
         """Cọc gỗ trơ trên gò nhỏ, dây thừng cũ quấn hờ, bóng dài."""
-        fill(g, S([(1130, 905), (1210, 868), (1330, 836), (1440, 832), (1560, 860), (1720, 905)]), ['#cfc5aa', '#b5ac94'])
+        fill(g, S([(1130, 905), (1210, 868), (1330, 836), (1440, 832), (1560, 860), (1720, 905)]), ['#c9b68c', '#a59674'])
         if coc:
             soft(g, L([(1398, 842), (1432, 842), (1240, 900), (1120, 904)]), '#4a4a50', .4, 6)
             with g.at(1414, 846, rot=3):
@@ -540,8 +540,8 @@ def bai_xam(b, coc=True, suong=1., gio_cat=1.):
             g.curve([(x, 850), (x + 12, 826 - r.uniform(0, 20)), (x + 38, 818)], 3, '#8a8a68', .8)
 
     def sand(g):
-        ground(g, 850, '#c6bca2', pebbles=26, a=.22)
-        gon_cat(g, 880, 1300, '#c6bca2', 'gợn bãi', 62, .34)
+        ground(g, 850, '#bfa97c', pebbles=26, a=.22)
+        gon_cat(g, 880, 1300, '#bfa97c', 'gợn bãi', 62, .34)
         for x, y, w in ((300, 1010, 1.), (1700, 940, .7)):                       # rong khô, vỏ sò
             g.curve([(x, y), (x + 70 * w, y - 12), (x + 150 * w, y + 6), (x + 230 * w, y - 6)], 7 * w, '#6d6a58', .7)
             E(g, x + 40 * w, y + 14, 9, 6, '#efe9da')
@@ -573,7 +573,7 @@ def bai_xam(b, coc=True, suong=1., gio_cat=1.):
 
 
 # ================================================================ HC-BG-081
-@asset('HC-BG-081', 'Lán ghi âm có loa sừng lớn, rèm nỉ', era='WW1', basis='buổi ghi âm của Ủy ban máy hát Phổ tại Wünsdorf, 1916: máy khắc đĩa sáp nhận tiếng qua loa sừng dài, người nói đứng đúng vạch phấn, phòng lán treo nỉ cho bớt vang, đồng hồ bấm; dụng cụ vẽ khái quát', look='ww1_van_phong')
+@asset('HC-BG-081', 'Lán ghi âm có loa sừng lớn, rèm nỉ', era='WW1', basis='buổi ghi âm của Ủy ban máy hát Phổ tại Wünsdorf, 1916: máy khắc đĩa sáp nhận tiếng qua loa sừng dài, người nói đứng đúng vạch phấn, phòng lán treo nỉ cho bớt vang, đồng hồ bấm; dụng cụ vẽ khái quát', look='trung_tinh')
 def lan_ghi_am(b, tuyet='tan', dia=True, den=True):
     """Phòng lán treo nỉ kín, miệng loa sừng to như miệng cá thò ngang vào từ bên phải, cửa sổ nhỏ bên trái có tuyết. Mark: 'vach' vạch phấn trước loa, 'giua', 'cua_so', 'may' cạnh máy ghi.
     tuyet: 'day' tuyết đọng kín bệ | 'tan' đang nhỏ giọt | 'khong'; dia: đĩa sáp quay; den: đèn bàn máy sáng."""
@@ -715,7 +715,7 @@ def lan_ghi_am(b, tuyet='tan', dia=True, den=True):
 
 
 # ================================================================ HC-BG-082
-@asset('HC-BG-082', 'Trại lán gỗ mùa đông, hàng rào, tháp canh mờ', era='WW1', basis='trại Trăng Khuyết ở Wünsdorf, nam Berlin, mùa đông 1916: dãy lán ván một tầng mái giấy dầu trên bãi cát thông, hàng rào dây; nhà nguyện gỗ có chóp dựng tháng 7 năm 1915 chỉ hiện là bóng mờ', look='ww1_ben_cang')
+@asset('HC-BG-082', 'Trại lán gỗ mùa đông, hàng rào, tháp canh mờ', era='WW1', basis='trại Trăng Khuyết ở Wünsdorf, nam Berlin, mùa đông 1916: dãy lán ván một tầng mái giấy dầu trên bãi cát thông, hàng rào dây; nhà nguyện gỗ có chóp dựng tháng 7 năm 1915 chỉ hiện là bóng mờ', look='trung_tinh')
 def trai_dong(b, dai_tuyet=True, roi=True, gio='ngay', dau_chan=False):
     """Đứng ở đầu lối giữa hai lán, dải tuyết nguyên giữa sân chạy hút về hàng rào và tháp canh chìm trong sương. Mark: 'lan_trai', 'dai_tuyet' mép dải tuyết, 'lan_phai'.
     dai_tuyet=False: tuyết đã xới bẩn; dau_chan: một hàng dấu chân trên dải tuyết; roi: tuyết rơi; gio: 'ngay' | 'dem' cửa sổ lán sáng đèn."""
@@ -867,7 +867,7 @@ def trai_dong(b, dai_tuyet=True, roi=True, gio='ngay', dau_chan=False):
 
 
 # ================================================================ HC-BG-083
-@asset('HC-BG-083', 'Kho lưu trữ hiện đại, tủ kéo và đèn bàn', era='WW1', basis='kho lưu trữ âm thanh ở Berlin khoảng năm 2014: phòng lạnh không cửa sổ lớn, tủ ngăn kéo thẻ bằng thép và gỗ, hộp giấy không axit, bàn đọc có đèn bàn và màn hình hiện dạng sóng; không biển hiệu, không chữ', look='ww3_phong_day')
+@asset('HC-BG-083', 'Kho lưu trữ hiện đại, tủ kéo và đèn bàn', era='WW1', basis='kho lưu trữ âm thanh ở Berlin khoảng năm 2014: phòng lạnh không cửa sổ lớn, tủ ngăn kéo thẻ bằng thép và gỗ, hộp giấy không axit, bàn đọc có đèn bàn và màn hình hiện dạng sóng; không biển hiệu, không chữ', look='trung_tinh')
 def kho_luu_tru(b, dem=True, song_am=True, ngan_mo=True):
     """Bức tường ngăn kéo đều tăm tắp phủ kín khung, một ngăn kéo mở, bàn đọc có đèn vàng giữa phòng lạnh. Mark: 'ngan_keo' trước ngăn mở, 'giua', 'ban' cạnh bàn, 'loi' lối vào giữa các kệ.
     dem=False: đèn trần bật sáng, tông trắng; song_am: màn hình chạy dạng sóng; ngan_mo: kéo mở một ngăn."""
@@ -1391,7 +1391,7 @@ def arch_pts(x, y, r=50, h=126):
 
 
 # ================================================================ HC-BG-087
-@asset('HC-BG-087', 'Đồng nước Camargue bốn mùa, trời thấp, cò trắng', era='WW2', basis='đồng ngập nước ngọt Camargue nam nước Pháp, 1941 tới 1948: ruộng đắp bờ thấp, nhà chăn ngựa tường vôi trắng một đầu tròn mái sậy, ngựa trắng Camargue, cò và lau; lính thợ Đông Dương gieo lúa ở đây', look='ww1_ben_cang')
+@asset('HC-BG-087', 'Đồng nước Camargue bốn mùa, trời thấp, cò trắng', era='WW2', basis='đồng ngập nước ngọt Camargue nam nước Pháp, 1941 tới 1948: ruộng đắp bờ thấp, nhà chăn ngựa tường vôi trắng một đầu tròn mái sậy, ngựa trắng Camargue, cò và lau; lính thợ Đông Dương gieo lúa ở đây', look='trung_tinh')
 def camargue(b, mua='he', gio='chieu', ngua_=True, lua=None, co_bay=True):
     """Đường chân trời thật thấp, nước như gương chiếm hết khoảng giữa, ngựa trắng đứng soi bóng bên phải, người đứng trên bờ ruộng. Mark: 'bo_trai', 'giua', 'bo_phai', 'coc' cạnh cọc cống.
     mua: 'xuan' | 'he' | 'thu' | 'dong'; gio: 'sang' | 'chieu' | 'dem'; lua: None theo mùa, 'ma' mạ, 'chin' lúa chín, 'khong'; ngua_, co_bay: bật tắt con vật."""
@@ -1526,7 +1526,7 @@ def camargue(b, mua='he', gio='chieu', ngua_=True, lua=None, co_bay=True):
 
 
 # ================================================================ HC-BG-088
-@asset('HC-BG-088', 'Chuồng ngựa cải làm chỗ ngủ, rơm và mái dột', era='WW2', basis='nông trại vùng Camargue, 1941: lính thợ Đông Dương bị xếp ngủ trong chuồng ngựa, vách ngăn gỗ thấp giữa các ô, xà gỗ dương và mái ngói thủng, nền rải rơm; dựng theo mô tả chung về chỗ ở của lính thợ', look='cq_kho_thoc')
+@asset('HC-BG-088', 'Chuồng ngựa cải làm chỗ ngủ, rơm và mái dột', era='WW2', basis='nông trại vùng Camargue, 1941: lính thợ Đông Dương bị xếp ngủ trong chuồng ngựa, vách ngăn gỗ thấp giữa các ô, xà gỗ dương và mái ngói thủng, nền rải rơm; dựng theo mô tả chung về chỗ ở của lính thợ', look='trung_tinh')
 def chuong_ngua(b, gio='ngay', ngua_=True, ruong_rom=False, nguoi=False, dot=True):
     """Dãy ô chuồng chạy chéo từ phải vào sâu bên trái, nắng xuyên lỗ ngói thành nhiều vệt, ngựa trắng nhìn qua vách. Mark: 'cua' gần cửa sáng, 'giua', 'o_ngua' cạnh ngựa.
     gio: 'ngay' | 'dem' chỉ còn đèn bão; ngua_: ngựa trắng; ruong_rom: thửa ruộng xếp bằng cọng rơm trên nền; nguoi: vài người ngủ trên rơm; dot: nước nhỏ xuống xô."""
@@ -1688,7 +1688,7 @@ def chuong_ngua(b, gio='ngay', ngua_=True, ruong_rom=False, nguoi=False, dot=Tru
 
 
 # ================================================================ HC-BG-089
-@asset('HC-BG-089', 'Phòng tranh lớn, khung rỗng mạ vàng, kính vỡ, tuyết trên sàn gỗ', era='WW2', basis='bảo tàng Hermitage, Leningrad, 1941 tới 1944: tranh sơ tán về phía đông, khung mạ vàng ở lại trên tường, cửa kính vỡ vì bom, tuyết lọt vào sàn gỗ ghép; phòng vẽ khái quát theo nội thất tân cổ điển Nga', look='ww1_ben_cang')
+@asset('HC-BG-089', 'Phòng tranh lớn, khung rỗng mạ vàng, kính vỡ, tuyết trên sàn gỗ', era='WW2', basis='bảo tàng Hermitage, Leningrad, 1941 tới 1944: tranh sơ tán về phía đông, khung mạ vàng ở lại trên tường, cửa kính vỡ vì bom, tuyết lọt vào sàn gỗ ghép; phòng vẽ khái quát theo nội thất tân cổ điển Nga', look='trung_tinh')
 def phong_tranh(b, canh='tuyet', khung=True, tranh=None):
     """Bức tường thẳng máy với một khung rỗng khổng lồ giữa hình (lòng khung trống cho hiệu ứng tranh hiện), cửa sổ vỡ bên trái, dãy cửa thông phòng hút sâu bên phải. Mark: 'cua_so', 'khung' giữa khung, 'giua', 'cua'.
     canh: 'tuyet' mùa đông phong tỏa | 'dem_trang' tháng 6 năm 1941 | 'hoa_binh' 1945 đã dọn; khung=False: chỉ còn vệt vuông sáng màu; tranh: màu lót tạm trong khung."""
@@ -1832,7 +1832,7 @@ def phong_tranh(b, canh='tuyet', khung=True, tranh=None):
 
 
 # ================================================================ HC-BG-090
-@asset('HC-BG-090', 'Hầm trú ẩn vòm gạch, giường san sát, đèn dầu', era='WW2', basis='hầm trú ẩn dưới các tòa nhà Hermitage, mùa đông 1941 tới 1942: tầng hầm vòm gạch chịu lực, nhân viên và gia đình ngủ san sát, đèn dầu và nến vì mất điện; vẽ khái quát', look='ww1_van_phong')
+@asset('HC-BG-090', 'Hầm trú ẩn vòm gạch, giường san sát, đèn dầu', era='WW2', basis='hầm trú ẩn dưới các tòa nhà Hermitage, mùa đông 1941 tới 1942: tầng hầm vòm gạch chịu lực, nhân viên và gia đình ngủ san sát, đèn dầu và nến vì mất điện; vẽ khái quát', look='trung_tinh')
 def ham_vom(b, nguoi=True, den=True, tranh_thu=False):
     """Nhìn thẳng dọc lòng vòm gạch, các vành vòm lồng nhau hút về một ngọn đèn cuối hầm; giường hai bên, lối đi giữa. Mark: 'giuong_trai', 'loi' giữa lối, 'giuong_phai'.
     nguoi: người ngủ trên giường; den: đèn trên cột gần; tranh_thu: vài khung bọc vải dựng vách."""
@@ -1933,7 +1933,7 @@ def ham_vom(b, nguoi=True, den=True, tranh_thu=False):
 
 
 # ================================================================ HC-BG-091
-@asset('HC-BG-091', 'Nhà thể dục trường học thành xưởng giấy, cửa sổ bịt kín', era='WW2', basis='trường nữ sinh trên đảo Shikoku, mùa thu 1944 tới đầu 1945: nhà thể dục gỗ thành xưởng dán giấy washi khổ lớn, cửa sổ bịt ván và rèm đen để giữ kín; ván phơi giấy, thùng hồ khoai konnyaku; không vẽ sản phẩm quân sự hoàn chỉnh', look='ww1_nha_may')
+@asset('HC-BG-091', 'Nhà thể dục trường học thành xưởng giấy, cửa sổ bịt kín', era='WW2', basis='trường nữ sinh trên đảo Shikoku, mùa thu 1944 tới đầu 1945: nhà thể dục gỗ thành xưởng dán giấy washi khổ lớn, cửa sổ bịt ván và rèm đen để giữ kín; ván phơi giấy, thùng hồ khoai konnyaku; không vẽ sản phẩm quân sự hoàn chỉnh', look='trung_tinh')
 def nha_the_duc(b, bit=True, giay=True, gio='ngay'):
     """Gian nhà gỗ cao nhìn dọc, kèo gỗ vòm trên đầu, hai hàng cửa sổ cao bịt ván chỉ lọt khe sáng, những tấm giấy trắng khổng lồ dựng trên ván phơi. Mark: 'ban_trai', 'giua', 'ban_phai', 'san_khau' trước bục cuối phòng.
     bit=False: tháo ván, nắng tràn xuống sàn; giay: giấy trên ván phơi và bàn; gio: 'ngay' | 'dem' (đèn treo)."""
@@ -2570,7 +2570,7 @@ def ngo_hong_khau(b, gio='ngay', mua=False, phoi=True):
     WX = 440
 
     def sky(g):
-        troi(g, 'mua' if mua else {'ngay': 'sang', 'chieu': 'hoang', 'dem': 'dem'}[gio], 640, 60, 2)
+        troi(g, 'mua' if mua and not dem else {'ngay': 'sang', 'chieu': 'hoang', 'dem': 'dem'}[gio], 640, 60, 2)
         g.glow(960, 380, 420, '#fff6e0' if not dem else '#6d8ad0', .5)
 
     def lane(g):
@@ -2612,7 +2612,7 @@ def ngo_hong_khau(b, gio='ngay', mua=False, phoi=True):
                             g.line([P(x1, Y, q), P(x1, Y + 120, q)], 5 * q, T('#7a5a42'))
                         g.line([P(x1, Y + 120, zz[1]), P(x1, Y + 120, zz[6])], 11 * s1, T('#8a684c'))
         if dem:
-            nhuom(g, '#101c48', .30)
+            nhuom(g, '#101c48', .40)
             for x, y, r_ in ((700, 560, 160), (1230, 520, 180), (820, 600, 90)):
                 warm(g, x, y, r_, '#ffb45e', .5)
         falloff(g, 960, 420, 1300, '#141426', .34, .25)
@@ -2639,12 +2639,19 @@ def ngo_hong_khau(b, gio='ngay', mua=False, phoi=True):
         for x in (1520, 1930):
             g.line([(x, 500), (x, 888)], 13, '#5f4a38')
         chum(g, 1450, 890, 104, '#7a5a48')
+        if dem:
+            nhuom(g, '#101c48', .46)
+            warm(g, 1690, 640, 330, '#ffb45e', .62)
+            fill(g, L([(1622, 536), (1658, 536), (1666, 580), (1614, 580)]), ['#fff2c0', '#ffc466'])      # đèn treo quầy nước
+            g.line([(1640, 490), (1640, 536)], 4, '#2c2226')
 
     def poles(g):
         """Sào tre bắc ngang ngõ, nhiều tầng, quần áo rủ đung đưa."""
         if not phoi:
             return
         mau = ('#f2efe6', '#6d86a8', '#c98a72', '#e6d3a5', '#8a5a64', '#a5b8a0', '#f2efe6', '#4a5a78')
+        if dem:
+            mau = tuple(mix(c, '#24386e', .42) for c in mau)
         for n, (s, Y, d) in enumerate(((.30, 720, 1), (.36, 560, -1), (.46, 760, -1), (.58, 610, 1), (.74, 700, 1), (.96, 600, -1), (1.2, 690, 1))):
             a, q = P(-WX, Y + 26 * d, s), P(WX, Y - 26 * d, s)
             day_phoi(g, a, q, 5 * s, f'sào ngõ{n}', ('ao', 'quan', 'khan', 'ga', 'vay'), mau, (120 * s, 180 * s), (70 * s, 120 * s), .80, 5. * s, '#b59a62')
@@ -2656,6 +2663,9 @@ def ngo_hong_khau(b, gio='ngay', mua=False, phoi=True):
         if mua or dem:
             for x, w in ((700, 160), (1180, 190), (950, 90)):
                 fill(g, O(x, 940 + (x % 3) * 26, w, 13), [('#cfe0ec', .5), ('#8fa8bc', .25)])
+        if dem:
+            nhuom(g, '#101c48', .50)
+            pool(g, 1600, 930, 420, 46, '#ffb45e', .6)
         fade_top(g, 850, 864)
 
     def steam_(g):
@@ -2822,7 +2832,7 @@ def lop_hoc_go(b, lua=True, ghe_trong=3, gio='sang'):
 
 
 # ================================================================ HC-BG-097
-@asset('HC-BG-097', 'Cầu cảng Na Uy mùa đông, đèn vàng', era='WW2', basis='cầu cảng Trondheim, đêm tháng 4 năm 1942, nơi nhóm giáo viên bị đưa lên tàu: dãy nhà kho gỗ trên cọc nhiều màu dọc nước, đèn cảng chụp kín, tàu hơi nước nhỏ; mạn tàu không tên, không cờ', look='ww1_lan_dem')
+@asset('HC-BG-097', 'Cầu cảng Na Uy mùa đông, đèn vàng', era='WW2', basis='cầu cảng Trondheim, đêm tháng 4 năm 1942, nơi nhóm giáo viên bị đưa lên tàu: dãy nhà kho gỗ trên cọc nhiều màu dọc nước, đèn cảng chụp kín, tàu hơi nước nhỏ; mạn tàu không tên, không cờ', look='trung_tinh')
 def cau_cang_dem(b, tau_=True, roi=True, den=True, gio='dem'):
     """Mũi tàu đen sừng sững chiếm phần phải, dãy nhà kho trên cọc soi bóng bên trái, một ngọn đèn vàng đơn độc giữa cầu cảng tuyết. Mark: 'kho' phía nhà kho, 'den' dưới đèn, 'cau_tau' chân cầu ván lên tàu.
     tau_=False: bến trống sau khi tàu đi; roi: tuyết rơi; den: đèn cảng; gio: 'dem' | 'sang' bình minh xám."""
@@ -2982,7 +2992,7 @@ def cau_cang_dem(b, tau_=True, roi=True, den=True, gio='dem'):
 
 
 # ================================================================ HC-BG-098
-@asset('HC-BG-098', 'Bến cảng Piraeus mùa đông, cần cẩu im, xác tàu nghiêng xa', era='WW2', basis='cảng Piraeus, Hy Lạp, mùa đông đói 1941 tới 1942 dưới phong tỏa: kè đá, đường ray cẩu, cần cẩu cổng đứng im, xác tàu nằm nghiêng trong vũng, dãy nhà tân cổ điển trên đồi; vạch vôi xếp hàng trên kè', look='ww1_ben_cang')
+@asset('HC-BG-098', 'Bến cảng Piraeus mùa đông, cần cẩu im, xác tàu nghiêng xa', era='WW2', basis='cảng Piraeus, Hy Lạp, mùa đông đói 1941 tới 1942 dưới phong tỏa: kè đá, đường ray cẩu, cần cẩu cổng đứng im, xác tàu nằm nghiêng trong vũng, dãy nhà tân cổ điển trên đồi; vạch vôi xếp hàng trên kè', look='trung_tinh')
 def piraeus(b, troi_='xam', khoi_tau=False, vach=True, tau_xa=False):
     """Mọi thứ nằm ngang và trống: bức tường dài bên trái chạy vào giữa, hai cần cẩu im trên nền trời xám, xác tàu nghiêng nhỏ ở chân trời. Mark: 'tuong' sát tường, 'giua', 'mep_nuoc' mép kè.
     troi_: 'xam' | 'mua' | 'hoang' một lần ló nắng; khoi_tau: vệt khói xa ngoài khơi; vach: vạch vôi xếp hàng; tau_xa: con tàu hiện ra ở chân trời."""
