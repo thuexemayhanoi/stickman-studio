@@ -109,6 +109,12 @@ def scene_for(a):
     if k == 'MOT':
         clip = a()
         s.cast('a', who, x=960, face=1, base=a.id if clip['kind'] == 'base' else a.meta.get('base') or stand)
+        if clip['kind'] == 'gait' and clip['gait'].get('cuoi'):      # dáng đổi dần theo quãng đường: đi hết quãng để ảnh kiểm có cả lúc đầu lẫn lúc cuối
+            xa = clip['gait']['cuoi'][0] * 330
+            lau = xa / (clip['gait'].get('speed', .62) * 330)
+            s.d['cast']['a']['x'] = 960 - xa / 2
+            s.shot('AT', at=(960, 700, 1.15), dur=lau + .8, do=[(.2, 'a', 'move', 960 + xa / 2, dict(gait=a.id))])
+            return s, [.2 + lau * q for q in (.08, .36, .64, .92)]
         if clip['kind'] == 'gait':
             s.d['cast']['a']['x'] = 700
             s.shot('AT', at=(960, 720, 2.1), dur=3., do=[(.2, 'a', 'move', 1300, dict(gait=a.id))])

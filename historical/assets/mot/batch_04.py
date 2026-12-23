@@ -3,13 +3,16 @@
 Cách dùng cho đạo diễn (số đo theo H, gốc ở đất giữa hai chân người diễn):
 - Nền lặp dùng lâu được: 065 gõ chuông, 067 may, 069 xúc đất, 075 gác ngủ, 076 kéo đá, 080 tì bà, 084 trát vữa, 086 dệt.
   Muốn cả tốp cùng nhịp (076) thì đổi nền bằng lệnh 'base' ở cùng một giây; muốn lệch thì đặt thẳng ở `cast`.
-- Dáng đi: 068 gánh hai đầu, 074 đi đường dài, 077 gánh rón rén, 082 cát lún. Dáng đi là thông số cố định, muốn mệt dần thì
+- Dáng đi: 068 gánh hai đầu, 074 đi đường dài, 077 gánh rón rén, 082 cát lún. Riêng 074 tự mệt dần theo quãng đường trong một lệnh `move`
+  (đi hết 4,5 H, chừng 1500 px, thì kiệt sức): cho một lệnh đi dài xuyên qua các cú cắt ngày đêm. Các dáng khác là thông số cố định, muốn mệt dần thì
   chồng HC-MOT-150 lên với `amp` .2 → 1; muốn đổi tâm trạng thì đổi nét mặt và chồng 041, 039, 040.
-- Điểm chạm: 065 đầu vồ vượt quá tay xa: tay xa tới (.42, .67) và (.40, .505), giây .80 và 2.72 | 066 mặt chuông x = .335, giây .95 | 070 vách đất x = .37
-  076 dây qua vai gần | 078 mâm cao .11, tâm (.30, .11), lồng bàn đậy ở giây 5.0 | 084 vách x = .40 | 089 cột ngay sau lưng x = −.10, đầu cột cao .995.
+- Điểm chạm: 065 đầu vồ vượt quá tay xa: tay xa tới (.445, .68) và (.42, .455), giây .80 và 2.72 | 066 mặt chuông x = .335, giây .95 | 070 vách đất x = .37
+  076 dây qua vai gần, chạy xuống hai tay (.40, .43) và (.475, .375) lúc dồn sức | 078 mâm cao .11, tâm (.36, .11), rổ bát sau hông x = −.15, lồng bàn đậy ở giây 5.0 | 084 vách x = .40 | 089 cột ngay sau lưng x = −.10, đầu cột cao .995.
 - 067 quay mặt sang PHẢI thì tay xa là tay trái: kim nằm ở tay trái, đúng chi tiết của phim CQ-03. Quay sang trái là thành thuận tay phải.
 - 072 bật cho cả đám ở lệch nhau .0–.2 giây thì buồn cười hơn là đúng cùng lúc.
 """
+import math
+
 from ...core.registry import asset
 from .kit_dien import BET, F, Fv, N, NGOI, Nv, QUY, chan, cu, di, k, lap, run
 
@@ -18,15 +21,15 @@ from .kit_dien import BET, F, Fv, N, NGOI, Nv, QUY, chan, cu, di, k, lap, run
 @asset('HC-MOT-065', 'Gõ chuông hai điểm giữa và bên, thân xoay theo', era='CQ', who='HC-CHR-016', hit=.80, hit2=2.72,
        basis='chuông đồng Tăng Hầu Ất phát hai âm khi gõ giữa và gõ bên; chuông lớn gõ bằng vồ dài cầm hai tay')
 def go_chuong():
-    return lap(4.6, k(0, N(.055, .585, h='fist'), F(.180, .600, h='fist'), chan((-.07,), (.075,)), lean=1, bend=4, neck=5, head=0, yaw=.44, rx=0, shrug=.1, roll=0, lookx=.45, looky=.2, lid=1, breath=0),
-               k(.52, N(-.045, .600), F(.085, .628), lean=-7, bend=0, rx=-.034, head=-2, shrug=.4, breath=.8),
-               k(.80, N(.275, .628), F(.420, .670), chan((-.07, 0, 24), (.075,)), lean=12, bend=7, rx=.036, head=-4, shrug=0, breath=0),
-               k(.93, N(.190, .612), F(.330, .648), lean=6, rx=.018), k(1.25, N(.060, .585), F(.186, .600), chan((-.07,), (.075,)), lean=1, bend=4, rx=.004, roll=.55, lid=.62, head=4),
-               k(1.75, roll=.65, lid=.55), k(2.0, chan((-.07, .03, 10), (.075,)), roll=0, lid=1, yaw=.05, head=5, looky=-.1),
-               k(2.2, chan((-.115,), (.075,)), rx=-.030), k(2.42, N(-.095, .520), F(.045, .560), lean=-9, bend=10, ry=-.030, shrug=.45, yaw=-.10),
-               k(2.72, N(.250, .468), F(.400, .505), chan((-.115, 0, 20), (.075,)), lean=16, bend=16, rx=.030, ry=-.036, yaw=.62, head=0, shrug=0),
-               k(2.86, N(.170, .472), F(.315, .505), lean=11, rx=.012), k(3.25, N(.050, .560), F(.180, .580), lean=2, bend=5, ry=-.006, roll=-.6, lid=.6, head=3, rx=0),
-               k(3.8, chan((-.115, .02, 12), (.075,)), roll=-.5), k(4.05, chan((-.07,), (.075,)), yaw=.42, roll=0, lid=1))
+    return lap(4.6, k(0, N(.130, .560, h='fist'), F(.255, .585, h='fist'), chan((-.085,), (.085,)), lean=2, bend=4, neck=5, head=0, yaw=.44, rx=0, ry=0, shrug=.1, roll=0, lookx=.45, looky=.2, lid=1, breath=0, nb=-1, fb=-1),
+               k(.50, N(-.225, .590), F(-.095, .610), chan((-.085,), (.120, .055, -8)), lean=-14, bend=-3, rx=-.065, head=-3, yaw=.02, shrug=.45, breath=.9, looky=.25),      # xoay cả hông ra sau, nhấc chân trước lấy đà
+               k(.80, N(.300, .640), F(.445, .680), chan((-.085, 0, 32), (.135,)), lean=18, bend=8, rx=.065, head=-7, yaw=.62, shrug=0, breath=0),
+               k(.94, N(.195, .615), F(.335, .645), lean=8, rx=.030, yaw=.5), k(1.30, N(.120, .555), F(.245, .580), chan((-.085,), (.115,)), lean=1, bend=4, rx=.010, roll=.6, lid=.55, head=6),
+               k(1.75, roll=.7, lid=.5), k(2.0, chan((-.125, .035, 10), (.115,)), roll=0, lid=1, yaw=.1, head=6, looky=-.2),
+               k(2.42, N(-.225, .440), F(-.090, .470), chan((-.160,), (.115, .012, -12)), rx=-.075, lean=-9, bend=12, ry=-.045, shrug=.45, yaw=-.18, head=4, looky=-.35),        # lần hai hạ gối, vồ đi sát đất lên mép dưới
+               k(2.72, N(.270, .420), F(.420, .455), chan((-.160, 0, 28), (.115,)), lean=25, bend=18, rx=.040, ry=-.060, yaw=.64, head=-3, shrug=0),
+               k(2.86, N(.180, .440), F(.325, .470), lean=15, rx=.018), k(3.25, N(.120, .535), F(.245, .560), lean=3, bend=6, ry=-.008, roll=-.65, lid=.55, head=4, rx=0, yaw=.5),
+               k(3.8, chan((-.125, .025, 12), (.115,)), roll=-.55), k(4.05, chan((-.085,), (.115, .02, 0)), yaw=.42, roll=0, lid=1), k(4.35, chan((-.085,), (.085,))))
 
 
 @asset('HC-MOT-066', 'Áp tay lên chuông để nghe rung', era='CQ', who='HC-CHR-024', base='HC-MOT-010', hit=.95,
@@ -65,21 +68,22 @@ def ganh_duong():
               pose=dict(shrug=.30, nw=1., nx=.240, ny=.772, hn='fist', hf='relax', roll=-.28))
 
 
-@asset('HC-MOT-069', 'Xúc đất, hất đất, chuyền sọt theo dây người', era='CQ', who='HC-CHR-020', hit=.72, trao=4.72,
-       basis='đào kênh bằng mai và sọt: đạp mai, bẩy, hất lên bờ; đầy sọt thì cúi bê, xoay lưng chuyền cho người đứng sau')
+@asset('HC-MOT-069', 'Xúc đất, hất đất, chuyền sọt theo dây người', era='CQ', who='HC-CHR-020', hit=.72, trao=4.62,
+       basis='đào kênh bằng mai và sọt: đạp mai, bẩy, hất lên bờ; đầy sọt thì cúi bê, đẩy lên tay người đứng trên bờ')
 def xuc_dat():
-    return lap(6.0, k(0, N(.215, .500, h='fist'), F(.115, .640, h='fist'), chan((-.105,), (.110,)), lean=16, bend=12, neck=4, head=6, rx=0, ry=-.015, yaw=.42, shrug=.2, looky=-.5, lid=1, roll=0, breath=0),
-               k(.38, N(.195, .560), F(.100, .705), chan((-.105,), (.165, .085, 6)), lean=5, bend=6, ry=0, rx=-.012, shrug=.5, breath=.9),
-               k(.72, N(.320, .345), F(.185, .490), chan((-.105, 0, 18), (.205, .030, 4)), lean=36, bend=20, ry=-.050, rx=.040, shrug=.1, head=-2, breath=0),
-               k(1.02, N(.330, .305), F(.150, .430), chan((-.105, 0, 14), (.150,)), lean=40, bend=22, ry=-.075, rx=.020, brow=-.4), k(1.38, N(.255, .400), F(.090, .420), lean=26, bend=17, ry=-.050, rx=0),
-               k(1.68, N(.300, .700), F(.170, .585), chan((-.105, 0, 22), (.150,)), lean=2, bend=0, ry=.004, rx=.030, head=-9, looky=.5, brow=0, shrug=.6), k(1.80, N(.298, .722), F(.165, .600)),
-               k(2.30, N(.230, .520), F(.125, .600), chan((-.105,), (.130,)), lean=12, bend=11, rx=.004, ry=-.010, head=3, looky=-.4, shrug=.1),
-               k(2.70, N(.235, .470), F(.215, .660), lean=10, breath=.7), k(2.78, dict(hn='open', hf='open'), breath=0),
-               k(3.30, N(.215, .215, h='hold'), F(.300, .225, h='hold'), lean=50, bend=26, ry=-.120, rx=-.030, head=-4, neck=6, looky=-.8), k(3.52, N(.212, .212), F(.298, .222), shrug=-.1),
-               k(4.05, N(.125, .500), F(.195, .520), lean=-3, bend=5, ry=-.020, rx=.014, head=2, shrug=.45, looky=-.2, brow=-.35, breath=.8),
-               k(4.40, N(-.060, .560), F(.060, .600), chan((-.130,), (.105, 0, 16)), yaw=-.35, lean=-6, rx=-.012, lookx=.4, breath=0),
-               k(4.72, N(-.245, .565), F(-.080, .625), yaw=-.82, lean=-13, bend=2, rx=-.045, shrug=.3, brow=0), k(4.78, dict(hn='open', hf='open')), k(5.0, N(-.215, .590), F(-.060, .640), lean=-10),
-               k(5.45, N(.060, .560, h='relax'), F(.090, .640, h='relax'), chan((-.105,), (.110,)), yaw=.20, lean=2, bend=6, rx=0, lookx=0), k(5.75, dict(hn='fist', hf='fist'), yaw=.42))
+    return lap(6.0, k(0, N(.150, .600, h='fist'), F(.275, .445, h='fist'), chan((-.105,), (.110,)), lean=12, bend=10, neck=4, head=6, rx=0, ry=-.015, yaw=.70, shrug=.2, looky=-.5, lid=1, roll=0, breath=0, nb=-1, fb=-1),
+               k(.38, N(.185, .640), F(.285, .500), chan((-.105,), (.215, .115, 4)), lean=3, bend=6, ry=0, rx=-.012, shrug=.5, breath=.9),                                        # đặt chân lên vai mai
+               k(.72, N(.255, .445), F(.375, .265), chan((-.105, 0, 22), (.240, .030, 4)), lean=34, bend=20, ry=-.055, rx=.045, shrug=.1, head=-2, breath=0),                       # dồn cả người đạp xuống
+               k(1.02, N(.270, .415), F(.385, .235), chan((-.105, 0, 14), (.170,)), lean=37, bend=22, ry=-.075, rx=.020, brow=-.4),
+               k(1.38, N(.090, .440), F(.260, .345), chan((-.105,), (.170,)), lean=22, bend=17, ry=-.060, rx=-.030),                                                                 # kéo cán về bụng để bẩy
+               k(1.70, N(.165, .640), F(.400, .760), chan((-.105, 0, 24), (.170,)), lean=1, bend=-2, ry=.004, rx=.035, head=-10, looky=.55, brow=0, shrug=.55), k(1.82, N(.170, .655), F(.405, .785)),
+               k(2.30, N(.130, .555), F(.270, .480), chan((-.105,), (.150,)), lean=8, bend=10, rx=.004, ry=-.010, head=4, looky=-.4, shrug=.1, breath=.7),
+               k(2.70, N(.170, .570), F(.290, .545), lean=8), k(2.80, dict(hn='open', hf='open'), breath=0),
+               k(3.30, N(.215, .225, h='hold'), F(.365, .195, h='hold'), lean=48, bend=26, ry=-.120, rx=-.030, head=-4, neck=6, looky=-.8), k(3.52, N(.212, .220), F(.362, .190), shrug=-.1),
+               k(4.05, N(.095, .480), F(.290, .490), chan((-.105,), (.120,)), lean=-6, bend=4, ry=-.025, rx=-.010, head=2, shrug=.45, looky=-.1, brow=-.35, breath=.8),               # ôm sọt tựa vào bụng, thở
+               k(4.32, N(.110, .470), F(.300, .475), ry=-.050, lean=-3), k(4.62, N(.270, .690), F(.455, .725), chan((-.105, 0, 28), (.150,)), lean=13, bend=2, ry=.006, rx=.055, head=-10, looky=.6, breath=0, shrug=.6),
+               k(4.74, dict(hn='open', hf='open')), k(4.95, N(.275, .705), F(.460, .745), brow=0, smile=.2), k(5.40, N(.150, .560, h='relax'), F(.290, .500, h='relax'), chan((-.105,), (.120,)), lean=5, bend=7, rx=0, ry=-.010, head=2, looky=-.2, shrug=0, smile=0),
+               k(5.75, dict(hn='fist', hf='fist')))
 
 
 @asset('HC-MOT-070', 'Khắc vạch lên cán gỗ, ướm vào vách đất', era='CQ', who='HC-CHR-024', base='HC-MOT-010', hit=.62, cham=3.35,
@@ -116,7 +120,7 @@ def do_the():
 @asset('HC-MOT-072', 'Đám đông giả vờ không quan tâm rồi cùng ngoái lại', era='CQ', who='HC-CHR-020', base='HC-MOT-010', ngoai=2.05,
        basis='phép hài đám đông: ngó trời huýt sáo, nhún gót, rồi cái đầu quay phắt trước khi thân kịp quay')
 def gia_vo():
-    keys = [k(0, N(-.075, .470, h='fist'), F(-.045, .480, h='fist'), lean=-2, bend=-1, neck=4, head=-6, yaw=.36, looky=.3, lookx=0, mouth=0, smile=0, roll=0, rx=0, ry=0, shrug=.1, lid=1, brow=0)]
+    keys = [k(0, N(-.075, .470, h='fist'), F(-.045, .480, h='fist'), lean=-2, bend=-1, neck=4, head=-6, yaw=.36, looky=.3, lookx=0, mouth=0, smile=0, roll=0, rx=0, ry=0, shrug=.1, lid=1, brow=0, nb=-1)]
     for i in range(3):
         t = .30 + i * .52
         keys += [k(t, dict(tnp=22, tfp=22), ry=.022, head=-15, looky=.8, mouth=.14, smile=-1, roll=.30 if i % 2 else -.30, brow=.35), k(t + .24, dict(tnp=0, tfp=0), ry=0, mouth=.10, lookx=.3 if i % 2 else -.3)]
@@ -140,16 +144,17 @@ def cai_nhau():
 
 
 @asset('HC-MOT-074', 'Đi bộ xuyên ngày đêm, dáng mệt dần mà nhịp không đổi', era='CQ', who='HC-CHR-030',
-       basis='chuyện Mặc Tử đi mười ngày mười đêm: bước dài đều, tay giữ quai gói trước ngực, đầu cúi khỏi gió')
+       basis='chuyện Mặc Tử đi mười ngày mười đêm: bước dài đều, tay giữ quai gói trước ngực; người gập dần, tay hết đánh, chân hết nhấc mà độ dài bước không đổi')
 def di_ngay_dem():
-    return di(stride=.55, lift=.022, bounce=.011, crouch=.010, lean=9., bend=8., head=3., arm=17., elbow=32., duty=.64, sway=.06, speed=.50,
-              pose=dict(nw=1., nx=.088, ny=.640, nk=.10, hn='fist', shrug=.12, looky=-.15, brow=-.2, neck=8.))
+    return di(stride=.55, lift=.050, bounce=.012, crouch=.004, lean=3., bend=2., head=-3., arm=26., elbow=26., duty=.62, sway=.0, speed=.50,
+              pose=dict(nw=1., nx=.110, ny=.620, nk=.05, nb=-1., hn='fist', shrug=.10, looky=.05, brow=-.1, neck=4., lid=1.),
+              cuoi=(4.5, dict(lift=.013, bounce=.020, crouch=.030, lean=17., bend=17., head=15., arm=5., elbow=6., sway=.16, pose=dict(nx=.150, ny=.530, shrug=-.35, looky=-.65, brow=.25, neck=17., lid=.62))))
 
 
 @asset('HC-MOT-075', 'Đứng gác ngủ gật rồi giật mình', era='CQ', who='HC-CHR-021', giat=4.62,
        basis='ngủ đứng: hai tay bám cán gậy chống đất, người trôi dần về trước cho tới khi cổ rơi thì tỉnh')
 def gac_ngu():
-    return lap(8.4, tre=1.7, *[k(0, N(.150, .560, h='fist'), F(.158, .640, h='fist'), chan((-.06,), (.05,)), lean=3, bend=5, neck=7, head=5, lid=.55, brow=.1, rx=0, ry=0, shrug=0, yaw=.36, lookx=0, roll=0, mouth=0, breath=0),
+    return lap(8.4, tre=1.7, *[k(0, N(.150, .560, h='fist'), F(.158, .640, h='fist'), chan((-.06,), (.05,)), lean=3, bend=5, neck=7, head=5, lid=.55, brow=.1, rx=0, ry=0, shrug=0, yaw=.36, lookx=0, roll=0, mouth=0, breath=0, fb=-1),
                k(.6, lid=.30, head=8), k(.8, lid=.62, brow=.4, head=4), k(1.4, lid=.0, brow=0, head=10, shrug=-.4, neck=10), k(2.1, breath=1.2, lean=5, rx=.010), k(2.9, breath=-.6, lean=7, bend=11, head=15, mouth=.12, roll=.2),
                k(3.7, N(.150, .545), F(.158, .625), breath=1.1, lean=10, rx=.034, head=19, neck=13), k(4.45, chan((-.06, 0, 18), (.05,)), N(.150, .520), F(.158, .600), lean=17, bend=17, rx=.062, head=27, neck=19, ry=-.016, mouth=.2, roll=.45, breath=-.4),
                k(4.62, chan((-.06,), (.05,)), N(.150, .585), F(.158, .665), lean=-5, bend=-3, rx=-.022, head=-10, neck=1, lid=1.35, brow=1., ry=.006, shrug=.95, mouth=.34, roll=0, breath=1.4),
@@ -161,11 +166,12 @@ def gac_ngu():
 @asset('HC-MOT-076', 'Kéo khối đá trên con lăn, tốp mười người', era='MED', who='HC-CHR-002', hit=1.05,
        basis='kéo đá thành Tây Đô bằng bi đá: dây vắt vai, lấy đà theo tiếng hò, dồn cả người, nhích nửa bước')
 def keo_da():
-    return lap(3.4, k(0, N(.130, .610, h='fist'), F(.200, .585, h='fist'), chan((-.260, 0, 22), (.080,)), rx=0, ry=-.050, lean=22, bend=8, neck=2, head=-6, shrug=.3, brow=-.2, lid=.95, mouth=.05, breath=0, yaw=.55, smile=-.1),
-               k(.45, lean=17, rx=-.022, bend=12, breath=1.3, shrug=.7, mouth=.30, head=-9), k(.62, mouth=.45), k(1.05, N(.215, .520), F(.270, .490), chan((-.260, 0, 40), (.080,)), rx=.062, ry=-.085, lean=43, bend=10, head=-15, shrug=.9, brow=-.95, lid=.35, mouth=.18, breath=-.5, smile=-.7),
-               k(1.55, rx=.080, lean=46, ry=-.090), *run(1.6, 2.1, .06, roll=(0., .10), breath=(-.4, .4)), k(2.05, rx=.088, lean=46, mouth=.12),
-               k(2.35, N(.170, .565), F(.230, .540), chan((-.200, .035, 20), (.080, 0, 0)), rx=.040, lean=32, ry=-.060, brow=-.4, lid=.8, mouth=.35, shrug=.4, smile=-.1),
-               k(2.60, chan((-.150, 0, 14), (.080,)), rx=.015, lean=25), k(2.95, chan((-.205, 0, 18), (.080,)), rx=.004, breath=-.9, shrug=0, mouth=.22, head=2), k(3.2, chan((-.260, 0, 22), (.080,))))
+    return lap(3.4, k(0, N(.235, .525, h='fist'), F(.330, .475, h='fist'), chan((-.250, 0, 14), (.080,)), rx=0, ry=-.045, lean=20, bend=8, neck=2, head=-5, shrug=.2, brow=-.2, lid=.95, mouth=.05, breath=0, yaw=.62, smile=-.1, nb=-1, fb=-1),
+               k(.48, N(.150, .560), F(.255, .515), chan((-.250,), (.080, 0, -8)), lean=5, rx=-.060, bend=12, ry=-.040, breath=1.4, shrug=.8, mouth=.40, head=-10), k(.62, mouth=.5),          # ngả người ra sau hít đầy hơi, dây chùng
+               k(1.05, N(.400, .430), F(.475, .375), chan((-.250, 0, 46), (.080,)), rx=.095, ry=-.105, lean=50, bend=8, head=-20, shrug=.9, brow=-.95, lid=.35, mouth=.18, breath=-.5, smile=-.7),   # đổ cả người về trước, chân sau duỗi hết
+               *run(1.15, 1.95, .07, roll=(0., .14), breath=(-.4, .4), head=(-21., 1.4)), k(1.60, N(.412, .418), F(.487, .363), rx=.108, lean=52, ry=-.112), k(2.0, rx=.118, lean=53, mouth=.12, head=-24),
+               k(2.35, N(.290, .500), F(.385, .450), chan((-.190, .045, 20), (.080,)), rx=.045, lean=32, ry=-.060, brow=-.4, lid=.8, mouth=.38, shrug=.3, smile=-.1, head=-6),
+               k(2.60, chan((-.140, 0, 10), (.080,)), rx=.015, lean=24, breath=.8), k(2.95, chan((-.195, .02, 14), (.080,)), rx=.004, lean=20, breath=-.9, shrug=-.1, mouth=.25, head=4), k(3.2, chan((-.250, 0, 14), (.080,)), mouth=.08, head=-3))
 
 
 @asset('HC-MOT-077', 'Gánh hũ cốt rón rén qua ruộng đêm', era='MED', who='HC-CHR-024',
@@ -175,20 +181,20 @@ def ganh_ron_ren():
               pose=dict(shrug=.6, nw=1., nx=.235, ny=.715, hn='fist', fw=1., fx=.300, fy=.560, hf='flat', lookx=.55, looky=-.25, roll=-.2, brow=.15))
 
 
-@asset('HC-MOT-078', 'Bày mâm, úp bát, đậy lồng bàn', era='MED', who='HC-CHR-006', base='HC-MOT-008', hit=1.05, day=5.0,
-       basis='dọn cơm mâm thấp: lấy bát bên hông, lật úp từng cái đúng chỗ người ngồi, đậy lồng bàn rồi đặt tay lên một lúc')
+@asset('HC-MOT-078', 'Bày mâm, úp bát, đậy lồng bàn', era='MED', who='HC-CHR-006', base='HC-MOT-008', hit=1.10, day=5.0,
+       basis='dọn cơm mâm thấp: lấy bát trong rổ sau hông, soi lòng bát rồi úp đúng chỗ người ngồi; cái thứ hai lau mép; đậy lồng bàn rồi đặt tay lên một lúc')
 def bay_mam():
-    cho = ((.250, .175), (.330, .168), (.292, .190))
-    keys = [k(0, N(.06, .15, h='relax'), F(.180, .185, h='flat'), lean=6, bend=9, neck=9, head=9, looky=-.7, lookx=0, roll=0, shrug=0, lid=.9)]
-    for i, (x, y) in enumerate(cho):
-        t = .15 + i * 1.15
-        keys += [k(t + .18, N(-.015, .125, h='hold'), yaw=.12, lookx=-.4, lean=4, roll=-.25), k(t + .52, N(.150, .300), yaw=.36, lookx=.1, lean=7, roll=0),
-                 k(t + .68, N(.215 + .2 * (x - .25), .305), shrug=.28), k(t + .90, N(x, y), lean=13 + 30 * (x - .25), bend=13, shrug=0, head=11), k(t + .98, N(x, y - .006), dict(hn='flat')), k(t + 1.08, N(x - .008, y + .022))]
-    keys += [k(3.95, N(.06, .20, h='relax'), F(.20, .22), lean=5, bend=8), k(4.25, N(.120, .260, h='hold'), F(.280, .275, h='hold'), lean=2),
-             k(4.62, N(.215, .390), F(.355, .395), lean=5, bend=5, head=5, shrug=.35, looky=-.4), k(5.0, N(.215, .195), F(.372, .200), lean=17, bend=13, head=9, shrug=0, looky=-.75), k(5.10, N(.217, .200), F(.370, .205)),
-             k(5.45, N(.292, .265, h='flat'), F(.300, .16, h='relax'), lean=13), k(5.7, N(.292, .255), lid=.55, head=13, sad=.35, breath=.6), k(6.5, N(.292, .256), breath=-.5, shrug=-.35),
-             k(7.0, N(.13, .19, h='relax'), F(.17, .18), lean=3, bend=4, head=5, neck=6, lid=.9, sad=0, shrug=0, breath=0)]
-    return cu(7.0, *keys, fade=.36)
+    return cu(7.2, k(0, N(.100, .150, h='relax'), F(.210, .160, h='flat'), lean=6, bend=9, neck=9, head=9, looky=-.7, lookx=0, roll=0, shrug=0, lid=.9, brow=0, yaw=.36, rx=0, nb=-1, fb=-1),
+              k(.36, N(-.150, .120, h='hold'), F(.190, .180), yaw=-.35, lookx=-.5, looky=-.6, lean=-8, bend=4, roll=-.3, head=10),                                                  # một: với ra rổ sau hông
+              k(.72, N(.205, .400), yaw=.40, lookx=.2, looky=-.1, lean=2, bend=3, roll=.35, head=2, shrug=.3), k(.86, N(.205, .405), dict(hn='flat')),                                  # giơ ngang mắt, lật
+              k(1.10, N(.360, .150), lean=26, bend=17, roll=0, looky=-.75, head=8, shrug=0), k(1.22, N(.355, .145)), k(1.45, N(.330, .195), lean=20),
+              k(1.78, N(.120, .260, h='hold'), F(.330, .150, h='hold'), lean=13, bend=12, head=11), k(2.10, N(.215, .290, h='flat'), F(.300, .300), lean=3, bend=8, head=14, looky=-.45, brow=-.25),   # hai: tay kia cầm bát, tay này lau mép
+              *[k(2.10 + .16 * i, N(.215 + .030 * math.cos(i * 1.57), .290 + .024 * math.sin(i * 1.57)), roll=.12 * (-1) ** i) for i in range(1, 7)],
+              k(3.25, N(.180, .230, h='relax'), F(.325, .345), looky=0, head=2, roll=.4, brow=.2, lid=.7), k(3.62, F(.400, .150, h='flat'), lean=20, bend=15, roll=0, looky=-.75, head=8, brow=0, lid=.9), k(3.80, F(.390, .180)),
+              k(4.15, N(-.010, .160, h='hold'), F(.215, .165, h='hold'), lean=7, bend=12, yaw=.10, lookx=-.2, head=12), k(4.55, N(.150, .500), F(.350, .520), lean=-7, bend=-2, yaw=.40, lookx=.1, looky=-.2, head=4, shrug=.55, breath=.8),   # ba: nhấc bổng lồng bàn
+              k(5.0, N(.225, .200), F(.420, .200), lean=25, bend=15, head=9, looky=-.8, shrug=0, breath=0), k(5.12, N(.225, .206), F(.418, .206), dict(hn='open', hf='open')),
+              k(5.55, N(.320, .275, h='flat'), F(.235, .165, h='relax'), lean=15, bend=13), k(5.9, N(.320, .266), lid=.45, head=14, sad=.4, breath=.7), k(6.5, N(.320, .268), breath=-.5, shrug=-.35),
+              k(7.2, N(.130, .180, h='relax'), F(.200, .175), lean=4, bend=5, head=6, neck=6, lid=.9, sad=0, shrug=0, breath=0), fade=.36)
 
 
 @asset('HC-MOT-079', 'Ăn vội rồi khựng lại, ăn chậm dần', era='MED', who='HC-CHR-010', base='HC-MOT-008', khung=2.55,

@@ -91,6 +91,9 @@ GAIT = dict(stride=.56, lift=.050, bounce=.012, sway=.0, lean=3., arm=24., bend=
 def gait(params, distance, height):
     """Kênh cho dáng đi theo quãng đường đã đi (px): bàn chân trụ đứng yên trên mặt đất."""
     g = {**GAIT, **params}
+    if g.get('cuoi'):       # dáng đổi dần theo đường dài: (quãng tính theo H, {thông số lúc cuối}); bước (stride) phải giữ nguyên để chân trụ không trượt
+        u, end = clamp(distance / (g['cuoi'][0] * height)), g['cuoi'][1]
+        g.update({c: lerp(g[c], v, u) for c, v in end.items() if c != 'pose'}, pose={**(g['pose'] or {}), **{c: lerp((g['pose'] or {}).get(c, 0.), v, u) for c, v in end.get('pose', {}).items()}})
     stride = g['stride'] * height
     cycle = distance / stride
     out = {}
