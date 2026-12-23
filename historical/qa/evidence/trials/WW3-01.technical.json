@@ -1,6 +1,6 @@
 {
  "film": "WW3-01",
- "mp4_sha256": "7d48a5d5141691c0a3a05e142fdc68b18fa9fcd43d427d17210ca4f4dce1f35b",
+ "mp4_sha256": "b4e95e201a02cf62f1b65fbcc3f9ca75ad06eb488a60d55468c8c276105569db",
  "passed": 16,
  "total": 16,
  "ok": true,
@@ -23,79 +23,66 @@
   "mọi mã tài sản có biên nhận kiểm": true
  },
  "info": {
-  "duration": 207.417,
-  "planned": 207.417,
-  "frames": 4978,
-  "planned_frames": 4978,
-  "bitrate_mbps": 5.51,
-  "bytes": 142786331,
+  "duration": 211.875,
+  "planned": 211.875,
+  "frames": 5085,
+  "planned_frames": 5085,
+  "bitrate_mbps": 5.5,
+  "bytes": 145634252,
   "video": "h264 1920x1080 24/1 yuv420p bt709",
   "audio": "aac 48000 2ch",
   "black": [],
   "freeze": [],
   "lufs": -15.1,
-  "true_peak": -1.5,
+  "true_peak": -1.6,
   "mix": {
-   "lufs": -15.08,
+   "lufs": -15.07,
    "true_peak_dbtp": -1.7,
    "voice_over_music_db": {
-    "median": 14.0,
-    "min": 13.9,
-    "phrases": 9
+    "median": 14.8,
+    "min": 14.0,
+    "phrases": 10
    },
-   "stem_sum_error_db": -130.4,
+   "stem_sum_error_db": -131.0,
    "quiet": [
     {
-     "t0": 147.9833,
-     "t1": 149.5833,
-     "mix_lufs": -23.1,
+     "t0": 150.025,
+     "t1": 151.625,
+     "mix_lufs": -22.4,
      "music_dbfs": -120.0,
      "has_event": true
     },
     {
-     "t0": 149.5833,
-     "t1": 150.9833,
-     "mix_lufs": -33.9,
+     "t0": 151.625,
+     "t1": 153.025,
+     "mix_lufs": -33.0,
      "music_dbfs": -120.0,
      "has_event": true
     },
     {
-     "t0": 163.2917,
-     "t1": 165.4917,
-     "mix_lufs": -56.3,
+     "t0": 165.3333,
+     "t1": 167.5333,
+     "mix_lufs": -55.8,
      "music_dbfs": -120.0,
      "has_event": false
     }
    ],
    "warnings": [
-    "stem dialogue đỉnh 1.4 dBFS, đã ghi bằng float"
+    "stem dialogue đỉnh 1.3 dBFS, đã ghi bằng float"
    ]
   },
   "srt_issues": [],
-  "srt_cues": 53,
+  "srt_cues": 54,
   "text_clash": [],
   "dialogue": {
-   "lines": 44,
-   "cer_mean": 0.067,
-   "doubtful": [
-    {
-     "key": "S12.03.0",
-     "text": "A lô? Cô An à?",
-     "heard": "À lô! Cô Anna.",
-     "cer": 0.375
-    },
-    {
-     "key": "S13.01.0",
-     "text": "Anh giữ hai đêm liền rồi mà.",
-     "heard": "Anh giữ hai đêm liền xuống mà.",
-     "cer": 0.238
-    }
-   ]
+   "lines": 45,
+   "cer_mean": 0.057,
+   "doubtful": []
   },
   "lipsync": {
-   "lines": 32,
-   "within_2_frames": 32,
-   "median_r": 0.71,
+   "lines": 33,
+   "within_2_frames": 33,
+   "median_r": 0.72,
    "worst": [
     {
      "line": "S10.04.0",
@@ -134,10 +121,10 @@
     "line": "S1.02.0",
     "t": 17.875,
     "psnr": {
-     "-3": 33.7,
-     "-1": 36.6,
-     "0": 39.6,
-     "1": 36.2,
+     "-3": 33.8,
+     "-1": 36.7,
+     "0": 39.7,
+     "1": 36.3,
      "3": 30.5
     },
     "ok": true
@@ -155,50 +142,50 @@
     "ok": true
    },
    {
-    "line": "S8.01.1",
-    "t": 85.5,
+    "line": "S8.00.0",
+    "t": 79.542,
     "psnr": {
-     "-3": 35.7,
-     "-1": 40.3,
-     "0": 40.7,
-     "1": 38.3,
-     "3": 36.9
+     "-3": 24.8,
+     "-1": 29.0,
+     "0": 40.2,
+     "1": 26.1,
+     "3": 23.5
     },
     "ok": true
    },
    {
-    "line": "S10.03.0",
-    "t": 109.875,
+    "line": "S10.02.0",
+    "t": 108.667,
     "psnr": {
-     "-3": 27.7,
-     "-1": 32.5,
-     "0": 38.6,
-     "1": 33.7,
-     "3": 31.1
+     "-3": 21.9,
+     "-1": 26.4,
+     "0": 37.3,
+     "1": 25.8,
+     "3": 21.5
     },
     "ok": true
    },
    {
-    "line": "S11.02.0",
-    "t": 134.292,
+    "line": "S11.01.0",
+    "t": 132.208,
     "psnr": {
-     "-3": 36.4,
-     "-1": 39.3,
-     "0": 40.6,
-     "1": 39.3,
-     "3": 34.9
+     "-3": 21.1,
+     "-1": 25.1,
+     "0": 33.3,
+     "1": 25.7,
+     "3": 23.1
     },
     "ok": true
    },
    {
-    "line": "S11C.01.1",
-    "t": 157.25,
+    "line": "S11C.01.0",
+    "t": 156.667,
     "psnr": {
-     "-3": 31.4,
-     "-1": 34.6,
-     "0": 41.0,
-     "1": 36.7,
-     "3": 30.9
+     "-3": 29.5,
+     "-1": 35.0,
+     "0": 40.1,
+     "1": 33.8,
+     "3": 28.4
     },
     "ok": true
    }

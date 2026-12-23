@@ -107,6 +107,17 @@ class Contract(unittest.TestCase):
                 self.assertIn(f'| {i} | {a.name} |', text)
 
 
+class Peak(unittest.TestCase):
+    def test_segment_cut_is_not_a_peak(self):
+        """Đo theo khúc 10 giây: vết cắt giữa tiếng to không được tính thành đỉnh; đỉnh thật giữa hai mẫu vẫn phải thấy."""
+        t = np.arange(dsp.SR * 21) / dsp.SR
+        loud = .8 * np.sign(np.sin(2 * np.pi * 2.03 * t)) * np.minimum(1, np.abs(np.sin(2 * np.pi * 2.03 * t)) * 20)
+        loud = dsp.fade(loud, .05, .05)      # hai đầu file êm, chỉ còn vết cắt giữa khúc
+        self.assertAlmostEqual(dsp.true_peak(loud), dsp.db(.8), delta=.1)
+        between = .8 * np.sin(2 * np.pi * dsp.SR / 4 * t + np.pi / 4)           # mẫu nào cũng chỉ tới .566
+        self.assertAlmostEqual(dsp.true_peak(between[dsp.SR // 2:]), dsp.db(.8), delta=.4)
+
+
 class Mix(unittest.TestCase):
     """Cue sheet nhỏ đúng khuôn historical/pipeline/film.py."""
 

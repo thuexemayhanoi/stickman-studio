@@ -258,8 +258,9 @@ def true_peak(x, sr=SR):
     x = x[:, None] if x.ndim == 1 else x
     top = 0.0
     for a in range(0, len(x), sr * 10):
-        seg = x[max(0, a - 64):a + sr * 10 + 64]
-        top = max(top, float(np.max(np.abs(signal.resample_poly(seg, 4, 1, axis=0)))))
+        lo, end = max(0, a - 64), min(len(x), a + sr * 10)
+        up = signal.resample_poly(x[lo:end + 64], 4, 1, axis=0)[(a - lo) * 4:(end - lo) * 4]      # bỏ phần lề: vết cắt giữa tiếng to tự gây gợn, không phải đỉnh của bản trộn
+        top = max(top, float(np.max(np.abs(up))))
     return float(db(top))
 
 
