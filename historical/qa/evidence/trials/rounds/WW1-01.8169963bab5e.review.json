@@ -1,0 +1,103 @@
+{
+ "film": "WW1-01",
+ "mp4_sha256": "8169963bab5e20a84860ca9a4ec055f689e0197e1aa10f2bd6839896ad1f3775",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 17,
+  "dien_xuat": 11,
+  "nhan_vat": 8,
+  "boi_canh": 13,
+  "dien_thoai": 8,
+  "loi": 8,
+  "am": 8,
+  "lich_su": 8
+ },
+ "total": 81,
+ "blockers": [
+  "198,2–199,8 s (lặp nhẹ hơn ở 190,25–191,3 s): vật lơ lửng thấy rõ. Ba đốm mực trên vạt áo cô Gấm tách khỏi áo và lơ lửng sau lưng khi cô cúi người. Xác nhận trên các khung phóng to 198,2; 198,4; 198,6; 198,8; 199,0; 199,2; 199,4; 199,6."
+ ],
+ "findings": [
+  {
+   "t": 198.2,
+   "level": "nặng",
+   "what": "LỖI CHẶN. 198,2–199,8 s, cảnh cô Gấm cúi bỏ thư vào rương: ba đốm mực trên vạt áo rời hẳn khỏi áo, lơ lửng trên nền thùng gỗ sau lưng, có viền sáng riêng. Vạt áo xoay theo thân còn đốm mực đứng yên. Đốm to nhất khoảng 40×45 px ở 1080p, ở khung rộng 640 px vẫn thấy như vết bẩn cạnh lưng. Sửa: gắn đốm mực vào vạt áo để xoay cùng và cắt theo mép áo."
+  },
+  {
+   "t": 190.9,
+   "level": "nặng",
+   "what": "Cùng lỗi đốm mực, 190,25–191,3 s, lúc Gấm nhướn người nhận thư: đốm thò ra ngoài mép vạt áo. Sửa cùng một chỗ."
+  },
+  {
+   "t": 190.75,
+   "level": "vừa",
+   "what": "Trao thư: từ khung 190,708 sang 190,750 lá thư nhảy khoảng 107 px từ tay phu trạm sang tay Gấm, hai tay không chạm nhau, giấy đổi từ xám tối sang sáng; 190,875 tay phu trạm nháy xòe một khung. Sửa: hai tay cùng giữ thư 4–6 khung, giữ nguyên sắc độ giấy."
+  },
+  {
+   "t": 58.1,
+   "level": "vừa",
+   "what": "Khoác áo: từ khung 58,083 sang 58,167 áo đang cầm đổi hẳn hình thành áo khoác trên vai Lành, to và sáng hơn. Sửa: thêm vài khung áo trùm xuống vai hoặc cắt cảnh che chỗ đổi hình."
+  },
+  {
+   "t": 57.7,
+   "level": "vừa",
+   "what": "57,67–58,1 s: áo giơ lên che miệng và mặt Thìn đúng lúc nói 'Viết đi'. Sau đó 58,7–60,6 s hai tay Thìn đứng khựng giữa không trung cạnh gáy Lành khoảng 2 s. Sửa: hạ đường đi của áo, cho tay buông hoặc vỗ vai."
+  },
+  {
+   "t": 193.3,
+   "level": "vừa",
+   "what": "Mặt cô Gấm góc ba phần tư, 189–201 s: lông mày mắt xa vẽ đè lên vành nón, lòng trắng mắt xa lòi khỏi viền mặt, quai nón vắt qua mắt; ở 193,3 và 194,8 s nón che gần nửa mặt khi đang nói. Sửa: cắt mắt và lông mày theo viền mặt, đặt dưới lớp nón, nghiêng nón lên."
+  },
+  {
+   "t": 164.5,
+   "level": "vừa",
+   "what": "Chữ 'Ba tháng sau' tính từ thư 29 tháng Ba là cuối tháng Sáu, nhưng cửa sổ lán ở 161–175 s và 202–205 s vẫn đọng tuyết và Lành vẫn khoác áo bông. Sửa: bỏ tuyết ở cửa sổ sau mốc này, hoặc đổi chữ trên hình."
+  },
+  {
+   "t": 12.0,
+   "level": "nhẹ",
+   "what": "Đám đông cảnh đầu gần như đứng yên 12–18 s, dùng lại 3–4 khuôn mặt, có chỗ nón đè lên đầu người bên cạnh."
+  },
+  {
+   "t": 187.54,
+   "level": "nhẹ",
+   "what": "Phu trạm có sẵn trong khung ngay sau khi cắt cảnh, không có động tác đi tới."
+  },
+  {
+   "t": 195.0,
+   "level": "nhẹ",
+   "what": "Bút của Gấm quá to, dài từ vai xuống đùi, tay vẫn cầm ngang người khi nhận và cất thư (187–201 s)."
+  },
+  {
+   "t": 81.5,
+   "level": "vừa",
+   "what": "80,17–82,1 s: chồng áo xanh thò vào mép phải khung gần 2 s mà không thấy tay hay người cầm, nhìn thoáng như vật treo. Không ghi lỗi chặn vì áo bị mép khung cắt và cảnh sau (82,17 s) cho thấy Lành đang bưng. Sửa: cho thấy tay Lành, hoặc đẩy chồng áo ra ngoài khung."
+  },
+  {
+   "t": 97.0,
+   "level": "nhẹ",
+   "what": "96,5–98,3 s: cánh tay ông Kèn vươn rất dài, tẩu đè lên cẳng tay. Chồng nét 2D, không tính là xuyên người."
+  },
+  {
+   "t": 115.06,
+   "level": "nhẹ",
+   "what": "Nghề thổi kèn đám ma của ông Kèn chỉ gợi bằng một câu thoại; không thấy cây kèn trong các khung đã xem, người xem lần đầu dễ hụt câu này."
+  },
+  {
+   "t": 105.56,
+   "level": "nhẹ",
+   "what": "Câu then chốt 'Mẹ ơi, con vẫn khỏe' máy nghe thành 'Mẹ ơi con quen' (sai 0,5), rms −19,7 dBFS, thuộc nhóm câu nhỏ nhất. Có thể chỉ là lỗi máy; cần người nghe lại."
+  },
+  {
+   "t": 202.52,
+   "level": "nhẹ",
+   "what": "Đoạn kết và lời dẫn mở đầu có nhạc gần lời hơn phần còn lại: lời chỉ cao hơn khoảng trống quanh nó 6,5 dB ở 5,35 s, 10,0 dB ở 192,95 s, 9,9 dB ở 202,52 s, trong khi phần lớn câu khác trên 14 dB."
+  },
+  {
+   "t": 161.8,
+   "level": "nhẹ",
+   "what": "Vài phụ đề chạy nhanh, 19–20 ký tự mỗi giây (161,8; 202,5; 208,95 s)."
+  }
+ ],
+ "method": "Kiểm sha256 trước khi chấm. Xem hết gói xem, rồi tự rút hơn 400 khung từ chính MP4 bằng ffmpeg, phần lớn là dải khung liền 5–24 khung/giây ở các lúc trao đồ, khoác áo, bước đi, mở cửa, đóng dấu, đổi cảnh; so khác biệt giữa mọi khung liền nhau (5163 khung) để tìm nháy hình. Không xem được phim chạy liên tục như người. Đọc phụ đề theo thứ tự như người xem lần đầu. ÂM THANH: tôi KHÔNG nghe bằng tai người. Mục lời và âm chấm bằng số đo: ebur128 −15,1 LUFS, đỉnh thật −1,6 dBFS, LRA 16,2 LU; silencedetect −50 dB chỉ thấy 0,43 s cuối phim; rms từng câu từ −14,4 đến −19,8 dBFS; phổ; lời máy nghe lại whisper-small trên bản trộn (CER trung bình 0,095, máy hay sai thanh điệu nên không coi mỗi lỗi là lỗi giọng). Mức che lời là ước lượng: mức lời so với khoảng trống sát câu trong dải 300–3400 Hz, không phải đo từ rãnh nhạc riêng. Khẩu hình chỉ soi kỹ câu ở 34,64 s. Chất giọng, cảm xúc và việc phân biệt giọng từng người cần người duyệt nghe."
+}
