@@ -53,7 +53,7 @@ def dung_co_ro():
     return p
 
 
-@asset('HC-MOT-004', 'Đứng chống gậy, dồn sức lên một tay', era='ALL', basis='dáng người già hoặc người đau chân tựa gậy')
+@asset('HC-MOT-004', 'Đứng chống gậy, dồn sức lên một tay', era='ALL', who='HC-CHR-022', basis='dáng người già hoặc người đau chân tựa gậy')
 def dung_chong_gay():
     return nen(7., dict(lean=9, bend=9, neck=3, head=-5, shrug=.30, nw=1., nx=.185, ny=.495, f1=-24, f2=40, ry=-.012, rx=.006, lnx=-.070, lfx=.028),
                (1.7, dict(bend=-2.5, shrug=.18)), (2.4, dict(rx=.010, lean=1.6)), (3.2, dict(head=2.5, f1=3)),
@@ -140,7 +140,7 @@ def dung_tua():
                (5.7, dict(head=2, roll=.12)), (6.4, dict(tnp=5)), hands=dict(hn='flat', hf='fist'))
 
 
-@asset('HC-MOT-015', 'Đứng bế con, đung đưa nhẹ', era='ALL', basis='dáng ru con')
+@asset('HC-MOT-015', 'Đứng bế con, đung đưa nhẹ', era='ALL', who='HC-CHR-038', basis='dáng ru con')
 def dung_be_con():
     return nen(4.6, dict(lean=-4.5, bend=6, neck=9, head=14, looky=-.65, shrug=.22, nw=1., nx=.125, ny=.560, fw=1., fx=.135, fy=.630, rx=-.018, ry=-.006, lnx=-.060, lfx=.062, tfp=10),
                (1.15, dict(ry=-.008, bend=-1.2)), (1.5, dict(tfp=-10)), (2.3, dict(rx=.040, lean=1.8, ry=0., ny=.006, fy=.006, tnp=10)), (2.6, dict(head=3, roll=.14)),
@@ -166,7 +166,7 @@ def di_cui():
               pose=dict(shrug=-.6, looky=-.55, neck=9.))
 
 
-@asset('HC-MOT-019', 'Đi già, lưng còng, bước ngắn', era='ALL', basis='dáng đi người già: bước ngắn, gối chùng, đầu ngẩng bù lưng còng')
+@asset('HC-MOT-019', 'Đi già, lưng còng, bước ngắn', era='ALL', who='HC-CHR-003', basis='dáng đi người già: bước ngắn, gối chùng, đầu ngẩng bù lưng còng')
 def di_gia():
     return di(stride=.27, lift=.017, bounce=.004, crouch=.022, lean=10., bend=13., head=-9., arm=9., elbow=34., duty=.70, sway=.28, speed=.27,
               pose=dict(shrug=.25))
@@ -184,7 +184,7 @@ def chay():
               pose=dict(shrug=.2, hn='fist', hf='fist'))
 
 
-@asset('HC-MOT-022', 'Trẻ con lon ton, nhún', era='ALL', basis='bước nhún của trẻ 6–8 tuổi: nhịp nhanh, đầu lắc, tay vung')
+@asset('HC-MOT-022', 'Trẻ con lon ton, nhún', era='ALL', who='HC-CHR-018', basis='bước nhún của trẻ 6–8 tuổi: nhịp nhanh, đầu lắc, tay vung')
 def lon_ton():
     return di(stride=.54, lift=.085, bounce=.024, crouch=-.008, kick=.05, dip=.10, lean=1., bend=-2., head=-3., arm=36., elbow=30., duty=.50, sway=.75, speed=.86,
               pose=dict(shrug=.15))

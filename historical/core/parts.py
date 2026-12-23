@@ -961,20 +961,20 @@ def official_cap(g, S, c='#23201f', trim='#7d3b2f', h=.20):
             g.curve([(-r * .86, r * .10), (0, r * .19), (r * .86, r * .10)], r * .05, trim)
 
 
-def tall_wrap(g, S, c='#5b4a5e', h=.62, stripe=None):
-    """Khăn vấn cao: ba vòng vải chồng, hơi ngả ra sau."""
+def tall_wrap(g, S, c='#5b4a5e', h=.62, stripe=None, y0=.58):
+    """Khăn vấn cao: ba vòng vải chồng, hơi ngả ra sau. y0: độ cao vòng dưới cùng (nâng lên để lộ mày)."""
     r = _rear(S)
     for i in range(3):
         k = i / 2
-        cx, y = r * (.06 + .16 * k), .58 + h * k
+        cx, y = r * (.06 + .16 * k), y0 + h * k
         w = .92 - .20 * k
         pts = [S.skull(cx - w, y - .06 + .10 * (1 - k) * (0 if r < 0 else 1)), S.skull(cx - w * .3, y + .10), S.skull(cx + w * .4, y + .10), S.skull(cx + w, y - .04)]
         g.curve(pts, S.r * .36 + g.width * 1.4, INK)
         g.curve(pts, S.r * .36, shade(c, .06 * i))
         if stripe and g.detail > .35:
             g.curve([(x, yy + S.r * .08) for x, yy in pts], g.width * .7, stripe)
-    g.ellipse(*S.skull(r * .22, .62 + h * 1.18), S.r * .46, S.r * .20, shade(c, .10), rot=S.roll)
-    x, y = S.skull(r * .96, .46)
+    g.ellipse(*S.skull(r * .22, y0 + .04 + h * 1.18), S.r * .46, S.r * .20, shade(c, .10), rot=S.roll)
+    x, y = S.skull(r * .96, y0 - .12)
     g.limb([(x, y), (x + r * S.f * S.r * .22, y + S.r * .34), (x + r * S.f * S.r * .16, y + S.r * .74)], S.r * .18, S.r * .26, c)
 
 
