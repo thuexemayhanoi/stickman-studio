@@ -2,6 +2,7 @@
 
     python -m historical.qa.chop VFX 31 60           # các mã 031..060
     python -m historical.qa.chop VFX 73 100 112 --only
+    python -m historical.qa.chop WW1-01              # file MP4 đã dựng của một phim; qa.technical cũng gọi phép đo này
 
 Cách đo: 24 khung/giây, độ chói tương đối (sRGB sang tuyến tính), lưới 32×18 ô. Một lượt đổi là chói lên hay xuống từ 10% trắng
 trở lên, bên tối dưới 80%; hai lượt ngược chiều là một lần chớp. Cửa sổ một giây trượt từng khung, lấy giây xấu nhất.
@@ -12,6 +13,7 @@ Hiệu ứng đo trong cảnh kiểm của qa.batch, chuyển cảnh đo giữa 
 không xét riêng chớp đỏ bão hòa. `do(X, fps)` nhận mảng độ chói [khung, cao, rộng] bất kỳ nên dùng được cho phim.
 """
 import argparse
+import subprocess
 import sys
 
 import numpy as np
@@ -57,6 +59,16 @@ def do(X, fps=FPS):
     return dict(qua=over.mean((1, 2)).max(), sat=near.mean((1, 2)).max(), o10=o10(over), o10sat=o10(near), giay=float(over.mean((1, 2)).argmax() / fps) if over.any() else float(near.mean((1, 2)).argmax() / fps), max=n.max() / 2)
 
 
+def phim(path, dai=500):
+    """Đo thẳng trên file MP4. Trả dict của `do`, thêm danh sách giây vượt ngưỡng."""
+    w, h = LUOI
+    raw = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', str(path), '-vf', f'scale={w * 10}:{h * 10}:flags=area', '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-'], capture_output=True, check=True).stdout, np.uint8).reshape(-1, h * 10, w * 10, 3)
+    X = np.concatenate([(TUYEN[raw[k:k + dai]] @ np.array([.2126, .7152, .0722], np.float32)).reshape(-1, h, 10, w, 10).mean((2, 4)) for k in range(0, len(raw), dai)])
+    r = {k: float(v) for k, v in do(X).items()}
+    r['vuot'] = [round(i / FPS, 1) for i in range(0, len(X), FPS) if do(X[max(0, i - FPS):i + 2 * FPS])['o10'] >= .25]
+    return r
+
+
 def khung(a):
     """Lần lượt mọi khung 24 fps của một mã hiệu ứng, trong cảnh kiểm của qa.batch."""
     s, _ = scene_for(a)
@@ -78,10 +90,14 @@ def khung(a):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument('kind', choices=['VFX'])
+    p.add_argument('kind', help='VFX hoặc mã phim đã dựng')
     p.add_argument('so', type=int, nargs='*')
     p.add_argument('--only', action='store_true', help='các số là danh sách mã, không phải khoảng')
     o = p.parse_args()
+    if o.kind != 'VFX':
+        r = phim(registry.ROOT.parent / f'out/historical/{o.kind}/{o.kind}.mp4')
+        print(f"{o.kind}: ô xấu nhất {r['o10']:.1%} quá 3 lần/giây (ngưỡng 25%), giây xấu nhất {r['giay']:.1f}", '| VUOT ở ' + str(r['vuot']) if r['vuot'] else '| đạt')
+        sys.exit(bool(r['vuot']))
     registry._load_kind(o.kind)
     lo, hi = (o.so + [1, 999])[:2] if o.so else (1, 899)
     ids = [f'HC-{o.kind}-{n:03d}' for n in (o.so if o.only else range(lo, hi + 1))]
