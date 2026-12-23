@@ -159,7 +159,7 @@ def draw_arm(g, S, spec, side):
     skin = shade(spec.get('skin', '#f0d7b4'), dim)
     ha, el = S.pts['ha_' + side], S.pts['el_' + side]
     draw_hand(g, S, ha, el, skin, S.p.get('h' + side, 'relax'), far)
-    short = spec.get('sleeve_len', 1.)
+    short = spec.get('sleeve_len_' + side, spec.get('sleeve_len', 1.))      # 1 dài tới cổ tay, .5 tới khuỷu; _n/_f cho riêng một tay
     if short < .95:
         limb(g, S, 'sh_' + side, 'el_' + side, 'ha_' + side, b['arm_w'] * .8, b['arm_w'] * .62, skin)
         S.pts['_c'] = tuple(lerp(el[i], ha[i], max(0., short * 2 - 1)) for i in (0, 1))
