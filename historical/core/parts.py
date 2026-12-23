@@ -181,7 +181,7 @@ def moustache(g, S, c='#3a302b', w=1., droop=.0):
 def beard(g, S, c='#8d8780', length=.7, w=.55, opened=0.):
     """Râu ôm hàm rồi buông nhọn dưới cằm. length: phần buông theo bán kính đầu, w: bề rộng phần buông."""
     q, jaw = .1 * S.p['yaw'], .62 + .30 * S.b['jaw']
-    inner = [S.face(a, lat, 1.02)[0] for a, lat in ((-62, -10), (-46, -32), (-24, -47), (0, -52), (24, -47), (46, -32), (62, -10))]
+    inner = [S.face(a, lat, 1.02)[0] for a, lat in ((-57, -24), (-42, -38), (-22, -48), (0, -52), (22, -48), (42, -38), (57, -24))]
     ww = min(w, .95 * jaw)
     outer = [S.face(58, -42, 1.06)[0], S.skull(max(ww * .80, .46 * jaw) + q, -.97), S.skull(ww * .52 + q, -1.02 - length * .5), S.skull(.18 * S.p['yaw'], -1.02 - length),
              S.skull(-ww * .52 + q, -1.02 - length * .5), S.skull(-max(ww * .80, .46 * jaw) + q, -.97), S.face(-58, -42, 1.06)[0]]
@@ -542,7 +542,7 @@ def big_pack(g, S, c='#4f5b52', strap_c='#2f3a35', w=.150, h=.27, top=1.05, tool
     q = _frame(S, x, y)
     sw = math.sin(g.t * 1.9 + S.x * .02) * .003
     if tools:
-        for dx, up, cc in ((-.050, .070, '#b9b3a4'), (-.090, .052, '#c98f3c'), (-.118, .038, '#8f9aa2')):
+        for dx, up, cc in ((-.092, .078, '#c9c3b4'), (-.126, .096, '#d98a34'), (-.156, .058, '#9fb0ba')):
             g.line([q(dx + .010, .04), q(dx + sw * 4, -up)], S.h * .017 + g.width * 1.2, INK)
             g.line([q(dx + .010, .04), q(dx + sw * 4, -up)], S.h * .017, cc)
     g.poly([q(.010, .004), q(-w * .45, -.022), q(-w * .98, .010), q(-w * 1.06 * bulge - sw, h * .50), q(-w * .98 * bulge, h * .92), q(-w * .5, h * 1.03), q(.012, h * .94)], c, smooth=True)
@@ -559,34 +559,34 @@ def pack_strap(g, S, c='#2f3a35', w=.017, v=.044):
         g.curve(pts, w * S.h, c, cap='butt')
 
 
-def key_ring(g, S, c='#c9b06a', u=.02, v=-.020, n=4):
+def key_ring(g, S, c='#c9b06a', u=.02, v=-.020, n=4, big=1.):
     """Chùm chìa khóa đeo hông, đu đưa."""
     import skia
     x, y = S.trunk(u, v)
     sw = math.sin(g.t * 2.3 + S.x * .03) * 5
-    R = S.h * .030
+    R = S.h * .030 * big
     with g.at(x, y, rot=sw):
         g.line([(0, 0), (0, S.h * .030)], g.width * 1.4, '#3a332c')
         for w, cc in ((g.width * 2.6, INK), (g.width * 1.2, c)):
             g.c.drawOval(skia.Rect.MakeLTRB(-R, S.h * .026, R, S.h * .026 + R * 2), g.stroke_paint(cc, w))
         for i in range(n):
             with g.at((i - (n - 1) / 2) * R * .55, S.h * .026 + R * 1.86, rot=(1.5 - i) * 13):
-                L = S.h * (.062 + .010 * (i % 2))
+                L = S.h * (.062 + .010 * (i % 2)) * big
                 cc = (c, '#a9a294', shade(c, -.2), '#8a7a58')[i % 4]
                 g.line([(0, 0), (0, L)], S.h * .012 + g.width, INK)
                 g.line([(0, 0), (0, L)], S.h * .012, cc)
                 g.line([(0, L * .86), (S.h * .014, L * .86)], S.h * .010, cc)
 
 
-def headphones_neck(g, S, c='#2b2f38', pad='#c65a3e'):
+def headphones_neck(g, S, c='#2b2f38', pad='#c65a3e', k=1.):
     """Tai nghe kéo xuống cổ."""
     a, b = S.trunk(1.02, -.050), S.trunk(1.02, .058)
     m = S.trunk(1.13, .000)
     g.curve([a, m, b], S.h * .017 + g.width * 1.2, INK)
     g.curve([a, m, b], S.h * .017, c)
-    for p, k in ((b, .9), (a, 1.)):
-        g.ellipse(p[0], p[1] + S.h * .012, S.h * .025 * k, S.h * .036 * k, c)
-        g.ellipse(p[0], p[1] + S.h * .012, S.h * .012 * k, S.h * .020 * k, pad, width=g.width * .5, shade_k=0)
+    for p, z in ((b, .9 * k), (a, k)):
+        g.ellipse(p[0], p[1] + S.h * .012, S.h * .025 * z, S.h * .036 * z, c)
+        g.ellipse(p[0], p[1] + S.h * .012, S.h * .012 * z, S.h * .020 * z, pad, width=g.width * .5, shade_k=0)
 
 
 def turtleneck(g, S, c='#3f4d5c', h=.060):
@@ -600,11 +600,11 @@ def turtleneck(g, S, c='#3f4d5c', h=.060):
         g.curve([(p[0] - S.h * .029, p[1] - 1), (p[0], p[1] + S.h * .008), (p[0] + S.h * .029, p[1] - 1)], g.width * .7, shade(c, -.45))
 
 
-def ledger(g, S, c='#7a3b34', page='#eee6d0'):
+def ledger(g, S, c='#7a3b34', page='#eee6d0', k=1.):
     """Sổ kẹp nách tay gần. Đặt ở lớp hat để tay gần đè lên."""
     x, y = S.trunk(.60, -.030)
     with g.at(x, y, rot=-14 * S.f):
-        w, h = S.h * .150, S.h * .088
+        w, h = S.h * .150 * k, S.h * .088 * k
         g.rect(-w * .5, -h * .5, w, h, c, r=3)
         g.rect(-w * .5 + S.f * w * .03 - (0 if S.f > 0 else -w * .0), h * .26, w * .96, h * .16, page, width=g.width * .6, shade_k=0)
 
@@ -1028,7 +1028,7 @@ def soft_cap(g, S, c='#4a5668', tails=True):
 def peaked_cap(g, S, c='#2f3f52', peak='#1c1e24', band='#54657a', k=1.):
     """Mũ nhân viên có lưỡi trai, chóp phẳng loe, để trơn không phù hiệu."""
     r, s = S.r * k, S.f * (1 if S.p['yaw'] >= 0 else -1)
-    with g.at(*S.skull(0, .52), rot=S.roll):
+    with g.at(*S.skull(0, .66), rot=S.roll):
         g.path(smooth_path([(-s * r * .92, -r * .20), (-s * r * 1.16, -r * .62), (-s * r * .50, -r * .86), (s * r * .50, -r * .94), (s * r * 1.20, -r * .74), (s * r * .94, -r * .24)], True), c)
         g.poly([(-s * r * .92, r * .06), (-s * r * .94, -r * .28), (s * r * .94, -r * .30), (s * r * .94, r * .02)], band, smooth=False)
         g.path(smooth_path([(s * r * .22, r * .00), (s * r * .96, -r * .06), (s * r * 1.46, r * .16), (s * r * .96, r * .20), (s * r * .40, r * .16)], True), peak)
@@ -1039,7 +1039,7 @@ def chef_cap(g, S, c='#efeae0'):
     r = _rear(S)
     ring = [S.skull(-r * .90, .56), S.skull(-r * 1.06, .98), S.skull(-r * .60, 1.34), S.skull(r * .10, 1.40), S.skull(r * .82, 1.36), S.skull(r * 1.26, 1.00), S.skull(r * 1.06, .50)]
     g.path(smooth_path([S.skull(-r * .5, .52), *ring, S.skull(r * .4, .52)], True), c, shade_k=.16)
-    rim = [S.face(a, 38 - abs(a) * .14, 1.05)[0] for a in (-80, -46, -14, 18, 48, 74)]
+    rim = [S.face(a, 50 - abs(a) * .20, 1.05)[0] for a in (-80, -46, -14, 18, 48, 74)]
     g.curve(rim, S.r * .28 + g.width * 1.4, INK)
     g.curve(rim, S.r * .28, shade(c, -.08))
     if g.detail > .35:
@@ -1059,10 +1059,11 @@ def round_helmet(g, S, c='#c94f35', visor='#2a3138', stripe='#efe9da'):
         g.curve([(s * r * .10, -r * .40), (s * r * .60, -r * .47), (s * r * 1.02, -r * .41)], r * .06, '#8fa6b2')
 
 
-def hood_down(g, S, c='#e3b23c'):
+def hood_down(g, S, c='#e3b23c', k=1.):
     """Mũ trùm lật ra sau gáy."""
     x, y = S.trunk(1.02, -.040)
-    q = _frame(S, x, y)
+    q0 = _frame(S, x, y)
+    q = lambda px, py: q0(px * k, py * k)
     g.poly([q(.030, -.020), q(-.030, -.040), q(-.080, -.010), q(-.074, .040), q(-.020, .056), q(.036, .030)], c, smooth=True)
     if g.detail > .35:
         g.curve([q(.016, -.012), q(-.034, -.016), q(-.060, .012)], g.width * .7, shade(c, -.4))
@@ -1197,6 +1198,113 @@ def hand_stick(g, S, side='n', c='#c79a5a', length=.17, turn=62, w=.013):
     g.line([p, q], w * S.h + g.width * 1.3, INK)
     g.line([p, q], w * S.h, c)
     g.ellipse(*q, w * S.h * 1.0, w * S.h * 1.0, c, width=g.width * .7)
+
+
+
+def high_knot(g, S, c='#1c1718', h=.95):
+    """Búi tóc cao hai vòng. Đặt ở lớp hair_back."""
+    r = _rear(S)
+    a, b = S.skull(r * .10, .95), S.skull(r * .30, 1.02 + h)
+    g.limb([a, S.skull(r * .16, 1.05 + h * .45), b], S.r * .52, S.r * .40, c)
+    g.ellipse(*S.skull(r * .52, 1.00 + h * .86), S.r * .40, S.r * .25, c, rot=S.roll + 18 * S.f * -r)
+    if g.detail > .35:
+        g.curve([S.skull(r * -.06, 1.10 + h * .30), S.skull(r * .20, 1.18 + h * .30), S.skull(r * .42, 1.10 + h * .30)], g.width * .7, shade(c, .35))
+
+
+def hair_pins(g, S, c='#e0b85a', gem='#6fae9a'):
+    """Trâm cài ngang búi tóc, một chuỗi hạt rủ."""
+    r = _rear(S)
+    a, b = S.skull(-r * .50, 1.36), S.skull(r * .86, 1.24)
+    g.line([a, b], S.r * .075 + g.width * 1.2, INK)
+    g.line([a, b], S.r * .075, c)
+    g.ellipse(*a, S.r * .13, S.r * .13, gem, width=g.width * .7)
+    sw = math.sin(g.t * 2.1 + S.x * .02) * .05
+    for i in range(3):
+        p = S.skull(-r * (.50 + sw * (i + 1) * .4), 1.36 - .20 * (i + 1))
+        g.ellipse(p[0], p[1], S.r * .055, S.r * .065, c, width=g.width * .5, shade_k=0)
+
+
+def leather_apron(g, S, c='#7a4f30', length=.24):
+    """Tạp dề da phồng theo bụng, có đường khâu."""
+    b = S.b['belly']
+    top = [S.trunk(.70, -.020), S.trunk(.74, .040 + b * .3)]
+    lo = S.trunk(.02, -.030), S.trunk(.02, .066 + b * .7)
+    y = lo[0][1] + length * S.h
+    pts = [top[0], top[1], S.trunk(.42, .058 + b * 1.02), lo[1], (lo[1][0] + S.f * S.h * .006, y), ((lo[0][0] + lo[1][0]) / 2, y + S.h * .012), (lo[0][0] - S.f * S.h * .008, y), lo[0], S.trunk(.40, -.030)]
+    g.path(smooth_path(pts, True), c)
+    if g.detail > .35:
+        g.curve([S.trunk(.62, -.008), S.trunk(.36, .026 + b * .9), (lerp(lo[0][0], lo[1][0], .72), y - S.h * .02)], g.width * .6, shade(c, .28))
+
+
+def short_cape(g, S, c='#9c8a55', length=.155):
+    """Áo choàng cỏ ngắn phủ vai, gấu tua."""
+    a, b = S.trunk(1.04, -.036), S.trunk(1.04, .040)
+    y = S.pts['chest'][1] + length * S.h
+    x0, x1 = S.trunk(.55, -.112)[0], S.trunk(.55, .086)[0]
+    hem = []
+    for i in range(9):
+        k = i / 8
+        hem.append((lerp(x0, x1, k), y - S.h * .018 * math.sin(math.pi * k) * -1 + (S.h * .012 if i % 2 else -S.h * .006)))
+    g.poly([b, (lerp(b[0], x1, .75), lerp(b[1], y, .38)), *hem[::-1], (lerp(a[0], x0, .75), lerp(a[1], y, .38)), a], c)
+    if g.detail > .35:
+        for k in (.2, .42, .64, .84):
+            g.line([(lerp(a[0], b[0], k), lerp(a[1], b[1], k) + S.h * .03), (lerp(x0, x1, k), y - S.h * .010)], g.width * .55, shade(c, -.38))
+
+
+def side_clip(g, S, c='#f2c12e', tuft='#2b2224'):
+    """Tóc cặp lệch: chỏm tóc nhô một bên, kẹp màu nổi."""
+    r = _rear(S)
+    sw = math.sin(g.t * 1.8 + S.x * .02) * .03
+    a, b = S.skull(r * .60, .78), S.skull(r * (1.42 + sw), 1.02)
+    g.limb([a, S.skull(r * 1.08, 1.10), b], S.r * .42, S.r * .20, tuft)
+    p, q = S.skull(r * .46, .92), S.skull(r * .88, .66)
+    g.line([p, q], S.r * .16 + g.width * 1.2, INK)
+    g.line([p, q], S.r * .16, c)
+
+
+def neck_tube(g, S, c='#3f6f7a'):
+    """Khăn ống cao tới cằm, nhăn ngang."""
+    k0, k1 = S.trunk(.96, .004), S.skull(.05 * S.p['yaw'], -.74)
+    w = max(S.h * .052, S.r * .56)
+    g.poly([(k0[0] - w * 1.12, k0[1]), (k1[0] - w * 1.02, k1[1] - S.r * .02), (k1[0], k1[1] + S.r * .16), (k1[0] + w * 1.02, k1[1] - S.r * .02), (k0[0] + w * 1.12, k0[1]), (k0[0], k0[1] + S.h * .026)], c, smooth=True)
+    if g.detail > .35:
+        for q in (.35, .68):
+            y, x = lerp(k0[1], k1[1], q), lerp(k0[0], k1[0], q)
+            g.curve([(x - w * .85, y - S.r * .02), (x, y + S.r * .12), (x + w * .85, y - S.r * .02)], g.width * .7, shade(c, -.38))
+
+
+def pouch(g, S, c='#446c7a'):
+    """Túi bụng áo nỉ."""
+    b = S.b['belly']
+    g.poly([S.trunk(.30, -.030), S.trunk(.30, .044 + b), S.trunk(-.04, .056 + b), S.trunk(-.04, -.040)], c, width=g.width * .8)
+
+
+def hoodie(g, S, c='#4f7a8a', lining=None):
+    """Mũ áo nỉ trùm đầu, chừa khuôn mặt và ít tóc mái."""
+    r = _rear(S)
+    top = S.skull(r * .12, 1.26)
+    outer = [top, S.skull(-r * .62, 1.04), S.skull(-r * 1.02, .40), S.skull(-r * .92, -.42), S.skull(-r * .42, -1.12), S.skull(r * .36, -1.22), S.skull(r * 1.04, -.92), S.skull(r * 1.30, -.10), S.skull(r * 1.06, .82)]
+    inner = [S.face(a, lat, 1.)[0] for a, lat in ((0, 62), (34, 44), (58, 14), (54, -26), (30, -54), (0, -72), (-30, -54), (-54, -26), (-58, 14), (-34, 44))]
+    g.path(_hole(outer, inner), c, shade_k=.2)
+    if g.detail > .35:
+        g.curve([S.skull(r * .60, .96), S.skull(r * 1.02, .20), S.skull(r * .82, -.72)], g.width * .7, shade(c, -.38))
+
+
+def drawstrings(g, S, c='#efe8d8'):
+    sw = math.sin(g.t * 1.6 + S.x * .02) * .004
+    for v, L in ((-.010, .105), (.026, .085)):
+        a = S.trunk(.98, v)
+        b = a[0] + S.f * sw * S.h, a[1] + L * S.h
+        g.line([a, b], g.width * 2.2, INK)
+        g.line([a, b], g.width * 1.1, c)
+
+
+def cowlick(g, S, c='#6b4528'):
+    """Lọn tóc vểnh trên đỉnh đầu trẻ con."""
+    r = _rear(S)
+    sw = math.sin(g.t * 2.2 + S.x * .02) * .04
+    for dx, up in ((.10, .42), (.34, .34)):
+        g.limb([S.skull(r * dx, .98), S.skull(r * (dx + .06), 1.0 + up * .7), S.skull(r * (dx + .26 + sw), 1.02 + up)], S.r * .22, S.r * .08, c)
 
 
 __all__ = [n for n in dir() if not n.startswith('_') and callable(globals()[n])] + ['clamp']
