@@ -32,29 +32,25 @@ def through_sheets(u, t, amount=430., lop=(.20, .46, .72), thap=640., gan=.75):
     return dict(dx=amount * (2 * p - 1), dy=thap + 62 * sum(chui) + 5 * math.sin(TAU * 1.9 * t) * (1 - soft((u - .82) / .1)), zoom=1 + gan + .09 * sum(chui), rot=2.6 * ngang)
 
 
-@asset('HC-CAM-042', 'Máy cố định đầu bàn, thời gian trôi quanh cái ghế', era='WW2', bg='HC-BG-031', basis='WW2-11: khung bàn ăn đứng nguyên qua nhiều năm, mắt cứ quay lại một cái ghế')
-def head_of_table(u, t, amount=1., ghe=(148., 78.), lan=((.14, .10), (.36, .18), (.62, .40))):
-    """Khung đứng ở đầu bàn. Mỗi lần năm tháng nhảy một bước, máy lại liếc về cái ghế: lần đầu lướt qua, lần hai nán lại, lần cuối nhìn và ở lại.
-    lan: (u bắt đầu, dài). Đổi người, đổi mùa đúng lúc máy rời ghế trở về giữa."""
-    p = 0.
-    for i, (a, d) in enumerate(lan):
-        muc = (.55, .82, 1.)[min(i, 2)]
-        vao = glide((u - a) / min(.12, d * .55), .30, .50)
-        ra = 0. if i == len(lan) - 1 else glide((u - a - d) / .10, .40)
-        p += muc * vao * (1 - ra)
-    return dict(dx=amount * ghe[0] * p, dy=amount * ghe[1] * p, zoom=1.02 + .05 * p)
+@asset('HC-CAM-042', 'Máy cố định đầu bàn, thời gian trôi quanh cái ghế', era='WW2', bg='HC-BG-031', nam=(.24, .50, .74), basis='WW2-11: khung bàn ăn đứng nguyên qua nhiều năm; mọi thứ quanh cái ghế đổi, chỉ khung hình và cái ghế thì không')
+def head_of_table(u, t, amount=1., nam=(.24, .50, .74), lech=((0., 0., 0.), (2.6, -1.6, .10), (-2.2, 1.8, -.12), (.6, .4, .03))):
+    """Máy đứng nguyên một chỗ suốt cỡ máy: không lia, không đẩy. Thời gian chỉ lộ ở mối nối: sang mỗi quãng năm (u trong `nam`) khung giật nhẹ như hai cuộn phim dán lại, rồi nằm lệch đi vài px so với quãng trước, vì chẳng ai đặt lại chân máy đúng y chỗ cũ.
+    Đổi người, đổi mùa, đổi đồ trên bàn đúng ở các mốc `nam`; cái ghế thì để yên."""
+    i = sum(u >= q for q in nam)
+    x, y, r = lech[min(i, len(lech) - 1)]
+    s = (u - nam[i - 1]) * giay(u, t) if i else 9.
+    nay = math.exp(-22 * s) if s < 1 else 0.
+    return dict(dx=amount * x, dy=amount * (y - 9 * nay), rot=amount * r)
 
 
 @asset('HC-CAM-043', 'Đảo khung hình lộn ngược theo tờ báo', era='WW2', bg='HC-BG-032', basis='WW2-12: người mù chữ cầm báo ngược; máy nghiêng đầu đọc thử, rồi lộn hẳn cho vừa tờ báo')
 def upside_down(u, t, amount=180., lat=.46, ve=False):
     """Nghiêng đầu thử một chút, ngượng, trả về; rồi quyết: lộn nguyên khung cho chữ xuôi lại, quá đà vài độ, yên. ve=True thì cuối cỡ máy lộn trở về.
-    Xoay qua phương đứng nên cần cỡ từ MS trở vào (hoặc AT có zoom >= 1.4); cỡ rộng hơn sẽ thấy mép bối cảnh."""
+    Lúc khung nằm ngang máy ép vào tới 1.5 lần cho góc khung không hở; dùng từ cỡ MS trở vào (hoặc AT có zoom >= 1.4)."""
     thu = 17 * (glide((u - .08) / .12, .3, .5) - glide((u - .27) / .12, .5, .3))
-    p = glide((u - lat) / .26, .34, .44)
-    r = thu + amount * p + 6.5 * rung((u - lat - .235) * giay(u, t), 1.0, 2.6) * (1 if u > lat + .235 else 0)
-    if ve:
-        r -= amount * glide((u - .84) / .15, .40)
-    return dict(rot=r, zoom=1.04 + .17 * hump(p) + .06 * p)
+    p, q = glide((u - lat) / .26, .34, .44), glide((u - .84) / .15, .40) if ve else 0.
+    r = thu + amount * (p - q) + 6.5 * rung((u - lat - .235) * giay(u, t), 1.0, 2.6) * (1 if u > lat + .235 else 0)
+    return dict(rot=r, zoom=1.04 + .48 * max(hump(p), hump(q)) + .06 * p)
 
 
 @asset('HC-CAM-044', 'Máy quay tròn quanh phòng trực, mỗi lần một điểm nhìn', era='WW3', bg='HC-BG-020', basis='WW3-03: năm người, năm lần kể; cú máy là một vòng tròn, chỉ khác chỗ dừng')

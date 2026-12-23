@@ -540,8 +540,15 @@ class Renderer:
         y = clamp(y, -200 + hh, 1240 - hh) if hh * 2 < 1440 else 540
         return x, y, z, rot
 
+    def orbit(self, shot, t):
+        """(xoay, truot) của cú máy đi vòng quanh một vật: vật đứng yên giữa khung và tự xoay (tham số ghi 'cam' nhận `xoay`), nền trượt ngang phía sau, lớp xa nhất trượt `truot` px. Chỉ mã máy có meta vong=True."""
+        if not shot['cam'] or not get(shot['cam']).meta.get('vong'):
+            return 0., 0.
+        m = get(shot['cam'])(clamp((t - shot['t0']) / (shot['t1'] - shot['t0'])), t - shot['t0'], **shot['cam_opts'])
+        return m.get('xoay', 0.), m.get('truot', 0.) / max(.02, 1 - min((q.depth for q in self.s.bg.layers), default=0.))
+
     @staticmethod
-    def layer_matrix(cam, depth):
+    def layer_matrix(cam, depth, truot=0.):
         """Lớp sâu trượt và phóng chậm hơn mặt phẳng diễn."""
         x, y, z, rot = cam
         s = z ** (.30 + .70 * min(depth, 1.) + .5 * max(0., depth - 1.))
@@ -550,7 +557,7 @@ class Renderer:
         if rot:
             m.preRotate(rot)
         m.preScale(s, s)
-        m.preTranslate(-(W / 2 + (x - W / 2) * depth), -(HGT / 2 + (y - HGT / 2) * (.25 + .75 * depth if depth < 1 else depth)))
+        m.preTranslate(-(W / 2 + (x - W / 2) * depth + truot * (1 - depth)), -(HGT / 2 + (y - HGT / 2) * (.25 + .75 * depth if depth < 1 else depth)))
         return m, s
 
     def static_layer(self, idx, layer, shot):
@@ -563,7 +570,7 @@ class Renderer:
         for i in range(n):
             t = lerp(shot['t0'], shot['t1'], i / (n - 1))
             cam = self.camera(shot, t)
-            m, s = self.layer_matrix(cam, layer.depth)
+            m, s = self.layer_matrix(cam, layer.depth, self.orbit(shot, t)[1])
             inv = skia.Matrix()
             m.invert(inv)
             r = inv.mapRect(skia.Rect.MakeWH(W, HGT))
@@ -713,6 +720,7 @@ class Renderer:
         t = clamp(t, 0., s.dur - 1e-4)
         shot = s.shot_at(t)
         cam = self.camera(shot, t)
+        self.xoay, truot = self.orbit(shot, t)
         surf = skia.Surface(*self.size)
         c = surf.getCanvas()
         c.clear(color(s.bg.sky))
@@ -732,7 +740,7 @@ class Renderer:
         light = L.light()
         hide = s.actors[shot['over']] if shot['over'] else None     # người nghe đã thành bóng vai tiền cảnh
         for depth, _, kind, i, q in items:
-            m, scale = self.layer_matrix(cam, depth)
+            m, scale = self.layer_matrix(cam, depth, truot)
             c.save()
             c.concat(m)
             if kind == 'layer':
@@ -780,7 +788,7 @@ class Renderer:
         with g.at(q['x'], y, rot=q['rot'], scale=q['scale'] * (-1 if q['flip'] else 1), sy=q['scale']):
             if q['flip']:
                 g.light.dx *= -1
-            get(q['id'])(g, **q['opts'])
+            get(q['id'])(g, **{k: self.xoay if isinstance(v, str) and v == 'cam' else v for k, v in q['opts'].items()})
             if q['flip']:
                 g.light.dx *= -1
 

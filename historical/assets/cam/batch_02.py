@@ -66,17 +66,14 @@ def pen_to_face(u, t, amount=1., tay=(-250, 330), mat=(165, -34), doi=.50, dong=
     return dict(dx=amount * (tay[0] * (1 - p) + mat[0] * p + x * (1 - p)), dy=amount * (tay[1] * (1 - p) + mat[1] * p + 5 * (v // 1) * (1 - p)), zoom=1 + amount * (.85 - .55 * p + .040 * net))
 
 
-@asset('HC-CAM-025', 'Khung chính diện cố định, từng người bước vào đứng cạnh thước', era='WW1', bg='HC-BG-008', basis='WW1-02: khung cố định trước cây thước, chỉ có cái nhìn chạy lên vạch đo')
-def measure_row(u, t, amount=1., cao=(-150, -64, -196), do=.42):
-    """Chân máy chôn một chỗ. Mỗi người vào thì cái nhìn chạy từ gót lên tới vạch của họ, dừng, cộp một cái như thước hạ xuống đỉnh đầu, rồi rơi về gót chờ người kế.
-    cao: vạch của từng người (px, âm là cao). Người cuối cùng thì máy ở lại trên vạch."""
-    n = len(cao)
-    i = min(n - 1, int(u * n))
-    v = u * n - i
-    p = glide(v / do, .30, .40)
-    ve = 0. if i == n - 1 else soft((v - .80) / .20)
-    cop = 9 * hump((v - do) / .12)
-    return dict(dy=amount * (105 + (cao[i] - 105) * p * (1 - ve) + cop), zoom=1.05)
+@asset('HC-CAM-025', 'Khung chính diện cố định, từng người bước vào đứng cạnh thước', era='WW1', bg='HC-BG-008', cham=.45, basis='WW1-02: khung cố định trước cây thước; người thay, con số thay, khung không nhúc nhích')
+def measure_row(u, t, amount=1., nguoi=3, cham=.45):
+    """Chân máy chôn một chỗ: không lia, không đẩy, không trôi. Người bước vào, đứng cạnh thước, bước ra; mỗi lượt chỉ có đúng một cái cộp khi cọc gạt hạ xuống đỉnh đầu, chân máy đứng chung sàn ván nên khung nảy vài px rồi lặng hẳn.
+    nguoi: số lượt trong cỡ máy, chia đều; cham: lúc cọc gạt chạm đầu trong mỗi lượt (0..1). Lượt cuối gạt mạnh hơn vì người ấy nhón gót."""
+    i = min(nguoi - 1, int(u * nguoi))
+    s = (u * nguoi - i - cham) * giay(u, t) / nguoi
+    manh = 1.7 if i == nguoi - 1 else 1.
+    return dict(dy=amount * 7 * manh * rung(s, 3.2, 5.5), rot=.10 * manh * amount * rung(s, 2.3, 6.) * (1 if i % 2 else -1))
 
 
 @asset('HC-CAM-026', 'Máy leo song song với đoàn người, chênh cao thấy rõ', era='WW1', bg='HC-BG-054', basis='WW1-03: phụ nữ gùi hàng leo dốc tuyết; máy cũng phải leo')
@@ -89,13 +86,15 @@ def climb_along(u, t, amount=1., doc=-5.5, buoc=5):
     return dict(dx=amount * (-215 + 430 * p), dy=amount * (205 - 410 * p + tut), rot=doc + .7 * math.sin(math.pi * s) * (1 - soft((u - .9) / .1)), zoom=1.16)
 
 
-@asset('HC-CAM-027', 'Xoay quanh chiếc bình, mỗi mặt mở sang một năm', era='WW1', bg='HC-BG-031', mat_moi=(.25, .50, .75), basis='WW1-04: đi trọn một vòng quanh vỏ đạn làm bình hoa, mỗi mặt khắc một năm')
-def around_vase(u, t, amount=190., mat=4, sau=.17):
-    """Đi TRỌN một vòng quanh vật nằm giữa khung: sang phải, ra sau, sang trái, về chỗ cũ; mỗi mặt dừng một nhịp để đọc. Mặt thứ k nằm ngay ngắn trong khung ở u = k/mat."""
-    w = u * mat
-    k = math.floor(w)
-    a = TAU * (k + glide((w - k - .16) / .68, .44)) / mat if u < 1 else TAU
-    return dict(dx=amount * math.sin(a), zoom=1.03 + sau * (1 + math.cos(a)) / 2, rot=-1.5 * math.sin(a), dy=-14 * (1 - math.cos(a)) / 2)
+@asset('HC-CAM-027', 'Xoay quanh chiếc bình, mỗi mặt mở sang một năm', era='WW1', bg='HC-BG-031', mat_moi=(.25, .50, .75), vong=True, vat=('HC-PRP-074', 1240, 774, dict(xoay='cam'), 2.5), basis='WW1-04: đi trọn một vòng quanh vỏ đạn làm bình hoa, mỗi mặt khắc một năm')
+def around_vase(u, t, amount=170., mat=4, sau=.10):
+    """Đi TRỌN một vòng quanh vật: vật đứng yên giữa khung và quay từng mặt về phía người xem, còn căn phòng phía sau trượt ngang; mỗi mặt dừng một nhịp để đọc, giữa hai mặt máy ép vào sát thành vật rồi nhả ra.
+    Vật phải nhận góc của máy: s.prop('HC-PRP-074', x, y=…, xoay='cam'). Mặt thứ k nằm ngay ngắn ở u = k/mat, đổi năm (ánh sáng, đồ vật quanh bình) đúng lúc khung ép sát nhất, u = (k + .5)/mat. Đặt cỡ MCU trở vào để mép kệ chỉ còn là một đường ngang."""
+    w = min(u, 1.) * mat
+    k = min(mat - 1, math.floor(w))
+    p = glide((w - k - .20) / .60, .40)
+    ep = hump(p)
+    return dict(truot=amount * (2 * (k + p) / mat - 1), xoay=k + p, zoom=1.02 + sau * ep, rot=.9 * ep * (1 if k % 2 else -1), dy=-8 * ep)
 
 
 @asset('HC-CAM-028', 'Máy lia dọc hàng người, đi về vẫn cùng một đường', era='WW1', bg='HC-BG-030', basis='WW1-05: đi hết hàng mới biết hết phần, rồi lại đi về qua đúng những người ấy')

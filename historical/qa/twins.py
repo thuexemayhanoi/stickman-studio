@@ -58,7 +58,7 @@ def mot_gap(p, q):
 
 
 def cam(a, dur=5.):
-    v = np.array([[(r := {**dict(dx=0, dy=0, zoom=1, rot=0), **a(u, u * dur)})['dx'] / 300, r['dy'] / 300, (r['zoom'] - 1) * 2, r['rot'] / 8] for u in np.linspace(0, 1, 41)])
+    v = np.array([[(r := {**dict(dx=0, dy=0, zoom=1, rot=0, truot=0), **a(u, u * dur)})['dx'] / 300, r['dy'] / 300, (r['zoom'] - 1) * 2, r['rot'] / 8, r['truot'] / 300] for u in np.linspace(0, 1, 41)])
     return v
 
 

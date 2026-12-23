@@ -150,6 +150,11 @@ def scene_for(a):
         return s, [1.]
     if k == 'CAM':
         s.d['bg'] = a.meta.get('bg', 'HC-BG-901')
+        if a.meta.get('vat'):                              # cú máy quanh một vật: (mã, x, y, tham số, độ phóng khung)
+            vat, x, y, opts, z = a.meta['vat']
+            s.prop(vat, x, y=y, **opts)
+            s.shot('AT', at=(x, y - 95, z), dur=4., cam=a.id)
+            return s, [.1, 1.3, 2.7, 3.9]
         s.cast('a', who, x=880, face=1, base=stand).cast('b', 'HC-CHR-902', x=1160, face=-1, base=stand)
         s.shot('MS', on=['a', 'b'], dur=4., cam=a.id)
         return s, [.1, 2., 3.9]
