@@ -9,15 +9,22 @@ from .kit_a_prpa import *
 
 
 # ================================================================ Carnia 1916
+_QUAI_DEO = [(44, -138), (60, -152), (80, -148), (90, -124), (86, -94), (66, -74), (40, -70)]        # quai vòng qua vai, nhìn ngang
+
+
 @asset('HC-PRP-071', 'Gùi đan gerla có quai da', era='WW1', basis='gùi nan gerla của nữ phu gùi (portatrici) vùng Carnia, Ý, 1915–1917; sức chở 30–40 kg', w=138, h=210)
-def gui_gerla(g, hang=('banh', 'len', 'thu'), khan=False, deo=False, tuyet=0., nang=0.):
-    """Mặc định đứng trên đất, gốc ở đáy, mặt lưng có quai da quay về +x. deo=True: gốc ở giữa hai vai người đeo (gùi nằm phía sau, −x, quai vòng trước vai).
+def gui_gerla(g, hang=('banh', 'len', 'thu'), khan=False, deo=False, tuyet=0., nang=0., lop='ca'):
+    """Mặc định đứng trên đất, gốc ở đáy, mặt lưng có quai da quay về +x. deo=True: gốc ở vai người đeo (gùi nằm phía sau, −x, miệng ngang vai, quai vòng trước vai); vẽ lop='sau' (gùi) trước người rồi lop='truoc' (quai) sau người.
     hang: món trong gùi ('banh', 'len', 'thu', 'chan'), () là gùi rỗng; khan: phủ vải dầu buộc dây; tuyet: 0..1 tuyết đọng; nang: nhún theo bước (px)."""
     c = '#b88a4e'
     g.c.save()
     if deo:
-        g.c.translate(-62, 104 + nang)
-        g.c.rotate(-4)
+        g.c.translate(-62, 146 + nang)
+        g.c.rotate(-3)
+        if lop == 'truoc':
+            net(g, _QUAI_DEO, 9, '#7a4a2c', 3.4)
+            g.c.restore()
+            return
     else:
         contact(g, 0, 0, 44, 6, .42)
     rt, rb, h = 64., 27., 158.
@@ -91,7 +98,8 @@ def gui_gerla(g, hang=('banh', 'len', 'thu'), khan=False, deo=False, tuyet=0., n
     dots(g, [(-rt + 4, -h + 4), (-rt * .5, -h + e * .87), (0, -h + e), (rt * .5, -h + e * .87), (rt - 4, -h + 4)], 3, 9, shade(c, -.45), .8)
     da = '#7a4a2c'                                                                 # quai da
     if deo:
-        net(g, [(46, -h + 30), (74, -h + 14), (92, -h + 38), (86, -h + 74), (60, -h + 92), (38, -h + 92)], 9, da, 3.4)
+        if lop == 'ca':
+            net(g, _QUAI_DEO, 9, da, 3.4)
     else:                                                                          # mặt lưng: hai vòng quai như ba lô, chùng xuống
         ob(g, R(-34, -h + 20, 68, 13, 3), [shade(da, .2), shade(da, -.24)], 2.4)
         for k in (-1, 1):
@@ -683,6 +691,7 @@ def thuyen_paopao(g, co=0, nuoc=0., lac=1., cheo=True, lop='ca'):
 @asset('HC-PRP-080', 'Bè nhỏ thả dừa và bánh', era='WW1', basis='bè gỗ nhẹ (gỗ dâm bụt biển) buộc dây dừa, dừa khô và bánh gói lá chuối kiểu Samoa 1918; tiếp tế qua cách ly', w=266, h=78)
 def be_dua(g, dua=2, banh=2, nuoc=1., lac=1., day_=False):
     """Gốc ở mặt nước giữa bè. dua: 0..2 trái dừa; banh: 0..2 gói bánh; nuoc: 0 đặt trên cát; day_: có dây kéo thả sang trái."""
+    dua, banh = min(int(dua), 2), min(int(banh), 2)
     k = clamp(nuoc)
     if k:
         song(g, -166, 166, 4, 30, '#3f6d7c', 'nước bè', k)
@@ -1917,7 +1926,8 @@ def rem_xanh(g, do_dai=3, gio=.6, den=0., bong=None, keo=1., cot=True, ram=0.):
                 a, b = bot[i], bot[i + 1]
                 g.line([(lerp(a[0], b[0], .15), -ho - 15), (lerp(a[0], b[0], .7), -ho - 15)], 2.4, '#e6eef5', .85)
         if ram or d > 3:
-            va(g, lerp(-W, x1, .30), y0 + 66, 34, 30, '#6a8fae', 4)
+            x = lerp(-W, x1, .30)
+            va(g, [(x - 18, y0 + 46), (x + 17, y0 + 48), (x + 19, y0 + 80), (x - 16, y0 + 78)], '#6a8fae')
     g.c.drawPath(p, g.stroke_paint(shade(c, -.68), 3))
     for i in range(n + 1):
         x = lerp(-W, x1, i / n)
@@ -2103,7 +2113,7 @@ def _kep(g, s=1., c='#cfd4da', w=3.2, xuyen=None):
         g.c.restore()
 
 
-@asset('HC-PRP-098', 'Kẹp giấy cài ve áo', era='WW2', basis='kẹp giấy cài ve áo của học sinh, giáo viên Na Uy 1940–1942; áo len dạ gấp vuông; kẹp phóng 5 lần, áo phóng 2 lần', w=214, h=196)
+@asset('HC-PRP-098', 'Kẹp giấy cài ve áo', era='WW2', basis='kẹp giấy cài ve áo của học sinh, giáo viên Na Uy 1940–1942; áo len dạ gấp vuông; áo phóng 2 lần, kẹp phóng 9 lần để thấy ở cỡ điện thoại', w=214, h=196)
 def kep_giay(g, chi=None, cai=1., s=1., sang=.6, day_=0):
     """Mặc định: áo khoác gấp vuông dựng tựa, ve áo cài kẹp, gốc ở sàn giữa. cai: 0 kẹp còn ở ngoài … 1 đã cài; day_: 0..4 kẹp nối thành dây; sang: 0..1 ánh lấp lánh. chi='kep': riêng cái kẹp, gốc ở giữa, cỡ nhân với s, để gắn lên ve áo nhân vật hoặc cầm."""
     if chi:
@@ -2143,25 +2153,25 @@ def kep_giay(g, chi=None, cai=1., s=1., sang=.6, day_=0):
     ob(g, R(-76, -62, 44, 9, 2), [shade(c, .2), shade(c, -.2)], 2.2)                   # miệng túi
     g.line([(50, -122), (57, -128)], 3, shade(c, -.7))
     k = ease(clamp(cai))
-    with g.at(-44 - 46 * (1 - k), -134 - 34 * (1 - k), rot=lerp(-60, -14, k)):          # kẹp gài qua mép ve trái
+    with g.at(-45 - 46 * (1 - k), -127 - 34 * (1 - k), rot=lerp(-60, -16, k)):          # kẹp gài qua mép ve trái
         for i in range(int(day_), 0, -1):
-            with g.at(-3 * i, 27 * i, rot=8 * i):
-                _kep(g, .86, '#c3c8cf')
-        soft(g, O(3, 4, 11, 22), '#0c1014', .4, 4)
-        _kep(g, 1.05)
+            with g.at(-3 * i, 36 * i, rot=8 * i):
+                _kep(g, 1.2, '#c3c8cf')
+        soft(g, O(4, 5, 15, 31), '#0c1014', .45, 5)
+        _kep(g, 1.5, '#dde1e6', 3)
         if k > .6:                                                                 # mép ve đè lên nửa vòng trong
             g.c.save()
-            g.c.clipPath(R(-5.4, -9, 10.6, 19, 1), skia.ClipOp.kIntersect, True)
-            g.c.drawPath(R(-5.4, -9, 10.6, 19, 1), g.paint(shade(c, .2)))
-            tex(g, R(-5.4, -9, 10.6, 19, 1), 'min', .6, .4, 'Overlay')
+            g.c.clipPath(R(-7.2, -13, 14.6, 27, 1), skia.ClipOp.kIntersect, True)
+            g.c.drawPath(R(-7.2, -13, 14.6, 27, 1), g.paint(shade(c, .2)))
+            tex(g, R(-7.2, -13, 14.6, 27, 1), 'min', .6, .4, 'Overlay')
             g.c.restore()
         if sang:
             u = (g.t * .45) % 1
             a = sang * max(0., math.sin(math.pi * min(1, u * 2.6)))
-            g.glow(-2, -17, 20, '#ffffff', .8 * a)
+            g.glow(-2, -25, 24, '#ffffff', .8 * a)
             for q in range(4):
                 t = q * TAU / 4 + .3
-                g.line([(-2, -17), (-2 + 14 * a * math.cos(t), -17 + 14 * a * math.sin(t))], 1.8, '#ffffff', .9 * a)
+                g.line([(-2, -25), (-2 + 18 * a * math.cos(t), -25 + 18 * a * math.sin(t))], 1.8, '#ffffff', .9 * a)
 
 
 # ================================================================ Ayvalık và Piraeus 1941–1942
@@ -2287,6 +2297,8 @@ def chia_khoa(g, cam=0., xoay=0., chi=None, lac=1., hat=0., gi=.5):
 @asset('HC-PRP-100', 'Sổ cái có cột "Hụt"', era='WW2', basis='sổ cái kiểm hàng của cảng Piraeus 1941–1942, bìa vải gáy da, trên bục viết dốc; số là chữ số, dòng tên hàng là vạch', w=310, h=184)
 def so_cai(g, hut=.55, dong=.8, lat=0., chi=None, but=True, trong=False):
     """Gốc ở sàn dưới bục viết đặt bàn. dong: 0..1 số dòng đã ghi; hut: 0..1 cột đỏ «Hụt» dài tới đâu (được quá dong: cột dài ra); trong=True: cột để trống, chỉ có đầu mục; lat: 0..1 một trang đang lật. chi='cam': sổ mở đỡ trên cẳng tay, gốc ở lòng bàn tay, không bục."""
+    so_hut = (1, 2, 1, 3, 2, 1, 4, 2, 3, 5)
+
     def so_mo(W, H, lech):
         """Sổ mở nhìn chếch: gốc giữa mép dưới gáy."""
         def P(k):                                                                  # trang trái k=-1, phải k=1: hơi vồng ở gáy
@@ -2333,17 +2345,18 @@ def so_cai(g, hut=.55, dong=.8, lat=0., chi=None, but=True, trong=False):
                     g.line([q(.05, .09), q(.2, .09)], H * .032, MUC, .9)
                     g.line([q(.31, .09), q(.47, .09)], H * .032, MUC, .9)
                     x, y = q(.75, .085)
-                    g.text('Hụt', x, y + H * .045, H * .135, '#b8281e', 1., 'Regular', 'center')
-                    g.poly([q(.525, .155), q(.98, .155), q(.98, .97), q(.525, .97)], '#c2281f', outline=False, shade_k=0, alpha=.07)
+                    g.text('Hụt', x, y + H * .012, H * .125, '#b8281e', 1., 'Regular', 'center')
+                    g.poly([q(.525, .155), q(.98, .155), q(.98, .97), q(.525, .97)], '#c2281f', outline=False, shade_k=0, alpha=.15)
                     for i in range(m):
                         v = .205 + i * .078
-                        so(g, r.randint(12, 98), *q(.13, v), H * .075, MUC, .9)
-                        so(g, r.randint(10, 96), *q(.39, v), H * .075, MUC, .9)
+                        ghi = r.randint(18, 98)                                     # thực nhận = số ghi trừ số hụt
+                        so(g, ghi, *q(.13, v), H * .075, MUC, .9)
+                        so(g, ghi - so_hut[i], *q(.39, v), H * .075, MUC, .9)
                     if not trong:
                         z = rnd('hụt')
                         for i in range(int(round(n * clamp(hut)))):
                             v = .205 + i * .078
-                            so(g, ('1', '2', '1', '3', '2', '1', '4', '2', '3', '5')[i], q(.75, v)[0] + z.uniform(-3, 3), q(.75, v)[1], H * .108, '#c2281f', 1.)
+                            so(g, so_hut[i], q(.75, v)[0] + z.uniform(-3, 3), q(.75, v)[1], H * .108, '#c2281f', 1.)
                             g.line([q(.60, v + .028), q(.90, v + .028)], 1.4, '#c2281f', .5)
                 soft(g, L([(-13, 10), (13, 10), (13, -H - 10), (-13, -H - 10)]), '#3a2a1c', .34, 6)
         if 0 < lat < 1:                                                            # trang lật vòng qua gáy
@@ -2378,6 +2391,6 @@ def so_cai(g, hut=.55, dong=.8, lat=0., chi=None, but=True, trong=False):
         ob(g, R(119, -184, 16, 9, 2), ['#3a3a3e', '#1a1a1c'], 2)
         g.rect(119, -166, 16, 11, '#e9dcc0', width=1.4, shade_k=0, r=1)
         g.line([(122, -160.5), (132, -160.5)], 2.6, '#c2281f')
-        with g.at(74, -38, rot=-52):                                                 # bút gác chéo mép trang
+        with g.at(134, -50, rot=-84):                                                 # bút gác chéo mép trang
             ob(g, tube([(-6, 0), (74, 0)], 6, 4.4), ['#a83228', '#5f1a14'], 2.2)
             ob(g, L([(-6, -3), (-20, 0), (-6, 3)]), ['#d8dbe0', '#74777e'], 1.8)
