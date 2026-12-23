@@ -1,0 +1,246 @@
+# WW3-05 | Sổ nợ của ông Lâm
+@logline: Thị trấn cảng bị phong tỏa sống bằng cuốn sổ ghi lời hứa của một người tốt bụng tên Lâm. Cô giáo bịa ra ông ấy. Rồi hòa bình đến, và có một người đàn ông bước xuống phà, xưng là ông Lâm.
+@period: Tương lai giả tưởng, không ghi năm
+@place: Thị trấn cảng Sậy, trên một hòn đảo giữa hai xứ đang đánh nhau (địa danh hư cấu)
+@premise: Tiền thành giấy lộn, ai cũng giấu của. Cô giáo Hạnh dán lên cửa trường một cuốn sổ: ông Lâm cho vay gạo, trả bằng gì cũng được, bao giờ có thì trả. Từ đó cả phố dám cho nhau vay.
+@conflict: Lòng tốt cả thị trấn đứng trên một cái tên không có thật. Khi cả phố muốn trả ơn, cô Hạnh sắp phải thú nhận. Đúng lúc ấy có người đến nhận tên.
+@twist: Cô Hạnh tưởng gã là kẻ lừa đảo mạo danh. Nhưng gã đúng là Lâm. Cô đã dùng lại một cuốn sổ cũ, và cái tên duy nhất còn sót là tên con nợ tệ nhất của cảng Sậy, kẻ bỏ trốn hai mươi năm trước. Con nợ trở về để xin lỗi, và thấy mình là ân nhân của cả phố.
+@theme: Đôi khi phải có người tin mình tốt trước, rồi mình mới kịp tốt.
+@fiction: Toàn bộ là giả tưởng. Thị trấn cảng Sậy, hai xứ, cuộc phong tỏa và mọi nhân vật đều hư cấu, không ám chỉ nơi chốn, quốc gia hay sự kiện nào có thật.
+@char: Hạnh | cô giáo trường tiểu học, 45 tuổi | mảnh, áo len dài tay, phấn trên cổ áo, giấu tay khi nói dối | nữ, rõ ràng kiểu cô giáo, dí dỏm
+@char: Lâm | người xuống phà, 52 tuổi | gầy, vest rộng quá khổ, cười lệch, luôn tính đường lui | nam, trơn tru, dần vỡ giọng
+@char: Chị Cúc | bán cá, 40 tuổi | tay khỏe, ủng cao, nói vọng cả bến | nữ, oang oang, thẳng
+@char: Ông Tám | thợ giày, 66 tuổi | kính trễ, kim cài ve áo, càu nhàu là chào hỏi | nam già, bẳn, mềm lòng
+@char: Rô | học trò 9 tuổi, thích số | răng sún, bút chì sau tai, sổ con | trẻ em, vặn vẹo, thông minh
+@char: Ông Vĩnh | thị trưởng, 55 tuổi | áo có đai chéo tự may, thích diễn văn | nam, trịnh trọng, rỗng mà tốt
+@need: CHR | Dân cảng Sậy, 14 nghề nhận ra từ dáng
+@need: CHR | Ông Lâm vest rộng, nón cũ, vali buộc dây
+@need: MOT | Nói dối giấu tay sau lưng, ba mức ngượng
+@need: MOT | Trốn đêm ôm vali bị chào liên tục
+@need: BG | Bến cảng Sậy có dốc, nhà xếp tầng, biển trống tàu
+@need: BG | Cửa trường tiểu học treo sổ, bảng đen và ghế nhỏ
+@need: PRP | Cuốn sổ nợ dày, trang đầu bị xé
+@need: PRP | Ghế danh dự đan bằng dây lưới
+@need: PRP | Chiếc phà nhỏ hai đầu
+@need: SFX | Bến cảng yên lặng khi không có tàu và khi có
+@need: MUS | Khúc hài phong cầm cảng Sậy, có bản buồn
+@need: VFX | Chữ trong sổ hóa thành hình việc đã hứa
+@need: TPL | Mẫu cảnh cả phố lần lượt chào một người
+## HỒI 1 | Người cho vay đầu tiên | Cô Hạnh bịa ra ông Lâm để cả phố dám tin nhau.
+### 1 | Bến không tàu | Cảng Sậy | sáng xám, tháng thứ hai phong tỏa | 95s | biển trống mở ra tựa phim
+Ý: Hòn đảo bị cắt, người ta bắt đầu giấu nhau.
+Hình: Bến dốc, nhà xếp tầng, không một cánh buồm. Cửa hàng nào cũng hé đúng một khe. Chị Cúc hét giá, ông Tám hét lại. Rô ghi vào sổ con.
+Âm: Biển, chuông phao xa. Phong cầm lười biếng.
+Shot: XWS bến trống; Chuỗi CU khe cửa; MS Rô ghi chép
+Chị Cúc: Tiền này để gói cá thì tôi nhận, để mua cá thì không!
+Ông Tám: Hôm qua chị còn đổi một con lấy đôi đế!
+Chị Cúc: Hôm qua tôi còn hai con!
+Rô: Hôm qua có mười một cửa mở. Hôm nay bốn.
+### 2 | Lớp học đếm kẹo | Trường tiểu học | trưa | 85s | cái bụng sôi át tiếng giảng bài
+Ý: Học trò cô Hạnh đói mà không nói.
+Hình: Cô ra bài toán chia kẹo. Lũ trẻ trả lời bằng cơm. Một đứa ngủ gục. Cô nhìn hũ gạo hồi môn của mình trên nóc tủ.
+Âm: Phấn. Bụng sôi như câu trả lời.
+Shot: WS lớp học nhỏ; MCU Hạnh; CU hũ gạo trên tủ
+Hạnh: Có tám cái kẹo, chia cho bốn bạn, mỗi bạn được mấy?
+Rô: Thưa cô, còn tùy bạn nào giữ kẹo.
+Hạnh: Bạn giữ kẹo tốt bụng.
+Rô: Thế thì bài này khó quá cô ạ.
+### 3 | Cuốn sổ cũ | Kho trường học | đêm | 100s | trang giấy trắng, một cái tên ở mép
+Ý: Cô Hạnh nảy ra kế, tìm được cuốn sổ và cái tên.
+Hình: Kho đầy đồ bỏ. Cô lôi ra một cuốn sổ nợ dày của cảng từ ngày xưa, trang đầu bị xé, chỉ còn mẩu rách ở gáy có chữ Lâm. Cô thử nói to cái tên ấy như thử giày.
+Âm: Bụi, giấy xé cũ. Phong cầm một nốt tò mò.
+Shot: ECU mẩu giấy rách; MCU Hạnh thử giọng; CU bút chấm mực
+Hạnh: Ông Lâm. Ông Lâm cho vay. Không, ông Lâm tốt bụng cho vay.
+Hạnh: Thôi, tốt bụng thì để họ tự thấy.
+### 4 | Tờ thông cáo | Cửa trường | sáng | 95s | cuốn sổ mở trên dây
+Ý: Cả phố đọc, nghi, rồi tò mò.
+Hình: Sổ treo trên cửa, dưới có mười túi gạo nhỏ. Người ta đứng xa nhìn như nhìn bẫy chuột. Cô Hạnh giấu hai tay sau lưng.
+Âm: Rì rầm. Biển.
+Shot: WS đám đông cách mười bước; ECU dòng chữ đầu sổ; MS Hạnh giấu tay
+Hạnh: Ông Lâm nhờ tôi giữ hộ sổ. Ai cần thì lấy một túi, ghi vào đây mình sẽ trả bằng gì.
+Ông Tám: Lâm nào? Phố này làm gì có Lâm?
+Hạnh: Ông ấy... kín tiếng.
+Chị Cúc: Kín tiếng mà cho không gạo? Người ấy phải ốm nặng lắm.
+### 5 | Lời hứa đầu tiên | Cửa trường | chiều | 90s | chữ trong sổ hóa đôi giày
+Ý: Ông Tám, người bẳn nhất, là người đầu tiên dám ký.
+Hình: Phố vắng, ông Tám quay lại một mình, nhìn trước sau, lấy túi gạo, viết nắn nót. Chữ hóa thành hình đôi giày nhỏ bước đi trên trang giấy.
+Âm: Bút. Bước chân giày nhỏ trên giấy.
+Shot: MS ông Tám rón rén; ECU dòng chữ; VFX đôi giày giấy bước qua gáy sổ
+Ông Tám: Tôi trả bằng gì cũng được à?
+Hạnh: Bằng gì cũng được.
+Ông Tám: Ghi đi. Một đôi giày, cho đứa nào đi học mà chân ướt. Không ghi tên tôi.
+Hạnh: Không ghi tên thì ông Lâm biết đòi ai?
+Ông Tám: Thế thì ghi nhỏ thôi.
+### 6 | Cái sổ biết đi | Khắp phố | nhiều tuần | 110s | trang sổ lật thành những ô cửa mở
+Ý: Lời hứa thành tiền, cửa mở dần.
+Hình: Lời hứa chuyền tay: một buổi vá lưới đổi hai quả trứng, ba câu chuyện ru ngủ đổi một bó củi. Từng khe cửa rộng ra. Rô đếm. Có người bắt đầu bỏ thêm gạo vào chỗ mười túi.
+Âm: Phong cầm vui, bản lề mở từng nốt.
+Shot: Chuỗi CU lời hứa hóa hình; WS phố thêm cửa mở; MCU Rô đếm
+Chị Cúc: Ai có ba câu chuyện ru ngủ thừa không? Thằng nhà tôi nghe hết rồi!
+Ông Vĩnh: Tôi có một bài diễn văn!
+Chị Cúc: Càng tốt! Nó ngủ nhanh!
+Rô: Hôm nay mười bảy cửa.
+### 7 | Hũ cạn | Nhà cô Hạnh | đêm | 85s | hũ gạo úp xuống
+Ý: Hũ của cô hết, nhưng chỗ túi gạo lại đầy.
+Hình: Cô dốc hũ, còn vài hạt. Cô ra cửa trường định gỡ sổ, thấy hai mươi túi thay vì mười. Túi nào cũng có mảnh giấy: của ông Lâm.
+Âm: Hạt gạo lăn. Biển êm.
+Shot: ECU hạt gạo cuối; WS dãy túi dưới trăng; MCU Hạnh
+Hạnh: Của ông Lâm. Của ông Lâm. Của ông Lâm.
+Hạnh: Ông giàu lên nhanh nhỉ.
+### 8 | Trông ông ấy thế nào | Cửa trường | sáng | 95s | mười bức chân dung chồng lên nhau
+Ý: Cả phố bắt đầu nhớ ra ông Lâm.
+Hình: Người ta kể về ông, mỗi người một kiểu: cao, thấp, có ria, mắt xanh. Rô vẽ theo, bức tranh thành con quái vật hiền. Cô Hạnh há miệng định cải chính, thôi.
+Âm: Nhiều giọng tranh nhau.
+Shot: MS đám đông tranh nhau tả; ECU tranh của Rô; MCU Hạnh
+Ông Vĩnh: Hồi bé ông ấy có bế tôi.
+Chị Cúc: Ông ấy mua cá của mẹ tôi, trả thừa không lấy lại!
+Rô: Thưa cô, ông Lâm vừa cao vừa thấp ạ?
+Hạnh: Tùy... tùy lúc đứng hay ngồi.
+## HỒI 2 | Hòa bình đòi trả ơn | Ông Lâm phải xuất hiện, và ông xuất hiện.
+### 9 | Kẻ gian lận | Kho cá | mùa đông | 105s | đèn soi góc kho đầy hàng giấu
+Ý: Có người lợi dụng sổ. Cả phố thử thách niềm tin.
+Hình: Rô phát hiện một người vay mà giấu đầy kho. Đám đông định xông vào. Cô Hạnh chặn, mở sổ, đọc to lời hứa của người ấy, bốn mươi buổi gánh nước cho các cụ. Người ấy cúi gằm, xách thùng.
+Âm: Giận dữ rồi tiếng nước sóng sánh.
+Shot: WS đám đông trước kho; MCU Hạnh đọc sổ; MS người xách thùng nước đầu tiên
+Chị Cúc: Gạch tên nó đi! Ông Lâm mà biết ông ấy tức chết!
+Hạnh: Ông Lâm bảo, ai nợ thì cho trả. Gạch tên thì ai trả?
+Rô: Ông Lâm bảo bao giờ ạ?
+Hạnh: ... Vừa xong.
+### 10 | Đêm sóng lớn | Bến cảng | đêm bão, ánh chớp xa | 110s | dây lưới giăng thành người nối người
+Ý: Đêm nguy hiểm nhất, sổ nợ chứng minh giá trị.
+Hình: Ngoài khơi có chớp lặng lẽ và ánh cam. Sóng dồn xác thuyền trống vào bến. Cả phố giăng dây kéo nhau lên dốc. Không ai hỏi ai trả bằng gì.
+Âm: Sóng, dây căng. Phong cầm thành tiếng gió.
+Shot: XWS bến trong bão; CU bàn tay nối bàn tay; MCU ông Tám cõng con chị Cúc
+Ông Tám: Bám vào! Nặng như cá mập ấy!
+Chị Cúc: Ghi sổ đi ông Tám! Tôi nợ ông một thằng con!
+Ông Tám: Thôi, cái này... không ghi.
+### 11 | Phà | Bến cảng | sáng xuân | 95s | cánh buồm đầu tiên cắt đường chân trời
+Ý: Hòa bình. Tàu đầu tiên.
+Hình: Một chấm trên biển. Không ai dám nói. Khi rõ là phà dân, chị Cúc ngồi thụp xuống giữa rổ cá. Ông Vĩnh mở diễn văn, gió cuốn mất trang đầu.
+Âm: Còi phà. Vỡ òa.
+Shot: XWS phà nhỏ; MCU chị Cúc; MS ông Vĩnh đuổi theo tờ giấy
+Ông Vĩnh: Kính thưa... kính thưa... thôi, tàu đến rồi bà con ơi!
+Rô: Hôm nay sáu mươi hai cửa. Đủ cả phố.
+### 12 | Ghế danh dự | Quảng trường nhỏ | tuần sau | 90s | ghế trống giữa sân khấu
+Ý: Cả phố chuẩn bị ngày trả ơn ông Lâm. Cô Hạnh hoảng.
+Hình: Người ta đan một chiếc ghế bằng dây lưới, treo đèn, tập hát. Ông Vĩnh đã gửi thư mời theo phà. Cô Hạnh tập nói lời thú nhận với cái bảng đen.
+Âm: Tập hát lạc nhịp.
+Shot: WS quảng trường trang trí; CU ghế lưới; MCU Hạnh trước bảng
+Ông Vĩnh: Cô Hạnh, cô là người duy nhất biết mặt ông ấy. Cô mời hộ nhé!
+Hạnh: Tôi... tôi e là ông ấy bận.
+Hạnh: Thưa bà con, ông Lâm không... Ông Lâm chưa... Trời ơi, nói với bảng còn không xong.
+### 13 | Người xuống phà | Bến cảng | chiều | 110s | bàn chân đặt xuống cầu ván
+Ý: Có người xưng tên Lâm.
+Hình: Một người gầy, vest rộng, vali buộc dây, bước xuống sau cùng, nhìn quanh như tìm lối thoát. Chị Cúc hỏi tên theo lệ. Ông ta định nói một cái tên khác, rồi buột ra.
+Âm: Cầu ván cọt kẹt. Câu trả lời, và mọi tiếng im.
+Shot: LOW đôi giày thủng trên cầu ván; MCU Lâm; WS cả bến quay lại
+Chị Cúc: Bác tìm ai? Tên gì để tôi gọi hộ?
+Lâm: Tôi tên... Lâm.
+Chị Cúc: Lâm nào?
+Lâm: Lâm ngày xưa. Tôi về để... tôi có món nợ ở đây.
+Chị Cúc: ÔNG LÂM VỀ RỒI BÀ CON ƠI!
+### 14 | Cả phố ôm | Dốc cảng | tiếp ngay | 100s | rừng cánh tay nuốt cái vali
+Ý: Lâm tưởng bị bắt, hóa ra được khiêng.
+Hình: Ông ta giơ vali che đầu, nhắm mắt chờ đòn. Người ta nhấc bổng ông lên dốc. Chị Cúc hôn cả hai má. Cô Hạnh ở đầu dốc, đánh rơi cả hộp phấn.
+Âm: Phong cầm bùng nổ. Phấn vỡ.
+Shot: MCU Lâm nhắm tịt mắt; WS đám đông khiêng; MCU Hạnh sững sờ
+Lâm: Tôi trả! Tôi trả mà! Đừng đánh!
+Chị Cúc: Đánh gì! Ông ăn cá chưa?
+Ông Vĩnh: Ông có nhớ ông từng bế tôi không?
+Lâm: ... Có. Chắc là có.
+### 15 | Hai kẻ nói dối | Lớp học | tối | 120s | ngọn đèn giữa hai gương mặt
+Ý: Hạnh tưởng Lâm là kẻ lừa đảo, Lâm không hiểu cô nói gì.
+Hình: Hai người ngồi trên ghế học trò quá thấp, đầu gối ngang tai. Hạnh thẩm vấn như chấm bài. Lâm trả lời thật mà nghe như nói dối.
+Âm: Đèn, biển. Im lặng ngượng.
+Shot: MS hai người trên ghế nhỏ; MCU Hạnh; MCU Lâm
+Hạnh: Ông không phải ông Lâm.
+Lâm: Tôi phải.
+Hạnh: Không thể. Vì ông Lâm là do...
+Lâm: Do gì?
+Hạnh: Do... tôi quen. Tôi biết rõ ông ấy. Ông ấy tử tế.
+Lâm: À. Thế thì đúng không phải tôi thật.
+### 16 | Bảng việc của ông Lâm | Cửa trường | sáng | 105s | danh sách dài thả xuống tận đất
+Ý: Trong sổ, ông Lâm cũng hứa nhiều việc. Giờ phải làm.
+Hình: Rô đọc: để cả phố tin, mấy năm qua cô Hạnh đã ghi hộ ông Lâm những lời hứa. Dạy trẻ con bơi. Lợp mái trường. Nghe ông Vĩnh đọc trọn diễn văn. Lâm nhìn cuộn giấy dài.
+Âm: Giấy lăn xuống dốc.
+Shot: ECU cuộn giấy lăn; MCU Lâm; MS Rô cầm bút chờ
+Rô: Ông hứa lợp mái trường sau hòa bình. Hòa bình được chín ngày rồi ạ.
+Lâm: Tôi hứa à?
+Rô: Có chữ ký.
+Lâm: Chữ tôi... đẹp thế này à?
+## HỒI 3 | Sống cho xứng | Lâm định trốn, và bị lòng tốt chặn hết lối.
+### 17 | Mái trường | Nóc trường tiểu học | nhiều ngày | 100s | viên ngói cuối lấp ô trời
+Ý: Lâm làm vụng, bị dạy, bắt đầu thích.
+Hình: Lâm lợp ngói ngược, nước đổ vào lớp. Ông Tám leo lên chửi rồi làm cùng. Trưa có người mang cơm tới, mỗi nhà một món. Lâm gói phần thừa vào khăn theo thói quen kẻ đói.
+Âm: Búa lệch nhịp thành đúng nhịp.
+Shot: LOW hai người trên mái; CU gói cơm giấu; MCU Lâm nhìn cả phố từ trên cao
+Ông Tám: Ông cho vay cả phố mà không biết lợp cái mái à?
+Lâm: Tôi giỏi... phần giấy tờ.
+Ông Tám: Cầm cho chắc. Ngã thì tôi biết trả ơn ai.
+### 18 | Bài học bơi | Vũng nước nông cạnh bến | chiều hè | 90s | mặt nước lấp lánh trẻ con
+Ý: Lâm sợ nước, dạy bơi bằng cách học cùng.
+Hình: Mười hai đứa trẻ và một người lớn đứng ngang bụng, bám chung sợi dây. Lâm sặc đầu tiên. Rô chấm điểm ông.
+Âm: Cười, nước.
+Shot: WS vũng nước; MS Lâm sặc; MCU Rô
+Rô: Ông bơi được ba điểm.
+Lâm: Trên mấy?
+Rô: Trên một trăm. Nhưng hôm qua hai điểm ạ.
+Lâm: Hai mươi năm nay chưa ai chấm tôi lên điểm bao giờ.
+### 19 | Trốn | Phố đêm | khuya | 130s | bến phà hiện ra như cửa thoát
+Ý: Lâm ôm vali trốn đi, cả phố chào ông.
+Hình: Ông đi nép tường. Cửa nào cũng có người chưa ngủ. Ai cũng tưởng ông đi dạo, dúi cho ông thứ gì đó. Đến bến, ông ôm vali, một đôi giày, sáu quả trứng, một con cá và một cái mũ len. Không còn tay để bước lên phà.
+Âm: Phong cầm rón rén, mỗi lời chào một nốt.
+Shot: Chuỗi MS từng ô cửa; WS Lâm chất đầy đồ; MCU Lâm trước cầu ván
+Ông Tám: Đi dạo à? Giày ông thủng, xỏ đôi này vào. Đừng cảm ơn, tôi ghét.
+Chị Cúc: Ông Lâm! Khuya thế! Cầm con cá!
+Lâm: Tôi chỉ... đi hóng gió.
+ĐÁM ĐÔNG: Ông đi đâu thì cũng về ăn sáng nhé!
+### 20 | Trang đầu | Cầu ván bến phà | tiếp | 145s | mẩu giấy rách khớp gáy sổ
+Ý: Cú chuyển. Hạnh đuổi theo, và Lâm chìa ra trang bị xé.
+Hình: Hạnh đứng trên cầu ván, ôm sổ, thở dốc. Lâm đặt mọi thứ xuống, rút từ lớp lót áo một trang giấy cũ gấp tám. Mép rách khớp khít với gáy sổ. Trên trang: Lâm nợ quỹ cứu nạn cảng Sậy, bốn mươi hai nhà. Ông cầm tiền chung bỏ trốn.
+Âm: Nước dưới ván. Giấy khớp vào nhau, một tiếng rất nhỏ.
+Shot: MS hai người trên cầu ván; ECU mép giấy khớp; MCU Hạnh; MCU Lâm
+Hạnh: Ông Lâm là do tôi bịa ra. Tôi lấy cái tên trong sổ cũ, vì tưởng chẳng còn ai nhớ.
+Lâm: Đúng là chẳng còn ai nhớ. Tôi xé đi mà.
+Hạnh: Ông... là Lâm này thật.
+Lâm: Cô chọn cả cảng này được đúng một thằng ăn cắp.
+Hạnh: Ông về làm gì?
+Lâm: Để trả. Tôi dành dụm được bốn nhà. Còn ba mươi tám.
+### 21 | Đọc sổ | Lớp học | đến sáng | 115s | đêm phai trên trang giấy
+Ý: Lâm đọc trọn cuốn sổ mang tên mình, thấy thiếu một cái tên.
+Hình: Hai người lật từng trang. Lâm đọc những lời hứa đã giữ. Rồi ông lật ngược lại, tìm. Không có tên Hạnh ở đâu cả.
+Âm: Giấy. Chim biển sáng.
+Shot: TOP cuốn sổ và hai tách nước; ECU ngón tay dò tên; MCU Lâm ngẩng lên
+Lâm: Mười túi gạo đầu tiên ở đâu ra?
+Hạnh: Của... ông Lâm.
+Lâm: Cô Hạnh. Tôi nói dối hai mươi năm. Cô giấu tay ra sau lưng kìa.
+Hạnh: Hồi môn của tôi. Dù sao cũng chẳng cưới ai.
+### 22 | Ngày trả ơn | Quảng trường | trưa hội | 145s | cả quảng trường đứng im
+Ý: Lâm thú nhận trước cả phố, bằng trang giấy, và chuyển ơn sang đúng người.
+Hình: Ghế lưới, đèn, bánh. Lâm không ngồi. Ông đọc to trang bị xé. Nụ cười tắt dần từng người. Ông Tám bỏ kính xuống. Rồi Lâm mời cô Hạnh lên ghế. Cô lắc, cả hai tay giấu sau lưng.
+Âm: Phong cầm hụt hơi rồi im. Giọng Lâm run.
+Shot: WS quảng trường; MCU Lâm đọc; Chuỗi CU gương mặt; MCU Hạnh
+Lâm: Tôi là Lâm. Tôi không cho ai vay gì. Tôi lấy tiền của bốn mươi hai nhà rồi chạy.
+Lâm: Người cho vay ngồi kia. Cô ấy bịa ra tôi. Bịa giỏi quá, mấy tháng nay tôi cứ tưởng thật.
+Chị Cúc: ... Thế ai bế ông Vĩnh hồi bé?
+Ông Vĩnh: Tôi... tôi cũng bịa đấy.
+### 23 | Ghi vào sổ | Quảng trường | tiếp | 130s | bút chuyền từ tay này sang tay khác
+Ý: Cả phố xử Lâm theo đúng luật của ông Lâm.
+Hình: Im rất lâu. Ông Tám bước lên, cầm bút, dán trang đầu vào sổ. Ông viết. Người ta xếp hàng, không phải để đòi, mà để ghi việc cho Lâm trả. Rô tính nhẩm.
+Âm: Hồ dán, bút. Phong cầm rón rén trở lại.
+Shot: MCU ông Tám; ECU trang cũ dán lại; WS hàng người ghi sổ
+Ông Tám: Ông Lâm bảo, ai nợ thì cho trả. Gạch tên thì ai trả?
+Chị Cúc: Nhà tôi, ghi ba mươi buổi kéo lưới! Tôi có quen ông đâu mà tha!
+Rô: Cộng tất cả là mười chín năm bốn tháng ạ.
+Lâm: Thế... thế là tôi phải ở lại đây mười chín năm à?
+Rô: Ông bơi nhanh lên điểm thì chắc mười tám.
+### 24 | Trang cuối | Cửa trường | nhiều năm sau | 140s | cuốn sổ khép, biển sáng
+Ý: Lâm già, trả hết, và không muốn hết. Cô Hạnh cuối cùng cũng có tên trong sổ.
+Hình: Bến đầy tàu, cửa nào cũng mở. Lâm tóc bạc, mũ len, vest đã vừa người. Rô thành thanh niên, đọc dòng cuối: hết nợ. Lâm lúng túng, rồi xin vay một thứ. Hạnh đưa bút, lần này không giấu tay.
+Âm: Cảng sống động. Phong cầm khép bằng câu mở đầu.
+Shot: WS bến đầy tàu; ECU dòng hết nợ; MCU Lâm và Hạnh; CU hai cái tên cạnh nhau
+Rô: Hết nợ rồi ông Lâm ạ. Từ mai ông muốn đi đâu thì đi.
+Lâm: Còn một chỗ trống ở cuối. Tôi vay thêm được không?
+Hạnh: Vay gì?
+Lâm: Một buổi chiều. Uống nước chè. Trả bằng gì cũng được.
+Hạnh: Ghi nhỏ thôi. Phố này lắm người biết chữ.

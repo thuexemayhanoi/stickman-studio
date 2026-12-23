@@ -16,7 +16,7 @@
 @source: S1 | Sử ký, quyển 85, Lã Bất Vi liệt truyện | Wikisource tiếng Trung | https://zh.wikisource.org/wiki/史記/卷085 | ba nghìn khách, hơn hai mươi vạn chữ, bày ở cửa chợ Hàm Dương, nghìn vàng cho ai thêm bớt một chữ
 @source: S2 | Lushi Chunqiu | Wikipedia | https://www.wikipedia.com/wiki/Lushi_Chunqiu | niên đại khoảng 239 TCN, thành ngữ một chữ nghìn vàng
 @source: S3 | Lushi Chunqiu | New World Encyclopedia | https://www.newworldencyclopedia.org/entry/Lushi_Chunqiu | nội dung và chuyện treo thưởng ở cổng thành
-@source: S4 | Nghiên cứu về húy kỵ trong văn bản xuất thổ thời Tần, luận án | Đại học Leiden | https://scholarlypublications.universiteitleiden.nl/access/item%3A2962888/view | tránh chữ trong tên vua, tổ tiên, cha, thay bằng chữ khác
+@source: S4 | Tài liệu số 2962888, phần bàn về tránh chữ thời Tần (mới xem qua trích đoạn tìm kiếm) | Kho học liệu Đại học Leiden | https://scholarlypublications.universiteitleiden.nl/access/item%3A2962888/view | tránh chữ trong tên vua, tổ tiên, cha, thay bằng chữ khác
 @fact: Lã Bất Vi nuôi tới ba nghìn khách ăn trong nhà | S1
 @fact: Bộ sách hơn hai mươi vạn chữ, bày ở cửa chợ Hàm Dương, treo nghìn vàng bên trên | S1,S3
 @fact: Ai thêm hay bớt được một chữ thì được thưởng số vàng ấy | S1,S2

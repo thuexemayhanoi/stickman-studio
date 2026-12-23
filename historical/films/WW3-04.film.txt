@@ -1,0 +1,242 @@
+# WW3-04 | Chuyến tàu không dừng
+@logline: Con tàu chở trẻ em chỉ an toàn khi còn chạy. Cô bé Mây đếm cầu cho đỡ nhớ nhà, và phát hiện con tàu đã đi qua cùng một cây cầu ba lần.
+@period: Tương lai giả tưởng, không ghi năm
+@place: Tuyến tàu vành đai qua vùng trung lập giữa hai xứ Lam Thượng và Đông Lĩnh (địa danh hư cấu)
+@premise: Hai bên thỏa thuận: tàu sơn trắng chở trẻ em không ai được chạm tới, miễn là nó không dừng. Một trăm mười hai đứa trẻ sống trên tàu, đi về một nơi gọi là Miền Nam Yên.
+@conflict: Mây nhận ra không có nơi nào gọi là Miền Nam Yên. Nói ra thì các em nhỏ vỡ òa, im thì cô thành người nói dối.
+@twist: Những người lạ đủ kiểu đứng vẫy tay dọc đường không phải người lạ. Đó là cha mẹ bọn trẻ, cứ mỗi vòng lại chạy bộ sang đoạn đường khác để được nhìn con thêm một lần. Và người vẫy riêng với Mây lại không phải mẹ em.
+@theme: Có những người chỉ được yêu mình qua một ô cửa kính, trong bốn giây.
+@fiction: Toàn bộ là giả tưởng. Hai xứ, tuyến vành đai, thỏa thuận tàu trắng và mọi nhân vật đều hư cấu, không ám chỉ quốc gia, đoàn tàu hay sự kiện nào có thật.
+@char: Mây | bé gái 10 tuổi, đếm cầu | gầy, tóc cắt ngắn tự tay, phấn trắng dính ngón, trán hay tì vào kính | trẻ em, chững chạc, nói ít
+@char: Bo | em trai Mây, 6 tuổi | tròn, mũ len tai gấu, ngủ mọi tư thế | trẻ em, ngọng nhẹ, hồn nhiên
+@char: Quyên | bạn cùng toa, 12 tuổi | cao, khoanh tay, giày không buộc dây | trẻ lớn, mỉa mai
+@char: Cô Thư | người phụ trách toa, 33 tuổi | tạp dề nhiều túi, dây chun trên cổ tay, mắt thâm | nữ, dịu, mệt, giỏi bịa chuyện
+@char: Bác Thái | lái tàu, 61 tuổi | lưng rộng, găng da, chỉ hay thấy từ phía sau | nam già, cộc, ấm
+@char: Người khăn xanh | người đàn bà vẫy tay bên đường, chừng 50 tuổi | khăn xanh lơ, dáng khập khiễng | nữ, khàn, ngại ngùng
+@need: CHR | Bộ trẻ em trên tàu, 20 dáng áo khoác quá cỡ
+@need: CHR | Người vẫy tay bên đường, 10 bộ hóa trang chắp vá
+@need: MOT | Vẫy tay từ xa rồi chạy theo tàu, hụt hơi
+@need: BG | Khoang toa ngủ trẻ em có dây phơi và tranh dán
+@need: BG | Cầu sắt ba nhịp qua sông, bốn mùa
+@need: BG | Cánh đồng, nhà ga trống, bốn đoạn đường vẫy tay
+@need: PRP | Đoàn tàu trắng bảy toa
+@need: PRP | Bảng phấn đếm cầu trên vách toa
+@need: CAM | Nhìn qua cửa kính chạy ngang, phản chiếu mặt trẻ em
+@need: VFX | Phong cảnh trôi nhiều lớp theo vận tốc tàu
+@need: SFX | Nhịp bánh ray ba tốc độ và tiếng cầu sắt
+@need: MUS | Khúc ru theo nhịp ray, hộp nhạc và kèn nhỏ
+@need: TPL | Mẫu cảnh vòng lặp, cùng khung cửa đổi mùa
+## HỒI 1 | Vòng thứ nhất | Tàu đi về Miền Nam Yên, Mây đếm cầu.
+### 1 | Lên tàu | Sân ga đông người | đêm | 100s | cửa tàu trượt khép, mặt cha mẹ thành bóng
+Ý: Chia tay vội, luật của con tàu.
+Hình: Sân ga chỉ có cánh tay: đẩy con lên, sửa mũ, giữ thêm một giây. Tàu trắng không dừng hẳn, chỉ bò. Mây kéo Bo. Một bàn tay viết số lên mu tay em rồi buông.
+Âm: Hơi nước, trăm giọng gọi tên. Cửa trượt, câm bặt.
+Shot: LOW rừng cánh tay; CU số trên mu tay; MCU Mây qua kính
+Cô Thư: Nhanh lên các con, tàu không dừng được đâu!
+Bo: Chị ơi mẹ đâu?
+Mây: Mẹ... đi chuyến sau.
+### 2 | Luật tàu trắng | Khoang toa số 5 | sáng đầu tiên | 90s | rèm kéo, đồng trống ùa vào
+Ý: Cô Thư kể về Miền Nam Yên.
+Hình: Khoang đầy trẻ áo khoác quá cỡ. Cô Thư vẽ một ngôi nhà mái đỏ lên vách. Quyên đứng khoanh tay.
+Âm: Nhịp ray đều. Bụng nhiều đứa sôi.
+Shot: WS khoang toa; CU ngôi nhà phấn; MCU Quyên
+Cô Thư: Tàu mình sơn trắng, cả hai bên đều hứa không ai động vào. Miễn là tàu cứ chạy.
+Quyên: Nếu dừng thì sao?
+Cô Thư: Thì mình đang chạy, sao phải nghĩ chuyện dừng.
+Bo: Miền Nam Yên có trâu không cô?
+Cô Thư: Có. Trâu... biết bơi.
+### 3 | Cây cầu số một | Cửa sổ toa 5 | trưa | 80s | bóng dầm cầu đánh nhịp trên mặt
+Ý: Mây bắt đầu đếm cầu.
+Hình: Tàu qua cầu sắt ba nhịp. Bóng dầm quét qua mặt Mây. Em vạch một nét phấn dưới gầm giường. Ở đầu cầu có một ông đội nón lá vẫy tay như điên.
+Âm: Tiếng cầu sắt vang. Phấn.
+Shot: MCU Mây qua kính; ECU nét phấn; WS người nón lá vẫy
+Mây: Một.
+Bo: Ông kia vẫy ai thế chị?
+Mây: Vẫy tàu. Người ta hay vẫy tàu.
+### 4 | Người vẫy tay | Dọc đường | buổi chiều | 90s | ô cửa nối ô cửa
+Ý: Dọc đường có rất nhiều người vẫy, ăn mặc rất buồn cười.
+Hình: Một người mặc bao tải làm áo choàng, một người đội nồi, ba người cầm chung cái chăn hoa. Trẻ con ùa ra kính. Cô Thư đứng sau lưng chúng, không vẫy.
+Âm: Trẻ cười. Người ngoài hét gì đó, kính nuốt mất tiếng.
+Shot: WS người đội nồi nhảy; MS trẻ áp mặt vào kính; MCU cô Thư quay đi
+Bo: Người đội nồi! Chị ơi người đội nồi!
+Quyên: Vùng này người ta điên hết rồi.
+Cô Thư: Vẫy lại đi con. Phép lịch sự.
+### 5 | Bác lái tàu | Buồng lái | đêm | 95s | đèn pha nuốt đường ray
+Ý: Mây lẻn lên đầu tàu, thấy bác Thái chưa ngủ.
+Hình: Lưng rộng của bác Thái, găng da. Trên bảng có dán bảy tấm ảnh trẻ con không phải của bác. Bác cho Mây kéo còi một lần.
+Âm: Máy trầm. Còi tàu, đêm trả lời bằng tiếng vọng.
+Shot: OTS hai bác cháu và đường ray; CU bảy tấm ảnh; MCU Mây kéo còi
+Mây: Bao giờ thì tới hả bác?
+Bác Thái: Đường còn dài.
+Mây: Dài bao nhiêu cầu?
+Bác Thái: Cháu đếm à? ... Đếm thì đếm cho kỹ. Mà đừng đếm to.
+### 6 | Đêm toa ngủ | Toa 5 | khuya | 90s | rèm bay, trăng chạy theo tàu
+Ý: Đứa nào cũng nhớ nhà theo cách riêng.
+Hình: Tiếng khóc được giấu dưới gối. Quyên giả ngủ, chân thò ra chặn một đứa sắp lăn khỏi giường. Mây kể cho Bo tên từng cây cầu mình tự đặt.
+Âm: Nhịp ray thành khúc ru, hộp nhạc.
+Shot: WS dãy giường; CU chân Quyên; MCU Mây thì thầm
+Bo: Cầu hôm nay tên gì?
+Mây: Cầu Răng Sún. Vì nó thiếu một thanh.
+Bo: Mẹ có đi qua cầu Răng Sún không?
+Mây: Có chứ. Chỉ có một đường mà.
+### 7 | Thiếu một thanh | Cửa sổ toa 5 | nhiều ngày sau, thu | 105s | nét phấn thứ hai mươi đè nét đầu
+Ý: Cầu Răng Sún trở lại. Mây không tin mắt mình.
+Hình: Bóng dầm cầu quét, và một khoảng sáng ở đúng chỗ thiếu thanh. Mây bật dậy. Người vẫy ở đầu cầu bây giờ là một bà quàng chăn hoa. Mây thấy đôi giày của bà, giày đàn ông.
+Âm: Nhịp cầu, hụt một nhịp ở đúng chỗ ấy.
+Shot: ECU bóng dầm hụt một khoảng; MCU Mây; WS người quàng chăn, giày lệch
+Mây: Hai mươi. ... Không. Một.
+Quyên: Lẩm bẩm gì đấy?
+Mây: Có hai cây cầu nào cùng thiếu một cái răng không?
+### 8 | Ngôi nhà mái đỏ | Khoang toa | tối | 95s | mái nhà phấn bị lau đi rồi vẽ lại
+Ý: Mây hỏi cô Thư, cô không trả lời được.
+Hình: Bọn trẻ vẽ thêm vào Miền Nam Yên: trâu biết bơi, cây kẹo, hồ canh. Mây hỏi nhỏ. Cô Thư đánh rơi phấn.
+Âm: Phấn gãy. Trẻ con tíu tít.
+Shot: WS bức vẽ kín vách; ECU phấn gãy; MCU cô Thư
+Mây: Cô ơi, Miền Nam Yên ở hướng nào?
+Cô Thư: Ở... phía trước.
+Mây: Phía trước của phía trước, có khi là phía sau không cô?
+Cô Thư: Mây này. Con còn giữ phấn không? Cho cô mượn một viên.
+## HỒI 2 | Vòng thứ hai | Mây chứng minh tàu chạy vòng tròn, và chọn im lặng.
+### 9 | Phép thử | Cửa sổ nhà vệ sinh | sáng | 100s | dải vải đỏ bay khỏi khung
+Ý: Mây buộc một dải vải đỏ lên lan can cầu để kiểm tra.
+Hình: Em và Quyên thò tay qua ô kính nhỏ, ném dải vải có buộc hòn sỏi khi qua cầu. Hỏng hai lần. Lần ba dải vải quấn vào thanh cầu.
+Âm: Gió rít. Hai đứa đếm nhịp.
+Shot: MS hai đứa chen trong ô cửa; ECU dải vải bay; XWS chấm đỏ trên cầu
+Quyên: Nếu nó còn ở đấy thì sao?
+Mây: Thì mình đang đi vòng tròn.
+Quyên: Nếu mất?
+Mây: Thì có hai cây cầu bị sún.
+### 10 | Bốn giây | Dọc đường | cùng ngày | 90s | kính mờ hơi thở, ngón tay lau
+Ý: Mây để ý một người vẫy khác hẳn: người khăn xanh, luôn nhìn về phía cửa của em.
+Hình: Khăn xanh lơ đứng một mình trên bờ ruộng, không hóa trang, giơ tay lên thấp thôi như sợ làm phiền. Mây đếm: từ lúc hiện ra đến lúc mất là bốn giây.
+Âm: Mọi tiếng nhỏ lại trong bốn giây.
+Shot: WS khăn xanh trên bờ ruộng; MCU Mây; ECU hơi thở trên kính
+Bo: Cô khăn xanh vẫy chị kìa.
+Mây: Chị có quen đâu.
+Bo: Thì vẫy cho quen.
+### 11 | Chấm đỏ | Cầu Răng Sún | mùa đông | 110s | tuyết quanh dải đỏ
+Ý: Dải vải đỏ vẫn ở đó. Tàu chạy vòng tròn.
+Hình: Cầu trong tuyết. Dải vải bạc màu phất phơ. Hai đứa trẻ đứng chết lặng. Sau lưng, lũ nhỏ đang hát về Miền Nam Yên.
+Âm: Nhịp cầu hụt đúng chỗ. Bài hát trẻ con ngây thơ đè lên.
+Shot: ECU dải vải; MCU Mây và Quyên; WS lũ trẻ hát
+Quyên: Không có chỗ nào để tới cả.
+Mây: Đừng khóc. Chị lớn nhất toa đấy.
+Quyên: Ai khóc. Tại gió.
+### 12 | Vì sao phải chạy | Buồng lái | đêm | 115s | kim đồng hồ quay thành vòng ray
+Ý: Bác Thái nói thật với Mây như với người lớn.
+Hình: Bác mở bản đồ: một đường tròn. Hai đầu vùng trung lập có ánh chớp lặng lẽ. Bác không ngủ hai đêm một, thay ca với người phụ lái.
+Âm: Chớp không tiếng. Máy trầm.
+Shot: TOP bản đồ vòng tròn; MCU bác Thái, lần đầu thấy mặt; OTS chớp xa
+Bác Thái: Ký với nhau có một câu. Tàu còn chạy thì không ai bắn. Đỗ ở đâu là đất của người ta.
+Mây: Thế khi nào dừng?
+Bác Thái: Khi nào họ hết giận nhau.
+Mây: Người lớn giận nhau lâu không bác?
+Bác Thái: Lâu hơn than của bác. Cho nên bác đi chậm lại cho đỡ tốn.
+### 13 | Mây nói dối | Toa 5 | sáng | 95s | cây cầu vẽ thêm vào bức tranh
+Ý: Mây chọn đứng về phía lời nói dối dịu dàng.
+Hình: Một đứa nhỏ hỏi vì sao cây cầu ấy trông quen. Cả toa im. Cô Thư tái mặt. Mây bước lên bục.
+Âm: Nhịp ray giữ hơi.
+Shot: MCU đứa bé hỏi; CU cô Thư; MS Mây đứng trên giường
+ĐÁM ĐÔNG: Chị ơi, sao có hai cầu Răng Sún?
+Mây: Có bảy cầu Răng Sún. Người ta xây giống nhau cho rẻ. Mình mới qua cái thứ hai.
+Quyên: Đúng đấy. Bố tao xây cầu. Toàn thiếu thanh.
+Bo: Thế là gần tới rồi!
+### 14 | Giày đàn ông | Cửa sổ toa 5 | cuối đông | 120s | những khuôn mặt hóa trang đè lên nhau
+Ý: Mây ghép manh mối về những người vẫy tay.
+Hình: Mây vẽ lại từng người vẫy bằng phấn: nón lá, đội nồi, chăn hoa. Em nối các đôi giày. Cùng một đôi giày ở bốn đoạn đường khác nhau. Em nhìn mặt bé Đậu, rồi nhìn hình người đội nồi: cùng hai cái tai vểnh.
+Âm: Phấn chạy. Hộp nhạc chậm lại.
+Shot: TOP các hình phấn; ECU đôi giày lặp lại; MCU Mây hiểu ra
+Mây: Người đội nồi, người nón lá, người chăn hoa. Một đôi giày.
+Quyên: Một người đi trước tàu bốn lần?
+Mây: Tàu đi vòng. Người ta đi tắt.
+Quyên: Ai mà rỗi thế?
+Mây: Đậu ơi, bố em có vểnh tai không?
+### 15 | Bên ngoài tấm kính | Vùng đất bên trong vòng ray | đêm và ngày | 130s | bước chạy khớp nhịp ray
+Ý: Cú chuyển lớn. Nhìn từ phía những người vẫy.
+Hình: Đảo góc máy: tàu trắng vụt qua, tiếng trẻ con câm sau kính. Vừa qua hết, đám người lột mũ, gánh chăn, chạy tắt qua đồng tuyết. Họ thay đồ để con không biết là bố mẹ mình đói rách, chỉ thấy vui. Có người trượt ngã, người khác xốc dậy.
+Âm: Thở, chạy, ho. Rồi tàu tới, tất cả cười toe trong bốn giây.
+Shot: XWS đoàn người chạy cắt đường; CU nồi đội lên đầu; MS những khuôn mặt đổi sang cười
+ĐÁM ĐÔNG: Nhanh! Còn bốn mươi phút nữa nó qua đèo! Cái nồi đâu?
+ĐÁM ĐÔNG: Hôm nay nó cười không? Có. Nó gầy đi à? Tôi không kịp nhìn, tôi mải nhảy.
+Người khăn xanh: Đi trước đi. Tôi chân đau, tôi đứng chỗ bờ ruộng.
+### 16 | Không có ai của mình | Toa 5 | đêm | 105s | ô kính trống, mặt em phản chiếu
+Ý: Mây đếm: mỗi đứa đều có người vẫy, trừ em và Bo. Mẹ em không có trong số đó.
+Hình: Em dò các hình phấn, gắn từng người với từng đứa. Còn lại hai cái tên, Mây và Bo, không nối với ai. Và một hình khăn xanh, không nối với đứa nào.
+Âm: Nhịp ray rỗng. Bo thở đều.
+Shot: TOP sơ đồ phấn; ECU hai cái tên lẻ; MCU Mây
+Mây: Mẹ chạy nhanh lắm. Mẹ mà ở ngoài ấy thì mẹ đã tới rồi.
+Bo: Chị ơi. Mẹ vẫy chưa?
+Mây: ... Vẫy rồi. Lúc em ngủ.
+## HỒI 3 | Vòng cuối | Bọn trẻ học cách vẫy lại, và tàu được phép dừng.
+### 17 | Đội vẫy tay | Khoang toa | đầu xuân | 105s | trăm bàn tay in lên kính
+Ý: Mây tổ chức cho cả tàu vẫy lại đúng người, mà không nói vì sao.
+Hình: Mây phân cửa sổ: bé nào ngồi cửa nào, giờ nào. Em bảo đó là luật mới của tàu. Quyên canh giờ. Cô Thư hiểu, ngồi thụp xuống sau cánh cửa.
+Âm: Còi, bước chân nhỏ rầm rập.
+Shot: WS trẻ con vào vị trí; MCU Mây chỉ huy; CU cô Thư ôm mặt
+Mây: Đậu ngồi cửa ba. Mười giờ mười. Giơ tranh cao lên.
+ĐÁM ĐÔNG: Sao phải giơ cho ông đội nồi?
+Mây: Ông ấy thích tranh. Ông ấy thích nhất tranh của em.
+Quyên: Còn mày ngồi cửa nào?
+Mây: Tao điều khiển. Người điều khiển không ngồi.
+### 18 | Những tấm bảng | Dọc đường | xuân | 115s | tranh trẻ con phất qua cửa như phim
+Ý: Trao đổi qua kính, bốn giây mỗi lần.
+Hình: Trong tàu giơ tranh. Ngoài kia người đội nồi đứng sững, nồi rơi, quên cả nhảy. Lần đầu có người khóc mà không kịp giấu. Bé Đậu ngạc nhiên.
+Âm: Bốn giây im lặng rồi òa.
+Shot: OTS trong nhìn ra tranh và người; CU cái nồi rơi; MCU Đậu
+ĐÁM ĐÔNG: Chị Mây ơi, ông ấy làm rơi nồi rồi. Ông ấy không vui à?
+Mây: Vui quá đấy.
+Cô Thư: Con biết từ bao giờ?
+Mây: Từ hồi đôi giày ạ. Cô đừng nói với các em. Nói ra thì chúng nó đập cửa.
+### 19 | Khăn xanh giơ bảng | Bờ ruộng | xuân | 110s | bốn chữ vụt qua
+Ý: Người khăn xanh giơ một tấm bảng cho Mây.
+Hình: Khăn xanh vẫn ở bờ ruộng. Hôm nay bà cầm tấm ván viết chữ to nguệch ngoạc. Mây đọc không kịp. Vòng sau em đứng sẵn, đọc được.
+Âm: Nhịp ray. Tiếng cầu xa.
+Shot: WS khăn xanh và tấm ván; ECU chữ nhòe vì tốc độ; MCU Mây một vòng sau
+Bo: Bảng viết gì hả chị?
+Mây: Chưa kịp. Vòng sau.
+Mây: Nó viết... Chào cháu cửa số năm.
+Bo: Cửa số năm là chị!
+### 20 | Chớp tắt | Buồng lái | đêm hè | 100s | trời tối yên, sao hiện
+Ý: Hai phía hết giận nhau. Lệnh dừng.
+Hình: Chân trời không còn chớp. Loa buồng lái đọc một câu ngắn. Bác Thái tháo găng lần đầu, không biết để tay vào đâu. Bác gọi Mây lên.
+Âm: Loa rè. Rồi dế, lần đầu nghe được dế.
+Shot: OTS chân trời tối; CU đôi găng trên bảng; MCU bác Thái
+Bác Thái: Cháu này. Họ bảo dừng được rồi.
+Mây: Dừng ở đâu ạ?
+Bác Thái: Ở đâu cũng được. Bác hỏi cháu. Bác chỉ biết chạy.
+Mây: Cầu Răng Sún.
+### 21 | Phanh | Cầu Răng Sún | bình minh | 130s | bánh xe chậm dần tới đứng yên
+Ý: Tàu dừng. Im lặng đáng sợ với những đứa trẻ quen nhịp ray.
+Hình: Phanh rất dài. Bánh quay chậm, chậm, đứng. Bọn trẻ bám chặt giường. Bo khóc vì đất không rung. Ngoài kia đám người đã đứng sẵn đội nồi, đội nón, sững ra vì con tàu không vụt qua.
+Âm: Phanh kéo dài rồi tuyệt đối im. Không nhịp ray, lần đầu trong phim.
+Shot: ECU bánh xe dừng; WS toa trẻ con bám giường; XWS tàu trắng và đám người hóa trang nhìn nhau
+Bo: Chị ơi, tàu chết rồi!
+Mây: Không. Nó ngủ. Nó thức cả năm rồi.
+Bác Thái: Mở cửa đi cháu. Bác mở thì tay run.
+### 22 | Bốn giây thành bao lâu cũng được | Bên cầu | tiếp | 140s | hai dòng người đan vào nhau
+Ý: Cha mẹ và con cái gặp nhau, người lớn bỗng lúng túng.
+Hình: Người đội nồi đứng trước Đậu, theo thói quen lại nhảy lò cò. Đậu nhìn đôi giày, nhìn tai, đưa tay gỡ cái nồi. Khắp bờ sông, mũ nón rơi xuống như lá. Không ai chạy nữa.
+Âm: Từng tiếng gọi tên. Kèn nhỏ rất khẽ.
+Shot: MCU Đậu gỡ nồi; WS bờ sông; Chuỗi CU mũ nón rơi; MS cô Thư đứng một mình trên bậc toa
+ĐÁM ĐÔNG: Bố... bố nhảy có buồn cười không?
+ĐÁM ĐÔNG: Buồn cười. Nhưng bố nhảy sai nhịp.
+Cô Thư: Một trăm mười hai. Đủ một trăm mười hai. Tôi trả đủ rồi nhé.
+### 23 | Cửa số năm | Bậc toa số 5 | tiếp | 140s | khăn xanh phủ lên vai em
+Ý: Cú chuyển cuối. Người vẫy Mây là ai.
+Hình: Mây ngồi lại trên bậc tàu với Bo, giả vờ bận buộc dây giày. Người khăn xanh tập tễnh tới, đứng cách ba bước, giơ tay thấp như trên bờ ruộng. Bà không phải người quen. Bà gác chắn tàu, không có con trên tàu.
+Âm: Dế, nước dưới cầu. Giọng bà ngượng.
+Shot: MS khoảng cách ba bước; MCU Người khăn xanh; MCU Mây
+Mây: Cô là... cô của ai ạ?
+Người khăn xanh: Chẳng của ai. Tôi gác chắn đường. Hôm đầu tôi thấy cửa nào cũng có người vẫy, có mỗi cửa số năm thì không.
+Mây: Thế là cô đứng đấy cả năm à?
+Người khăn xanh: Chân tôi đau, đứng một chỗ cũng tiện. Vẫy có mất gì đâu.
+Mây: Bốn giây ạ. Mỗi vòng bốn giây. Cháu đếm.
+### 24 | Vòng thứ một trăm | Trạm gác chắn bên đường | thu năm sau | 145s | tàu đi hẳn khỏi khung, không quay lại
+Ý: Mây và Bo ở lại với bà gác chắn. Tàu thành tàu thường, đi đến nơi và đến thật.
+Hình: Ba người đứng ở chắn đường. Tàu trắng đã sơn lại màu xanh, có biển ghi nơi đến. Bo giơ cờ. Trong tàu, một đứa trẻ lạ tì trán vào kính, buồn. Mây đội cái nồi, nhảy lò cò. Đứa trẻ bật cười. Bốn giây.
+Âm: Còi tàu, nhịp ray đi xa dần, lần này không vòng lại. Hộp nhạc hết dây.
+Shot: WS trạm chắn; OTS từ trong tàu nhìn ra ba người vẫy; MCU Mây đội nồi; XWS đường ray thẳng
+Bo: Tàu này đi đâu hả chị?
+Mây: Đi tới. Tới thật.
+Người khăn xanh: Nhảy cao lên. Cửa số ba nó chưa cười.
+Quyên: Nhìn cái gì! Tao về thăm chúng mày đây, tàu không đỗ, tao phải vẫy à?

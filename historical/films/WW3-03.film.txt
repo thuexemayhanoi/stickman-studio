@@ -1,0 +1,247 @@
+# WW3-03 | Mười một phút
+@logline: Năm người bị gọi ra điều trần về mười một phút im lặng của một trạm trực đêm. Mỗi người tin mình là kẻ duy nhất đã làm hỏng việc, và ai cũng giấu.
+@period: Tương lai giả tưởng, không ghi năm
+@place: Trạm trực số 6 trên đồi Mù Căng, xứ Lam Thượng, và phòng điều trần ở thủ phủ (địa danh hư cấu)
+@premise: Đêm ấy một lệnh khẩn đến trạm, phải xác nhận trong vài phút. Trạm im lặng mười một phút. Đến phút thứ mười một có tin sửa: báo động nhầm, thứ người ta nhìn thấy chỉ là mưa. Không ai giải thích được vì sao trạm im.
+@conflict: Ủy ban cần một cái tên để kỷ luật. Năm nhân chứng không được nói chuyện với nhau, mỗi người ra nói dối theo một kiểu vụng về.
+@twist: Cả năm người, không ai biết ai, đều đã làm một việc rất nhỏ để kéo dài thời gian. Người thứ sáu ở đầu dây bên kia, có quyền giục trạm mà đã không giục, chính là bà chủ tọa đang ngồi hỏi họ.
+@theme: Có khi thế giới đứng vững nhờ vài người cùng chậm tay.
+@fiction: Toàn bộ là giả tưởng. Trạm trực, xứ Lam Thượng, xứ Đông Lĩnh, ủy ban, mệnh lệnh và mọi nhân vật đều hư cấu, không ám chỉ quốc gia hay sự cố nào có thật. Phim không mô tả hệ thống nào, chỉ gọi là cái bàn, cái lệnh và chữ xác nhận.
+@char: Bà Bảy | lao công ca đêm, 58 tuổi | thấp đậm, khăn vuông, cây lau nhà cao hơn người | nữ lớn tuổi, bỗ bã, lảng chuyện giỏi
+@char: Lộc | anh nuôi bếp đêm, 29 tuổi | cao lòng khòng, tạp dề, khay cháo lúc nào cũng nghiêng | nam trẻ, vụng, nói nhiều khi run
+@char: Nguyệt | người nghe và dịch bản tin, 34 tuổi | tai nghe đeo cổ, hay khép mắt để nghe | nữ, cẩn trọng từng chữ
+@char: Hân | nhân viên trực bàn, 23 tuổi | cổ áo cài kín, ngón tay gõ lên đùi | nam rất trẻ, giọng cao, lễ phép
+@char: Đại úy Kha | trưởng ca, 45 tuổi | thẳng như thước, chùm chìa khóa bên hông | nam trầm, cụt, danh dự
+@char: Bà Thục | chủ tọa phiên điều trần, 60 tuổi | tóc bạc búi, đồng hồ đeo mặt trong cổ tay | nữ già, bình thản, câu hỏi ngắn
+@char: Ông Trác | ủy viên, 50 tuổi | cặp da, bút bấm liên tục | nam, sắc, sốt ruột
+@need: CHR | Bà lao công khăn vuông với cây lau cao
+@need: CHR | Bộ ủy ban ba người sau bàn dài
+@need: CHR | Ca trực đêm bốn dáng, quân phục hư cấu trơn không phù hiệu thật
+@need: MOT | Trì hoãn bằng tay, năm kiểu cử chỉ nhỏ
+@need: BG | Phòng trực đêm một cái bàn, một cái đèn, một đồng hồ lớn
+@need: BG | Hành lang ghế dài trước phòng điều trần
+@need: BG | Phòng điều trần cao trần, một cửa sổ mưa
+@need: PRP | Đồng hồ treo tường kim giây kêu to
+@need: PRP | Bát cháo, cây lau nhà và ổ cắm số ba
+@need: CAM | Máy quay tròn quanh phòng trực, mỗi lần một điểm nhìn
+@need: VFX | Vệt mưa trên kính chuyển thành vệt sáng trên màn
+@need: SFX | Kim giây, mưa, giọng qua loa bàn
+@need: MUS | Mười một phút, một nốt giữ và năm nhạc cụ vào dần
+@need: TPL | Mẫu cảnh lặp một khoảnh khắc từ điểm nhìn khác
+## HỒI 1 | Không ai biết gì cả | Phiên điều trần mở, hai người đầu tiên ra khai.
+### 1 | Hành lang | Trước phòng điều trần | sáng mưa | 90s | cửa phòng mở, kim giây kêu
+Ý: Năm người ngồi cùng ghế dài, bị cấm nói chuyện.
+Hình: Năm dáng người khác hẳn nhau, cách nhau đúng một chỗ trống. Tấm biển cấm trao đổi. Lộc cười với từng người, ai cũng nhìn đi nơi khác.
+Âm: Mưa. Kim giây. Ghế cọt kẹt mỗi khi có người định nói.
+Shot: WS ghế dài năm người; CU năm đôi giày; MCU bà Bảy
+Lộc: Chào... À, cấm nói. Vâng.
+Bà Bảy: Cấm nói với nhau. Tôi nói với cái ghế. Ghế này cứng quá, ghế ạ.
+### 2 | Trang giấy trắng | Phòng điều trần | sau đó | 90s | trang sổ trắng tràn khung
+Ý: Nêu vấn đề: mười một phút không có một dòng nào.
+Hình: Sổ trực mở: dòng cuối trước khoảng trắng, dòng đầu sau khoảng trắng. Bà Thục lật đồng hồ ra nhìn rồi úp lại vào cổ tay.
+Âm: Bút bấm của ông Trác.
+Shot: ECU khoảng trắng trong sổ; MS ba ủy viên; CU cổ tay bà Thục
+Ông Trác: Lệnh tới lúc hai giờ bốn phút. Phải xác nhận ngay. Trạm im mười một phút.
+Bà Thục: Hai giờ mười lăm có tin sửa. Báo động nhầm.
+Ông Trác: Nhầm hay không, trạm không biết lúc ấy. Ai đó đã không làm việc của mình.
+Bà Thục: Vâng. Ta tìm xem là ai.
+### 3 | Nhân chứng lau nhà | Phòng điều trần | sáng | 95s | cây lau dựng thành ranh giới khung
+Ý: Bà Bảy khai, hài hước để giấu run.
+Hình: Bà Bảy mang cả cây lau vào vì không chịu gửi ngoài cửa. Bà trả lời câu nào cũng thành chuyện sàn nhà. Mũi giày bà cọ nền không ngừng.
+Âm: Giày cọ sàn. Bút bấm nhanh dần.
+Shot: MS bà Bảy trên ghế thấp; MCU ông Trác; ECU mũi giày
+Ông Trác: Hai giờ bốn phút, bà ở đâu?
+Bà Bảy: Trên sàn. Tôi lúc nào chẳng ở trên sàn.
+Ông Trác: Bà có thấy gì lạ không?
+Bà Bảy: Có. Các anh ấy đi giày bẩn. Bảo mãi.
+### 4 | Mười một phút của bà Bảy | Phòng trực đêm | đêm ấy, nhìn từ mặt sàn | 125s | phích cắm rời ổ, tối
+Ý: Phiên bản thứ nhất. Bà rút một cái phích.
+Hình: Máy thấp sát sàn: chân bàn, giày, vệt nước. Tiếng loa đọc lệnh. Chân Hân run. Bà Bảy nhìn cái ổ cắm số ba dưới gầm bàn, nhìn đồng hồ, cắm máy lau nhà vào đó sau khi rút cái phích đang cắm.
+Âm: Loa ù không rõ chữ. Kim giây. Phích rời ổ một tiếng cạch.
+Shot: LOW trượt ngang mặt sàn; ECU tay bà trên phích; MCU bà ngước lên, thở ra
+Bà Bảy: Bẩn thế này. Phải lau. Phải lau ngay bây giờ.
+Hân: Bà ơi, bà ra ngoài một lát được không ạ?
+Bà Bảy: Lau xong đã. Trời sập cũng phải lau xong đã.
+### 5 | Bà nhìn thấy chữ gì | Phòng điều trần | tiếp | 85s | bà Bảy khép cửa sau lưng
+Ý: Bà suýt lộ, bà Thục để bà đi.
+Hình: Bà Bảy nắm cán lau. Bà Thục rót nước cho bà, không ghi câu cuối vào sổ.
+Âm: Nước rót. Mưa.
+Shot: MCU bà Thục; MCU bà Bảy; CU ngòi bút không viết
+Bà Thục: Đêm ấy bà cắm máy lau vào ổ nào?
+Bà Bảy: Ổ... ổ nào còn trống. Tôi có học cao đâu mà nhớ số ba.
+Ông Trác: Chúng tôi chưa nói là ổ số ba.
+Bà Bảy: Thì tôi vừa nói là tôi không nhớ đấy thôi.
+### 6 | Người bưng cháo | Phòng điều trần | trưa | 90s | khay rung, thìa kêu
+Ý: Lộc run quá nên khai cả những điều không ai hỏi.
+Hình: Lộc ngồi xuống là nói. Tay anh cứ như đang bưng một cái khay vô hình. Ông Trác phải giơ tay ba lần.
+Âm: Giọng Lộc chạy như nước tràn.
+Shot: MCU Lộc; CU đôi tay bưng khay vô hình; MS ba ủy viên bối rối
+Lộc: Cháo hôm ấy là cháo hành ạ. Tôi có cho tiêu. Đại úy không ăn tiêu, tôi nhớ, mà tôi vẫn cho.
+Ông Trác: Anh vào phòng lúc mấy giờ?
+Lộc: Hai giờ năm. Tôi không cố ý vào lúc hai giờ năm đâu ạ!
+Bà Thục: Có ai bảo anh cố ý đâu.
+### 7 | Mười một phút của Lộc | Phòng trực đêm | đêm ấy, nhìn từ cái khay | 120s | cháo loang che dòng chữ
+Ý: Phiên bản thứ hai. Anh cố tình đánh đổ cháo lên tờ lệnh.
+Hình: Máy ngang tầm khay, mọi thứ nghiêng theo bước chân. Anh đọc trộm được hai chữ trên tờ giấy, dừng lại, mặt đổi hẳn. Rồi vấp vào không khí. Cháo phủ kín tờ giấy.
+Âm: Thìa lanh canh. Bát rơi như chuông vỡ. Loa vẫn đọc.
+Shot: POV từ khay; ECU hai chữ trên giấy mờ không đọc rõ; CU cháo loang; MCU Lộc
+Lộc: Ối! Chết, chết, để tôi lau! Đừng ai động vào, nóng lắm!
+Hân: Tờ lệnh! Anh Lộc, tờ lệnh!
+Lộc: Chữ nhòe hết rồi. Hay... hay các anh hỏi lại trên kia xem?
+### 8 | Bà Thục và cái đồng hồ | Phòng chủ tọa | giờ nghỉ | 80s | mặt đồng hồ úp vào da
+Ý: Gợi rằng bà Thục có phần trong chuyện này.
+Hình: Bà một mình với hai tờ khai, đặt cạnh nhau. Bà lật đồng hồ, kim dừng ở hai giờ mười lăm, đồng hồ đã chết. Bà vẫn đeo.
+Âm: Mọi đồng hồ kêu, trừ cái của bà.
+Shot: TOP hai tờ khai; ECU đồng hồ chết; MCU bà Thục
+Ông Trác: Bà lao công nói dối. Anh nuôi cũng nói dối. Một trong hai.
+Bà Thục: Hoặc cả hai.
+Ông Trác: Hai người không quen nhau, cùng một lúc? Không có chuyện ấy.
+Bà Thục: Vâng. Nghe thì không có.
+## HỒI 2 | Mỗi người một mình | Ba người còn lại, ba bí mật giống nhau.
+### 9 | Một chữ hai nghĩa | Phòng điều trần | chiều | 95s | môi Nguyệt đọc không thành tiếng
+Ý: Nguyệt khai như người đi trên dây.
+Hình: Nguyệt xin nhắm mắt khi trả lời. Ông Trác hỏi vì sao bà xin nghe lại bản tin ba lần. Bà giải thích một chữ.
+Âm: Giọng Nguyệt đều. Băng tua.
+Shot: MCU Nguyệt nhắm mắt; CU tai nghe trên cổ; MCU ông Trác
+Ông Trác: Chị dịch hai mươi năm, chị cần nghe ba lần?
+Nguyệt: Bên ấy có một chữ. Đọc nhanh là tràn sang. Đọc chậm là trở về.
+Ông Trác: Vậy đúng ra là chữ nào?
+Nguyệt: Tùy người ta đang chạy hay đang đi.
+### 10 | Mười một phút của Nguyệt | Phòng trực đêm | đêm ấy, nghe bằng tai nghe | 125s | sóng âm thành nhịp thở
+Ý: Phiên bản thứ ba. Bà nghe rõ ngay từ đầu, và vẫn xin nghe lại.
+Hình: Hình mờ, âm rõ. Trong tai nghe có giọng người trực bên kia, sợ hệt như Hân. Sau câu nói, có tiếng mưa. Nguyệt mở mắt, giơ ba ngón tay.
+Âm: Giọng lạ run rẩy, nền mưa. Bà tua lại. Lại mưa.
+Shot: ECU mắt nhắm; CU nút tua; MCU Nguyệt nói dối
+Nguyệt: Chưa rõ. Tôi xin nghe lại.
+Đại úy Kha: Chị nghe lần thứ mấy rồi?
+Nguyệt: Lần đầu. Hai lần trước là nghe thử.
+### 11 | Bánh quy | Hành lang | chiều muộn | 80s | nửa cái bánh trượt trên ghế
+Ý: Những người lạ bắt đầu nhận ra nhau mà không nói.
+Hình: Bà Bảy bẻ bánh, đẩy một nửa trên ghế. Bánh đi dọc ghế, mỗi người bẻ một chút, đến Đại úy Kha chỉ còn vụn. Ông nhìn vụn bánh rất lâu rồi ăn.
+Âm: Bánh gãy. Mưa. Biển cấm lắc trong gió.
+Shot: WS ghế dài; ECU bánh chuyền tay; MCU Kha
+Bà Bảy: Ghế ạ, ghế có đói không?
+Lộc: Ghế đói ạ.
+### 12 | Người trực trẻ nhất | Phòng điều trần | sáng hôm sau | 95s | cổ áo cài kín, một giọt mồ hôi
+Ý: Hân sợ nhất vì việc bấm là của cậu.
+Hình: Hân đứng thay vì ngồi. Cậu trả lời đúng điều lệnh, từng chữ. Ngón tay gõ lên đùi theo một dãy nhịp.
+Âm: Nhịp gõ trên vải. Kim giây trùng.
+Shot: LOW Hân đứng; ECU ngón tay gõ; MCU bà Thục nhận ra nhịp gõ
+Ông Trác: Cậu nhập dãy xác nhận mấy lần?
+Hân: Ba lần ạ.
+Ông Trác: Hai lần đầu sai. Dãy ấy cậu tập mỗi ngày.
+Hân: Vâng. Hôm nào cũng đúng ạ.
+Ông Trác: Trừ hôm ấy.
+### 13 | Mười một phút của Hân | Phòng trực đêm | đêm ấy, nhìn từ bàn tay | 130s | ngón tay dừng trên không
+Ý: Phiên bản thứ tư. Cậu gõ sai có chủ ý.
+Hình: Cận bàn tay suốt cảnh. Trên bàn có tấm vẽ của em gái: nhà, cây, và rất nhiều người que nắm tay. Ngón tay tìm phím đúng, trượt sang phím bên cạnh. Lần nữa. Lần thứ ba dừng lơ lửng.
+Âm: Tiếng phím như tiếng gõ cửa. Hơi thở.
+Shot: ECU ngón tay; CU bức vẽ của em; MCU Hân
+Hân: Báo cáo, tôi... tôi nhập sai.
+Đại úy Kha: Nhập lại.
+Hân: Báo cáo, lại sai ạ.
+Đại úy Kha: Bình tĩnh. Rửa mặt đi, rồi nhập lại.
+### 14 | Người giữ chìa khóa | Phòng điều trần | trưa | 95s | chùm chìa đặt xuống bàn
+Ý: Đại úy Kha nhận hết về mình, quá nhanh.
+Hình: Kha đặt chùm chìa khóa lên bàn, thẳng hàng. Ông xin chịu kỷ luật, xin đừng hỏi cấp dưới. Bà Thục hỏi một câu ông không chuẩn bị.
+Âm: Chìa chạm gỗ. Im lặng quân ngũ.
+Shot: MS Kha đứng nghiêm; CU chùm chìa; MCU bà Thục
+Đại úy Kha: Lỗi của tôi. Ca của tôi.
+Bà Thục: Lỗi gì, đại úy?
+Đại úy Kha: Chậm.
+Bà Thục: Ông đi rửa tay bốn phút. Tay ông bẩn đến thế à?
+### 15 | Mười một phút của Kha | Phòng rửa mặt của trạm | đêm ấy | 120s | nước chảy che mặt gương
+Ý: Phiên bản thứ năm. Ông có chìa trong túi và nói không tìm thấy.
+Hình: Kha đứng trước gương. Nước chảy tràn bồn. Chìa khóa nằm trong lòng bàn tay ông. Ông bỏ nó vào túi áo trong, cài cúc, quay ra, đứng giữa phòng vỗ các túi còn lại.
+Âm: Nước. Kim giây từ phòng bên lọt sang.
+Shot: MCU Kha trong gương; ECU chìa trong tay; MS Kha vỗ túi trước mặt mọi người
+Đại úy Kha: Chìa đâu. Ai thấy chìa của tôi không?
+Lộc: Để tôi tìm! Tôi tìm trong nồi cháo!
+Đại úy Kha: Ừ. Tìm kỹ vào.
+### 16 | Một người phải chịu | Phòng ủy ban | đêm | 95s | bút bấm ngừng
+Ý: Ông Trác cần một cái tên trước sáng mai.
+Hình: Năm tờ khai xếp trên bàn. Ông Trác gạch từng tên, rồi gạch lại. Bà Thục đứng bên cửa sổ mưa.
+Âm: Bút bấm, mưa nặng.
+Shot: TOP năm tờ khai; MCU ông Trác; OTS bà Thục nhìn mưa
+Ông Trác: Trên cần một người. Nếu không có người thì là cả hệ thống hỏng, mà hệ thống thì không được hỏng.
+Bà Thục: Nếu có năm người thì sao?
+Ông Trác: Thì là âm mưu. Còn tệ hơn.
+Bà Thục: Năm người chưa từng nói với nhau câu nào. Âm mưu ấy khéo thật.
+## HỒI 3 | Hai giờ mười lăm | Năm phiên bản ghép lại thành một, và người thứ sáu lên tiếng.
+### 17 | Cả năm cùng vào | Phòng điều trần | sáng | 95s | năm cái ghế kéo cùng lúc
+Ý: Lần đầu họ ngồi cạnh nhau trước ủy ban.
+Hình: Năm ghế xếp vòng cung. Ông Trác đọc kết luận dự kiến: lỗi thuộc về Hân. Cậu nhắm mắt, gật.
+Âm: Giấy lật. Bốn người kia cùng hít vào.
+Shot: WS vòng cung năm ghế; MCU Hân; Chuỗi CU bốn gương mặt
+Ông Trác: Nhân viên trực Hân, nhập sai hai lần, là nguyên nhân chính.
+Hân: Vâng ạ.
+Bà Bảy: Nguyên nhân chính cái gì? Nó gõ vào cái bàn tắt điện mà!
+### 18 | Tranh nhau nhận | Phòng điều trần | tiếp | 125s | năm giọng chồng thành hợp âm
+Ý: Ai cũng nhận tội mình, và lần lượt ngạc nhiên về nhau.
+Hình: Từng người bật dậy. Mỗi lời nhận làm bốn người kia quay lại nhìn. Cuối cùng cả năm đứng, nhìn nhau như mới thấy lần đầu.
+Âm: Lời chồng lời, rồi im phắt.
+Shot: WS từng người đứng lên; MCU Lộc há miệng; MCU Kha hạ vai
+Bà Bảy: Tôi rút phích! Ổ số ba! Tôi nhớ rõ!
+Lộc: Tôi đổ cháo! Tôi không vấp gì cả!
+Nguyệt: Tôi nghe rõ ngay từ lần đầu.
+Đại úy Kha: Chìa ở trong túi áo tôi.
+Hân: Khoan... tôi tưởng chỉ có mình tôi.
+### 19 | Ổ cắm số ba | Phòng điều trần | sau giờ nghỉ | 100s | bản vẽ điện trải ra
+Ý: Bản kiểm tra kỹ thuật: cái bàn chưa từng mất điện một giây.
+Hình: Người thợ điện đọc báo cáo. Ổ số ba chỉ cắm ấm đun nước. Bà Bảy ngồi phịch xuống. Rồi Lộc bật cười, rồi tất cả, kể cả Kha, vai ông rung không ra tiếng.
+Âm: Báo cáo khô khan. Một tiếng cười, rồi năm.
+Shot: ECU ngón tay thợ điện trên bản vẽ; MCU bà Bảy; MS cả năm cười
+ĐÁM ĐÔNG: Báo cáo, ổ số ba là ổ ấm nước. Cái bàn không hề mất điện. Máy không hỏng gì cả.
+Bà Bảy: Thế... thế tôi tắt cái ấm à?
+Lộc: Hèn gì hôm ấy cháo không có nước thêm!
+Nguyệt: Vậy là không có máy nào dừng.
+Đại úy Kha: Chỉ có người dừng.
+### 20 | Mười một phút | Phòng trực đêm | đêm ấy, nhìn từ trên cao | 150s | kim giây chạm số mười hai
+Ý: Cả năm việc nhỏ khớp vào nhau trong một lần nhìn duy nhất.
+Hình: Máy từ trần nhà, một cú máy không cắt. Bà Bảy lau, Lộc đổ, Nguyệt giơ ba ngón, Hân trượt phím, Kha vỗ túi. Việc này vừa hết thì việc kia vừa bắt đầu, như một điệu múa không ai dạy ai. Phút mười một, đèn báo tắt. Loa đọc một chữ: mưa.
+Âm: Một nốt giữ, năm nhạc cụ vào lần lượt. Loa. Rồi mưa thật trên mái.
+Shot: TOP một cú máy dài; ECU kim giây; WS năm người đứng yên nghe mưa
+Hân: Báo cáo... trên kia bảo là mưa. Chỉ là mưa thôi ạ.
+Đại úy Kha: Ghi vào sổ.
+Hân: Ghi gì ạ?
+Đại úy Kha: ... Ghi là trời mưa.
+### 21 | Đầu dây bên kia | Phòng điều trần | hiện tại, máy ghi đã tắt | 145s | đồng hồ chết lật ngửa
+Ý: Cú chuyển. Người thứ sáu.
+Hình: Ông Trác ra ngoài gọi điện. Bà Thục đưa tay tắt máy ghi. Bà lật đồng hồ cho năm người thấy. Đêm ấy bà ngồi ở thủ phủ, tay đặt trên máy, trạm chậm quá hai phút thì bà phải giục hoặc chuyển trạm khác. Bà đã đợi.
+Âm: Máy ghi dừng. Mưa ngớt.
+Shot: CU tay tắt máy ghi; ECU mặt đồng hồ; MCU bà Thục; WS năm người lặng
+Bà Thục: Quy định là trạm chậm hai phút thì tôi phải gọi trạm khác.
+Nguyệt: Bà đợi bao lâu?
+Bà Thục: Tôi nhìn cái đồng hồ này. Hai phút, rồi ba phút. Tôi nghĩ, chắc họ đang bận gì đó.
+Bà Bảy: Bận lau nhà.
+Bà Thục: Tôi xin ngồi ghế này là để biết mình đã đợi ai.
+### 22 | Kết luận | Phòng ủy ban | chiều | 105s | con dấu hạ xuống nhẹ
+Ý: Bản kết luận nói dối vừa đủ.
+Hình: Bà Thục viết. Ông Trác đọc, nhìn bà, nhìn cửa sổ. Bút ông không bấm nữa. Ông ký dưới bốn chữ sự cố kỹ thuật.
+Âm: Bút viết. Ông Trác thở dài.
+Shot: ECU dòng chữ hiện dần; MCU ông Trác; MS hai người bên bàn
+Ông Trác: Sự cố kỹ thuật. Máy có hỏng đâu.
+Bà Thục: Ông muốn tôi viết đúng nguyên nhân à?
+Ông Trác: ... Viết thế nào?
+Bà Thục: Sáu người cùng không muốn. Ông thấy ký được thì ký.
+Ông Trác: Thôi. Sự cố kỹ thuật. Đề nghị thay cái ấm.
+### 23 | Bỏ biển cấm | Hành lang | sau đó | 110s | tấm biển úp xuống ghế
+Ý: Họ được nói chuyện, và toàn nói chuyện vặt.
+Hình: Lộc úp tấm biển cấm. Không ai biết nói gì. Rồi nói về tiêu trong cháo, về em gái Hân, về giày bẩn. Kha tự lau vệt giày của mình bằng cây lau của bà Bảy.
+Âm: Nhiều giọng nhỏ. Nắng, mái nhỏ giọt.
+Shot: MS ghế dài không còn chỗ trống giữa người; CU Kha lau sàn; MCU Hân cười
+Lộc: Đại úy, thật ra ông có ghét tiêu không?
+Đại úy Kha: Tôi ăn hai mươi năm nay rồi. Tôi ngại nói.
+Hân: Em gái em hỏi, đi làm có vui không.
+Nguyệt: Cậu trả lời sao?
+Hân: Em bảo, hôm nào cũng như hôm nào ạ.
+### 24 | Mười một phút buổi sáng | Phố dưới đồi | một sáng bình thường | 145s | kim giây chạy tiếp, phim tắt
+Ý: Cho người xem ngồi trọn vẻ đẹp của một khoảng thời gian không có gì xảy ra.
+Hình: Phố thức dậy: người mở cửa hàng, trẻ con đi học trễ, nồi cháo của Lộc giờ bán ở góc phố. Bà Thục ngồi ăn, đồng hồ mới. Năm bát còn lại đặt sẵn. Mưa lất phất, ai cũng ngước lên, rồi thôi.
+Âm: Phố thật. Kim giây hòa vào tiếng bát đũa. Nốt giữ cuối cùng tan.
+Shot: Chuỗi WS phố sáng; MS bàn sáu cái bát; MCU bà Thục; XWS phố dưới mưa bụi
+Bà Bảy: Sáu bát. Không tiêu một bát.
+Đại úy Kha: Có tiêu cũng được.
+Bà Thục: Từ lúc tôi ngồi đây đến giờ là mười một phút.
+Lộc: Có gì xảy ra đâu bà.
+Bà Thục: Ừ.
