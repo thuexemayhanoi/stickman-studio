@@ -1,0 +1,244 @@
+# WW1-06 | Người canh bên kia nước
+@logline: Mười đêm liền một người gác biển ở Tutuila phải giữ chiếc thuyền của chính chị mình ở ngoài rạn, và nghe chị hát với một tiếng vọng lạ.
+@period: Mười đêm cuối tháng Mười Một và đầu tháng Mười Hai năm 1918, vĩ thanh khoảng năm 1940
+@place: Mũi phía tây đảo Tutuila, Samoa thuộc Mỹ, và khoảng nước ngoài rạn san hô
+@premise: Dịch cúm tàn phá Tây Samoa. Trên đảo Tutuila, dân làng thay nhau chèo thuyền canh biển đêm, không cho ai cập bờ, kể cả họ hàng. Tasi trực đêm đầu tiên thì gặp thuyền của Sina, chị ruột anh, lấy chồng bên Upolu.
+@conflict: Sina không xin vào, chỉ neo đó và hát. Mỗi đêm Tasi phải chọn lại giữa tình máu mủ và cả một làng đang ngủ sau lưng. Mẹ anh thì hỏi mỗi sáng: ngoài ấy có ai không.
+@twist: Sina không tới để xin lên bờ. Chị canh từ phía bên kia, khuyên những thuyền khác quay về. Tiếng vọng trong lời hát của chị là con gái chị, ở một chiếc thuyền thứ hai buộc xa ba mươi sải: chị tách con ra và đếm đủ mười ngày để trao cho em một đứa trẻ sạch bệnh.
+@theme: Hai người gác đứng đối mặt nhau, cùng quay lưng về phía thứ mình thương.
+@fiction: Có thật: tàu Talune mang cúm tới Apia, tỷ lệ chết rất cao ở Tây Samoa, lệnh cách ly và việc dân Tutuila tự tuần tra biển, chặn cả họ hàng. Hư cấu: Tasi, Sina, ngôi làng, mọi cuộc gặp ngoài rạn và cách tự cách ly bằng hai thuyền. Lời hát trong phim là lời mới viết, không lấy từ bài hát nghi lễ nào.
+@char: Tasi | người gác biển, 23 tuổi | vai rộng, tóc búi, mái chèo luôn gác ngang đùi | nam trẻ, ít lời, nói xong hay nhìn xuống nước
+@char: Sina | chị Tasi, 30 tuổi | khăn quấn vai, ngồi thẳng, chỉ thấy bóng đen trước trăng | nữ, ấm, đùa cả khi mệt
+@char: Bà Mele | mẹ hai người, 58 tuổi | tóc bạc, quạt lá, ngồi quay mặt ra biển | nữ già, hỏi nhẹ mà không buông
+@char: Trưởng họ Faleafa | người đứng đầu canh biển, 60 tuổi | gậy dài, dây chuỗi, bước chậm | nam già, trầm, công bằng
+@char: Pule | bạn chèo của Tasi, 19 tuổi | gầy, đội khăn, sợ nước tối | nam trẻ, lắm miệng
+@char: Losa | con gái Sina, 8 tuổi, ban đầu chỉ là tiếng vọng | bóng nhỏ trong thuyền nhỏ | trẻ con, trong, hát lệch nửa nhịp
+@source: S1 | 1918 Influenza in American Samoa and Western Samoa | Emerging Infectious Diseases, CDC | https://wwwnc.cdc.gov/eid/article/14/3/07-0927_article | lệnh cách ly từ 23 tháng 11 năm 1918, tỷ lệ chết ở Tây Samoa, Samoa thuộc Mỹ tránh được dịch
+@source: S2 | How American Samoa Kept a Pandemic at Bay | Lapham's Quarterly | https://www.laphamsquarterly.org/roundtable/how-american-samoa-kept-pandemic-bay | tàu Talune, trưởng họ tổ chức tuần tra, chặn cả bà con, cách ly mười ngày
+@source: S3 | Lest We Forget: 1918, Preventing Influenza in American Samoa | U.S. Naval Institute, Proceedings | https://www.usni.org/magazines/proceedings/2020/may/lest-we-forget-1918-preventing-influenza-american-samoa | khoảng cách giữa hai vùng, dân số và số chết ở Tây Samoa
+@source: S4 | How NZ took influenza to Samoa, killing a fifth of its population | RNZ | https://www.rnz.co.nz/international/pacific-news/375404/how-nz-took-influenza-to-samoa-killing-a-fifth-of-its-population | khoảng 8.500 người chết
+@source: S5 | 100 years ago today a death ship from NZ arrived in Samoa | Public Health Communication Centre, Aotearoa | https://www.phcc.org.nz/briefing/100-years-ago-today-death-ship-nz-arrived-samoa-reminder-nzs-responsibilities-its-south | bối cảnh và lời xin lỗi năm 2002
+@fact: Tàu Talune tới Apia ngày 7 tháng 11 năm 1918 mang theo người nhiễm cúm. | S2, S5
+@fact: Tây Samoa mất khoảng 19 đến 22 phần trăm dân số, chừng 8.500 người. | S1, S4
+@fact: Lệnh cách ly chặt ở Samoa thuộc Mỹ có hiệu lực từ 23 tháng 11 năm 1918. | S1
+@fact: Trưởng họ trên đảo tổ chức canh biển và ngăn cả thuyền của bà con. | S2
+@fact: Samoa thuộc Mỹ gần như thoát hẳn đợt dịch này. | S1, S2
+@fact: Năm 2002 chính phủ New Zealand chính thức xin lỗi Samoa. | S5
+@need: CHR | Người gác biển Samoa, khăn quấn và mái chèo ngang đùi
+@need: CHR | Người phụ nữ khăn quấn vai, bản bóng đen trước trăng
+@need: CHR | Bé gái tám tuổi trong thuyền nhỏ
+@need: MOT | Chèo thuyền ngồi, dừng chèo để nghe, thuyền tự quay
+@need: MOT | Đẩy bè dừa trôi bằng mái chèo
+@need: BG | Rạn san hô ban đêm, sóng trắng thành đường, đảo đen phía sau
+@need: BG | Nhà fale mở vách, cột tròn, chiếu, nhìn thẳng ra biển
+@need: PRP | Thuyền độc mộc có phao, ba cỡ
+@need: PRP | Bè nhỏ thả dừa và bánh
+@need: CAM | Máy sát mặt nước, đường chân trời lắc nhẹ
+@need: VFX | Trăng vỡ trên nước, lân tinh theo mái chèo
+@need: SFX | Sóng vỗ rạn, mái chèo nhỏ giọt, giọng hát vang qua nước
+@need: MUS | Một giai điệu ru hai bè, bè hai đến trễ nửa nhịp
+## HỒI 1 | Đường trắng | Một chiếc thuyền đậu ngoài rạn, không xin vào
+### 1 | Đảo im | Làng ven biển, Tutuila | chiều tà | 90s | mặt trời chìm, đèn tắt
+Ý: Cả làng tắt lửa sớm để không ai trên biển lấy đảo làm đích.
+Hình: Từng nhà mở vách, từng ngọn đèn tắt. Dãy thuyền kéo ra mép nước. Bà Mele ngồi quạt, mặt hướng biển.
+Âm: Sóng, tiếng tù và ốc một hồi.
+Shot: WS làng ven biển tắt dần; MS Trưởng họ và hàng thuyền; MCU Bà Mele
+Trưởng họ Faleafa: Đêm nay không ai cập bờ. Bạn cũng không. Họ hàng cũng không.
+Pule: Nếu là họ hàng của ngài?
+Trưởng họ Faleafa: Thì ta khóc. Rồi vẫn không.
+### 2 | Đêm thứ nhất | Ngoài rạn | đêm, trăng non | 100s | đường sóng trắng kéo ngang khung
+Ý: Tasi và Pule học cách canh: nghe trước khi nhìn.
+Hình: Thuyền lắc trên nước đen. Đường sóng trắng của rạn như một vạch kẻ. Lân tinh sáng theo mái chèo.
+Âm: Nước nhỏ từ mái chèo, rất gần.
+Shot: WS thuyền nhỏ và vạch trắng; ECU lân tinh; MS hai người lắng nghe
+Pule: Sao biết thuyền ta hay thuyền họ?
+Tasi: Thuyền ta quay mặt ra.
+Pule: Còn cái kia quay đi đâu?
+### 3 | Cái bóng không chèo | Ngoài rạn | tiếp theo | 105s | trăng lấp sau người
+Ý: Có một thuyền neo sẵn. Người trong thuyền chào Tasi bằng tên ở nhà.
+Hình: Bóng người đàn bà ngồi thẳng, sau lưng là trăng. Không vẫy, không chèo lại gần.
+Âm: Mái chèo của Tasi khựng giữa chừng.
+Shot: WS bóng đen trước trăng; MCU Tasi; ECU nước rỏ khỏi mái chèo
+Tasi: Quay lại! Không được vào!
+Sina: Chị có vào đâu. Chị đang ngồi.
+Tasi: Chị Sina?
+Sina: Em cao lên hay cái thuyền ấy thấp đi thế?
+### 4 | Ba mươi sải | Ngoài rạn | tiếp theo | 95s | hai thuyền cùng trôi
+Ý: Chị đặt luật trước cả anh: ai cũng không được tới gần.
+Hình: Tasi chèo tới theo bản năng, Sina giơ mái chèo chặn. Khoảng nước giữa hai người trở thành một nhân vật.
+Âm: Sóng nhỏ gõ vào hai mạn thuyền, khác nhịp.
+Shot: WS hai thuyền và khoảng cách; MCU Sina giơ mái chèo; MCU Tasi
+Sina: Dừng. Xa thế này thôi. Em nghe chị rõ là đủ.
+Tasi: Bên ấy sao rồi?
+Sina: Bên ấy yên lắm. Em không muốn nghe yên như thế đâu.
+### 5 | Hát | Ngoài rạn | khuya | 85s | tiếng vọng tan vào sóng
+Ý: Sina hát bài ru cũ. Có tiếng vọng đáp lại, trễ nửa nhịp. Tasi tưởng là vách đá.
+Hình: Máy sát mặt nước. Trăng vỡ theo từng câu hát. Phía sau Sina chỉ có tối.
+Âm: Một giọng, rồi bè hai rất xa, trong và nhỏ.
+Shot: WS nước và trăng; MCU Sina hát; MCU Pule nổi da gà
+Sina: Ngủ đi con sóng nhỏ, bờ còn đó, bờ không đi đâu.
+Pule: Có ai hát theo.
+Tasi: Vách đá ở mũi. Nó vẫn vọng thế.
+### 6 | Bữa sáng | Nhà bà Mele | sáng | 85s | quạt lá che khung
+Ý: Mẹ hỏi ngoài ấy có ai không. Tasi nói không. Bà quạt chậm lại.
+Hình: Nhà mở vách, biển sáng nằm ngay sau bữa ăn. Bà Mele bẻ khoai làm ba phần rồi gộp lại hai.
+Âm: Quạt lá, sóng ban ngày hiền.
+Shot: MS hai mẹ con; CU ba phần khoai; MCU Bà Mele nhìn biển
+Bà Mele: Đêm qua gió mang tiếng hát.
+Tasi: Con không nghe thấy gì.
+Bà Mele: Bài ấy mẹ ru chị con. Vách đá không biết bài ấy đâu.
+### 7 | Báo với trưởng họ | Nhà họp | trưa | 90s | gậy chống xuống chiếu
+Ý: Tasi định xin nghỉ gác. Trưởng họ không cho, vì người có chị ngoài đó sẽ gác kỹ nhất, hoặc tệ nhất.
+Hình: Hai người ngồi hai cột nhà. Bóng cột chia chiếu thành từng ô.
+Âm: Ve, tiếng trẻ chơi xa.
+Shot: WS nhà họp; MCU Trưởng họ; MCU Tasi
+Tasi: Xin đổi người khác ra mũi tây.
+Trưởng họ Faleafa: Ngoài ấy có gì mà con sợ gác?
+Tasi: Có chị con.
+Trưởng họ Faleafa: Vậy đêm nay con gác cho kỹ. Con là người duy nhất ở đây biết mình đang giữ cái gì ở ngoài.
+### 8 | Hai trái dừa | Ngoài rạn | đêm thứ hai | 95s | bè dừa trôi vào tối
+Ý: Tasi thả bè tiếp tế. Sina xin hai phần, bảo dạo này chị khát.
+Hình: Bè nhỏ có dừa và bánh. Anh đẩy bằng mái chèo, nước đưa đi. Sina chỉ lấy khi anh đã lùi xa.
+Âm: Bè cọ nước, dừa lăn.
+Shot: MS Tasi đẩy bè; WS bè trôi giữa hai thuyền; CU hai trái dừa
+Sina: Lần sau cho chị hai phần nhé.
+Tasi: Chị ăn một mình mà hai phần?
+Sina: Chị lấy chồng xong thì đói gấp đôi.
+## HỒI 2 | Hai người gác | Những thuyền khác tới, và có người đuổi họ trước cả Tasi
+### 9 | Thuyền của người dưng | Ngoài rạn | đêm thứ ba | 110s | đèn lạ lắc rồi xa
+Ý: Có thuyền lớn tới. Trước khi Tasi kịp lên tiếng, Sina đã ra chặn.
+Hình: Một đốm lửa, năm sáu bóng người. Thuyền Sina trượt ngang trước mũi họ. Chỉ thấy tay chị giơ, không nghe rõ. Rất lâu, thuyền kia quay đầu.
+Âm: Giọng xa loáng thoáng, một tiếng khóc trẻ, sóng lấp.
+Shot: WS ba chiếc thuyền; MS Sina chắn ngang; MCU Tasi sững người
+Pule: Chị anh nói gì với họ thế?
+Tasi: Tao không nghe được.
+Pule: Sao họ nghe lời?
+### 10 | Kể tên | Ngoài rạn | tiếp theo | 100s | tên người thành vệt trăng
+Ý: Sina bảo chị chỉ đọc cho họ nghe tên những người trong làng chị. Họ quay về khi chị đọc đến cái tên thứ mười hai.
+Hình: Mỗi cái tên là một vệt sáng trên nước rồi tắt. Sina không khóc, giọng đều.
+Âm: Không nhạc, chỉ có tên.
+Shot: MCU Sina; VFX vệt sáng tắt dần; MCU Tasi
+Sina: Chị không đuổi. Chị chỉ kể xem ai còn ai mất.
+Tasi: Anh rể có trong đó không?
+Sina: Anh ấy là tên thứ nhất.
+### 11 | Mùi khói | Ngoài rạn | đêm thứ tư | 85s | sương biển
+Ý: Pule đòi báo cả làng ra đuổi Sina đi: thuyền chị là thuyền bệnh. Tasi suýt đồng ý vì sợ.
+Hình: Gió đổi hướng, sương thấp. Hai chàng trai cùng lấy khăn che miệng rồi cùng thấy xấu hổ.
+Âm: Gió đổi, khăn vải.
+Shot: MS hai người che khăn; WS sương nuốt thuyền Sina; MCU Tasi bỏ khăn
+Pule: Gió từ chị ấy thổi sang ta đấy.
+Tasi: Chị ấy cũng biết. Nhìn kìa, chị ấy vừa nhổ neo dịch xuống cuối gió.
+### 12 | Bà mẹ ra bờ | Bãi cát | đêm thứ năm | 105s | sóng xóa dấu chân
+Ý: Bà Mele tự ra bãi, hát câu thứ hai của bài ru về phía biển.
+Hình: Bà già đứng ngập nửa ống chân. Không gọi tên ai. Trưởng họ đứng sau, không cản, chỉ đứng.
+Âm: Bà hát một câu. Ngoài xa Sina hát câu tiếp. Rồi bè hai, trễ nửa nhịp.
+Shot: WS bà cụ giữa sóng; MCU Bà Mele nghe; MS Trưởng họ phía sau
+Bà Mele: Hai giọng.
+Trưởng họ Faleafa: Vọng đấy, bà.
+Bà Mele: Tôi đẻ ra một giọng. Giọng kia ai đẻ?
+### 13 | Vách đá không vọng | Mũi phía tây | sáng | 85s | tiếng gọi rơi vào im
+Ý: Tasi ra vách đá ban ngày, hát thử. Vách không đáp.
+Hình: Tasi đứng dưới vách đá đen, gọi. Chim bay lên. Không có gì trả lại.
+Âm: Một câu hát rơi xuống, tắt.
+Shot: WS người nhỏ dưới vách; MCU Tasi chờ; CU sóng liếm đá
+Tasi: Bờ còn đó.
+Pule: Không vọng gì cả.
+Tasi: Ừ. Không vọng gì cả.
+### 14 | Hỏi thẳng | Ngoài rạn | đêm thứ sáu | 110s | trăng ló, thấy sợi dây
+Ý: Tasi hỏi ai ở cùng chị. Sina nói dối dở, lần đầu tiên, và sợi dây lộ ra dưới trăng.
+Hình: Trăng lên cao, một sợi dây dài đi từ đuôi thuyền Sina vào tối. Sina ngồi lấp nó.
+Âm: Dây căng rồi chùng, nước rỏ.
+Shot: MS Sina che dây; ECU sợi dây bóng nước; MCU Tasi
+Tasi: Chị buộc cái gì sau lưng?
+Sina: Lưới.
+Tasi: Lưới gì mà hát được?
+Sina: Em ở nguyên đấy. Tasi. Ở nguyên đấy cho chị.
+### 15 | Chỗ của cái lưới | Trên thuyền Sina | tiếp theo | 115s | máy trượt theo dây
+Ý: Người xem biết trước Tasi: đầu kia sợi dây có một thuyền nhỏ và một đứa trẻ.
+Hình: Máy đi dọc sợi dây sát mặt nước, ba mươi sải tối đen, tới một chiếc thuyền con. Losa ngồi quấn chăn, vạch dấu trên mạn gỗ: sáu vạch.
+Âm: Tiếng nước, rồi hơi thở nhỏ, đều, không ho.
+Shot: CAM trượt theo dây; MS Losa trong thuyền nhỏ; ECU sáu vạch
+Losa: Mẹ ơi, hôm nay hát mấy bài?
+Sina: Ba. Con có nóng không?
+Losa: Không. Mẹ có nóng không?
+Sina: Mẹ ngồi gần trăng nên hơi nóng.
+### 16 | Phép tính của người lớn | Nhà họp | đêm thứ bảy | 100s | que đếm trên chiếu
+Ý: Làng họp. Có người nói phải kéo chị ra xa hơn, có người nói mười ngày sạch là cho vào theo lệnh. Không ai biết đếm từ ngày nào.
+Hình: Que tre xếp trên chiếu. Trưởng họ đếm ngày. Bà Mele ngồi ngoài vòng.
+Âm: Que tre gõ, nhiều giọng.
+Shot: WS vòng họp; CU que đếm; MCU Bà Mele
+ĐÁM ĐÔNG: Một thuyền vào thì mười thuyền vào.
+Trưởng họ Faleafa: Lệnh nói mười ngày không bệnh thì được lên. Ai đếm?
+Bà Mele: Nó đang đếm. Nó hát mỗi đêm một câu mới. Đêm qua là câu bảy.
+### 17 | Ho | Ngoài rạn | đêm thứ tám | 105s | mái chèo rơi xuống nước
+Ý: Sina ho. Cả hai cùng nghe thấy và cùng làm như không.
+Hình: Chị quay mặt đi, vai rung. Tasi đứng bật dậy, thuyền chòng chành.
+Âm: Một tiếng ho. Im. Tiếng Losa hát một mình, hết câu mới có mẹ vào.
+Shot: MCU Sina quay mặt; MS Tasi đứng; WS dây căng giữa hai thuyền
+Tasi: Chị vào đi. Em chịu. Em xin làng cho cái chòi riêng.
+Sina: Rồi thuyền sau thấy chị vào được. Em có đủ chòi không?
+Tasi: Chị là chị em.
+Sina: Bên kia chị cũng là chị của ối đứa.
+### 18 | Đêm không có hát | Ngoài rạn | đêm thứ chín | 115s | tiếng hát trở lại, đảo bè
+Ý: Sina không hát nổi. Losa hát bè chính, còn Sina vọng lại.
+Hình: Bóng Sina nằm, tay còn giữ dây. Từ tối, giọng nhỏ cất lên trước, giọng lớn đến sau, trễ nửa nhịp.
+Âm: Hai bè đổi chỗ. Sóng lặng đi để nhường.
+Shot: WS thuyền Sina, bóng nằm; ECU bàn tay giữ dây; MCU Tasi hiểu ra
+Losa: Bờ không đi đâu.
+Sina: Bờ không đi đâu.
+Tasi: Đêm mai là đêm thứ mười, phải không chị?
+Sina: Em đếm chậm quá. Chị đếm từ trước khi gặp em.
+## HỒI 3 | Bè hai | Trao người qua nước
+### 19 | Nói với làng | Bãi cát | sáng ngày thứ mười | 100s | gậy cắm xuống cát
+Ý: Tasi nói thật trước cả làng. Trưởng họ hỏi đúng ba câu.
+Hình: Cả làng đứng thành vòng cung trên cát. Tasi quỳ. Ngoài khơi, một chấm đen.
+Âm: Sóng. Mỗi câu hỏi cách nhau một con sóng.
+Shot: WS vòng người trên cát; MCU Trưởng họ; MCU Tasi
+Trưởng họ Faleafa: Đứa bé có ho không?
+Tasi: Không. Mười đêm con nghe nó hát.
+Trưởng họ Faleafa: Mẹ nó có lại gần nó không?
+Tasi: Ba mươi sải. Chưa một lần.
+Trưởng họ Faleafa: Con có muốn nói dối ta không?
+Tasi: Có. Nhưng con không nói.
+### 20 | Ba mươi sải cuối | Ngoài rạn | đêm thứ mười | 125s | dây tuột khỏi mạn
+Ý: Sina cởi dây. Chiếc thuyền nhỏ trôi vào phía em trai mình, chị thì đứng yên.
+Hình: Sina cởi nút. Losa trôi giữa hai người lớn trong khoảng nước mà mười đêm nay không ai được bước vào. Bà Mele, Trưởng họ và thuyền làng đứng thành hàng phía sau Tasi.
+Âm: Không nhạc. Dây rơi xuống nước.
+Shot: ECU nút dây; WS thuyền nhỏ trôi một mình; MCU Losa ngoái lại
+Losa: Sao mẹ không chèo theo?
+Sina: Mẹ phải gác. Con thấy cậu không? Cậu gác bên ấy, mẹ gác bên này.
+Losa: Đổi bên đi mẹ.
+Sina: Hát đi. Hát to lên cho cậu biết chỗ mà đón.
+### 21 | Dưới nước | Cửa rạn | tiếp theo | 100s | khăn trắng bọc lấy đứa trẻ
+Ý: Người ta đón bé bằng nước biển, áo mới và một chòi riêng. Không ai ôm em ngay. Ai cũng muốn.
+Hình: Losa đứng giữa vòng người giữ khoảng cách, bà Mele chìa tay rồi rụt lại, đan hai tay vào nhau.
+Âm: Nước xối, có người bật cười khóc.
+Shot: MS vòng người; CU hai tay bà Mele; MCU Losa
+Bà Mele: Bà không ôm được, còn ba ngày nữa. Bà ôm tay bà trước cho quen.
+Losa: Bà hát giống mẹ cháu.
+Bà Mele: Mẹ cháu hát giống bà. Nói cho đúng thứ tự.
+### 22 | Thuyền trắng khăn | Ngoài rạn | đêm thứ mười một | 105s | trăng khuyết
+Ý: Chị em nói chuyện lần cuối. Sina nhờ em làm nốt việc của chị: đọc tên.
+Hình: Sina ngồi dựa mạn, khăn phủ vai. Tasi giữ đúng ba mươi sải, không cần ai nhắc.
+Âm: Giọng Sina đứt quãng, sóng điền vào chỗ thiếu.
+Shot: MCU Sina; MCU Tasi; WS hai thuyền bằng nhau dưới trăng
+Sina: Có thuyền tới thì em đừng quát. Em kể tên. Họ tự quay.
+Tasi: Em không thuộc tên.
+Sina: Thế thì ngồi xuống. Chị đọc cho em chép vào đầu.
+Tasi: Có tên chị không?
+Sina: Để cuối. Cho đỡ quên.
+### 23 | Chiếc thuyền quay mặt ra | Ngoài rạn | rạng sáng | 110s | mặt trời lên sau mũi thuyền
+Ý: Sáng ra thuyền Sina còn đó, quay mũi về phía tây, như người đang gác. Tasi buộc nó lại cho nó đứng yên.
+Hình: Chỉ thấy tấm khăn và mái chèo gác ngang. Không thấy mặt. Tasi giữ khoảng cách, cúi đầu, rồi quay thuyền mình song song với thuyền chị, cùng một hướng.
+Âm: Chim biển. Anh hát câu đầu. Không có bè hai. Rồi từ phía bờ có bè hai.
+Shot: WS hai thuyền song song; CU mái chèo gác ngang; MCU Tasi nghe từ bờ
+Tasi: Bờ còn đó.
+Losa: Bờ không đi đâu.
+### 24 | Vách đá | Mũi phía tây | nhiều năm sau | 120s | hai giọng tan vào sóng
+Ý: Losa đã lớn, đưa con ra mũi đá, dạy bài hát. Đứa bé hỏi sao phải đợi nửa nhịp.
+Hình: Vách đen, biển sáng. Losa ba mươi tuổi, dáng ngồi thẳng y như Sina. Xa ngoài rạn có một phao trắng.
+Âm: Hai bè, trễ nửa nhịp. Bè thứ ba của bọn trẻ chen vào, sai mà vui.
+Shot: WS vách đá và hai mẹ con; MCU Losa; WS biển rộng và phao trắng
+KỂ: Đảo ấy không mất ai vì dịch. Người ta hay kể về lệnh cấm và về tàu. Ít ai kể có người đứng gác ở phía bên kia.
+Losa: Đợi nửa nhịp là để người ở xa kịp nghe.
+Tasi: Hát đi. Cậu đón.

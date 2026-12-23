@@ -1,0 +1,251 @@
+# WW1-05 | Bức tường ấm
+@logline: Mùa đông củ cải ở Berlin, một hàng người ngày nào cũng xếp trước một tiệm tạp hóa hiếm khi có gì để bán, và ai cũng để ý một chuyện: bức tường tiệm lúc nào cũng ấm.
+@period: Tháng Hai đến tháng Tư năm 1917
+@place: Một khúc vỉa hè dài mười hai mét trước tiệm Vogel, khu lao động Wedding, Berlin
+@premise: Cả phim chỉ có một chỗ đứng: hàng người trước tiệm bà Vogel. Tiệm hầu như không mở. Nhưng tường gạch bên ngoài luôn ấm giữa thành phố hết than, nên người ta tin chắc bên trong bà giấu than, giấu bơ, giấu cả một thời bình.
+@conflict: Càng rét và đói, hàng người càng cần bức tường, và càng căm bà chủ có tường ấm. Có người viết đơn tố cáo.
+@twist: Tiệm trống từ tháng Giêng. Bà Vogel chẻ kệ hàng, quầy, rồi cả chữ trên biển hiệu nhà mình để đốt một cái lò kê sát vách ngoài. Bà giữ biển "Mai có hàng" vì nếu bà đóng cửa thì không ai còn cớ để đứng chung.
+@theme: Người ta xếp hàng vì miếng ăn. Nhưng có khi cái giữ người ta sống lại là cái hàng.
+@fiction: Có thật: mùa đông củ cải, khẩu phần tụt, thiếu than, những hàng người đứng từ đêm mà nhiều khi về tay không, bánh mì độn, mức cắt khẩu phần bánh tháng Tư 1917. Hư cấu: tiệm Vogel, bức tường ấm, mọi nhân vật và mọi lời thoại.
+@char: Bà Vogel | chủ tiệm tạp hóa, 61 tuổi | nhỏ, áo khoác mặc cả trong nhà, chùm chìa khóa, tay quấn vải | nữ già, cộc, nói như đếm tiền lẻ
+@char: Emil | cậu bé đứng giữ chỗ thuê, 10 tuổi | mũ len quá to, đeo một dây thẻ số quanh cổ | trẻ con, nhanh nhảu, biết giá mọi thứ
+@char: Trude | nữ công nhân có con nhỏ, 27 tuổi | khăn trùm, bọc con trước ngực, đứng nghiêng cho con khuất gió | nữ, mệt, chua, rồi mềm
+@char: Thầy Pohl | giáo viên già về hưu | mũ quả dưa, sổ tay, bút chì buộc dây | nam già, chính xác, hài khô
+@char: Bà Lindt | vợ công chức, thường thuê người giữ chỗ | găng lông, ô, đứng cách người khác nửa bước | nữ, cao giọng, sợ mất mặt
+@char: Jakob | lính phục viên, cụt tay trái | áo khoác lính nhuộm lại, tay áo ghim lên | nam trẻ, trầm, hay cười không đúng lúc
+@char: Cảnh sát Krause | cảnh sát khu phố | mũ sắt chỏm, ria to, giày thủng | nam, ồm, thật ra cũng đói
+@source: S1 | Der Kohlrübenwinter 1916/17 | LeMO, Deutsches Historisches Museum | https://www.dhm.de/lemo/kapitel/erster-weltkrieg/alltagsleben/kohlruebenwinter-191617 | mất mùa khoai, củ cải thay khoai, mức calo tụt
+@source: S2 | Kohlrüben und Kälberzähne | Berlinische Monatsschrift, Edition Luisenstadt | https://berlingeschichte.de/bms/bmstext/9801proh.htm | sản lượng khoai 25 so với 54 triệu tấn, rét kéo tới tháng Ba, xếp hàng hầu như không bõ, món bột ngô gọi là răng bê
+@source: S3 | Quellen zum Ersten Weltkrieg | Landesarchiv Berlin | https://landesarchiv-berlin.de/informationen/QuellenWeltkrieg.pdf | bánh mì độn củ cải, khẩu phần bánh từ 16 tháng 4 năm 1917
+@source: S4 | Schlangestehen für Lebensmittel (Oktober 1917) | German History in Documents and Images | https://germanhistorydocs.org/de/das-wilhelminische-kaiserreich-und-der-erste-weltkrieg-1890-1918/die-rationierung-in-der-praxis-schlangestehen-fuer-lebensmittel-oktober-1917 | cảnh xếp hàng mua lương thực trong đời thường
+@source: S5 | The Turnip Winter | LVR, Wir Rheinländer | https://wir-rheinlaender.lvr.de/engl_version/firstworldwar/theturnipwinter.htm | nhà dân thiếu than sưởi
+@fact: Vụ khoai năm 1916 chỉ được chừng một nửa năm thường, 25 so với 54 triệu tấn. | S1, S2
+@fact: Khẩu phần trung bình tụt từ khoảng 3.000 calo trước chiến tranh xuống dưới 1.000 calo vào năm 1917. | S1
+@fact: Củ cải, vốn làm thức ăn gia súc, thay khoai trong bữa cơm và cả trong bánh mì. | S1, S3
+@fact: Rét kéo dài, tháng Ba năm 1917 vẫn có ngày dưới không độ, trong khi than cho hộ gia đình khan hiếm. | S2, S5
+@fact: Người ta đứng hàng nhiều giờ, nhiều khi về tay không. | S2, S4
+@fact: Từ 16 tháng 4 năm 1917 khẩu phần bánh ở Berlin bị cắt còn 1.350 gam một tuần. | S3
+@need: CHR | Bà chủ tiệm áo khoác trong nhà, tay quấn vải, chùm chìa khóa
+@need: CHR | Cậu bé giữ chỗ đeo dây thẻ số
+@need: CHR | Lính phục viên tay áo ghim
+@need: MOT | Dậm chân tại chỗ theo nhịp cả hàng người
+@need: MOT | Tựa lưng vào tường, vai hạ xuống khi thấy ấm
+@need: BG | Mặt tiền tiệm tạp hóa Berlin có biển chữ gỗ, vỉa hè tuyết, một phố duy nhất
+@need: BG | Bên trong tiệm trống trơn, dấu kệ hàng còn trên giấy dán tường
+@need: PRP | Biển gỗ chữ rời KOLONIALWAREN VOGEL mất dần từng chữ
+@need: PRP | Lò gang nhỏ kê sát vách
+@need: PRP | Củ cải to đẩy trên xe cút kít
+@need: CAM | Máy lia dọc hàng người, đi về vẫn cùng một đường
+@need: VFX | Hơi ấm lung linh trên mặt gạch, tuyết tan thành vệt tối
+@need: SFX | Guốc gỗ dậm tuyết, chuông cửa tiệm, tiếng gỗ gãy sau tường
+@need: MUS | Đàn thùng quay tay chơi thiếu nốt
+## HỒI 1 | Mai có hàng | Hàng người, luật của hàng người, và bức tường
+### 1 | Mười hai mét | Trước tiệm Vogel | 4 giờ sáng, tháng Hai 1917 | 95s | máy lia hết hàng rồi quay về
+Ý: Hàng người đã có từ trước khi có lý do.
+Hình: Phố đen, một ngọn đèn đường. Người đứng thành hàng, lưng dán vào tường gạch. Tuyết trên vỉa hè chỗ nào cũng trắng, trừ một vệt dài sát chân tường tiệm.
+Âm: Dậm chân cả hàng thành nhịp.
+Shot: WS phố và hàng người; ECU vệt tuyết tan; MS những cái lưng dán tường
+Emil: Chỗ số bốn, số chín cho thuê. Mười xu một giờ. Số chín có hơi đèn.
+Trude: Hôm nay bán gì?
+Emil: Chưa biết. Biết thì đắt hơn.
+### 2 | Tấm biển nhỏ | Cửa tiệm | 6 giờ | 80s | chuông cửa rung
+Ý: Bà Vogel ra treo biển "Mai có hàng" y như hôm qua.
+Hình: Cửa hé, hai ngón tay quấn vải treo tấm biển, cửa đóng. Cả hàng ngả người theo khe cửa để ngửi.
+Âm: Chuông cửa, then sắt, rồi một tiếng thở dài tập thể.
+Shot: CU tấm biển; MS cả hàng ngả người; MCU Thầy Pohl ghi sổ
+Bà Vogel: Mai có hàng.
+Thầy Pohl: Hôm qua bà cũng bảo mai.
+Bà Vogel: Thì hôm nay là mai của hôm qua. Mai là mai.
+Thầy Pohl: Ngày thứ mười bảy. Bà ấy đúng ngữ pháp.
+### 3 | Sao chưa ai về | Vỉa hè | 6 giờ 30 | 85s | người dịch vào một chỗ
+Ý: Không có hàng mà không ai về. Trude là người đầu tiên nói ra: tường ấm.
+Hình: Trude áp lưng con vào gạch. Đứa bé thôi khóc. Người bên cạnh lặng lẽ làm theo. Hơi ấm lung linh như mặt nước.
+Âm: Tiếng khóc trẻ dừng, để lộ sự im.
+Shot: CU bàn tay đặt lên gạch; MCU Trude; WS cả hàng áp lưng
+Trude: Nó ấm.
+Bà Lindt: Cái gì ấm?
+Trude: Tường. Đặt tay bà vào đây. Tháo găng ra.
+Bà Lindt: Lạy Chúa. Bà ta có than.
+### 4 | Nhà có than | Vỉa hè | trưa cùng ngày | 80s | xe củ cải lăn qua
+Ý: Tin đồn lớn lên theo hàng người, từ đầu hàng là than, tới cuối hàng là cả một con lợn.
+Hình: Máy lia dọc hàng, mỗi người ghé tai người sau. Trên mỗi đầu hiện một bóng phỏng đoán to hơn.
+Âm: Thì thầm chuyền đi, mỗi lần một to.
+Shot: tracking dọc hàng; VFX bóng than, bơ, giăm bông, con lợn; MCU Jakob cuối hàng
+ĐÁM ĐÔNG: Có than. Có bơ. Có giăm bông treo trần.
+Jakob: Có lợn sống. Ban đêm nó đứng dựa tường cho ấm.
+ĐÁM ĐÔNG: Thật à?
+Jakob: Tôi nghe nó ngáy.
+### 5 | Luật của hàng | Vỉa hè | hôm sau, 5 giờ | 85s | cắt
+Ý: Hàng người có luật: ai ngất được giữ chỗ, ai chen thì xuống cuối, trẻ sơ sinh tính nửa người.
+Hình: Emil phát thẻ số như ông quan nhỏ. Bà Lindt sai người giữ chỗ, bị cả hàng nhìn.
+Âm: Thẻ gỗ lách cách.
+Shot: MS Emil phát thẻ; CU dây thẻ; MCU Bà Lindt
+Emil: Bế con dưới một tuổi: nửa chỗ. Quá một tuổi: hết nửa.
+Bà Lindt: Cháu tính tiền chỗ cho chị ấy à?
+Emil: Chị ấy cho con khóc. Có khóc thì cảnh sát không đuổi. Huề.
+### 6 | Người mới về | Vỉa hè | chiều | 90s | bóng xe điện quét qua
+Ý: Jakob không xếp hàng mua gì. Anh đến vì ở nhà không ai nói chuyện.
+Hình: Anh đứng cuối hàng, nhường chỗ mỗi lần tới lượt, rồi lại xuống cuối. Thầy Pohl phát hiện qua cuốn sổ.
+Âm: Xe điện, đàn thùng thiếu nốt.
+Shot: MS Jakob lùi xuống cuối; ECU trang sổ của thầy Pohl; MCU hai người
+Thầy Pohl: Cậu có biết cậu chưa bao giờ tới cửa không?
+Jakob: Tới cửa thì phải về nhà.
+Thầy Pohl: Hàng này toán học rất lạ. Có người muốn đứng xa cửa hơn.
+### 7 | Chữ N | Mặt tiền tiệm | sáng sau đêm tuyết | 75s | tuyết rơi thay chỗ chữ
+Ý: Biển hiệu mất một chữ. Ai cũng cho là trộm.
+Hình: KOLONIALWARE VOGEL. Chữ N để lại một hình trắng trên gỗ. Cảnh sát Krause ngước nhìn, giày há mõm.
+Âm: Gió qua khe chữ.
+Shot: WS biển hiệu mất chữ; MCU Krause; CU giày thủng
+Cảnh sát Krause: Ai lại đi ăn trộm chữ N?
+Emil: Người thiếu củi.
+Cảnh sát Krause: Chữ ấy có mỗi ba thanh.
+Emil: Thế nên mai mất chữ E. Bốn thanh.
+### 8 | Củ cải | Trước tiệm | sáng, ngày thứ hai mươi | 100s | củ cải lăn qua khung
+Ý: Tiệm mở thật, đúng một lần. Có củ cải. Chia nhau trong trật tự, rồi thành cãi vã.
+Hình: Xe cút kít củ cải. Bà Vogel cân từng củ qua ô cửa hẹp, che không cho ai nhìn vào sau lưng bà.
+Âm: Cân, củ rơi vào giỏ như đá.
+Shot: MS ô cửa hẹp; CU bà Vogel che lưng; WS hàng người vỡ trật tự rồi dựng lại
+Trude: Sau lưng bà có gì mà che?
+Bà Vogel: Có tường.
+Trude: Tường bà ấm nhỉ.
+Bà Vogel: Hai cân mốt. Người sau.
+## HỒI 2 | Tiếng gỗ sau tường | Nghi ngờ thành đơn, đơn thành chữ ký
+### 9 | Đêm thứ hai mươi hai | Vỉa hè | đêm rét nhất | 95s | hơi thở phủ kính
+Ý: Rét đến mức người ta không về ngủ mà ngủ đứng ở tường. Hàng người thành một căn nhà dài.
+Hình: Người dựa vào người, dựa vào gạch. Emil ngủ giữa thầy Pohl và Jakob. Tuyết rơi mà tới gần tường thì tan.
+Âm: Ngáy, răng va, trong tường có tiếng rắc rất khẽ.
+Shot: WS dãy người ngủ đứng; CU tuyết tan giữa không trung; MCU Emil mở mắt nghe
+Emil: Trong tường có người bẻ củi.
+Thầy Pohl: Ngủ đi. Trong tường nhà ai cũng có người bẻ cái gì đó.
+### 10 | Lá đơn | Vỉa hè | sáng | 90s | chữ ký nối nhau
+Ý: Bà Lindt đọc lá đơn tố bà Vogel găm hàng. Ai cũng ngại, rồi ai cũng ký.
+Hình: Tờ đơn chuyền dọc hàng. Bút chì buộc dây của thầy Pohl đi theo. Người ta kê đơn lên chính bức tường ấm mà ký.
+Âm: Bút chì trên giấy, giấy trên gạch.
+Shot: ECU chữ ký trên nền gạch; tracking theo tờ đơn; MCU Trude do dự
+Bà Lindt: Tôi không ghét gì bà ấy. Tôi chỉ muốn công bằng.
+Jakob: Công bằng là cái gì? Có cân được không?
+Trude: Con tôi ấm nhờ bà ấy.
+Bà Lindt: Con chị ấm nhờ than của tất cả chúng ta.
+### 11 | Người không ký | Vỉa hè | tiếp theo | 85s | tờ đơn dừng lại
+Ý: Emil không ký vì không biết viết. Rồi cậu nói một điều không ai để tâm.
+Hình: Emil trả lại đơn, móc ra một mảnh gỗ sơn đỏ nhặt ở cống: một góc chữ.
+Âm: Nước tuyết chảy trong cống.
+Shot: CU mảnh gỗ sơn; MCU Emil; MS người lớn quay đi
+Emil: Cái này trôi từ cống nhà bà ấy ra. Gỗ kệ. Kệ để hàng.
+Bà Lindt: Trẻ con thì biết gì về hàng.
+Emil: Cháu bán chỗ xếp hàng. Cháu biết chứ. Không ai đốt kệ khi còn hàng.
+### 12 | Trude vào trong | Khe cửa tiệm | nửa đêm | 110s | cửa khép, tối
+Ý: Con Trude sốt. Bà Vogel mở cửa, cho vào một bước, đúng một bước, và chìa cho cô cái áo lông của người chết.
+Hình: Khe cửa hẹp, chỉ thấy một dải bên trong: bóng tối, quầng đỏ. Bà Vogel chắn. Áo lông đàn ông.
+Âm: Con ho. Phía trong vang như phòng trống, lần đầu ta nghe độ vang ấy.
+Shot: MS khe cửa; CU cái áo; MCU Trude lắng nghe tiếng vang
+Bà Vogel: Quấn nó vào. Của ông nhà tôi. Ông ấy không cần nữa.
+Trude: Sao trong nhà bà vang thế?
+Bà Vogel: Nhà cũ nó vang.
+Trude: Tôi có ký một tờ giấy.
+Bà Vogel: Tôi biết. Kê vào tường nhà tôi, tôi nghe từng chữ.
+### 13 | Rút tên | Vỉa hè | sáng hôm sau | 85s | tờ đơn gió cuốn
+Ý: Trude đòi gạch tên mình. Đơn đã nộp rồi.
+Hình: Trude chặn bà Lindt, đứa bé quấn áo lông. Bà Lindt lần đầu không đeo găng, tay nứt nẻ.
+Âm: Gió, đàn thùng.
+Shot: MS hai người; CU tay nứt nẻ của bà Lindt; MCU Trude
+Trude: Gạch tên tôi đi.
+Bà Lindt: Nộp hôm qua rồi. Họ khen đơn viết sạch.
+Trude: Nhà bà hết than từ bao giờ?
+Bà Lindt: Từ Giáng sinh. Đừng nói với ai.
+### 14 | Đoàn nhạc đi qua | Vỉa hè | cuối tháng Hai | 80s | cờ rủ vì ướt
+Ý: Loa phường kêu gọi kiên cường. Hàng người dậm chân theo nhịp mà không ai hát.
+Hình: Đoàn nhạc đi ngang, giấy hoa rơi lên củ cải. Jakob giơ tay chào bằng tay áo trống.
+Âm: Kèn đồng hụt hơi vì nhạc công đói.
+Shot: WS đoàn nhạc; MCU Jakob; CU giấy hoa trên củ cải
+ĐÁM ĐÔNG: Hãy chịu đựng thêm một mùa!
+Thầy Pohl: Mùa nào? Họ quên chia động từ.
+Jakob: Tôi chịu thay một tay rồi. Ai chịu thay tay kia?
+### 15 | Còn hai chữ | Mặt tiền tiệm | giữa tháng Ba | 80s | chữ rụng theo ngày
+Ý: Biển hiệu cứ mất chữ, và tường cứ ấm. Emil nhìn từ chữ sang tường.
+Hình: Chuỗi ngày: KOLONIALWARE, KOLONIAL, KOLO, KO. Trên cùng một khung, tuyết dày rồi mỏng.
+Âm: Mỗi chữ mất là một tiếng rắc.
+Shot: WS cố định mặt tiền; ECU vết trắng chỗ chữ cũ; MCU Emil
+Emil: Mười một chữ rồi. Mỗi chữ ấm được một đêm.
+Thầy Pohl: Cháu vừa nói gì?
+Emil: Cháu đếm thôi. Thầy dạy đếm mà.
+### 16 | Cảnh sát có giấy | Trước cửa tiệm | sáng cuối tháng Ba | 100s | tiếng gõ cửa ba lần
+Ý: Krause tới với lệnh khám. Cả hàng im. Ai cũng muốn thấy và ai cũng muốn về.
+Hình: Krause đứng thẳng, tay cầm giấy run vì đói. Hàng người thôi dậm chân, lần đầu.
+Âm: Khi tiếng dậm chân tắt, phố nghe như chết.
+Shot: WS hàng người đứng im; CU tờ lệnh; MCU Trude chen lên
+Cảnh sát Krause: Bà Vogel, mở cửa. Có đơn bốn mươi mốt chữ ký.
+Trude: Bốn mươi. Tôi rút rồi.
+Cảnh sát Krause: Bốn mươi mốt có cả vợ tôi.
+### 17 | Bên kia bức tường | Trong tiệm Vogel | tiếp theo | 125s | máy đi xuyên tường
+Ý: Trong tiệm không có gì. Không kệ, không quầy, không ghế. Chỉ một cái lò con kê áp vào vách phía đường.
+Hình: Máy đi từ hàng người xuyên qua gạch vào trong. Giấy dán tường còn in hình những cái kệ. Bà Vogel ngồi trên sàn, áo khoác, bên lò. Giường bà kê ở tường phía sau, đóng băng.
+Âm: Phòng trống vang tiếng giày Krause. Lửa nhỏ.
+Shot: CAM xuyên tường; WS phòng trống; CU lò áp vách; MCU Krause bỏ mũ
+Cảnh sát Krause: Hàng đâu?
+Bà Vogel: Đứng ngoài kia. Ông vừa đi qua đấy.
+Cảnh sát Krause: Sao bà không kê lò cạnh giường?
+Bà Vogel: Giường tôi có mỗi một người.
+## HỒI 3 | Tiệm không bán gì | Hàng người quyết định có xếp tiếp hay không
+### 18 | Ra nói với họ | Bậc cửa tiệm | tiếp theo | 105s | chuông cửa không rung
+Ý: Krause ra ngoài, không biết báo cáo thế nào. Cửa để mở, cả hàng nhìn thấy khoảng trống.
+Hình: Từng người ghé nhìn rồi lùi ra. Bà Lindt đứng lâu nhất. Trên tường trong, dấu những cái kệ như cửa sổ ma.
+Âm: Không ai nói. Lửa trong lò kêu tách.
+Shot: WS cửa mở vào khoảng rỗng; MCU từng khuôn mặt; CU bàn tay bà Lindt chạm khung cửa
+Cảnh sát Krause: Không có gì. Tôi khám rồi. Không có gì cả.
+Bà Lindt: Thế sao bà ta cứ bảo mai có hàng?
+Thầy Pohl: Vì nếu bà ấy bảo hết, thì chúng ta về nhà.
+### 19 | Người viết đơn | Trong tiệm trống | chiều | 105s | ánh lửa trên hai khuôn mặt
+Ý: Bà Lindt vào xin lỗi mà không biết cách. Bà Vogel cũng không biết cách nhận.
+Hình: Hai người phụ nữ ngồi bệt bên lò. Bà Lindt đặt đôi găng lông vào lòng bà kia.
+Âm: Lửa. Bên ngoài, hàng người lại bắt đầu dậm chân.
+Shot: MS hai người bên lò; CU đôi găng; MCU Bà Vogel
+Bà Lindt: Đơn là tôi viết.
+Bà Vogel: Chữ đẹp. Chỗ "kính trình" hơi dài.
+Bà Lindt: Bà làm thế từ bao giờ?
+Bà Vogel: Từ hôm con Trude nín khóc. Trước đó tôi chỉ định sưởi cho mình.
+### 20 | Chữ cuối cùng | Mặt tiền tiệm | tối | 90s | thang dựng vào tường
+Ý: Hết củi. Chỉ còn tên Vogel. Emil trèo lên gỡ, Jakob giữ thang bằng một tay.
+Hình: Emil gỡ chữ V. Jakob ôm thang. Bà Vogel đứng dưới nhìn tên chồng mình đi xuống từng chữ.
+Âm: Đinh rút, gỗ kêu.
+Shot: MS Emil trên thang; CU chữ V trao tay; MCU Bà Vogel
+Emil: Tên bà cháu gỡ nhé?
+Bà Vogel: Tên ông ấy. Ông ấy hay chê nhà tối. Đốt đi cho sáng.
+Jakob: Còn chữ L thôi ạ.
+Bà Vogel: Giữ chữ L. Để người ta biết từng có một câu.
+### 21 | Mai ai mang gì | Vỉa hè | sáng hôm sau | 115s | tay chuyền tay
+Ý: Không còn hàng, không còn củi. Hàng người vẫn đến đúng bốn giờ. Mỗi người mang một mẩu gỗ.
+Hình: Máy lia dọc hàng như cảnh một. Lần này trong tay mỗi người: chân ghế, khung ảnh, guốc cũ, cái thước kẻ của thầy Pohl, nạng của Jakob. Chuyền từ cuối hàng lên cửa.
+Âm: Dậm chân lại thành nhịp. Đàn thùng đủ nốt lần đầu.
+Shot: tracking dọc hàng; CU từng món gỗ; MCU Bà Vogel nơi cửa
+Emil: Chỗ hôm nay miễn phí. Ai có gỗ.
+Thầy Pohl: Thước này đánh học trò hai mươi năm. Nên cho nó làm việc tốt.
+Bà Vogel: Mai có hàng.
+Trude: Hàng gì?
+Bà Vogel: Các người.
+### 22 | Báo cáo | Đồn cảnh sát, rồi vỉa hè | trưa | 85s | con dấu xuống
+Ý: Krause viết báo cáo: đã tịch thu toàn bộ số hàng phát hiện, số lượng không. Rồi ra đứng vào hàng.
+Hình: Bàn giấy đồn. Ông viết, gạch, viết. Cắt: ông đứng cuối hàng, tay cầm cái ghế đẩu của đồn, gãy sẵn.
+Âm: Bút, rồi dậm chân.
+Shot: ECU dòng báo cáo; MS Krause cuối hàng; CU ghế gãy
+Cảnh sát Krause: Tang vật: không. Đồng phạm: cả phố.
+Jakob: Ông đứng sau tôi. Mà tôi thì hay xuống cuối.
+### 23 | Bánh ít đi | Vỉa hè | ngày 16 tháng 4 | 95s | tờ yết thị rách góc
+Ý: Yết thị cắt khẩu phần bánh. Trời ấm lên. Hàng người sắp không cần tường nữa, và không biết đi đâu với chuyện đó.
+Hình: Tuyết tan hết, nắng nhạt. Người ta vẫn áp lưng vào gạch. Trude bế con, con bé giẫm chân được rồi.
+Âm: Chim sẻ, xa có tiếng người đi bộ rất đông kéo về trung tâm.
+Shot: ECU con số trên yết thị; WS hàng người trong nắng; MCU Trude
+ĐÁM ĐÔNG: Một nghìn ba trăm năm mươi gam. Một tuần.
+Thầy Pohl: Bữa nay cộng trừ gì cũng ra đói.
+Trude: Ở xưởng em họ sắp nghỉ việc cả loạt. Thầy đi không?
+Thầy Pohl: Đi thì xếp hàng mấy?
+### 24 | Mười hai mét, mùa xuân | Trước tiệm Vogel | cuối tháng Tư 1917 | 130s | máy lia hết phố rồi dừng ở chữ L
+Ý: Bà Vogel không mở cửa sáng nay. Hàng người đứng đợi. Rồi hiểu. Rồi không ai về.
+Hình: Bốn giờ sáng, tường lạnh. Emil đặt tay lên gạch, bỏ ra, đặt lại. Cậu quay lưng tựa vào tường. Từng người làm theo. Hơi người làm gạch ẩm lên. Trên biển còn chữ L.
+Âm: Không dậm chân. Cuối cùng chuông cửa rung vì gió.
+Shot: CU tay Emil trên gạch lạnh; WS cả hàng áp lưng vào tường; ECU chữ L
+Emil: Lạnh rồi.
+Trude: Đứng vào đây. Lát nữa nó ấm.
+Thầy Pohl: Về vật lý thì đúng.
+Jakob: Tôi đứng số mấy?
+Emil: Không có số. Hôm nay đứng thế thôi.

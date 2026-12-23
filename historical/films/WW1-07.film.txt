@@ -1,0 +1,250 @@
+# WW1-07 | Thợ mộc ở Bandō
+@logline: Người thợ mộc già Nhật Bản dựng sân khấu cho dàn nhạc tù binh Đức, giả vờ không biết chữ để khỏi phải đọc những mẩu giấy mà cậu học trò tù binh cứ dúi vào tay ông.
+@period: Mùa thu 1917 đến tháng Sáu 1918, vĩ thanh 1920
+@place: Trại tù binh Bandō và làng bên cạnh, tỉnh Tokushima, Nhật Bản
+@premise: Ông Genzō mất con trai ở Thanh Đảo năm 1914. Ba năm sau ông nhận việc đóng ghế và sàn diễn trong trại tù binh. Karl, một tù binh vụng về, xin học mộc. Hai người không chung tiếng nói, chỉ chung cái bào.
+@conflict: Karl có điều phải nói và tập viết tiếng Nhật chỉ để nói điều đó. Ông Genzō cứ lắc đầu bảo mình không biết chữ. Sân khấu càng gần xong thì cớ để im lặng càng cạn.
+@twist: Ông Genzō biết đọc. Ông đọc mẩu giấy đầu tiên ngay đêm đầu và biết Karl là người đã chôn con mình. Ông giả mù chữ vì chưa đủ sức nghe hết. Còn tấm gỗ khắc vạch chiều cao của con trai, ông đã lắp vào sàn sân khấu, đúng chỗ Karl đứng hát.
+@theme: Có những lời xin lỗi cần người nghe luyện tập lâu hơn người nói.
+@fiction: Có thật: trại Bandō, tù binh từ Thanh Đảo, buổi trình diễn trọn bản Giao hưởng số 9 ngày 1 tháng 6 năm 1918, triển lãm tháng 3 năm 1918, nhạc cụ tự chế, bè nữ do đàn ông hát, cách dân làng gọi tù binh là anh Đức. Hư cấu: Genzō, Karl, Tose, Hana, người lính gác, các mẩu giấy, tấm gỗ và sàn diễn trong phim. Trưởng trại có thật chỉ được nhắc bằng chức vụ, không có thoại.
+@char: Genzō | thợ mộc làng, 59 tuổi | thấp, chắc, khăn quấn trán, bút mực giắt tai, đi không ngẩng đầu | nam già, cụt, giọng khô như dăm bào
+@char: Karl | tù binh Đức, trước là thợ làm bánh, 26 tuổi | cao lêu nghêu, áo lính cũ, ngón tay to vụng | nam trẻ, ấm, tiếng Nhật ngắc ngứ
+@char: Tose | vợ ông Genzō | tạp dề chàm, lưng thẳng, luôn mang hai suất cơm | nữ lớn tuổi, nhẹ mà không né
+@char: Hana | cháu gái ông Genzō, 11 tuổi | tóc cắt ngang, guốc gỗ, tò mò tiếng Đức | trẻ con, liến thoắng
+@char: Mori | lính gác trẻ | mũ hơi rộng, súng gỗ khoác vai, hay gà gật | nam trẻ, ngượng nghịu
+@char: Weiss | tù binh chỉ huy dàn nhạc | râu dài, đũa nhịp gọt từ đũa ăn | nam trung niên, nóng, ám ảnh
+@char: Shinkichi | con trai ông Genzō, mất năm 1914 ở tuổi 21, chỉ hiện trong ký ức | bóng cao dần theo các vạch trên gỗ | nam trẻ, vui, xa
+@source: S1 | About Beethoven's Ninth in Naruto | Thành phố Naruto | https://www.city.naruto.lg.jp/contents/daiku/english/about.html | buổi trình diễn ngày 1 tháng 6 năm 1918, triển lãm tháng 3 năm 1918
+@source: S2 | Di tích trại tù binh Bandō | Thành phố Naruto | https://www.city.naruto.lg.jp/promotion/docs/2026041300051 | khoảng 4.700 tù binh từ Thanh Đảo, thời gian trại hoạt động, khoảng 1.000 người
+@source: S3 | Ninth Symphony, traditional culture | Tỉnh Tokushima | https://www.pref.tokushima.lg.jp/en/japanese/natural_culture/traditional_culture/ninth_symphony | dân làng gọi tù binh là anh Đức, giao lưu nghề
+@source: S4 | Bandō và bản Giao hưởng số 9 | JTB, cổng thông tin du lịch | https://tabi.jtb.or.jp/res/360027- | dàn nhạc 45 người, nhạc cụ thiếu thì tự chế, cầu đá
+@source: S5 | Nghiên cứu về buổi diễn số 9 tại Bandō | ASKA-R, kho lưu trữ học thuật | https://aska-r.repo.nii.ac.jp/record/7886/files/0036008201803001015.pdf | bè nữ do nam hát
+@fact: Khoảng 4.700 người Đức và đồng minh bị bắt ở Thanh Đảo được đưa về Nhật. | S2
+@fact: Trại Bandō mở từ tháng 4 năm 1917 đến tháng 4 năm 1920, giữ khoảng 1.000 người. | S2
+@fact: Ngày 1 tháng 6 năm 1918 tù binh ở đây trình diễn trọn vẹn Giao hưởng số 9 của Beethoven, được xem là lần đầu ở châu Á. | S1
+@fact: Tháng 3 năm 1918 có triển lãm đồ thủ công của tù binh mở cho dân vùng. | S1
+@fact: Dàn nhạc chừng 45 người, thiếu nhạc cụ thì tự làm. | S4
+@fact: Vì không có phụ nữ, các bè nữ do đàn ông hát. | S5
+@fact: Dân địa phương gọi tù binh một cách thân mật là anh Đức. | S3
+@need: CHR | Thợ mộc Nhật già khăn quấn trán, bút mực giắt tai
+@need: CHR | Tù binh Đức cao, áo lính cũ, tạp dề mộc
+@need: CHR | Dàn hợp xướng nam, có người đội khăn hát bè nữ
+@need: MOT | Bào gỗ hai tay kéo về phía mình kiểu Nhật
+@need: MOT | Ghép mộng, gõ nhẹ, vuốt mạch gỗ bằng ngón cái
+@need: BG | Xưởng mộc mở vách nhìn ra ruộng lúa
+@need: BG | Nhà gỗ dài trong trại, sân khấu dựng dở rồi hoàn chỉnh
+@need: BG | Bãi biển xám, gò cát và một cọc gỗ, trong ký ức
+@need: PRP | Tấm gỗ thông khắc vạch chiều cao một đứa trẻ
+@need: PRP | Túi bùa omamori vải đỏ sờn
+@need: PRP | Xấp giấy vụn viết chữ kana nguệch ngoạc
+@need: CAM | Cận bàn tay hai người trên cùng một thanh gỗ
+@need: SFX | Tiếng bào dài, vồ gỗ, guốc gỗ, dây đàn lên
+@need: MUS | Giai điệu Khải hoàn ca do vài nhạc cụ tự chế chơi, rồi dày dần
+## HỒI 1 | Mộng âm | Hai người học nhau bằng tay
+### 1 | Người đi chợ ngược | Đường làng trước cổng trại | sáng, tháng Mười 1917 | 90s | bánh xe kéo qua khung
+Ý: Dân làng bán trứng cho tù binh, tù binh bán bánh cho làng. Riêng ông Genzō đi qua mà không nhìn ai.
+Hình: Cổng trại mở, người vào ra tự nhiên. Ông Genzō kéo xe gỗ, mắt dán xuống đất. Một ổ bánh rơi lăn tới chân ông, ông bước qua.
+Âm: Guốc, tiếng rao lẫn lộn hai thứ tiếng.
+Shot: WS cổng trại đông; CU ổ bánh lăn; MCU Genzō không ngẩng
+Hana: Ông ơi, anh Đức chào ông.
+Genzō: Ông không nghe thấy.
+Hana: Anh ấy vẫy tay mà. Vẫy thì nghe làm gì.
+### 2 | Đơn đặt hàng | Văn phòng trại | tiếp theo | 85s | ngón tay điểm chỉ
+Ý: Trại đặt một sàn diễn và tám mươi ghế. Ông điểm chỉ, bảo không biết chữ.
+Hình: Tờ hợp đồng. Mori đọc hộ. Ông lăn ngón cái vào mực, trong khi trên tai giắt cây bút.
+Âm: Giấy, tiếng đàn dây lên lạc điệu ở xa.
+Shot: MS bàn giấy; ECU ngón cái điểm chỉ; CU cây bút trên tai
+Mori: Bác ký vào đây.
+Genzō: Tôi không biết chữ.
+Mori: Thế bác giắt bút làm gì?
+Genzō: Kẻ gỗ.
+### 3 | Người xin học | Xưởng dựng trong trại | sáng hôm sau | 95s | dăm bào bay
+Ý: Karl xin phụ việc. Anh bào ngược chiều kiểu Tây, làm xước thớ gỗ quý.
+Hình: Karl đẩy bào, Genzō kéo bào. Tấm gỗ hỏng một vệt. Ông già không quát, chỉ lấy tay anh đặt lại.
+Âm: Bào khựng xoẹt, rồi bào êm.
+Shot: ECU hai cách cầm bào; MS hai người; CU vệt xước
+Karl: Tôi, làm bánh. Muốn, học gỗ.
+Genzō: Gỗ không nở như bánh.
+Hana: Ông bảo anh kéo về, đừng đẩy đi.
+Karl: Kéo về. Vâng.
+### 4 | Mẩu giấy thứ nhất | Xưởng | chiều | 90s | giấy gấp làm tư
+Ý: Karl đưa một mẩu giấy viết chữ kana. Ông già lắc đầu, trả lại. Karl nhét vào túi đồ nghề của ông.
+Hình: Tay to chìa mẩu giấy bé. Ông chỉ vào mắt mình, xua. Trong tay Karl còn một vật vải đỏ, anh giấu đi.
+Âm: Gỗ kêu trong nắng.
+Shot: CU mẩu giấy; MCU Karl; CU vật đỏ trong nắm tay
+Karl: Đọc. Xin ông.
+Genzō: Không biết chữ.
+Karl: Nhờ cô bé?
+Genzō: Trẻ con không đọc giấy của người lớn.
+### 5 | Hai suất cơm | Nhà ông Genzō | tối | 95s | ngọn đèn vặn nhỏ
+Ý: Bà Tose vẫn dọn thừa một suất cơm từ ba năm nay. Đêm nay ông không ăn, ngồi quay lưng rất lâu.
+Hình: Ba bát cơm, hai người. Sau lưng ông, máy chỉ thấy vai ông và ánh đèn. Trên bàn thờ có một tấm ảnh úp.
+Âm: Dế, tiếng giấy rất khẽ mà người xem dễ bỏ qua.
+Shot: MS mâm cơm ba bát; WS lưng ông Genzō; MCU Tose nhìn lưng chồng
+Tose: Ông làm gì đấy?
+Genzō: Kẻ gỗ.
+Tose: Gỗ nào trong nhà?
+Genzō: Tắt đèn đi. Phí dầu.
+### 6 | Mộng đuôi én | Xưởng | tháng Mười Một | 100s | mộng khít vào nhau
+Ý: Karl học ghép mộng không đinh. Ông dạy bằng cách cho anh tháo ra lắp lại cả buổi.
+Hình: Hai mảnh gỗ khít nhau như hai bàn tay. Karl làm hụt năm lần. Lần thứ sáu nghe một tiếng cụp nhỏ, cả hai cùng ngẩng.
+Âm: Tiếng cụp. Weiss ngoài sân gào nhịp.
+Shot: ECU mộng gỗ; MCU Karl nín thở; MCU Genzō gật rất nhỏ
+Karl: Không đinh?
+Genzō: Đinh thì gỉ. Hai miếng này phải tự muốn ở với nhau.
+Weiss: Ai gõ sai nhịp đấy!
+Genzō: Bảo ông râu là gỗ đúng, ông ấy sai.
+### 7 | Dàn nhạc thiếu | Nhà gỗ dài trong trại | tối | 85s | que đàn khựng
+Ý: Dàn nhạc thiếu nhạc cụ, thiếu nhạc công, thiếu cả phụ nữ để hát. Weiss vẫn đòi chơi bản khó nhất.
+Hình: Đàn tự đóng từ thùng gỗ. Vài anh lính to con tập hát giọng nữ, quấn khăn cho nhập vai.
+Âm: Khải hoàn ca vỡ vụn, buồn cười.
+Shot: WS dàn nhạc lộn xộn; CU đàn đóng từ thùng; MCU Weiss
+Weiss: Bản số chín. Trọn bốn chương.
+Karl: Ta có tám mươi người hát và không ai là phụ nữ.
+Weiss: Thì cao giọng lên. Nghĩ tới lúc các anh thấy chuột.
+### 8 | Hana học tiếng Đức | Bờ ruộng | sáng đông | 80s | bước nhảy lò cò
+Ý: Hana dạy Karl chữ kana, tò mò anh cứ hỏi đi hỏi lại đúng vài chữ: con trai, cát, xin lỗi.
+Hình: Chữ vẽ trên đất bằng que. Hana xóa chữ xin lỗi, bảo anh viết sai, anh viết lại.
+Âm: Quạ, guốc.
+Shot: MS hai người ngồi xổm; ECU chữ trên đất; MCU Hana
+Hana: Anh viết cho ai mà lắm xin lỗi thế?
+Karl: Cho một người không đọc.
+Hana: Thế viết làm gì?
+Karl: Tập. Để hôm nào nói được.
+## HỒI 2 | Mộng ẩn | Mẩu giấy đầy lên, sàn diễn thành hình, và ta bắt đầu ngờ ông già
+### 9 | Hộp đinh | Xưởng | giữa đông | 85s | nắp hộp đóng
+Ý: Mười mấy mẩu giấy nằm trong hộp đồ nghề của ông. Ông không vứt đi mẩu nào.
+Hình: Hộp gỗ, giấy gấp tư xếp ngay ngắn theo hàng như dăm gỗ quý. Karl tình cờ thấy, mừng rồi buồn.
+Âm: Gió qua khe ván.
+Shot: ECU hộp giấy; MCU Karl; MS Genzō quay lại
+Karl: Ông giữ?
+Genzō: Giấy để nhóm lửa.
+Karl: Hôm nay rét. Sao không nhóm?
+Genzō: Chưa đủ rét.
+### 10 | Bãi cát | Ký ức của Karl | Thanh Đảo, tháng Mười Một 1914 | 110s | cát bay lấp khung
+Ý: Karl nhớ cái đêm sau trận đánh. Anh và mấy người nữa được giao chôn cất. Một người lính Nhật trẻ, túi bùa đỏ.
+Hình: Không thấy trận đánh. Chỉ có bãi cát, bóng người xúc đất, cọc gỗ. Bàn tay nhặt túi bùa đỏ, định đặt lại, rồi giữ.
+Âm: Sóng, xẻng, tiếng thở trắng.
+Shot: WS bãi cát xám; CU túi bùa đỏ; MCU Karl trẻ hơn
+Karl: Trong túi có tên. Tôi không đọc được.
+KỂ: Anh hỏi ba người phiên dịch, mất hai năm, mới biết cái tên ấy đọc là gì.
+### 11 | Ông già đo sàn | Nhà gỗ dài | tháng Hai 1918 | 85s | dây mực bật
+Ý: Karl vẽ kiểu sàn diễn, ông Genzō đổi một tấm ván mà không nói vì sao.
+Hình: Dây mực bật thành đường đen thẳng. Ông đánh dấu một tấm ở hàng đầu, dấu tròn nhỏ. Karl hỏi, ông che bằng chân.
+Âm: Dây mực đánh tách.
+Shot: ECU đường mực; CU dấu tròn; MCU Genzō
+Karl: Tấm này để gỗ gì?
+Genzō: Thông.
+Karl: Hết thông rồi, bác bảo hôm qua.
+Genzō: Tôi nhớ ra còn một tấm.
+### 12 | Triển lãm | Công hội đường | tháng Ba 1918 | 100s | đám đông tách ra
+Ý: Tù binh trưng đồ tự làm, dân cả vùng kéo tới xem. Karl trưng cái hộp mộng đầu tiên. Bà Tose cầm lên và ngửi thấy mùi nhà mình.
+Hình: Gian hàng bánh, đồ gỗ, tranh. Cái hộp nhỏ không đinh. Bà Tose tháo ra lắp lại đúng cách chồng bà hay làm.
+Âm: Đông vui, đồng xu, đàn.
+Shot: WS triển lãm đông; ECU tay Tose tháo mộng; MCU Karl
+Tose: Cái này ai dạy anh?
+Karl: Ông Genzō. Ông ấy nói tôi ngu.
+Tose: Ông ấy chỉ nói thế với một người nữa thôi.
+### 13 | Mùa bánh | Nhà ông Genzō | tối | 95s | bát thứ ba
+Ý: Bà Tose mời Karl ăn cơm. Bát thứ ba lần đầu có người ngồi trước nó.
+Hình: Karl gập chân không nổi, đụng đầu xà. Ông Genzō không nhìn. Hana cười. Bàn thờ có tấm ảnh úp.
+Âm: Bát đũa. Có một nhịp im khi Karl thấy bàn thờ.
+Shot: MS bốn người quanh mâm; CU tấm ảnh úp; MCU Karl
+Karl: Người trong ảnh?
+Tose: Con trai.
+Karl: Sao để úp?
+Genzō: Nó ngủ ngáy.
+### 14 | Vạch trên cột | Nhà kho sau nhà | đêm | 100s | ngọn đèn lia theo gỗ
+Ý: Người xem thấy ông Genzō dỡ một tấm ván ở khung cửa cũ: trên đó có vạch từng tuổi của một đứa trẻ.
+Hình: Các vạch: ba tuổi, năm, tám, mười hai, mười chín. Bóng đứa trẻ lớn dần theo đèn. Ông dỡ ván thật chậm.
+Âm: Đinh cũ rên. Giọng một thanh niên cười rất xa.
+Shot: ECU các vạch; VFX bóng đứa trẻ lớn dần; MCU Genzō
+Shinkichi: Bố đo gian, con cao hơn thế!
+Genzō: Đứng yên thì mới đo được.
+### 15 | Chữ của ông | Nhà ông Genzō | khuya | 110s | giọt mực lan
+Ý: Bà Tose thức dậy thấy chồng viết. Ta hiểu ra: ông biết chữ, biết từ đầu.
+Hình: Ông Genzō ngồi trước hộp đinh, các mẩu giấy trải ra theo thứ tự, sửa lỗi kana bằng bút đỏ như thầy giáo. Mẩu đầu tiên đã mòn vì đọc.
+Âm: Bút lông. Rồi không gì cả.
+Shot: ECU nét sửa đỏ; ECU mẩu giấy mòn; MCU Tose nơi cửa
+Tose: Ông đọc từ bao giờ?
+Genzō: Đêm đầu.
+Tose: Ông biết nó là ai mà vẫn dạy?
+Genzō: Tôi định dạy một buổi cho biết mặt. Rồi nó làm hỏng gỗ. Thế là phải dạy tiếp.
+### 16 | Giấy viết gì | Nhà ông Genzō | tiếp theo | 95s | mẩu giấy gấp lại
+Ý: Bà Tose bắt ông đọc to mẩu đầu tiên. Ông đọc được nửa.
+Hình: Chữ kana to như trẻ con viết. Mực chỗ đậm chỗ nhạt.
+Âm: Giọng ông khô, từng tiếng.
+Shot: ECU mẩu giấy; MCU Genzō; MCU Tose
+Genzō: Tôi chôn con ông. Tôi có che mặt cho anh ấy. Tôi không biết có phải tôi đã...
+Tose: Đã gì?
+Genzō: Hết giấy. Mẩu nào nó cũng dừng ở đấy.
+### 17 | Cãi nhau vì một tấm ghế | Xưởng | tháng Tư | 90s | cái vồ rơi
+Ý: Ông Genzō gắt Karl vô cớ vì một cái ghế lệch. Karl lần đầu cãi lại, bằng tiếng Đức.
+Hình: Hai người hai thứ tiếng quát nhau quanh cái ghế ba chân. Mori tỉnh ngủ, không biết đứng về phe nào.
+Âm: Vồ rơi. Im. Dàn nhạc ngoài kia đánh đúng một câu rồi lạc.
+Shot: MS hai người cãi nhau; CU ghế ba chân; MCU Mori
+Karl: Ông cứ nói ngu ngu, ông biết tôi viết mấy trăm lần không!
+Genzō: Hơn trăm mười bảy.
+Mori: Ơ, bác nghe được tiếng Đức à?
+Genzō: Nghe được tiếng cái ghế nó lệch.
+### 18 | Bốn chân ghế | Xưởng | chiều | 85s | chân ghế chạm sàn, hết kênh
+Ý: Karl nghĩ mãi con số trăm mười bảy. Anh đếm lại giấy trong hộp: đúng một trăm mười bảy.
+Hình: Karl đếm giấy. Trên từng mẩu có vết mực đỏ rất nhỏ ở chỗ anh viết sai. Anh ngồi xuống sàn.
+Âm: Tiếng thở. Mưa bắt đầu.
+Shot: ECU vết mực đỏ; MCU Karl; WS xưởng mưa
+Karl: Ông ấy sửa lỗi.
+Hana: Cháu biết mà. Chữ đỏ ấy là chữ ông cháu. Cháu tưởng anh biết rồi.
+## HỒI 3 | Sàn diễn | Đứng lên đúng chỗ
+### 19 | Hai người biết cả | Xưởng | tháng Năm | 100s | dăm bào rơi chậm
+Ý: Từ hôm ấy hai người đều biết người kia biết. Không ai nói. Bào gỗ êm hơn.
+Hình: Một thanh gỗ dài, hai người hai đầu, cùng kéo. Karl không đưa giấy nữa. Ông Genzō chìa tay như đòi, rồi rút lại.
+Âm: Tiếng bào dài nhất phim.
+Shot: WS thanh gỗ và hai người; ECU hai bàn tay; MCU Genzō
+Genzō: Hôm nay không có giấy?
+Karl: Hết giấy rồi.
+Genzō: Ừ. Còn gỗ thì vẫn còn.
+### 20 | Lắp tấm cuối | Sàn diễn | đêm trước buổi diễn | 105s | vồ gõ ba tiếng
+Ý: Ông Genzō lắp tấm thông có vạch, mặt vạch úp xuống. Karl giữ đầu kia, thấy và hiểu.
+Hình: Đèn dầu dưới sàn. Các vạch tuổi đi qua ngón tay Karl. Vạch cuối ngang tầm ngực anh.
+Âm: Mộng cụp một tiếng. Không ai thở.
+Shot: ECU ngón tay qua các vạch; MCU Karl; MCU Genzō nằm dưới sàn
+Karl: Đây là...
+Genzō: Thông già. Chịu lực tốt.
+Karl: Tôi đứng chỗ khác.
+Genzō: Đứng đúng dấu tròn. Tôi đo rồi.
+### 21 | Trả bùa | Sàn diễn | tiếp theo | 110s | hai cái bóng dưới gầm sàn
+Ý: Karl nói nốt câu mà mẩu giấy nào cũng bỏ dở. Ông Genzō cũng nói nốt câu của mình.
+Hình: Hai người nằm nghiêng dưới gầm sàn, đèn ở giữa, túi bùa đỏ đặt cạnh. Không ai nhìn ai.
+Âm: Ếch ngoài ruộng. Rất gần.
+Shot: MS dưới gầm sàn; CU túi bùa; MCU từng người
+Karl: Tôi không biết có phải tôi không. Đêm ấy tối. Ai cũng sợ.
+Genzō: Tôi cũng không biết tôi dạy anh, hay tôi canh anh.
+Karl: Bây giờ thì sao?
+Genzō: Bây giờ anh bào được rồi.
+### 22 | Ngày mùng một tháng Sáu | Nhà gỗ dài | chiều | 120s | tay vung nhịp
+Ý: Buổi diễn. Đàn thùng gỗ, đàn ông hát giọng nữ. Nực cười, rồi không ai cười nữa.
+Hình: Người chật nhà. Weiss vung cái đũa ăn. Karl đứng đúng dấu tròn. Ông Genzō đứng ngoài cửa, nhìn chân Karl chứ không nhìn mặt.
+Âm: Khải hoàn ca, thiếu nhạc cụ mà đủ người. Tới câu cao thì lạc, rồi cả đội kéo lại.
+Shot: WS sân khấu; CU đôi giày trên dấu tròn; MCU Genzō
+Tose: Vào trong đi ông.
+Genzō: Tôi nghe sàn. Nó không kêu.
+Tose: Thế là tốt?
+Genzō: Nó chịu được.
+### 23 | Tấm ảnh dựng lên | Nhà ông Genzō | đêm | 95s | nến thắp
+Ý: Ông Genzō dựng tấm ảnh lên. Đặt túi bùa cạnh. Mẩu giấy trắng: ông viết trả Karl một mẩu, lần đầu.
+Hình: Khuôn mặt chàng trai cười trong ảnh, chỉ là vài nét. Ông mài mực. Bà Tose cất bớt một bát, rồi lại lấy ra.
+Âm: Mực mài đều.
+Shot: CU tấm ảnh; ECU bút lông; MCU Tose
+Tose: Ông viết gì cho nó?
+Genzō: Chỗ này sai chính tả.
+Tose: Một trăm mười bảy tờ, ông trả đúng một dòng?
+Genzō: Nó đọc chậm.
+### 24 | Tháo sàn | Trại Bandō | mùa xuân 1920 | 130s | cổng trại trống
+Ý: Trại đóng. Sàn diễn được tháo ra bán gỗ. Karl đã lên tàu, để lại một cái hộp. Ông Genzō rút tấm thông: bên cạnh vạch cuối có một vạch mới.
+Hình: Cổng mở, nhà trống. Vạch mới cao hơn vạch mười chín tuổi cả gang tay, bên cạnh là chữ kana đúng chính tả. Trong hộp mộng không đinh có một ổ bánh khô.
+Âm: Gỗ tháo ra, từng tiếng cụp ngược. Có ai huýt câu Khải hoàn ca ngoài ruộng, lạc nhịp.
+Shot: ECU vạch mới; WS trại trống và ruộng lúa; MCU Genzō ngẩng đầu, lần đầu nhìn thẳng ra xa
+Hana: Ông ơi, anh ấy khắc gì đấy?
+Genzō: Karl, hai mươi tám tuổi.
+Hana: Ông biết đọc à?
+Genzō: Mới học.
