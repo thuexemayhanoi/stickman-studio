@@ -216,3 +216,23 @@ Mọi bản co giãn theo `t1 - t0`: đoạn giữa lặp với biến thể kh�
 | HC-MUS-018 | Mở phim | khoảng 40 s | không | tựa phim, mọi thời kỳ |
 | HC-MUS-019 | Căng thấp | khoảng 60 s | giữa | nghi ngờ, chờ đợi, mọi thời kỳ |
 | HC-MUS-020 | Khoảng lặng có nền | khoảng 60 s | giữa | gần như im, chỉ còn hơi nhạc |
+| HC-MUS-021 | Chủ đề hàng người, đàn cầm và trống da nhỏ | khoảng 85 s | giữa | CQ-01; phần đầu một đàn, mỗi lượt thêm một người chơi lại câu ấy |
+| HC-MUS-022 | Khúc chuông về nhà, giai điệu hai tiếng | khoảng 63 s | giữa | CQ-02; dùng cho cảnh ấm, cảnh mất; câu đầu chỉ có chuông |
+| HC-MUS-023 | Khúc đi bộ bốn trăm cây số, trống tay và sáo | khoảng 55 s | giữa | CQ-03, đoạn đi đường |
+| HC-MUS-024 | Bài hò chuyền sọt, dày dần theo từng đời người | khoảng 50 s | giữa | CQ-04; muốn nghe đủ năm lớp người cần cue từ 40 giây |
+| HC-MUS-025 | Khúc hài chợ, phách tre và sáo ngắn | khoảng 55 s | giữa | CQ-05, cảnh chợ và mặc cả |
+| HC-MUS-026 | Khúc điều tra, đàn trầm và gõ gỗ | khoảng 53 s | giữa | CQ-06, dưới lời thoại điều tra; câu cuối sáng ra |
+| HC-MUS-027 | Khúc chờ đợi, trống da và sáo trúc nhát gừng | khoảng 90 s | giữa | CQ-07; bốn câu đầu rất thưa cho cảnh chờ, hai câu sau cho trú mưa |
+| HC-MUS-028 | Khúc ma đêm chuyển thành khúc chèo đưa linh | khoảng 71 s | giữa | MED-01; nửa đầu ma đêm, nửa sau đưa linh, cần cue từ 60 giây để có cả hai |
+| HC-MUS-029 | Khúc bữa cơm, đàn đáy một dây, chơi ngược rồi xuôi | khoảng 63 s | giữa | MED-02; bốn câu đầu chơi ngược, bốn câu sau xuôi, cue ngắn chỉ nghe chiều ngược |
+| HC-MUS-030 | Khúc Dan-no-ura cho tì bà và biển | khoảng 62 s | giữa | MED-03; có sóng biển sẵn trong nhạc, đừng chồng thêm nền sóng to |
+| HC-MUS-031 | Khúc đàn oud cho xe sách, thêm bè theo từng cuốn | khoảng 47 s | giữa | MED-04, xe sách đi đường; đủ bè cần cue từ 40 giây |
+| HC-MUS-032 | Khúc đoàn lạc đà, đàn ngoni và trống bầu | khoảng 66 s | giữa | MED-05, đoàn lạc đà |
+| HC-MUS-033 | Một chủ đề, ba cách hòa âm | khoảng 62 s | giữa | MED-06; mỗi cách hòa âm một câu 15 giây |
+| HC-MUS-034 | Đàn gusli, một điệu bốn cách kể | khoảng 56 s | giữa | MED-07; mỗi cách kể một câu 10 giây |
+| HC-MUS-035 | Đàn vielle và sáo gỗ, điệu nhảy chậm thành điệu ru | khoảng 60 s | giữa | MED-08; ba câu đầu nhảy, hai câu sau ru |
+| HC-MUS-036 | Kèn đám ma thổi chậm một mình, biến tấu thành bài ru | khoảng 74 s | giữa | WW1-01, độc tấu có khoảng im thật |
+| HC-MUS-037 | Nhị và phách nhẹ, dí dỏm, về sau chỉ còn phách | khoảng 49 s | giữa | WW1-02; hai câu đầu dí dỏm, rồi thưa dần, cuối chỉ còn phách |
+| HC-MUS-038 | Bài hát lao động nữ hợp xướng thì thầm, không nhạc cụ | khoảng 55 s | giữa | WW1-03, giọng ngân không lời |
+| HC-MUS-039 | Phong cầm Flanders và sáo trúc cùng một giai điệu | khoảng 55 s | giữa | WW1-04; dừng lửng ở nốt trước nốt cuối |
+| HC-MUS-040 | Đàn thùng quay tay chơi thiếu nốt | khoảng 45 s | giữa | WW1-05; câu kết là lần duy nhất đủ nốt |
