@@ -88,7 +88,8 @@ def vfx(a):
     if 'transition' in a.tags:
         img = skia.Image.open(str(registry.ROOT / f'previews/vfx/{a.id}.webp')).resize(96, 54, skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear))
         m = img.toarray(colorType=skia.kRGBA_8888_ColorType)[..., :3].astype(float).mean(axis=2)
-        return 'chuyển', m - m.mean()
+        o = [m[1:26, 1:47], m[1:26, 49:95], m[28:53, 1:47]]         # ô thứ tư của ảnh xem trước để trống, tính vào là báo trùng giả
+        return 'chuyển', np.array([q - q.mean() for q in o])
     dur, out = a.meta.get('dur', 3.), []
     for u in (.2, .5, .8):
         s = skia.Surface(480, 270)
@@ -100,7 +101,8 @@ def vfx(a):
         a(Pen(c, u * dur))
         m = s.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType)[..., :3].astype(float).mean(axis=2) - 118
         out.append(blur(np.abs(m), 2)[::4, ::4])
-    return 'hiệu ứng', np.array(out)
+    out = np.array(out)
+    return 'hiệu ứng', out - .8 * out.mean(axis=(1, 2), keepdims=True)      # lớp phủ kín khung: so chỗ đậm nhạt, giữ lại chút nền để hai màu phẳng vẫn tính là giống
 
 
 def corr_gap(p, q):
