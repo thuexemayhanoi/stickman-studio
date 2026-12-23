@@ -53,12 +53,12 @@ Hình: Cột kho cao, bao thóc chỉ còn một góc. Mặc bước vào, bụi
 Âm: Tiếng chân vang gấp đôi. Giọt nước rơi. Khoảng lặng dài trước khi Hứa nói.
 Shot: WS lòng kho, người nhỏ; OTS qua vai Hứa nhìn Mặc; MCU Mặc
 Quan Hứa: Cậu nghe thấy gì?
-Mặc: Tiếng chân con.
+Mặc: Dạ, tiếng chân con.
 Quan Hứa: Ta nghe thấy ba trăm thạch. Tháng trước, đi ở đây không có tiếng vang.
 Mặc: Vậy thẻ hôm nay ghi bao nhiêu, thưa quan?
 ### 3 | Nhát dao thừa | Gian khắc thẻ sau kho | đêm | 100s | mảnh vụn tre rơi thành tuyết
 Ý: Mặc chọn nói dối, và chọn một mình.
-Hình: Đèn mỡ, bóng dao phóng lên vách. Mặc khắc ba khía, dừng, rồi khắc thêm một khía sâu hơn. Tay kia giữ cổ tay đang run.
+Hình: Đèn mỡ, bóng dao phóng lên vách. Mặc khắc ba khía đều tay, dừng, rồi khắc thêm khía thứ tư. Dao trượt, khía ấy sâu và rộng gấp đôi, thớ tre nứt ra trắng. Cậu nhìn tấm thẻ, biết mình lỡ tay.
 Âm: Dao rít trên tre, tắt hẳn nhạc. Sau khía cuối chỉ còn hơi thở.
 Shot: ECU lưỡi dao và tre; MCU mặt Mặc nửa sáng; WS gian phòng nhỏ dưới mái kho
 Quan Hứa: Lệnh trên là giữ yên lòng dân. Không ai dạy ta giữ bằng cách nào.
@@ -66,12 +66,12 @@ Mặc: Ba trăm với ba nghìn chỉ hơn nhau một khía thôi quan ạ.
 Quan Hứa: Một khía ấy, sau này cậu trả bằng gì?
 ### 4 | Ba nghìn | Cổng kho phường Đông | sáng hôm sau | 85s | cắt trên tiếng cười đầu tiên
 Ý: Con số giả làm người ta thẳng lưng, Mặc vừa mừng vừa sợ.
-Hình: Thẻ mới treo lên. Tin truyền dọc hàng như gợn nước, từng cái lưng thẳng dậy. Bà Lựu nhìn thẻ lâu hơn mọi người một nhịp.
+Hình: Thẻ mới treo lên: ba khía nhỏ, một khía cuối toác sáng. Tin truyền dọc hàng như gợn nước, từng cái lưng thẳng dậy. Bà Lựu nhìn thẻ lâu hơn mọi người một nhịp.
 Âm: Tiếng thì thầm chuyền từ trái sang phải. Đàn cầm vào ba nốt.
 Shot: CU thẻ; WS hàng người thẳng dậy lần lượt; MCU bà Lựu nheo mắt
 ĐÁM ĐÔNG: Ba nghìn! Còn những ba nghìn!
 Bé Tảo: Ba nghìn là bao nhiêu hả chú?
-Mặc: Là... đếm đến mùa xuân chưa hết.
+Mặc: Là... đếm tới mùa xuân cũng chưa hết.
 Bà Lựu: Khắc đẹp đấy. Khía cuối hơi sâu tay.
 ### 5 | Hai cái bát | Nhà bà Lựu | chiều tối | 85s | tan vào đường chân trời Trường Bình
 Ý: Biết vì sao bà Lựu vẫn chờ.
@@ -115,9 +115,9 @@ Hình: Thẻ cũ xếp thành dãy. Mặc khắc hai hàng, một hàng số tre
 Âm: Que tính lách cách. Một nét hài nhẹ của sáo trầm.
 Shot: ECU hai hàng khía; MCU Mặc cau mày; TOP que tính rải
 Mặc: Nói dối cũng phải biết chia. Hôm nay bớt bốn mươi, mai bớt ba mươi tám.
-Quan Hứa: Còn số thật?
+Quan Hứa: Vậy còn con số thật?
 Mặc: Số thật mới lạ. Đáng lẽ hết từ mười hôm trước rồi quan ạ.
-Quan Hứa: Chuột nhà này chắc đem thóc đến.
+Quan Hứa: Có khi, chuột nó mang thóc đến cho ta.
 ### 10 | Trò gõ vách | Vách sau kho | chiều | 85s | nhịp gõ nối sang trống canh
 Ý: Tảo tìm ra tiếng rỗng, Mặc hoảng.
 Hình: Tảo áp tai vào vách, gõ que, nghe, gõ tiếp như chơi trống. Mặc chạy vòng ra, giữ que lại. Dưới chân vách có một khe nhỏ, gió lùa mấy sợi rơm.
@@ -203,15 +203,15 @@ Mặc: Bà con mắng con đi. Đừng mắng quan Hứa.
 Hình: Bà Lựu cúi xuống phủi tuyết trên vai cậu. Từng người trong hàng nói ngày mình biết, máy đi dọc hàng ngược với cảnh một. Khuyển nói sau cùng, nhìn đi chỗ khác.
 Âm: Giọng người thật gần, không nhạc. Đến câu của bà Lựu mới vào một nốt đàn.
 Shot: MCU bà Lựu ngang tầm Mặc; CU từng người; MS Khuyển gãi đầu; ECU mắt Mặc
-Bà Lựu: Biết rồi. Biết từ hôm cậu khắc cái khía sâu tay.
+Bà Lựu: Cả phường biết rồi. Biết từ hôm cậu khắc cái khía sâu tay.
 ĐÁM ĐÔNG: Tôi biết từ hôm thóc lẫn trấu. Tôi biết từ hôm thằng bé gõ vách.
 Mặc: Vậy... sao sáng nào bà con cũng đến?
 Bà Lựu: Sáng nào mở mắt ra cũng nghĩ, phải dậy, không thì thằng bé coi kho nó đứng một mình.
 Khuyển: Tôi thì biết sau cùng. Cho nên mới ầm lên. Xong bà ấy cấu tôi một cái, tôi hiểu.
 ### 20 | Chuột đem thóc đến | Vách sau kho | hồi tưởng nhiều đêm | 110s | bàn tay nối bàn tay
 Ý: Giải bài toán thóc vơi chậm.
-Hình: Đêm xanh. Bên khe vách Tảo tìm ra, từng bàn tay luồn nắm thóc trả lại. Bàn tay nhăn, bàn tay đeo vòng, bàn tay to của Khuyển phải bóp nhỏ mới lọt. Bên trong, Mặc ngủ gục cạnh que tính.
-Âm: Tiếng thóc rơi rào rào rất khẽ. Chủ đề hàng người đầy đủ lần đầu.
+Hình: Đêm xanh. Bên khe vách Tảo tìm ra, từng bàn tay luồn nắm thóc trả lại. Bàn tay nhăn, bàn tay đeo vòng, bàn tay to của Khuyển phải bóp nhỏ mới lọt. Bên trong, thúng thóc đầy dần, Mặc ngủ gục cạnh que tính. Bé Tảo rón rén vào thả một nắm, đưa ngón tay lên môi rồi nhìn cậu ngủ.
+Âm: Dứt lời kể mới tới tiếng thóc rơi, từng nắm một, nghe rõ. Chủ đề hàng người đầy đủ lần đầu.
 Shot: CU khe vách và những bàn tay; MS hàng người trong bóng tối; MCU Mặc ngủ
 KỂ: Mỗi sáng họ nhận nửa đấu. Mỗi đêm, ai còn cầm được, đem trả lại một nắm.
 Bé Tảo: Bà ơi, cho rồi lại lấy, lấy rồi lại cho, thế thì để làm gì?
