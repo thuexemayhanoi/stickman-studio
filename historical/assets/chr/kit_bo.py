@@ -13,6 +13,7 @@ from functools import lru_cache
 import skia
 
 from ...core import rig
+from ...core.draw import color
 
 
 @lru_cache(maxsize=64)
@@ -32,8 +33,8 @@ def _mau(ma, lay, k, vong):
     return out
 
 
-def _thay(g, S, ma, lay, n, nose, cao):
-    q, vong = S.p.get('kieu'), 0
+def _thay(g, S, ma, lay, n, nose, cao, ep=None):
+    q, vong = S.p.get('kieu') if ep is None else ep, 0
     if q is None:
         r = round(S.b['nose'] / nose, 9)
         i = 0 if r == 1. else _thu_tu(ma).get(r, 0)
@@ -46,9 +47,24 @@ def _thay(g, S, ma, lay, n, nose, cao):
     spec = _mau(ma, lay, k, vong)
     T = rig.solve(spec, S.p, S.x, S.y, S.f, S.h / (rig.H * cao))
     khung, d = sys._getframe(1).f_locals, g.detail           # khẩu hình và vật cầm lõi đang vẽ cho vai này
-    rig.draw(g, spec, T, khung.get('viseme'), khung.get('opened') or 0., khung.get('held'))
+    ve = lambda: rig.draw(g, spec, T, khung.get('viseme'), khung.get('opened') or 0., khung.get('held'))
+    if spec.get('bong'):
+        _bong(g, S, ve, *spec['bong'])
+    else:
+        ve()
     g.detail = d
     g.c.clipRect(skia.Rect.MakeEmpty())
+
+
+def _bong(g, S, ve, mau, ven):
+    """Bóng đen có ven sáng phía sau lưng (trăng, cửa sáng): vẽ một lượt màu ven lệch ra, rồi một lượt màu bóng."""
+    for c, dx, dy in ((ven, -.0065, -.0045), (mau, 0., 0.)):
+        g.c.saveLayer(None, skia.Paint(ColorFilter=skia.ColorFilters.Blend(color(c), skia.BlendMode.kSrcIn)))
+        g.c.save()
+        g.c.translate(S.f * dx * S.h, dy * S.h)
+        ve()
+        g.c.restore()
+        g.c.restore()
 
 
 def _het(g, S):
@@ -56,10 +72,14 @@ def _het(g, S):
 
 
 def bo(ma, lay, n, kieu=0):
-    """lay(k) -> spec của dáng k, k = 0..n-1."""
+    """lay(k) -> spec của dáng k, k = 0..n-1. Spec có khóa 'bong': (màu bóng, màu ven) thì dáng ấy hiện thành bóng đen."""
+    ep = None
     if kieu:
-        return lay(kieu % n)
-    spec = dict(lay(0))
+        spec = lay(kieu % n)
+        if not spec.get('bong'):
+            return spec
+        ep = kieu % n
+    spec = dict(lay(ep or 0))
     b = spec.get('build', {})
-    spec['wear'] = [('back', _thay, dict(ma=ma, lay=lay, n=n, nose=b.get('nose', 1.), cao=b.get('h', 1.))), *spec['wear'], ('over', _het, {})]
+    spec['wear'] = [('back', _thay, dict(ma=ma, lay=lay, n=n, nose=b.get('nose', 1.), cao=b.get('h', 1.), ep=ep)), *spec['wear'], ('over', _het, {})]
     return spec

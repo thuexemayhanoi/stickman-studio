@@ -77,3 +77,43 @@ def hai_tay(fn, **k):
 def hai_ong(c, **k):
     """Tay áo rộng hai bên."""
     return hai_tay(P.wide_sleeve, c=c, **k)
+
+
+def ao_khoac(c, inner='#e4dcc8', dai=.13, nguc=.064, eo=.058, hong=.060, loe=.066, ve=.34, cuc='#3a3029', n=3, tui=True, khoa=None, nep=0, lung=None, bung=.060, vien=None):
+    """Áo khoác, vét, bành tô: thân suông, ve lật hoặc cổ đứng (ve=0), khuy, túi. dai .13 = vét, .24 = quá gối nửa đùi, .36 = bành tô dài."""
+    w = [('trunk', P.torso, dict(c=c, chest=nguc, waist=eo, hip=hong)), ('skirt', A.vay, dict(c=c, dai=dai, eo=eo, hong=hong, loe=loe, nep=nep, vat=True, vien=vien))]
+    if tui:
+        w.append(('skirt', P.pockets, dict(c=tui if isinstance(tui, str) else c, at=((-.02, .040), (-.02, -.034)), w=.036, h=.036)))
+    if cuc:
+        w.append(('trunk', P.buttons, dict(c=cuc, n=n, v=.020, lo=.10, hi=.90 - ve * 1.1)))
+    w.append(('collar', P.lapel, dict(c=c, inner=inner, depth=ve)) if ve else ('collar', P.stand_collar, dict(c=c, h=.038)))
+    if lung:
+        w.append(('skirt', P.belt, dict(c=lung, u=.12, w=.026, half=bung, buckle='#a8935a')))
+    return w
+
+
+def so_mi(c='#e8e2d4', nguc=.056, eo=.048, hong=.050, cuc='#8a7f6c', co=True, lung='#3a2e26', dai=0.):
+    """Áo sơ mi bỏ trong quần."""
+    w = [('trunk', P.torso, dict(c=c, chest=nguc, waist=eo, hip=hong))]
+    if dai:
+        w.append(('skirt', A.vay, dict(c=c, dai=dai, eo=eo, hong=hong, loe=hong + .006, nep=1)))
+    if cuc:
+        w.append(('trunk', P.buttons, dict(c=cuc, n=4, v=.018, r=.0045)))
+    if co:
+        w.append(('collar', P.lapel, dict(c=c, inner=c, depth=.10)))
+    if lung:
+        w.append(('skirt', P.belt, dict(c=lung, u=.02, w=.022, half=hong, buckle='#b7a06a')))
+    return w
+
+
+def quan_yem(g, S, c='#4d5f73', hong=.058):
+    """Yếm quần thợ: mảng ngực, hai dây vai, túi giữa. Quần đặt bằng trouser cùng màu. Lớp collar."""
+    from ...core.draw import INK, shade
+    k = A.quay(S)
+    g.poly([S.trunk(.66, -.034 * k), S.trunk(.66, .044 * k), S.trunk(.22, hong * k), S.trunk(-.10, hong * k), S.trunk(-.10, -hong * k), S.trunk(.22, -hong * k)], c)
+    for v0, v1 in ((-.028, -.034), (.038, .038)):
+        g.curve([S.trunk(.64, v0 * k), S.trunk(.88, v1 * k), S.trunk(1.02, v1 * .9)], S.h * .015 + g.width, INK, cap='butt')
+        g.curve([S.trunk(.64, v0 * k), S.trunk(.88, v1 * k), S.trunk(1.02, v1 * .9)], S.h * .015, c, cap='butt')
+        g.ellipse(*S.trunk(.62, v0 * k), S.h * .007, S.h * .007, '#c9b06a', width=g.width * .5)
+    if g.detail > .25:
+        g.poly([S.trunk(.50, -.012 * k), S.trunk(.50, .030 * k), S.trunk(.30, .030 * k), S.trunk(.30, -.012 * k)], shade(c, .10), width=g.width * .7)

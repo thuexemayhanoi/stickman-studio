@@ -280,12 +280,12 @@ def cap(g, S, side='n', c='#5a3a28', w=.15, h=.095, khoa='#c9a24a', day_=None, q
 def o_nach(g, S, side='n', c='#22212a', can='#7a4f2c'):
     """Ô đen cụp kẹp nách: cán cong chĩa ra trước, mũi ô chĩa sau xuống. Lớp hat để tay gần đè lên."""
     a, e = S.pts['sh_' + side], S.pts['el_' + side]
-    m = S.trunk(.66, -.010)
-    r = math.radians(24 + .5 * S.p['bend'])
+    m = S.trunk(.58, -.010)
+    r = math.radians(20 - .55 * S.p['bend'])
     u = -S.f * math.cos(r), math.sin(r)
     at = lambda d, w=0.: (m[0] + u[0] * d * S.h - u[1] * w * S.h, m[1] + u[1] * d * S.h + u[0] * w * S.h)
-    day(g, S, [at(-.20), at(-.10)], .014, can)
-    p = at(-.20)
+    day(g, S, [at(-.185), at(-.10)], .014, can)
+    p = at(-.185)
     day(g, S, [p, (p[0] + S.f * S.h * .022, p[1] - S.h * .012), (p[0] + S.f * S.h * .030, p[1] + S.h * .018), (p[0] + S.f * S.h * .014, p[1] + S.h * .030)], .014, can, True)
     g.path(smooth_path([at(-.12, -.010), at(.02, -.030), at(.18, -.030), at(.275, -.006), at(.275, .006), at(.18, .028), at(.02, .028), at(-.12, .010)], True), c)
     day(g, S, [at(.26), at(.305)], .010, '#9aa0a4')
@@ -379,6 +379,26 @@ def day_the(g, S, c='#e9dcb6', n=7, day_c='#6b4a2c'):
             if g.detail > .45:
                 for k in range(1 + i % 3):
                     g.line([(-w * .2 + k * w * .2, h * .35), (-w * .2 + k * w * .2, h * .75)], g.width * .6, '#6b3a30')
+
+
+def chum_khoa(g, S, c='#c9b06a', u=.05, v=.026, n=5, big=1.25):
+    """Chùm chìa khóa vòng to đeo thắt lưng; ngồi thấp thì nằm trên sàn chứ không lún xuống đất."""
+    x, y = S.trunk(u, v)
+    r, dai = S.h * .022 * big, S.h * .072 * big
+    y = min(y + r, S.y - r * 1.2)
+    xoe = clamp((y + r + dai - S.y) / dai)                         # sát đất: chìa xòe ngang ra
+    D0 = math.sin(g.t * 2.2 + S.x) * 4
+    for i in range(n):
+        a = math.radians(lerp(-34, 34, i / max(1, n - 1)) * (1 + 1.3 * xoe) + D0)
+        d = dai * (.82 + .18 * (i % 2))
+        p, q = (x + math.sin(a) * r, y + math.cos(a) * r), (x + math.sin(a) * (r + d), min(y + math.cos(a) * (r + d), S.y - S.h * .004))
+        m = c if i % 2 else shade(c, .28)
+        day(g, S, [p, q], .0085 * big, m)
+        e = lerp(p[0], q[0], .82), lerp(p[1], q[1], .82)
+        day(g, S, [e, (e[0] + math.cos(a) * S.h * .012 * big, e[1] - math.sin(a) * S.h * .012 * big)], .0065 * big, m)
+    k = g.stroke_paint(INK, S.h * .009 * big + g.width * 1.2)
+    g.c.drawCircle(x, y, r, k)
+    g.c.drawCircle(x, y, r, g.stroke_paint(c, S.h * .009 * big))
 
 
 def chia_co(g, S, c='#c9a24a', day_c='#3b2f28', u=.52, to=1.):

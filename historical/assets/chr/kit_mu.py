@@ -102,6 +102,18 @@ def khan_dong(g, S, c='#d9cfb8', lop=3, day=.30, duoi=.9, duoi_truoc=False, line
             g.curve([S.skull(-w * .8, y + .12 + lech), S.skull(0, y + .24), S.skull(w * .8, y + .12 - lech)], g.width * .5, shade(c, -.30))
 
 
+def khan_xep(g, S, c='#26242e', toc='#1f1a19', lop=5, y=.34, cao=.50):
+    """Khăn xếp (khăn đóng) Việt Nam: vành nhiều nếp chồng đều, giữa trán nếp chữ nhân, để hở đỉnh đầu."""
+    k = sau(S)
+    W = S.b['wide']
+    fx = -k * min(.62, abs(S.p['yaw']) * .75)
+    g.path(smooth_path([S.skull(-W * .90, y + cao * .7), S.skull(-W * .55, y + cao + .34), S.skull(W * .55, y + cao + .34), S.skull(W * .90, y + cao * .7)], True), toc)
+    for i in range(lop):
+        yy = y + cao * i / (lop - 1)
+        w = W * (1.05 + .035 * i)
+        _soi(g, S, [S.skull(-w, yy - .08), S.skull((fx - w) / 2, yy + .02), S.skull(fx, yy + .16), S.skull((fx + w) / 2, yy + .02), S.skull(w, yy - .08)], S.r * cao / lop * 1.35, shade(c, .10 if i % 2 else .02))
+
+
 def khan_sa_mac(g, S, c='#2f416e', ha=True):
     """Khăn chàm của người dẫn đường sa mạc: quấn dày trên đầu, một vòng kéo xuống dưới cằm, phủ cổ vai; chừa mặt để còn nói."""
     k = sau(S)
@@ -135,12 +147,39 @@ def mu_coif(g, S, c='#e9e2d0', day=True, line=44):
         for lon in (-66, 66):
             p, vis = S.face(lon, 0, 1.03)
             if vis > .05:
-                g.curve([p, S.face(lon * .85, -36, 1.03)[0], S.skull(.12 * S.p['yaw'], -1.10)], S.r * .09 + g.width * .7, shade(c, -.10))
+                day3 = [p, S.face(lon * .92, -34, 1.03)[0], S.skull(-sau(S) * .10, -1.12)]
+                g.curve(day3, S.r * .05 + g.width * 1.2, INK)
+                g.curve(day3, S.r * .05, c)
 
 
-def khan_lup(g, S, c='#efe9dc', phu=.13, nep=True, toc=None):
+def khan_trum(g, S, c='#efe9dc', phu=.0, chop=1.16, tran=45, cam=-60, mo=0., duoi=False, rong=1.12, vien=None):
+    """Khăn trùm kín đầu chừa mặt. Quay nghiêng thì ô mặt mở rộng và mép trước thu lại, mũi và mắt không bị che.
+
+    phu: phủ xuống vai (H). mo: gấp mỏ nhọn giữa trán (khăn mỏ quạ). duoi: hai đuôi buộc sau gáy. vien: màu nét mép."""
+    k = sau(S)
+    ng = clamp((abs(S.p['yaw']) - .30) / .60)
+    W, L, m = S.b['wide'], S.b['long'], 1 + .42 * ng
+    if duoi:
+        x, y = S.skull(k * .70, -.72)
+        for dx, d in ((.50, .70), (.24, .92)):
+            g.limb([(x, y), (x + k * S.f * S.r * dx * .8, y + S.r * d * .5), (x + k * S.f * S.r * dx, y + S.r * d)], S.r * .20, S.r * .30, c)
+    t = -k * lerp(rong, .80, ng) * W
+    outer = [S.skull(.10 * S.p['yaw'] - k * mo * .16, chop * L), S.skull(t * .80, .84), S.skull(t, .10), S.skull(t * .90, -.62), S.skull(-k * .40, -1.22), S.skull(k * .30, -1.24), S.skull(k * 1.0 * W, -.86), S.skull(k * 1.18 * W, -.10), S.skull(k * 1.0 * W, .74)]
+    inner = [S.face(lon * m, lat, 1.02)[0] for lon, lat in ((0, tran + mo * 14), (24, tran - 9 - mo * 6), (47, 12), (48, -22), (26, cam + 14), (0, cam), (-26, cam + 14), (-48, -22), (-47, 12), (-24, tran - 9 - mo * 6))]
+    if phu:
+        a, b = S.trunk(1.05, -.060), S.trunk(1.05, .066)
+        y = S.pts['chest'][1] + phu * S.h
+        g.poly([a, S.trunk(.98, -.100), (S.trunk(.8, -.112)[0], y), (S.trunk(.8, .0)[0], y + S.h * .024), (S.trunk(.8, .112)[0], y - S.h * .008), S.trunk(.98, .102), b, S.trunk(1.09, .004)], c, smooth=True)
+    g.path(P._hole(outer, inner), c, shade_k=.2)
+    if g.detail > .35:
+        g.curve([S.skull(-k * .30, 1.04 * chop * .9), S.skull(k * .48, .88), S.skull(k * .98, .10)], g.width * .7, shade(c, .22))
+    if vien:
+        g.curve([inner[i] for i in (7, 8, 9, 0, 1, 2, 3)], g.width * 1.1, vien)
+
+
+def khan_lup(g, S, c='#efe9dc', phu=.13):
     """Khăn lúp trùm đầu rủ xuống vai, chừa mặt, có dải quấn cằm: đàn bà châu Âu trung cổ."""
-    P.wrapped_face(g, S, c, peak=1.16, open_lat=44, chin=-58, tails=False, drape=phu, wide=1.14)
+    khan_trum(g, S, c, phu=phu)
     k = sau(S)
     g.path(smooth_path([S.skull(-k * .60, .92), S.skull(-k * .10, 1.22), S.skull(k * .70, 1.10), S.skull(k * 1.20, .40), S.skull(k * 1.36, -.60), S.skull(k * 1.30, -1.40), S.skull(k * .92, -1.30), S.skull(k * .84, -.30), S.skull(k * .56, .50), S.skull(0, .86)], True), shade(c, .06))
 

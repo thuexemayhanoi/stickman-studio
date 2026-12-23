@@ -40,7 +40,7 @@ def _nhan_thoc(k):
                     wear=[*giao_linh(gai, '#5b5140', dai=.22), ('hat', _ao_roi, {}), ('hair', P.cap_hair, dict(c=toc)), ('hat', M.non, dict(c='#c2a468', w=1.62, h=.62, quai='#5b4630')), ('face', P.stubble, dict(c='#2a211d'))])
     if k == 1:      # bà già chống gậy, khăn trùm phủ vai
         return dict(build=ng(BA, h=.80, hunch=24), skin='#cf9f74', sleeve='#6d5f57', trouser='#544a40', shoe='#463a30', hair_c='#c9c2b5', gait='HC-MOT-019',
-                    wear=[*giao_linh('#7d6c60', '#544a40', dai=.36, that=None), ('hat', P.wrapped_face, dict(c='#5a5048', tails=False, drape=.15)), ('hat', P.cane, dict(length=.60, crook=False, c='#8a6a42'))])
+                    wear=[*giao_linh('#7d6c60', '#544a40', dai=.36, that=None), ('hat', M.khan_trum, dict(c='#5a5048', phu=.15)), ('hat', P.cane, dict(length=.60, crook=False, c='#8a6a42'))])
     if k == 2:      # người mẹ ôm con trước ngực
         return dict(build=ng(NU, h=.93, hunch=4), skin=da, blush='#cf8566', sleeve='#9a6a52', trouser='#5b4b40', shoe='#463a30', hair_c=toc, gait='HC-MOT-025',
                     wear=[('back', A.dat_tay, dict(side='n', x=.115, y=-.150)), ('back', A.dat_tay, dict(side='f', x=.085, y=-.165)), *giao_linh('#9a6a52', '#d6c39a', dai=.40, loe=.082), ('hair_back', P.bun, dict(c=toc, x=-1.0, y=-.1, r=.36)),
@@ -172,7 +172,7 @@ def ba_so():
     c = '#5d6b72'
     return dict(build=ng(NU, h=.84, head=.122, neck=.034, torso=.246, shoulder=.044, hip=.046, hunch=13, arm_w=.022, leg_w=.028, hand=.021, age=.7, jaw=.56, wide=.88, eye=.98, nose=1.1), skin='#dbab7e', sleeve=c, trouser='#4a4a4c', shoe='#33302f', hair_c='#57504c', gait='HC-MOT-018', hn='open',
                 wear=[('back', A.dat_tay, dict(side='f', x=.110, y=-.090, form='point')), ('back', A.dat_tay, dict(side='n', x=.075, y=-.165)), *giao_linh(c, '#a9543f', dai=.43, eo=.042, nguc=.048, hong=.052, loe=.092, that='ban', lung='#a9543f', bung=.048, co=.026, vien_ta='#a9543f'),
-                      ('hair', P.cap_hair, dict(c='#57504c')), ('hat', P.wrapped_face, dict(c='#84776a', peak=1.18, open_lat=30, chin=-66, tails=True, drape=.12, wide=1.18, edge='#5b5048')), ('hat', D.kim_chi, dict(side='f'))])
+                      ('hair', P.cap_hair, dict(c='#57504c')), ('hat', M.khan_trum, dict(c='#84776a', chop=1.18, tran=30, cam=-66, duoi=True, phu=.12, rong=1.18, vien='#5b5048')), ('hat', D.kim_chi, dict(side='f'))])
 
 
 # ================================================================ CQ-04: dân phu đào kênh, quan đo đất
@@ -514,7 +514,7 @@ def _ganh_trang(k):
     vn = lambda **q: [('hair', P.vietnamese_turban, dict(c=tr, **q))]
     if k == 0:      # bà Ngải: nhỏ, khăn mỏ quạ trắng, gánh tiểu sành
         return dict(build=ng(NU, h=.91, neck=.036, shoulder=.054, tilt=.014, hunch=9, age=.5, jaw=.60), skin='#cf9a6c', sleeve=tr, trouser='#d3cab4', shoe_type='bare', hair_c='#4d4441', gait='HC-MOT-025',
-                    wear=[('back', A.dat_tay, dict(side='n', x=.085, y=.015)), ('back', D.don_ganh, dict(truoc=tieu, cuoi=tieu, day_=.24)), *ao_ngan(tr, None, dai=.13, nguc=.052, eo=.050, hong=.056, loe=.064, lung='#b9ae96'), ('skirt', A.vay, dict(c='#cfc7b3', dai=.37, u=.06, loe=.080, hong=.058)), ('hat', P.wrapped_face, dict(c=tr, beak=.9, tails=True)), ('collar', D.don_ganh, dict(lop='don'))])
+                    wear=[('back', A.dat_tay, dict(side='n', x=.085, y=.015)), ('back', D.don_ganh, dict(truoc=tieu, cuoi=tieu, day_=.24)), *ao_ngan(tr, None, dai=.13, nguc=.052, eo=.050, hong=.056, loe=.064, lung='#b9ae96'), ('skirt', A.vay, dict(c='#cfc7b3', dai=.37, u=.06, loe=.080, hong=.058)), ('hat', M.khan_trum, dict(c=tr, mo=.9, duoi=True)), ('collar', D.don_ganh, dict(lop='don'))])
     if k == 1:      # trai to gánh đất
         return dict(build=ng(NAM, h=.97, shoulder=.090, neck=.030, arm_w=.038, leg_w=.040), skin='#b0754a', sleeve=tr, sleeve_len=.5, trouser=DA('#b0754a'), shoe_type='bare', hair_c=toc, gait='HC-MOT-025',
                     wear=[('back', A.dat_tay, dict(side='n', x=.085, y=.015)), ('back', D.don_ganh, dict(truoc=dat, cuoi=dat, nua=.225)), *kq, *ao_ngan(tr, None, dai=.10, nguc=.076, eo=.064, hong=.062, loe=.066), ('hair', M.khan_dau_riu, dict(c=tr)), ('collar', D.don_ganh, dict(lop='don', nua=.225))])
