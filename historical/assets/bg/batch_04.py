@@ -2893,8 +2893,11 @@ def pho_trong(b, troi='som', guoc=True, suong=1.):
     def gate(g):
         """Cổng phường hai tầng mờ trong sương, tháp chùa sau lưng."""
         c = mix('#8f8274', SUONG, .52)
-        for i, w in enumerate((70, 60, 50, 40, 30)):
-            y = 470 - i * 44
+        dat = mix('#7d7a78', SUONG, .5)
+        fill(g, L([(-500, 604), (740, 596), (1060, 596), (2420, 604), (2420, 640), (-500, 640)]), [mix(c, SUONG, .5), mix(c, SUONG, .2)])     # tường phường thấp chìm trong sương, nối cổng với đất
+        fill(g, R(-500, 628, 2920, 480), [mix(dat, SUONG, .45), dat])
+        for i, w in enumerate((94, 86, 78, 70, 60, 50, 40, 30)):
+            y = 602 - i * 44
             B(g, 1120 - w / 2, y - 34, w, 36, mix(c, SUONG, .45))
             Q(g, [(1120 - w * .8, y - 32), (1120 - w * .4, y - 46), (1120 + w * .4, y - 46), (1120 + w * .8, y - 32)], mix(c, SUONG, .25))
         fill(g, L([(740, 630), (748, 478), (1052, 478), (1060, 630)]), [c, shade(c, .12)])

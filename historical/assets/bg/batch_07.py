@@ -890,13 +890,13 @@ def doi_ngu(b, gio='dem', nguoi=True, lua=False):
         fill(g, S([(-500, 690), (100, 684), (700, 676), (1000, 660), (1300, 640), (1700, 650), (2100, 628), (2440, 640), (2440, 1190), (-500, 1190)]), mix('#22346a' if gio != 'rang' else '#7a7a94', C, .3))
         fill(g, S([(1180, 720), (1500, 700), (1900, 694), (2440, 700), (2440, 746), (1300, 760)]), {'dem': ['#8fa8dc', '#4a66a5'], 'rang': ['#ffd9b0', '#c99a9a'], 'do': ['#e0885a', '#7a3c4a']}[gio])      # vịnh loáng
         r = g.rng('phố dưới')
-        for i in range(150):                                                     # thành phố tắt đèn: khối mái
-            x = r.uniform(1080, 2430)
-            y = 760 + r.random() * 110
-            w, h = r.uniform(16, 44), r.uniform(12, 34)
-            B(g, x, y - h, w, h + 50, shade('#26345f' if gio != 'rang' else '#6d6a80', r.uniform(-.16, .12)), k=.15)
-        for x, h in ((1420, 96), (1610, 74), (1890, 110)):
-            B(g, x, 770 - h, 11, h, '#1e2a50' if gio != 'rang' else '#5a566c')
+        nha = '#26345f' if gio != 'rang' else '#6d6a80'
+        for y, x, w, h, dam in sorted((764 + r.random() ** 1.4 * 120, r.uniform(1080, 2430), r.uniform(26, 58), r.uniform(9, 19), r.uniform(-.16, .12)) for i in range(190)):      # thành phố tắt đèn: nhà một hai tầng mái dốc, xa vẽ trước
+            m = shade(nha, dam)
+            fill(g, L([(x, y), (x, y - h), (x + w, y - h), (x + w, y)]), [m, mix(m, C, .35)])
+            fill(g, L([(x - 3, y - h), (x + w * .2, y - h - h * .7), (x + w * .8, y - h - h * .7), (x + w + 3, y - h)]), shade(m, -.16))
+        for x, h in ((1420, 62), (1610, 48), (1890, 70)):                        # ống khói nhà máy
+            g.poly([(x - 5, 782), (x - 3, 782 - h), (x + 3, 782 - h), (x + 5, 782)], '#1e2a50' if gio != 'rang' else '#5a566c', outline=False, shade_k=0)
         g.glow(1650, 760, 520, {'dem': '#8fa8e6', 'rang': '#ffcf9a', 'do': '#ff7a40'}[gio], .34 if gio != 'do' else .7, sy=.28)
 
     def hill(g):
