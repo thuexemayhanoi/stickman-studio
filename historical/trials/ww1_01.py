@@ -19,8 +19,8 @@ def hang_nguoi():
     s.crowd(THO, 10, 850, 1620, 872, 905, ['HC-MOT-010', 'HC-MOT-003', 'HC-MOT-001'], faces=-1, seed=4, s0=.93, s1=1.02, dim=.12)
     s.vfx('HC-VFX-002', 960, 880, z=40)
     s.shot('WS', on=['KEN', 'LANH'], dur=8.6, cam='HC-CAM-005', lines=[('KE', 'Tháng Giêng năm 1917. Một khu lán thợ người Việt, cạnh nhà máy thuốc súng ở Angoulême, nước Pháp.', dict(wait=1.2))])
-    s.text('NGƯỜI VIẾT THƯ THUÊ', 1.0, 'S1-.3', y=822, size=104, spacing=6, plate=.5)
-    s.text('Angoulême, nước Pháp · tháng Giêng 1917', 1.6, 'S1-.3', y=892, size=54, c='#efe2c8', plate=.5)
+    s.text('NGƯỜI VIẾT THƯ THUÊ', 1.0, 'S1-.3', y=764, size=104, spacing=6, plate=.5)
+    s.text('Angoulême, nước Pháp · tháng Giêng 1917', 1.6, 'S1-.3', y=836, size=54, c='#efe2c8', plate=.5)
     s.shot('AT', at=(1080, 650, 1.9), dur=6.2, cam='HC-CAM-003', lines=[('KE', 'Sáng nào cũng có một hàng người. Họ không chờ cơm. Họ chờ chữ.', dict(wait=.5))])
     s.shot('MS', on=['KEN', 'LANH'], lines=[('LANH', 'Một hào một lá. Khóc thì tính riêng, vì nhòe giấy.')],
            do=[(0, 'LANH', 'gesture', 'HC-MOT-031'), ('L0', 'LANH', 'look', 'KEN'), (0, 'KEN', 'look', 'LANH')], cam='HC-CAM-006', sfx=[(0., S['but'], -3)])

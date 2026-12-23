@@ -39,7 +39,8 @@ def psnr(a, b):
 
 
 def sync_picture(tl, path, count=6):
-    """Khung giải mã từ MP4 tại t phải giống khung renderer tại t hơn hẳn khung lệch ±3: chứng minh hình không trôi so với bảng thời gian."""
+    """Khung giải mã từ MP4 tại t phải giống khung renderer tại t hơn khung lệch ±1 và ±3: chứng minh hình không trôi so với bảng thời gian.
+    ffmpeg tua tới mốc x rồi trả khung đầu tiên có pts >= x, nên phải tua sớm nửa khung mới ra đúng khung t."""
     from ..core.stage import Renderer
     import skia
     rows = []
@@ -47,10 +48,10 @@ def sync_picture(tl, path, count=6):
     for i, ln in talk[::max(1, len(talk) // count)][:count]:
         t = round((ln['t0'] + ln['t1']) / 2 * FPS) / FPS
         r = Renderer(tl.comps[i])
-        want = {k: r.frame(t + k / FPS).resize(480, 270, skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)).toarray(colorType=skia.kRGBA_8888_ColorType)[..., :3].astype(np.float32) for k in (-3, 0, 3)}
-        got = frame_at(path, tl.starts[i] + t + .5 / FPS)
+        want = {k: r.frame(t + k / FPS).resize(480, 270, skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)).toarray(colorType=skia.kRGBA_8888_ColorType)[..., :3].astype(np.float32) for k in (-3, -1, 0, 1, 3)}
+        got = frame_at(path, tl.starts[i] + t - .5 / FPS)
         s = {k: psnr(got, v) for k, v in want.items()}
-        rows.append(dict(line=ln['key'], t=round(tl.starts[i] + t, 3), psnr={str(k): round(v, 1) for k, v in s.items()}, ok=s[0] >= max(s.values()) - 1e-6 and s[0] > 27))
+        rows.append(dict(line=ln['key'], t=round(tl.starts[i] + t, 3), psnr={str(k): round(v, 1) for k, v in s.items()}, ok=s[0] >= max(s.values()) - .3 and s[0] > 33))
     return rows
 
 
@@ -86,6 +87,18 @@ def passed_receipts():
     got = receipts()
     now = registry.fingerprint([i for i, r in got.items() if r['code'] and i in registry.load_all()])
     return {i for i, r in got.items() if r['ok'] and (not r['code'] or r['code'] == now.get(i))}
+
+
+def text_clash(tl, cues):
+    """Chữ dựng trong hình nằm vào vùng phụ đề đúng lúc phụ đề hiện. Phụ đề cỡ điện thoại chiếm từ y≈966 (một dòng) hoặc y≈900 (hai dòng)."""
+    out = []
+    for i, c in enumerate(tl.comps):
+        for q in c.d['titles']:
+            t0, t1 = tl.starts[i] + c.when(q['t0']), tl.starts[i] + c.when(q['t1'])
+            for a, b, text in cues:
+                if min(t1, b) - max(t0, a) > .2 and q['y'] + .28 * q['size'] > (960 if '\n' not in text else 895):
+                    out.append(dict(scene=c.d['id'], title=q['s'], y=q['y'], subtitle=text, at=round(max(t0, a), 2)))
+    return out
 
 
 def in_sync(r):
@@ -128,6 +141,8 @@ def check(film_id):
     issues = srt.check(text, tl.dur)
     info['srt_issues'], info['srt_cues'] = issues, len(srt.parse(text))
     checks['SRT UTF-8 đúng khuôn'] = not issues
+    info['text_clash'] = text_clash(tl, srt.parse(text))
+    checks['chữ trên hình không đè phụ đề'] = not info['text_clash']
     heard = json.loads((folder / 'dialogue.json').read_text())
     cer = [w['cer'] for w in heard.values() if w.get('cer') is not None]
     info['dialogue'] = dict(lines=len(heard), cer_mean=round(float(np.mean(cer)), 3) if cer else None, doubtful=[dict(key=k, text=w['text'], heard=w['heard'], cer=w['cer']) for k, w in heard.items() if (w.get('cer') or 0) > .2])
