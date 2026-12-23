@@ -30,7 +30,7 @@ REPO = Path(__file__).resolve().parents[2]
 CACHE = Path(os.environ.get('HC_CACHE', REPO / 'out/hc_cache')) / 'tts'
 HOME = Path(os.environ.get('VIENEU_TTS_HOME', Path.home() / '.vieneu-tts'))
 LEVEL = -20.                    # LUFS mỗi câu trước khi trộn
-REV = 5                         # đổi khi đổi cách xử lý, bộ đệm cũ tự hết hiệu lực
+REV = 6                         # đổi khi đổi cách xử lý, bộ đệm cũ tự hết hiệu lực
 CER_FAIL, CER_DOUBT = .30, .15    # trên mức nghi ngờ thì đọc lại một lần rồi lấy bản rõ hơn
 # Tên riêng nước ngoài: cách đọc cho model. Câu có thể ghi đè bằng khóa 'say'.
 LEXICON = {'Jeanne': 'Gian', 'Marseille': 'Mác xây', 'Paris': 'Pa ri', 'Toulouse': 'Tu lu', 'Bordeaux': 'Bóc đô',

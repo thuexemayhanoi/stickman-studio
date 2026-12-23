@@ -2,7 +2,7 @@
 
     python -m historical.audio.qa vox|sfx|mus <số lô> [--no-preview]
 
-Viết historical/previews/<nhóm>/<ID>.ogg và historical/qa/evidence/<nhóm>_batch_NN.json.
+Viết historical/previews/<nhóm>/<ID>.ogg và historical/qa/evidence/<NHÓM>-batch_NN.json.
 Đây là kiểm bằng số. Không thay cho người nghe: biên nhận luôn ghi human_listen = "chưa duyệt".
 """
 import argparse
@@ -129,23 +129,33 @@ def run_vox(ids, make_preview):
     import soundfile as sf
     A = {i: registry.get(i) for i in ids}
     out = ROOT.parent / 'out/hc_cache/vox_preview'
-    got = tts.synth([{'key': i, 'speaker': a.name, 'vox': i, 'text': a.meta['line']} for i, a in A.items()], out)
+    every = [i for i, a in registry.load_all().items() if a.kind == 'VOX']
+    got = tts.synth([{'key': i, 'speaker': registry.get(i).name, 'vox': i, 'text': registry.get(i).meta['line']}
+                     for i in every], out)
     eng = tts.worker()
-    emb = {i: np.array(eng.ask(op='spk', wav=got[i]['wav'])['emb']) for i in ids}
+    emb = {i: np.array(eng.ask(op='spk', wav=got[i]['wav'])['emb']) for i in every}
     rows = {}
     for i, a in A.items():
         x = sf.read(got[i]['wav'])[0]
         m = measure(x)
         lip = lipsync.score(lipsync.track(got[i]['wav'], a.meta['line']), got[i]['wav'])
-        near = max((float(emb[i] @ emb[j]), j) for j in ids if j != i)
+        near = max((float(emb[i] @ emb[j]), j) for j in every if j != i)
+        film = max((float(emb[i] @ emb[j]), j) for j in every if j != i and together(i, j))
         m.update(voice=got[i]['voice'], f0_hz=pitch_of(x), syl_per_s=round(len(lipsync.words(a.meta['line'])) / m['dur'], 2),
                  cer_whisper_small=got[i]['cer'], heard=got[i]['heard'], lipsync=lip, take_seed=got[i]['seed'],
-                 speaker_nearest={'id': near[1], 'cosine': round(near[0], 3)}, pcm_sha256=got[i]['sha'])
+                 speaker_nearest={'id': near[1], 'cosine': round(near[0], 3)},
+                 speaker_nearest_same_film={'id': film[1], 'cosine': round(film[0], 3)}, pcm_sha256=got[i]['sha'])
         bad = judge('vox', m, a.meta) + list(got[i]['issues'])
-        if near[0] > .80:
-            bad.append(f'giọng quá giống {near[1]}')
+        if film[0] > .70 or near[0] > .85:
+            bad.append(f'giọng quá giống {(film if film[0] > .70 else near)[1]}')
         rows[i] = (m, bad, dsp.space(x, a()['space']))
     return rows
+
+
+def together(i, j):
+    """Hai giọng có thể vang cạnh nhau trong một phim."""
+    a, b = registry.get(i).era, registry.get(j).era
+    return a == b or 'ALL' in (a, b)
 
 
 def pitch_of(x, sr=SR):
@@ -212,7 +222,7 @@ def main(argv=None):
               'source_sha256': sha(Path(mod.__file__).read_bytes()), 'sample_rate': SR,
               'reproduce': f'python -m historical.audio.qa {a.kind} {a.batch}', 'human_listen': 'chưa duyệt',
               'count': len(items), 'auto_pass': sum(not v['issues'] for v in items.values()), 'items': items}
-    dst = ROOT / 'qa/evidence' / f'{a.kind}_batch_{a.batch:02d}.json'
+    dst = ROOT / 'qa/evidence' / f'{a.kind.upper()}-batch_{a.batch:02d}.json'
     dst.parent.mkdir(parents=True, exist_ok=True)
     dst.write_text(json.dumps(report, ensure_ascii=False, indent=1) + '\n', 'utf-8')
     print(f"{report['auto_pass']}/{report['count']} mã qua kiểm số -> {dst.relative_to(ROOT.parent)}")
