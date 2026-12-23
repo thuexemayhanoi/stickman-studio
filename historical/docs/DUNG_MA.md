@@ -9,6 +9,8 @@ Những điều người dựng cảnh cần biết mà tên mã không nói h�
 | HC-MOT-191 | kèm lệnh `move` từ giây 1,45 |
 | HC-MOT-114 | kèm lệnh `face` −1 ở giây 0,62 |
 | HC-MOT-187 | đặt HC-VFX-006 ở miệng từ giây 0,95 |
+| HC-VFX-042 | chỉ thấy rõ từ cỡ MCU trở vào |
+| HC-VFX-096 | sát ngưỡng chớp, đừng chồng thêm hiệu ứng nháy |
 | HC-MOT-208 | hết clip đổi `base` sang HC-MOT-009, nếu không người bật dậy trong 0,3 giây |
 | HC-MOT-067, 097, 098, 100, 109, 111, 121, 124, 151, 159, 161, 164, 165, 166, 218, 220 | diễn tay không; cần đặt hoặc cầm đúng vật (chỉ, mái chèo, mộng gỗ, tờ giấy, máy khâu, tấm ga, ghế, nạng, quạt, muôi, chổi, vồ, dây, diêm, bánh) thì mới rõ việc |
 | HC-CAM-027 | `s.prop('HC-PRP-074', …, xoay='cam')`, cỡ MCU trở vào |

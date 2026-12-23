@@ -332,6 +332,7 @@ def lan_san_khau(b, san_khau='xong', dem=False, khach=False, ghe_=True):
     xong = san_khau == 'xong'
 
     def hall(g):
+        g.vgrad(-1600, -1500, 5200, 1900, [shade('#5e4632', -.4), '#5e4632'])       # mái tối phía trên khung: máy nhìn cao không hở
         phong(g, P, -W, W, H, sb, shade(c, -.1), '#8d6e4c', '#5e4632')
         van_san(g, P, -W, W, sb, 1.05, 120)
         for sg in (-1, 1):

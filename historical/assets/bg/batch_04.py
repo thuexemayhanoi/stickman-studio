@@ -3363,7 +3363,7 @@ def kho_baghdad(b, troi='ngay', tro=0., trong=0., den=True):
 
     def end(g):
         """Cuối hẻm: tường gạch, cửa sổ chấn song hoa hình sao."""
-        fill(g, R(600, -300, 840, 1200), ['#6b4a34', '#8a6244', '#5e4230'])
+        fill(g, R(-700, -300, 3420, 1200), ['#6b4a34', '#8a6244', '#5e4230'])       # tường cuối rộng quá hẻm: máy lệch hai bên không hở
         g.glow(VX, 520, 420, SANG, .9)
         q = [(VX - 86, 730), (VX - 86, 470), (VX - 60, 400), (VX, 340), (VX + 60, 400), (VX + 86, 470), (VX + 86, 730)]
         p = L(q)
@@ -3516,7 +3516,7 @@ def kho_baghdad(b, troi='ngay', tro=0., trong=0., den=True):
                 c = ('#8f4a34', '#a5703f', '#6d4a34', '#b98a54')[i % 4]
                 B(g, x, 1420 - (i + 1) * 74, 380 + 20 * (i % 3), 68, truoc(c), r=6)
 
-    b.layer(.30, dan_kho(end, y1=900), live=True)
+    b.layer(.70, dan_kho(end, y1=900), live=True)          # sát độ sâu của hẻm để cửa sổ không trượt mất sau kệ
     b.layer(.74, canyon)
     b.layer(.75, rays, live=True)
     b.layer(.76, lamp, live=True)

@@ -23,7 +23,7 @@ from functools import lru_cache
 
 import skia
 
-from . import motion, rig
+from . import motion, rig, underlay
 from .draw import Pen, clamp, color, ease, lerp, rgb
 from .look import LOOKS
 from .registry import file_hash, fingerprint, get
@@ -51,6 +51,7 @@ class Backdrop:
     marks: dict = field(default_factory=dict)
     lights: list = field(default_factory=list)
     sky: str = '#20242c'
+    lot: list = field(default_factory=list)         # lớp lót tự động dưới chân các lớp xa, xem underlay.py
 
     def layer(self, depth, fn, blur=0., live=False):
         self.layers.append(Layer(depth, fn, blur, live, getattr(fn, '__name__', '')))
@@ -67,6 +68,7 @@ def backdrop(bg_id, opts='{}'):
     b = Backdrop()
     get(bg_id)(b, **json.loads(opts))
     b.layers.sort(key=lambda q: q.depth)
+    b.lot = underlay.build(b)
     return b
 
 
@@ -727,6 +729,7 @@ class Renderer:
         c.scale(self.k, self.k)
         L = s.look
         items = [(q.depth, 0, 'layer', i, q) for i, q in enumerate(s.bg.layers)]
+        items += [(q[0], -.5, 'lot', i, q) for i, q in enumerate(s.bg.lot)]
         act = 1.0
         items += [(q['depth'] if q['depth'] != 1. else act, 1 + (q['z'] + 500) / 1000, 'prop', i, q) for i, q in enumerate(d['props'])]
         items += [(q['depth'], 1.2, 'crowd', i, q) for i, q in enumerate(d['crowds'])]
@@ -751,6 +754,8 @@ class Renderer:
                 else:
                     img, box, _res = self.static_layer(i, q, shot)
                     c.drawImageRect(img, box, skia.SamplingOptions(skia.FilterMode.kLinear), skia.Paint())
+            elif kind == 'lot':
+                c.drawImageRect(q[1], q[2], skia.SamplingOptions(skia.FilterMode.kLinear), skia.Paint(ColorFilter=self.air(depth)))
             else:
                 g = Pen(c, t, light, seed=i, outline=2.7 / max(1., z) ** .38)
                 if kind == 'prop':
@@ -981,7 +986,7 @@ def pixels(img):
     return img.toarray(colorType=skia.kBGRA_8888_ColorType).tobytes()
 
 
-CORE_FILES = ('draw', 'rig', 'parts', 'motion', 'look', 'stage')
+CORE_FILES = ('draw', 'rig', 'parts', 'motion', 'look', 'stage', 'underlay')
 
 
 def scene_hash(d, audio=None):
