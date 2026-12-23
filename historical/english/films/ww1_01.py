@@ -448,7 +448,7 @@ He keeps writing. And she keeps answering. But something in her letters is not q
 
 The Hired Letter Writer is an animated short film about the nearly 49,000 Vietnamese workers who served in France during the First World War, the letters that crossed the sea, the censor who read every one of them, and two strangers who told the same lie for the same reason.
 
-A quiet war story without a battlefield. Watch to the end: the last ten minutes change the first five.
+A quiet war story without a battlefield. Watch to the end: the last scenes change everything that came before.
 
 New animated history stories on this channel. Subscribe if you like war stories about ordinary people.""",
     keywords=['ww1 story', 'world war 1 animation', 'animated short film', 'stickman animation', 'sad war story', 'untold history', 'vietnamese workers in france', 'letters from the front', 'emotional short film', 'historical short film',

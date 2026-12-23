@@ -56,6 +56,13 @@ def look(name, voice=False):
         audio, guessed = guess_voices(film, folder)
         tl, wavs = F.Timeline(film, audio), {}
     bad, note = [], list(tl.problems())
+    try:                                                    # mọi mốc của tiếng, chữ, đạo cụ phải tính được
+        tl.cues({q['key']: dict(wav='', dur=1.) for q in F.speech(film)})
+        for c in tl.comps:
+            for q in [*c.d['titles'], *c.d['vfx'], *c.d['props']]:
+                [c.when(q[k]) for k in ('t0', 't1') if q.get(k) is not None]
+    except (ValueError, KeyError, IndexError, TypeError) as e:
+        bad.append(f'time mark: {e}')
     lines = F.speech(film)
     count = sum(len(q['text'].split()) for q in lines)
     if not LOW <= tl.dur <= HIGH:

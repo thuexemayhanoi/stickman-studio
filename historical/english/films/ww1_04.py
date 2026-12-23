@@ -238,7 +238,8 @@ def supper(id, title):
 def s13():
     s = supper('S13', 'Lee')
     s.who('VICTOR', FARMER, 430, 1, 'squat', V['VICTOR'])
-    s.who('IRMA', IRMA, 650, 1, 'stand', V['IRMA'], hold={'n': (BOWL, dict(goc=False))})
+    s.who('IRMA', IRMA, 650, 1, 'stand', V['IRMA'])
+    s.prop(BOWL, 742, 906, z=7, scale=.8, goc=False)
     s.who('TAO', TAO, 1040, -1, 'squat', V['TAO'])
     s.who('WEI', WEI, 1250, -1, 'squat', V['WEI'])
     s.tell('They worked until it was too dark to see. Then Irma put soup into the only bowl she had, and it went round the fire.', 'WS', on=['VICTOR', 'IRMA', 'TAO', 'WEI'], cam=PUSH)
@@ -286,7 +287,9 @@ def s15():
     s.talk(('VICTOR', 'That is enough. I will plant flowers in that corner.', dict(emo='smile')),
            ('TAO', 'You go and get some water. One more corner, and your tree can have company.', dict(emo='smile', wait=.3)),
            ('VICTOR', 'It can wait until tomorrow.', dict(wait=.3)),
-           ('TAO', 'Tomorrow I have to work for the government.', dict(emo='smile', wait=.4, post=1.)), wide=None, every=9)
+           ('TAO', 'Tomorrow I have to work for the government.', dict(emo='smile', wait=.4)),
+           ('VICTOR', 'Then be careful.', dict(tone='quiet', wait=.5, emo='worried')),
+           ('TAO', 'I am always careful. I have a son.', dict(emo='smile', wait=.4, post=1.1)), wide=None, every=9)
     s.amb(BIRDS, -3)
     return s
 
@@ -417,9 +420,9 @@ def s23():
 
 def s24():
     s = Sc('S24', 'No more directions', 'HC-BG-007', 'med_lang_chieu', 'outdoor', bg_opts=dict(hoa=True, suong=.3))
-    s.who('HUANG', HUANG, 900, 1, 'HC-MOT-001', V['HUANG'])
-    s.who('ANNA', ANNA, 640, 1, 'HC-MOT-011', V['ANNA'])
-    s.who('KEEPER', KEEPER, 1400, -1, 'HC-MOT-004', V['KEEPER'])
+    s.who('HUANG', HUANG, 790, 1, 'HC-MOT-001', V['HUANG'])
+    s.who('ANNA', ANNA, 540, 1, 'HC-MOT-011', V['ANNA'])
+    s.who('KEEPER', KEEPER, 1080, -1, 'HC-MOT-004', V['KEEPER'])
     s.place('Autumn 1975')
     s.shot('WS', on=['ANNA', 'HUANG', 'KEEPER'], cam=PUSH, lines=[('KE', 'That autumn there were thirty-six.', dict(wait=.9)), ('KEEPER', 'Which line do you want on the stone, sir?', dict(wait=.9))])
     kind(s, 'HUANG', 1)
@@ -436,6 +439,7 @@ def s25():
     s.who('ANNA', ANNA, 'trai-60', 1, 'HC-MOT-011', V['ANNA'])
     s.who('LEE', LEE, 'phai+10', -1, 'stand', V['LEE'])
     s.prop(BOWL, 1060, 648, z=-6, scale=.9, goc=False, t1='S2')
+    s.place('Spring 1976')
     s.tell('They did not sell the farm. Tomorrow the vase was going on a long journey, to an address that was mostly a guess.', 'FS', on=['ANNA', 'LEE'], cam=PUSH)
     kind(s, 'LEE', 1)
     s.talk(('ANNA', 'To the family of Mr Tao Er. His son must be nearly sixty by now.', dict(emo='tender', say='To the family of Mister Tao Err. His son must be nearly sixty by now.')),
@@ -449,10 +453,11 @@ def s25():
 def s26():
     s = yard('S26', 'Straight across', 1953, 'dem', 'cq_dem_vay')
     s.who('LEE', LEE, 560, 1, 'stand', None, hold={'n': (BOWL, dict(goc=False))})
+    s.prop(BOWL, 1440, 916, z=7, scale=.8, goc=False, t0='S1')
     s.shot('WS', on='LEE', dx=260, lines=[('KE', 'She took the soup out across the yard.', dict(wait=.8)), ('KE', 'And for the first time in fifty-six years, somebody in that family walked straight to the tree.', dict(wait=1.2))],
            do=[(.4, 'LEE', 'move', 1330, dict(gait='HC-MOT-018', dur=9.))], post=1.2)
     kind(s, 'LEE', 1)
-    s.shot('WS', on='LEE', dx=-120, cam=CRANE_UP, dur=8.5, do=[(0, 'LEE', 'look', (1540, 800))])
+    s.shot('WS', on='LEE', dx=-120, cam=CRANE_UP, dur=8.5, do=[(0, 'LEE', 'drop', 'n'), (0, 'LEE', 'look', (1540, 800))])
     s.text('THE END', 'E-6', 'E', y=890, size=96, spacing=8, plate=.6)
     s.text('Fictional characters, real history. AI-generated voices.', 'E-5.6', 'E', y=970, size=46, c='#efe2c8')
     s.amb('HC-SFX-021', -5)
@@ -467,10 +472,10 @@ def film():
                           ('The last line tomorrow', 'S14'), ('Until somebody asks', 'S19'), ('The fourth line', 'S20'), ('Straight across', 'S23')])
 
 
-THUMB = dict(scene='S9', at=20., text='IT WAS|NOT|A POEM', side='left', zoom=1.2, dx=150, dy=0)
+THUMB = dict(scene='S20', at=25.2, text='READ IT|TO THE|END', side='right', zoom=1.35, dx=-110, dy=20)
 SEO = dict(
     title='The Poem on This WW1 Vase Hid a Secret for 56 Years',
-    alt_titles=['The Vase Nobody Read | A First World War Story', 'They Kept His Confession in the Front Room for 56 Years'],
+    alt_titles=['The Vase Nobody Read | A First World War Story', 'Nobody in the House Could Read It: A Flanders Mystery'],
     description="""A farmhouse in Flanders, 1975. The grandfather is dead, the farm is for sale and everything has a price on it, except one old brass vase. It was made from a shell case in 1919. There is a Chinese poem on it, and nobody in the family can read it.
 
 He left them two wishes. Never cut down the pear tree. Never turn the vase to face the wall.

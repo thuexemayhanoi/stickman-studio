@@ -230,10 +230,12 @@ class Compiled:
         """Mốc -> giây trong cảnh. 'S3+.5' = đầu cỡ máy số 3 (đếm từ 0) cộng .5."""
         if isinstance(at, (int, float)):
             return at + (shot['t0'] if shot else 0.)
-        m = re.fullmatch(r'(S\d+|L\d+e?|E)([+-][\d.]+)?', at.replace(' ', ''))
+        m = re.fullmatch(r'(S\d+e?|L\d+e?|E)([+-][\d.]+)?', at.replace(' ', ''))
         if not m:
             raise ValueError(f'mốc sai: {at}')
         base, off = m[1], float(m[2] or 0)
+        if re.fullmatch(r'S\d+e', base):                    # hết cỡ máy ấy
+            return self.shots[int(base[1:-1])]['t1'] + off
         if base[0] == 'S':
             return self.shots[int(base[1:])]['t0'] + off
         if base == 'E':

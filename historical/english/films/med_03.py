@@ -178,7 +178,7 @@ def s10():
     s = porch('S10', 'The first night again')
     s.who('REN', REN, 780, 1, KNEEL, V['REN'])
     s.who('HARU', HARU, 1130, -1, 'stand', V['HARU'])
-    s.vfx('HC-VFX-036', 0, 0, screen=True, z=90, t0=0, t1='S2', hits=((.6, 1300, 905), (2.1, 1220, 905), (3.6, 1130, 905), (6., 1130, 620), (8.4, 1130, 700), (11., 1130, 620)), who=((780, 905, 420, 'ngoi', 1, '', 0.), (1130, 905, 560, 'nghe', -1, 'khan', 1.)), dark=.93)
+    s.vfx('HC-VFX-036', 0, 0, screen=True, z=90, t0=0, t1='S2', hits=tuple((.5 + 1.25 * i, 1300 - 50 * min(i, 3), 905 if i < 5 else 640) for i in range(14)), who=((780, 905, 420, 'ngoi', 1, '', 0.), (1130, 905, 560, 'nghe', -1, 'khan', 1.)), dark=.93)
     s.place('The first night', y=150)
     s.shot('WS', at=(960, 560, 1.), lines=[('KE', 'A sleeve, dragging in the grass. A bare foot, put down slowly, so that it would make no noise.', dict(wait=1.6)), ('KE', 'And then a stomach. It was growling.', dict(wait=.5))], sfx=[(.5, STEP, -4), (2., STEP, -6), ('L1', 'HC-SFX-054', -2)], post=.4)
     s.shot('WS', at=(1000, 580, 1.15), lines=[('REN', 'A ghost does not hold its breath. This one is holding hers, to stop herself shaking.', dict(tone='quiet', wait=.4, space='narrator'))], sfx=[(.2, HEART, 0)], post=.5)
@@ -191,7 +191,7 @@ def s11():
     s = grave('S11', 'Counting', lua=5)
     s.who('REN', REN, 960, 1, KNEEL, V['REN'], hold=BIWA)
     s.who('HARU', HARU, 1270, -1, KNEEL, V['HARU'])
-    H = ((.3, 430, 760), (1.4, 560, 760), (2.4, 700, 760), (3.4, 1230, 760), (4.3, 1370, 760), (5.2, 1500, 760), (6.2, 1630, 760), (9.6, 960, 760))
+    H = ((.3, 430, 760), (1.4, 560, 760), (2.4, 700, 760), (3.4, 1230, 760), (4.3, 1370, 760), (5.2, 1500, 760), (6.2, 1630, 760), (7.2, 560, 760), (8.2, 1370, 760), (9.2, 700, 760), (10.2, 1230, 760), (11.4, 960, 760), (12.6, 1500, 760), (13.8, 430, 760), (15.2, 960, 760), (16.6, 1630, 760))
     W = ((430, 905, 420, 'ngoi', 1, 'khan', 1.), (560, 905, 440, 'ngoi', 1, 'bui', 0.), (700, 905, 400, 'ngoi', 1, 'khan', 0.), (960, 905, 430, 'ngoi', 1, '', 0.), (1230, 905, 450, 'ngoi', -1, 'khan', 1.), (1370, 905, 280, 'ngoi', -1, 'bui', 0.), (1500, 905, 430, 'ngoi', -1, 'bui', 0.), (1630, 905, 420, 'ngoi', -1, 'khan', 1.))
     s.vfx('HC-VFX-036', 0, 0, screen=True, z=90, t0=0, t1='S1', hits=H, who=W, dark=.93)
     s.shot('WS', at=(980, 560, 1.), lines=[('KE', 'And in the graveyard, he did what he always did with a new audience. He counted the breathing.', dict(wait=.5)), ('KE', 'Old lungs, young lungs, one blocked nose. Twenty-three.', dict(wait=.4)), ('KE', 'And at the edge, by the smallest stone, one that he could not hear breathing at all. Only wet silk, being folded, as somebody sat down.', dict(wait=.5))], sfx=[('L2+3.5', SILK, 4)], post=1.)
@@ -206,7 +206,7 @@ def s12():
     s = grave('S12', 'Panting', 'ww1_ben_cang', lua=0, trang_=False)
     s.who('REN', REN, 800, 1, KNEEL, V['REN'])
     s.who('HARU', HARU, 1110, -1, SIT, V['HARU'])
-    s.vfx('HC-VFX-002', 960, 880, z=30)
+    s.vfx('HC-VFX-002', 960, 880, z=30, t1='S1')
     s.place('Before dawn')
     s.tell('One night he left his own coat behind for her. And she sat down on the ground, which ghosts do not do.', 'FS', on=['REN', 'HARU'], cam=PUSH, post=.4)
     s.talk(('HARU', 'How long have you known?', dict(emo='tired')),
@@ -317,7 +317,7 @@ def s18():
     s.who('REN', REN, 900, 1, KNEEL, V['REN'], hold=BIWA)
     s.who('GONZA', GONZA, 1400, -1, 'stand', V['GONZA'], hold={'f': 'HC-PRP-158'})
     s.who('MAN', 'HC-CHR-057', 1480, -1, 'stand', V['MAN'])
-    s.vfx('HC-VFX-002', 960, 880, z=30)
+    s.vfx('HC-VFX-002', 960, 880, z=30, t1='S1')
     s.place('The next night')
     s.tell('Eight soldiers walked into the graveyard, a good deal closer together than they needed to.', 'WS', on=['REN', 'GONZA'], cam=PUSH, do=[(.4, 'GONZA', 'move', 1230, dict(gait='HC-MOT-023'))], sfx=[(.3, FIRE, -2), (1., STRAW, -2)], post=.3)
     s.talk(('GONZA', 'Stop! Stop there! Man, or ghost?', dict(emo='afraid')),
@@ -332,7 +332,9 @@ def s18():
 
 
 def s19():
-    s = ghosts(grave('S19', 'The battle', lua=4), 4, 8)
+    s = grave('S19', 'The battle', lua=4)
+    for n, x in enumerate((330, 480, 640, 1480, 1630)):
+        s.who(f'G{n}', HARU, x, 1 if x < 960 else -1, KNEEL, V['HARU'], scale=.62 if x == 1480 else .97)
     s.who('REN', REN, 960, 1, KNEEL, V['REN'], hold=BIWA)
     s.who('GONZA', GONZA, 1220, -1, KNEEL, V['GONZA'])
     s.vfx('HC-VFX-037', 0, 0, z=-20)
@@ -363,10 +365,9 @@ def s21():
     s.who('REN', REN, 900, 1, KNEEL, V['REN'], hold=BIWA)
     s.who('GONZA', GONZA, 1180, 1, KNEEL, V['GONZA'])
     s.who('TARO', HARU, 1400, -1, KNEEL, V['TARO'], scale=.62)
-    s.who('MAN', 'HC-CHR-057', 700, 1, 'stand', V['MAN'], hidden=True)
     s.shot('MCU', on='GONZA', lines=[('GONZA', 'My boy coughed like that.', dict(tone='quiet', wait=.8)), ('GONZA', 'Two summers ago. We needed boats, so I took boats. He was in one of them.', dict(tone='sad', wait=.8))], do=[(0, 'GONZA', 'look', 'TARO'), ('L1', 'GONZA', 'emo', 'HC-MOT-055')], post=2.2)
     s.tell('He took the rice from his own belt, and put it down in front of the smallest ghost. He did not go any closer.', 'AT', at=(1280, 700, 1.6), cam=PUSH, do=[(1., 'GONZA', 'gesture', 'HC-MOT-028')], post=1.)
-    s.shot('MS', on='GONZA', lines=[('MAN', 'Captain? What about the list?', dict(tone='quiet', wait=.4)), ('GONZA', 'Cross them off. All twenty-three. They are dead.', dict(wait=.8)), ('GONZA', 'I have just been listening to them.', dict(tone='quiet', wait=.6))], do=[(0, 'MAN', 'show'), ('L1', 'GONZA', 'base', 'HC-MOT-001'), ('L1', 'GONZA', 'face', -1), ('L2', 'GONZA', 'emo', 'HC-MOT-054')], dx=-120, post=2.)
+    s.shot('MCU', on='GONZA', lines=[('MAN', 'Captain? What about the list?', dict(tone='quiet', wait=.4)), ('GONZA', 'Cross them off. All twenty-three. They are dead.', dict(wait=.8)), ('GONZA', 'I have just been listening to them.', dict(tone='quiet', wait=.6))], do=[('L1', 'GONZA', 'face', -1), ('L2', 'GONZA', 'emo', 'HC-MOT-054')], post=2.)
     s.amb(SEA, -6)
     s.music(LOSS, -4, fade_in=2.)
     return s.cut('mist')
@@ -401,7 +402,7 @@ def s23():
     s = grave('S23', 'Nobody there', lua=2)
     s.who('REN', REN, 860, 1, KNEEL, V['REN'], hold=BIWA)
     s.who('KEN', KEN, 1190, -1, 'stand', V['KEN'])
-    s.prop('HC-PRP-075', *BOWL_AT, z=14, scale=.5, goc=False, day_=.85, hoi=.8, t0='S1')
+    s.prop('HC-PRP-075', *BOWL_AT, z=14, scale=.64, goc=False, day_=.85, hoi=.8, t0='S1')
     s.place('Three nights later')
     s.tell('On the third night, the boy brought porridge to the graveyard. He was halfway there before he remembered.', 'FS', on=['REN', 'KEN'], cam=PUSH, do=[(0, 'KEN', 'emo', 'HC-MOT-061')], post=.4)
     s.talk(('KEN', 'Master? They have all gone. I only made it out of habit.', dict(emo='sad')),
@@ -416,15 +417,15 @@ def s24():
     s = grave('S24', 'How many are listening?', lua=2)
     s.who('REN', REN, 860, 1, KNEEL, V['REN'], hold=BIWA)
     s.who('KEN', KEN, 1050, 1, SIT, V['KEN'])
-    s.prop('HC-PRP-075', *BOWL_AT, z=14, scale=.5, goc=False, day_=.85, hoi=.8, t1='S5')
-    s.prop('HC-PRP-075', *BOWL_AT, z=14, scale=.5, goc=False, day_=0., hoi=0., t0='S5')
+    s.prop('HC-PRP-075', *BOWL_AT, z=14, scale=.64, goc=False, day_=.85, hoi=.8, t1='S5')
+    s.prop('HC-PRP-075', *BOWL_AT, z=14, scale=.64, goc=False, day_=0., hoi=0., t0='S5')
     s.shot('MS', on=['REN', 'KEN'], lines=[('REN', 'She said: there is a city under the waves, too.', dict(tone='quiet', wait=3.4))], do=play(s, 0), post=1.)
-    s.shot('AT', at=(1330, 780, 1.9), dur=4.4, sfx=[(1.2, SILK, 8)])
+    s.shot('AT', at=(1330, 830, 2.8), dur=4.4, sfx=[(1.2, SILK, 8)])
     s.shot('CU', on='REN', lines=[('REN', 'How many people can you hear breathing?', dict(tone='quiet', wait=.6))], do=[(0, 'REN', 'look', 'KEN')], post=.5)
     s.shot('MCU', on='KEN', lines=[('KEN', 'Two. You, and me.', dict(tone='quiet', wait=.8)), ('REN', 'And how many are listening?', dict(tone='quiet', wait=.8))], do=[(0, 'KEN', 'emo', 'HC-MOT-061'), ('L1e+.6', 'KEN', 'look', (1330, 840)), ('L1e+1.', 'KEN', 'emo', 'HC-MOT-059')], post=2.6)
     s.talk(('KEN', 'Master. How long have you known?', dict(tone='quiet', emo='afraid')),
            ('REN', 'Since the first night. Twenty-three breathing, and twenty-four listening.', dict(tone='quiet', emo='calm', post=.7)), wide=None, every=9)
-    s.shot('AT', at=(1330, 800, 2.3), cam=PUSH, dur=3.4, sfx=[(.6, BOWL, -4)])
+    s.shot('AT', at=(1330, 830, 2.8), dur=3.4, sfx=[(.6, BOWL, -4)])
     s.shot('MCU', on=['REN', 'KEN'], lines=[('REN', 'I did not like to say so. I was afraid it would frighten the ghosts.', dict(tone='quiet', wait=.6))], do=[(0, 'REN', 'emo', 'HC-MOT-052'), (0, 'KEN', 'look', (1330, 880))], post=2.)
     s.music(LUTE, -4, t1='S0e', fade_in=.3)
     return s.cut('ripple')
@@ -434,7 +435,7 @@ def s25():
     s = Sc('S25', 'The second song', 'HC-BG-052', 'cq_dem_vay', 'outdoor', bg_opts=dict(troi='dem', lua=5))
     s.who('REN', REN, 790, 1, KNEEL, V['REN'])
     s.who('KEN', KEN, 1040, -1, KNEEL, V['KEN'], hold=BIWA)
-    s.tell('Across the strait, somebody lit a cooking fire. Then there were two. Then there was a village.', 'WS', at=(960, 540, 1.05), cam=PUSH, post=.5)
+    s.tell(['Kenji got the second lute. The one that was nearly new.', 'And across the strait, somebody lit a cooking fire. Then there were two. Then there was a village.'], 'WS', at=(960, 540, 1.05), cam=PUSH, post=.5)
     s.talk(('KEN', 'He asked her, where are we going, and she said', dict(emo='doubt')),
            ('REN', 'Slowly. It has to be slow, there.', dict(emo='calm', post=.4)),
            ('KEN', 'Why?', dict(emo='doubt')),
@@ -451,11 +452,11 @@ def film():
     for s in scenes:                                                       # as a "ghost" the child wears a cut-down court dress, not the straw hat
         if s.d['id'] in ('S6', 'S20', 'S21'):
             s.d['shots'][0]['do'] = [d for d in s.d['shots'][0]['do'] if not (d[1] == 'TARO' and d[2] == 'set')]
-    return make('MED-03', 'Twenty-Four Listeners', scenes, voices=dict(HARU=V['HARU']), score=[dict(id=LUTE, t0='S25', t1='S25e', gain=1, fade_in=2., fade_out=3.)],
+    return make('MED-03', 'Twenty-Four Listeners', scenes, voices=dict(HARU=V['HARU'], MAN=V['MAN']), score=[dict(id=LUTE, t0='S25', t1='S25e', gain=1, fade_in=2., fade_out=3.)],
                 chapters=[('The court under the water', 'S1'), ('An invitation at midnight', 'S3'), ('Porridge with onions', 'S5'), ('A captain who counts', 'S8'), ('The same story, eyes closed', 'S10'), ('Lessons for ghosts', 'S13'), ('The boy opens one eye', 'S15'), ('The battle in the graveyard', 'S18'), ('Dawn on the strait', 'S22')])
 
 
-THUMB = dict(scene='S19', at=11., text='WHO IS|LISTENING?', side='left', zoom=1.5, dx=60, dy=60)
+THUMB = dict(scene='S4', at=9.6, text='WHO IS|LISTENING?', side='left', zoom=1.2, dx=190, dy=-10)
 
 SEO = dict(
     title='The Blind Musician Who Played for Ghosts Every Night (Japan, 1355)',

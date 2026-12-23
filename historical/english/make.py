@@ -43,7 +43,8 @@ def thumbnail(tl, q, path):
     g.translate(640 + q.get('dx', 0) * k, 360 + q.get('dy', 0) * k)
     g.scale(k * z, k * z)
     lift = skia.ColorFilters.Matrix([1.24, 0, 0, 0, .02, 0, 1.20, 0, 0, .018, 0, 0, 1.15, 0, .015, 0, 0, 0, 1, 0])
-    g.drawImage(img, -W / 2, -HGT / 2, skia.SamplingOptions(skia.CubicResampler.Mitchell()), skia.Paint(ColorFilter=lift))
+    g.translate(-W / 2, -HGT / 2)                           # dời khung thì mép ảnh kéo dài ra, không hở dải đen
+    g.drawPaint(skia.Paint(ColorFilter=lift, Shader=img.makeShader(skia.TileMode.kClamp, skia.TileMode.kClamp, skia.SamplingOptions(skia.CubicResampler.Mitchell()))))
     g.restore()
     left = q.get('side', 'left') == 'left'
     shade = skia.GradientShader.MakeLinear([(0, 0), (1280, 0)], [0xD8000000, 0x90000000, 0x00000000] if left else [0x00000000, 0x90000000, 0xD8000000], [0., .38, .72] if left else [.28, .62, 1.])

@@ -1,8 +1,8 @@
 """The Empty Frames. English film from historical/films/WW2-03.film.txt. The late turn is who the girl is; from there the question is whether anybody will tell."""
 from ..kit import CRANE_DOWN, CRANE_UP, PULL, PUSH, SLIDE, Sc, film as make
 
-CHR = {k: f'HC-CHR-{n:03d}' for k, n in dict(VERA=113, MISHA=114, STEPAN=115, ZOYA=144, CADET=92, GIRL=149, WOMAN=134, MAN=97, KID=135, MUM=23, MATE=138, MATE2=9).items()}
-V = dict(VERA='EN-31', MISHA='EN-04', STEPAN='EN-16', ZOYA='EN-18', CADET='EN-11', WOMAN='EN-22', MAN='EN-02', KID='EN-28', MUM='EN-20', MATE='EN-12')
+CHR = {k: f'HC-CHR-{n:03d}' for k, n in dict(CHIEF=106, VERA=113, MISHA=114, STEPAN=115, ZOYA=144, CADET=92, GIRL=149, WOMAN=134, MAN=97, KID=135, MUM=23, MATE=138, MATE2=9).items()}
+V = dict(CHIEF='EN-06', VERA='EN-31', MISHA='EN-04', STEPAN='EN-16', ZOYA='EN-18', CADET='EN-11', WOMAN='EN-22', MAN='EN-02', KID='EN-28', MUM='EN-20', MATE='EN-12')
 CADETS = ['HC-CHR-092', 'HC-CHR-097', 'HC-CHR-138']
 CITY = ['HC-CHR-093', 'HC-CHR-097', 'HC-CHR-134', 'HC-CHR-102', 'HC-CHR-128', 'HC-CHR-015']
 FRAMES, PEAR, TRAIN, LEDGER = 'HC-PRP-090', 'HC-PRP-091', 'HC-PRP-136', 'HC-PRP-105'
@@ -24,12 +24,14 @@ class S(Sc):
     def put(self, key, x, face=1, base='stand', **k):
         return self.who(key, CHR[key], x, face, base, V.get(key), **k)
 
-    def picture(self, loi=FULL, tan=999., t0=0., t1='E'):
-        """The Garden by the Sea, painted inside the big frame of the gallery."""
+    def picture(self, loi=FULL, tan=999., t0=0., t1='E', ship=None):
+        """The Garden by the Sea, painted inside the big frame of the gallery. The asset hides its boat behind the pear tree, so the ship is a small prop."""
+        self.prop('HC-PRP-135', 950, 362, z=-35, scale=.13, rot=-3, khoi=.35, nuoc=False, den_=0., t0=ship or t0, t1=f'{t0}+.9' if tan < 99 else t1)
         return self.vfx('HC-VFX-051', 968, 353, z=-40, t0=t0, t1=t1, w=716, h=477, khung=False, loi=loi, tan=tan)
 
-    def girl(self, x=812, y=578, hidden=True):
-        return self.who('GIRL', CHR['GIRL'], x, 1, y=y, z=-30, scale=.62, hidden=hidden, hold={'p': PEAR})
+    def girl(self, x=812, y=578, hidden=True, t0=0., t1='E'):
+        self.prop(PEAR, x + 37, y - 62, z=-29, scale=.33, held=True, t0=t0, t1=t1)
+        return self.who('GIRL', CHR['GIRL'], x, 1, y=y, z=-30, scale=.62, hidden=hidden)
 
     def eyes(self, t0, t1, near=(900, 520), r0=1150., r1=300., hep=5.):
         return self.vfx('HC-VFX-052', 0, 0, t0=t0, t1=t1, nhin=near, r0=r0, r1=r1, hep=hep)
@@ -66,7 +68,7 @@ def s2():
     s.put('STEPAN', 1240, -1)
     s.prop(FRAMES, 1530, z=-10, nap=.8)
     s.tell(['Ten months earlier. Leningrad, June 1941. At that time of year it hardly gets dark, which was useful, because nobody at the Hermitage was going to bed.',
-            'More than a million objects had to be wrapped, boxed and put on a train.'], 'WS', on=['VERA', 'STEPAN'], cam=SLIDE, sfx=[(2., HAMMER, -2), (6., HAMMER, -3), (9., PAPER, 0)])
+            'More than a million objects had to be wrapped, boxed and put on a train.'], 'WS', at=(1060, 580, 1.2), cam=SLIDE, sfx=[(2., HAMMER, -2), (6., HAMMER, -3), (9., PAPER, 0)])
     s.talk(('ZOYA', 'What do we do with the frames?', dict(emo='worried', to='VERA')),
            ('VERA', 'Leave them on the wall. When the pictures come home, they will need to know where they live.', dict(emo='firm')),
            ('STEPAN', 'I have made each one a box like a bed. With a mattress. Nobody ever made me one like that.', dict(emo='tired', to='ZOYA', frame='MCU', post=.6)), wide=None, group=['VERA', 'ZOYA', 'STEPAN'])
@@ -80,9 +82,10 @@ def s3():
     s.put('VERA', 780, 1)
     s.put('ZOYA', 1130, -1)
     s.tell(['The last one she took down herself. The Garden by the Sea. She carried it out as if she were taking a child across the road.',
-            'Then she came back, and wrote its name in pencil on the bare wall. She wrote one more word under it. She looked at that. She rubbed it out.'], 'WS', at=(960, 560, 1.12), cam=PUSH, do=[(8.5, 'VERA', 'gesture', 'HC-MOT-031')], sfx=[(9., PENCIL, 2)])
+            'Then she came back, and wrote its name in pencil on the bare wall. She wrote one more word under it. She looked at that. She rubbed it out.'], 'WS', at=(960, 620, 1.35), cam=PUSH, do=[(8.5, 'VERA', 'gesture', 'HC-MOT-031')], sfx=[(9., PENCIL, 2)])
     s.talk(('ZOYA', 'What was the other word?', dict(emo='doubt')),
            ('VERA', 'A mistake.', dict(emo='calm')),
+           ('ZOYA', 'I have worked with you for two years.', dict(emo='doubt')),
            ('ZOYA', 'You never make mistakes.', dict(emo='doubt')),
            ('VERA', 'Then I was due one.', dict(emo='fading_smile', post=1.)), wide=None)
     s.amb(HALL, -5)
@@ -93,9 +96,10 @@ def s3():
 def s4():
     s = S('S4', 'Which way', 'HC-BG-118', 'cq_som_mai', 'station', bg_opts=dict(tau_=False, gio='sang'))
     s.prop(TRAIN, 1000, 790, z=-20, scale=2.1, toa=2, tay=.9)
-    s.put('VERA', 720, 1, hold={'n': PEAR})
+    s.put('VERA', 720, 1)
+    s.prop(PEAR, 805, 634, z=3, scale=.55, held=True)
     s.put('STEPAN', 1010, -1)
-    s.tell('They loaded the trains at night, and nobody blew a whistle. One was for the paintings. Another, from the same station, was for children.', 'WS', at=(960, 560, 1.1), cam=SLIDE, do=[(0, 'VERA', 'look', (1500, 600)), (3., 'VERA', 'gesture', 'HC-MOT-199')], sfx=[(.4, TRAINS, 1)])
+    s.tell('They loaded the trains at night, and nobody blew a whistle. One was for the paintings. Another, from the same station, was for children.', 'WS', at=(960, 560, 1.1), cam=SLIDE, do=[(0, 'VERA', 'look', (1500, 600)), ], sfx=[(.4, TRAINS, 1)])
     s.talk(('STEPAN', 'Where have they sent the pictures?', dict(emo='worried')),
            ('VERA', "They wouldn't say.", dict(emo='calm')),
            ('STEPAN', 'And your Katya?', dict(emo='tender')),
@@ -113,7 +117,7 @@ def s5():
     s.put('STEPAN', 480, 1, 'sit_floor')
     s.crowd(CITY, 9, 1180, 1880, 850, 900, ['HC-MOT-009', 'HC-MOT-133', 'HC-MOT-009'], faces=-1, seed=8, dim=.2)
     s.tell(['By autumn the city was surrounded. Two thousand people moved into the museum cellars. Professors slept next to the men who fed the boilers.',
-            'Every evening somebody gave a lecture. It took your mind off your stomach.'], 'WS', on=['STEPAN', 'VERA'], cam=PUSH)
+            'Every evening somebody gave a lecture. It took your mind off your stomach.'], 'WS', at=(1040, 640, 1.3), cam=PUSH)
     s.talk(('ZOYA', 'What is it tomorrow?', dict(emo='smile')),
            ('VERA', 'The use of light in the art of the Low Countries.', dict(emo='firm')),
            ('STEPAN', "I'd like some light. As for low countries, I think we're in one.", dict(emo='tired', to='VERA', post=.8)), wide=None, group=['STEPAN', 'ZOYA', 'VERA'])
@@ -144,7 +148,8 @@ def s7():
     s.prop(FRAMES, 925, 905, z=6, chi='nho', scale=1.2, rot=0)
     s.tell('In midwinter the bread was a slice a day, and there was more than flour in it. Nobody complained. They only talked more quietly.', 'WS', at=(1040, 690, 1.5), cam=PUSH)
     s.talk(('STEPAN', 'Still life. Bread, in a gold frame. The Hungry School.', dict(emo='tired')),
-           ('ZOYA', 'Paint some ham on it.', dict(emo='smile', tone='quiet')),
+           ('VERA', 'The Dutch would have added a lemon. To show that they could afford one.', dict(emo='calm', to='STEPAN')),
+           ('ZOYA', 'I would like some ham in it.', dict(emo='smile', tone='quiet')),
            ('STEPAN', "With ham, it's mythology.", dict(emo='fading_smile', post=1.)), wide=None, group=['STEPAN', 'ZOYA'])
     s.amb(METRO, -4).amb(LAMP, -7)
     return s
@@ -154,7 +159,7 @@ def s8():
     s = gallery('S8', 'Nothing in it', 'cq_dem_vay')
     s.put('VERA', 700, 1)
     s.put('ZOYA', 1250, -1)
-    s.vfx('HC-VFX-016', 960, 0, t0=0, t1='S1e')
+    s.vfx('HC-VFX-016', 960, 0, t0=0, t1='S2')
     s.shot('WS', at=(960, 560, 1.05), dur=2.6, sfx=[(.2, 'HC-SFX-063', 4), (.6, GLASS, 2)], do=[(.2, 'VERA', 'emo', 'HC-MOT-057'), (.3, 'ZOYA', 'gesture', 'HC-MOT-048')])
     s.tell('A shell landed in the yard. The windows came in, and the snow came in after them. Not one frame fell. There was nothing in them to pull them down.', 'WS', at=(960, 560, 1.12), cam=PUSH, do=[(0, 'VERA', 'gesture', 'HC-MOT-196'), (0, 'VERA', 'look', (900, 400))])
     s.talk(('ZOYA', 'Let go of it! Come downstairs! There is nothing in it!', dict(emo='afraid')),
@@ -168,7 +173,7 @@ def s9():
     s = cellar('S9', 'Upside down')
     s.put('VERA', 960, 1, 'sit_floor', hold={'n': 'HC-PRP-002'})
     s.put('ZOYA', 1240, -1)
-    s.eyes(0, 'S1e', (960, 420), r0=1000., r1=340., hep=6.)
+    s.eyes(0, 'S1', (960, 420), r0=950., r1=210., hep=4.5)
     s.tell('In February, there were rings round the lamps. Then the rings ate the lamps.', 'AT', at=(960, 480, 1.25), cam=PUSH, wait=1., post=.5)
     s.tell('She learned everybody by their voice. She told no one.', 'MCU', on='VERA', do=[(0, 'VERA', 'look', AWAY)], post=.4)
     s.talk(('ZOYA', 'You are holding the book upside down.', dict(emo='doubt')),
@@ -188,7 +193,8 @@ def s10():
     s.crowd(CADETS, 5, 1480, 1880, 866, 905, ['HC-MOT-165', 'HC-MOT-016', 'HC-MOT-165'], seed=3, faces=0, dim=.12)
     s.tell('In April, some cadets and sailors were sent to shovel the snow out of the throne rooms. One of them walked into a frame, and apologised to it.', 'WS', at=(1040, 580, 1.1), cam=SLIDE, sfx=[(.6, SHOVEL, -2), (3., SHOVEL, -3)], do=[(5.2, 'MISHA', 'face', 1), (5.6, 'MISHA', 'gesture', 'HC-MOT-044'), (7.4, 'MISHA', 'face', -1)])
     s.talk(('MISHA', "We've finished, miss. Can we see the paintings now?", dict(emo='smile', to='ZOYA')),
-           ('ZOYA', 'There are no paintings. They have all gone.', dict(emo='sad', to='MISHA', post=.5)), wide='MS', group=['ZOYA', 'MISHA'])
+           ('ZOYA', 'There are no paintings. They have all gone.', dict(emo='sad', to='MISHA')),
+           ('MISHA', 'Oh. We could look at the frames. They are very nice frames.', dict(emo='worried', to='ZOYA', post=.5)), wide='MS', group=['ZOYA', 'MISHA'])
     s.shot('MCU', on='VERA', lines=[('VERA', 'Who told you that? Two by two, please. And wipe your feet.', dict(wait=.6))], do=[(0, 'VERA', 'look', AWAY), ('L0', 'VERA', 'emo', 'HC-MOT-063')], post=.8)
     s.amb(HALL, -3).amb(MURMUR, -10)
     s.music(BED, -6, fade_in=1.5)
@@ -207,7 +213,7 @@ def tour(id, title):
 
 def s11():
     s = tour('S11', 'The ship')
-    s.picture(((.6, .70, .34), (3.4, .33, .46), (99., .45, .85)), t0='S1')
+    s.picture(((.6, .70, .34), (4., .49, .46), (99., .45, .85)), t0='S1', ship='S1+4.4')
     s.shot('MS', on='VERA', lines=[('VERA', 'The Garden by the Sea. Come closer. It does not bite.', dict(wait=.5))], do=[(0, 'VERA', 'look', AWAY)], post=.3)
     s.shot('WS', at=(960, 540, 1.02), lines=[('VERA', 'It is evening. The sun is low, there, on the water.', dict(wait=.5)), ('VERA', 'And that is a ship. Look how she leans.', dict(wait=.5))], do=[(0, 'VERA', 'gesture', PAINT), (0, 'VERA', 'look', AWAY), ('L1', 'VERA', 'gesture', 'HC-MOT-030')], post=1.)
     s.tell('Somebody giggled. Then nobody did. A man in the second row moved his boots back from the water.', 'MCU', on='CADET', do=[(0, 'CADET', 'look', (968, 353)), (3.5, 'CADET', 'look', (1560, 890)), (3.5, 'CADET', 'emo', 'HC-MOT-059')])
@@ -223,7 +229,7 @@ def s12():
     s.picture()
     s.shot('MCU', on='MISHA', lines=[('MISHA', 'Does she get there?', dict(wait=.6))], do=[(0, 'MISHA', 'look', (850, 340))], post=.3)
     s.hush('MS', ['MISHA', 'CADET'], 2., do=[(.2, 'CADET', 'look', 'MISHA'), (1.2, 'CADET', 'look', 'VERA')])
-    s.talk(('VERA', 'In three hundred years, nobody has asked that.', dict(emo='surprised', to='MISHA')),
+    s.talk(('VERA', 'In sixty years, nobody has asked that.', dict(emo='surprised', to='MISHA')),
            ('MISHA', "So she doesn't.", dict(emo='sad', to='VERA')),
            ('VERA', 'So she is still sailing.', dict(emo='tender', to='MISHA', frame='CU', wait=.7, post=1.2)), wide=None, over=False)
     s.amb(HALL, -5).amb(SEA, -9)
@@ -236,7 +242,7 @@ def s13():
     s.picture(t1='S2')
     s.picture((*FULL[:3], (1.2, .29, .76)), t0='S2', t1='S6')
     s.picture(tan=.8, t0='S6')
-    s.girl()
+    s.girl(t0='S2+1.5', t1='S6+1.2')
     s.shot('MCU', on='VERA', lines=[('VERA', 'Now look left. A pear tree. The pears are ripe. There is a table, and bread, and an old lady asleep in her chair, just out of the picture.', dict(wait=.4))], do=[(0, 'VERA', 'gesture', PAINT), (0, 'VERA', 'look', AWAY)], post=.2)
     s.tell('They had eaten one slice of bread that day. Every one of them was looking for the table.', 'MS', on=['MISHA', 'CADET'], do=[(0, 'MISHA', 'look', (700, 420)), (0, 'CADET', 'look', (700, 420))])
     s.shot('AT', at=(900, 420, 1.55), cam=PUSH, lines=[('VERA', 'And under the tree stands a girl. A yellow coat. She has been holding that pear for quite a while.', dict(wait=1.2)), ('VERA', 'She has been told to wait until everybody is at the table.', dict(wait=.3))], do=[(1.5, 'GIRL', 'show')], post=.6)
@@ -283,7 +289,7 @@ def s15():
 
 
 def s16():
-    s = gallery('S16', 'Drying the frames', 'cq_ngay_gio')
+    s = gallery('S16', 'Drying the frames', 'cq_ngay_gio', 'dem_trang')
     s.put('STEPAN', 1130, -1)
     s.put('VERA', 780, 1)
     s.prop(FRAMES, 1560, z=-12)
@@ -299,8 +305,25 @@ def s16():
     return s
 
 
+def s16b():
+    s = cellar('S16B', 'A notice to all staff', 'ww1_van_phong')
+    s.put('CHIEF', 700, 1)
+    s.put('VERA', 1010, -1)
+    s.put('ZOYA', 1300, -1)
+    s.crowd(CITY, 7, 1420, 1900, 852, 900, ['HC-MOT-016', 'HC-MOT-003', 'HC-MOT-009'], faces=-1, seed=15, dim=.18)
+    s.tell('It nearly went wrong once. In September the director put a sheet of paper in her hand, and asked her to read it out to the staff.', 'WS', at=(1040, 640, 1.3), cam=PUSH, do=[(3.5, 'CHIEF', 'gesture', 'HC-MOT-028'), (4.6, 'VERA', 'hold', {'n': 'HC-PRP-002'}), (5.4, 'ZOYA', 'emo', 'HC-MOT-057')])
+    s.shot('MCU', on='VERA', lines=[('VERA', '"To all staff. Your work this summer has been excellent. The director is proud of every one of you."', dict(wait=1.4))], do=[(0, 'VERA', 'gesture', 'HC-MOT-036'), (0, 'VERA', 'emo', 'HC-MOT-057'), ('L0', 'VERA', 'emo', 'HC-MOT-063')], post=.4)
+    s.talk(('CHIEF', 'It says that there will be no coal.', dict(emo='doubt', tone='quiet')),
+           ('VERA', 'I know what I read.', dict(emo='firm', wait=.8, post=.6)), wide=None)
+    s.shot('CU', on='CHIEF', dur=2.6, do=[(0, 'CHIEF', 'look', 'VERA'), (1.2, 'CHIEF', 'emo', 'HC-MOT-062')])
+    s.talk(('CHIEF', 'Yours is better. From now on, you will read all of them.', dict(emo='tender', post=1.1)), wide='MS', group=['CHIEF', 'VERA'])
+    s.amb(METRO, -6).amb(MURMUR, -10)
+    s.music(LOW, -5, t1='S4', fade_in=1.5)
+    return s
+
+
 def s17():
-    s = gallery('S17', 'Everybody knew her', 'cq_ngay_gio')
+    s = gallery('S17', 'Everybody knew her', 'cq_ngay_gio', 'dem_trang')
     s.picture()
     s.girl(hidden=False)
     s.put('VERA', 470, 1)
@@ -323,9 +346,11 @@ def s18():
     s.put('MISHA', 860, 1)
     s.put('MATE', 1130, -1)
     s.put('MATE2', 1350, -1, 'cold')
-    s.tell('Misha took the picture back to his ship. In the coldest part of the winter, he described it to the whole crew. He did the ship. He did the sun. He did the girl.', 'WS', at=(1080, 620, 1.3), cam=PUSH, do=[(1., 'MISHA', 'gesture', PAINT), (6., 'MISHA', 'gesture', PAINT)])
+    s.tell(['Misha took the picture back to his ship. In the coldest part of the winter, he described it to the whole crew.', 'He did the sun. He did the captain. He did the girl.'], 'WS', at=(1080, 620, 1.3), cam=PUSH, do=[(1., 'MISHA', 'gesture', PAINT), (6., 'MISHA', 'gesture', PAINT)])
     s.talk(('MATE', 'Could I have a bite of that pear?', dict(emo='tired')),
-           ('MISHA', "No. We're waiting for everybody.", dict(emo='tender', post=1.)), wide='MS')
+           ('MISHA', "No. We're waiting for everybody.", dict(emo='tender')),
+           ('MATE', "Who's everybody?", dict(emo='doubt', frame='CU')),
+           ('MISHA', 'I should have asked her that.', dict(emo='doubt', frame='CU', post=1.)), wide='MS')
     s.amb(SEA, -5).amb(WIND, -2)
     s.music(THEME, -5, fade_in=1.5)
     return s.cut('ripple')
@@ -334,7 +359,8 @@ def s18():
 def s19():
     s = cellar('S19', 'A letter')
     s.put('ZOYA', 820, 1, hold={'n': 'HC-PRP-002'})
-    s.put('VERA', 1110, -1, 'sit_floor', hold={'n': PEAR})
+    s.put('VERA', 1110, -1, 'sit_floor')
+    s.prop(PEAR, 1000, 898, z=5, scale=.6, held=False)
     s.tell('A letter came. It had been looking for her for two years. She asked Zoya to read it. Her eyes were tired, she said.', 'WS', at=(960, 660, 1.4), cam=PUSH)
     s.shot('MCU', on='ZOYA', lines=[('ZOYA', '"To the mother of Katya, aged eight. The train of the fifth of July..."', dict(wait=.6)), ('ZOYA', '"We regret..."', dict(wait=1., tone='quiet'))], do=[(0, 'ZOYA', 'gesture', 'HC-MOT-036'), ('L0e', 'ZOYA', 'emo', 'HC-MOT-057'), ('L1', 'ZOYA', 'emo', 'HC-MOT-055')], post=1.8)
     s.shot('CU', on='VERA', dur=2.8, do=[(0, 'VERA', 'look', (900, 860)), (.8, 'VERA', 'emo', 'HC-MOT-053')])
@@ -350,13 +376,15 @@ def s20():
     s = gallery('S20', 'Word for word', 'cq_dem_vay')
     s.put('MISHA', 1110, -1)
     s.put('VERA', 800, 1)
-    s.vfx('HC-VFX-090', 0, 0, t0=.5, t1='S0e')
     s.tell('In January 1944, after almost nine hundred days, the ring round the city broke. There were rockets. Misha came back, on a stick, and asked if he could hear the picture again.', 'WS', at=(960, 560, 1.12), cam=PUSH, sfx=[(.6, 'HC-SFX-063', 0), (2.8, 'HC-SFX-063', -2), (5., 'HC-SFX-063', -3)])
     s.talk(('VERA', 'You tell it. I have a cold.', dict(emo='calm')),
            ('MISHA', "It is evening. The sun is low, on the water. That's a ship. Look how she leans.", dict(emo='smile')),
            ('VERA', 'You left out the captain.', dict(emo='smile')),
            ('MISHA', "He's busy. And there's a girl under the tree. I know her better than my own sister.", dict(emo='tender', frame='CU')),
-           ('VERA', 'So do I.', dict(emo='HC-MOT-238', frame='CU', tone='quiet', wait=.8, post=1.4)), wide=None)
+           ('MISHA', 'The crew have been asking what she is called.', dict(emo='smile', frame='MCU')),
+           ('VERA', 'Katya.', dict(emo='HC-MOT-238', frame='CU', tone='quiet', wait=1.)),
+           ('MISHA', 'Does it say so on the picture?', dict(emo='doubt')),
+           ('VERA', 'No. Somebody forgot to write it down.', dict(emo='tender', frame='CU', tone='quiet', wait=.5, post=1.5)), wide=None)
     s.amb(HALL, -5).amb(WIND, -7)
     s.music(THEME, -3, t0='S1', fade_in=1.5)
     return s
@@ -386,7 +414,8 @@ def s22():
     s.tell('The next day, Vera came to resign. She needed somebody to write the letter for her.', 'WS', on=['ZOYA', 'VERA'], cam=PUSH)
     s.talk(('VERA', 'The visitors will have pictures now. They can look for themselves.', dict(emo='calm')),
            ('ZOYA', 'I have to put a reason.', dict(emo='sad')),
-           ('VERA', 'Put: the paintings are back.', dict(emo='fading_smile', post=1.2)), wide=None)
+           ('VERA', 'Put: the paintings are back.', dict(emo='fading_smile')),
+           ('ZOYA', 'Some of us will miss the old ones.', dict(emo='tender', tone='quiet', post=1.2)), wide=None)
     s.amb('HC-SFX-020', -3).amb(PENCIL, -8, 'S2')
     return s
 
@@ -431,7 +460,7 @@ def s25():
     s = gallery('S25', 'What is really there', 'med_lang_chieu', 'hoa_binh')
     s.picture(t1='S5')
     s.picture((*FULL[:3], (.6, .56, .80)), t0='S5')
-    s.girl(985, 582)
+    s.girl(985, 582, t0='S5+.9')
     s.put('VERA', 470, 1)
     s.put('ZOYA', 230, 1)
     s.put('MISHA', 1420, -1)
@@ -457,7 +486,8 @@ def s26():
     s.put('VERA', 720, 1)
     s.put('MISHA', 1390, -1)
     s.put('ZOYA', 1640, -1)
-    s.tell('When everybody had gone, she put her hand behind the frame, and found the place on the wall. You can feel pencil, if you know where it was. Five letters. K, A, T, Y, A.', 'MS', on='VERA', cam=PUSH, do=[(.5, 'VERA', 'gesture', 'HC-MOT-216'), (0, 'VERA', 'look', (900, 420)), (5., 'VERA', 'emo', 'HC-MOT-062')], post=1.2)
+    s.tell('When everybody had gone, she put her hand behind the frame, and found the place on the wall. You can feel pencil, if you know where it was.', 'MS', on='VERA', cam=PUSH, do=[(.5, 'VERA', 'gesture', 'HC-MOT-216'), (0, 'VERA', 'look', (900, 420)), (5., 'VERA', 'emo', 'HC-MOT-062')], post=.5)
+    s.tell('Five letters. K, A, T, Y, A.', 'CU', on='VERA', wait=.4, do=[(0, 'VERA', 'look', (900, 420)), (.8, 'VERA', 'emo', 'HC-MOT-055')], post=1.6)
     s.talk(('VERA', 'That was a very poor description, Misha.', dict(emo='firm', to='MISHA')),
            ('MISHA', 'Yes, ma\'am.', dict(emo='worried', to='VERA')),
            ('VERA', 'You do not put a child next to a well.', dict(emo='firm', to='MISHA', frame='CU', wait=.6)),
@@ -486,12 +516,12 @@ def s27():
 
 
 def film():
-    return make('WW2-03', 'The Empty Frames', [f() for f in (s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, s16, s17, s18, s19, s20, s21, s22, s23, s24, s25, s26, s27)],
+    return make('WW2-03', 'The Empty Frames', [f() for f in (s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, s16, s16b, s17, s18, s19, s20, s21, s22, s23, s24, s25, s26, s27)],
                 score=[dict(id=END, t0='S27', t1='S27e', gain=0, fade_in=1.5, fade_out=3.)],
                 chapters=[('A museum with no paintings', 'S1'), ('Seven days to pack', 'S2'), ('The city is surrounded', 'S5'), ('Can we see the paintings?', 'S10'), ('The girl with the pear', 'S13'), ('How many fingers?', 'S14'), ('A letter', 'S19'), ('Box ninety-one', 'S21'), ('Opening day', 'S24')])
 
 
-THUMB = dict(scene='S13', at=20., text='THERE IS|NO PAINTING', side='right', zoom=1.0, dx=-250, dy=0)
+THUMB = dict(scene='S1', at=19.4, text='THE FRAMES|ARE EMPTY', side='right', zoom=1.15, dx=-250, dy=30)
 SEO = dict(
     title='She Gave Tours of a Museum With No Paintings. Leningrad, 1942.',
     alt_titles=['The Empty Frames | An Animated Story from the Siege of Leningrad', 'The Guide Who Described Paintings That Were Not There'],
