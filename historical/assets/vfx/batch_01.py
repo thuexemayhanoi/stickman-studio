@@ -1237,9 +1237,9 @@ def tr_stamp(g, a, b, u, c='#0d0b10'):
                 if near > 0:
                     k = 1 + .9 * (1 - near ** 2)
                     with g.at(cx, cy - 210 * (1 - near ** 2), rot=rot * (1 - near) * 2 + rot, scale=k):
-                        for j in range(5):          # bóng mềm xếp lớp, nét dần khi dấu xuống sát
-                            e = (j - 2) * (3 + 26 * (1 - near))
-                            g.rect(-bw / 2 - e, -bh / 2 - e, bw + 2 * e, bh + 2 * e, '#000000', outline=False, r=max(2., 26 + e), shade_k=0, alpha=(.05 + .32 * near ** 3) / 2.2)
+                        for j in range(3):          # bóng mềm xếp lớp, nét dần khi dấu xuống sát
+                            e = (j - 1) * (5 + 44 * (1 - near))
+                            g.rect(-bw / 2 - e, -bh / 2 - e, bw + 2 * e, bh + 2 * e, '#000000', outline=False, r=max(2., 26 + e), shade_k=0, alpha=(.05 + .32 * near ** 3) / 1.4)
                 continue
             solid, caught = _imprint(i)
             one = solid * (.86 + .14 * clamp((u - t0) / .05))
