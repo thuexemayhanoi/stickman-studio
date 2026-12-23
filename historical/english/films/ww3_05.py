@@ -218,7 +218,7 @@ def stub(g, dur=12., join=None):
     """join: seconds at which the torn page has slid home. None: only the corner is there."""
     _desk(g)
     t = g.t
-    with g.at(960, 560, rot=-.8):
+    with g.at(960, 560, rot=-.8, scale=1 + .005 * t):
         g.rect(-800, -440, 1600, 880, '#3f6a58', width=8, r=14)
         for i in range(4):
             g.rect(-770 + 4 * i, -414 + 3 * i, 1540 - 8 * i, 828 - 6 * i, shade(PAPER, -.10 + .03 * i), width=2)

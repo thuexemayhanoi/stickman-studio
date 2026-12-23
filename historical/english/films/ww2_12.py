@@ -313,11 +313,11 @@ def drawer(g, dur=9., out=1.4):
 def salt_page(g, dur=8.):
     g.vgrad(-400, -300, 2800, 1700, ['#5a4636', '#2a2020'])
     g.glow(960, 460, 1100, '#ffd9a0', .34)
-    with g.at(960, 780, rot=3, scale=1.9):
+    with g.at(960, 780, rot=3, scale=1.9 * (1 + .006 * g.t)):
         newspaper(g, 0, '', 'JULY 1946', 'crowd', c='#ece0bc', seed='salt')
     r = g.rng('salt grains')
     for k in range(150):
-        x, y = 960 + r.gauss(0, 330), 860 + r.gauss(0, 120)
+        x, y = 960 + r.gauss(0, 330) * (1 + .012 * g.t), 860 + r.gauss(0, 120) + 5 * g.t
         g.ellipse(x, y, r.uniform(3, 7), r.uniform(3, 6), '#ffffff', width=1.4, shade_k=0)
 
 
