@@ -98,3 +98,77 @@ MOT,Lau một vật nhỏ rất lâu,WW1-04,HC-MOT-163
 MOT,Lau một vật nhỏ rất lâu,WW1-08,HC-MOT-163
 MOT,Lau một vật nhỏ rất lâu,WW2-05,HC-MOT-163
 MOT,Lau sàn bằng cây lau,WW3-03,HC-MOT-164
+MOT,"Quét chổi, vun lại, đứng nhìn chỗ vừa sạch",MED-03,HC-MOT-165
+MOT,"Quét chổi, vun lại, đứng nhìn chỗ vừa sạch",CQ-01,HC-MOT-165
+MOT,"Quét chổi, vun lại, đứng nhìn chỗ vừa sạch",WW2-09,HC-MOT-165
+MOT,"Quét chổi, vun lại, đứng nhìn chỗ vừa sạch",MED-06,HC-MOT-165
+MOT,Thắt nút dây đếm ngày,WW3-02,HC-MOT-166
+MOT,Thắt nút dây đếm ngày,WW1-06,HC-MOT-166
+MOT,"Giặt vò trong chậu, vắt nước",WW2-10,HC-MOT-167
+MOT,"Giặt vò trong chậu, vắt nước",WW2-05,HC-MOT-167
+MOT,"Phơi vải lên dây, kẹp hai đầu",WW2-10,HC-MOT-168
+MOT,"Phơi vải lên dây, kẹp hai đầu",WW2-08,HC-MOT-168
+MOT,"Phơi vải lên dây, kẹp hai đầu",WW2-03,HC-MOT-168
+MOT,"Đan len, đếm mũi, tháo ra đan lại",WW2-09,HC-MOT-169
+MOT,Cuốn dây vào cẳng tay,CQ-05,HC-MOT-170
+MOT,Cuốn dây vào cẳng tay,MED-03,HC-MOT-170
+MOT,"Đóng đinh, đinh ngậm môi",WW2-03,HC-MOT-171
+MOT,"Đóng đinh, đinh ngậm môi",WW3-05,HC-MOT-171
+MOT,"Leo thang, tay chân thay nhau",WW1-05,HC-MOT-172
+MOT,"Leo thang, tay chân thay nhau",CQ-05,HC-MOT-172
+MOT,"Leo thang, tay chân thay nhau",WW3-05,HC-MOT-172
+MOT,"Xắt rau, gạt vào rổ, nếm trộm",CQ-03,HC-MOT-173
+MOT,"Xắt rau, gạt vào rổ, nếm trộm",MED-02,HC-MOT-173
+MOT,"Gõ phím, đọc lại, xóa, gõ tiếp",WW1-08,HC-MOT-174
+MOT,"Gõ phím, đọc lại, xóa, gõ tiếp",WW3-03,HC-MOT-174
+MOT,"Gõ phím, đọc lại, xóa, gõ tiếp",WW3-01,HC-MOT-174
+MOT,"Bới tro bằng que, nhặt lên thổi",WW2-04,HC-MOT-175
+MOT,"Bới tro bằng que, nhặt lên thổi",MED-07,HC-MOT-175
+MOT,"Bới tro bằng que, nhặt lên thổi",WW2-08,HC-MOT-175
+MOT,"Sàng nia, hất thóc",WW2-01,HC-MOT-176
+MOT,"Sàng nia, hất thóc",MED-06,HC-MOT-176
+MOT,"Sàng nia, hất thóc",CQ-01,HC-MOT-176
+MOT,Cúi thổi lửa nhóm bếp,MED-02,HC-MOT-177
+MOT,Cúi thổi lửa nhóm bếp,CQ-03,HC-MOT-177
+MOT,Cúi thổi lửa nhóm bếp,WW3-01,HC-MOT-177
+MOT,Hơ tay trên lửa,MED-02,HC-MOT-178
+MOT,Hơ tay trên lửa,CQ-04,HC-MOT-178
+MOT,Hơ tay trên lửa,WW1-03,HC-MOT-178
+MOT,Hơ tay trên lửa,WW1-01,HC-MOT-178
+MOT,"Vẽ bằng que trên đất, xóa bằng bàn tay",WW1-04,HC-MOT-179
+MOT,"Vẽ bằng que trên đất, xóa bằng bàn tay",WW1-07,HC-MOT-179
+MOT,"Vẽ bằng que trên đất, xóa bằng bàn tay",MED-06,HC-MOT-179
+MOT,"Vẽ bằng que trên đất, xóa bằng bàn tay",MED-04,HC-MOT-179
+MOT,"Viết phấn lên bảng, lùi xem, ngoảnh xuống lớp",WW3-01,HC-MOT-180
+MOT,"Viết phấn lên bảng, lùi xem, ngoảnh xuống lớp",WW3-04,HC-MOT-180
+MOT,"Viết phấn lên bảng, lùi xem, ngoảnh xuống lớp",WW3-05,HC-MOT-180
+MOT,"Viết phấn lên bảng, lùi xem, ngoảnh xuống lớp",WW2-06,HC-MOT-180
+MOT,"Phát thẻ, phát giấy dọc hàng",WW1-05,HC-MOT-181
+MOT,"Phát thẻ, phát giấy dọc hàng",WW3-02,HC-MOT-181
+MOT,"Phát thẻ, phát giấy dọc hàng",WW3-05,HC-MOT-181
+MOT,"Chải tóc, cắt tóc cho người ngồi",CQ-06,HC-MOT-182
+MOT,"Chải tóc, cắt tóc cho người ngồi",WW2-02,HC-MOT-182
+MOT,"Chải tóc, cắt tóc cho người ngồi",WW2-08,HC-MOT-182
+MOT,Khoác áo cho người khác,WW1-01,HC-MOT-183
+MOT,Khoác áo cho người khác,CQ-03,HC-MOT-183
+MOT,Khoác áo cho người khác,MED-05,HC-MOT-183
+MOT,Khoác áo cho người khác,MED-02,HC-MOT-183
+MOT,Cởi mũ ôm trước ngực,WW2-08,HC-MOT-184
+MOT,Cởi mũ ôm trước ngực,MED-07,HC-MOT-184
+MOT,Cởi mũ ôm trước ngực,WW2-10,HC-MOT-184
+MOT,Cởi mũ ôm trước ngực,WW2-01,HC-MOT-184
+MOT,Đội và chỉnh mũ cho ngay ngắn,CQ-07,HC-MOT-185
+MOT,Đội và chỉnh mũ cho ngay ngắn,WW1-01,HC-MOT-185
+MOT,Đội và chỉnh mũ cho ngay ngắn,WW2-12,HC-MOT-185
+MOT,"Tháo giày đổ sỏi, xỏ lại",MED-08,HC-MOT-186
+MOT,"Tháo giày đổ sỏi, xỏ lại",MED-06,HC-MOT-186
+MOT,"Tháo giày đổ sỏi, xỏ lại",WW3-04,HC-MOT-186
+MOT,Hà hơi xoa tay,WW1-05,HC-MOT-187
+MOT,Hà hơi xoa tay,WW2-06,HC-MOT-187
+MOT,Hà hơi xoa tay,WW1-03,HC-MOT-187
+MOT,"Cúi gập, tay áp đùi kiểu Nhật",WW1-07,HC-MOT-188
+MOT,"Cúi gập, tay áp đùi kiểu Nhật",WW2-04,HC-MOT-188
+MOT,"Cúi gập, tay áp đùi kiểu Nhật",MED-03,HC-MOT-188
+MOT,Ôm chầm rồi mới tin là thật,CQ-04,HC-MOT-189
+MOT,Ôm chầm rồi mới tin là thật,WW3-02,HC-MOT-189
+MOT,Ôm chầm rồi mới tin là thật,WW2-12,HC-MOT-189
