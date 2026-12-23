@@ -6,7 +6,7 @@ Chuyển động chỉ phụ thuộc g.t và tham số; ngẫu nhiên lấy theo
 import random
 from contextlib import contextmanager
 
-from ...core.draw import ease, tube
+from ...core.draw import ease
 from ._kit import *
 from ._kit import __all__ as _GOC
 
@@ -36,6 +36,33 @@ def thang(g, goc=0., held=True):
 
 
 # ================================================================ khối
+def tube(pts, w0, w1):
+    """Ống thuôn đi qua các điểm, đầu tròn. Lấy mẫu dày theo đường cong rồi mới dựng viền, nên thanh dài ít điểm không bị xoắn ở hai đầu như bản trong core."""
+    P = [pts[0], *pts, pts[-1]]
+    tim = []
+    for i in range(1, len(P) - 2):
+        p0, p1, p2, p3 = P[i - 1:i + 3]
+        n = 1 if len(pts) == 2 else 10
+        for j in range(n):
+            t = j / n
+            tim.append(tuple(.5 * (2 * b + (c - a) * t + (2 * a - 5 * b + 4 * c - d) * t * t + (3 * b - a - 3 * c + d) * t ** 3) for a, b, c, d in zip(p0, p1, p2, p3)))
+    tim.append(pts[-1])
+    total = sum(math.dist(a, b) for a, b in zip(tim, tim[1:])) or 1.
+    trai, phai, run, m = [], [], 0., len(tim)
+    for i, (x, y) in enumerate(tim):
+        run += math.dist(tim[i - 1], tim[i]) if i else 0
+        a, b = tim[max(0, i - 1)], tim[min(m - 1, i + 1)]
+        d = math.dist(a, b) or 1.
+        nx, ny, r = -(b[1] - a[1]) / d, (b[0] - a[0]) / d, lerp(w0, w1, run / total) / 2
+        trai.append((x + nx * r, y + ny * r))
+        phai.append((x - nx * r, y - ny * r))
+
+    def dau(p, q, r, k):                                                           # nửa vòng tròn ở đầu ống
+        a = math.atan2(p[1] - q[1], p[0] - q[0])
+        return [(p[0] + r * math.cos(a + k * u), p[1] + r * math.sin(a + k * u)) for u in (1.05, .52, 0, -.52, -1.05)]
+    return L([*dau(tim[0], tim[1], w0 / 2, 1), *trai, *dau(tim[-1], tim[-2], w1 / 2, 1), *phai[::-1]])
+
+
 def cyl(g, path, c, w=2.6, hi=.26, lo=-.48, kind=None, a=.3, scale=.6, rot=0., ink=None):
     """Khối tròn xoay đứng: sáng lệch về phía đèn, tối dần sang phía khuất."""
     if isinstance(path, (list, tuple)):
@@ -261,6 +288,29 @@ def dau_son(g, q, u0, v0, u1, v1, c='#b3362a', a=.86):
         g.line([P(*p) for p in pts], max(1., s * .09), c, a)
 
 
+def so(g, n, x, y, size, c='#f2ecdc', a=1., rot=0.):
+    """Chữ số viết tay hoặc quét vôi: tâm ở (x, y)."""
+    with g.at(x, y, rot=rot):
+        g.text(str(n), 0, size * .34, size, c, a, 'Regular', 'center')
+
+
+def lua(g, x, y, w, h, a=1., key=0, c0='#ff8a2e', c1='#ffd98a'):
+    """Lửa thấp bè ngang: vài lưỡi lửa liền chân, đáy ở y."""
+    keep, g.tint = g.tint, None
+    n = max(3, int(w / (h * .42)))
+    for lop, cc, k in ((0, c0, 1.), (1, c1, .58)):
+        pts = [(x - w / 2 * (1 - .12 * lop), y)]
+        for i in range(n):
+            u = (i + .5) / n
+            hh = h * k * (.62 + .38 * math.sin(g.t * (7.3 + i % 3) + i * 1.9 + key)) * (.6 + .4 * math.sin(math.pi * u))
+            xx = x + (u - .5) * w * (1 - .16 * lop)
+            pts += [(xx + 3 * math.sin(g.t * 6 + i + key), y - hh), (xx + w / n / 2, y - hh * .32)]
+        pts[-1] = (x + w / 2 * (1 - .12 * lop), y)
+        g.poly([*pts, (x, y + h * .06)], cc, outline=False, smooth=True, shade_k=0, alpha=a * (.92 if lop else .85))
+    g.glow(x, y - h * .3, max(w, h) * .8, c0, .42 * a)
+    g.tint = keep
+
+
 # ================================================================ nước, đất
 def song(g, x0, x1, y, h=26, c='#4f7f8c', key='nước', a=1.):
     """Vạt nước nhìn chếch: đặt vật nổi lên trên, vài vạch lấp lánh trôi chậm, hai đầu tan dần."""
@@ -386,4 +436,4 @@ def bo_keo(g, di=0., c='#b98a55', sung='ngan', gu=.0, vet=None, che=True):
 
 
 __all__ = ['TAU', 'MUC', 'ease', 'tube', 'rnd', 'thang', 'cyl', 'lan_ngang', 'under', 'bat_tron', 'hop', 'quad', 'manh', 'dots', 'dash', 'rod', 'day', 'net', 'nut', 'vai', 'nep', 'va', 'rom',
-           'cot_chu', 'dong_chu', 'trien', 'dau_son', 'song', 'mo_dat', 'nhip', 'chan', 'bo_keo', *_GOC]
+           'cot_chu', 'dong_chu', 'trien', 'dau_son', 'so', 'lua', 'song', 'mo_dat', 'nhip', 'chan', 'bo_keo', *_GOC]
