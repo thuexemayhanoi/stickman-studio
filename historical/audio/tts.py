@@ -117,6 +117,7 @@ def rubber(x, tempo=1., pitch=0., formant=0.):
                      ':pitchq=quality:formant=preserved')
     if not steps:
         return x
+    x = np.pad(x, int(.2 * SR))                             # rubberband làm mờ mép: chừa lặng, cắt lại sau
     raw = ['-f', 'f32le', '-ar', str(SR), '-ac', '1']
     p = subprocess.run(['ffmpeg', '-v', 'error', *raw, '-i', 'pipe:0', '-af', ','.join(steps), *raw, 'pipe:1'],
                        input=x.astype(np.float32).tobytes(), capture_output=True, check=True)
@@ -153,6 +154,7 @@ def dress(raw, prof, tone, seed):
     rng = np.random.default_rng(seed)
     x = trim(raw.astype(np.float64))
     x = rubber(x, prof['speed'] * tone.get('speed', 1.), prof['pitch'] + tone.get('pitch', 0.), prof['formant'])
+    x = trim(x, .06, .13)
     if prof['age']:
         x = tremble(x, prof['age'], rng)
     air = min(1., prof['breath'] + tone.get('breath', 0.))
