@@ -6,9 +6,9 @@ Sinh tự động bằng `python -m historical.qa.report` từ `qa/evidence/tria
 
 | Đoạn | SHA-256 | Dài | QA kỹ thuật (máy đo) | Tác nhân QA độc lập | Người duyệt |
 | --- | --- | --- | --- | --- | --- |
-| WW1-01 | `d7017e3b782bf004…` | 215,8 giây | 16/16 | 77/100, không lỗi chặn | **CHỜ NGƯỜI DUYỆT** |
+| WW1-01 | `2a25061589eb5f31…` | 220,2 giây | 17/17 | 80/100, không lỗi chặn | **CHỜ NGƯỜI DUYỆT** |
 | CQ-01 | `e68fb8c59e02cd37…` | 212,4 giây | 17/17 | 79/100, không lỗi chặn | **CHỜ NGƯỜI DUYỆT** |
-| WW3-01 | `b4e95e201a02cf62…` | 211,9 giây | 16/16 | 78/100, không lỗi chặn | **CHỜ NGƯỜI DUYỆT** |
+| WW3-01 | `b4e95e201a02cf62…` | 211,9 giây | 17/17 | 78/100, không lỗi chặn | **CHỜ NGƯỜI DUYỆT** |
 
 Điểm của tác nhân là máy chấm: xem khung hình và số đo âm thanh, không nghe được như người. Điểm này chỉ quyết định việc đẩy và hợp nhất mã. Chưa có người duyệt thì chưa đoạn nào được ghi "Đạt".
 
@@ -17,10 +17,10 @@ Sinh tự động bằng `python -m historical.qa.report` từ `qa/evidence/tria
 | Mục | Tối đa | WW1-01 | CQ-01 | WW3-01 |
 | --- | --- | --- | --- | --- |
 | Kể chuyện và nhịp | 20 | 17 | 17 | 15 |
-| Diễn xuất | 15 | 10 | 11 | 11 |
+| Diễn xuất | 15 | 11 | 11 | 11 |
 | Nhận ra nhân vật | 10 | 8 | 8 | 8 |
-| Bối cảnh, ánh sáng, máy quay | 15 | 12 | 12 | 13 |
-| Bố cục điện thoại | 10 | 8 | 8 | 7 |
+| Bối cảnh, ánh sáng, máy quay | 15 | 13 | 12 | 13 |
+| Bố cục điện thoại | 10 | 9 | 8 | 7 |
 | Lời và khẩu hình | 10 | 7 | 7 | 7 |
 | Nhạc, tiếng động, khoảng lặng | 10 | 7 | 8 | 8 |
 | Nhất quán lịch sử | 10 | 8 | 8 | 9 |
@@ -29,10 +29,12 @@ Sinh tự động bằng `python -m historical.qa.report` từ `qa/evidence/tria
 
 | Đoạn | Máy | Tiến trình | Khung | Thời gian dựng | So với thời lượng phim | ms/khung/tiến trình | RAM đỉnh | MP4 | Tải máy trước khi chạy |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| WW1-01 | 4 vCPU 2.30GHz, 15,7 GB, không GPU | 4 | 5180 | 12,0 phút | 3,3 lần | 527 | 2,66 GB | 144,9 MB | 4,2 |
+| WW1-01 | 4 vCPU 2.30GHz, 15,7 GB, không GPU | 4 | 5284 | 15,6 phút | 4,2 lần | 672 | 2,72 GB | 147,0 MB | 4,9 |
 | CQ-01 (máy đang bận việc khác) | 4 vCPU 2.30GHz, 15,7 GB, không GPU | 3 | 5097 | 21,0 phút | 6,0 lần | 714 | 2,07 GB | 143,4 MB | 6,8 |
 | WW3-01 | 4 vCPU 2.30GHz, 15,7 GB, không GPU | 4 | 5085 | 11,9 phút | 3,4 lần | 537 | 2,51 GB | 145,6 MB | 4,0 |
 | CQ-01, bản trước | 4 vCPU 2.30GHz, 15,7 GB, không GPU | 4 | 5097 | 11,6 phút | 3,3 lần | 519 | 2,68 GB | 142,9 MB | 5,1 |
+| WW1-01, bản trước | 4 vCPU 2.30GHz, 15,7 GB, không GPU | 4 | 5180 | 12,0 phút | 3,3 lần | 527 | 2,66 GB | 144,9 MB | 4,2 |
+| WW1-01, bản trước (máy đang bận việc khác) | 4 vCPU 2.30GHz, 15,7 GB, không GPU | 3 | 5235 | 25,1 phút | 6,9 lần | 820 | 2,13 GB | 145,6 MB | 6,9 |
 
 Số đo dựng đủ từ đầu, không dùng lại khúc cũ. Không suy từ benchmark Shorts. Lời thoại lấy từ kho đệm nên thời gian đọc giọng không nằm trong số này. Tải máy là trung bình một phút ngay trước khi chạy. Dòng ghi "máy đang bận việc khác" được dựng ở mức ưu tiên thấp trong lúc máy còn dựng và kiểm tài sản, nên chậm hơn khả năng thật; khi đó lấy dòng "bản trước" cùng phim làm số tham chiếu (đo lúc không chạy việc nặng nào khác, trên MP4 có sha256 khác).
 
@@ -40,8 +42,8 @@ Số đo dựng đủ từ đầu, không dùng lại khúc cũ. Không suy từ
 
 ### WW1-01
 
-- h264 1920x1080 24/1 yuv420p bt709, aac 48000 2ch, 5180 khung, 5,37 Mbps, 144,9 MB
-- Độ lớn -15,1 LUFS, đỉnh thật -1,5 dBTP; lời cao hơn nhạc ít nhất 14,0 dB (đo trên 17 đoạn có nhạc nền)
+- h264 1920x1080 24/1 yuv420p bt709, aac 48000 2ch, 5284 khung, 5,34 Mbps, 147,0 MB
+- Độ lớn -15,0 LUFS, đỉnh thật -1,5 dBTP; lời cao hơn nhạc ít nhất 14,0 dB (đo trên 17 đoạn có nhạc nền)
 - Khẩu hình: 30/30 câu khớp trong ±2 khung; 49 phụ đề
 - Máy nghe lại lời: CER trung bình 3,8% trên 40 câu
 - Mọi mục đều đạt
@@ -66,22 +68,29 @@ Số đo dựng đủ từ đầu, không dùng lại khúc cũ. Không suy từ
 
 ### WW1-01
 
-- 58,4 s, vừa: Khoác áo: từ 58,375 sang 58,417 chiếc áo Thìn đang cầm bị thay trong một khung bằng hình áo khác, sáng hơn, đã nằm trên lưng Lành; hai khung 58,417 và 58,458 thấy cả hai chiếc áo cùng lúc, bàn tay Thìn khuất hẳn, rồi mới cắt ở 58,5. Sửa: ẩn áo cũ đúng khung áo mới hiện, thêm 3–4 khung áo được nhấc lên theo tay, hoặc đổi áo đúng khung cắt cảnh.
-- 59,0 s, vừa: Lành há miệng giữ nguyên một hình từ khoảng 59,0 đến 63,2 (hơn 4 giây) trong khi người nói là Thìn (59,75–62,41). Trên điện thoại dễ tưởng Lành đang nói, và làm cứng đúng nhịp tình cảm. Sửa: ngạc nhiên 0,4–0,6 giây rồi khép miệng, chuyển mắt và mày.
-- 63,1 s, vừa: Mặt Thìn đang sáng cam ở 62,9–63,0, sang cỡ cảnh 63,13–65,54 tối thành nâu sẫm, tới 65,54 sáng lại; nguồn đèn trong cảnh không đổi. Sửa: dùng cùng mức sáng nhân vật cho ba cỡ cảnh.
-- 189,2 s, vừa: Cắt từ trung cận sang trung cảnh: bút và tấm kê giấy trên tay cô Gấm (còn ở 189,125) biến mất ở 189,167; khung đầu tay vẫn ở dáng cầm bút nhưng rỗng, khung sau 189,208 nhảy sang dáng đặt tay lên đùi. Sửa: giữ bút và tấm kê trong cảnh sau, hoặc cho cô đặt xuống trước khi cắt.
-- 192,7 s, vừa: Khung đầu tiên sau cắt cảnh còn giữ dáng cũ rồi nhảy sang dáng mới ở khung kế: 18,25; 52,08; 189,17; 192,71; 202,38; 205,71. Rõ nhất ở 192,708 sang 192,75: đầu và nón cô Gấm xoay mạnh trong một khung. Sửa: tính dáng của cảnh mới ngay từ khung đầu, không nội suy từ cảnh trước.
-- 200,1 s, vừa: Cất thư vào hòm: từ 200,042 sang 200,083 lá thư nhảy khoảng 100 điểm ảnh sang phải và chui vào sau mép hòm trong một khung, bàn tay đứng yên. Sửa: cho thư trượt theo tay 4–6 khung rồi mới buông.
-- 13,5 s, vừa: Hàng thợ chờ viết thư (0–22 giây, rõ nhất 12–18): áo thắt eo, vạt xòe xếp nếp, nhìn ra váy nữ; ba mẫu người lặp lại chỉ đổi màu. Làm mờ ý 'lính thợ nam' ngay cảnh mở đầu. Sửa: vạt áo thẳng, bỏ nếp xếp, thêm khác biệt vóc dáng.
-- 186,8 s, vừa: Câu cú lật 'Trước cả lá thư đầu tiên' bị máy nhận dạng sai nặng trên bản trộn (CER 0,474), dù lời cao hơn nền 15,2 dB nên nhiều khả năng do phát âm chứ không do nhạc che. Cũng yếu: 107,2 (0,429) và 190,0 (0,318). Đây là số đo máy, cần người nghe xác nhận. Sửa nếu đúng: thu lại ba câu, đọc chậm hơn.
-- 66,5 s, nhẹ: Không có nhạc liên tục khoảng 66,5–162 giây (chừng 44% phim). Có thể là chủ ý từ lúc Thìn đi đến khi thư hồi âm về, nhưng các quãng không lời như 80–84 và 148–152 chỉ còn khoảng -34 đến -42 dBFS, loa điện thoại gần như câm. Cần người nghe quyết định.
-- 80,2 s, nhẹ: Đôi giày há mõm dưới giường màu nâu nhạt có dây, còn giày Thìn đi ra cửa ở 70–71,7 là giày sẫm trơn. Nên cho cùng mẫu.
-- 84,5 s, nhẹ: Lành quay nghiêng mạnh: khóe miệng và viền sáng lòi ra ngoài đường cằm, giữ khoảng 7 giây (83,8–91,5). Khóe miệng bác Kèn cũng ló ngoài ria ở khoảng 120,2–120,4.
-- 83,8 s, nhẹ: Hai cảnh đôi dài ít đổi dáng: 83,8–91,5 và 123,6–135,2; chủ yếu chỉ đầu và miệng cử động.
-- 142,3 s, nhẹ: Giấy báo tử và dấu của cơ quan Pháp viết bằng tiếng Việt (142–163). Là quy ước cho người xem dễ hiểu, nhưng nên có một dòng tiếng Pháp nhỏ hoặc ghi chú.
-- 40,7 s, nhẹ: Thư gửi tháng Giêng, thư trả lời tới nơi trong tháng Ba: khá gấp cho đường biển hai chiều Pháp – Bắc Kỳ năm 1917.
+- 65,2 s, vừa: Mặt và người Thìn đổi độ sáng theo nhát cắt: nâu sáng ở 65,125, nâu sẫm suốt 65,167–67,54, rồi sáng lại ở 67,583. Đèn trong cảnh không đổi, Lành ngồi cạnh vẫn sáng như cũ. Lỗi cũ còn nguyên. Sửa: dùng cùng mức sáng nhân vật cho ba cỡ cảnh.
+- 159,2 s, vừa: Lỗi mới, sinh ra từ chỗ vừa sửa tờ thư đóng dấu: ở 159,25–161,9 (khoảng 2,7 giây, trùng câu 'Vậy thì cho qua') bàn tay cầm con dấu che đuôi số 9, ngày đã khoanh đọc thành '20 tháng Ba 1917', cả ở cỡ đầy đủ lẫn cỡ 640. Đây là con số then chốt của cú lật. Trước đó (146–150,8) và sau khi ấn dấu (162–164,2) đọc đúng 29. Sửa: hạ tay hoặc dời con dấu xuống chừng 40–60 điểm ảnh.
+- 210,0 s, vừa: Lá thư mới biến mất khỏi hòm. Ở 205–206,67 phong thư trắng tem đỏ đứng rõ ở góc trước bên trái hòm; từ 210,042, cùng góc máy gần như y hệt, và cả toàn cảnh 213 trở đi, hòm chỉ còn xấp thư cũ. Đây là nửa còn lại của lỗi cất thư trong phiếu cũ. Sửa: giữ phong thư ở đúng chỗ đó trong hai cảnh cuối.
+- 13,5 s, nhẹ: Hàng thợ 0–22 giây đã đỡ: áo có thắt lưng, túi, cúc, gấu trơn, không còn ra váy. Còn lại ba mẫu người (mũ lưỡi trai, khăn quàng, nón rộng vành) lặp theo vòng cố định, và vài vạt áo ngắn vẫn hơi xòe.
+- 33,0 s, nhẹ: Mặt Lành khi quay gần nghiêng (32,8–34,2, cùng kiểu ở 179–181): mày xa dựng thành vạch dọc đè lên mắt, mi mắt xa nhô qua viền mặt. Miệng há thì nay đã nằm trong mặt; chỉ còn mép trái của môi khép chạm hoặc nhô qua đường cằm vài điểm ảnh ở 179,08 và 180,1–181.
+- 42,9 s, nhẹ: Hai thẻ 'Tháng Ba, thư nhà sang tới nơi' và 'Ba tháng sau' nay nằm góc trên trái, thoáng, đọc tốt ở cỡ 640. Mỗi thẻ vẫn chạy cùng khoảng 1 giây với phụ đề lời mẹ ở mép dưới.
+- 43,0 s, nhẹ: Thư gửi trong tháng Giêng, thư trả lời tới nơi trong tháng Ba: khá gấp cho đường biển hai chiều Pháp – Bắc Kỳ năm 1917. Lỗi cũ còn nguyên.
+- 58,9 s, nhẹ: Thìn quay người trong đúng một khung: 58,833 còn hướng phải, áo bên trái khung hình; 58,875 đã lật hướng trái, áo sang bên phải. Chỉ hai khung sau nhát cắt 58,792 nên trông như giật. Sửa: bắt đầu cảnh ở hướng mới.
+- 61,8 s, nhẹ: Câu 'Mười mấy bà mẹ đang đợi, tôi thì chỉ có một' chỉ cao hơn nhạc và tiếng động 9,4 dB, thấp nhất phim; câu trước đó 'Viết đi' 11,6 dB. Hai câu này cũng nhỏ hơn mặt bằng lời khoảng 4 dB. Chỉ là số đo. Sửa: hạ nhạc thêm 3–4 dB trong 59–64,5.
+- 62,0 s, nhẹ: Lành không còn há miệng khi Thìn nói (62–65,1 miệng khép), nhưng vẫn giữ mắt mở to nhìn về phía trước chứ không nhìn Thìn ở 62–67,6. Dạng tương tự ở 98,5–103; ở 102,75–104,3 miệng hé mà không có lời.
+- 68,5 s, nhẹ: Không có nhạc liền từ khoảng 68,5 đến 164 giây (43% phim). Có thể là chủ ý, nhưng các quãng không lời 81–86,5, 93–95, 102–109, 135–141,5 và 150–155,5 chỉ còn khoảng -38 đến -48 dBFS, loa điện thoại dễ như câm. Cần người nghe quyết định.
+- 75,5 s, nhẹ: Cửa lán sập trong 3 khung (75,375–75,458), hé lại ở 75,5–75,583 với tấm ván không có thanh ngang và nắm cửa, tới 75,625 hai thứ ấy lại hiện. Cảnh tối nên khó nhận ra. Tiếng sập khớp đúng khung 75,458.
+- 82,2 s, nhẹ: Đôi giày dưới giường (82,25–85,8) nhạt màu, có dây, còn giày Thìn đi ra cửa ở 70,6–73,7 là giày sẫm trơn. Các cọng rơm hình '>' trên thành giường vẫn trông như ký hiệu. Lỗi cũ còn nguyên.
+- 85,8 s, nhẹ: Cảnh đôi 85,8–93,5 dài gần 8 giây, thân và tay hai người gần như đứng yên; Lành giữ một hướng nhìn sang trái. Lỗi cũ còn.
+- 100,1 s, nhẹ: Bác Kèn đặt tay lên vai Lành (100,1–102,1): nõ tẩu vẽ đè lên cẳng tay ông, bóng dáng rối. Lỗi cũ còn nguyên.
+- 125,2 s, nhẹ: Bác Kèn mở to mắt nhìn thẳng ra người xem ở 125,2–128,6 trong lúc Lành nói 'Bà cụ chỉ có mỗi anh ấy' ngay bên cạnh; ánh nhìn không nối với bạn diễn.
+- 136,4 s, nhẹ: Lúc Lành nói 'Hết chiến tranh' xong và nép sau tờ giấy (136,4–137,2), mí mắt xếch và hẹp, đọc ra giận hơn là đau; tờ giấy che mất miệng. Bản cũ cũng vậy.
+- 144,4 s, nhẹ: Giấy báo tử và con dấu của cơ quan Pháp viết bằng tiếng Việt (144,4–164). Là quy ước cho dễ hiểu, nhưng nên có một dòng tiếng Pháp nhỏ hoặc ghi chú. Lỗi cũ còn nguyên.
+- 191,1 s, nhẹ: Câu cú lật 'Trước cả lá thư đầu tiên' máy nhận dạng kém đi: CER 0,421 (bản 74 điểm là 0,263), nghe thành 'Chức cả là thư đầu kia'. Các câu yếu khác: 109,22 'Mẹ ơi, con vẫn khỏe' 0,286; 173,43 câu của mẹ 0,280; 194,35 'Cô Gấm ơi…' 0,273; 32,77 'Có thịt hôm nào?' 0,250; 207,56 0,231. Trung bình cả phim 0,098, bằng bản cũ. Là số đo máy, có phụ đề đỡ, cần người nghe xác nhận.
+- 195,0 s, nhẹ: Cô Gấm mày xếch, miệng trễ suốt 195–206,7, đọc ra cau có hơn là ngậm ngùi; ở 199,5–202,6 cô nhìn ra phía trước chứ không nhìn anh đưa thư hay lá thư. Bản cũ cũng vậy. Sửa: hạ đầu mày trong, cho mắt theo lá thư.
+- 204,4 s, nhẹ: Cất thư đã hết lỗi nhảy khung: thư rời tay rồi trượt xuống hòm trong khoảng 12 khung (204,4–205). Còn hơi máy vì bàn tay đứng yên trong lúc thư tự đi.
 
-Cách chấm: Tách khung từ đúng tệp MP4 có mã băm trên. Xem toàn phim ở 1 và 4 khung/giây; xem 6–24 khung/giây ở các chỗ khoác áo, đi vòng bàn, hạ thư, mở và đóng cửa, đặt tay lên vai, trao thư, cất thư, đóng dấu, chuyển cảnh đen; so khung liền kề toàn phim bằng máy để tìm chỗ nhảy hình rồi xem lại bằng mắt các chỗ nghi. Xem cỡ 640 điểm ảnh cho điện thoại. Âm thanh chỉ đo, không nghe được: độ to, lời so với nền theo từng câu, thời điểm va chạm, quãng không nhạc, heard.json. Vì vậy điểm lời và âm là tạm, cần người nghe. QA kỹ thuật của máy ghi riêng, không cộng vào điểm. Chờ người duyệt.
+Cách chấm: Tách khung từ đúng tệp MP4 có mã băm trên, chấm lại từ đầu; phiếu ff4664297e43 (74 điểm) chỉ dùng để dò từng lỗi cũ, có mở song song bản WW1-01_v74.mp4 để so. Xem toàn phim ở 1 khung/giây; xem bốn khung quanh từng nhát cắt trong 40 nhát; xem 2–24 khung/giây ở hai lần gấp thư, thẻ chữ, Thìn đi vòng bàn, khoác áo, cửa, chuyển cảnh tuyết, đặt tay lên vai, viết thư, khoanh ngày, đóng dấu, trao thư, cất thư, hai cảnh cuối. So khung liền kề toàn phim bằng máy để tìm chỗ nhảy hình rồi xem lại bằng mắt. Xem cỡ 640 điểm ảnh có ghép phụ đề ở 24 thời điểm. Lỗi trong phiếu cũ đã hết: chân người đưa thư xuyên hòm (lỗi chặn; nay 194,4–197,0 anh đứng sau hòm, nắp và thân hòm che chân trước, thư cũng đi sau nắp); đổi áo trong một khung và mất tay; Lành há miệng suốt câu của Thìn; bút và ván của cô Gấm biến mất; khung đầu sau nhát cắt còn dáng cũ; tờ thư đóng dấu thiếu ngày và vòng khoanh; thẻ chữ đè lên người; vết dấu hiện sai lúc. Đã đỡ còn mức nhẹ: môi thò ngoài cằm, áo thợ như váy, chói tuyết (đỉnh sáng trung bình 198 thay cho 231, một lần). Hết một nửa: thư vào hòm. Còn nguyên: độ sáng mặt Thìn và các lỗi nhẹ ghi ở trên. Chớp sáng: phép tính riêng, chia khung thành ô 20x20, phần khung đổi sáng từ ba cặp trở lên trong một giây lớn nhất 5,75%, nên không ghi lỗi chặn. Đây là cách tính của tôi, không phải phép kiểm chuẩn. Âm thanh chỉ đo số, tôi không nghe được: độ to chung -15,0 LUFS, đỉnh thật -1,5 dBFS, LRA 13,4 LU; lời cao hơn nhạc và tiếng động trung vị 15,9 dB, thấp nhất 9,4 dB (câu 61,79), đo từ các stem, stem mix khớp tiếng trong MP4 với hệ số tương quan 0,9998; đọc review/heard.json và audio.png. Tiếng đóng dấu (161,958) và tiếng cửa (75,458) trùng đúng khung chạm. Điểm lời và âm vì vậy là tạm, giữ bằng phiếu cũ: dấu giọng, độ hay của giọng và nhạc, quãng lặng cần người nghe. Khớp miệng chỉ kiểm bằng hình ở một số câu. Không thấy máu me, vũ khí hay chiến thuật, không thấy chữ sai chính tả trên hình; dòng 'Nhân vật và thư từ hư cấu trên nền lịch sử có thật' đọc được. Chi tiết lịch sử chấm theo hiểu biết chung, chưa đối chiếu nguồn. QA kỹ thuật của máy ghi riêng, không cộng vào điểm. Không có lỗi chặn và điểm trên ngưỡng 70 của tác nhân, dưới mốc 85 của người. Chờ người duyệt.
 
 ### CQ-01
 
@@ -134,38 +143,25 @@ Tác nhân không tham gia làm tài sản chấm từng mã trên khung dựng 
 
 | Nhóm | Số mã | Trung bình | Thấp nhất | Dưới 70 | Lỗi chặn | Chấm lại |
 | --- | --- | --- | --- | --- | --- | --- |
-| BG | 88 | 87,3 | 76 | 0 | 0 | 0 |
-| CAM | 42 | 79,7 | 64 | 2 | 0 | 0 |
-| CHR | 116 | 79,2 | 60 | 10 | 0 | 0 |
-| MOT | 176 | 76,8 | 52 | 23 | 2 | 0 |
-| PRP | 120 | 79,8 | 64 | 2 | 0 | 0 |
-| TPL | 28 | 82,2 | 74 | 0 | 0 | 0 |
-| VFX | 90 | 81,5 | 60 | 3 | 0 | 0 |
-| WPN | 120 | 79,9 | 66 | 5 | 0 | 0 |
+| BG | 89 | 88,2 | 81 | 0 | 0 | 30 |
+| CAM | 42 | 80,4 | 70 | 0 | 0 | 4 |
+| CHR | 116 | 80,3 | 70 | 0 | 0 | 11 |
+| MOT | 176 | 78,8 | 70 | 0 | 0 | 63 |
+| PRP | 120 | 80,2 | 70 | 0 | 0 | 5 |
+| TPL | 28 | 85,1 | 80 | 0 | 0 | 11 |
+| VFX | 90 | 82,1 | 70 | 0 | 0 | 17 |
+| WPN | 120 | 80,6 | 71 | 0 | 0 | 18 |
 
 ### Mã dưới 75 điểm: dùng được nhưng nên chọn khung hoặc kèm đạo cụ
 
-- HC-CAM-027 (64): Tên "xoay quanh" nhưng hình là lia phải rồi lia trái, cùng họ với 036 và 044. Thêm mặt bình đổi theo từng nấc và cú ép ngang, hoặc đổi tên.
-- HC-CAM-025 (66): Tên nói "khung cố định" nhưng khung chạy dọc tới 300 px, ba lượt. Đổi tên thành "Mắt chạy lên vạch thước theo từng người".
+- HC-CAM-025 (70): Nay cố định thật, đúng tên; chỉ còn ba cú cộp dọc cỡ 5 tới 8 px. Gần như không phải một cú máy, sống nhờ người và thước trong cảnh.
 - HC-CAM-038 (70): Chỉ đẩy ngang 32 px, lắc 1,4 độ: ở điện thoại gần như không thấy. Nên tăng gấp rưỡi.
-- HC-CAM-042 (70): Tên nói "máy cố định" nhưng máy liếc 148 px, ba lần. Đổi tên "Mắt quay lại cái ghế ba lần".
 - HC-CAM-045 (70): Nhìn ra đẩy vào chậm có hai nấc nhỏ, gần 001; nên tăng nấc ray để ra tàu.
 - HC-CAM-052 (70): Trễ rồi bắt kịp chỉ thấy khi có người đang đi trong khung; đứng yên thì mơ hồ.
 - HC-CAM-023 (72): Một lần xem chỉ là trượt rồi cúi, gần 019 và 059; ý "ba lần kể" chỉ có khi dùng đủ ba cỡ máy.
 - HC-CAM-032 (72): Đứng yên hai phần ba thời gian rồi khẽ ngoái: đúng ý nhưng dễ tưởng lỗi nếu cỡ máy dưới 5 giây.
 - HC-CAM-036 (74): Trái, giữa, phải, giữa đều nhau: đọc được khi có rèm ở giữa.
-- HC-CHR-100 (60): Chăn thành bao tải tròn ở ngực, chân tay thò ra như áo gile; vòng vỏ ốc trong tên không nhìn thấy. Sửa: chăn choàng từ vai tới gối, chừa cổ cho vòng ốc.
-- HC-CHR-099 (63): Khăn quấn vai là thùng vàng cứng như áo phao, che hết vai tay; khi quỳ mép váy rời thành miếng chữ nhật. Sửa: khăn vắt chéo có nếp, hở cánh tay.
-- HC-CHR-092 (65): Vạt mũ vểnh ngang hai bên thành tai khỉ/tai cừu khi nhìn nhỏ. Sửa: cụp vạt xuống má hoặc buộc gọn lên chỏm.
-- HC-CHR-067 (66): Đàn sau lưng đọc ra đàn hạc/lia: dây xòe tam giác tới sát mép thùng. Sửa: thùng hình quả lê đầy, cần ngắn, 4 dây song song giữa mặt đàn.
-- HC-CHR-087 (66): Khăn xếp áo the đẹp nhưng ô cắt ngang ngực và chìa ra sau lưng như thanh kiếm xiên người, không tay nào giữ. Sửa: ép ô dọc dưới nách, khuỷu tay kẹp lại.
-- HC-CHR-139 (66): Dáng 0: tóc đen khép kín dưới cằm nên đọc ra râu quai nón hoặc khăn trùm. Sửa: tách tóc sang sau vai, hở cằm và cổ. Dáng 1-3 ổn.
-- HC-CHR-157 (66): Cùng lỗi 087: ô cắt ngang ngực, chìa ra sau, không tay giữ, như bị xiên. Sửa: kẹp dọc nách hoặc móc cán lên cẳng tay.
-- HC-CHR-082 (67): Chùm chìa khóa tốt nhưng khăn phủ vai là khối vuông trắng phồng tách rời khăn đầu, như đeo gối. Sửa: hạ thành yếm khăn mềm, bám vai, nối liền khăn đầu.
-- HC-CHR-148 (68): 4 dáng tốt, nhưng dáng 0 khi quay mặt chính diện/trái: chỏm mũ nghiêng ngược vành, tách thành đĩa bay, lọt khe thấy đầu. Sửa: xoay chỏm cùng góc với băng mũ.
-- HC-CHR-160 (69): Dáng cụ già rất rõ, nhưng ria là nét trắng lượn đè lên miệng, cận mặt như hàm răng hở. Sửa: ria hai bên mép, không cắt qua đường môi.
 - HC-CHR-059 (70): Đọc được người gác; vạt mũ hai bên như tai nghe, bó phù như bó củi: nên cho phù khía răng rõ hơn.
-- HC-CHR-113 (70): Khăn len vá có tua nhưng phồng tròn như bao, cùng khuôn với 099/100; nên cho khăn rủ hai đầu.
 - HC-CHR-077 (71): Xách thùng vữa rõ; bay giắt lưng gần như không thấy và nét nữ mờ, nên kéo bay ra khỏi tạp dề.
 - HC-CHR-109 (71): Áo người lớn quá gối rõ; tóc răng cưa đều như bánh răng, nên cho lọn không đều.
 - HC-CHR-125 (71): Áo rộng, sổ kẹp nách rõ; chìa khóa đeo cổ trong tên bị sổ che hẳn, chỉ còn dây.
@@ -173,46 +169,23 @@ Tác nhân không tham gia làm tài sản chấm từng mã trên khung dựng 
 - HC-CHR-057 (73): Cặp cao/thấp phân biệt tốt; dáng 0 không giáp, không khăn nên khó nhận là lính Tần.
 - HC-CHR-073 (73): Khăn chàm rất đẹp; mắt đục là đĩa xanh viền đậm nên giống kính một mắt, nên bỏ viền.
 - HC-CHR-075 (73): Áo choàng sang trọng rõ; túi giấy tờ có nắp tam giác y hệt phong bì hiện đại, nên đổi thành ống/túi da buộc dây.
+- HC-CHR-100 (73): Chăn thành áo choàng mở, vòng vỏ ốc rõ. Còn nhược: ngồi đất (009) mông váy thò thấp hơn bàn chân vài px, ngồi xổm (007) viền chăn gập thành vệt đỏ giữa lưng.
 - HC-CHR-101 (73): Khăn quấn trán, dây lưng thợ rõ; ở cận bút mực chọc ngang trán thay vì giắt tai.
 - HC-CHR-053 (74): Bàn gỗ đeo ngực rất hay; ở cận mặt bút cài tai nằm ngang trán, nên lùi về sau tai.
 - HC-CHR-097 (74): Ống tay ghim lên trình bày tôn trọng; ở cỡ nhỏ như cánh tay cụt phồng, nên để ống tay dẹt gấp có ghim rõ.
 - HC-CHR-102 (74): Cao lêu nghêu, tạp dề mộc rõ; bút ở trán và chỏm tóc như móc câu.
 - HC-CHR-105 (74): Cổ áo trắng tốt; tóc tết vòng nhìn như mũ len/bờ đê, nên thêm múi bện.
-- HC-MOT-154 (52): Hỏng hình: tay xa lật khuỷu 53 lần trong 8 giây, suốt chu kỳ chạy, cẳng tay quất ra rồi biến mất; "ngoái lại" chỉ là liếc ngang. Neo hai tay theo vai thay vì tọa độ tuyệt đối, tăng góc quay đầu.
-- HC-MOT-203 (56): Tên hứa "ba ngón" nhưng không có ngón nào, nhìn ra chỉ đường. Đổi tên thành "Giơ tay ra dấu, chỉ xuống đất" hoặc vẽ bàn tay ba ngón.
-- HC-MOT-137 (62): Tên "nằm co" nhưng người nằm ngửa gối dựng; đầu nhấc khỏi sàn không có gối đỡ. Cho nằm nghiêng gập gối, đầu chạm sàn, hoặc đổi tên.
-- HC-MOT-165 (62): Chỗ nối vòng lặp giật (.29H) và tay xa lật 8 lần (.30H), thấy ngay ở 0,2 giây đầu. Neo tay theo vai, khớp khung cuối với khung đầu.
-- HC-MOT-202 (62): Không có ngón rời nên đoán đọc thư hoặc bấm điện thoại; gần 036, 218, 220. Thêm hình bàn tay có ngón gập dần.
-- HC-MOT-076 (64): Kéo dây vắt vai: cẳng tay thắt nút trước ngực, lật 4 lần (.30H); chưa ra lực kéo của cả thân.
-- HC-MOT-078 (64): Thiếu mâm bát thì chỉ là quơ tay; khuỷu lật 7 lần. Tách ba nhịp lấy, úp, đậy cho khác hẳn nhau.
-- HC-MOT-228 (64): Đoán kinh ngạc hoặc sợ: không có má phồng, miệng không mím cong. Thêm môi mím cong, má phồng, mắt híp xen kẽ.
-- HC-MOT-069 (66): Xúc rồi chuyền đọc được một phần, nhưng khuỷu lật 10 lần (.29H) nên cẳng tay giật liên tục khi tay cắt qua đường vai.
-- HC-MOT-093 (66): Đoán thành hút tẩu: tay đục gần miệng, búa gõ quá nhỏ. Hạ hai tay xuống ngang bụng, tăng nhịp búa.
-- HC-MOT-106 (66): Từ 3,9 tới 5,7 giây hai cẳng tay thắt nút và lật 14 lần; đoạn đều tay thành rung tay.
-- HC-MOT-132 (66): Hai tay ôm thắt nút, lật 8 lần (.22H); gật chào đọc được.
-- HC-MOT-157 (66): Không thấy giày rộng thì chỉ là đi cúi đầu, gần 018. Cho gót trượt khỏi giày, kéo lê bàn chân, chân dạng hơn.
-- HC-MOT-237 (66): Đoán cau có nghi ngờ: mũi không nhăn, mặt không co. Thêm nếp mũi, nhắm một mắt, rụt đầu.
-- HC-MOT-109 (67): Đoán khâu hoặc đưa tay lên môi; ý "áp tay lên dấu tay" không ra vì không có mặt phẳng để áp; lật 2 lần (.29H). Áp bàn tay cao ngang ngực và giữ lâu.
-- HC-MOT-065 (68): Đoán "đẩy/kéo vật nặng", không ra gõ chuông khi thiếu vồ; khuỷu tay lật bên trong 1 khung, 4 lần. Cần vồ trong tay và biên độ vung lùi rõ hơn.
-- HC-MOT-187 (68): Hai tay không khum sát miệng nên đoán sai; lật 2 lần (.27H). Đưa tay chạm môi, thêm hơi thở VFX-006.
-- HC-MOT-204 (68): Cẳng tay quét qua mặt, lật 6 lần (.25H); gãi đọc được.
-- HC-MOT-074 (69): Tên nói "mệt dần" nhưng clip là dáng đi hằng, đầu cuối như nhau. Cho độ còng và biên độ tay đổi theo thời gian, hoặc bỏ chữ "mệt dần".
-- HC-MOT-114 (69): Tên "quay lưng" mà chỉ đầu quay, thân vẫn nhìn trước; khoanh tay thành tay chìa. Quay cả thân hoặc đổi hướng mặt nhân vật.
-- HC-MOT-118 (69): Nhìn ra rón rén chứ không phải chạy lách; tay cố định. Tăng tốc bước, nghiêng người, cho tay sau đánh.
-- HC-MOT-164 (69): Tay đặt quá cao, đoán cầm vật lên xem. Hạ tay theo cán, tăng biên độ đẩy kéo.
-- HC-MOT-199 (69): Vẫy quá nhỏ, đoán bắt tay hụt. Tăng góc lắc cổ tay, giữ cẳng tay dựng.
-- HC-MOT-107 (70): Clip dáng đi không có nhịp "dừng đúng chỗ"; nhìn ra cầm đèn hoặc dắt ai. Thêm nhịp dừng hoặc đổi tên.
-- HC-MOT-123 (70): Bày đũa quá nhỏ, khuỷu lật 6 lần (.23H).
 - HC-MOT-129 (70): Năm cử chỉ đều nhỏ, ở 640 px chỉ thấy vặn vẹo tay.
 - HC-MOT-220 (70): Cần bánh; gần 202.
-- HC-MOT-222 (70): Đụng đầu rõ nhưng xoa đầu bị lật 10 lần (.29H).
+- HC-MOT-076 (71): Hết lật khuỷu nhưng đọc ra đẩy hơn là kéo; chỉ rõ khi có dây.
+- HC-MOT-065 (72): Khuỷu hết lật, vung lùi rộng hơn. Tay không vẫn đọc ra "đẩy"; chỉ rõ khi có vồ và chuông.
 - HC-MOT-067 (72): Nhịp kéo chỉ và cúi cắn đọc được; cỡ điện thoại hơi nhỏ, cần mảnh vải.
+- HC-MOT-093 (72): Động tác sạch, hết lật; chỉ rõ khi có đạo cụ.
 - HC-MOT-094 (72): Đi vòng, ngoái xuống; gần 107 và 146 vì tay bất động phía trước.
 - HC-MOT-100 (72): Gõ và vuốt mộng nhỏ, cần vật.
 - HC-MOT-102 (72): Dừng tay giữa không trung đọc được; gần nghĩa với 112, 212.
+- HC-MOT-109 (72): Hết lật; chỉ rõ khi có tường mang dấu tay.
 - HC-MOT-128 (72): Tô chì nhỏ, gần 085 và 093.
-- HC-MOT-136 (72): Ba lần dập đầu rất rõ nhưng khuỷu lật 10 lần (.26H) khi thân gập.
-- HC-MOT-140 (72): Bò tìm rõ, nhưng hai tay thắt nút trước ngực và lật 6 lần (.29H).
 - HC-MOT-151 (72): Cần nạng; gần 020.
 - HC-MOT-159 (72): Quạt bếp nhỏ, cần quạt.
 - HC-MOT-161 (72): Múc, chìa bát, cần muôi và bát.
@@ -220,25 +193,23 @@ Tác nhân không tham gia làm tài sản chấm từng mã trên khung dựng 
 - HC-MOT-190 (72): Cần đứa trẻ mới ra che chở.
 - HC-MOT-213 (72): Tay duỗi thẳng, chưa ra gõ; nên gập cổ tay và gõ hai nhịp.
 - HC-MOT-218 (72): Cần diêm và lửa.
-- HC-MOT-223 (72): Cười gập bụng rất rõ, lật 16 lần (.26H) theo nhịp rung.
 - HC-MOT-231 (72): Đứng hình quá nhẹ, nên giật nhỏ rồi khóa.
 - HC-MOT-071 (73): Dò từng thẻ đọc ra "đọc", nhưng tay áo che mất đầu ngón đang lướt.
 - HC-MOT-116 (73): Vụng về đọc được, "ngón tay ra hiệu" thì khung xương không có ngón.
+- HC-MOT-118 (73): Ra người chạy lom khom, sạch; không thấy cú lách qua khe nên phải có khe trong cảnh.
+- HC-MOT-069 (74): Cẳng tay hết giật, ba nhịp xúc, hất, chuyền tách được. Cần xẻng và sọt.
 - HC-MOT-097 (74): Chèo rồi dừng nghe, cần mái chèo.
 - HC-MOT-098 (74): Đẩy sào, ngả người đọc được, cần mái chèo.
 - HC-MOT-101 (74): Kể bằng tay, chân đứng yên: đúng, hơi chung chung.
-- HC-MOT-103 (74): Vác bao, đặt xuống rất rõ nhưng khuỷu lật 12 lần (.30H).
 - HC-MOT-111 (74): Tay không thì đoán gõ máy chữ; chân đạp nhỏ, cần máy khâu.
 - HC-MOT-117 (74): Nhấc nhẹ hai tay, cần que và giấy.
 - HC-MOT-121 (74): Vắt xoắn đọc được, cần tấm ga.
+- HC-MOT-123 (74): Hết giật, động tác đọc được.
 - HC-MOT-124 (74): Lật ghế đọc được, cần ghế.
-- HC-MOT-141 (74): Cõng, xốc lại rõ; lật 3 lần (.20H).
+- HC-MOT-165 (74): Hết lật (8 xuống 0), chỗ nối vòng hết khựng.
 - HC-MOT-166 (74): Thắt nút nhỏ, đọc được khi có dây.
 - HC-MOT-173 (74): Xắt rau được, nếm trộm nhỏ.
 - HC-MOT-183 (74): Khoác áo cần người nhận mới rõ.
-- HC-MOT-191 (74): Kéo đi rất rõ; lật 6 lần (.26H), trôi về cuối clip.
-- HC-PRP-115 (64): Dây dù gần như vô hình trên nền WW3 nên vòm và thùng rời nhau, một vòng tròn lơ lửng. Sửa: dây sáng màu, dày gấp đôi, nối rõ vào thùng.
-- HC-PRP-079 (66): Mặc định ba thuyền xếp chồng, hai chiếc trên lơ lửng trên tường, sai nét nổi. Sửa: mặc định co=1 (một thuyền chạm đất) hoặc xếp ba chiếc cùng mặt đất.
 - HC-PRP-116 (70): Chuỗi nút đếm ngày rối như lưới, cùng tông nền; nên ít vòng hơn, nút to hơn.
 - HC-PRP-060 (71): Sách gáy da có nắp gập đứng thành hàng nên nhìn như dãy phong bì; nên mở một cuốn ra ở mặc định.
 - HC-PRP-066 (71): Đai dệt soi ngược xuống chậu nước thông minh nhưng khung, chậu, quả nặng chồng nhau khó hiểu; nên bỏ bớt quả nặng.
@@ -252,28 +223,12 @@ Tác nhân không tham gia làm tài sản chấm từng mã trên khung dựng 
 - HC-PRP-097 (74): Khúc bạch dương có nút gỗ; khi ôm ngang dễ nhầm cuộn giấy hoặc ống phóng, nên ngắn lại và thêm vân vỏ.
 - HC-PRP-117 (74): Mặt đồng hồ rất rõ; miếng tường đỡ làm nó giống đồng hồ cây đứng, cảnh thật nên vach=False.
 - HC-PRP-118 (74): Ổ cắm số ba có phích vàng thấy được; bát cháo, xô, cây lau dồn sát nhau.
-- HC-TPL-020 (74): Hai người trong vết ố chỉ đứng nói, không thấy thứ gây ra vết; tắt tiếng thì không hiểu. Cú cắt 7,75 s không đổi khung, đuôi tĩnh. Đặt bát súp vào demo bằng vat, thêm động tác đánh đổ, rút đuôi.
-- HC-TPL-027 (74): Ý vòng lặp rất rõ, nhưng bóng giàn cầu quét ở ba chỗ nối làm khoảng 27-58% khung đổi sáng 6-9 lần mỗi giây (quanh 3,3, 5,7 và 7,4 s). Mẫu đang truyền cứng nhip=4.2 cho HC-VFX-073 dù hiệu ứng đã hạ mặc định còn 1.15; bỏ số này hoặc làm bóng nhạt và mềm hơn.
-- HC-VFX-042 (60): Đoán thành sữa hoặc sơn đổ: vệt trắng chạy thẳng từ mặt xuống đất như sợi dây, đè lên áo. Cho vệt bám theo mặt và cổ, ngắn, nhạt dần, và đặt lên nhân vật có phấn.
-- HC-VFX-044 (66): Bông tuyết là vạch dài, dày, đều nhau, nhìn ra mưa sao; tràn khắp khung chứ không chỉ trong quầng đèn; cụm hơi thở thứ hai lơ lửng khi không có người. Rút ngắn vạch, pha chấm tròn, thu theo quầng, mặc định một miệng thở.
-- HC-VFX-089 (68): Chân cột khói bên trái lơ lửng trên trời, cách đỉnh đồi một khoảng, còn có quầng sáng riêng. Kéo gốc khói xuống sau sườn đồi.
-- HC-VFX-055 (72): Phép tính rõ, nhưng hình thứ hai là khung méo không ai đọc ra bản đồ. Thêm sông, chấm thành phố, nét bờ biển.
+- HC-VFX-042 (70): Nay đúng ý: phấn trắng trôi từng vệt, lộ màu da, vũng nước đục dưới chân. Chỉ thấy được từ cỡ MCU trở vào, ở cỡ rộng mất hẳn; lớp phấn đè lên lọn tóc bên má thành mảng xám.
 - HC-VFX-056 (72): Hai dòng hai màu đọc được; chữ nhỏ và nghiêng, nên to thêm khoảng 20%.
-- HC-VFX-070 (72): Đốm lửa đẹp nhưng ở 3,92 giây một ngọn lớn hiện nguyên cỡ trong đúng một khung. Cho cỡ và độ sáng bằng 0 ở chỗ quay vòng.
-- HC-VFX-061 (74): Sân khấu báo cắt rất hay, nhưng dấu tiếng Việt của dòng tít bị lớp sóng giấy che, còn "TIN TU BIEN LON". Hạ dòng tít xuống dưới lớp hình.
-- HC-VFX-073 (74): Bóng dầm rõ, nhưng nhịp chớp quá 3 lần mỗi giây trên khoảng 19% khung. Hạ nhip từ 2,6 xuống khoảng 1,5 hoặc giảm độ tối.
-- HC-WPN-053 (66): Dây néo trái là một đoạn thẳng cứng dừng giữa trời, hụt thân cột khoảng 70 đơn vị nên thành cái que lơ lửng. Sửa: nối đầu dây vào đai cột; chỉ để dây phải chùng là dây tuột.
-- HC-WPN-083 (67): Bảy cây cung uốn lượn như que xoắn, nhìn ra đàn hạc hoặc lan can, không ra cung. Sửa: cho cánh cung cong một chiều rõ, dây căng hai đầu, tay nắm giữa đậm hơn.
-- HC-WPN-091 (68): Dải nước là hình chữ nhật bán trong suốt, hai đầu cắt đứng lộ rõ giữa khung. Sửa: vuốt mờ hoặc cho dải nước rộng hết khung như các bóng xa khác.
-- HC-WPN-104 (68): Cả mã là tường đất nện nhưng mặt vẽ như ván gỗ ngang, chữ U rộng không ra lỗ châu mai. Sửa: đổi vân thành lớp đất nén có rạn và sỏi, thêm răng tường hai bên.
-- HC-WPN-044 (69): Đọc ra nồi gang có quai, mất ý mũ sắt. Sửa: dùng đúng dáng mũ của 045 lật ngửa, để lộ quai cằm da và lòng lót, bỏ vành loe.
-- HC-WPN-061 (71): Ba dáng lạ nhìn như máy sấy tóc hoặc súng ngắn; tương phản thấp nhất gói. Nên sáng hơn và lạ hơn.
+- HC-VFX-044 (74): Hơi thở thừa đã hết, tuyết gom vào quầng đèn. Cận cảnh hạt tuyết vẫn là thanh ngắn đầu tròn, đè lên mặt người.
 - HC-WPN-072 (71): Ba lô và đèn pin rõ; băng tay giống cái vòng, cột đổ giống tấm ván; nên bớt chồng.
-- HC-WPN-113 (71): Rừng kích rõ; quả đồi hai đầu tròn phồng như ổ bánh đặt trên đất, nên vuốt thoải như 112.
 - HC-WPN-031 (73): Đẹp, dấu tay rõ; nhìn trơ dễ tưởng lều vải, cần thoại hoặc thêm miệng vỏ khí cầu.
 - HC-WPN-098 (73): Hình đẹp, đúng tên, nhưng NEED_MAP gán cho câu CQ-05 cần kích nghi lễ cán quấn vải. Sửa bảng nối: CQ-05 dùng 097 hoặc làm mã kích quấn vải.
 - HC-WPN-099 (73): Xe đẹp, đúng tên, nhưng NEED_MAP gán cho câu CQ-07 cần mộc xếp chân tường và giáo dựng hàng. Sửa bảng nối: CQ-07 dùng 098, thêm 097.
 - HC-WPN-106 (73): Vách nỏ và vệt trống rất hay, không cơ cấu, nhưng NEED_MAP gán cho câu CQ-06 cần giá giáo trước huyện đình. Sửa bảng nối: CQ-06 dùng 105.
-- HC-WPN-052 (74): Khối chắn sọc vàng rõ; chân chạc khiến giống ghế dài, cuộn cáp ổn.
-- HC-WPN-057 (74): Khung giáp không đầu treo thõng, từ xa dễ thành dãy người bị treo; nên thêm giá vai hoặc nhãn kho, tránh cảnh buồn.
 - HC-WPN-067 (74): Bóng lớn ấn tượng; cổ và chân trước dính nhau nên thế quỳ khó đọc, dễ tưởng con bọ.

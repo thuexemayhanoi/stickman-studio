@@ -8,6 +8,7 @@ Cập nhật khi khép mỗi phiên. Số liệu sống nằm ở `HISTORICAL_40
 2. Ngưỡng hợp nhất do chủ dự án đặt: tác nhân QA độc lập chấm từ 70/100 và không còn lỗi chặn thì hợp nhất nhánh vào `main`. Điểm đó không thay điểm người duyệt; mục tiêu của người duyệt vẫn là 85/100, chưa có phiếu người thì chưa ghi Đạt.
 3. Phim dài và render hàng loạt 40 phim: **khóa**, chờ chủ dự án mở.
 4. Không tự đăng lên kênh nào.
+5. Chủ dự án dặn ngày 23/12/2026: **không cần tạo video mẫu**. Không dựng lại hay dựng thêm đoạn thử nếu chưa có yêu cầu mới; các lỗi ghi dưới đây để dành cho lúc làm phim thật.
 
 ## Kho tài sản sau đợt mở rộng
 
@@ -23,15 +24,19 @@ Cập nhật khi khép mỗi phiên. Số liệu sống nằm ở `HISTORICAL_40
 - `tube()` xoắn khi chỉ có 2–3 điểm; `shot(look=...)` chưa có tác dụng; `move` không lùi được; vật cầm không nhận `scale`.
 - `crowd` không có mốc vào và ra nên đám đông không dừng giữa chừng; `dim` không ăn khi chỉ có một hàng người.
 - Cache tiếng và nhạc không tính `foley2.py` vào dấu vân tay: sửa file đó thì xóa cache rồi trộn lại.
+- CQ-01 và WW3-01 khai `luat=1` trong `Film(...)`: giữ cách nhìn và cách đặt miệng của bản lõi lúc chúng được chấm, để mã vẫn dựng lại đúng MP4 ấy. Khi sửa và dựng lại hai phim này thì bỏ `luat=1`. Phim mới không khai gì.
 - Đổi bất kỳ file nào trong `core/` làm mọi khúc phim phải dựng lại. MP4 đã chấm vẫn hợp lệ theo sha256.
 
 ## Việc còn dở của ba đoạn thử
 
 Điểm, mã sha256 và danh sách lỗi đầy đủ ở `docs/QA_REPORT.md`; phiếu từng vòng ở `qa/evidence/trials/rounds/`. Các việc dưới đây không chặn hợp nhất nhưng nên sửa trước khi nhắm 85 điểm.
 
-**WW1-01**
-- CHƯA QUA: bản `ff4664297e43` được 74/100 nhưng có một lỗi chặn (192,46–194,96 s: chân người đưa thư xuyên hòm thư).
-- Bản mới `2a25061589eb` (220,17 s) đã dựng lại, kỹ thuật 17/17, đang chờ phiếu chấm độc lập. Chưa hợp nhất vào `main` cho tới khi bản này đạt từ 70 điểm và không còn lỗi chặn.
+**WW1-01** (80/100)
+- 159,25–161,9 s: tay cầm con dấu che đuôi số 9 nên ngày khoanh đọc thành "20 tháng Ba", đúng con số then chốt của cú lật. Hạ con dấu 40–60 điểm ảnh. Nên sửa trước tiên.
+- 210 s trở đi: lá thư vừa cất không còn trong hòm ở hai cảnh cuối.
+- 65,17–67,54 s: mặt Thìn sẫm hẳn giữa hai nhát cắt dù đèn không đổi (đã nới tầm đèn nhưng chưa hết).
+- 58,83 s: Thìn lật hướng trong một khung. 191 s: câu "Trước cả lá thư đầu tiên" máy nhận dạng kém nhất phim, cần người nghe.
+- 68,5–164 s không có nhạc nền (chủ ý); cần người nghe quyết. Giấy báo tử chưa có dòng tiếng Pháp.
 
 **CQ-01** (79/100)
 - 28,1–29,4 s: Mặc bước ngay trên đống bao thóc, giày đè lên lớp bao dưới, trông như đi xuyên bao.
