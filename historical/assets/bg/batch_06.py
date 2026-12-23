@@ -300,8 +300,8 @@ def xuong_moc(b, mua='he', mua_roi=False, xa=True):
         bui(g, 560, 1700, 260, 860, 46, '#fff0c8', .75, 2.4)
 
     def near(g):
-        g.line([(1980, -320), (2040, 420)], 16, truoc('#5a4630'))
-        fill(g, L([(1970, 400), (2110, 400), (2160, 800), (1930, 800)]), [truoc('#7a868c'), truoc('#56626a')])
+        g.line([(2230, -320), (2290, 420)], 16, truoc('#5a4630'))
+        fill(g, L([(2220, 400), (2360, 400), (2410, 800), (2180, 800)]), [truoc('#7a868c'), truoc('#56626a')])
 
     b.layer(.08, dan_kho(out, y1=1000), live=True)
     if mua_roi:
@@ -698,7 +698,7 @@ def lan_ghi_am(b, tuyet='tan', dia=True, den=True):
         g.line([(1640, 480), (1690, 522)], 7, '#5a5f60')
 
     def near(g):
-        rem(g, 1960, 2420, -300, 1420, truoc('#4c5646'), 5, 'nỉ gần', 0)
+        rem(g, 2290, 2750, -300, 1420, truoc('#4c5646'), 5, 'nỉ gần', 0)
 
     b.layer(.10, dan_kho(outside), live=True)
     b.layer(.80, wall)
@@ -1513,7 +1513,7 @@ def camargue(b, mua='he', gio='chieu', ngua_=True, lua=None, co_bay=True):
         drift(g, HZ + 6, 60, '#fff2dc' if not dem else '#8fa8dc', .30, 4, 7., r=520)
 
     def near(g):
-        lau(g, 1700, 2300, 1420, 760, truoc(SAY), 'lau gần', 13, truoc(shade(SAY, .3)), w=11)
+        lau(g, 1880, 2480, 1420, 760, truoc(SAY), 'lau gần', 13, truoc(shade(SAY, .3)), w=11)
 
     b.layer(.05, dan_kho(sky, y1=940), live=True)
     b.layer(.20, far)

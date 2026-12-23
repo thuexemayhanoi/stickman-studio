@@ -18,7 +18,7 @@
    "contrast": 47.8,
    "change": 63.68,
    "notes": [],
-   "seconds": 1.27,
+   "seconds": 1.52,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -32,13 +32,13 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/bg/batch_06.py",
-   "code": "f237aa8f8aad0183",
+   "code": "63b330692c475508",
    "preview": "historical/previews/bg/HC-BG-078.webp",
    "preview_sha256": "340a63452d43e3ad4bb68cbf31da068c866c32d459e7709b1635c5f52046a0fe",
    "contrast": 48.3,
    "change": 38.44,
    "notes": [],
-   "seconds": 1.45,
+   "seconds": 1.59,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -58,7 +58,7 @@
    "contrast": 37.5,
    "change": 40.48,
    "notes": [],
-   "seconds": 1.36,
+   "seconds": 1.31,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -78,7 +78,7 @@
    "contrast": 31.2,
    "change": 25.38,
    "notes": [],
-   "seconds": 1.0,
+   "seconds": 0.95,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -92,13 +92,13 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/bg/batch_06.py",
-   "code": "56e6324750c5c470",
+   "code": "34c2270467bdb95c",
    "preview": "historical/previews/bg/HC-BG-081.webp",
    "preview_sha256": "6aaac0494d53f34b1e71af01e8a4a4650df978b37fcc3b386b6bc4b3f36976a4",
    "contrast": 27.6,
    "change": 27.19,
    "notes": [],
-   "seconds": 1.63,
+   "seconds": 1.41,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -118,7 +118,7 @@
    "contrast": 42.9,
    "change": 37.49,
    "notes": [],
-   "seconds": 1.4,
+   "seconds": 1.27,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -138,7 +138,7 @@
    "contrast": 35.4,
    "change": 33.57,
    "notes": [],
-   "seconds": 1.54,
+   "seconds": 1.53,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -158,7 +158,7 @@
    "contrast": 55.2,
    "change": 34.41,
    "notes": [],
-   "seconds": 1.53,
+   "seconds": 1.83,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -178,7 +178,7 @@
    "contrast": 39.7,
    "change": 24.66,
    "notes": [],
-   "seconds": 1.47,
+   "seconds": 1.13,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -198,7 +198,7 @@
    "contrast": 44.3,
    "change": 33.51,
    "notes": [],
-   "seconds": 1.42,
+   "seconds": 1.08,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -212,13 +212,13 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/bg/batch_06.py",
-   "code": "72d940f2fe0bdcdd",
+   "code": "1459ba59bf6e8d5d",
    "preview": "historical/previews/bg/HC-BG-087.webp",
    "preview_sha256": "939fcd559a64ba4cbd48d2ed24e83ec2d87e9b7cd1dba2dcb753a29bfa429f92",
-   "contrast": 35.7,
+   "contrast": 35.5,
    "change": 27.79,
    "notes": [],
-   "seconds": 1.75,
+   "seconds": 2.05,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -238,7 +238,7 @@
    "contrast": 27.3,
    "change": 30.32,
    "notes": [],
-   "seconds": 1.53,
+   "seconds": 1.91,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -258,7 +258,7 @@
    "contrast": 40.7,
    "change": 41.39,
    "notes": [],
-   "seconds": 1.2,
+   "seconds": 1.48,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -278,7 +278,7 @@
    "contrast": 31.5,
    "change": 36.95,
    "notes": [],
-   "seconds": 1.62,
+   "seconds": 2.15,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -298,7 +298,7 @@
    "contrast": 44.1,
    "change": 54.99,
    "notes": [],
-   "seconds": 1.81,
+   "seconds": 2.12,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -318,7 +318,7 @@
    "contrast": 50.9,
    "change": 27.03,
    "notes": [],
-   "seconds": 1.45,
+   "seconds": 1.31,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -338,7 +338,7 @@
    "contrast": 36.6,
    "change": 39.27,
    "notes": [],
-   "seconds": 1.68,
+   "seconds": 1.64,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -358,7 +358,7 @@
    "contrast": 41.2,
    "change": 31.3,
    "notes": [],
-   "seconds": 2.09,
+   "seconds": 2.42,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -378,7 +378,7 @@
    "contrast": 42.0,
    "change": 37.82,
    "notes": [],
-   "seconds": 1.29,
+   "seconds": 1.34,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -398,7 +398,7 @@
    "contrast": 45.8,
    "change": 43.15,
    "notes": [],
-   "seconds": 1.84,
+   "seconds": 1.77,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -418,7 +418,7 @@
    "contrast": 39.0,
    "change": 45.6,
    "notes": [],
-   "seconds": 1.61,
+   "seconds": 1.58,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -438,7 +438,7 @@
    "contrast": 39.0,
    "change": 32.32,
    "notes": [],
-   "seconds": 1.42,
+   "seconds": 1.57,
    "technical": "PASS",
    "human_visual_score": null
   }
