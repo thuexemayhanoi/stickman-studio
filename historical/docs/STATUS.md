@@ -6,9 +6,16 @@ Cập nhật khi khép mỗi phiên. Số liệu sống nằm ở `HISTORICAL_40
 
 1. 400 mã lõi + 3 đoạn thử: xong. Chủ dự án duyệt **mở rộng 903 mã** ngày 23/12/2026; đã làm xong trừ 3 giọng, luật làm việc ở `docs/EXPANSION.md`.
 2. Ngưỡng hợp nhất do chủ dự án đặt: tác nhân QA độc lập chấm từ 70/100 và không còn lỗi chặn thì hợp nhất nhánh vào `main`. Điểm đó không thay điểm người duyệt; mục tiêu của người duyệt vẫn là 85/100, chưa có phiếu người thì chưa ghi Đạt.
-3. Phim dài và render hàng loạt 40 phim: **khóa**, chờ chủ dự án mở.
+3. Phim dài: chủ dự án **mở khóa ngày 23/12/2026 cho 40 phim tiếng Anh, 12–15 phút mỗi phim**. MP4 gửi trong phiên làm việc, SRT + JPG + JSON lưu Google Drive. Bản tiếng Việt 30–60 phút vẫn khóa.
 4. Không tự đăng lên kênh nào.
 5. Chủ dự án dặn ngày 23/12/2026: **không cần tạo video mẫu**. Không dựng lại hay dựng thêm đoạn thử nếu chưa có yêu cầu mới; các lỗi ghi dưới đây để dành cho lúc làm phim thật.
+
+## 40 phim tiếng Anh (đang chạy)
+
+- Kịch bản: đủ 40/40 ở `english/films/`, tất cả qua `english.check`. Cách viết, cách dựng: `docs/ENGLISH.md`.
+- Phim đã giao, mã sha256 và ngày: `docs/ENGLISH_DELIVERY.md`. Bằng chứng kiểm máy: `qa/evidence/english/`. **Chưa phim nào có phiếu người duyệt.**
+- Chạy tiếp: `HC_AUDIO_THREADS=1 python3 -m historical.english.queue --jobs 3 --voices 2`. Hàng đợi là các tệp rỗng `out/english/ready/<ID>`; phim xong nằm ở `done`, phim lỗi ở `failed`. Máy mới thì cài Kokoro như trong `docs/ENGLISH.md` rồi tạo lại tệp đánh dấu cho phim chưa giao.
+- Khi hàng đợi đang chạy thì đừng sửa `core/`: phim đang dựng phải dựng lại từ đầu.
 
 ## Kho tài sản sau đợt mở rộng
 
