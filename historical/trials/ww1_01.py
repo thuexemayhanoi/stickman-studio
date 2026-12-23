@@ -40,7 +40,7 @@ def doc_thu():
     s.vfx('HC-VFX-014', 0, 0, screen=True, z=70, opts=dict(x=1000., y=330.), amount=.7)
     s.shot('FS', on=['THIN', 'LANH'], dur=5.4, cam='HC-CAM-001', lines=[('THIN', 'Viết là con ăn ngày ba bữa, có thịt.', dict(wait=1.4))],
            do=[(.2, 'THIN', 'move', 'ban-330'), ('L0', 'THIN', 'gesture', 'HC-MOT-027'), (0, 'LANH', 'gesture', 'HC-MOT-031')], sfx=[(1., S['but'], -5)])
-    s.shot('CU', on='LANH', over='THIN', lines=[('LANH', 'Thịt hôm nào?')], do=[(0, 'LANH', 'look', 'THIN'), (0, 'LANH', 'emo', 'HC-MOT-061')])
+    s.shot('CU', on='LANH', over='THIN', lines=[('LANH', 'Thịt hôm nào?', dict(take=1))], do=[(0, 'LANH', 'look', 'THIN'), (0, 'LANH', 'emo', 'HC-MOT-061')])
     s.shot('CU', on='THIN', over='LANH', lines=[('THIN', 'Hôm nào mẹ hỏi thì hôm ấy có.')], do=[(0, 'THIN', 'look', 'LANH'), ('L0', 'THIN', 'emo', 'HC-MOT-052')], post=.8)
     s.shot('MS', on=['THIN', 'LANH'], lines=[('THIN', 'Viết thêm: chăn ấm lắm, con phải đạp ra.', dict(tone='cười'))],
            do=[('L0', 'THIN', 'gesture', 'HC-MOT-027'), ('L0e+.4', 'LANH', 'emo', 'HC-MOT-052')], cam='HC-CAM-006')
@@ -80,7 +80,7 @@ def giuong_trong():
     s.shot('WS', on='LANH', dur=6.4, cam='HC-CAM-018')
     s.shot('AT', at=('giuong-35', 790, 3.5), dur=4.4, cam='HC-CAM-001')
     s.shot('MCU', on='KEN', dy=-80, lines=[('KEN', 'Người ta bảo sưng phổi. Đi lúc gà gáy.', dict(tone='khẽ')), ('KEN', 'Mà ở đây làm gì có gà.', dict(tone='buồn', wait=.7))], do=[(0, 'KEN', 'look', 'LANH'), ('L1', 'KEN', 'look', (300, 900))])
-    s.shot('CU', on='LANH', lines=[('LANH', 'Ca ấy là ca của tôi.', dict(tone='buồn', wait=1.0))], do=[('L0e', 'LANH', 'emo', 'HC-MOT-055')], cam='HC-CAM-001', post=1.2)
+    s.shot('CU', on='LANH', lines=[('LANH', 'Ca ấy là ca của tôi.', dict(take=2, tone='buồn', wait=1.0))], do=[('L0e', 'LANH', 'emo', 'HC-MOT-055')], cam='HC-CAM-001', post=1.2)
     s.shot('MS', on=['LANH', 'KEN'], lines=[('KEN', 'Ừ. Nhưng nói câu đó với ai bây giờ.', dict(tone='khẽ', wait=.4))], do=[(0, 'KEN', 'move', 'giuong+490'), ('L0+.4', 'KEN', 'gesture', 'HC-MOT-043'), ('L0+.65', 'KEN', 'set', {'fy': .80}, dict(dur=2.5)), ('L0e+.3', 'LANH', 'gesture', 'HC-MOT-041')], post=2.4)
     s.amb(A['gio_van'], -1)
     s.quiet(0., 'S2')
@@ -96,7 +96,7 @@ def ken_khong_thoi():
     s.shot('FS', on=['LANH', 'KEN'], cam='HC-CAM-001', lines=[('KEN', 'Tôi thổi cho người chết ba mươi năm. Chưa ai thuê tôi thổi cho người chết giả vờ sống.', dict(wait=1.0))], do=[('L0+2', 'KEN', 'look', 'LANH')])
     s.shot('CU', on='LANH', lines=[('LANH', 'Bà cụ chỉ có mỗi anh ấy.', dict(tone='khẽ', wait=.5))], cam='HC-CAM-001')
     s.shot('CU', on='KEN', over='LANH', lines=[('KEN', 'Thế bao giờ anh cho bà ấy hết có?', dict(wait=.4))], do=[(0, 'KEN', 'look', 'LANH'), (0, 'KEN', 'emo', 'HC-MOT-061')])
-    s.shot('MCU', on='LANH', lines=[('LANH', 'Hết chiến tranh.', dict(tone='buồn', wait=1.1))], do=[(0, 'LANH', 'look', (980, 860)), ('L0', 'LANH', 'look', (1500, 500))], cam='HC-CAM-001', post=2.6)
+    s.shot('MCU', on='LANH', lines=[('LANH', 'Hết chiến tranh.', dict(take=1, tone='buồn', wait=1.1))], do=[(0, 'LANH', 'look', (980, 860)), ('L0', 'LANH', 'look', (1500, 500))], cam='HC-CAM-001', post=2.6)
     s.amb(A['gio_van'], -1).amb(A['xuong_xa'], -8)
     s.quiet('S2', 'S3+1.2')
     return s
@@ -119,7 +119,7 @@ def kiem_duyet():
     s.text('Phòng kiểm duyệt thư, Marseille', .8, 'S1-.2', x=110, y=880, size=58, align='left', c='#efe2c8', plate=.4)
     s.shot('MCU', on='DUYET', lines=[('DUYET', 'Chết ngày hai mươi tư. Viết thư ngày hai mươi chín.', dict(wait=.4))], do=[(0, 'DUYET', 'emo', 'HC-MOT-061'), (0, 'DUYET', 'look', (980, 760))], post=.6)
     s.shot('ECU', on='DUYET', dur=4.8, do=[(.8, 'DUYET', 'look', (1300, 300)), (0, 'DUYET', 'emo', 'HC-MOT-062')], cam='HC-CAM-001')
-    s.shot('MS', on='DUYET', lines=[('DUYET', 'Không lộ bí mật quân sự. Không chê bai nhà nước.', dict(wait=.3)), ('DUYET', 'Cho qua.', dict(tone='khẽ', wait=1.5))],
+    s.shot('MS', on='DUYET', lines=[('DUYET', 'Không lộ bí mật quân sự. Không chê bai nhà nước.', dict(wait=.3)), ('DUYET', 'Cho qua.', dict(take=2, tone='khẽ', wait=1.5))],
            do=[('L1e+.1', 'DUYET', 'gesture', 'HC-MOT-050')], sfx=[('L1e+.30', S['dau'], 3)], post=2.2)
     s.amb(A['dong_ho'], 2)
     s.quiet('S2', 'S3')
@@ -147,7 +147,7 @@ def dau_kia():
     s.prop('HC-PRP-006', 'chong', z=-6).prop('HC-PRP-005', 'chong+130', z=14)
     s.shot('WS', on='GAM', cam='HC-CAM-005', lines=[('KE', 'Bà cụ mất từ mùa xuân năm trước. Trước cả lá thư đầu tiên.', dict(wait=1.4))], do=[(0, 'GAM', 'gesture', 'HC-MOT-031')], post=1.)
     s.text('Một làng ven sông, Thái Bình', .8, 'S1-.3', x=110, y=880, size=58, align='left', c='#fff3da', plate=.4)
-    s.shot('MCU', on='GAM', lines=[('TRAM', 'Lại thư cho anh Thìn à cô?', dict(wait=.6)), ('GAM', 'Vâng.', dict(wait=.5)), ('GAM', 'Bên ấy vẫn còn người viết.', dict(wait=.5))],
+    s.shot('MCU', on='GAM', lines=[('TRAM', 'Lại thư cho anh Thìn à cô?', dict(take=4, wait=.6)), ('GAM', 'Vâng.', dict(take=1, wait=.5)), ('GAM', 'Bên ấy vẫn còn người viết.', dict(wait=.5))],
            do=[(0, 'GAM', 'gesture', 'HC-MOT-031'), ('L0e', 'GAM', 'look', 'TRAM'), ('L2', 'GAM', 'emo', 'HC-MOT-062')], cam='HC-CAM-001', post=1.)
     s.shot('MS', on='GAM', dur=5.4, do=[(.2, 'GAM', 'gesture', 'HC-MOT-035')], sfx=[(.5, S['giay'], -1)])
     s.shot('WS', on='GAM', cam='HC-CAM-002', lines=[('KE', 'Hai người viết thuê, hai đầu biển. Chẳng ai biết mặt ai. Nhưng lá thư nào cũng có người đọc.', dict(wait=.8))], post=4.2)

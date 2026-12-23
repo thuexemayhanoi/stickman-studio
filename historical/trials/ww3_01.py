@@ -15,9 +15,15 @@ QUA_DAY = dict(space='phone')
 DAY_AN, DAY_KHOI = (1312, 676), (608, 676)      # chỗ dây ống nghe cắm vào đáy máy trên BG-020 và BG-022
 
 
+def may(s, x=1330, ong=False, **k):
+    """Máy thoại gắn vách, cùng lớp sâu với tấm ốp của phông."""
+    return s.prop('HC-PRP-025', x, 590, z=-200, depth=.92, ong=ong, day=ong, **k)
+
+
 def phong_an(id, title, shots, look='ww3_phong_day', **k):
     """Phòng dây của An: nhân vật nhìn sang phải."""
-    s = Scene(id, title, bg='HC-BG-020', look=look, space='room', **k)
+    s = Scene(id, title, bg='HC-BG-020', bg_opts=dict(may=False), look=look, space='room', **k)
+    may(s)
     s.cast('AN', AN, x='may', face=1, base='HC-MOT-013', vox=V['AN'], name='An', hold={'n': ('HC-PRP-026', dict(tai=0, day_toi=DAY_AN))})
     shots(s)
     return s.amb(A['dien_u'], -3)
@@ -25,7 +31,8 @@ def phong_an(id, title, shots, look='ww3_phong_day', **k):
 
 def phong_khoi(id, title, shots, look='ww3_ga_dem', **k):
     """Phòng dây ở đầu bên kia: nhân vật nhìn sang trái, ánh lạnh hơn."""
-    s = Scene(id, title, bg='HC-BG-022', look=look, space='room', **k)
+    s = Scene(id, title, bg='HC-BG-022', bg_opts=dict(may=False), look=look, space='room', **k)
+    may(s, 590, lat=True, c='#4c423a')
     s.cast('KHOI', KHOI, x='may', face=-1, base='HC-MOT-013', vox=V['KHOI'], name='Khôi', hold={'n': ('HC-PRP-026', dict(tai=0, day_toi=DAY_KHOI))})
     shots(s)
     return s.amb(A['dien_u'], -5)
@@ -51,10 +58,12 @@ def chuyen_cuoi():
 
 
 def may_cu():
-    s = Scene('S2', 'Máy thoại cũ', bg='HC-BG-020', look='ww3_phong_day', space='room')
+    s = Scene('S2', 'Máy thoại cũ', bg='HC-BG-020', bg_opts=dict(may=False), look='ww3_phong_day', space='room')
     s.cast('AN', AN, x='may+80', face=1, base='HC-MOT-016', vox=V['AN'], name='An')
     s.cast('BACH', BACH, x='may-360', face=1, base='HC-MOT-002', vox=V['BACH'], name='Ông Bách')
     s.prop('HC-PRP-028', 'may-190', z=8)
+    may(s, ong=True, t1='S1+1.1')       # ống nghe còn treo tới lúc An nhấc
+    may(s, t0='S1+1.1')
     s.shot('FS', on=['AN', 'BACH'], cam='HC-CAM-001', lines=[('BACH', 'Cái máy ấy từ hồi ông mới vào nghề. Gọi cho nhau hỏi ăn cơm chưa.', dict(wait=.5))], do=[(0, 'AN', 'look', (1250, 620))])
     s.shot('MCU', on='AN', dur=5.4, do=[(.4, 'AN', 'gesture', 'HC-MOT-047'), (1.1, 'AN', 'base', 'HC-MOT-013'), (1.1, 'AN', 'hold', {'n': ('HC-PRP-026', dict(tai=.6, day_toi=DAY_AN))}), (1.2, 'AN', 'emo', 'HC-MOT-064')], sfx=[(1.05, S['nhac_ong'], 1), (1.6, S['chuong_may'], -3)])
     s.amb(A['dien_u'], -2).amb(A['nhieu'], -7, t0='S1+3.2')
@@ -64,7 +73,7 @@ def may_cu():
 def canh_noi_day():
     def a1(s):
         s.vfx('HC-VFX-017', 0, 0, screen=True, z=75, opts=dict(y=900.), amp=60., level=.7)
-        s.shot('CU', on='AN', dur=3.6, lines=[('KHOI', 'A lô? Ai đấy?', dict(QUA_DAY, wait=1.))], do=[(0, 'AN', 'emo', 'HC-MOT-064'), ('L0+.2', 'AN', 'emo', 'HC-MOT-059')], cam='HC-CAM-001')
+        s.shot('CU', on='AN', dur=3.6, lines=[('KHOI', 'A lô? Ai đấy?', dict(QUA_DAY, take=4, wait=1.))], do=[(0, 'AN', 'emo', 'HC-MOT-064'), ('L0+.2', 'AN', 'emo', 'HC-MOT-059')], cam='HC-CAM-001')
 
     def k1(s):
         s.shot('MS', on='KHOI', lines=[('KHOI', 'Nói đi, tôi tưởng máy này để trang trí.', dict(wait=.2)), ('AN', 'Tôi ở Ga 9. Anh ở ga nào?', dict(QUA_DAY, wait=.3))], cam='HC-CAM-006', do=[('L1', 'KHOI', 'emo', 'HC-MOT-064')])
@@ -105,7 +114,7 @@ def ga_cuoi():
     s.crowd(TRU, 9, -60, 1980, 862, 884, ['HC-MOT-009', 'HC-MOT-012', 'HC-MOT-016'], seed=9, s0=.88, s1=.96, dim=.4, gap=(600, 1260))
     s.shot('MS', on=['AN', 'NHIM'], lines=[('NHIM', 'Chú Khôi ở đây. Ga Con Vẹt.')], do=[('L0', 'NHIM', 'gesture', 'HC-MOT-030'), (0, 'AN', 'look', (965, 560))])
     s.shot('MCU', on='BACH', lines=[('BACH', 'Ngày xưa tàu chạy suốt sang Tân Khê.', dict(wait=.5))], do=[(0, 'BACH', 'look', (965, 560)), (0, 'BACH', 'emo', 'HC-MOT-062')], cam='HC-CAM-001')
-    s.shot('CU', on='AN', lines=[('AN', 'Tân Khê là... bên kia.', dict(tone='khẽ', wait=.5))], do=[(0, 'AN', 'emo', 'HC-MOT-059'), (0, 'AN', 'look', 'BACH')])
+    s.shot('CU', on='AN', lines=[('AN', 'Tân Khê là... bên kia.', dict(take=2, tone='khẽ', wait=.5))], do=[(0, 'AN', 'emo', 'HC-MOT-059'), (0, 'AN', 'look', 'BACH')])
     s.shot('MCU', on='BACH', lines=[('BACH', 'Hồi ấy thì gọi là ga cuối.', dict(wait=.5))], do=[(0, 'BACH', 'look', 'AN')], post=.8)
     s.shot('MS', on=['AN', 'BACH'], lines=[('AN', 'Vậy là cháu nói chuyện với bên kia hai tuần nay.'), ('BACH', 'Cháu nói chuyện với một thằng nấu canh mặn. Còn lại là ông vừa nói thêm.', dict(wait=.6))],
            do=[(0, 'AN', 'emo', 'HC-MOT-056'), ('L1e-1', 'AN', 'emo', 'HC-MOT-054')], post=.9)
@@ -125,9 +134,9 @@ def cat_day():
     s.shot('CU', on='AN', over='TUYEN', lines=[('AN', 'Họ cũng nói cho cháu nghe đúng chừng ấy.', dict(wait=.3))])
     s.shot('MCU', on='TUYEN', lines=[('TUYEN', 'Thằng Lâm nhà tôi ở trên kia. Cô bảo tôi nghĩ sao?', dict(wait=.4))], do=[(0, 'TUYEN', 'emo', 'HC-MOT-055')], cam='HC-CAM-001', post=.7)
     s.shot('CU', on='AN', lines=[('AN', 'Cháu không biết. Cháu chỉ biết tám giờ tối nào họ cũng trả đèn.', dict(tone='khẽ', wait=.5))], do=[(0, 'AN', 'emo', 'HC-MOT-054')])
-    s.shot('WS', on=['AN', 'TUYEN'], dur=3.4, lines=[('NAM', 'Cắt dây đi!', dict(tone='gọi to', wait=.2)), ('NU', 'Cắt đi! Cắt dây đi!', dict(tone='gọi to'))], cam='HC-CAM-007')
+    s.shot('WS', on=['AN', 'TUYEN'], dur=3.4, lines=[('NAM', 'Cắt dây đi!', dict(take=1, tone='gọi to', wait=.2)), ('NU', 'Cắt đi! Cắt dây đi!', dict(tone='gọi to'))], cam='HC-CAM-007')
     s.shot('WS', on='AN', dur=4.4, cam='HC-CAM-018', do=[(.6, 'AN', 'emo', 'HC-MOT-054'), (.3, 'TUYEN', 'move', 1500), (.8, 'AN', 'look', (300, 300))], sfx=[(1., S['den_tat'], 3)])
-    s.shot('MCU', on=['NHIM', 'AN'], lines=[('NHIM', 'Chú Khôi giận mình à cô?', dict(tone='khẽ', wait=.3)), ('AN', 'Không. Mình giận chú ấy.', dict(tone='khẽ', wait=.5)), ('NHIM', 'Vì sao?', dict(tone='khẽ', wait=.3)), ('AN', 'Vì chú ấy ở xa quá.', dict(tone='buồn', wait=.8))],
+    s.shot('MCU', on=['NHIM', 'AN'], lines=[('NHIM', 'Chú Khôi giận mình à cô?', dict(take=3, tone='khẽ', wait=.3)), ('AN', 'Không. Mình giận chú ấy.', dict(tone='khẽ', wait=.5)), ('NHIM', 'Vì sao?', dict(tone='khẽ', wait=.3)), ('AN', 'Vì chú ấy ở xa quá.', dict(tone='buồn', wait=.8))],
            do=[(0, 'NHIM', 'look', 'AN'), (0, 'AN', 'look', 'NHIM'), ('L3', 'AN', 'look', (300, 500))], cam='HC-CAM-001', post=1.2)
     s.amb(A['ga_ngam'], -1, t1='S5+2').amb(A['dam_ham'], -2, t1='S5')
     s.quiet('S5+1.5', 'S6')
@@ -138,7 +147,7 @@ def van_giu_den():
     def a(s):
         s.vfx('HC-VFX-013', 0, 0, screen=True, z=80, keys=[(0, .22), (2.2, .22), (2.35, 1.), (2.5, .8), (2.7, 1.), (30., 1.)])
         s.shot('MS', on='AN', dur=4.6, do=[(0, 'AN', 'emo', 'HC-MOT-063'), (2.5, 'AN', 'emo', 'HC-MOT-059')], sfx=[(.6, S['nhac_ong'], 1), (2.2, S['cau_dao'], 2)],
-               lines=[('KHOI', 'Ba nghìn bốn trăm hai. Ba nghìn bốn trăm ba.', dict(QUA_DAY, wait=2.7, tone='khẽ'))])
+               lines=[('KHOI', 'Ba nghìn bốn trăm hai. Ba nghìn bốn trăm ba.', dict(QUA_DAY, take=3, wait=2.7, tone='khẽ'))])
         s.shot('CU', on='AN', lines=[('KHOI', 'A lô? Cô An à?', dict(QUA_DAY, wait=.2)), ('AN', 'Anh đang làm gì đấy?', dict(tone='khẽ', wait=.6))], do=[(0, 'AN', 'emo', 'HC-MOT-055')], cam='HC-CAM-001')
 
     def k(s):

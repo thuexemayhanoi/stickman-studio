@@ -200,8 +200,8 @@ def tao():
     return dict(build=dict(h=.57, head=.190, neck=.018, torso=.270, thigh=.200, shin=.200, shoulder=.062, hip=.060, arm_w=.052, leg_w=.050, upper=.150, fore=.140, hand=.030, foot=.090, long=.96, wide=1.02, jaw=.78, eye=1.16, nose=.6, brow_w=.75, lip=.8),
                 skin='#edc598', blush='#dc8f6e', sleeve=c, cuff=1.55, trouser='#6b5a44', shoe_type='bare', hair_c='#241d1c', gait='HC-MOT-022',
                 wear=[('far_arm', P.wide_sleeve, dict(side='f', c=c, drop=.10)), ('trunk', P.torso, dict(c=c, chest=.082, waist=.080, hip=.092)), ('skirt', P.skirt, dict(c=c, length=.420, top=.088, flare=.120, folds=3, hem='#5d4836')), ('trunk', P.cross_collar, dict(c='#c9b185', w=.034)),
-                      ('skirt', P.belt, dict(c='#c2a468', u=.16, w=.030, half=.082, knot=True)), ('skirt', P.patch, dict(c='#b08f63', u=-.22, v=.050, s=.034)), ('hair', P.cap_hair, dict(c='#241d1c', line=52, back=.02, volume=1.04, fringe=.6)),
-                      ('hair', P.tufts, {}), ('hat', P.hand_stick, dict(length=.26, w=.020)), ('near_arm', P.wide_sleeve, dict(side='n', c=c, drop=.10))])
+                      ('skirt', P.belt, dict(c='#c2a468', u=.16, w=.030, half=.082, knot=False)), ('skirt', P.patch, dict(c='#b08f63', u=-.22, v=.050, s=.034)), ('hair', P.cap_hair, dict(c='#241d1c', line=52, back=.02, volume=1.04, fringe=.6)),
+                      ('hair', P.tufts, {}), ('near_arm', P.wide_sleeve, dict(side='n', c=c, drop=.10))])
 
 
 @asset('HC-CHR-019', 'Quan Hứa: quan coi kho, áo rộng dần', era='CQ', base='HC-MOT-002',

@@ -267,12 +267,13 @@ def main():
     for r in rows:
         print(r['technical'], r['id'], r['name'], '|', r.get('size_px', ''), r.get('nearest_iou', ''), *r['notes'])
     if o.sheet:
-        images = [skia.Image.open(str(ROOT.parent / r['preview'])) for r in rows if r.get('preview')]
+        shown = [r for r in rows if r.get('preview')]
+        images = [skia.Image.open(str(ROOT.parent / r['preview'])) for r in shown]
         cols, w, h = 5, 384, 216
         surf = skia.Surface(cols * w, -(-len(images) // cols) * (h + 22))
         c = surf.getCanvas()
         c.clear(color('#101014'))
-        for n, (im, r) in enumerate(zip(images, rows)):
+        for n, (im, r) in enumerate(zip(images, shown)):
             x, y = (n % cols) * w, (n // cols) * (h + 22)
             c.drawImageRect(im, skia.Rect.MakeXYWH(x + 2, y + 2, w - 4, h - 4), skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear), skia.Paint())
             Pen(c).text(f"{r['id'][3:]}  {r['name']}"[:46], x + 6, y + h + 15, 16, align='left')
