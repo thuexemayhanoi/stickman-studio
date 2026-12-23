@@ -1,0 +1,473 @@
+{
+ "kind": "mus",
+ "batch": 1,
+ "source": "historical/assets/mus/batch_01.py",
+ "source_sha256": "7ddc0d57268d5d9fef79108dcf518e1898c23cd2f1e32003452f803f89d3d700",
+ "sample_rate": 48000,
+ "reproduce": "python -m historical.audio.qa mus 1",
+ "human_listen": "chưa duyệt",
+ "count": 20,
+ "auto_pass": 20,
+ "items": {
+  "HC-MUS-001": {
+   "name": "Bài ru thổi kèn",
+   "dur": 68.995,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -16.09,
+   "rms_dbfs": -20.7,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "9ff35fa90a98f504f568fc4afabf37873839a1983c4f106ccd01b55612c4baac",
+   "nearest": {
+    "id": "HC-MUS-006",
+    "db": 2.83
+   },
+   "preview": "historical/previews/mus/HC-MUS-001.ogg",
+   "preview_sha256": "62efe6c4f5018f92e168a3397570367f1ba3face1aec7553a9c2b5a1e7570458",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-002": {
+   "name": "Đêm lán",
+   "dur": 69.582,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -17.0,
+   "rms_dbfs": -22.44,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "1b1c0d6a3def0799021b01e7691924361ec47718f7a860ca3e8b2e866c288e22",
+   "nearest": {
+    "id": "HC-MUS-016",
+    "db": 3.39
+   },
+   "preview": "historical/previews/mus/HC-MUS-002.ogg",
+   "preview_sha256": "6b5fe1886ce6eea722790629dab0d131e9919fa2f1af73282805116794333997",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-003": {
+   "name": "Nhịp máy",
+   "dur": 54.688,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -16.74,
+   "rms_dbfs": -21.45,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "d8104a1cce4e0e7f947f213cc6a2465f91367bd7692f0fc9dc5c9da70400247a",
+   "nearest": {
+    "id": "HC-MUS-005",
+    "db": 5.54
+   },
+   "preview": "historical/previews/mus/HC-MUS-003.ogg",
+   "preview_sha256": "0c85a3764f0a35835acf3704bb5892c4b53d398390e850b3b18e032707c60001",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-004": {
+   "name": "Tin buồn",
+   "dur": 66.207,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -20.85,
+   "rms_dbfs": -25.45,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "6003c00cdca75d4b4d8cfb3f9cd5b08f614c2251e2173caf3a182afad3d9ba57",
+   "nearest": {
+    "id": "HC-MUS-002",
+    "db": 5.39
+   },
+   "preview": "historical/previews/mus/HC-MUS-004.ogg",
+   "preview_sha256": "3064d3bde3f9615a7cb9e9369d485a8642c3adc773ece585680857e6e723dd64",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-005": {
+   "name": "Hy vọng nhẹ",
+   "dur": 56.887,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -14.39,
+   "rms_dbfs": -19.14,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "26265bfcbcc536cc0c318ae4cd8c6d845f2c7394d6199e6527c29d1720a3a445",
+   "nearest": {
+    "id": "HC-MUS-017",
+    "db": 2.97
+   },
+   "preview": "historical/previews/mus/HC-MUS-005.ogg",
+   "preview_sha256": "8e7f4dbb4983c4aed106aadb1ac470287f4b8d4ae697d387fdbcfffc421d1d24",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-006": {
+   "name": "Kết: ru về nhà",
+   "dur": 81.633,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -14.89,
+   "rms_dbfs": -19.88,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "14e339bdaedbc4a21090ec77d00d7523575e1b1d66e2a835ad659bb3d26cf93d",
+   "nearest": {
+    "id": "HC-MUS-001",
+    "db": 2.83
+   },
+   "preview": "historical/previews/mus/HC-MUS-006.ogg",
+   "preview_sha256": "0ccc6b0b5d423ee46e8b1a0d0f8ea88b0897ae1ebd3da2203cb9b93b303d2ca2",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-007": {
+   "name": "Đàn cầm và trống da",
+   "dur": 68.111,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -20.15,
+   "rms_dbfs": -24.0,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "b3dbd8855fac3534b038c1fb6b705f0be42f088edc2d19abc0591d7a3c7765d7",
+   "nearest": {
+    "id": "HC-MUS-010",
+    "db": 3.17
+   },
+   "preview": "historical/previews/mus/HC-MUS-007.ogg",
+   "preview_sha256": "e19f3f9395fa9a7c1e1bafbe369e1ede3982106346cba7e86a8b1082dbdc349f",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-008": {
+   "name": "Khắc thẻ",
+   "dur": 70.356,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -21.47,
+   "rms_dbfs": -26.01,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "a263b8c034e480a10df9cc3dc07ffe4957a8dffb5db169375748f8e54070554e",
+   "nearest": {
+    "id": "HC-MUS-011",
+    "db": 3.29
+   },
+   "preview": "historical/previews/mus/HC-MUS-008.ogg",
+   "preview_sha256": "f8be72893c4922e598993c4f7853f539a41b28f6dc20f99f6d2eb6a27c141cea",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-009": {
+   "name": "Trống vây thành",
+   "dur": 56.713,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -20.5,
+   "rms_dbfs": -23.02,
+   "dc": 1e-06,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "ca16f189cc768147a2258dd561fb6be5765abc8f3cc000cfca38b4df7f6b4c63",
+   "nearest": {
+    "id": "HC-MUS-019",
+    "db": 6.36
+   },
+   "preview": "historical/previews/mus/HC-MUS-009.ogg",
+   "preview_sha256": "f31ba838787a8617420c448675869e7198f28e44c00ef05476a8d1e3b47e458f",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-010": {
+   "name": "Xếp hàng",
+   "dur": 52.254,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -19.2,
+   "rms_dbfs": -22.91,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -73.6,
+    -180.0
+   ],
+   "pcm_sha256": "f8478e65a97a8d17f008976b0267226cabedd8e66c31aced225b6b642ecf1812",
+   "nearest": {
+    "id": "HC-MUS-007",
+    "db": 3.17
+   },
+   "preview": "historical/previews/mus/HC-MUS-010.ogg",
+   "preview_sha256": "e299ce10dd58017eb2afa19d4e7876110f7fb6b4f5d1ad7a3f3b5cde59ead19e",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-011": {
+   "name": "Sự thật",
+   "dur": 65.409,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -20.28,
+   "rms_dbfs": -25.75,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "1fea2e4e4f72056f7176b86db3aade3020e4792d7092602e278e445aff441094",
+   "nearest": {
+    "id": "HC-MUS-008",
+    "db": 3.29
+   },
+   "preview": "historical/previews/mus/HC-MUS-011.ogg",
+   "preview_sha256": "d23b9a556c7ce2c07cc071009f5217cf396815e11a97d84fdd795993f6619275",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-012": {
+   "name": "Kết: đấu đầy",
+   "dur": 71.679,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -16.32,
+   "rms_dbfs": -20.66,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "9e4e9a5d4d9c41736dd39e0addc29439328a0f8d3cd757f7bb56c4fdae8dccb2",
+   "nearest": {
+    "id": "HC-MUS-007",
+    "db": 3.22
+   },
+   "preview": "historical/previews/mus/HC-MUS-012.ogg",
+   "preview_sha256": "c645990841116fc33af222dc1e4e76a35badd8fe76dd499760e011c1ae9bf139",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-013": {
+   "name": "Đàn gỗ và chuông tàu chậm",
+   "dur": 65.962,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -19.76,
+   "rms_dbfs": -23.33,
+   "dc": 2e-06,
+   "finite": true,
+   "edge_dbfs": [
+    -69.4,
+    -180.0
+   ],
+   "pcm_sha256": "7d70d15b0a8d5d6d1beab9e3c8dd9b1bf3c4130b28a9e40433d6fc02db0f981b",
+   "nearest": {
+    "id": "HC-MUS-014",
+    "db": 2.23
+   },
+   "preview": "historical/previews/mus/HC-MUS-013.ogg",
+   "preview_sha256": "552f6b86ee0e65316769a1932f8e1045e1c2fc9ef778569c709b88e6c05b5fd5",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-014": {
+   "name": "Đường dây",
+   "dur": 68.809,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -19.1,
+   "rms_dbfs": -23.06,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "0f434313d56b4c409f42364a8da3f196393d25ba6e72e62856c7f290cf200db3",
+   "nearest": {
+    "id": "HC-MUS-013",
+    "db": 2.23
+   },
+   "preview": "historical/previews/mus/HC-MUS-014.ogg",
+   "preview_sha256": "4d2f62075637a268a71c3cb6e811f36e72b34175c97ade8e93c0a68b72d7616e",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-015": {
+   "name": "Mất điện",
+   "dur": 59.254,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -16.39,
+   "rms_dbfs": -21.21,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -166.5,
+    -180.0
+   ],
+   "pcm_sha256": "9b2f25abc55360093eb7b3001bf28a40ad596632d5e53d6691d7ebe23000424c",
+   "nearest": {
+    "id": "HC-MUS-009",
+    "db": 7.47
+   },
+   "preview": "historical/previews/mus/HC-MUS-015.ogg",
+   "preview_sha256": "68a30997b91ed95ded6748c8e223d7d9797ca58968f2d14a560f2a485a42799d",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-016": {
+   "name": "Tiếng trẻ",
+   "dur": 55.984,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -17.61,
+   "rms_dbfs": -20.98,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "2f477212fabc5074e6c2b6d6f93fb4d829aceca1e7eb0012a01b1c2da32015c0",
+   "nearest": {
+    "id": "HC-MUS-002",
+    "db": 3.39
+   },
+   "preview": "historical/previews/mus/HC-MUS-016.ogg",
+   "preview_sha256": "a0bc90bb52e5d75a4cb5e5b12b2026e9a34d5436904350cf0c0fe224cca9c327",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-017": {
+   "name": "Kết: lên mặt đất",
+   "dur": 68.218,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -16.68,
+   "rms_dbfs": -22.2,
+   "dc": 1e-06,
+   "finite": true,
+   "edge_dbfs": [
+    -93.3,
+    -180.0
+   ],
+   "pcm_sha256": "c45b73a92ae44a8f70f9b493b8c111a0591de645f06fe667d454e5b899550d52",
+   "nearest": {
+    "id": "HC-MUS-005",
+    "db": 2.97
+   },
+   "preview": "historical/previews/mus/HC-MUS-017.ogg",
+   "preview_sha256": "e5c341849190b7a06ec4779d71c10337532f663b0b505ff9cc3a1c79011ec59c",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-018": {
+   "name": "Mở phim",
+   "dur": 45.808,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -16.31,
+   "rms_dbfs": -21.6,
+   "dc": 1e-06,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "cb9e7e7be5df15ae46ca3ef0c7df1756e71ac3100e069fc631ad098e46ae3e6d",
+   "nearest": {
+    "id": "HC-MUS-012",
+    "db": 4.95
+   },
+   "preview": "historical/previews/mus/HC-MUS-018.ogg",
+   "preview_sha256": "40a95996c2cd3849827f153194cf64b8620d446dd4a73ebfb0139f037ce65f73",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-019": {
+   "name": "Căng thấp",
+   "dur": 59.97,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -17.85,
+   "rms_dbfs": -21.76,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "pcm_sha256": "32bb15a4daf08477ee7581b27579da4c45ac4171bda34812cce8ca305d76457b",
+   "nearest": {
+    "id": "HC-MUS-012",
+    "db": 5.21
+   },
+   "preview": "historical/previews/mus/HC-MUS-019.ogg",
+   "preview_sha256": "b0d016059dbec32469a479ff04ec8b6164fbd8ddd3767beab4e0f62a6ed9a4dd",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-MUS-020": {
+   "name": "Khoảng lặng có nền",
+   "dur": 66.058,
+   "channels": 2,
+   "peak_dbfs": -1.94,
+   "lufs": -17.01,
+   "rms_dbfs": -22.37,
+   "dc": 0.0,
+   "finite": true,
+   "edge_dbfs": [
+    -177.9,
+    -180.0
+   ],
+   "pcm_sha256": "7f0b009fe1950de7f54cb60dfa338f8c08196043661be564ec7152049ab72002",
+   "nearest": {
+    "id": "HC-MUS-015",
+    "db": 9.85
+   },
+   "preview": "historical/previews/mus/HC-MUS-020.ogg",
+   "preview_sha256": "91d2616e4b6f48ced5caf90ded27a155a142e7051db63d9077b9686e6664a907",
+   "issues": [],
+   "auto": "đạt"
+  }
+ }
+}

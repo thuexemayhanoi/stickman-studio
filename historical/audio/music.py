@@ -430,23 +430,30 @@ def smf(events):
 
 def sampled(notes, n, rng, kind):
     """Qua fluidsynth, tắt vang và chorus của nó. Bè kéo và thổi có nắn hơi (CC11) và luyến (pitch bend)."""
-    bow, last = kind in BOWED, None
-    ev = [(0, bytes([0xC0, GM[kind]])), (0, b'\xb0\x65\x00'), (0, b'\xb0\x64\x00'), (0, b'\xb0\x06\x0c'), (0, b'\xb0\x07\x64')]
-    for t, d, m, v, flag in notes:
-        t += .02
-        vel = int(np.clip(28 + 78 * v, 12, 118))
-        ev += [(t, bytes([0x90, int(m), vel])), (t + (d + .05 if bow else max(d, .3) * 1.02), bytes([0x80, int(m), 40]))]
+    bow, ev, runs = kind in BOWED, [], []
+    for e in notes:                             # nốt luyến không gảy lại mà uốn từ nốt đang ngân
+        if '~' in e[4] and runs and abs(e[2] - runs[-1][0][2]) <= 11 and e[0] - (runs[-1][-1][0] + runs[-1][-1][1]) < .3:
+            runs[-1].append(e)
+        else:
+            runs.append([e])
+    for c in range(8):
+        ev += [(0, bytes([0xC0 | c, GM[kind]])), *((0, bytes([0xB0 | c, k, v])) for k, v in ((101, 0), (100, 0), (6, 12), (7, 100)))]
+    for i, run in enumerate(runs):
+        c, (t, d, m, v, _) = i % 8, run[0]      # mỗi câu một kênh, để đuôi ngân câu trước không bị uốn theo
+        end = run[-1][0] + (run[-1][1] + .05 if bow else max(run[-1][1], .3) * 1.02)
+        ev += [(t, bytes([0xE0 | c, 0, 64])), (t + .001, bytes([0x90 | c, int(m), int(np.clip(28 + 78 * v, 12, 118))])), (end, bytes([0x80 | c, int(m), 40]))]
+        for old, (q, _, x, _, _) in zip(run, run[1:]):
+            for j in range(13):
+                at = old[2] + (x - old[2]) * (.5 - .5 * np.cos(np.pi * j / 12)) - m
+                val = int(np.clip(8192 + at / 12 * 8191, 0, 16383))
+                ev.append((q - .05 + .15 * j / 12, bytes([0xE0 | c, val & 127, val >> 7])))
         if bow and kind != 'reed':
-            k = max(3, int(d * 16))
-            for i in range(k):
-                u = i / (k - 1)
-                e = .60 + .40 * np.sin(np.pi * u ** .75) if d > .8 else .92
-                ev.append((t + u * d, bytes([0xB0, 11, int(np.clip(127 * e * (.75 + .3 * v), 1, 127))])))
-        if '~' in flag and last is not None and abs(last - m) <= 7:
-            for i in range(9):
-                val = int(8192 + (last - m) / 12 * 8191 * (.5 + .5 * np.cos(np.pi * i / 8)))
-                ev.append((t + .13 * i / 8, bytes([0xE0, val & 127, val >> 7])))
-        last = m
+            for q, w, _, u, _ in run:
+                k = max(3, int(w * 16))
+                for j in range(k):
+                    e = .60 + .40 * np.sin(np.pi * (j / (k - 1)) ** .75) if w > .8 and len(run) == 1 else .92
+                    ev.append((q + j / (k - 1) * w, bytes([0xB0 | c, 11, int(np.clip(127 * e * (.75 + .3 * u), 1, 127))])))
+    ev = [(q + .02, msg) for q, msg in ev]
     with tempfile.TemporaryDirectory() as tmp:
         mid, wav = Path(tmp) / 'a.mid', Path(tmp) / 'a.wav'
         mid.write_bytes(smf(ev))
