@@ -7,11 +7,13 @@ Kênh thân:  rx ry (dời hông), lean (ngả cả thân, + tới trước), be
             roll (nghiêng đầu sang vai), yaw (0 nhìn thẳng máy, 1 nghiêng hẳn, âm: ngoái lại), breath, shrug
 Kênh tay:   n1 n2 tay gần, f1 f2 tay xa: n1 góc bắp tay từ phương thõng, n2 gập khuỷu tới trước
             nw + (nx, ny): kéo bàn tay gần về điểm (nx, ny) theo trọng số nw 0..1; tay xa: fw fx fy
+            nk fk: co ngắn bắp tay (0...6) khi khuỷu chĩa về phía máy, dùng khi tay đưa lên mặt, lên tai
 Kênh chân:  lnx lny lfx lfy vị trí bàn chân gần/xa; tnp tfp độ nhón (độ)
-Kênh mặt:   brow (−1 cau … +1 nhướn), sad (đầu mày trong nhấc lên 0..1), lid (0 nhắm, 1 thường, 1.3 trợn),
+Kênh mặt:   brow (−1 cau … +1 nhướn), wry (lệch hai mày: + mày gần nhướn, mày xa cau; miệng nhếch theo), sad (đầu mày trong nhấc lên 0..1), lid (0 nhắm, 1 thường, 1.3 trợn),
             smile (−1..1), mouth (hé 0..1), lookx looky (−1..1), tear (0..1)
 Kênh rời:   hn, hf: dáng bàn tay 'relax' 'open' 'fist' 'point' 'hold' 'flat'; v: khẩu hình khi nói
 
+build['tilt']: vai gần thấp hơn vai xa (vì đeo nặng), theo H.
 Nhân vật (spec) là dict: build, skin, sleeve, trouser, shoe, wear=[(lớp, hàm, tham số)], hair, gait, tics.
 Hàm phục trang: `part(g, S, **tham_số)`, dùng S.trunk(u, v), S.face(lon, lat), S.skull(x, y) để bám theo thân.
 Thứ tự lớp: back, far_arm, far_leg, near_leg, trunk, skirt, collar, hair_back, head, face, hair, hat, near_arm, over.
@@ -25,12 +27,12 @@ from .draw import INK, clamp, lerp, mix, rgb, shade, smooth_path, tube
 
 H = 330.
 REST = dict(rx=0., ry=0., lean=2., bend=3., neck=6., head=0., roll=0., yaw=.36, breath=0., shrug=0.,
-            n1=6., n2=16., f1=10., f2=18., nx=0., ny=0., nw=0., fx=0., fy=0., fw=0.,
+            n1=6., n2=16., f1=10., f2=18., nx=0., ny=0., nw=0., fx=0., fy=0., fw=0., nk=0., fk=0.,
             lnx=-.05, lny=0., lfx=.055, lfy=0., tnp=0., tfp=0.,
-            brow=0., sad=0., lid=1., smile=0., mouth=0., lookx=0., looky=0., tear=0.)
+            brow=0., wry=0., sad=0., lid=1., smile=0., mouth=0., lookx=0., looky=0., tear=0.)
 BUILD = dict(h=1., head=.113, neck=.040, torso=.275, thigh=.232, shin=.232, upper=.152, fore=.148,
              shoulder=.068, hip=.05, arm_w=.031, leg_w=.037, hand=.022, foot=.078, hunch=0., belly=0.,
-             long=1.06, wide=.95, jaw=.74, eye=1., nose=1., age=0., brow_w=1., lip=1.)
+             long=1.06, wide=.95, jaw=.74, eye=1., nose=1., age=0., brow_w=1., lip=1., tilt=0.)
 VISEMES = {  # mở, rộng, tròn, răng, lưỡi
     'X': (0., 1., 0., 0., 0.), 'M': (0., .86, 0., 0., 0.), 'F': (.16, .9, 0., 1., 0.),
     'L': (.34, .95, 0., .55, .9), 'K': (.36, 1.02, 0., .6, .3), 'A': (1., 1.02, .15, .35, .5),
@@ -113,23 +115,25 @@ def solve(spec, pose, x, y, facing=1, scale=1.):
     perp = (math.cos(top), -math.sin(top))
     sh_n = chest[0] - sw * perp[0] - .010 * math.sin(top), chest[1] - sw * perp[1] - .030 + lift
     sh_f = chest[0] + sw * .9 * perp[0], chest[1] + sw * .9 * perp[1] - .028 + lift
+    sh_n, sh_f = (sh_n[0], sh_n[1] - b['tilt']), (sh_f[0], sh_f[1] + b['tilt'] * .6)
     P = dict(pelvis=pelvis, waist=waist, chest=chest, head=head, sh_n=sh_n, sh_f=sh_f)
     for side, sh in (('n', sh_n), ('f', sh_f)):
         a1 = math.radians(p[side + '1'] + p['lean'] * .3)
         a2 = a1 + math.radians(p[side + '2'])
-        el = sh[0] + b['upper'] * math.sin(a1), sh[1] - b['upper'] * math.cos(a1)
+        up = b['upper'] * (1 - p[side + 'k'])
+        el = sh[0] + up * math.sin(a1), sh[1] - up * math.cos(a1)
         ha = el[0] + b['fore'] * math.sin(a2), el[1] - b['fore'] * math.cos(a2)
         w = clamp(p[side + 'w'])
         if w:
             target = lerp(ha[0], p[side + 'x'], w), lerp(ha[1], p[side + 'y'], w)
             # khuỷu luôn trĩu xuống/ra sau
-            el, ha = _ik(sh, target, b['upper'], b['fore'], -1 if target[0] >= sh[0] else 1)
+            el, ha = _ik(sh, target, up, b['fore'], -1 if target[0] >= sh[0] else 1)
         P['el_' + side], P['ha_' + side] = el, ha
     for side, off in (('n', -1), ('f', 1)):
         hip = pelvis[0] + off * b['hip'] * .42, pelvis[1]
         foot = p[f'l{side}x'], p[f'l{side}y'] + ankle
         pitch = math.radians(p[f't{side}p'])
-        foot = foot[0], foot[1] + math.sin(pitch) * b['foot'] * .55
+        foot = foot[0], foot[1] + max(0., math.sin(pitch)) * b['foot'] * .8      # nhón: mũi chân vẫn chạm đất
         knee, foot = _ik(hip, foot, b['thigh'], b['shin'], 1)
         P['hip_' + side], P['kn_' + side], P['an_' + side] = hip, knee, foot
         P['to_' + side] = foot[0] + b['foot'] * math.cos(pitch), foot[1] - ankle * .55 - b['foot'] * math.sin(pitch) * .8
@@ -194,16 +198,19 @@ def draw_leg(g, S, spec, side):
     dim = -.18 if far else 0.
     cloth, shoe = shade(spec.get('trouser', '#3c3f49'), dim), shade(spec.get('shoe', '#2c241f'), dim)
     an, to = S.pts['an_' + side], S.pts['to_' + side]
-    heel = an[0] - S.f * .02 * S.h, an[1] + .018 * S.h
-    w = S.h * .036
-    form = spec.get('shoe_type', 'boot')
+    w, h, form = S.h * .036, S.h, spec.get('shoe_type', 'boot')
+    # bàn chân là khối cứng xoay quanh cổ chân
+    turn = math.atan2(to[1] - an[1], (to[0] - an[0]) * S.f) - math.atan2(.0154, b['foot'])
+    co, si, L = math.cos(turn), math.sin(turn), b['foot'] * h
+
+    def q(x, y):
+        return an[0] + S.f * (x * co - y * si), an[1] + x * si + y * co
     if form != 'bare':
-        g.poly([(heel[0], an[1] - w * .55), (an[0] + S.f * w * .6, an[1] - w * .6), (to[0] - S.f * w * .3, to[1] - w * .75),
-                (to[0] + S.f * w * .25, to[1] - w * .05), (to[0], to[1] + w * .42), (heel[0], heel[1] + w * .28)], shoe, smooth=True)
+        g.poly([q(-.02 * h, -w * .55), q(w * .6, -w * .6), q(L - w * .3, .0154 * h - w * .75), q(L + w * .25, .0154 * h - w * .05),
+                q(L, .0154 * h + w * .42), q(-.02 * h, .018 * h + w * .28)], shoe, smooth=True)
     else:
         skin = shade(spec.get('skin', '#f0d7b4'), dim)
-        g.poly([(heel[0], an[1] - w * .5), (an[0] + S.f * w * .5, an[1] - w * .5), (to[0], to[1] - w * .35),
-                (to[0], to[1] + w * .3), (heel[0], heel[1] + w * .2)], skin, smooth=True)
+        g.poly([q(-.02 * h, -w * .5), q(w * .5, -w * .5), q(L, .0154 * h - w * .35), q(L, .0154 * h + w * .3), q(-.02 * h, .018 * h + w * .2)], skin, smooth=True)
     limb(g, S, 'hip_' + side, 'kn_' + side, 'an_' + side, b['leg_w'] * 1.18, b['leg_w'] * spec.get('hem', .8), cloth)
 
 
@@ -294,8 +301,9 @@ def draw_head(g, S, spec, viseme=None, opened=0.):
             g.line([a, c], ow * .7, '#d9eef8', .8)
             g.ellipse(*c, r * .05, r * .075, '#e6f5fb', outline=False, shade_k=0)
         inner = -1 if lon > 0 else 1
-        up = 27 + p['brow'] * 9 - (1 - clamp(lid)) * 3
-        ang = p['sad'] * 11 - clamp(-p['brow']) * 13
+        brow = p['brow'] + p['wry'] * (1 if lon < 0 else -1)
+        up = 27 + brow * 9 - (1 - clamp(lid)) * 3
+        ang = p['sad'] * 11 - clamp(-brow) * 13
         q0 = S.face(lon + inner * 13, up + ang)[0]
         q1 = S.face(lon, up + 4 + p['sad'] * 2)[0]
         q2 = S.face(lon - inner * 15, up - 3 - ang * .45)[0]
@@ -313,7 +321,7 @@ def draw_head(g, S, spec, viseme=None, opened=0.):
     if vis > .05:
         mw = r * .30 * b['lip'] * vw * (.45 + .55 * vis)
         sm = p['smile']
-        with g.at(*q, rot=S.roll):
+        with g.at(*q, rot=S.roll - p['wry'] * 7 * f):
             if gape < .07:
                 dy = -sm * r * .13
                 press = 1.25 if viseme == 'M' else 1.

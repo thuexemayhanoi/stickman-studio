@@ -163,6 +163,7 @@ class Compiled:
         self.d, self.audio = d, audio or {}
         self.look = LOOKS[d['look']].but(**{k: tuple(v) if isinstance(v, list) else v for k, v in d['look_opts'].items()})
         self.bg = backdrop(d['bg'], json.dumps(d['bg_opts'], sort_keys=True)) if d['bg'] else Backdrop()
+        self.d = d = self.placed(d)
         self.shots, self.lines, t = [], [], 0.
         for i, s in enumerate(d['shots']):
             cursor, spans = s['pre'], []
@@ -191,6 +192,27 @@ class Compiled:
             a.freeze()
         self.sfx = [dict(id=q[1], t=self.when(q[0], s), gain=q[2] if len(q) > 2 else -12., pan=q[3] if len(q) > 3 else 0., dur=q[4] if len(q) > 4 else None)
                     for s in self.shots for q in s['sfx']]
+
+    def spot(self, x):
+        """Vị trí ngang: số, hoặc điểm đặt có tên của bối cảnh ('ban', 'cua+80')."""
+        if not isinstance(x, str):
+            return x
+        m = re.fullmatch(r'([a-z_]+)([+-][\d.]+)?', x)
+        if not m or m[1] not in self.bg.marks:
+            raise KeyError(f"{self.d['id']}: bối cảnh {self.d['bg']} không có điểm {x!r}, có {sorted(self.bg.marks)}")
+        return self.bg.marks[m[1]][0] + float(m[2] or 0)
+
+    def placed(self, d):
+        d = json.loads(json.dumps(d))
+        for q in [*d['cast'].values(), *d['props'], *(v for v in d['vfx'] if not v['screen'])]:
+            q['x'] = self.spot(q['x'])
+        for s in d['shots']:
+            if s['at']:
+                s['at'][0] = self.spot(s['at'][0])
+            for q in s['do']:
+                if q[2] == 'move':
+                    q[3] = self.spot(q[3])
+        return d
 
     def when(self, at, shot=None):
         """Mốc -> giây trong cảnh. 'S3+.5' = đầu cỡ máy số 3 (đếm từ 0) cộng .5."""
@@ -324,7 +346,10 @@ class Actor:
                 fade = inf.get('fade', .22)
                 q = (t - t0) * inf['dur'] / dur
                 w = ease((t - t0) / fade) * ease((t0 + dur - t) / fade) * opt.get('amp', 1.)
-                p = motion.blend(p, motion.sample(clip, q), w)
+                chans = motion.sample(clip, q)
+                if inf.get('add'):
+                    chans = {k: v if isinstance(v, str) else p.get(k, rig.REST[k]) + v - rig.REST[k] for k, v in chans.items()}
+                p = motion.blend(p, chans, w)
         for t0, chans, opt in self.sets:
             t1 = t0 + opt['dur'] if 'dur' in opt else 1e9
             if t0 <= t < t1:
@@ -615,6 +640,9 @@ class Renderer:
         s, d = self.s, self.s.d
         t = clamp(t, 0., s.dur - 1e-4)
         shot = s.shot_at(t)
+        if self.cache.get('shot') != shot['t0']:        # sang cỡ máy khác thì bỏ lớp nền đã raster, RAM không phình theo độ dài cảnh
+            self.cache = {k: v for k, v in self.cache.items() if not isinstance(k, tuple) or k[1] == shot['t0'] or len(k) > 2}
+            self.cache['shot'] = shot['t0']
         cam = self.camera(shot, t)
         surf = skia.Surface(*self.size)
         c = surf.getCanvas()
@@ -627,7 +655,9 @@ class Renderer:
         items += [(q['depth'], 1.2, 'crowd', i, q) for i, q in enumerate(d['crowds'])]
         items += [(act, 1 + (a.c['z'] + 500.5) / 1000, 'actor', k, a) for k, a in s.actors.items()]
         items += [(q['depth'], 1 + (q['z'] + 500) / 1000, 'vfx', i, q) for i, q in enumerate(d['vfx']) if not q['screen']]
-        items += [(q[6], 9., 'lamp', i, q) for i, q in enumerate(s.bg.lights)]
+        lamps = [(*q, f'l{i}') for i, q in enumerate(s.bg.lights)] + [(*q, 1., f'k{i}') for i, q in enumerate(L.keys)]
+        items += [(q[6], .2, 'lamp', i, (q, .8)) for i, q in enumerate(lamps)]     # quầng sáng nằm sau người, chỉ một phần nhỏ phủ lên trước
+        items += [(q[6], 9., 'lamp', i, (q, .22)) for i, q in enumerate(lamps)]
         items.sort(key=lambda q: (q[0], q[1]))
         z = cam[2]
         light = L.light()
@@ -660,8 +690,8 @@ class Renderer:
                 elif kind == 'actor':
                     self.draw_actor(g, q, t)
                 elif kind == 'lamp':
-                    x, y, r, col, al, fl, _d = q
-                    g.glow(x, y, r, col, al * self.flicker(i, t, fl))
+                    (x, y, r, col, al, fl, _d, seed), k = q
+                    g.glow(x, y, r, col, al * k * self.flicker(seed, t, fl))
             c.restore()
         if shot['over']:
             self.draw_over(c, shot, t, cam)
@@ -728,12 +758,6 @@ class Renderer:
                     g.t = t - a
                     with g.at(q['x'], q['y'], scale=q['scale']):
                         get(q['id'])(g, dur=min(b, self.s.dur) - a, **q['opts'])
-        m, _ = self.layer_matrix(cam, 1.)
-        for i, (x, y, r, col, al, fl) in enumerate(L.keys):
-            c.save()
-            c.concat(m)
-            g.glow(x, y, r, col, al * self.flicker(f'k{i}', t, fl))
-            c.restore()
         for col, al, mode in L.wash:
             c.drawRect(full, g.paint(col, al, mode=mode))
         if L.vignette:

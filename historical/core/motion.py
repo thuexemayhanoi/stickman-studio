@@ -4,9 +4,10 @@ Tài sản MOT là hàm trả về dict clip:
     dict(kind='base'|'gesture'|'face'|'gait', dur=giây, loop=True/False,
          keys=[(t, {kênh: giá trị, ..., 'hn': 'open'}), ...])
  - base: tư thế nền cả người (đứng, ngồi, quỳ, nằm nghiêng...). Kênh thiếu lấy ở rig.REST.
- - gesture: chỉ chạm tới các kênh có khóa, tự vào/ra mượt bằng `fade` (mặc định .22 s).
+ - gesture: chỉ chạm tới các kênh có khóa, tự vào/ra mượt bằng `fade` (mặc định .22 s). add=True: cộng (giá trị − REST) lên
+   tư thế nền thay vì thay thế, dùng cho gật, lắc, thở dài, viết, khắc: chạy được trên mọi tư thế ngồi/đứng.
  - face: biểu cảm giữ lại tới khi có biểu cảm khác.
- - gait: dict(kind='gait', gait=dict(stride, lift, bounce, sway, lean, arm, bend, head, limp)), dáng đi khóa bàn chân.
+ - gait: dict(kind='gait', gait=dict(stride, lift, bounce, sway, lean, arm, bend, head, limp, ...)), dáng đi khóa bàn chân (xem GAIT).
 Kênh nào không có khóa ở t=0 thì giữ giá trị khóa gần nhất.
 """
 import math
@@ -81,7 +82,10 @@ def blend(a, b, w):
     return out
 
 
-GAIT = dict(stride=.56, lift=.050, bounce=.012, sway=.0, lean=3., arm=24., bend=0., head=0., limp=0., elbow=18., duty=.60)
+# crouch: hạ hông cố định; kick: hất gót khi thu chân; dip: lệch pha nhún (vòng); toe: đi trên mũi chân (độ);
+# pose: kênh giữ nguyên suốt dáng đi (tay che mặt, tay đỡ vai...)
+GAIT = dict(stride=.56, lift=.050, bounce=.012, sway=.0, lean=3., arm=24., bend=0., head=0., limp=0., elbow=18., duty=.60,
+            crouch=.012, kick=0., dip=0., toe=0., pose=None)
 
 
 def gait(params, distance, height):
@@ -92,7 +96,7 @@ def gait(params, distance, height):
     out = {}
     for side, offset in (('n', 0.), ('f', .5)):
         ph = (cycle + offset) % 1.
-        d = g['duty']
+        d = g['duty'] + g['limp'] * (-.10 if side == 'n' else .08)      # chân đau chỉ dám chạm đất ngắn
         if ph < d:
             x = g['stride'] * (d / 2 - ph)
             y, pitch = 0., 26. * clamp((ph - d * .72) / (d * .28)) ** 2 * (1 if ph > d * .72 else 0)
@@ -102,10 +106,12 @@ def gait(params, distance, height):
             limp = 1 - g['limp'] * (.65 if side == 'n' else 0.)
             y = g['lift'] * math.sin(math.pi * q) * limp
             pitch = lerp(26., -12., q)
-        out[f'l{side}x'], out[f'l{side}y'], out[f't{side}p'] = x, y, pitch
+            back = math.sin(math.pi * min(1., q * 1.35)) * (1 - q)
+            y, pitch = y + g['kick'] * back, pitch + g['kick'] * 420 * back
+        out[f'l{side}x'], out[f'l{side}y'], out[f't{side}p'] = x, y, pitch + g['toe']
     a = math.tau * cycle
     swing = math.cos(a)
-    out['ry'] = -g['bounce'] * (1 + math.cos(2 * a)) - .012 - g['limp'] * .012 * (1 + math.cos(a))
+    out['ry'] = -g['bounce'] * (1 + math.cos(2 * (a - math.tau * g['dip']))) - g['crouch'] - g['limp'] * .012 * (1 + math.cos(a))
     out['rx'] = 0.
     out['lean'] = g['lean'] + 1.2 * math.sin(2 * a) + g['limp'] * 3 * math.cos(a)
     out['bend'] = g['bend'] + 2.
@@ -114,6 +120,7 @@ def gait(params, distance, height):
     out['f2'] = g['elbow'] + 10 * max(0., swing)
     out['head'] = g['head'] + 1.5 * math.sin(2 * a + .6)
     out['roll'] = g['sway'] * math.sin(a)
+    out.update(g['pose'] or {})
     return out
 
 
