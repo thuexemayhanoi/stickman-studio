@@ -107,8 +107,33 @@ def run(t0, t1, buoc=.07, **bien):
     return [(t0 + i * buoc, {c: tam + (bd if i % 2 else -bd) * (1 - i / n) for c, (tam, bd) in bien.items()}) for i in range(n)] + [(t1, {c: tam for c, (tam, _) in bien.items()})]
 
 
+def buoc(t0, dt, tu, *di_, lift=.045, nhon=12., ry=-.008, nhun=.012):
+    """Bước thật trong một cử chỉ, chân trụ dính đất: `tu` = (x chân gần, x chân xa) lúc đầu, mỗi bước = ('n' hoặc 'f', x mới).
+    Hông đi giữa hai chân, không khựng ở từng bước. Hết clip thân trôi về chỗ cũ, nên đạo diễn cắt cảnh hoặc `set x` đúng lúc."""
+    p = dict(n=tu[0], f=tu[1])
+    out = [(t0, {**chan((p['n'],), (p['f'],)), 'rx': (p['n'] + p['f']) / 2, 'ry': ry})]
+    for i, (s, x) in enumerate(di_):
+        t, a, r0 = t0 + i * dt, p[s], (p['n'] + p['f']) / 2
+        p[s] = x
+        out += [(t + .5 * dt, {f'l{s}x': (a + x) / 2, f'l{s}y': lift, f't{s}p': nhon, 'ry': ry + nhun, 'rx': (r0 + (p['n'] + p['f']) / 2) / 2}),
+                (t + dt, {**chan((p['n'],), (p['f'],)), 'rx': (p['n'] + p['f']) / 2, 'ry': ry})]
+    return out
+
+
+def dap(t0, t1, chuky, tam=(.06, .14), r=.060, pha=0.):
+    """Hai bàn chân quay tròn trên bàn đạp, lệch nhau nửa vòng."""
+    n = max(1, round((t1 - t0) / chuky * 8))
+    out = []
+    for i in range(n + 1):
+        a = math.tau * (i / 8 + pha)
+        out.append((t0 + i * chuky / 8, chan((tam[0] + r * math.sin(a), tam[1] + r * math.cos(a), 10 - 12 * math.cos(a)), (tam[0] - r * math.sin(a), tam[1] - r * math.cos(a), 10 + 12 * math.cos(a)))))
+    return out
+
+
 NGHI = dict(REST)
+BUONG = dict(n1=-4., n2=8., f1=6., f2=8., nw=0., fw=0., hn='relax', hf='relax')     # hai tay buông xuôi
 NGOI = dict(ry=-.185, lnx=.200, lfx=.262, lny=0., lfy=0., tnp=0., tfp=0.)           # mặt ghế .26 H
 QUY = dict(ry=-.352, lnx=-.026, lfx=.012, lny=0., lfy=0., tnp=176., tfp=176.)       # quỳ, ngồi lên gót
 BET = dict(rx=-.090, ry=-.432, lnx=.120, lfx=.165, lny=0., lfy=0.)                  # ngồi bệt co gối
+KHOANH = dict(rx=-.045, ry=-.388, lnx=-.048, lfx=-.020, lny=0., lfy=0., tnp=0., tfp=0.)  # khoanh chân trên chiếu: gót nằm ngay dưới hông nên gối ngả ra trước
 XOM = dict(rx=-.055, ry=-.335, lnx=.020, lfx=.075, lny=0., lfy=0.)                  # ngồi xổm
