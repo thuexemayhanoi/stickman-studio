@@ -6,7 +6,10 @@ Những điều người dựng cảnh cần biết mà tên mã không nói h�
 
 | Mã | Phải làm |
 | --- | --- |
-| HC-MOT-191 | kèm lệnh `move` từ giây 1,45 |
+| HC-MOT-107, 130, 132, 156, 181, 191 | kèm lệnh `move` theo meta `kem` của mã: đúng giây và `dur`, quãng nhân chiều cao nhân vật, đổi dấu khi mặt quay trái. Thiếu thì chân trượt |
+| HC-MOT-147, 157 | kèm lệnh `set` theo meta `kem`; 157 bật kênh giày rộng `giay` cho cả cảnh |
+| HC-MOT-078 | bày mâm bát theo meta `canh` (HC-PRP-056) |
+| HC-CAM-042 | kèm HC-VFX-101 theo meta `noi`, đổi người và đồ trên bàn bằng `hide`/`show` đúng các mốc `nam`; mẫu ở meta `luot` |
 | HC-MOT-114 | kèm lệnh `face` −1 ở giây 0,62 |
 | HC-MOT-187 | đặt HC-VFX-006 ở miệng từ giây 0,95 |
 | HC-VFX-042 | chỉ thấy rõ từ cỡ MCU trở vào |
