@@ -295,7 +295,11 @@ def draw_head(g, S, spec, viseme=None, opened=0.):
                     g.c.drawOval(skia.Rect.MakeLTRB(px - pr * (.5 + .5 * vis), py - pr * 1.18, px + pr * (.5 + .5 * vis), py + pr * 1.18), g.paint(spec.get('iris', INK)))
                     g.c.drawCircle(px + g.light.dx * pr * .35, py - pr * .45, pr * .30, g.paint('#ffffff', .95))
                     if p['tear'] > .05:
-                        g.c.drawOval(skia.Rect.MakeLTRB(-rx, low * .35, rx, low * 1.2), g.paint('#cfe6f5', .75 * clamp(p['tear'])))
+                        k = clamp(p['tear'] / .5)               # nước dâng ở mí dưới: mặt nước sáng, thêm một chấm loáng trong con ngươi
+                        top_w = [(-rx, low * (.62 - .22 * k)), (-rx * .35, low * (.80 - .26 * k)), (rx * .35, low * (.82 - .26 * k)), (rx, low * (.62 - .22 * k))]
+                        g.c.drawPath(smooth_path([*top_w, (rx, low * 1.3), (-rx, low * 1.3)], True), g.paint('#a9d9f4', .55 + .35 * k))
+                        g.curve(top_w, ow * .5, '#ffffff', .9)
+                        g.c.drawCircle(px - g.light.dx * pr * .30, py + pr * .30, pr * .24 * k, g.paint('#ffffff', .9))
                 g.curve([(-rx * 1.08, -ry * .10), (-rx * .66, -top * .76), (0, -top * 1.02), (rx * .66, -top * .76), (rx * 1.08, -ry * .10)], ow * .95)
                 if spec.get('lash'):
                     out = f * (1 if lon > 0 else -1)
