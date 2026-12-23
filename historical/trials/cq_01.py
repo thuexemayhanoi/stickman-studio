@@ -84,8 +84,21 @@ def ba_nghin():
     return s
 
 
+def hai_cai_bat():
+    s = Scene('S5', 'Bát úp', bg='HC-BG-017', look='cq_dem_vay', space='room')
+    s.cast('LUU', LUU, x='chieu-120', face=1, base='HC-MOT-009', vox=V['LUU'], name='Bà Lựu')
+    s.cast('TAO', TAO, x='chieu+230', face=-1, base='HC-MOT-009', vox=V['TAO'], name='Bé Tảo')
+    s.shot('FS', on=['LUU', 'TAO'], cam='HC-CAM-001', lines=[('TAO', 'Bát này của ai mà úp thế bà?', dict(wait=.9))], do=[(0, 'TAO', 'look', (900, 1000)), ('L0e', 'LUU', 'look', (900, 1000))])
+    s.shot('CU', on='LUU', cam='HC-CAM-001', lines=[('LUU', 'Của thằng Thạch. Nó đi Trường Bình.', dict(tone='khẽ', wait=.7))], do=[(0, 'LUU', 'emo', 'HC-MOT-054'), (0, 'LUU', 'look', (1100, 1000))], post=.8)
+    s.shot('MCU', on='TAO', lines=[('TAO', 'Bao giờ anh ấy về?', dict(tone='khẽ', wait=.3))], do=[(0, 'TAO', 'look', 'LUU')])
+    s.shot('MS', on=['LUU', 'TAO'], lines=[('LUU', 'Về muộn thì bát úp cho khỏi bụi. Cháu ăn đi, đừng nói chuyện với bát.', dict(wait=1.))], do=[('L0', 'LUU', 'look', 'TAO'), ('L0+1.', 'LUU', 'emo', 'HC-MOT-062')], cam='HC-CAM-018', post=1.4)
+    s.amb(A['dem_vay'], -2)
+    s.quiet('S1', 'S2')
+    return s
+
+
 def so_that():
-    s = Scene('S5', 'Số thật', bg='HC-BG-012', look='cq_dem_vay', space='store')
+    s = Scene('S6', 'Số thật', bg='HC-BG-012', look='cq_dem_vay', space='store')
     s.cast('MAC', MAC, x='ban', face=1, base='HC-MOT-006', vox=V['MAC'], name='Mặc', hold={'n': 'HC-PRP-017'})
     s.cast('HUA', HUA, x='ban+330', face=-1, base='HC-MOT-002', vox=V['HUA'], name='Quan Hứa', emo='HC-MOT-060')
     s.prop('HC-PRP-020', 'ban+140', z=14)
@@ -97,7 +110,7 @@ def so_that():
 
 
 def kho_rong():
-    s = Scene('S6', 'Kho rỗng', bg='HC-BG-010', look='cq_ngay_gio', space='yard')
+    s = Scene('S7', 'Kho rỗng', bg='HC-BG-010', look='cq_ngay_gio', space='yard')
     s.cast('LUU', LUU, x='cong-330', face=1, base='HC-MOT-010', vox=V['LUU'], name='Bà Lựu')
     s.cast('TAO', TAO, x='cong-440', face=1, base='HC-MOT-010', vox=V['TAO'], name='Bé Tảo', hold={'n': 'HC-PRP-019'}, z=6)
     s.cast('MAC', MAC, x='cong+200', face=-1, base='HC-MOT-016', vox=V['MAC'], name='Mặc')
@@ -117,7 +130,7 @@ def kho_rong():
 
 
 def thu_that():
-    s = Scene('S7', 'Biết từ hôm nào', bg='HC-BG-010', look='cq_som_mai', space='yard')
+    s = Scene('S8', 'Biết từ hôm nào', bg='HC-BG-010', look='cq_som_mai', space='yard')
     s.cast('MAC', MAC, x='cong+20', face=-1, base='HC-MOT-008', vox=V['MAC'], name='Mặc', hold={'n': 'HC-PRP-017'}, emo='HC-MOT-054')
     s.cast('LUU', LUU, x='cong-330', face=1, base='HC-MOT-010', vox=V['LUU'], name='Bà Lựu')
     s.cast('TAO', TAO, x='cong-440', face=1, base='HC-MOT-010', vox=V['TAO'], name='Bé Tảo', z=6)
@@ -136,7 +149,7 @@ def thu_that():
 
 
 def chuot_dem_thoc():
-    s = Scene('S8', 'Chuột đem thóc đến', bg='HC-BG-013', look='cq_dem_vay', space='yard')
+    s = Scene('S9', 'Chuột đem thóc đến', bg='HC-BG-013', look='cq_dem_vay', space='yard')
     s.cast('LUU', LUU, x='cua-260', face=1, base='HC-MOT-011', vox=V['LUU'], name='Bà Lựu', hold={'n': 'HC-PRP-018'})
     s.cast('TAO', TAO, x='cua-370', face=1, base='HC-MOT-010', vox=V['TAO'], name='Bé Tảo', z=6)
     s.crowd(DAN, 8, -120, 760, 870, 902, ['HC-MOT-011', 'HC-MOT-010'], faces=1, seed=33, s0=.93, s1=1., dim=.2)
@@ -153,6 +166,6 @@ def chuot_dem_thoc():
 
 
 def film():
-    return Film('CQ-01', 'Thẻ tre thành Hàm Đan (đoạn thử)', 'CQ', [cho_kho(), tieng_vang(), nhat_dao(), ba_nghin(), so_that(), kho_rong(), thu_that(), chuot_dem_thoc()],
+    return Film('CQ-01', 'Thẻ tre thành Hàm Đan (đoạn thử)', 'CQ', [cho_kho(), tieng_vang(), nhat_dao(), ba_nghin(), hai_cai_bat(), so_that(), kho_rong(), thu_that(), chuot_dem_thoc()],
                 voices={'KE': 'HC-VOX-001', **V}, names={'KE': 'Người kể', 'NAM': 'Người trong hàng', 'NU': 'Người trong hàng'},
                 notice='Nhân vật và tấm thẻ hư cấu trên nền cuộc vây Hàm Đan 259–257 TCN.')
