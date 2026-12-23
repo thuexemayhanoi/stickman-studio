@@ -19,7 +19,7 @@ def chr_(base, kieu=None, drop=(), add=(), tint=None, build=None, **top):
     s = dict(get(base)() if kieu is None else get(base)(kieu=kieu))
     s['build'] = dict(s['build'], **(build or {}))
     t = tint or {}
-    s['wear'] = [(a, f, {k: t.get(v, v) if isinstance(v, str) else v for k, v in o.items()}) for a, f, o in s['wear'] if f.__name__ not in drop] + list(add)
+    s['wear'] = [(a, f, {k: t.get(v, v) if isinstance(v, str) else v for k, v in o.items()}) for a, f, o in s['wear'] if f.__name__ not in drop and (f.__name__, o.get('side')) not in drop] + list(add)
     s.update({k: t.get(v, v) if isinstance(v, str) else v for k, v in s.items() if k not in ('build', 'wear')})
     s.update(top)
     return s
@@ -35,17 +35,17 @@ HAT = ('HC-CHR-155', 'brim_hat', 2)
 
 @asset('HC-CHR-903', 'The man who reads the news, 30', era='WW2', basis='HC-CHR-140 without the small paper in his hand; rubber soldier, Amazon 1943-1946')
 def bento():
-    return chr_('HC-CHR-140', drop=('to_bao',))
+    return chr_('HC-CHR-140', drop=('to_bao', ('dat_tay', 'f')))
 
 
 @asset('HC-CHR-997', 'The same man without his white shirt', era='WW2', basis='HC-CHR-140 in an undershirt')
 def bento_plain():
-    return chr_('HC-CHR-140', drop=('to_bao', 'lapel', 'buttons'), tint={'#f4efe2': '#a08a66'}, sleeve_len=.45)
+    return chr_('HC-CHR-140', drop=('to_bao', ('dat_tay', 'f'), 'lapel', 'buttons'), tint={'#f4efe2': '#a08a66'}, sleeve_len=.45)
 
 
 @asset('HC-CHR-904', 'The same man at 73', era='ALL', basis='HC-CHR-140, white hair; Brazil 1989')
 def bento_old():
-    return chr_('HC-CHR-140', drop=('to_bao',), tint={'#1f1816': '#e6e2d8'}, build=dict(hunch=16, age=1., h=1.06), add=[_part('HC-CHR-142', 'kinh', c='#4a4038')])
+    return chr_('HC-CHR-140', drop=('to_bao', ('dat_tay', 'f')), tint={'#1f1816': '#e6e2d8'}, build=dict(hunch=16, age=1., h=1.06), add=[_part('HC-CHR-142', 'kinh', c='#4a4038')])
 
 
 @asset('HC-CHR-905', 'The woman who can read, 28', era='WW2', basis="HC-CHR-139 (0) in travelling clothes and her husband's shoes; Amazon 1946")
@@ -354,7 +354,7 @@ def sign(g, word='BREAD', c='#a8503a', ink='#fbf0d4', w=300, post=False):
     y = -230 if post else -60
     g.rect(-w / 2, y - 56, w, 112, c, r=12, width=5)
     g.rect(-w / 2 + 12, y - 44, w - 24, 88, c, r=8, outline=ink, width=3, shade_k=0)
-    g.text(word, 0, y + 22, 62, ink, 1., 'Regular', 'center')
+    g.text(word, 0, y + 21 * min(1., (w - 60) / (len(word) * 42)), 66 * min(1., (w - 60) / (len(word) * 42)), ink, 1., 'Regular', 'center')
 
 
 @asset('HC-PRP-984', 'Recruitment poster: rubber for victory', era='WW2', basis='invented poster after the general look of the campaign of 1943; no emblem', w=230, h=330)
@@ -651,7 +651,7 @@ def s9():
     s.amb(WATER, -5).amb('HC-SFX-111', -14).amb(BIRDS, -9)
     s.place('June 1946')
     s.tell('The boat brings salt, lamp oil, and a woman in shoes that are much too big.', 'WS', at=(960, 560, 1.08), do=[(.4, 'DORA', 'move', 890, dict(dur=4.6, gait='HC-MOT-157'))])
-    s.shot('MS', on='DORA', at=(900, 800, 2.4), dur=1.8)
+    s.shot('CU', on=None, at=(890, 840, 3.4), dur=1.8)
     s.talk(('DORA', "I'm looking for my husband. Chico. Tall, can't spell. He wrote that he works here.", dict(emo='firm', to='NINO', frame='MCU')),
            ('NINO', 'He moved to another branch, ma\'am. It was in the newspaper.', dict(emo='worried', to='DORA')), ('DORA', 'In which newspaper?', dict(emo='doubt', to='NINO', frame='CU', post=.8)), wide=None)
     s.talk(('BOAT', "I'm going back now. Same price as coming.", dict(emo='calm', to='DORA', frame='MCU')), wide=None, over=False)
@@ -672,7 +672,7 @@ def s10():
 
 def grove(id, title, time='truoc_sang', lamps=0, man=0., bag=True):
     s = Sc(id, title, 'HC-BG-110', 'trung_tinh', 'outdoor', bg_opts=dict(gio=time, den=lamps))
-    return s.prop('HC-PRP-151', 700, 880, z=-30, scale=.92, dua=.35, nam=man, mu=.3)
+    return s.prop('HC-PRP-151', 540, 880, z=-30, scale=.92, dua=.35, nam=man, mu=.3)
 
 
 def s11():
@@ -714,7 +714,7 @@ def s13():
     s.tell('Then she turned it the right way round.', 'MCU', on='DORA', wait=.4)
     s.vfx('HC-VFX-980', 0, 0, z=90, screen=True, t0='S2', t1='S3', opts=dict(a=180., b=0., at_=.4, night=True, hands='#b9804f', cuff='#4f7f86'))
     s.shot('WS', on=None, at=(960, 540, 1.), lines=[('DORA', 'Peace.', dict(wait=2.6, tone='quiet')), ('DORA', 'The eighth of May... 1945.', dict(wait=1., tone='quiet', say='The eighth of May. Nineteen forty-five.'))], sfx=[(.5, 'HC-SFX-124', -4)], post=.8)
-    s.talk(('DORA', "That's last year.", dict(emo='surprised', frame='CU', tone='quiet', post=1.6)), wide=None, over=False)
+    s.talk(('DORA', "That's last year.", dict(do=[(0, 'DORA', 'hold', {'n': RIGHT_WAY})], emo='surprised', frame='CU', tone='quiet', post=1.6)), wide=None, over=False)
     s.shot('WS', on=None, at=(1180, 560, 1.1), lines=[('KE', 'The war had been over for fourteen months.', dict(wait=.5)), ('KE', 'And out in the forest the lamps were lighting up again. It was two in the morning, and the general needed rubber.', dict(wait=.5))], cam=PULL, post=1.4,
            do=[(.3, 'DORA', 'look', (1900, 560)), (.3, 'DORA', 'emo', 'HC-MOT-054')])
     s.music('HC-MUS-019', -4, t0='S4', fade_in=1.5, fade_out=2.)
@@ -737,19 +737,19 @@ def s14():
 def s15():
     s = grove('S15', 'The first lie', 'truoc_sang', man=1.)
     s.d['look'] = 'cq_dem_vay'
-    s.who('BENTO', 'HC-CHR-997', 1010, -1, 'stand', V['BENTO'], hold={'n': OLD_NEWS}).who('SICK', RED_, 820, 1, 'stand', hidden=True, z=4)
-    s.prop('HC-PRP-157', 1130, 896, z=5)
-    s.prop('HC-PRP-982', 700, 790, z=6, t0='S1+3.4', t1='S2', scale=1.1)
+    s.who('BENTO', 'HC-CHR-997', 940, -1, 'stand', V['BENTO'], hold={'n': OLD_NEWS}).who('SICK', RED_, 700, 1, 'stand', hidden=True, z=4)
+    s.prop('HC-PRP-157', 1060, 896, z=5)
+    s.prop('HC-PRP-982', 540, 790, z=6, t0='S1+3.4', t1='S2', scale=1.1)
     s.amb(NIGHT, -4).music('HC-MUS-066', -4, fade_in=1.5, fade_out=2.)
     N = dict(space='narrator')
-    s.shot('FS', on=None, at=(860, 640, 1.45), lines=[('BENTO', "In my first month here a man lay down, and he wouldn't get up. He wouldn't eat.", dict(N, wait=.6))], do=[(.6, 'BENTO', 'emo', 'HC-MOT-056'), (2., 'BENTO', 'gesture', 'HC-MOT-032')])
-    s.shot('MS', on=None, at=(850, 690, 1.95), lines=[('BENTO', "There was a newspaper. It had come round a fish. I picked it up, and I said: it says here they're waiting for you.", dict(N, wait=.4))], do=[(.6, 'BENTO', 'gesture', 'HC-MOT-036')], sfx=[(3.4, 'HC-SFX-005', -8)], post=.6)
-    s.shot('FS', on=None, at=(900, 640, 1.45), lines=[('BENTO', 'And he got up.', dict(N, wait=.8)), ('BENTO', 'The next month there were two of them. Then ten.', dict(N, wait=1.))],
+    s.shot('FS', on=None, at=(760, 640, 1.45), lines=[('BENTO', "In my first month here a man lay down, and he wouldn't get up. He wouldn't eat.", dict(N, wait=.6))], do=[(.6, 'BENTO', 'emo', 'HC-MOT-056'), (2., 'BENTO', 'gesture', 'HC-MOT-032')])
+    s.shot('MS', on=None, at=(740, 690, 1.95), lines=[('BENTO', "There was a newspaper. It had come round a fish. I picked it up, and I said: it says here they're waiting for you.", dict(N, wait=.4))], do=[(.6, 'BENTO', 'gesture', 'HC-MOT-036')], sfx=[(3.4, 'HC-SFX-005', -8)], post=.6)
+    s.shot('FS', on=None, at=(780, 640, 1.45), lines=[('BENTO', 'And he got up.', dict(N, wait=.8)), ('BENTO', 'The next month there were two of them. Then ten.', dict(N, wait=1.))],
            do=[(0, 'SICK', 'show', None), (0, 'BENTO', 'emo', 'HC-MOT-052'), (.2, 'SICK', 'emo', 'HC-MOT-052'), (1., 'SICK', 'gesture', 'HC-MOT-044')], post=.6)
     for q in s.d['props']:
         if q['id'] == 'HC-PRP-151':
             q['t1'] = 'S2'
-    s.prop('HC-PRP-151', 700, 880, z=-30, scale=.92, dua=.6, nam=0., mu=.3, t0='S2')
+    s.prop('HC-PRP-151', 540, 880, z=-30, scale=.92, dua=.6, nam=0., mu=.3, t0='S2')
     return s
 
 
@@ -792,7 +792,7 @@ def s18():
 def s19():
     s = Sc('S19', 'Nobody can go home', 'HC-BG-017', 'cq_dem_vay', 'hut', bg_opts=dict(mam=False))
     s.who('NINO', NINO, 700, 1, 'asleep', V['NINO'], y=930).who('BENTO', BENTO, 960, -1, 'kneel', V['BENTO'], y=930, hold={'n': NEWS}).who('DORA', DORA_HAT, 1230, -1, 'stand', V['DORA'], y=915)
-    s.prop('HC-PRP-982', 700, 880, z=12, t0='S4+.4', t1='S7', scale=.85, jump=.6)
+    s.prop('HC-PRP-982', 752, 872, z=12, t0='S4+.4', t1='S7', scale=.85, jump=.6)
     s.amb('HC-SFX-131', -8).amb(NIGHT, -8).music('HC-MUS-067', -5, fade_in=2., fade_out=2.)
     s.tell("That week, Nino didn't get up.", 'WS', at=(960, 620, 1.25))
     s.talk(('NINO', 'Bento... are we winning?', dict(emo='tired', to='BENTO', tone='quiet', frame='MCU', wait=.6)), wide=None, over=False)
@@ -890,7 +890,7 @@ def s25():
 
 def s26():
     s = store('S26', 'Right in front of his door', 'sang', 0)
-    s.prop('HC-PRP-142', 760, 896, z=-20, scale=1.0, kieu='van', mo=0., sang=0., tuong=False)
+    s.prop('HC-PRP-142', 712, 896, z=-20, scale=1.0, kieu='van', mo=0., sang=0., tuong=False)
     s.prop('HC-PRP-985', 790, 906, z=-4, scale=1.12, n=12, falling=2.2)
     s.who('TITO', TITO, 1220, -1, 'stand', V['TITO']).who('NINO', NINO, 1350, -1, 'stand').who('MAN', BROTHER, 1480, -1, 'stand').who('RED', RED_, 1610, -1, 'stand')
     s.amb(BIRDS, -5).amb(WATER, -9).music('HC-MUS-068', -6, fade_in=1., fade_out=1.5)
@@ -933,13 +933,13 @@ def s28():
 
 def s29():
     s = Sc('S29', 'It is all true', 'HC-BG-099', 'trung_tinh', 'outdoor')
-    s.who('BENTO', 'HC-CHR-997', 560, 1, 'stand', V['BENTO']).who('DORA', DORA_HAT, 400, 1, 'stand', V['DORA'])
-    s.prop('HC-PRP-983', 640, 896, z=-20, word='NO FISHING', c='#2f5f7a', w=330, post=True).prop('HC-PRP-983', 1480, 560, z=-25, word='BREAD', w=230).prop('HC-PRP-983', 1160, 896, z=-20, word='SHOES', c='#4f7a4a', w=240, post=True)
+    s.who('BENTO', 'HC-CHR-997', 760, 1, 'stand', V['BENTO']).who('DORA', DORA_HAT, 600, 1, 'stand', V['DORA'])
+    s.prop('HC-PRP-983', 330, 896, z=-20, word='NO FISHING', c='#2f5f7a', w=420, post=True).prop('HC-PRP-983', 1480, 560, z=-25, word='BREAD', w=230).prop('HC-PRP-983', 1160, 896, z=-20, word='SHOES', c='#4f7a4a', w=240, post=True)
     s.crowd(['HC-CHR-012', 'HC-CHR-011', 'HC-CHR-111', 'HC-CHR-119'], 4, 1300, 1720, 884, 896, ['HC-MOT-010'], faces=-1, seed=4, dim=.05)
     s.amb('HC-SFX-167', -5).amb('HC-SFX-111', -10)
     s.place('The port, September 1946')
-    s.tell("There was no band. In the port, nobody knew what kind of soldiers they were.", 'WS', at=(960, 540, 1.04), do=[(.6, 'BENTO', 'move', 900, dict(dur=5., gait='HC-MOT-017')), (.6, 'DORA', 'move', 690, dict(dur=5., gait='HC-MOT-157'))])
-    s.talk(('BENTO', 'NO... FISHING.', dict(emo='firm', frame='MS', say='No. . . fishing.', do=[(0, 'BENTO', 'face', -1), (0, 'BENTO', 'look', (640, 660))])), ('BENTO', 'SHOES!', dict(emo='smile', frame='MS', say='Shoes!', do=[(0, 'BENTO', 'face', 1), (.1, 'BENTO', 'look', (1160, 660)), (.2, 'BENTO', 'gesture', 'HC-MOT-030')])),
+    s.tell("There was no band. In the port, nobody knew what kind of soldiers they were.", 'WS', at=(960, 540, 1.04), do=[(.6, 'BENTO', 'move', 900, dict(dur=5., gait='HC-MOT-017')), (.6, 'DORA', 'move', 670, dict(dur=5., gait='HC-MOT-157'))])
+    s.talk(('BENTO', 'NO... FISHING.', dict(emo='firm', frame='MS', say='No. . . fishing.', do=[(0, 'BENTO', 'face', -1), (0, 'BENTO', 'look', (330, 660))])), ('BENTO', 'SHOES!', dict(emo='smile', frame='MS', say='Shoes!', do=[(0, 'BENTO', 'face', 1), (.1, 'BENTO', 'look', (1160, 660)), (.2, 'BENTO', 'gesture', 'HC-MOT-030')])),
            ('BENTO', 'BREAD!', dict(emo='smile', frame='MCU', say='Bread!', do=[(0, 'BENTO', 'look', (1480, 520))])), ('DORA', "That's right.", dict(emo='smile', to='BENTO', frame='MCU')),
            ('BENTO', "It's all true. It's a bit dull, though.", dict(emo='doubt', to='DORA', frame='MCU', do=[(0, 'BENTO', 'face', -1)])), ('DORA', 'You get used to it.', dict(emo='smile', to='BENTO', frame='CU', post=1.2)), wide=None, over=False)
     return s.cut('lights')
@@ -974,7 +974,7 @@ def film():
                 chapters=[('Lamps in the jungle', 'S1'), ('The Good Hour Store', 'S2'), ('Rubber soldiers', 'S5'), ('Better land', 'S8'), ('The general', 'S11'), ('The right way round', 'S13'), ('One leg, like a heron', 'S17'), ('One word', 'S21'), ('The drawer', 'S23'), ('The river', 'S28'), ('1989', 'S30')])
 
 
-THUMB = dict(scene='S2', at=12., text="IT'S|UPSIDE|DOWN", side='left', zoom=1.2, dx=240, dy=0)
+THUMB = dict(scene='S12', at=11.2, text="HE|CAN'T|READ", side='left', zoom=1.25, dx=330, dy=40)
 SEO = dict(
     title="The Upside-Down Newspaper: Brazil's Forgotten WW2 Rubber Soldiers",
     alt_titles=['He Read the War News Upside Down for Three Years', 'The Man Who Read the News | Rubber Soldiers of the Amazon, Animated'],

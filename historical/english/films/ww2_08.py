@@ -38,7 +38,7 @@ def wall_gap(b, gio='day', snow=False, lamp=True):
             i += 1
 
     def wall(g):
-        c = N('#9a5f4c', .5)
+        c = N('#a8705c', .34)
         kb.fill(g, kb.R(-500, 470, 2920, 400), [kb.shade(c, .04), kb.shade(c, -.16)])
         r = g.rng('bricks')
         for j in range(17):
@@ -50,6 +50,8 @@ def wall_gap(b, gio='day', snow=False, lamp=True):
         kb.fill(g, kb.S([(1106, 872), (1112, 780), (1140, 738), (1184, 726), (1226, 742), (1250, 790), (1256, 872)]), ['#14131c', '#2a2630'] if night else ['#2a2422', '#4a3f3a'])
         for x, y, w in ((1086, 860, 40), (1262, 862, 46), (1246, 836, 30), (1312, 868, 34)):
             kb.B(g, x, y, w, 18, kb.shade(c, -.05), k=.2)
+        if night and lamp:
+            kb.warm(g, 560, 560, 520, '#ffbf6a', .55)
         if lamp:
             kb.B(g, 554, 330, 12, 540, '#2b2d33')
             kb.B(g, 536, 852, 48, 20, '#2b2d33')
@@ -322,17 +324,23 @@ def tin(g, lid=True):
 
 
 @asset('HC-PRP-954', 'A red rubber stamp, and a white glove with the mark on it', era='WW2', basis='generic office stamp', w=200, h=170)
-def stamp(g, glove=False):
-    if glove:
+def stamp(g, glove=False, size=1.):
+    if glove:                                                           # on the menu, on the wood
+        for i in range(12):
+            g.rect(-900, -620 + i * 74, 1800, 74, kb.shade('#6b4c38', (.05, -.04, 0, -.08)[i % 4]), outline=False)
+            g.line([(-900, -620 + i * 74), (900, -620 + i * 74)], 3, '#432e22', .7)
+        g.poly([(-150, 40), (140, 46), (146, -212), (-146, -218)], '#e9dcbc', width=2, smooth=False)
+        g.text('Dinner', 0, -190, 24, INKC, 1., 'Italic')
         g.poly([(-60, 0), (60, 0), (66, -70), (62, -150), (40, -152), (36, -96), (30, -182), (8, -184), (6, -98), (-2, -186), (-24, -184), (-24, -96), (-34, -164), (-54, -158), (-50, -80), (-86, -106), (-98, -90), (-66, -40)], '#f2ede0', width=2.8, smooth=True)
         g.poly([(-52, -30), (46, -46), (50, -20), (-48, -4)], '#f2ede0', False)
         for q in ([(-54, -34), (48, -50), (52, -14), (-50, 0), (-54, -34)],):
             g.line(q, 3.4, '#c23a2a')
         g.text('FALSE', 0, -14, 30, '#c23a2a')
     else:
-        g.poly([(-14, -60), (14, -60), (20, -120), (0, -140), (-20, -120)], '#7a4a34', width=2.8, smooth=True)
-        g.poly([(-60, -30), (60, -30), (40, -62), (-40, -62)], '#8a5a3c', width=2.8, smooth=False)
-        g.poly([(-62, 0), (62, 0), (62, -30), (-62, -30)], '#c23a2a', width=2.8, smooth=False)
+        with g.at(0, 0, scale=size):
+            g.poly([(-14, -60), (14, -60), (20, -120), (0, -140), (-20, -120)], '#7a4a34', width=2.8, smooth=True)
+            g.poly([(-60, -30), (60, -30), (40, -62), (-40, -62)], '#8a5a3c', width=2.8, smooth=False)
+            g.poly([(-62, 0), (62, 0), (62, -30), (-62, -30)], '#c23a2a', width=2.8, smooth=False)
 
 
 @asset('HC-PRP-955', 'A long braid tied with a ribbon, lying on wood', era='WW2', basis='hair', w=170, h=50)
@@ -421,11 +429,11 @@ def sorting(g, piles=2, seed=1):
 @asset('HC-PRP-957', 'Spots of coloured light, thrown on a wall by cellophane', era='WW2', basis='light through coloured wrappers', w=900, h=500)
 def spots(g):
     r = g.rng('spots')
-    for i in range(34):
+    for i in range(46):
         c = ('#ff9a3c', '#ff5a4a', '#ffd84a', '#8fd070', '#7ac0ff', '#f08ad0')[i % 6]
         x, y, q = r.uniform(-880, 880), r.uniform(-640, 0), r.uniform(18, 46)
-        g.ellipse(x, y, q * 1.8, q * 1.5, c, False, alpha=.10)
-        g.ellipse(x, y, q, q * .8, c, False, alpha=.34, rot=r.uniform(-40, 40))
+        g.ellipse(x, y, q * 1.8, q * 1.5, c, False, alpha=.22)
+        g.ellipse(x, y, q, q * .8, c, False, alpha=.62, rot=r.uniform(-40, 40))
 
 
 @asset('HC-PRP-958', 'One hard candy and its lighthouse wrapper, large, on wood', era='WW2', basis='imagined candy', w=300, h=200)
@@ -439,6 +447,12 @@ def candy_close(g, wrapper=True):
             prp(g, chi='vo', r_=0, keo=False)
     with g.at(150 if wrapper else 0, -50, scale=2.2):
         prp(g, chi='keo', r_=0)
+
+
+@asset('HC-PRP-999', 'The lighthouse wrapper, small enough for a hand', era='WW2', basis='imagined candy wrapper', w=90, h=52, held=True)
+def wrapper_hand(g, held=True):
+    with g.at(0, 0, scale=.62):
+        R.get('HC-PRP-103').fn(g, chi='vo', r_=0, keo=False)
 
 
 V = dict(KE='EN-01', HANNA='EN-17', RIVKA='EN-17', DAVID='EN-29', ROTH='EN-05', ADAM='EN-02', MIRA='EN-18', PAPA='EN-14', CREW='EN-12')
@@ -487,7 +501,7 @@ def drying(id, title, look='ww1_van_phong', gio='sang', can=False, papers=True, 
 
 
 def typist(s, x=1420, go=0., base='sit_table'):
-    s.prop('HC-PRP-154', x - 130, 906, z=24, scale=.74, go=go)
+    s.prop('HC-PRP-154', x - 165, 906, z=24, scale=.74, go=go)
     s.prop('HC-PRP-006', x, z=-6, scale=.86)
     return s.put('MIRA', x, -1, base)
 
@@ -647,31 +661,39 @@ def s9():
 
 
 def s10():
-    s = S('S10', 'Applause in gloves', 'HC-BG-079', 'ww1_nha_may', 'hall', bg_opts=dict(khach=True, dem=True))
-    s.put('ROTH', 960, 1, y=1000, hidden=True)
-    s.tell('Mr Roth never talked about himself. But once, a concert invitation came off the line, and he held it for a long time.', 'WS', at=(960, 520, 1.1), cam=PUSH)
-    s.shot('WS', at=(960, 560, 1.4), lines=[('ROTH', 'I was at this one. It was so cold that nobody took off their coat. We clapped with our gloves on. It sounded like birds.', dict(wait=.5))], sfx=[(6.5, CLAP, -9)])
+    s = drying('S10', 'An invitation', 'cq_som_mai', table=1)
+    s.put('HANNA', 800, 1)
+    s.put('ROTH', 1160, -1, hold={'n': 'HC-PRP-002'})
+    s.tell('Mr Roth never talked about himself. But once, a concert invitation came off the line, and he held it for a very long time.', 'WS', at=(960, 620, 1.3), do=[(.6, 'ROTH', 'gesture', READ), (3., 'HANNA', 'look', 'ROTH')])
+    s.shot('MCU', on='ROTH', lines=[('ROTH', 'I was at this one.', dict(wait=.8))], do=[(0, 'ROTH', 'emo', 'HC-MOT-062'), (1.8, 'ROTH', 'look', (700, 300))], post=.9)
+    s.music(FOUR, -8, fade_in=2.)
+    return s
+
+
+def s11():
+    s = S('S11', 'Applause in gloves', 'HC-BG-079', 'ww1_nha_may', 'hall', bg_opts=dict(khach=True, dem=True))
+    s.shot('WS', at=(960, 540, 1.16), cam=PUSH, lines=[('ROTH', 'It was so cold that nobody took off their coat. We clapped with our gloves on. It sounded like birds.', dict(wait=1.2))], sfx=[(5., CLAP, -9)])
     s.shot('WS', at=(960, 470, 1.7), lines=[('HANNA', 'What did they play at the end?', dict(wait=.7)), ('ROTH', 'I have no idea. I only remember that nobody wanted to be the first to stand up.', dict(wait=1.))], post=1.5)
     s.amb(ROOM, -8)
     s.music(FOUR, -1)
     return s
 
 
-def s11():
-    s = rubble('S11', 'It can wait', 'cq_dem_vay', nam=1946, dao=True)
+def s12():
+    s = rubble('S12', 'It can wait', 'ww1_lan_dem', nam=1946, dao=True)
     s.put('ROTH', 1180, -1)
     s.put('HANNA', 800, 1, hold={'n': 'HC-PRP-157'})
     s.tell('There was a second part of the archive. The few who had survived were sure of it. In 1949 they dug, all through the autumn. They found bricks. Then the money ran out.', 'WS', at=(960, 600, 1.2), sfx=[(1., SHOVEL, -3), (3.4, SHOVEL, -5)])
     s.talk(('ROTH', 'Come home, Hanna. If it is down there, it can wait.', dict(emo='HC-MOT-060', to='HANNA')),
            ('HANNA', 'You go ahead. I will be right behind you.', dict(emo='HC-MOT-051', to='ROTH', post=.4)), wide=None)
-    s.tell('She was not right behind him. She dug for another hour, alone, with a lamp and a coal shovel.', 'WS', at=(820, 640, 1.4), do=[(0, 'ROTH', 'move', 1900, dict(dur=5., gait=SLOW)), (1.2, 'HANNA', 'base', 'HC-MOT-007')], sfx=[(2., SHOVEL, -2), (4., SHOVEL, -2)])
+    s.tell('She was not right behind him. She dug for another hour, alone, with a coal shovel, until there was no light left.', 'WS', at=(820, 640, 1.4), do=[(0, 'ROTH', 'move', 1900, dict(dur=5., gait=SLOW)), (1.2, 'HANNA', 'base', 'HC-MOT-007')], sfx=[(2., SHOVEL, -2), (4., SHOVEL, -2)])
     s.place('Warsaw, 1949')
     s.music(LOW, -6)
     return s.cut('earth')
 
 
-def s12():
-    s = rubble('S12', 'Milk', 'ww1_ben_cang')
+def s13():
+    s = rubble('S13', 'Milk', 'ww1_ben_cang')
     s.prop('HC-PRP-102', 930, 930, z=14, the='dat', mo=0, sang=0, scale=1.25)
     s.put('ADAM', 520, 1)
     s.crowd(['HC-CHR-010', 'HC-CHR-057', 'HC-CHR-138', 'HC-CHR-093'], 5, 1280, 1720, 846, 862, ['HC-MOT-016', 'HC-MOT-001'], faces=-1, seed=5, s0=.9, s1=.98, dim=.1)
@@ -685,8 +707,8 @@ def s12():
     return s
 
 
-def s13():
-    s = drying('S13', 'All they need', 'ww1_van_phong', table=None)
+def s14():
+    s = drying('S14', 'All they need', 'ww1_van_phong', table=None)
     s.prop('HC-PRP-102', 960, 916, z=20, chi='mot', mo=1, scale=1.35)
     s.put('HANNA', 560, 1)
     s.put('ROTH', 790, 1)
@@ -706,21 +728,21 @@ def s13():
     return s.cut('page')
 
 
-def s14():
-    s = drying('S14', 'A wall of paper', 'ww3_phong_day', table=7, can=True)
-    s.put('ROTH', 700, 1)
-    s.put('HANNA', 1230, -1)
-    s.put('ADAM', 1660, -1, hidden=True)
+def s15():
+    s = drying('S15', 'A wall of paper', 'ww3_phong_day', table=7, can=True)
+    s.put('ROTH', 530, 1)
+    s.put('HANNA', 1390, -1)
+    s.put('ADAM', 1840, -1, hidden=True)
     s.tell('They checked dates against weather. They checked prices against bread. They checked whether a street had really had that many houses.', 'WS', at=(960, 590, 1.2), cam=SLIDE, sfx=[(1., PAGE, -2), (3., PAGE, -2), (5., PAGE, -4)])
-    s.tell('Adam had only come to deliver two milk cans. He was still there in January, carrying boxes on tiptoe.', 'WS', at=(1240, 620, 1.35), do=[(0, 'ADAM', 'show'), (.3, 'ADAM', 'move', 1450, dict(dur=5., gait=SNEAK)), (6., 'ADAM', 'emo', 'HC-MOT-052')])
+    s.tell('Adam had only come to deliver two milk cans. He was still there in January, carrying boxes on tiptoe.', 'WS', at=(1340, 620, 1.35), do=[(0, 'ADAM', 'show'), (.3, 'ADAM', 'move', 1640, dict(dur=5., gait=SNEAK)), (6., 'ADAM', 'emo', 'HC-MOT-052')])
     s.talk(('ADAM', 'I found it! I have got the lie!', dict(emo='HC-MOT-240', to='HANNA', do=[(0, 'ADAM', 'hold', {'n': 'HC-PRP-002'})])),
            ('ROTH', 'Not so loud. You will tear something.', dict(emo='HC-MOT-061', to='ADAM', post=.6)), wide=None)
     s.music(BED, -5)
     return s
 
 
-def s15():
-    s = S('S15', 'The map', 'HC-BG-977', 'trung_tinh', 'hall')
+def s16():
+    s = S('S16', 'The map', 'HC-BG-977', 'trung_tinh', 'hall')
     s.shot('WS', at=(960, 540, 1.04), lines=[('ADAM', 'Look at this map. Here is the yard. Here is the wall. And right behind the wall is the sea.', dict(wait=.5))], cam=PUSH)
     s.shot('WS', at=(1380, 480, 1.5), lines=[('ADAM', 'I have dug up half of this town. There is no sea.', dict(wait=.4)), ('HANNA', 'He does not say that there is. He says that he is going.', dict(wait=.9))], post=.9)
     s.shot('WS', at=(700, 640, 1.6), lines=[('ADAM', 'So this one is true?', dict(wait=.6)), ('HANNA', 'Truer than the map you were digging with.', dict(wait=.7))], post=1.2)
@@ -729,9 +751,9 @@ def s15():
     return s
 
 
-def s16():
-    s = drying('S16', 'The missing day', 'cq_som_mai', table=None, can=True)
-    s.prop('HC-PRP-956', 520, 912, z=30, piles=2, seed=4)
+def s17():
+    s = drying('S17', 'The missing day', 'cq_som_mai', table=None, can=True)
+    s.prop('HC-PRP-956', 480, 912, z=30, piles=1, seed=4)
     s.put('HANNA', 800, 1)
     typist(s, 1270)
     s.item([('KE', 'In February, Mira came across a calendar, the kind where you tear off a sheet every morning.')], kind='calendar', dy=190)
@@ -747,8 +769,8 @@ def s16():
     return s
 
 
-def s17():
-    s = drying('S17', 'Number 611', 'ww1_lan_dem', gio='dem', table=2, can=True)
+def s18():
+    s = drying('S18', 'Number 611', 'ww1_lan_dem', gio='dem', table=2, can=True)
     s.put('HANNA', 960, 1, hold={'n': 'HC-PRP-002'})
     s.tell('That evening she stayed until everyone had gone. She read number six hundred and eleven under the lamp.', 'WS', at=(960, 560, 1.12), do=[(1., 'HANNA', 'gesture', READ)])
     s.shot('CU', on='HANNA', lines=[('HANNA', 'You and your spelling.', dict(wait=1.4))], do=[(0, 'HANNA', 'emo', 'HC-MOT-235'), (1.2, 'HANNA', 'emo', 'HC-MOT-238')], post=1.6)
@@ -758,32 +780,24 @@ def s17():
     return s.cut('lights')
 
 
-def s18():
-    s = drying('S18', 'Roast goose', 'ww1_van_phong', table=2, can=True)
+def s19():
+    s = drying('S19', 'Roast goose', 'ww1_van_phong', table=2, can=True)
     s.put('ROTH', 770, 1)
-    s.put('MIRA', 1140, -1)
-    s.put('HANNA', 1440, -1)
+    s.put('MIRA', 1420, -1)
+    s.put('HANNA', 1090, -1)
     s.item([('MIRA', 'Mr Roth! I have it! Here is our liar!')], kind='menu', sfx=[(.2, PAGE, 0)])
     s.talk(('ROTH', 'Roast goose. Real coffee. In the winter of 1942, behind the wall?', dict(emo='HC-MOT-061', to='MIRA', do=s.back())),
            ('MIRA', 'There was not even a pigeon. It is made up, every word.', dict(emo='HC-MOT-063', to='ROTH')),
            ('ROTH', 'Then we have found it. Thank God.', dict(emo='HC-MOT-234', to='MIRA', wait=.7)), wide=None)
-    s.tell('He took out a red stamp. He had ordered it specially. It said: false.', 'MS', on='ROTH', do=[(.4, 'ROTH', 'hold', {'n': ('HC-PRP-954', {})}), (0, 'HANNA', 'emo', 'HC-MOT-057')])
+    s.tell('He took out a red stamp. He had ordered it specially. It said: false.', 'MS', on='ROTH', do=[(.4, 'ROTH', 'hold', {'n': ('HC-PRP-954', dict(size=.34))}), (0, 'HANNA', 'emo', 'HC-MOT-057')])
     s.shot('CU', on='HANNA', dur=2.6, do=[(0, 'HANNA', 'look', (900, 700)), (0, 'HANNA', 'emo', 'HC-MOT-057'), (1.6, 'HANNA', 'emo', 'HC-MOT-063')], sfx=[(2.4, STAMP, 0)], post=0.)
-    s.music(LOW, -4)
-    return s
-
-
-def s19():
-    s = drying('S19', 'Which one, then?', 'ww1_van_phong', table=2, can=True)
-    s.put('ROTH', 730, 1)
-    s.put('MIRA', 1420, -1)
-    s.put('HANNA', 1080, -1)
     s.item([('KE', 'It came down on a white glove. She had put her hand in between.')], 'HC-PRP-954', glove=True, zoom=3., scale=1.5, dy=130, y=860)
     s.talk(('HANNA', 'Not this one. This one is true.', dict(emo='HC-MOT-063', to='ROTH', do=s.back())),
            ('ROTH', 'Roast goose, Hanna?', dict(emo='HC-MOT-061', to='HANNA')),
            ('HANNA', 'You write a menu when you are hungry. They sat down to this dinner every single night. Out loud. With apples.', dict(emo='HC-MOT-054', to='ROTH', wait=.5, post=1.2)),
            ('MIRA', 'Then which page is the lie?', dict(emo='HC-MOT-056', to='HANNA', wait=.4)),
            ('HANNA', 'Mine.', dict(emo='HC-MOT-055', to='MIRA', frame='CU', wait=1.6, post=1.5)), wide=None, every=9)
+    s.music(LOW, -4, t1='S5')
     return s
 
 
@@ -896,14 +910,14 @@ def s26():
 
 def s27():
     s = drying('S27', 'Every wrapper', 'med_lang_chieu', gio='chieu', table=0, can=True)
-    s.prop('HC-PRP-953', 960, 762, z=34, scale=.9)
+    s.prop('HC-PRP-953', 960, 762, z=34, scale=.52)
     s.prop('HC-PRP-957', 960, 760, z=-20, t0='S1')
     s.put('MIRA', 540, 1)
     s.put('HANNA', 780, 1)
     s.put('ROTH', 1160, -1)
     s.put('ADAM', 1410, -1)
     s.tell('That summer a tin arrived. It was full of candy, and inside every wrapper there was a line of writing. Eight years of things a man had wanted to say.', 'WS', at=(960, 610, 1.24), do=[(3., 'HANNA', 'emo', 'HC-MOT-059')])
-    s.shot('MCU', on='HANNA', lines=[('PAPA', 'She was not in any pain. I read that line every evening. It helped.', dict(wait=.8))], do=[(0, 'HANNA', 'hold', {'n': ('HC-PRP-103', dict(chi='vo', r_=0))}), (0, 'HANNA', 'look', (900, 760)), (.6, 'HANNA', 'emo', 'HC-MOT-238')], post=.8)
+    s.shot('MCU', on='HANNA', lines=[('PAPA', 'She was not in any pain. I read that line every evening. It helped.', dict(wait=.8))], do=[(0, 'HANNA', 'hold', {'n': 'HC-PRP-999'}), (0, 'HANNA', 'look', (900, 760)), (.6, 'HANNA', 'emo', 'HC-MOT-238')], post=.8)
     s.shot('MS', on=['ROTH', 'ADAM'], lines=[('PAPA', 'I called you a stranger. I have never been so happy to be wrong.', dict(wait=.4))], do=[(0, 'ROTH', 'look', 'HANNA'), (0, 'ADAM', 'look', 'HANNA'), (0, 'ROTH', 'emo', 'HC-MOT-062'), (0, 'ADAM', 'emo', 'HC-MOT-062')], post=.6)
     s.shot('MCU', on='HANNA', lines=[('PAPA', 'And this boy who wrote to me. He wrote well. Where is he? I should like to pay him.', dict(wait=.4))], do=[(3., 'HANNA', 'emo', 'HC-MOT-055')], post=1.2)
     s.shot('CU', on='HANNA', lines=[('HANNA', 'He is very expensive, Papa.', dict(wait=.8))], do=[(0, 'HANNA', 'emo', 'HC-MOT-238'), (0, 'HANNA', 'look', 'cam')], post=2.)
@@ -916,7 +930,7 @@ def s28():
     s.put('HANNA', 860, 1)
     s.put('ADAM', 1190, -1)
     s.tell(['By autumn there were new houses where the wall had been. The real archive had a third part. It has never been found.', 'Of the people who had collected it, only three lived to see the peace.'], 'WS', at=(960, 550, 1.08), cam=PULL, sfx=[(1., HAMMER, -12)])
-    s.tell('Before the concrete went in, Hanna pushed a candy wrapper down between two bricks.', 'MS', on='HANNA', do=[(.4, 'HANNA', 'base', 'HC-MOT-007'), (.6, 'HANNA', 'hold', {'n': ('HC-PRP-103', dict(chi='vo', r_=0))}), (4., 'HANNA', 'drop'), (4.6, 'HANNA', 'base', 'HC-MOT-016')])
+    s.tell('Before the concrete went in, Hanna pushed a candy wrapper down between two bricks.', 'MS', on='HANNA', do=[(.4, 'HANNA', 'base', 'HC-MOT-007'), (.6, 'HANNA', 'hold', {'n': 'HC-PRP-999'}), (4., 'HANNA', 'drop'), (4.6, 'HANNA', 'base', 'HC-MOT-016')])
     s.talk(('ADAM', 'What did you write on it?', dict(emo='HC-MOT-061', to='HANNA')),
            ('HANNA', 'Everything in here is true.', dict(emo='HC-MOT-051', to='ADAM', wait=.5)),
            ('ADAM', 'Except one page?', dict(emo='HC-MOT-052', to='HANNA', wait=.6)),
@@ -927,7 +941,7 @@ def s28():
 def s29():
     s = S('S29', 'Behind the wall', 'HC-BG-977', 'trung_tinh', 'hall')
     s.shot('WS', at=(960, 540, 1.04), dur=8.4)
-    s.text('THE END', 'E-6', 'E', y=890, size=96, spacing=8, plate=.6)
+    s.text('THE END', 'E-6', 'E', y=890, size=96, spacing=8, plate=.8)
     s.text('Fictional characters, real history. AI-generated voices.', 'E-5.6', 'E', y=970, size=46, c='#efe2c8')
     s.amb(WAVES, -8).amb(GULLS, -10)
     return s
@@ -937,10 +951,10 @@ def film():
     return make('WW2-08', 'One Page Is a Lie', [globals()[f's{n}']() for n in range(1, 30)], voices=V,
                 names=dict(ROTH='Mr Roth', PAPA='The candy maker', CREW='Worker'),
                 score=[dict(id=END, t0='S27', t1='S29e', gain=-1, fade_in=2., fade_out=3.)],
-                chapters=[('The candy wrapper', 'S1'), ('Ten boxes', 'S2'), ('The window', 'S6'), ('The price of a page', 'S7'), ('Milk', 'S12'), ('The map', 'S15'), ('Number 611', 'S16'), ('Roast goose', 'S18'), ('Montevideo', 'S25'), ('Between two bricks', 'S28')])
+                chapters=[('The candy wrapper', 'S1'), ('Ten boxes', 'S2'), ('The window', 'S6'), ('The price of a page', 'S7'), ('Milk', 'S13'), ('The map', 'S16'), ('Number 611', 'S17'), ('Roast goose', 'S19'), ('Montevideo', 'S25'), ('Between two bricks', 'S28')])
 
 
-THUMB = dict(scene='S1', at=20., text='1 PAGE|IS A LIE', side='left', zoom=1.15, dx=140, dy=0)
+THUMB = dict(scene='S18', at=9.8, text='1 PAGE|IS A LIE', side='right', zoom=1.12, dx=-60, dy=0)
 SEO = dict(
     title='They Hid Everything From the Nazis. One Page Was a Lie. Warsaw, 1950',
     alt_titles=['A Child Left a Message in the Warsaw Archive | Animated WW2 Story', 'Whoever Finds the Lie Gets the Candy (Warsaw, 1950)'],
