@@ -115,7 +115,7 @@ def dau_trung_hanh(g, do=0., chi='ca', day_=1., lan=0., held=True):
 
 
 # ================================================================ Warsaw 1950
-@asset('HC-PRP-102', 'Thùng sữa nhôm gỉ, nắp kẹp', era='WW2', basis='hai thùng sữa đựng phần hai kho lưu trữ bí mật ghetto Warsaw, đào thấy ngày 1/12/1950 (hiện vật Viện Lịch sử Do Thái và USHMM), cỡ thùng ước theo người đứng cạnh, chưa đối chiếu số đo', w=350, h=190)
+@asset('HC-PRP-102', 'Thùng sữa kim loại hoen gỉ, nắp kẹp', era='WW2', basis='hai thùng sữa đựng phần hai kho lưu trữ bí mật ghetto Warsaw, đào thấy ngày 1/12/1950 (hiện vật Viện Lịch sử Do Thái và USHMM), cỡ thùng ước theo người đứng cạnh, chưa đối chiếu số đo', w=350, h=190)
 def thung_sua(g, the='dat', mo=.55, sang=1., giay=1., chi='ca', do=0.):
     """the='dat': hai thùng nằm nghiêng trong hố đất như hai người ngủ; 'dung': hai thùng đứng trên sàn phòng sấy. mo: 0 nắp kẹp … 1 nắp bật ngửa; sang: ánh ấm từ lòng thùng;
     giay: cuộn giấy lộ ở miệng. chi='mot': một thùng đứng, gốc giữa đáy; do: 0..1 thùng bị dốc ngược về phía phải (dùng với chi='mot')."""

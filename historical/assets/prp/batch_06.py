@@ -157,7 +157,7 @@ def bo(g, di=0., nam=0., cui=0., tho='', mau='vang', mui=True, key=0):
     bo_vang(g, di, nam, cui, tho, c, key, mui=mui)
 
 
-@asset('HC-PRP-135', 'Tàu hơi nước chở hàng', era='WW2', basis='tàu hàng hơi nước nhỏ thập niên 1900–1940: mũi dựng, ống khói cao, hai cột cần trục; chuyến tiếp tế đậu và lương thực tới Piraeus 1941; mạn để một vành tròn trơn, không vẽ dấu hiệu', w=880, h=440)
+@asset('HC-PRP-135', 'Tàu hơi nước chở hàng', era='WW2', basis='tàu hàng hơi nước nhỏ thập niên 1900–1940: mũi dựng, ống khói cao, hai cột cần trục; chuyến tiếp tế đậu và lương thực tới Piraeus 1941; mạn để một vành tròn trơn, không vẽ dấu hiệu; hình thu nhỏ nhiều so với người, chỉ đặt ở lớp xa, không để người đứng sát mạn', w=880, h=440)
 def tau_hoi(g, di=0., khoi=1., den_=.4, hang=1., vanh=True, chim_=0., nuoc=True):
     """Thu nhỏ còn chừng 0,12 so với người (cảnh xa, cảnh rộng). Gốc ở mặt nước giữa thân, mũi về +x. di: quãng chạy; khoi: 0..1 khói; den_: đèn cửa sổ; hang: 0..1 hàng trên boong; vanh: vòng tròn trơn sơn ở mạn; chim_: 0..1 mớn nước hạ dần (tàu nặng)."""
     b = 2.6 * math.sin(g.t * .9)
@@ -235,7 +235,7 @@ def tau_hoi(g, di=0., khoi=1., den_=.4, hang=1., vanh=True, chim_=0., nuoc=True)
                 g.curve([(372 - f * 60, 16 + f * 10), (398 - f * 40, 4 + f * 12), (420 - f * 14, 18 + f * 12)], 4, '#eef5f6', .75 * k * (1 - f))
 
 
-@asset('HC-PRP-136', 'Đầu máy hơi nước, toa than và toa gỗ', era='WW2', basis='đầu máy hơi nước chở hàng 1900–1940 bánh lớn nối thanh truyền, toa hàng ván đứng cửa trượt; Leningrad 1941 và 1945, ga trại 1917; không số hiệu', w=906, h=356)
+@asset('HC-PRP-136', 'Đầu máy hơi nước, toa than và toa gỗ', era='WW2', basis='đầu máy hơi nước chở hàng 1900–1940 bánh lớn nối thanh truyền, toa hàng ván đứng cửa trượt; Leningrad 1941 và 1945, ga trại 1917; không số hiệu; hình thu nhỏ so với người, đặt ở lớp xa, không để người đứng cạnh toa', w=906, h=356)
 def dau_may(g, di=0., khoi=1., toa=1, mo=0., den_=1., tay=0., chi='ca'):
     """Thu nhỏ còn chừng 0,45 so với người (phóng 2,2 khi người đứng cạnh). Gốc ở mặt ray giữa đoàn, đầu máy về +x. di: quãng chạy (bánh, thanh truyền theo di); khoi: khói và hơi; toa: 0..4 toa gỗ nối thêm về trái; mo: 0..1 cửa toa trượt; tay: 0..1 bàn tay ấn lên kính toa; den_: đèn trước. chi='toa': riêng một toa gỗ, gốc giữa toa."""
     ray = '#6a6660'

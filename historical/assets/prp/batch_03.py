@@ -714,10 +714,10 @@ def manh_the(g, cuon=0., gio=1., the=None, moi=None, roi=0., gia=True):
             cot_chu(g, quad((-9, -cao / 2), (9, -cao / 2), (9, cao / 2), (-9, cao / 2)), 1, 'thẻ rơi', 2.4, '#2c1f16', .9, .95, 13, .1, .9)
 
 
-@asset('HC-PRP-049', 'Hòm nghìn vàng có khóa đồng', era='CQ', basis='hòm gỗ sơn then chạm mây bịt đồng, khóa đồng ống lò xo kiểu thời Hán; treo giải nghìn vàng theo Sử ký', w=216, h=438)
+@asset('HC-PRP-049', 'Hòm nghìn vàng niêm dây lụa và đất sét', era='CQ', basis='hòm gỗ sơn then vẽ mây, bịt đồng; niêm bằng dây lụa luồn hai vòng đồng, nút dây ép cục đất sét in dấu (phong nê), lối niêm Chiến Quốc–Tần–Hán, không dùng khóa ống lò xo vì chưa thấy bằng chứng trước thời Hán; treo giải nghìn vàng theo Sử ký; hình dấu là nét trừu tượng', w=216, h=438)
 def hom_vang(g, treo=True, mo=0., rong=True, lac=1., cao=238.):
     """Mặc định treo dây lơ lửng, đáy hòm cách sàn `cao` (dây chạy lên khỏi hòm 90 đơn vị), bóng nhạt trên sàn; treo=False: đặt đất, gốc ở sàn, ngồi lên được (cao 104).
-    mo: 0..1 mở nắp; rong=True: trong hòm chỉ có lớp lót đỏ, không có vàng; lac: độ đung đưa."""
+    mo: 0..1 mở nắp (từ .5 niêm coi như đã bẻ: dây buông, còn nửa cục sét); rong=True: trong hòm chỉ có lớp lót đỏ, không có vàng; lac: độ đung đưa."""
     c, dong = '#4a2a22', '#c39a4c'
     w, h, d, e = 176., 78., 30., 18.
     contact(g, 0, 0, 104 if not treo else 84, 9 if not treo else 6, .40 if not treo else .18)
@@ -763,13 +763,34 @@ def hom_vang(g, treo=True, mo=0., rong=True, lac=1., cao=238.):
         ob(g, L([(x, y), (x + sx * 24, y), (x + sx * 15, y + sy * 9), (x + sx * 9, y + sy * 15), (x, y + sy * 24)]), [shade(dong, .3), shade(dong, -.25)], 2)
     for v in (.16, .9):
         dots(g, [V(.5, v), V(.52, v + .001)], 7, 40, dong)
-    x, y = T(.5, .20)
-    ob(g, R(x - 21, y - 17, 42, 34, 5), [shade(dong, .32), shade(dong, -.30)], 2.4)
-    if mo < .5:                                                                    # khóa ống lò xo
-        net(g, [(x - 19, y + 14), (x - 19, y - 2), (x + 19, y - 2), (x + 19, y + 14)], 5, shade(dong, .1), 3, smooth=False)
-        ob(g, R(x - 27, y + 10, 54, 17, 7), [shade(dong, .45), shade(dong, -.35)], 2.6)
-        g.line([(x - 14, y + 15), (x + 12, y + 15)], 2.4, '#fff0c4', .8)
-        g.line([(x + 19, y + 14), (x + 19, y + 23)], 2.4, '#3a2a14')
+    x, y = T(.5, .24)                                                              # vòng đồng trên thân, vòng đồng ở nắp, dây lụa luồn qua cả hai
+    lua, det_ = '#b8392e', '#96684a'
+
+    def vong_dong(xx, yy, r=7.5):
+        ob(g, R(xx - 9, yy - 8, 18, 9, 3), [shade(dong, .32), shade(dong, -.30)], 2)
+        g.c.drawPath(O(xx, yy + 4, r, r), g.stroke_paint('#3a2a14', 6))
+        g.c.drawPath(O(xx, yy + 4, r, r), g.stroke_paint(shade(dong, .2), 3.4))
+    if mo < .5:
+        vong_dong(x, -h + 7)
+        vong_dong(x, y + 6)
+        for dx in (-6, 6):
+            g.line([(x + dx, -h + 9), (x - dx * .4, y + 12)], 6, shade(lua, -.6))
+            g.line([(x + dx, -h + 9), (x - dx * .4, y + 12)], 3.8, lua)
+        lay = 1.6 * math.sin(g.t * 1.9)
+        for dx, dy in ((-15, 38), (13, 33)):                                       # hai đầu dây thả
+            pts = [(x + dx * .3, y + 22), (x + dx * .9, y + 22 + dy * .5), (x + dx + lay, y + 22 + dy)]
+            g.curve(pts, 6, shade(lua, -.6))
+            g.curve(pts, 3.8, lua)
+        ob(g, S([(x - 19, y + 5), (x - 13, y - 6), (x + 3, y - 9), (x + 17, y - 4), (x + 20, y + 11), (x + 13, y + 25), (x - 3, y + 28), (x - 17, y + 20)]), [shade(det_, .34), shade(det_, -.22)], 2.6, kind='dat', a=.5)
+        q = quad((x - 9, y - 1), (x + 10, y - 1), (x + 10, y + 18), (x - 9, y + 18))
+        g.poly(manh(q, 0, 0, 1, 1), shade(det_, -.34), outline=False, shade_k=0)
+        dau_son(g, q, .08, .08, .92, .92, shade(det_, .6), 1.)
+    else:                                                                          # niêm đã bẻ
+        vong_dong(x, y + 6)
+        for pts in ([(x - 5, y + 14), (x - 15, y + 30), (x - 12, y + 48)], [(x + 4, y + 14), (x + 15, y + 26), (x + 21, y + 44)]):
+            g.curve(pts, 6, shade(lua, -.6))
+            g.curve(pts, 3.8, lua)
+        ob(g, L([(x - 14, y + 13), (x - 8, y + 8), (x + 1, y + 12), (x - 2, y + 18), (x + 4, y + 24), (x - 6, y + 30), (x - 15, y + 24)]), [shade(det_, .34), shade(det_, -.22)], 2.4, kind='dat', a=.5)
     if treo:                                                                       # hai vòng dây ôm hòm
         for u in (.10, .90):
             a, b = T(u, 0), T(u, 1)
@@ -1119,45 +1140,52 @@ def khoi_da(g, di=0., keo=True, bi=True, lan=True, vet=False):
             g.ellipse(x + s * .45 * math.cos(a), 5 - s + s * .45 * math.sin(a), s * .16, s * .12, shade(da, -.4), outline=False, shade_k=0)
 
 
-@asset('HC-PRP-055', 'Tiểu sành đựng xương phủ vải điều', era='MED', basis='tiểu sành (quách nhỏ) nắp vòm, men da lươn, tục cải táng Bắc Bộ; phủ vải điều đỏ; dáng khái quát, không lộ thứ bên trong', w=148, h=86)
-def tieu_sanh(g, phu=.62, day_=True, bui=0.):
-    """Gốc ở đáy giữa tiểu; hai tay nâng ở hai bên đáy, cách gốc ±58. phu: 0 vải gấp vắt trên nắp … .62 phủ nửa (thấy sành) … 1 phủ kín; day_: dây ngũ sắc mảnh buộc giữ vải."""
-    c = '#7a4e33'
-    contact(g, 0, 0, 72, 7, .42)
-    than = S([(-60, -44), (-62, -24), (-52, -3), (-40, 0), (40, 0), (52, -3), (62, -24), (60, -44)])
-    cyl(g, than, c, 2.8, hi=.34, lo=-.5, kind='dat', a=.35)
+@asset('HC-PRP-055', 'Hũ cốt bằng sành phủ vải điều', era='MED', basis='hũ sành tròn miệng loe, nắp đất nung, da nâu lốm đốm, kiểu vại hũ gia dụng Đại Việt cuối thời Trần; việc dời mộ khỏi chân công trường năm 1397 là hư cấu; phủ vải điều đỏ, không lộ thứ bên trong', w=136, h=128)
+def hu_cot(g, phu=.5, day_=True, bui=0.):
+    """Gốc ở đáy giữa hũ; hai tay đỡ hai bên bụng hũ, cách gốc ±54, y=-34. phu: 0 vải gấp vắt trên nắp … .5 trùm nắp, buộc ở cổ hũ (thấy bụng sành) … 1 trùm gần tới đáy; day_: dây vàng buộc vải ở cổ hũ; bui: 0..1 bụi đất."""
+    c = '#80543a'
+    contact(g, 0, 0, 58, 7, .44)
+    than = S([(-33, 0), (-45, -14), (-57, -36), (-58, -56), (-46, -75), (-31, -85), (-29, -92), (29, -92), (31, -85), (46, -75), (58, -56), (57, -36), (45, -14), (33, 0), (0, 3)])
+    cyl(g, than, c, 3, hi=.36, lo=-.5, kind='dat', a=.4)
+    r = rnd('da sành hũ cốt')
     with g.clip(than):
-        g.curve([(-62, -30), (0, -22), (62, -30)], 2.4, shade(c, -.5), .8)
-        for i in range(7):                                                         # hoa văn khắc vạch sóng
-            x = -48 + i * 16
-            g.curve([(x - 7, -14), (x, -20), (x + 7, -14)], 2.2, shade(c, .4), .6)
-        g.poly([(-44, -40), (-36, -40), (-40, -6), (-46, -8)], '#ffe8c4', outline=False, smooth=True, shade_k=0, alpha=.35)
-    nap = S([(-68, -44), (-66, -54), (-46, -70), (0, -78), (46, -70), (66, -54), (68, -44), (0, -38)])
-    cyl(g, nap, shade(c, .06), 2.8, hi=.36, lo=-.5, kind='dat', a=.35)
-    g.curve([(-66, -47), (0, -40), (66, -47)], 2.4, shade(c, -.55))
+        for y, k in ((-66, 8), (-60, 9), (-22, 7)):                                # vạch vuốt trên bàn xoay
+            g.curve([(-62, y), (0, y + k), (62, y)], 2.2, shade(c, -.5), .75)
+        g.curve([(-60 + i * 7.5, -49 + (5 if i % 2 else -3) + 5 * math.sin(i / 16 * math.pi)) for i in range(17)], 2.4, shade(c, .42), .6)      # khắc vạch sóng
+        for _ in range(26):
+            g.ellipse(r.uniform(-54, 54), r.uniform(-84, -4), r.uniform(1, 2.6), r.uniform(.8, 2), shade(c, r.choice((-.5, -.4, .4))), outline=False, shade_k=0, alpha=.6)
+        g.poly([(-44, -64), (-36, -68), (-38, -30), (-45, -34)], '#ffe8c4', outline=False, smooth=True, shade_k=0, alpha=.32)
+    nap = S([(-39, -91), (-37, -99), (-20, -107), (-9, -109), (-8, -117), (0, -120), (8, -117), (9, -109), (20, -107), (37, -99), (39, -91), (0, -86)])
+    cyl(g, nap, shade(c, .08), 2.8, hi=.36, lo=-.5, kind='dat', a=.35)
+    g.curve([(-37, -94), (0, -89), (37, -94)], 2.2, shade(c, -.55))
     k = clamp(phu)
     do = '#b5302a'
-    sw = .8 * math.sin(g.t * 1.1)
-    if k < .15:
-        v = [(-26, -78), (0, -83), (27, -77), (29, -66), (0, -70), (-28, -66)]
-        vai(g, v, do, 2.6)
-        g.curve([(-26, -72), (0, -77), (27, -71)], 2, shade(do, -.45), .8)
+    sw = .9 * math.sin(g.t * 1.1)
+    if k < .15:                                                                    # vải gấp vắt ngang nắp
+        ob(g, S([(-31, -106), (-14, -119), (0, -125), (15, -119), (32, -105), (35, -88), (22, -84), (17, -101), (0, -107), (-17, -102), (-23, -85), (-35, -89)]), [shade(do, .24), shade(do, -.3)], 2.7, kind='min', a=.22)
+        g.curve([(-29, -96), (-13, -111), (0, -116), (14, -111), (29, -95)], 2.2, '#e2b052', .8)
     else:
-        y1 = lerp(-60, 1, k)
-        lech = (1 - k) * 34                                                        # vải kéo lệch sang phải, chừa sành bên trái
-        v = [(-58 + lech * 1.5, -66), (-34 + lech * .4, -78), (2, -85), (38, -76), (66, -58), (72 + sw, lerp(-40, -4, k)), (64 + sw, y1 + 2 - (1 - k) * 4), (46, y1 - 6), (24 + sw, y1 + 3), (2, y1 - 5), (-20 + lech * .4 + sw, y1 + 2), (-42 + lech, y1 - 6), (-66 + lech * 1.7, lerp(-46, 0, k)), (-70 + lech * 1.7, lerp(-52, -30, k))]
-        p = S(v)
-        ob(g, p, [shade(do, .22), do, shade(do, -.36)], 2.8, (0, -84), (0, y1), kind='min', a=.22)
+        y1 = lerp(-78, -8, (k - .15) / .85)                                        # mép vải dưới
+        b = lambda y: 61. if y > -58 else lerp(42., 61., clamp((y + 90) / 32))      # vải ôm theo bụng hũ
+        x1 = b(y1) + 4
+        mep = []
+        for i in range(9):
+            u = 1 - i / 4.
+            mep.append((x1 * u + sw * (1 if i % 2 else .4), y1 + (6 if i % 2 else -5) + 7 * (1 - u * u)))
+        ben = [(b(lerp(-84, y1, q)) + 2, lerp(-84, y1, q)) for q in (.34, .7)] if y1 > -56 else []
+        p = S([(-37, -86), (-43, -97), (-26, -112), (-11, -122), (0, -126), (12, -122), (27, -112), (43, -97), (37, -86)] + ben + mep + [(-x, y) for x, y in reversed(ben)])
+        ob(g, p, [shade(do, .26), do, shade(do, -.34)], 3, (0, -124), (0, y1), kind='min', a=.24)
         with g.clip(p):
-            for x0, x1 in ((-30, -38), (-6, -10), (20, 22), (44, 54)):
-                nep(g, [(x0 * .7 + lech * .4, -74), (x0 + lech * .3, -44), (x1 + lech * .3, y1 - 2)], 3, do)
-            g.curve([(q, t - 7) for q, t in v[6:13]], 2.4, '#e2b052', .8)
-        if day_ and k > .4:
-            g.curve([(-60 + lech * 1.5, -40), (0, -30), (68, -40)], 6, '#3f1512')
-            g.curve([(-60 + lech * 1.5, -40), (0, -30), (68, -40)], 3.4, '#e2b052')
-            nut(g, 8, -31, .8, '#e2b052')
+            for x0, xa, xb in ((-9, -24, -44), (-3, -9, -17), (4, 9, 15), (10, 25, 45)):
+                nep(g, [(x0, -118), (xa, -92), (xb, y1 + 4)], 3, do)
+            g.curve([(q, t - 8) for q, t in mep], 2.4, '#e2b052', .85)
+        if day_:
+            g.curve([(-38, -88), (0, -80), (38, -88)], 7, '#3f1512')
+            g.curve([(-38, -88), (0, -80), (38, -88)], 4, '#e2b052')
+            nut(g, 9, -81, .95, '#e2b052')
     if bui:
-        soft(g, O(0, -70, 50, 9), '#e9e0cc', .5 * bui, 6)
+        soft(g, O(0, -112, 30, 9), '#e9e0cc', .5 * bui, 6)
+        soft(g, O(0, -6, 48, 8), '#8a6a48', .5 * bui, 5)
 
 
 # ================================================================ Trung cổ: Thăng Long 1258
@@ -1323,16 +1351,16 @@ def _ca(g, x, y, s, c):
             g.curve([(q, -6), (q - 4, 0), (q, 6)], 1.9, '#2c4b78')
 
 
-@asset('HC-PRP-058', 'Đàn tì bà và miếng gảy lớn', era='MED', basis='biwa của nhạc sư mù kể truyện Heike, Nhật Bản, thế kỷ 12–14: bầu giọt lệ, cổ bẻ gập, bốn dây, bachi xòe hình quạt', w=192, h=172, held=True)
+@asset('HC-PRP-058', 'Đàn tì bà và miếng gảy lớn', era='MED', basis='biwa của nhạc sư mù kể truyện Heike, Nhật Bản, thế kỷ 12–14: bầu giọt lệ, cổ bẻ gập, bốn dây; miếng gảy gỗ hình quạt vừa bàn tay, phóng khoảng 1,4 lần (loại xòe rất rộng thuộc đàn satsuma biwa về sau)', w=192, h=172, held=True)
 def ty_ba(g, held=True, chi='ca', gay=None, dut=0, nghieng=34.):
     """Cầm tay: gốc ở cần đàn dưới các phím, bầu đàn buông xuống trước bụng, `nghieng` độ ngả của cần; miếng gảy giắt dưới dây. held=False: đàn dựng nghiêng trên giá thấp, gốc ở sàn.
     chi: 'ca', 'dan' (không miếng gảy), 'gay' chỉ miếng gảy (gốc ở chuôi, để tay kia cầm). gay: giây vừa gảy, dây rung; dut: số dây đứt."""
     def bachi(rot=0., s=1.):
         with g.at(0, 0, rot=rot, scale=s):
             c = '#ead9b4'
-            ob(g, S([(-6, 9), (-5, -14), (-10, -34), (-46, -66), (-40, -76), (0, -70), (40, -76), (46, -66), (10, -34), (5, -14), (6, 9), (0, 12)]), [shade(c, .16), shade(c, -.22)], 2.6, kind='go', a=.35)
-            g.curve([(-40, -71), (0, -64), (40, -71)], 2, shade(c, -.45), .7)
-            ob(g, R(-7, -14, 14, 24, 5), ['#8a4a30', '#4e261a'], 2.2)
+            ob(g, S([(-5, 10), (-4.6, -10), (-7, -24), (-21, -45), (-18, -51), (0, -48), (18, -51), (21, -45), (7, -24), (4.6, -10), (5, 10), (0, 12)]), [shade(c, .16), shade(c, -.22)], 2.4, kind='go', a=.35)
+            g.curve([(-17, -47), (0, -44), (17, -47)], 1.8, shade(c, -.45), .7)
+            ob(g, R(-6, -10, 12, 20, 4), ['#8a4a30', '#4e261a'], 2.1)
     if chi == 'gay':
         with thang(g, 0., held):
             bachi(0, 1.)
@@ -1377,7 +1405,7 @@ def ty_ba(g, held=True, chi='ca', gay=None, dut=0, nghieng=34.):
             g.curve([(x0, -42), (lerp(x0, x1, .5) + a, 36), (x1, 112)], 3.2, '#2a1a12', .55)
             g.curve([(x0, -42), (lerp(x0, x1, .5) + a, 36), (x1, 112)], 1.8, '#f3e8c9')
         if chi == 'ca':                                                            # miếng gảy giắt ngang dưới dây
-            with g.at(-28, 66, rot=118, scale=.80):
+            with g.at(-26, 74, rot=104, scale=1.):
                 bachi()
             for i in range(dut, 4):
                 x0, x1 = -5 + i * 3.4, -16 + i * 10.6
@@ -1416,7 +1444,7 @@ def _gay_sach(g, x, y, w, h, c, key):
         g.ellipse(x + w * r.uniform(.3, .8), y - h * .5, w * .10, h * .3, '#4f3a26', outline=False, shade_k=0, alpha=.6)
 
 
-@asset('HC-PRP-059', 'Xe bò chở sách phủ bạt', era='MED', basis='xe hai bánh đặc ván ghép kéo bằng bò ở Lưỡng Hà; sách rời Baghdad 1258 sang đài thiên văn Maragha là nền truyện; bạt lông dê, chở sách dựng khái quát', w=778, h=280)
+@asset('HC-PRP-059', 'Xe bò chở sách phủ bạt', era='MED', basis='xe hai bánh đặc ván ghép kéo bằng bò, xe theo quân Mông Cổ (xe bánh khi ấy hiếm ở Trung Đông); sách rời Baghdad 1258 sang đài thiên văn Maragha là nền truyện; bạt lông dê, chở sách dựng khái quát', w=778, h=280)
 def xe_sach(g, di=0., bo=True, lat=0., nap=False, gio=.5, day_=1.):
     """Đầu xe và bò quay về +x. di: quãng đi (px); lat: 0..1 vén góc bạt phía sau, lộ chồng sách; nap: có cô bé hai bím tóc nấp giữa sách, ló ra khi vén; day_: 0..1 lượng sách (bạt cao thấp theo); gio: bạt phập phồng."""
     r, ax, c = 78., -168., '#8d6a45'
@@ -2019,7 +2047,7 @@ def thung_vua(g, chi='ca', uot=1., khuay=0., tay=0., day_=1.):
 BACH = '#e8d5b0'
 
 
-@asset('HC-PRP-065', 'Sáu mảnh vỏ bạch dương ghép được thành một', era='MED', basis='thư vỏ bạch dương (beresta) vạch bằng bút xương, Novgorod, thế kỷ 13–14; phóng lớn để đọc; chữ là vạch', w=322, h=198)
+@asset('HC-PRP-065', 'Sáu mảnh vỏ bạch dương ghép được thành một', era='MED', basis='thư vỏ bạch dương (beresta) vạch bằng bút xương, Novgorod; hiện vật tham chiếu thế kỷ 13–14, muộn hơn phim (khoảng 1100), nhưng thư vỏ cây đã có từ thế kỷ 11; phóng lớn để đọc; chữ là vạch', w=322, h=198)
 def vo_bach_duong(g, ghep=6, khit=.8, chi=0, nap=False, sang=None):
     """Bày trên khay gỗ dựng chếch, gốc ở mép dưới khay. ghep 0..6: số mảnh đã nằm đúng chỗ (mảnh khác nằm rải quanh); khit: 0 còn hở … 1 khít liền nét chữ;
     chi=1..6: riêng một mảnh (gốc giữa mảnh, để cầm); nap: thêm nắp hộp thoi, mảnh thứ sáu vốn là nắp; sang: số mảnh đang được đèn soi."""
@@ -2117,7 +2145,7 @@ def vo_bach_duong(g, ghep=6, khit=.8, chi=0, nap=False, sang=None):
             g.line([(192 + q, -36), (206 + q, -52 - q * .3)], 3.4, '#c99a62')
 
 
-@asset('HC-PRP-066', 'Đai dệt hoa văn chữ lộn ngược', era='MED', basis='đai dệt thẻ hoa văn hình học ở Novgorod thế kỷ 13–14; ý chữ giấu trong hoa văn lộn ngược là hư cấu; chữ là vạch', w=296, h=258)
+@asset('HC-PRP-066', 'Đai dệt hoa văn chữ lộn ngược', era='MED', basis='đai dệt thẻ hoa văn hình học ở Novgorod; hiện vật tham chiếu thế kỷ 13–14, muộn hơn phim (khoảng 1100); ý chữ giấu trong hoa văn lộn ngược là hư cấu; chữ là vạch', w=296, h=258)
 def dai_det(g, chi='khung', lat=0., soi=1., det=.7, held=True):
     """'khung': khung dệt nhỏ treo đai, chậu nước đặt dưới soi bóng lật xuôi hoa văn, gốc ở sàn. 'dai': riêng đai buông xuống, gốc ở chỗ nắm giữa đai (để cầm); 'ruong': chín đai cuộn trong rương, gốc ở sàn.
     lat: 0..1 lật đai cho chữ xuôi; soi: 0..1 bóng trong chậu rõ dần; det: phần đai đã dệt."""
