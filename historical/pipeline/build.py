@@ -99,10 +99,15 @@ def _renderer(film_id, i, size):
     return Renderer(_JOB[(film_id, size)].comps[i], size)
 
 
-def _encoder(path, size, grain, seed):
-    vf = f'noise=alls={grain}:allf=t:all_seed={seed},' if grain else ''
+def _encoder(path, size, grain, seed, fast=False):
+    codec = X264
+    if fast:                        # phim dài: hạt đứng yên (chống vằn màu, ít tốn dung lượng), mã hóa nhanh
+        codec = [{'medium': 'veryfast', '19': '22'}.get(q, q) for q in X264] + ['-tune', 'animation']
+        vf = f'noise=alls=3:all_seed={seed},'
+    else:
+        vf = f'noise=alls={grain}:allf=t:all_seed={seed},' if grain else ''
     return subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{size[0]}x{size[1]}', '-r', str(FPS), '-i', '-',
-                             '-vf', vf + 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-threads', '1', *X264, '-an', '-f', 'mp4', str(path)], stdin=subprocess.PIPE)
+                             '-vf', vf + 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-threads', '1', *codec, '-an', '-f', 'mp4', str(path)], stdin=subprocess.PIPE)
 
 
 def render_part(job):
@@ -115,12 +120,23 @@ def render_part(job):
     tmp = path.with_suffix(f'.{os.getpid()}.tmp')
     n = round((job['t1'] - job['t0']) * FPS)
     grain = round(tl.comps[job['i']].look.grain * 34) if job['grain'] else 0
-    enc = _encoder(tmp, size, grain, int(job['hash'][:6], 16) % 100000)
+    enc = _encoder(tmp, size, grain, int(job['hash'][:6], 16) % 100000, fast=tl.film.luat == 3)
+    held = None
     try:
         for f in range(n):
             t = job['t0'] + f / FPS
             if job['kind'] == 'scene':
-                img = _renderer(job['film'], job['i'], size).frame(t)
+                r = _renderer(job['film'], job['i'], size)
+                if tl.film.luat == 3:                       # máy đứng yên: giữ mỗi hình hai khung, đếm từ nhát cắt
+                    shot = r.s.shot_at(min(t, r.s.dur - 1e-4))
+                    k = round((t - shot['t0']) * FPS)
+                    if held and held[0] == shot['t0'] and k % 2 and r.still(shot):
+                        enc.stdin.write(held[1])
+                        continue
+                    held = (shot['t0'], pixels(r.frame(t)))
+                    enc.stdin.write(held[1])
+                    continue
+                img = r.frame(t)
             else:
                 a = _renderer(job['film'], job['i'], size).frame(tl.comps[job['i']].dur - job['dur'] + t)
                 b = _renderer(job['film'], job['i'] + 1, size).frame(t)
@@ -279,9 +295,10 @@ def build(film_id, jobs=4, stage='all', only=None, draft=False, asr=True):
         parts.append(path)
     silent = concat(parts, folder / 'picture.mp4')
     master = folder / f'{film_id}.mp4'
+    tongue, credit = ('eng', 'AI-generated voices (Kokoro TTS).') if film.lang == 'en' else ('vie', 'Giọng đọc do máy tạo (VieNeu-TTS v3 Turbo).')
     run(['ffmpeg', '-v', 'error', '-y', '-i', str(silent), '-i', str(mixed['mix']), '-i', str(folder / f'{film_id}.srt'), '-map', '0:v', '-map', '1:a', '-map', '2:s',
-         '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-c:s', 'mov_text', '-metadata:s:s:0', 'language=vie', '-metadata:s:a:0', 'language=vie', '-disposition:s:0', '0',
-         '-metadata', f'title={film.title}', '-metadata', 'comment=' + ' '.join(q for q in ('Giọng đọc do máy tạo (VieNeu-TTS v3 Turbo).', film.notice) if q), '-movflags', '+faststart', str(master)])
+         '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-c:s', 'mov_text', '-metadata:s:s:0', f'language={tongue}', '-metadata:s:a:0', f'language={tongue}', '-disposition:s:0', '0',
+         '-metadata', f'title={film.title}', '-metadata', 'comment=' + ' '.join(q for q in (credit, film.notice) if q), '-movflags', '+faststart', str(master)])
     silent.unlink()
     lap('xong')
     meter.on = False

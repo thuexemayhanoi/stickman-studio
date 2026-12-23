@@ -23,7 +23,7 @@ import soundfile as sf
 from scipy import signal
 
 from historical.core import registry
-from . import dsp
+from . import dsp, english
 
 SR = 48000
 REPO = Path(__file__).resolve().parents[2]
@@ -224,8 +224,73 @@ def _save(path, write):
     os.replace(tmp, path)
 
 
+def one_en(line, *, seed=11):
+    """Một câu tiếng Anh: Kokoro đọc, cùng dây xử lý tiếng, khẩu hình theo thời điểm âm vị của model. Kokoro không ngẫu nhiên nên không có đọc lại; listen_en() nghe kiểm sau."""
+    prof = english.VOICES[line['vox']]
+    name = ALIAS.get(line.get('tone'), line.get('tone'))
+    if name is not None and name not in TONES:
+        raise ValueError(f"{line['key']}: tone lạ {name!r}, có {sorted(ALIAS, key=str)}")
+    tone = {k: v for k, v in TONES.get(name, {}).items() if k != 'tag'}
+    text = english.spoken(line)
+    sig = json.dumps(['en', REV, 2, seed, text, prof, tone], ensure_ascii=False, sort_keys=True)
+    h = hashlib.sha256(sig.encode()).hexdigest()[:20]
+    CACHE.mkdir(parents=True, exist_ok=True)
+    wav, js = CACHE / f'{h}.wav', CACHE / f'{h}.json'
+    if wav.exists() and js.exists():
+        return wav, dict(json.loads(js.read_text('utf-8')), cached=True)
+    if 'en' not in _workers or _workers['en'].p.poll() is not None:
+        _workers['en'] = type('Kokoro', (english.Reader,), dict(ask=Worker.ask, close=Worker.close))(CACHE / 'worker_en.log')
+        atexit.register(_workers['en'].close)
+    raw_path = CACHE / f'.raw-{os.getpid()}.wav'
+    res = _workers['en'].ask(op='tts', text=text, voice=prof['voice'], speed=1., lang=prof['lang'], out=str(raw_path))
+    x, sr = sf.read(raw_path)
+    src = english.voiced(x, sr)
+    x = dress(signal.resample_poly(x, SR, sr), prof, tone, int(h[:6], 16))
+    raw_path.unlink(missing_ok=True)
+    _save(wav, lambda p: sf.write(p, x, SR, subtype='PCM_24', format='WAV'))
+    dur = len(x) / SR
+    meta = dict(vox=line['vox'], voice=prof['voice'], space=prof['space'], tone=name, text=text, seed=seed, dur=round(dur, 4), lufs=round(dsp.lufs(x), 2), cer=None, heard=None, issues=[])
+    meta['side'] = english.sidecar(line['text'], res['phones'], english.retime(res['timing'], src, english.voiced(x, SR)), dur)
+    meta['sha'] = hashlib.sha256(wav.read_bytes()).hexdigest()
+    _save(js, lambda p: p.write_text(json.dumps(meta, ensure_ascii=False), 'utf-8'))
+    return wav, dict(meta, cached=False)
+
+
+def listen_en(wavs):
+    """Whisper nghe kiểm các tệp chưa kiểm, ghép thành khối dưới 27 giây; khối lệch quá .10 thì nghe lại từng câu để chỉ đúng câu hỏng."""
+    todo, blocks = [], []
+    for w in dict.fromkeys(wavs):
+        meta = json.loads(w.with_suffix('.json').read_text('utf-8'))
+        if meta['cer'] is None:
+            todo.append((w, meta))
+    size = 99.
+    for w, meta in todo:
+        if size + meta['dur'] + .5 > 27.:
+            blocks.append([])
+            size = 0.
+        blocks[-1].append((w, meta))
+        size += meta['dur'] + .5
+    raw = CACHE / f'.ear-{os.getpid()}.wav'
+    while blocks:
+        block = blocks.pop(0)
+        x = np.concatenate([np.pad(sf.read(w)[0], (0, SR // 2)) for w, _ in block])
+        sf.write(raw, x, SR, subtype='PCM_16')
+        text = ' '.join(m['text'] for _, m in block)
+        heard = worker('int8').ask(op='asr', wav=str(raw), text=text, lang='en', align=False)['heard']
+        off = round(cer(text, english.spell(heard)), 3)
+        if off > .10 and len(block) > 1:
+            blocks = [[q] for q in block] + blocks
+            continue
+        for w, meta in block:
+            meta.update(heard=heard, cer=off, issues=[f'CER {off:.2f}'] if off > CER_FAIL and len(plain(text)) > 12 else [])
+            _save(w.with_suffix('.json'), lambda p: p.write_text(json.dumps(meta, ensure_ascii=False), 'utf-8'))
+    raw.unlink(missing_ok=True)
+
+
 def one(line, *, asr=True, precision='int8', retries=2, seed=11):
     """Một câu -> (đường dẫn wav trong bộ đệm, siêu dữ liệu)."""
+    if line['vox'].startswith('EN-'):
+        return one_en(line, seed=seed)
     prof = registry.get(line['vox'])()
     name = line.get('tone')
     name = ALIAS[name] if name in ALIAS else name
@@ -288,12 +353,15 @@ def synth(lines, outdir, *, asr=True, precision='int8', retries=2, seed=11):
     if len(set(keys)) != len(keys):
         raise ValueError('trùng key trong lô thoại')
     res = {}
+    if asr:
+        listen_en([one_en(ln, seed=seed)[0] for ln in lines if ln['vox'] in english.VOICES])
     for ln in lines:
         src, meta = one(ln, asr=asr, precision=precision, retries=retries, seed=seed)
         dst = outdir / f"{ln['key']}.wav"
         shutil.copyfile(src, dst)
+        side = meta.pop('side', None)
         Path(f'{dst}.align.json').write_text(
-            json.dumps({'text': ln['text'], 'norm': meta.get('norm') or meta['text'], 'words': meta['words']},
+            json.dumps(dict(side, text=ln['text']) if side else {'text': ln['text'], 'norm': meta.get('norm') or meta['text'], 'words': meta['words']},
                        ensure_ascii=False), 'utf-8')
         res[ln['key']] = {'wav': str(dst), 'speaker': ln.get('speaker'),
                           **{k: v for k, v in meta.items() if k not in ('words', 'norm')}, 'text': ln['text']}

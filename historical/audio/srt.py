@@ -14,6 +14,8 @@ from pathlib import Path
 WIDTH, LINES, CPS, SHORTEST, GAP = 41, 2, 20., 1., 2 / 24
 WEAK = set('và của là mà thì với cho ở để những một các cái như trong khi nếu vì nhưng hay hoặc rồi không chưa đã'
            ' sẽ đang rất'.split())
+WEAK_EN = set('and of the a an but for with to in on at from that this which who so or if because when while than as is are was were'
+              ' be been not my your his her its our their'.split())
 
 
 def clean(text):
@@ -21,7 +23,7 @@ def clean(text):
     return re.sub(r'\s+([,.;:!?…])', r'\1', ' '.join(text.split()))
 
 
-def wrap(text):
+def wrap(text, weak=WEAK):
     """Xuống dòng ở chỗ ngắt ý gần giữa, dòng dưới dài hơn chút thì đẹp hơn."""
     if len(text) <= WIDTH:
         return text
@@ -31,21 +33,21 @@ def wrap(text):
         if len(a) > WIDTH or len(b) > WIDTH:
             continue
         nxt = re.match(r'\w*', b).group().lower()
-        cost = abs(len(b) - len(a) - 3) - 14 * (a[-1] in ',.;:!?…') - 5 * (nxt in WEAK) + 6 * (a.split()[-1].lower() in WEAK)
+        cost = abs(len(b) - len(a) - 3) - 14 * (a[-1] in ',.;:!?…') - 5 * (nxt in weak) + 6 * (a.split()[-1].lower() in weak)
         if best is None or cost < best[0]:
             best = (cost, a + '\n' + b)
     return best[1] if best else text
 
 
-def pieces(text):
+def pieces(text, weak=WEAK):
     """Chia lời thành các mẩu vừa một khung phụ đề, cắt ở dấu câu trước, rồi tới liên từ."""
     limit = WIDTH * LINES - 4
     out = []
     for sent in re.findall(r'[^.!?…]+[.!?…]+["”’]?|[^.!?…]+$', text):
         sent = sent.strip()
-        while len(sent) > limit or (len(sent) > WIDTH and '\n' not in wrap(sent)):
+        while len(sent) > limit or (len(sent) > WIDTH and '\n' not in wrap(sent, weak)):
             cuts = [m.end() for m in re.finditer(r'[,;:] ', sent) if 14 <= m.end() <= limit and len(sent) - m.end() >= 8]
-            cuts = cuts or [m.start() + 1 for m in re.finditer(r' (?:%s)\b' % '|'.join(WEAK), sent)
+            cuts = cuts or [m.start() + 1 for m in re.finditer(r' (?:%s)\b' % '|'.join(sorted(weak)), sent)
                             if 18 <= m.start() <= limit and len(sent) - m.start() >= 10]
             cuts = cuts or [m.end() for m in re.finditer(' ', sent) if m.end() <= limit] or [limit]
             k = min(cuts, key=lambda c: abs(c - len(sent) / max(2, -(-len(sent) // limit))))
@@ -89,9 +91,9 @@ def _times(cue, parts, base):
 
 def entries(cue_sheet, base=Path('.')):
     """[(t0, t1, chữ)] đã giãn cho đủ đọc mà không chồng."""
-    rows = []
+    rows, weak = [], WEAK_EN if cue_sheet.get('lang') == 'en' else WEAK
     for cue in sorted(cue_sheet['dialogue'], key=lambda c: c['t']):
-        parts = pieces(clean(cue['text']))
+        parts = pieces(clean(cue['text']), weak)
         marks = _times(cue, parts, base)
         mine = []
         for i, p in enumerate(parts):
@@ -100,7 +102,7 @@ def entries(cue_sheet, base=Path('.')):
                 (a, b, u), (_, e, v) = mine[-2:]
                 both = f'{u} {v}'
                 if any(t1 - t0 < SHORTEST or len(t) > CPS * (t1 - t0) for t0, t1, t in mine[-2:]) \
-                        and (len(both) <= WIDTH or '\n' in wrap(both)):
+                        and (len(both) <= WIDTH or '\n' in wrap(both, weak)):
                     mine[-2:] = [[a, e, both]]
         rows += mine
     end = float(cue_sheet['duration'])
@@ -117,7 +119,7 @@ def entries(cue_sheet, base=Path('.')):
         if out and a - out[-1][1] < GAP:
             out[-1][1] = max(out[-1][0] + .3, a - GAP)
         out.append([a, min(b, end), text])
-    return [(a, b, t if '\n' in t else wrap(t)) for a, b, t in out]
+    return [(a, b, t if '\n' in t else wrap(t, weak)) for a, b, t in out]
 
 
 def stamp(t):

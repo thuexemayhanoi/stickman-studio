@@ -96,29 +96,31 @@ class Ear:
         from faster_whisper.tokenizer import Tokenizer
         folder = next(HOME.glob('models/whisper-*'))
         self.m = WhisperModel(str(folder), device='cpu', compute_type='int8', cpu_threads=THREADS)
-        self.tok = Tokenizer(self.m.hf_tokenizer, True, task='transcribe', language='vi')
+        self.tok = {q: Tokenizer(self.m.hf_tokenizer, True, task='transcribe', language=q) for q in ('vi', 'en')}
 
     def hear(self, job):
         import soxr
+        lang = job.get('lang', 'vi')
+        tok, clean = self.tok[lang], normalise if lang == 'vi' else (lambda q: q)
         x, sr = sf.read(job['wav'], dtype='float32')
         x = x.mean(axis=1) if x.ndim > 1 else x
         x = soxr.resample(x, sr, 16000)
         lead = 0.3
         x = np.concatenate([np.zeros(int(lead * 16000), np.float32), x, np.zeros(8000, np.float32)])
-        segs, _ = self.m.transcribe(x, language='vi', beam_size=1, vad_filter=False,
+        segs, _ = self.m.transcribe(x, language=lang, beam_size=1, vad_filter=False,
                                     condition_on_previous_text=False)
         heard = ' '.join(s.text.strip() for s in segs)
-        norm = normalise(job['text'])
+        norm = clean(job['text'])
         words = []
-        if len(x) < 29.5 * 16000:
+        if job.get('align', True) and len(x) < 29.5 * 16000:
             feats = self.m.feature_extractor(x)
             frames = feats.shape[-1]
             from faster_whisper.audio import pad_or_trim
             enc = self.m.encode(pad_or_trim(feats))
-            tokens = [t for t in self.tok.encode(' ' + norm) if t < self.tok.eot]
-            al = self.m.find_alignment(self.tok, [tokens], enc, min(frames, 3000))[0]
+            tokens = [t for t in tok.encode(' ' + norm) if t < tok.eot]
+            al = self.m.find_alignment(tok, [tokens], enc, min(frames, 3000))[0]
             words = [[round(w['start'] - lead, 3), round(w['end'] - lead, 3), w['word'].strip()] for w in al]
-        return {'heard': heard, 'norm': norm, 'heard_norm': normalise(heard) if heard else '', 'words': words}
+        return {'heard': heard, 'norm': norm, 'heard_norm': clean(heard) if heard else '', 'words': words}
 
 
 def main():
