@@ -1,0 +1,636 @@
+﻿kho,ma_cu,loai,ten,ket_luan,ma_hc_gan_nhat,ly_do,giay_phep,nguon
+Thể thao,CHAR-01,character,Copper,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CHAR-02,character,Glacier,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CHAR-03,character,Jade,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CHAR-04,character,Orchid,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CHAR-05,character,Scarlet,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CHAR-06,character,Lemon,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CHAR-07,character,Lilac,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CHAR-08,character,Snow,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CHAR-09,character,Mango,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CHAR-10,character,Mint,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CHAR-11,character,Petal,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CHAR-12,character,Indigo,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BG-01,background,Copper gym,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BG-02,background,Mint aircourt,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BG-03,background,Night ring,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BG-04,background,Paper stage,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BG-05,background,Violet hall,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BG-06,background,Hall of lamps,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BG-07,background,Harbor boards,cần nâng,HC-BG-009,cầu cảng thành bến Marseille nhiều lớp,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BG-08,background,Circuit park,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BG-09,background,Indigo arena,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BG-10,background,Terracotta deck,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BG-11,background,Blue gallery,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BG-12,background,Aurora dome,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CAM-01,camera,Establish,cần nâng,HC-CAM-018,"thêm trôi khẽ, 16:9",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CAM-02,camera,Follow left,cần nâng,HC-CAM-003,"đường cong tốc độ, 16:9",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CAM-03,camera,Follow right,làm mới,,khung dọc cho Shorts,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CAM-04,camera,Duo frame,làm mới,,khung dọc cho Shorts,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CAM-05,camera,Intimate,cần nâng,HC-CAM-001,"nhịp thở, 16:9",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CAM-06,camera,Close left,làm mới,,khung dọc cho Shorts,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CAM-07,camera,Close right,làm mới,,khung dọc cho Shorts,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CAM-08,camera,Lift,cần nâng,HC-CAM-004,"cẩu lên, 16:9",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CAM-09,camera,Settle,cần nâng,HC-CAM-005,"cẩu hạ, 16:9",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,CAM-10,camera,Portrait safety,làm mới,,khung dọc cho Shorts,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-01,vfx,Gold Contrail,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-02,vfx,Ice Contrail,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-03,vfx,Orchid Contrail,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-04,vfx,Mint Contrail,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-05,vfx,Moon Contrail,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-06,vfx,Gold Accent,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-07,vfx,Ice Accent,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-08,vfx,Orchid Accent,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-09,vfx,Mint Accent,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-10,vfx,Moon Accent,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-11,vfx,Gold Pulse,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-12,vfx,Ice Pulse,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-13,vfx,Orchid Pulse,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-14,vfx,Mint Pulse,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-15,vfx,Moon Pulse,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-16,vfx,Gold Blink,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-17,vfx,Ice Blink,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-18,vfx,Orchid Blink,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-19,vfx,Mint Blink,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-20,vfx,Moon Blink,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-21,vfx,Gold Confetti,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-22,vfx,Ice Confetti,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-23,vfx,Orchid Confetti,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-24,vfx,Mint Confetti,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,VFX-25,vfx,Moon Confetti,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-01,prop,Floor marker,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-02,prop,Bouncing foam cube,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-03,prop,Gym marker,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-04,prop,Step platform,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-05,prop,Foam rail,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-06,prop,Practice arch,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-07,prop,Circle mat,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-08,prop,Practice ribbon,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-09,prop,Starting gate,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-10,prop,Soft landing pad,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-11,prop,Clock token,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-12,prop,Foam hoop,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-13,prop,Distance marker,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-14,prop,Match lantern,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-15,prop,Spotlight puck,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-16,prop,Practice screen,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-17,prop,Foam balance marker,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-18,prop,Floor chevron,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-19,prop,Score flag,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,PROP-20,prop,Podium,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-01,basic_motion,Breathing arc: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-02,basic_motion,Breathing arc: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-01,sport_motion,Breathing arc: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-02,sport_motion,Breathing arc: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-03,sport_motion,Breathing arc: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-04,sport_motion,Breathing arc: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-03,basic_motion,Stage sway: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-04,basic_motion,Stage sway: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-05,sport_motion,Stage sway: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-06,sport_motion,Stage sway: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-07,sport_motion,Stage sway: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-08,sport_motion,Stage sway: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-05,basic_motion,Soft pulse: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-06,basic_motion,Soft pulse: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-09,sport_motion,Soft pulse: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-10,sport_motion,Soft pulse: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-11,sport_motion,Soft pulse: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-12,sport_motion,Soft pulse: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-07,basic_motion,Spring return: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-08,basic_motion,Spring return: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-13,sport_motion,Spring return: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-14,sport_motion,Spring return: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-15,sport_motion,Spring return: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-16,sport_motion,Spring return: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-09,basic_motion,Drift: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-10,basic_motion,Drift: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-17,sport_motion,Drift: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-18,sport_motion,Drift: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-19,sport_motion,Drift: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-20,sport_motion,Drift: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-11,basic_motion,Scissor walk: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-12,basic_motion,Scissor walk: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-21,sport_motion,Scissor walk: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-22,sport_motion,Scissor walk: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-23,sport_motion,Scissor walk: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-24,sport_motion,Scissor walk: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-13,basic_motion,Lantern reach: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-14,basic_motion,Lantern reach: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-25,sport_motion,Lantern reach: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-26,sport_motion,Lantern reach: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-27,sport_motion,Lantern reach: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-28,sport_motion,Lantern reach: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-15,basic_motion,Ribbon sweep: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-16,basic_motion,Ribbon sweep: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-29,sport_motion,Ribbon sweep: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-30,sport_motion,Ribbon sweep: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-31,sport_motion,Ribbon sweep: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-32,sport_motion,Ribbon sweep: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-17,basic_motion,Abstract leg fan: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-18,basic_motion,Abstract leg fan: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-33,sport_motion,Abstract leg fan: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-34,sport_motion,Abstract leg fan: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-35,sport_motion,Abstract leg fan: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-36,sport_motion,Abstract leg fan: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-19,basic_motion,Air arc: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-20,basic_motion,Air arc: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-37,sport_motion,Air arc: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-38,sport_motion,Air arc: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-39,sport_motion,Air arc: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-40,sport_motion,Air arc: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-21,basic_motion,Low silhouette: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-22,basic_motion,Low silhouette: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-41,sport_motion,Low silhouette: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-42,sport_motion,Low silhouette: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-43,sport_motion,Low silhouette: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-44,sport_motion,Low silhouette: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-23,basic_motion,Arch passage: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-24,basic_motion,Arch passage: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-45,sport_motion,Arch passage: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-46,sport_motion,Arch passage: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-47,sport_motion,Arch passage: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-48,sport_motion,Arch passage: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-25,basic_motion,Floating beat: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-26,basic_motion,Floating beat: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-49,sport_motion,Floating beat: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-50,sport_motion,Floating beat: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-51,sport_motion,Floating beat: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-52,sport_motion,Floating beat: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-27,basic_motion,Diagonal float: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-28,basic_motion,Diagonal float: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-53,sport_motion,Diagonal float: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-54,sport_motion,Diagonal float: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-55,sport_motion,Diagonal float: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-56,sport_motion,Diagonal float: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-29,basic_motion,Stage pivot: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-30,basic_motion,Stage pivot: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-57,sport_motion,Stage pivot: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-58,sport_motion,Stage pivot: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-59,sport_motion,Stage pivot: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-60,sport_motion,Stage pivot: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-31,basic_motion,Open spiral: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-32,basic_motion,Open spiral: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-61,sport_motion,Open spiral: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-62,sport_motion,Open spiral: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-63,sport_motion,Open spiral: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-64,sport_motion,Open spiral: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-33,basic_motion,Picture-frame stance: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-34,basic_motion,Picture-frame stance: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-65,sport_motion,Picture-frame stance: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-66,sport_motion,Picture-frame stance: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-67,sport_motion,Picture-frame stance: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-68,sport_motion,Picture-frame stance: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-35,basic_motion,Counterweight: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-36,basic_motion,Counterweight: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-69,sport_motion,Counterweight: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-70,sport_motion,Counterweight: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-71,sport_motion,Counterweight: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-72,sport_motion,Counterweight: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-37,basic_motion,Ribbon salute: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-38,basic_motion,Ribbon salute: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-73,sport_motion,Ribbon salute: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-74,sport_motion,Ribbon salute: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-75,sport_motion,Ribbon salute: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-76,sport_motion,Ribbon salute: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-39,basic_motion,Curtain bow: Amber syncopation,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,BASIC-40,basic_motion,Curtain bow: Mirror beat,làm mới,,"nhịp trình diễn sân khấu, không phải diễn xuất đời thường",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-77,sport_motion,Curtain bow: Amber syncopation,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-78,sport_motion,Curtain bow: Mirror beat,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-79,sport_motion,Curtain bow: Soft-focus reprise,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SPORT-80,sport_motion,Curtain bow: Late echo,làm mới,,"động tác thể thao/thi đấu, không dùng trong phim chính kịch",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-01,combo,Echo: Rising,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-02,combo,Orbit: Rising,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-03,combo,Rally: Rising,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-04,combo,Parade: Rising,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-05,combo,Kite: Rising,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-06,combo,Prism: Rising,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-07,combo,Echo: Crossing,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-08,combo,Orbit: Crossing,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-09,combo,Rally: Crossing,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-10,combo,Parade: Crossing,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-11,combo,Kite: Crossing,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-12,combo,Prism: Crossing,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-13,combo,Echo: Quiet,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-14,combo,Orbit: Quiet,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-15,combo,Rally: Quiet,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-16,combo,Parade: Quiet,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-17,combo,Kite: Quiet,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-18,combo,Prism: Quiet,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-19,combo,Echo: Reversed,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-20,combo,Orbit: Reversed,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-21,combo,Rally: Reversed,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-22,combo,Parade: Reversed,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-23,combo,Kite: Reversed,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-24,combo,Prism: Reversed,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-25,combo,Echo: Afterglow,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-26,combo,Orbit: Afterglow,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-27,combo,Rally: Afterglow,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-28,combo,Parade: Afterglow,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-29,combo,Kite: Afterglow,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,COMBO-30,combo,Prism: Afterglow,làm mới,,chuỗi động tác thi đấu,LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-01,sfx,Amber tap,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-02,sfx,Sea glass tap,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-03,sfx,Rose tap,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-04,sfx,Midnight tap,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-05,sfx,Pearl tap,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-06,sfx,Amber whoosh,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-07,sfx,Sea glass whoosh,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-08,sfx,Rose whoosh,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-09,sfx,Midnight whoosh,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-10,sfx,Pearl whoosh,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-11,sfx,Amber bell,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-12,sfx,Sea glass bell,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-13,sfx,Rose bell,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-14,sfx,Midnight bell,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-15,sfx,Pearl bell,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-16,sfx,Amber chime,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-17,sfx,Sea glass chime,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-18,sfx,Rose chime,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-19,sfx,Midnight chime,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-20,sfx,Pearl chime,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-21,sfx,Amber pulse,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-22,sfx,Sea glass pulse,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-23,sfx,Rose pulse,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-24,sfx,Midnight pulse,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-25,sfx,Pearl pulse,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-26,sfx,Amber brush,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-27,sfx,Sea glass brush,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-28,sfx,Rose brush,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-29,sfx,Midnight brush,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-30,sfx,Pearl brush,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-31,sfx,Amber tock,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-32,sfx,Sea glass tock,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-33,sfx,Rose tock,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-34,sfx,Midnight tock,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-35,sfx,Pearl tock,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-36,sfx,Amber step,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-37,sfx,Sea glass step,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-38,sfx,Rose step,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-39,sfx,Midnight step,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Thể thao,SFX-40,sfx,Pearl step,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/catalog.json
+Odd Gym 250,OG-CHAR-001,character,A / Copper,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-CHAR-002,character,B / Slate,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-BG-001,background,Phòng tập,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-BG-002,background,Phòng thí nghiệm đồ chơi,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-BG-003,background,Góc đồ dùng,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-BG-004,background,Sảnh sinh hoạt,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-BG-005,background,Sân thử thách mô hình,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-BG-006,background,Xưởng đồ chơi,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-BG-007,background,Bàn giải đố,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-BG-008,background,Phòng nhịp điệu,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-BG-009,background,Góc sáng tạo,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-BG-010,background,Góc nghỉ và trưng bày,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-001,prop,tạ tay,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-002,prop,thanh tạ,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-003,prop,đĩa tạ,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-004,prop,cột,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-005,prop,gương,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-006,prop,ghế,cần nâng,HC-PRP-032,ghế phòng tập thành ghế băng sân ga,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-007,prop,ghế tập,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-008,prop,máy chạy,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-009,prop,băng chuyền,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-010,prop,thảm,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-011,prop,mô hình nhỏ,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-012,prop,dây nhảy,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-013,prop,móc,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-014,prop,nơ,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-015,prop,khăn,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-016,prop,đối trọng,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-017,prop,bóng tập,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-018,prop,cọc tiêu,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-019,prop,đệm,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-020,prop,bình,cần nâng,HC-PRP-021,bình nhựa thành chum nước,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-021,prop,cốc,cần nâng,HC-PRP-009,cốc thành bát sắt nhà ăn,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-022,prop,chậu cây,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-023,prop,tủ,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-024,prop,cửa,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-025,prop,dây đàn hồi,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-026,prop,dụng cụ đồ chơi,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-027,prop,đồng hồ,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-028,prop,khối thử,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-029,prop,giày,cần nâng,HC-PRP-012,giày thể thao thành giày lính thợ há mõm,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-030,prop,phấn,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-031,prop,quạt,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-032,prop,xe đạp tập,cần nâng,HC-PRP-039,xe đạp tập thành xe đạp dựng tường,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-033,prop,găng,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-034,prop,tay cầm,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-035,prop,dây,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-036,prop,kệ,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-037,prop,giọt nước,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-038,prop,trục,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-039,prop,cờ,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-040,prop,bảng,cần nâng,HC-PRP-034,bảng tập thành bảng giờ tàu viết phấn,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-041,prop,vạch và dấu,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-042,prop,giỏ,cần nâng,HC-PRP-018,giỏ bóng thành giỏ tre có nắp,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-043,prop,lông vũ,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-044,prop,cân,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-045,prop,hộp,cần nâng,HC-PRP-006,hộp thành thùng gỗ đóng nan,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-046,prop,ô sàn,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-047,prop,tường đàn hồi,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-048,prop,giấy,cần nâng,HC-PRP-002,tờ giấy thành lá thư cầm tay,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-049,prop,phễu,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-050,prop,bóng,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-051,prop,chậu,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-052,prop,dấu chân,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-053,prop,bong bóng,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-054,prop,bóng bàn,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-055,prop,nam châm,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-056,prop,hình khối,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-057,prop,bi,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-058,prop,máy rung,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-059,prop,bản đồ giấy,cần nâng,HC-PRP-027,bản đồ giấy thành bản đồ tuyến tàu,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-060,prop,tam giác,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-061,prop,hình tròn,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-062,prop,bóng xốp,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-063,prop,chổi,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-064,prop,mũ,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-065,prop,bút chì,cần nâng,HC-PRP-035,bút chì thành hộp bút màu,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-066,prop,ba lô,cần nâng,HC-PRP-028,ba lô thành túi đồ nghề,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-067,prop,bọt biển,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-068,prop,giọt màu,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-069,prop,tất,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-070,prop,cục chặn,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-071,prop,ngăn kéo,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-072,prop,hộp băng,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-073,prop,tẩy,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-074,prop,bút,cần nâng,HC-PRP-003,bút hiện đại thành bút sắt,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-075,prop,lọ,cần nâng,HC-PRP-004,lọ thành lọ mực và con dấu,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-076,prop,lịch,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-077,prop,áo,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-078,prop,thước,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-079,prop,bức vẽ,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-080,prop,đèn pin,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-081,prop,công tắc,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-082,prop,cọ,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-083,prop,huy hiệu,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-084,prop,khung tranh,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-085,prop,nhãn,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-086,prop,cúp,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-087,prop,bục,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-088,prop,dấu tay,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-089,prop,hộp quà,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-090,prop,gậy mềm,cần nâng,HC-PRP-019,gậy mềm thành que gõ,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-091,prop,quai màu,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-092,prop,kèn,cần nâng,HC-PRP-010,kèn đồ chơi thành kèn bầu,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-093,prop,đèn nhỏ,cần nâng,HC-PRP-030,đèn nhỏ thành đèn khẩn cấp,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-094,prop,khăn giấy,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-095,prop,bàn,cần nâng,HC-PRP-001,bàn thành bàn viết có đèn dầu,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-096,prop,vòng nhỏ,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-097,prop,đèn,cần nâng,HC-PRP-020,đèn thành đèn đĩa dầu,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-098,prop,màn phản sáng,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-099,prop,ván,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-100,prop,bờ mô hình,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-101,prop,bậc,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-102,prop,khối xốp,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-103,prop,nút,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-104,prop,cổng,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-105,prop,mũi tên,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-106,prop,dốc,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-107,prop,chìa,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-108,prop,ổ đồ chơi,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-109,prop,con lăn,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-110,prop,hầm cong,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-111,prop,mảnh ghép,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-112,prop,bảng điều khiển,cần nâng,HC-BG-020,bảng điều khiển thành tủ dây,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-113,prop,máy,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-114,prop,robot,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-115,prop,ngăn bóng,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-116,prop,hộp snack mô hình,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-117,prop,bánh răng,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-118,prop,cẩu giấy,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-119,prop,đĩa quay,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-120,prop,xe đẩy,cần nâng,HC-PRP-023,xe đẩy thành xe kéo bánh gỗ,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-121,prop,ống giấy,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-122,prop,thang đồ chơi,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-123,prop,bánh,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-124,prop,biểu tượng,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-125,prop,bìa,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-126,prop,hình nhà,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-127,prop,lưới,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-128,prop,trống nhỏ,cần nâng,HC-PRP-024,trống nhỏ thành trống canh trên giá,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-129,prop,con lắc,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-130,prop,dấu nốt,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-131,prop,tam giác gõ,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-132,prop,quạt giấy,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-133,prop,hộp nhạc,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-134,prop,xu đồ chơi,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-135,prop,heo đất,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-136,prop,giấy hình động vật,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-137,prop,bánh mô hình,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-138,prop,tai nghe mô hình,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-139,prop,thuyền giấy,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-140,prop,sách,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-141,prop,kính,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-142,prop,cuộn nhãn,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-143,prop,giấy nhăn,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-144,prop,ruy băng,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-145,prop,sao giấy,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-146,prop,chim giấy,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-147,prop,xe buýt mô hình,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-148,prop,phong thư,cần nâng,HC-PRP-007,phong thư thành bao bưu,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-149,prop,diều giấy,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-PROP-150,prop,đèn giấy,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-001,motion,point,cần nâng,HC-MOT-030,"thêm chuẩn bị, vai và mắt",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-002,motion,reach,cần nâng,HC-MOT-028,thêm trọng lượng vật,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-003,motion,push,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-004,motion,pull,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-005,motion,lift,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-006,motion,carry,cần nâng,HC-MOT-011,thêm lực và nhịp thở,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-007,motion,shrug,cần nâng,HC-MOT-027,thêm bàn tay và đầu,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-008,motion,wave,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-009,motion,bow,cần nâng,HC-MOT-044,đổi sang lối chào từng thời kỳ,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-010,motion,sit,cần nâng,HC-MOT-005,thêm tay trên bàn,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-011,motion,squat,cần nâng,HC-MOT-007,thêm tì gối,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-012,motion,hop,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-013,motion,step-left,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-014,motion,step-right,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-015,motion,tiptoe,cần nâng,HC-MOT-023,khóa bàn chân,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-016,motion,stumble,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-017,motion,clap,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-018,motion,high-five,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-019,motion,look-down,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-020,motion,think,cần nâng,HC-MOT-032,thêm mắt dẫn đầu,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-021,motion,surprise,cần nâng,HC-MOT-059,chuyển sang biểu cảm giữ,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-022,motion,duck,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-023,motion,balance,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-024,motion,twist,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-MOT-025,motion,celebrate,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-001,vfx,ring,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-002,vfx,spark,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-003,vfx,dust,cần nâng,HC-VFX-001,thêm chiều sâu và ánh sáng,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-004,vfx,splash,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-005,vfx,speed-lines,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-006,vfx,trail,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-007,vfx,pop,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-008,vfx,glow,cần nâng,HC-VFX-028,quầng đèn điện ảnh,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-009,vfx,swirl,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-010,vfx,wave,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-011,vfx,drip,cần nâng,HC-VFX-018,giọt thành mực loang,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-012,vfx,ripple,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-013,vfx,freeze,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-014,vfx,focus,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-015,vfx,confetti,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-016,vfx,shadow,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-017,vfx,air-flow,cần nâng,HC-VFX-008,luồng khí thành gió cuốn lá,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-018,vfx,stretch,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-019,vfx,pulse,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-VFX-020,vfx,wipe,cần nâng,HC-VFX-030,xóa ngang thành sương lau khung,LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-001,sfx,tap-wood,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-002,sfx,tap-metal,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-003,sfx,tap-glass,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-004,sfx,tap-plastic,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-005,sfx,thud-soft,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-006,sfx,thud-heavy,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-007,sfx,clack,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-008,sfx,click,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-009,sfx,pop,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-010,sfx,boing,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-011,sfx,spring,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-012,sfx,whoosh,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-013,sfx,swipe,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-014,sfx,paper-rustle,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-015,sfx,fabric-rustle,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-016,sfx,footstep,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-017,sfx,slide,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-018,sfx,roll,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-019,sfx,squeak,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-020,sfx,creak,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-021,sfx,motor,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-022,sfx,gear,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-023,sfx,water-drop,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-024,sfx,water-splash,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-025,sfx,bubble,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-026,sfx,chime,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-027,sfx,bell,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-028,sfx,ping,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-029,sfx,ding,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-030,sfx,plink,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-031,sfx,clap,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-032,sfx,snap,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-033,sfx,drum-low,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-034,sfx,drum-high,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-035,sfx,tick,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-036,sfx,zip,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-037,sfx,unzip,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-038,sfx,pluck,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-039,sfx,rubber,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-040,sfx,bump,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-041,sfx,air,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-042,sfx,reveal,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym 250,OG-SFX-043,sfx,settle,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_250/catalog.json
+Odd Gym v2,OG-CHAR-003,character,Copper / front / neutral,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-004,character,Copper / front / happy,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-005,character,Copper / front / laugh,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-006,character,Copper / front / surprise,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-007,character,Copper / front / confused,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-008,character,Copper / front / sad,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-009,character,Copper / front / angry,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-010,character,Copper / front / tired,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-011,character,Copper / side / neutral,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-012,character,Copper / back / neutral,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-013,character,Slate / front / neutral,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-014,character,Slate / front / happy,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-015,character,Slate / front / laugh,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-016,character,Slate / front / surprise,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-017,character,Slate / front / confused,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-018,character,Slate / front / sad,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-019,character,Slate / front / angry,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-020,character,Slate / front / tired,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-021,character,Slate / side / neutral,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-CHAR-022,character,Slate / back / neutral,làm mới,,"phân biệt chủ yếu bằng màu, thiếu phục trang và dáng riêng",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-BG-011,background,Phòng tập / parallax,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-BG-012,background,Phòng thí nghiệm đồ chơi / parallax,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-BG-013,background,Góc đồ dùng / parallax,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-BG-014,background,Sảnh sinh hoạt / parallax,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-BG-015,background,Sân thử thách mô hình / parallax,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-BG-016,background,Xưởng đồ chơi / parallax,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-BG-017,background,Bàn giải đố / parallax,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-BG-018,background,Phòng nhịp điệu / parallax,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-BG-019,background,Góc sáng tạo / parallax,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-BG-020,background,Góc nghỉ và trưng bày / parallax,làm mới,,"sàn đấu/phòng tập khung dọc, sai thời kỳ và tỉ lệ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-151,prop,peg rail 1,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-152,prop,peg rail 2,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-153,prop,stacked trays 1,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-154,prop,stacked trays 2,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-155,prop,small pennant 1,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-156,prop,small pennant 2,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-157,prop,bolt tin 1,cần nâng,HC-PRP-005,hộp thiếc ốc thành hộp thiếc đựng thư,LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-158,prop,bolt tin 2,cần nâng,HC-PRP-005,hộp thiếc ốc thành hộp thiếc đựng thư,LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-159,prop,padded block 1,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-160,prop,padded block 2,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-161,prop,paper rosette 1,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-162,prop,paper rosette 2,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-163,prop,floor cones 1,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-164,prop,floor cones 2,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-165,prop,thread spool 1,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-166,prop,thread spool 2,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-167,prop,bunting 1,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-168,prop,bunting 2,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-169,prop,reed jar 1,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-170,prop,reed jar 2,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-171,prop,peg rack 1,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-172,prop,peg rack 2,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-173,prop,nested bowls 1,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-174,prop,nested bowls 2,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-175,prop,pull sled,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-176,prop,fabric strip,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-177,prop,folded paper,cần nâng,HC-PRP-002,giấy gấp thành lá thư,LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-PROP-178,prop,missing-corner tile,làm mới,,"đồ phòng tập/đồ chơi hiện đại, sai thời kỳ",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-MOT-026,motion,walk-cycle,cần nâng,HC-MOT-017,"khóa bàn chân, nhún hông",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-MOT-027,motion,run-cycle,cần nâng,HC-MOT-021,"khóa bàn chân, đổ thân",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-MOT-028,motion,jump,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-MOT-029,motion,fall-land,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-MOT-030,motion,throw,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-MOT-031,motion,catch,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-MOT-032,motion,turn-around,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-MOT-033,motion,idle-breathe,cần nâng,HC-MOT-016,thêm đổi trọng tâm,LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-MOT-034,motion,look-around,cần nâng,HC-MOT-040,mắt đi trước đầu,LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-MOT-035,motion,laugh,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-MOT-036,motion,sad,cần nâng,HC-MOT-054,nén cảm xúc thay vì diễn to,LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-MOT-037,motion,tired-pant,cần nâng,HC-MOT-001,thở mệt kín đáo,LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-MOT-038,motion,chase,làm mới,,"động tác hài/thể thao, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-MOT-039,motion,push-heavy,cần nâng,HC-MOT-025,đổi đẩy thành vác,LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-VFX-021,vfx,particle-burst,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-VFX-022,vfx,liquid-puddle,cần nâng,HC-VFX-021,vũng nước thành mực nuốt cảnh,LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-VFX-023,vfx,rope-spline,làm mới,,"hiệu ứng nhấn vui, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-044,sfx,mirror-metal-roll,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-045,sfx,mat-soft-fold,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-046,sfx,corner-boing,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-047,sfx,scale-balance-chime,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-048,sfx,broom-brush,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-049,sfx,paper-fold,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-050,sfx,box-latch,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-051,sfx,toy-wheel-snap,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-052,sfx,drum-deform-tap,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-053,sfx,water-leaf-tap,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-054,sfx,motor-hum,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-055,sfx,running-water,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-056,sfx,wind-draft,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-057,sfx,treadmill-belt,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-058,sfx,fan-whirr,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-059,sfx,gear-train,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-060,sfx,pump-cycle,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-061,sfx,pulley-rotation,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-062,sfx,rolling-bearings,cần nâng,,"âm đúng loại nhưng khô và ngắn, cần thân âm và không gian",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-063,sfx,bubble-stream,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-064,sfx,room-tone-01,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-065,sfx,room-tone-02,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-066,sfx,room-tone-03,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-067,sfx,room-tone-04,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-068,sfx,room-tone-05,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-069,sfx,room-tone-06,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-070,sfx,room-tone-07,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-071,sfx,room-tone-08,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-072,sfx,room-tone-09,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-073,sfx,room-tone-10,dùng lại,,"âm tự tạo, trung tính, phát lại nguyên dạng được; lõi hiện chưa gọi tới",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-074,sfx,wood-call,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-075,sfx,drum-answer,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-076,sfx,bench-four,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-077,sfx,glass-triples,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-078,sfx,offbeat-clap,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-079,sfx,brush-swing,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-080,sfx,gear-syncopation,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym v2,OG-SFX-081,sfx,quiet-finale,làm mới,,"âm nhấn kiểu Shorts, lệch giọng phim",LicenseRef-StudioOriginal,assets/odd_gym_v2/catalog.json
+Odd Gym cast,cast:coach,cast_rig,rig Odd Gym coach,cần nâng,historical/core/rig.py,"rig PIL 11 kênh; phim cần 40 kênh, 2.5D, khẩu hình và phục trang",LicenseRef-StudioOriginal,assets/odd_gym_cast/__init__.py
+Odd Gym cast,cast:pip,cast_rig,rig Odd Gym pip,cần nâng,historical/core/rig.py,"rig PIL 11 kênh; phim cần 40 kênh, 2.5D, khẩu hình và phục trang",LicenseRef-StudioOriginal,assets/odd_gym_cast/__init__.py
+Odd Gym cast,cast:robot,cast_rig,rig Odd Gym robot,cần nâng,historical/core/rig.py,"rig PIL 11 kênh; phim cần 40 kênh, 2.5D, khẩu hình và phục trang",LicenseRef-StudioOriginal,assets/odd_gym_cast/__init__.py

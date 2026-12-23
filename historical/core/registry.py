@@ -5,6 +5,7 @@
 
 Hàm được nạp từ historical/assets/<nhóm>/batch_*.py. Mã không bao giờ đổi nghĩa.
 """
+import ast
 import hashlib
 import importlib
 import re
@@ -111,6 +112,28 @@ def file_hash(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()[:16]
 
 
+@lru_cache(maxsize=None)
+def _pieces(path):
+    """Tách một file lô: {mã: chữ của riêng hàm đó}, và phần dùng chung (import, hàm phụ, _kit cùng thư mục)."""
+    text = Path(path).read_text()
+    own, common = {}, []
+    for node in ast.parse(text).body:
+        ids = [d.args[0].value for d in getattr(node, 'decorator_list', []) if isinstance(d, ast.Call) and getattr(d.func, 'id', getattr(d.func, 'attr', '')) == 'asset'
+               and d.args and isinstance(d.args[0], ast.Constant)]
+        start = min([node.lineno] + [d.lineno for d in getattr(node, 'decorator_list', [])]) - 1
+        part = '\n'.join(text.splitlines()[start:node.end_lineno])
+        if ids:
+            own.update(dict.fromkeys(ids, part))
+        elif not (isinstance(node, ast.Expr) and isinstance(node.value, ast.Constant)):
+            common.append(part)
+    common += [file_hash(q) for q in sorted(Path(path).parent.glob('_*.py')) if q.name != '__init__.py']
+    return own, hashlib.sha256('\n'.join(common).encode()).hexdigest()
+
+
 def fingerprint(ids):
-    """Dấu vân tay mã nguồn của các tài sản một cảnh dùng tới."""
-    return {i: file_hash(get(i).file) for i in sorted(ids)}
+    """Dấu vân tay mã nguồn từng tài sản: sửa một mã chỉ làm hết hạn cảnh dùng mã đó."""
+    out = {}
+    for i in sorted(ids):
+        own, common = _pieces(get(i).file)
+        out[i] = hashlib.sha256((own.get(i, '') + common).encode()).hexdigest()[:16]
+    return out

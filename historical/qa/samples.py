@@ -105,3 +105,16 @@ def vfx_dust(g, dur, w=1600, h=700, n=46):
     for _ in range(n):
         x, y, s, a, p = rnd.uniform(-w / 2, w / 2), rnd.uniform(-h, 0), rnd.uniform(1., 3.2), rnd.uniform(.12, .5), rnd.uniform(0, 6.28)
         g.ellipse(x + 26 * math.sin(g.t * .23 + p), y - (g.t * 9 * a) % h * .3, s, s, '#ffe9c4', outline=False, shade_k=0, alpha=a * (.6 + .4 * math.sin(g.t * .8 + p)))
+
+
+@asset('HC-VFX-902', 'Mẫu: chuyển cảnh gạt mềm', era='ALL', basis='mẫu kỹ thuật', tags=('transition',))
+def vfx_wipe(g, a, b, u):
+    import skia
+    g.c.drawImage(a, 0, 0)
+    x = -400 + u * 2320
+    if x > -400:
+        fade = skia.GradientShader.MakeLinear([(x, 0), (x + 400, 0)], [0xFF000000, 0x00000000])
+        g.c.saveLayer(None, None)
+        g.c.drawImage(b, 0, 0)
+        g.c.drawRect(skia.Rect.MakeWH(1920, 1080), skia.Paint(Shader=fade, BlendMode=skia.BlendMode.kDstIn))
+        g.c.restore()

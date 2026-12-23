@@ -74,8 +74,9 @@ def backdrop(bg_id, opts='{}'):
 class Scene:
     """Cảnh khai báo bằng dữ liệu thuần (to_json được) để băm và chỉ dựng lại phần thay đổi."""
 
-    def __init__(self, id, title='', bg=None, look='trung_tinh', bg_opts=None, look_opts=None):
-        self.d = dict(id=id, title=title, bg=bg, bg_opts=bg_opts or {}, look=look, look_opts=look_opts or {},
+    def __init__(self, id, title='', bg=None, look='trung_tinh', bg_opts=None, look_opts=None, space='room'):
+        """space: không gian vang của thoại (xem historical.audio.dsp.SPACES)."""
+        self.d = dict(id=id, title=title, space=space, bg=bg, bg_opts=bg_opts or {}, look=look, look_opts=look_opts or {},
                       cast={}, props=[], vfx=[], crowds=[], shots=[], amb=[], music=[], sfx=[], quiet=[], titles=[], into=None)
 
     def cast(self, key, chr, x, y=None, face=1, base=None, z=0., scale=1., hold=None, emo=None, vox=None, name=None, hidden=False):
@@ -208,19 +209,6 @@ class Compiled:
 
     def shot_at(self, t):
         return self.shots[max(0, bisect_right(self.starts, t + 1e-6) - 1)]
-
-    def cues(self):
-        """Đóng góp của cảnh vào cue sheet âm thanh (giây trong cảnh)."""
-        d = self.d
-
-        def span(q):
-            return self.when(q['t0']) if q['t0'] is not None else 0., self.when(q['t1']) if q['t1'] is not None else self.dur
-        return dict(
-            dur=self.dur,
-            dialogue=[dict(key=q['key'], t=q['t0'], t1=q['t1'], who=q['who'], text=q['text'], **{k: q[k] for k in ('gain', 'pan', 'space', 'tone') if k in q}) for q in self.lines],
-            sfx=self.sfx + [dict(id=q['id'], t=span(q)[0], dur=span(q)[1] - span(q)[0], gain=q['gain'], pan=0., amb=True, fade=q['fade']) for q in d['amb']],
-            music=[dict(id=q['id'], t0=span(q)[0], t1=span(q)[1], gain=q['gain'], fade_in=q['fade_in'], fade_out=q['fade_out']) for q in d['music']],
-            quiet=[[self.when(a), self.when(b)] for a, b in d['quiet']])
 
 
 class Actor:
@@ -796,7 +784,9 @@ def scene_hash(d, audio=None):
             spec = get(i)()
             extra |= {v for v in (spec.get('gait'),) if v}
     core = {n: file_hash(ROOT / 'core' / f'{n}.py') for n in CORE_FILES}
-    lines = {k: v for k, v in (audio or {}).items() if k.startswith(d['id'] + '.')}
+    lines = {k: dict(dur=v['dur'], track=v.get('track')) for k, v in (audio or {}).items() if k.startswith(d['id'] + '.')}
+    d = {k: v for k, v in d.items() if k not in ('amb', 'music', 'sfx', 'quiet', 'space', 'title', 'into')}
+    d['shots'] = [{k: v for k, v in q.items() if k not in ('sfx', 'note')} for q in d['shots']]
     visual = {i for i in ids | extra if i.split('-')[1] not in ('SFX', 'MUS', 'VOX')}
     blob = json.dumps([d, core, fingerprint(visual), lines], ensure_ascii=False, sort_keys=True, default=str)
     return hashlib.sha256(blob.encode()).hexdigest()

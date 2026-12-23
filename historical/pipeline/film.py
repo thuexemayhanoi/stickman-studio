@@ -1,0 +1,111 @@
+"""Phim = danh sách cảnh + giọng. Từ khai báo ra mốc thời gian tuyệt đối, bảng âm và phụ đề."""
+import importlib
+from dataclasses import dataclass, field
+
+from ..core import registry
+from ..core.stage import Compiled, line_key
+
+
+@dataclass
+class Film:
+    id: str                     # 'WW1-01'
+    title: str
+    era: str
+    scenes: list                # [Scene, ...]
+    voices: dict = field(default_factory=dict)      # {'KE': 'HC-VOX-..'} người nói không có hình
+    chapters: list = field(default_factory=list)    # [(tên, [mã cảnh, ...])], bỏ trống = một chương
+    notice: str = ''            # dòng ghi hư cấu
+    names: dict = field(default_factory=dict)       # {'KE': 'Người kể'} tên hiện trong phụ đề
+
+
+def load(name):
+    """'WW1-01' -> historical/trials/ww1_01.py: film()"""
+    return importlib.import_module('historical.trials.' + name.lower().replace('-', '_')).film()
+
+
+def speech(film):
+    """Danh sách câu cho tts.synth."""
+    out = []
+    for sc in film.scenes:
+        for i, shot in enumerate(sc.d['shots']):
+            for j, ln in enumerate(shot['lines']):
+                who = ln['who']
+                vox = ln.get('vox') or (sc.d['cast'].get(who) or {}).get('vox') or film.voices.get(who)
+                if not vox:
+                    raise ValueError(f"{sc.d['id']}: {who} chưa có giọng")
+                out.append(dict(key=line_key(sc.d['id'], i, j), speaker=who, vox=vox, text=ln['text'],
+                                **{k: ln[k] for k in ('tone', 'say', 'take') if k in ln}))
+    return out
+
+
+class Timeline:
+    """Đặt các cảnh lên trục thời gian phim. Chuyển cảnh chồng `dur` giây cuối cảnh trước lên đầu cảnh sau."""
+
+    def __init__(self, film, audio):
+        self.film, self.audio = film, audio
+        self.comps = [Compiled(sc.d, audio) for sc in film.scenes]
+        self.segments, self.starts, t = [], [], 0.
+        for i, c in enumerate(self.comps):
+            fx = film.scenes[i - 1].d['into'] if i else None
+            head = round(fx['dur'] * 24) / 24 if fx else 0.
+            t -= head
+            self.starts.append(t)
+            nxt = c.d['into'] if i + 1 < len(self.comps) else None
+            tail = round(nxt['dur'] * 24) / 24 if nxt else 0.
+            if head + tail > c.dur - .5:
+                raise ValueError(f"{c.d['id']}: cảnh ngắn hơn hai chuyển cảnh")
+            self.segments.append(dict(kind='scene', i=i, t0=head, t1=c.dur - tail, at=t + head))
+            if nxt:
+                self.segments.append(dict(kind='into', i=i, fx=nxt['id'], dur=tail, at=t + c.dur - tail))
+            t += c.dur
+        self.dur = t
+        self.frames = sum(round((s['t1'] - s['t0'] if s['kind'] == 'scene' else s['dur']) * 24) for s in self.segments)
+
+    def problems(self):
+        """Lỗi dàn thời gian mà mắt khó thấy: thoại rơi vào chuyển cảnh, câu quá sát mép."""
+        out = []
+        for i, c in enumerate(self.comps):
+            seg = next(s for s in self.segments if s['kind'] == 'scene' and s['i'] == i)
+            for ln in c.lines:
+                if ln['t0'] < seg['t0'] - .05 or ln['t1'] > seg['t1'] + .15:
+                    out.append(f"{ln['key']}: thoại chồng chuyển cảnh")
+        return out
+
+    def scene_of(self, t):
+        i = max((k for k, s in enumerate(self.starts) if s <= t + 1e-6), default=0)
+        return i, t - self.starts[i]
+
+    def cues(self, wavs):
+        """Bảng âm toàn phim cho historical.audio.mix.build."""
+        q = dict(id=self.film.id, title=self.film.title, fps=24, duration=round(self.dur, 4), dialogue=[], music=[], sfx=[], quiet=[])
+        for i, (c, at) in enumerate(zip(self.comps, self.starts)):
+            d, end = c.d, c.dur
+            for ln in c.lines:
+                w = wavs[ln['key']]
+                space = ln.get('space') or ('narrator' if ln['who'] == 'KE' else d['space'])
+                q['dialogue'].append(dict(key=ln['key'], t=round(at + ln['t0'], 4), wav=w['wav'], dur=w['dur'], speaker=self.name(d, ln['who']), who=ln['who'], text=ln['text'],
+                                          gain=ln.get('gain', 0.), pan=ln.get('pan', 0.), space=space))
+            for m in d['music']:
+                q['music'].append(dict(id=m['id'], t0=round(at + c.when(m['t0'] or 0.), 4), t1=round(at + (c.when(m['t1']) if m['t1'] is not None else end), 4),
+                                       gain=m['gain'], fade_in=m['fade_in'], fade_out=m['fade_out']))
+            for a in d['amb']:
+                t0, t1 = c.when(a['t0'] or 0.), c.when(a['t1']) if a['t1'] is not None else end
+                q['sfx'].append(dict(id=a['id'], t=round(at + t0, 4), dur=round(t1 - t0, 4), gain=a['gain'], pan=0., fade=a['fade'], bed=True))
+            for s in c.sfx:
+                q['sfx'].append(dict(id=s['id'], t=round(at + s['t'], 4), gain=s['gain'], pan=s['pan'], **({'dur': s['dur']} if s['dur'] else {})))
+            q['quiet'] += [[round(at + c.when(a), 4), round(at + c.when(b), 4)] for a, b in d['quiet']]
+        for k in ('dialogue', 'sfx'):
+            q[k].sort(key=lambda e: e['t'])
+        q['music'].sort(key=lambda e: e['t0'])
+        return q
+
+    def name(self, d, who):
+        return self.film.names.get(who) or (d['cast'].get(who) or {}).get('name') or who
+
+    def assets(self):
+        from ..core.stage import asset_ids
+        ids = set().union(*(asset_ids(c.d) for c in self.comps)) | set(self.film.voices.values())
+        for i in list(ids):
+            if i.split('-')[1] == 'CHR' and registry.get(i)().get('gait'):
+                ids.add(registry.get(i)()['gait'])
+        return sorted(ids)
