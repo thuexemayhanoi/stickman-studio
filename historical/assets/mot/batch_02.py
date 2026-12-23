@@ -11,6 +11,7 @@ Cách dùng cho đạo diễn (số đo theo H, người chuẩn cao 330 px):
 - 043 dùng tay xa, tự bước lên nửa bước. Mặc định: vai người ĐỨNG cách 200 px (quay mặt lại hay quay lưng đều được, quay lưng thì 190 px).
     Người kia thấp hơn thì gọi kèm lệnh 'set' cùng giây để hạ tay, opt dict(dur=3.2):
     ngồi nền 006 cách 200 px: {'fx': .51, 'fy': .57} | quỳ nền 008 cách 180 px: {'fx': .52, 'fy': .41, 'lean': 12, 'bend': 10}
+    Tầm với tính theo H của người đặt tay. Người thấp, lưng còng an ủi người cao hơn (003 sau lưng 001): đứng cách 155–160 px, 'set' {'fy': .80} sau cử chỉ .25 s, opt dict(dur=2.5).
     Gần hơn 170 px thì cánh tay che mặt người ngồi/quỳ. Người đặt tay phải có z cao hơn người kia thì bàn tay mới hiện.
 - 047 đi từ nền đứng sang nền 013: bật nền 013 và vật cầm HC-PRP-026 ở giây `hit`; cuối clip trùng tay với 013.
 - 049 miệng đấu thóc: tâm (.17, .60) H trước người đứng.
