@@ -4,10 +4,12 @@ Cuộc vây Hàm Đan 259–257 TCN và nạn đói là có thật (Sử ký, qu
 """
 from ..core.stage import Scene
 from ..pipeline.film import Film
+from .blocking import tay
 from .sound import A, M, S
 
 MAC, LUU, TAO, HUA, KHUYEN, DO = (f'HC-CHR-0{n}' for n in range(16, 22))
 DAN = [f'HC-CHR-0{n}' for n in range(22, 27)]
+NEN = [DAN[0], DAN[3], DAN[4], 'HC-CHR-027', 'HC-CHR-029', 'HC-CHR-030']             # người trong đám đông: không trùng mẫu với hai người có tên trong hàng (DAN[1], DAN[2])
 V = dict(MAC='HC-VOX-005', LUU='HC-VOX-006', TAO='HC-VOX-007', HUA='HC-VOX-008', KHUYEN='HC-VOX-018', NAM='HC-VOX-021', NU='HC-VOX-022')
 
 
@@ -15,13 +17,13 @@ CAN = dict(x=960, y=540, depth=2.)                                       # đạ
 THE_CU, THE_MOI = dict(khia=3), dict(khia=3, sau=1.)                     # thẻ ba trăm; thẻ ba nghìn có thêm khía cuối lỡ tay
 
 
-def hang(s, n=7, seed=3, emo=None, bases=('HC-MOT-010', 'HC-MOT-003', 'HC-MOT-001'), look=None, x1=560, nam=True, nu=True, noi='HC-MOT-010'):
+def hang(s, n=7, seed=3, emo=None, bases=('HC-MOT-010', 'HC-MOT-003', 'HC-MOT-001'), look=None, x1=520, nam=True, nen=NEN, nu=True, noi='HC-MOT-010'):
     """Hàng chờ thóc: đám đông ở đuôi hàng, hai người có mặt có tên ngay sau vai chính để phản ứng và nói thay cả hàng."""
     if nu:
         s.cast('NU', DAN[1], x='cong-452', face=1, base=noi, vox=V['NU'], name='Người trong hàng', z=-4, emo=emo)
     if nam:
         s.cast('NAM', DAN[2], x='cong-612', face=1, base=noi, vox=V['NAM'], name='Người trong hàng', z=-6, emo=emo)
-    return s.crowd(DAN, n, -60, x1, 868, 902, list(bases), faces=1, seed=seed, s0=.94, s1=1.02, dim=.14, emo=emo, look=look)
+    return s.crowd(nen, n, -60, x1, 868, 902, list(bases), faces=1, seed=seed, s0=.94, s1=1.02, dim=.14, emo=emo, look=look)
 
 
 def cho_kho():
@@ -30,11 +32,11 @@ def cho_kho():
     s.cast('TAO', TAO, x='cong-205', face=1, base='HC-MOT-010', vox=V['TAO'], name='Bé Tảo', hold={'n': 'HC-PRP-019'}, z=6)
     s.cast('MAC', MAC, x='cong+190', face=-1, base='HC-MOT-011', vox=V['MAC'], name='Mặc', emo='HC-MOT-056', hidden=True)
     s.prop('HC-PRP-013', 'the', 560, z=-20, **THE_CU)
-    hang(s, emo='HC-MOT-060')
+    hang(s, emo='HC-MOT-060', nen=NEN[:4] + NEN[5:])
     s.vfx('HC-VFX-002', 960, 890, z=40).vfx('HC-VFX-003', 0, 0, screen=True, z=70)
     s.shot('WS', on=['LUU', 'TAO'], cam='HC-CAM-005', dur=8.4, lines=[('KE', 'Năm 259 trước Công nguyên, quân Tần vây Hàm Đan. Trong thành, sáng nào cũng có một hàng người đứng chờ thóc.', dict(wait=1.2))])
     s.text('THẺ TRE THÀNH HÀM ĐAN', .7, 'S1-.3', x=100, y=156, size=122, spacing=5, c='#fff3d6', align='left', plate=1.)
-    s.text('Kinh thành nước Triệu, năm 259 trước Công nguyên', 1.5, 'S1-.3', x=104, y=248, size=80, c='#fff3d6', align='left')
+    s.text('Nước Triệu, năm 259 trước Công nguyên · chuyện hư cấu', 1.5, 'S1-.3', x=104, y=248, size=76, c='#fff3d6', align='left')
     s.shot('MS', on=['NAM', 'NU'], cam='HC-CAM-018', dx=-70, dur=4.6, lines=[('NAM', 'Sao hôm nay mở cửa muộn thế? Hết thóc rồi à?', dict(take=1, wait=.5))],
            do=[(.1, 'NAM', 'gesture', 'HC-MOT-039'), ('L0+.6', 'NAM', 'look', 'NU'), ('L0+.9', 'NU', 'face', -1), ('L0+1.2', 'NU', 'look', 'NAM'), ('L0+1.5', 'NU', 'gesture', 'HC-MOT-037')])
     s.shot('MS', on=['LUU', 'TAO'], lines=[('TAO', 'Bà ơi, người ta bảo số trên thẻ là số thóc. Thế số nào là số người?', dict(wait=.2)), ('LUU', 'Số người thì khỏi ghi. Cứ ngoái lại mà đếm.', dict(wait=.4))],
@@ -52,7 +54,7 @@ def tieng_vang():
     s.cast('MAC', MAC, x='giua+620', face=-1, base='HC-MOT-011', vox=V['MAC'], name='Mặc', emo='HC-MOT-056')
     s.prop('HC-PRP-015', 'giua+470', z=-30, scale=.95)
     s.vfx('HC-VFX-001', 1180, 890, z=-30, strength=.45)
-    s.shot('WS', on=['HUA', 'MAC'], dur=6.2, cam='HC-CAM-018', do=[(.3, 'MAC', 'move', 'bac+350'), (1.2, 'HUA', 'look', 'MAC'), (4.6, 'MAC', 'gesture', 'HC-MOT-039')], sfx=[(.4, S['chan_da'], 2)])
+    s.shot('WS', on=['HUA', 'MAC'], dur=6.2, cam='HC-CAM-018', do=[(.3, 'MAC', 'move', 'bac+350', dict(dur=5.4)), (1.2, 'HUA', 'look', 'MAC'), (5.4, 'MAC', 'gesture', 'HC-MOT-039')], sfx=[(1.08, S['chan_da'], 2), (3.48, S['chan_da'], 1)])
     s.shot('MCU', on='HUA', lines=[('HUA', 'Cậu nghe thấy gì?', dict(take=5))], over='MAC', do=[(0, 'HUA', 'look', 'MAC')])
     s.shot('CU', on='MAC', lines=[('MAC', 'Dạ, tiếng chân con.', dict(take=2, wait=.5))], over='HUA', post=.7, do=[(0, 'MAC', 'look', (1200, 1000)), ('L0', 'MAC', 'look', 'HUA')])
     s.shot('MCU', on='HUA', lines=[('HUA', 'Ta nghe thấy ba trăm thạch. Tháng trước, đi ở đây không có tiếng vang.')], cam='HC-CAM-018', dx=-185,
@@ -90,7 +92,7 @@ def ba_nghin():
     s.cast('TAO', TAO, x='cong-205', face=1, base='HC-MOT-010', vox=V['TAO'], name='Bé Tảo', hold={'n': 'HC-PRP-019'}, z=6)
     s.cast('MAC', MAC, x='cong+90', face=-1, base='HC-MOT-002', vox=V['MAC'], name='Mặc', emo='HC-MOT-056')
     s.prop('HC-PRP-013', 'the', 560, z=-20, **THE_MOI)
-    hang(s, 6, 8, look=[1250, 500], emo='HC-MOT-060', noi='HC-MOT-003', x1=400)
+    hang(s, 5, 8, look=[1250, 500], emo='HC-MOT-060', noi='HC-MOT-003', x1=380, nen=NEN[1:])
     s.cast('ONG', DAN[0], x='cong-790', face=1, base='HC-MOT-004', name='Ông lão', z=-8, emo='HC-MOT-060')
     s.shot('AT', at=('the', 630, 2.75), dur=2.8, cam='HC-CAM-011', do=[(0, 'NU', 'hide'), ('E', 'NU', 'show')], sfx=[(.2, S['the_tre'], 2)])
     s.shot('MS', on=['ONG', 'NU'], dur=5.4, lines=[('NU', 'Ba nghìn! Còn những ba nghìn!', dict(take=3, wait=.7))], cam='HC-CAM-018', dx=-50,             # tin truyền dọc hàng, từng cái lưng thẳng dậy
@@ -100,7 +102,7 @@ def ba_nghin():
     s.shot('MS', on=['TAO', 'MAC'], lines=[('TAO', 'Ba nghìn là bao nhiêu hả chú?', dict(wait=.2)), ('MAC', 'Là... đếm tới mùa xuân cũng chưa hết.', dict(take=1, wait=.5))], cam='HC-CAM-018', dx=60,
            do=[(0, 'TAO', 'look', 'MAC'), (0, 'MAC', 'look', 'TAO'), ('L1-.2', 'MAC', 'gesture', 'HC-MOT-027'), ('L1e-.6', 'MAC', 'look', (900, 1000)), ('L1e-.4', 'TAO', 'gesture', 'HC-MOT-038')])
     s.shot('MS', on=['LUU', 'MAC'], lines=[('LUU', 'Khắc đẹp đấy. Khía cuối hơi sâu tay.', dict(wait=.8))], cam='HC-CAM-001', dx=90,
-           do=[(0, 'LUU', 'look', (1165, 640)), (0, 'MAC', 'look', 'LUU'), ('L0+1.', 'LUU', 'set', dict(nw=1., nx=.40, ny=.86, hn='point'), dict(dur=2.3, fade=.45)), ('L0e-.2', 'LUU', 'look', 'MAC'), ('L0e-.3', 'MAC', 'emo', 'HC-MOT-057'), ('L0e-.3', 'MAC', 'set', dict(mouth=0.)), ('L0e+.5', 'MAC', 'look', (900, 1000)), ('L0e+.3', 'LUU', 'emo', 'HC-MOT-052')], post=1.6)
+           do=[(0, 'LUU', 'look', (1165, 640)), (0, 'MAC', 'look', 'LUU'), ('L0+1.', 'LUU', 'set', dict(fw=1., fx=.44, fy=.80, hf='point', lean=4.), dict(dur=2.3, fade=.45)), ('L0e-.2', 'LUU', 'look', 'MAC'), ('L0e-.3', 'MAC', 'emo', 'HC-MOT-057'), ('L0e-.3', 'MAC', 'set', dict(mouth=0.)), ('L0e+.5', 'MAC', 'look', (900, 1000)), ('L0e+.3', 'LUU', 'emo', 'HC-MOT-052')], post=1.6)
     s.amb(A['dam_dong'], -2).amb(A['chim_som'], -2)
     s.music(M['cq_hang'], -2, fade_in=.8, fade_out=1.5)
     return s
@@ -109,7 +111,7 @@ def ba_nghin():
 def hai_cai_bat():
     s = Scene('S5', 'Bát úp', bg='HC-BG-017', look='cq_dem_vay', space='room', bg_opts=dict(mam=False))
     s.cast('LUU', LUU, x='chieu-120', face=1, base='HC-MOT-009', vox=V['LUU'], name='Bà Lựu')
-    s.cast('TAO', TAO, x='chieu+240', face=-1, base='HC-MOT-009', vox=V['TAO'], name='Bé Tảo')
+    s.cast('TAO', TAO, x='chieu+212', face=-1, base='HC-MOT-009', vox=V['TAO'], name='Bé Tảo')
     s.prop('HC-PRP-022', 'chieu+62', 893, z=30, kieu='mam')
     s.shot('AT', at=(905, 765, 2.7), cam='HC-CAM-001', lines=[('TAO', 'Bát này của ai mà úp thế bà?', dict(take=1, wait=1.))],
            do=[(0, 'TAO', 'look', (912, 900)), ('L0', 'TAO', 'gesture', 'HC-MOT-030'), ('L0e-.7', 'TAO', 'look', 'LUU'), (0, 'LUU', 'look', 'TAO'), ('L0e-.3', 'LUU', 'look', (912, 900))], post=.4)
@@ -117,7 +119,7 @@ def hai_cai_bat():
     s.shot('CU', on='LUU', cam='HC-CAM-018', lines=[('LUU', 'Của thằng Thạch. Nó đi Trường Bình.', dict(tone='khẽ', wait=.4))], do=[(0, 'LUU', 'emo', 'HC-MOT-054'), (0, 'LUU', 'look', (1100, 1000))], post=.8)
     s.shot('MCU', on='TAO', cam='HC-CAM-018', dx=190, lines=[('TAO', 'Bao giờ anh ấy về?', dict(tone='khẽ', wait=.3))], do=[(0, 'TAO', 'look', 'LUU')])
     s.shot('AT', at=(900, 770, 2.9), lines=[('LUU', 'Về muộn thì bát úp cho khỏi bụi. Cháu ăn đi, đừng nói chuyện với bát.', dict(wait=1.))], cam='HC-CAM-018', post=1.4,
-           do=[(0, 'LUU', 'look', (912, 900)), ('L0+.9', 'LUU', 'look', 'TAO'), ('L0+1.', 'LUU', 'emo', 'HC-MOT-062'), ('L0+2.1', 'LUU', 'gesture', 'HC-MOT-028'), ('L0e-1.4', 'TAO', 'gesture', 'HC-MOT-038'), ('L0e+.1', 'TAO', 'look', (970, 960)), ('L0e+.5', 'LUU', 'look', (912, 900))])
+           do=[(0, 'LUU', 'look', (912, 900)), ('L0+.9', 'LUU', 'look', 'TAO'), ('L0+1.', 'LUU', 'emo', 'HC-MOT-062'), ('L0+2.1', 'LUU', 'gesture', 'HC-MOT-028'), ('L0e-1.4', 'TAO', 'gesture', 'HC-MOT-038'), ('L0e-.2', 'TAO', 'set', dict(tay(TAO, 1062, -1, ('f', 992, 850), ('n', 1000, 860)), hf='flat', hn='flat', lean=12.), dict(dur=4., fade=.7)), ('L0e+.1', 'TAO', 'look', (985, 870)), ('L0e+.5', 'LUU', 'look', (912, 900))])
     s.amb(A['dem_vay'], -2)
     s.quiet('S1', 'S3')
     return s
@@ -144,17 +146,20 @@ def kho_rong():
     s.cast('MAC', MAC, x='cong+225', face=-1, base='HC-MOT-002', vox=V['MAC'], name='Mặc', emo='HC-MOT-056')
     s.cast('KHUYEN', KHUYEN, x='cong-215', face=1, base='HC-MOT-003', vox=V['KHUYEN'], name='Khuyển', z=12, emo='HC-MOT-058')
     s.prop('HC-PRP-013', 'the', 560, z=-20, **THE_MOI)
-    hang(s, 7, 9, look='KHUYEN', nu=False, x1=590)
+    hang(s, 5, 9, look='KHUYEN', nu=False, x1=540)
     s.shot('MLS', on='KHUYEN', follow=True, lines=[('KHUYEN', 'Cái kho này rỗng rồi! Tôi ngủ sát vách, tôi nghe nó kêu!', dict(take=1, tone='gọi to', wait=.4))], cam='HC-CAM-018',
            do=[(0, 'KHUYEN', 'base', 'HC-MOT-016'), (.1, 'KHUYEN', 'move', 'cong-70'), ('L0+.3', 'KHUYEN', 'gesture', 'HC-MOT-030'), ('L0+2.1', 'KHUYEN', 'face', -1), ('L0+2.1', 'KHUYEN', 'look', 'LUU'), ('L0+2.3', 'KHUYEN', 'gesture', 'HC-MOT-027')])
     s.shot('MCU', on='KHUYEN', cam='HC-CAM-018', dx=80, lines=[('KHUYEN', 'Thằng này nó bịp cả phố!', dict(take=2, tone='gọi to'))], do=[(0, 'KHUYEN', 'face', 1), (0, 'KHUYEN', 'look', 'MAC'), ('L0', 'KHUYEN', 'gesture', 'HC-MOT-030')], post=.2)
-    s.shot('WS', on=['LUU', 'MAC'], dur=3.8, cam='HC-CAM-018', do=[(0, 'MAC', 'emo', 'HC-MOT-057'), (0, 'MAC', 'set', dict(mouth=0.)), (.2, 'MAC', 'gesture', 'HC-MOT-048'), (.5, 'KHUYEN', 'base', 'HC-MOT-002'), (1., 'TAO', 'look', 'LUU'), (1.7, 'LUU', 'gesture', 'HC-MOT-039'), (2.4, 'MAC', 'look', (900, 1000))])
+    s.shot('WS', on=['LUU', 'MAC'], dur=3.8, cam='HC-CAM-018', do=[(0, 'MAC', 'emo', 'HC-MOT-057'), (0, 'MAC', 'set', dict(mouth=0.)), (.2, 'MAC', 'gesture', 'HC-MOT-048'), (1., 'TAO', 'look', 'LUU'), (1.7, 'LUU', 'gesture', 'HC-MOT-039'), (2.4, 'MAC', 'look', (900, 1000))])
     s.shot('MCU', on='LUU', cam='HC-CAM-018', dx=290, lines=[('LUU', 'Rỗng thì sáng nào cậu cũng dậy sớm đứng đây làm gì? Ngắm nó à?', dict(wait=.2))], do=[(0, 'KHUYEN', 'face', -1), (0, 'LUU', 'look', 'KHUYEN'), ('L0+1.8', 'LUU', 'gesture', 'HC-MOT-027'), ('L0+2', 'LUU', 'emo', 'HC-MOT-052')])
-    s.shot('MCU', on='KHUYEN', cam='HC-CAM-018', dx=60, lines=[('KHUYEN', 'Tôi... tôi đứng cho ấm.', dict(tone='khẽ', wait=.4))], do=[(0, 'KHUYEN', 'look', (900, 1000)), (0, 'KHUYEN', 'base', 'HC-MOT-003'), ('L0', 'KHUYEN', 'emo', 'HC-MOT-056'), ('L0+.8', 'KHUYEN', 'look', 'LUU')])
+    s.shot('MCU', on='KHUYEN', cam='HC-CAM-018', dx=60, lines=[('KHUYEN', 'Tôi... tôi đứng cho ấm.', dict(tone='khẽ', wait=.4))], do=[(0, 'KHUYEN', 'look', (900, 1000)), (0, 'KHUYEN', 'base', 'HC-MOT-011'), (0, 'KHUYEN', 'set', dict(shrug=.75, bend=9., head=6.), dict(dur=30., fade=.4)), ('L0', 'KHUYEN', 'emo', 'HC-MOT-056'), ('L0+.8', 'KHUYEN', 'look', 'LUU')])
     s.shot('MS', on=['LUU', 'KHUYEN'], cam='HC-CAM-018', dx=60, lines=[('LUU', 'Ừ. Thế thì xích vào, chừa chỗ cho người khác ấm với.')], do=[('L0+.5', 'LUU', 'gesture', 'HC-MOT-028'), ('L0e-.6', 'KHUYEN', 'move', 'cong-185'), ('L0e+.2', 'KHUYEN', 'emo', 'HC-MOT-052'), ('L0e+.5', 'KHUYEN', 'face', 1)], sfx=[('L0e+.2', S['cuoi_dam'], -3)], post=2.)
     s.amb(A['dam_dong'], -2, t1='S2').amb(A['chim_som'], -2)
     s.quiet('S2', 'S3')
-    return s.into('HC-VFX-030', 1.5)
+    return s.into('HC-VFX-029', 1.8)
+
+
+DAT_TAY = dict(tay(LUU, 1144, 1, ('f', 1267, 838)), hf='flat', lean=7., bend=4., lookx=.9)      # bàn tay bà Lựu úp lên tay Mặc đang giữ tấm thẻ
 
 
 def thu_that():
@@ -162,19 +167,19 @@ def thu_that():
     s.cast('MAC', MAC, x='cong+40', face=-1, base='HC-MOT-008', vox=V['MAC'], name='Mặc', hold={'n': ('HC-PRP-017', THE_MOI)}, emo='HC-MOT-054')
     s.cast('LUU', LUU, x='cong-330', face=1, base='HC-MOT-010', vox=V['LUU'], name='Bà Lựu')
     s.cast('TAO', TAO, x='cong-470', face=1, base='HC-MOT-010', vox=V['TAO'], name='Bé Tảo', hold={'n': 'HC-PRP-019'}, z=6)
-    hang(s, 8, 15, emo='HC-MOT-062', look='MAC', nu=False)
+    hang(s, 6, 15, emo='HC-MOT-062', look='MAC', nu=False)
     s.vfx('HC-VFX-003', 0, 0, screen=True, z=70)
     s.shot('MLS', on=['MAC', 'LUU'], lines=[('MAC', 'Hết rồi. Kho hết thóc rồi.', dict(wait=1.2, tone='buồn'))], cam='HC-CAM-018')
     s.shot('MCU', on='MAC', lines=[('MAC', 'Những số con treo... con bịa ra cả. Từ hôm đầu tiên.', dict(tone='buồn', wait=.3))], do=[(0, 'MAC', 'look', (900, 950)), ('L0e-.5', 'MAC', 'emo', 'HC-MOT-055'), ('L0e+.1', 'MAC', 'set', dict(neck=16, head=9, shrug=.55), dict(dur=3., fade=.7))], cam='HC-CAM-018', dx=150, post=1.6)
     s.shot('MS', on=['LUU', 'MAC'], lines=[('LUU', 'Cả phường biết rồi. Biết từ hôm cậu khắc cái khía sâu tay.', dict(take=2, wait=2.3))], cam='HC-CAM-018',
-           do=[(.1, 'LUU', 'move', 'cong-142'), (1.6, 'LUU', 'base', 'HC-MOT-008', dict(fade=1.1)), ('L0+.2', 'LUU', 'set', dict(fw=1., fx=.60, fy=.44, hf='flat', lean=9, bend=5, lookx=.9), dict(fade=.6)), ('L0+.6', 'MAC', 'look', 'LUU'), ('L0e-.2', 'MAC', 'emo', 'HC-MOT-055'), ('L0e-.2', 'MAC', 'set', dict(mouth=0.), dict(dur=2.))], post=1.2)
+           do=[(.1, 'LUU', 'move', 'cong-126'), (1.6, 'LUU', 'base', 'HC-MOT-008', dict(fade=1.1)), ('L0+.2', 'LUU', 'set', dict(DAT_TAY), dict(fade=.6)), ('L0+.6', 'MAC', 'look', 'LUU'), ('L0e-.2', 'MAC', 'emo', 'HC-MOT-055'), ('L0e-.2', 'MAC', 'set', dict(mouth=0.), dict(dur=2.))], post=1.2)
     s.shot('MCU', on='MAC', lines=[('MAC', 'Vậy... sao sáng nào bà con cũng đến?', dict(tone='khẽ', wait=.4))], do=[(0, 'MAC', 'emo', 'HC-MOT-055'), (0, 'MAC', 'look', 'LUU')], cam='HC-CAM-018')
     s.shot('MCU', on=['LUU', 'MAC'], cam='HC-CAM-018', lines=[('LUU', 'Sáng nào mở mắt ra cũng nghĩ, phải dậy.', dict(wait=.4)), ('LUU', 'Không thì thằng bé coi kho nó đứng một mình.', dict(wait=.4))],
-           do=[(0, 'LUU', 'look', 'MAC'), (0, 'LUU', 'emo', 'HC-MOT-062'), (0, 'LUU', 'set', dict(fw=0., lean=0, bend=0), dict(fade=.5)), ('L0+.3', 'LUU', 'gesture', 'HC-MOT-027'), ('L1+.9', 'LUU', 'set', dict(fw=1., fx=.60, fy=.44, hf='flat', lean=9, bend=5, lookx=.9), dict(fade=.6)), ('L1e-.8', 'MAC', 'emo', 'HC-MOT-062'), ('L1e-.6', 'MAC', 'look', (900, 1000))], post=1.5)
+           do=[(0, 'LUU', 'look', 'MAC'), (0, 'LUU', 'emo', 'HC-MOT-062'), (0, 'LUU', 'set', dict(fw=0., lean=0, bend=0), dict(fade=.5)), ('L0+.3', 'LUU', 'gesture', 'HC-MOT-027'), ('L1+.9', 'LUU', 'set', dict(DAT_TAY), dict(fade=.6)), ('L1e-.8', 'MAC', 'emo', 'HC-MOT-062'), ('L1e-.6', 'MAC', 'look', (900, 1000))], post=1.5)
     s.amb(A['chim_som'], 0)
     s.quiet('S1-.5', 'S2+.8')
     s.music(M['cq_ket'], -1, t0='S4', fade_in=3.)
-    return s.into('HC-VFX-030', 1.8)
+    return s.into('HC-VFX-021', 1.8)
 
 
 def chuot_dem_thoc():
@@ -185,13 +190,13 @@ def chuot_dem_thoc():
     s.vfx('HC-VFX-003', 0, 0, screen=True, z=70, t1='S1')
     s.prop('HC-PRP-018', **CAN, t0='S1', t1='S2', can=[[.15, 'luu'], [1.75, 'khuyen'], [3.35, 'tao']], thoc=.25)
     s.shot('WS', on=['LUU', 'TAO'], cam='HC-CAM-003', lines=[('KE', 'Mỗi sáng họ nhận nửa đấu. Mỗi đêm, ai còn cầm được, đem trả lại một nắm.', dict(wait=1.2))], do=[(.6, 'LUU', 'move', 'cua-130'), (.9, 'TAO', 'move', 'cua-250')], post=.3)
-    s.shot('AT', at=(960, 540, 1.), dur=5.5, cam='HC-CAM-018', sfx=[(.95, S['thoc'], 12), (2.55, S['thoc'], 11), (4.1, S['thoc'], 8)])
+    s.shot('AT', at=(960, 540, 1.), dur=6.2, cam='HC-CAM-018', sfx=[(.95, S['thoc'], 12), (2.55, S['thoc'], 11), (4.1, S['thoc'], 8)])
     s.shot('MS', on=['TAO', 'LUU'], cam='HC-CAM-018', dx=-185, lines=[('TAO', 'Bà ơi, cho rồi lại lấy, lấy rồi lại cho, thế thì để làm gì?', dict(take=1, tone='khẽ'))], do=[(0, 'TAO', 'look', 'LUU'), ('L0+1.', 'TAO', 'gesture', 'HC-MOT-027'), ('L0e-1.', 'LUU', 'face', -1), ('L0e-.9', 'LUU', 'look', 'TAO')])
     s.shot('MCU', on='LUU', dy=40, lines=[('LUU', 'Để có cái mà đi lấy.', dict(tone='khẽ', wait=.9))], do=[(0, 'LUU', 'look', 'TAO'), ('L0', 'LUU', 'emo', 'HC-MOT-052')], cam='HC-CAM-018', post=1.2)
     s.amb(A['dem_vay'], 0)
     s.music(M['cq_ket'], 1, fade_in=.5, fade_out=1.5)
     s.quiet('S1+.4', 'S2-.3')
-    return s.into('HC-VFX-030', 1.2)
+    return s.into('HC-VFX-028', 1.4)
 
 
 def con_chuot():

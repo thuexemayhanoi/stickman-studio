@@ -918,6 +918,8 @@ def revary(spec, seed):
         if s < .10 or li > .86 or li < .12:
             return c
         h += turn * (3. if s > .38 else 1.)              # vải nhuộm đậm đổi hẳn màu, vải thô chỉ ngả sắc
+        if .68 < h % 1 < .94:                            # tím, hồng tươi là thuốc nhuộm đắt: người thường mặc bản xỉn
+            s *= .32
         return '#%02x%02x%02x' % tuple(round(255 * clamp(v)) for v in colorsys.hls_to_rgb(h % 1, clamp(li * lum, .1, .8), clamp(s * sat)))
 
     def walk(v):
