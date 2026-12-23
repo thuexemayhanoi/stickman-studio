@@ -72,6 +72,35 @@ Lõi là HC-SFX-001 đến 054. HC-SFX-055 đến 063 là phần mở rộng, d�
 | HC-SFX-061 | Hơi thở trong lạnh | 5 s | không | hai nhịp thở gần |
 | HC-SFX-062 | Lướt chuyển cảnh | 1,2 s | không | đỉnh ở giây 0,7 |
 | HC-SFX-063 | Trầm nhấn | 3 s | không | nhấn một khoảnh khắc, không giật mình |
+| HC-SFX-064 | Chuông đồng hai âm, 12 cao độ | 4,3 s | không | mỗi `seed` 0 đến 11 là một quả chuông, gõ giữa miệng rồi gõ mép |
+| HC-SFX-065 | Đầm nước, vịt trời, gió qua sen khô | nền | có | đầm lầy, đường qua Vân Mộng |
+| HC-SFX-066 | Công trường đào đất nghìn người, nghe xa và gần | nền | có | công trường xa, vài nhát xẻng gần |
+| HC-SFX-067 | Trống thăng đường và tiếng thẻ đặt xuống | 6,0 s | không | mở phiên tra hỏi; `seed: 900001` trống, `900002` thẻ |
+| HC-SFX-068 | Trống chiều mười hồi và mưa trên mái cổng | 21,0 s | không | đóng cổng chiều mưa, mười tiếng cách nhau 1,7 s |
+| HC-SFX-069 | Tiếng đá trườn, đá nứt và tường đổ xa | 8,6 s | không | chuyển từng tảng đá, thành đổ nghe từ xa; `900001` trườn, `900002` nứt, `900003` đổ |
+| HC-SFX-070 | Thành phố trống, gió qua khung cửi, mèo kêu | nền | có | phố thợ bỏ trống |
+| HC-SFX-071 | Hơi thở nhiều người trong tối, đếm được | nền | có | phòng tối nín lặng, năm người thở lần lượt |
+| HC-SFX-072 | Tì bà, sáu ngón gảy và tiếng lụa ướt | 5,9 s | không | gảy lướt sáu ngón rồi vắt lụa; `900001` đàn, `900002` lụa |
+| HC-SFX-073 | Giấy cũ, sách rơi, ngọn lửa xa | 8,0 s | không | cứu sách; `900001` lật trang, `900002` sách rơi, `900003` lửa xa |
+| HC-SFX-074 | Cát hát, dây da kẽo kẹt, sa mạc im | nền | có | cồn cát, đêm sa mạc, túi da trên lưng lạc đà |
+| HC-SFX-075 | Gió qua vách hang và giấy cuộn cọ nhau | nền | có | trong hang chép kinh |
+| HC-SFX-076 | Que xương trên vỏ cây, khung cửi, băng nứt | 7,8 s | không | viết thư vỏ cây; `900001` que, `900002` hai nhịp cửi, `900003` băng |
+| HC-SFX-077 | Mõ gỗ lách cách từ xa, chuông nhà nguyện | nền | có | trại bên rìa làng Anh, người lạ đang tới |
+| HC-SFX-078 | Mõ làng, tiếng bào gỗ, trống đình | 9,3 s | không | làng Bắc Bộ; `900001` mõ, `900002` bào, `900003` trống đình |
+| HC-SFX-079 | Giày đinh trên băng, quai da kẽo kẹt, gió khe núi | nền | có | gùi hàng lên núi |
+| HC-SFX-080 | Búa nhỏ gõ đồng, quạ, gió qua cành lê | nền | có | xưởng sau nhà, gõ vỏ đồng làm bình hoa |
+| HC-SFX-081 | Guốc gỗ dậm tuyết, chuông cửa tiệm, tiếng gỗ gãy sau tường | 5,6 s | không | phố đông mùa đói; `900001` guốc, `900002` chuông cửa, `900003` ván gãy cách tường |
+| HC-SFX-082 | Sóng vỗ rạn, mái chèo nhỏ giọt, giọng hát vang qua nước | nền | có | thuyền trong đầm phá, có người hát xa |
+| HC-SFX-083 | Tiếng bào dài, vồ gỗ, guốc gỗ, dây đàn lên | 9,7 s | không | xưởng đàn; `900001` bào, `900002` vồ, `900003` guốc, `900004` lên dây |
+| HC-SFX-084 | Tiếng kim, rè, nổ lách tách, hơi thở sát loa | nền | có | nền máy ghi và máy hát đĩa sáp |
+| HC-SFX-085 | Gạo đổ vào nồi, mái dầm, đòn gánh nhún | 8,4 s | không | bếp và ghe Nam Bộ; `900001` gạo, `900002` dầm, `900003` đòn gánh |
+| HC-SFX-086 | Bùn rút chân, ếch, gió mistral | nền | có | ruộng ngập lúc gió lớn |
+| HC-SFX-087 | Bước chân vang phòng lớn, băng rơi từ trần, máy đếm nhịp phát thanh | 9,7 s | không | sảnh bảo tàng lạnh; `900001` bước, `900002` băng, `900003` máy đếm nhịp |
+| HC-SFX-088 | Tay miết giấy, còi ca, sấm xa | nền | có | xưởng dán giấy, sấm chỉ là sấm |
+| HC-SFX-089 | Máy khâu, dép lê, tiếng rao ngõ | nền | có | ngõ Thượng Hải ban ngày |
+| HC-SFX-090 | Guốc giày trên tuyết khô, lửa nổ tí tách, chuông tay | 7,1 s | không | trường làng mùa đông; `900001` bước, `900002` bếp, `900003` chuông |
+| HC-SFX-091 | Còi tàu xa, dây thừng, hành rơi lăn trên ván | 8,0 s | không | tàu cứu trợ; `900001` còi, `900002` dây, `900003` hành lăn |
+| HC-SFX-092 | Giấy phơi lao xao, giọt nước, máy xúc xa | nền | có | nhà phơi tài liệu, thành phố dọn dẹp ở xa |
 
 ## Nhạc
 
