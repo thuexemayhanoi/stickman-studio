@@ -39,8 +39,8 @@ def s1():
     s = Sc('S1', 'The water', 'HC-BG-052', 'ww1_binh_minh', 'outdoor', bg_opts=dict(troi='chieu', lua=0, thuyen=True))
     s.who('MAN', 'HC-CHR-155', 760, 1, 'stand', V['MAN'])
     s.shot('WS', at=(960, 560, 1.02), cam=PUSH, lines=[('KE', 'In 1185, a whole royal court drowned in this water. Lords, ladies, musicians, and an emperor who was six years old.', dict(wait=.8))], do=[(3., 'MAN', 'gesture', 'HC-MOT-044')], post=.5)
-    s.shot('WS', at=(960, 500, 1.1), lines=[('KE', 'A hundred and seventy years later, people in this town said the court had started coming ashore at night.', dict(wait=.3)), ('KE', 'And that it was asking for music.', dict(wait=.5))], sfx=[('L1', SILK, -2)], post=2.6)
-    s.card('TWENTY-FOUR LISTENERS', 'Japan, about 1355', 'S1+8.6', 'E')
+    s.shot('WS', at=(960, 500, 1.1), lines=[('KE', 'A hundred and seventy years later, people in this town said the court had started coming ashore at night.', dict(wait=.3)), ('KE', 'And that it was asking for music.', dict(wait=.5))], sfx=[('L1', SILK, -2)], post=4.)
+    s.card('TWENTY-FOUR LISTENERS', 'Japan, about 1355', 'E-4.2', 'E')
     s.amb(SEA, -1)
     s.music(LUTE, -2, fade_in=.5)
     return s.cut('ripple')
@@ -83,11 +83,11 @@ def s3():
 def s4():
     s = ghosts(grave('S4', 'The audience', lua=9))
     s.who('REN', REN, 980, 1, KNEEL, V['REN'], hold=BIWA)
-    s.vfx('HC-VFX-002', 960, 880, z=30)
+    s.vfx('HC-VFX-002', 960, 880, z=30, t1='S1')
     s.tell('She led him to the graveyard. And there, between the stones, they were sitting. Row after row, very straight, all in white.', 'WS', at=(980, 610, 1.02), cam=PUSH, do=play(s, 3.), sfx=[(3.9, SILK, -6)], post=.6)
     s.shot('MS', on='REN', lines=[('REN', 'The waves were white. The boats turned round and round, like leaves in autumn.', dict(tone='quiet', wait=2.6))], do=play(s, 0), post=.8)
     s.shot('MCU', on='REN', lines=[('REN', 'The grandmother took the little emperor in her arms. He asked her, where are we going?', dict(tone='quiet', wait=.5)), ('REN', 'And she said: there is a city under the waves, too.', dict(tone='quiet', wait=.9))], do=[(0, 'REN', 'emo', 'HC-MOT-054'), ('L1', 'REN', 'look', (1300, 700))], post=1.2)
-    s.shot('AT', at=(1500, 760, 1.9), lines=[('KE', 'And the ghosts bowed their heads, and wept.', dict(wait=.6))], sfx=[(.3, SILK, -4)], post=1.4)
+    s.shot('AT', at=(1500, 690, 1.75), lines=[('KE', 'And the ghosts bowed their heads, and wept.', dict(wait=.6))], sfx=[(.3, SILK, -4)], post=1.4)
     s.music(LUTE, 0, fade_in=1.)
     return s
 
@@ -99,6 +99,7 @@ def s5():
     s.tell('In the morning, Ren was in the kitchen, asking for something.', 'FS', on=['ABBOT', 'REN'], cam=PUSH, sfx=[(.3, BOIL, 0)], post=.2)
     s.talk(('REN', 'Tonight I would like to offer the spirits some rice porridge, Father. Thick. About twenty bowls.', dict(emo='calm')),
            ('ABBOT', 'The dead take incense, Ren. They do not take porridge.', dict(emo='doubt')),
+           ('REN', 'Did they tell you so themselves?', dict(emo='calm', post=.5)),
            ('REN', 'These are local spirits.', dict(emo='calm', post=.5)),
            ('REN', 'They like it with onions.', dict(emo='smile', hear='doubt', post=1.3)), wide=None, every=9)
     s.amb(BOIL, -4).amb(BIRDS, -8)
@@ -116,7 +117,7 @@ def s6():
     s.who('KEN', KEN, 1760, -1, 'stand', V['KEN'])
     s.place('The third night')
     s.tell('On the third night, the boy followed them. He was so frightened that he took the broom.', 'AT', at=(1600, 700, 1.7), do=[(0, 'KEN', 'emo', 'HC-MOT-057'), (0, 'KEN', 'look', 'TARO')], sfx=[(.2, HEART, -4)], post=.4)
-    s.tell('He saw the court of the drowned emperor. It was eating porridge. It was eating it very fast.', 'AT', at=(1180, 680, 1.35), cam=PUSH, sfx=[(1., 'HC-SFX-126', 0), (3., BOWL, -4), (4.6, 'HC-SFX-126', 0)], do=[(1., 'HARU', 'gesture', 'HC-MOT-079'), (2., 'G2', 'gesture', 'HC-MOT-079')], post=.4)
+    s.tell('He saw the court of the drowned emperor. It was eating porridge. It was eating it very fast.', 'AT', at=(1180, 680, 1.35), cam=PUSH, sfx=[(1., 'HC-SFX-126', 0), (3., BOWL, -4), (4.6, 'HC-SFX-126', 0)], do=play(s, 0) + [(1., 'HARU', 'gesture', 'HC-MOT-079'), (2., 'G2', 'gesture', 'HC-MOT-079')], post=.4)
     s.shot('MCU', on='TARO', lines=[('KE', 'The smallest ghost licked the bowl. Then it coughed.', dict(wait=.4))], sfx=[('L0e', COUGH, 4)], do=[('L0e', 'TARO', 'gesture', 'HC-MOT-207')], post=1.2)
     s.talk(('HARU', 'His Highness is dining.', dict(to='REN', emo='firm')),
            ('REN', 'This part is very loud! There is a storm in this part!', dict(to='HARU', emo='firm', do=[('L0e', 'REN', 'gesture', PLAY)], post=2.4)), wide=None)
@@ -150,6 +151,8 @@ def s8():
            ('ABBOT', 'We are three mouths here, Captain.', dict(to='GONZA', emo='calm')),
            ('GONZA', 'They tell me your graveyard is haunted. It was not haunted last season.', dict(to='ABBOT', emo='doubt')),
            ('REN', 'Ghosts are seasonal, Captain. Like fish.', dict(to='GONZA', emo='calm', post=.7)),
+           ('ABBOT', 'People here have always been afraid of the dead, Captain.', dict(to='GONZA', emo='calm')),
+           ('GONZA', 'I am not afraid of the dead. The dead have never shouted at me about rice.', dict(to='ABBOT', emo='angry', post=.5)),
            ('GONZA', 'Tomorrow night I will go in there and count them.', dict(to='REN', emo='firm', do=[('L0e', 'GONZA', 'gesture', 'HC-MOT-040')], post=1.2)), wide=None, every=9)
     s.amb(CROW, -10).amb(WIND, -6)
     s.music(TENSE, -5, fade_in=1.)
@@ -210,6 +213,7 @@ def s12():
            ('REN', 'You told me you had been dead for a hundred and seventy years. You were out of breath.', dict(emo='smile', hear='fading_smile')),
            ('HARU', 'Then why did you keep coming?', dict(emo='worried')),
            ('REN', 'I have played in markets all my life. People listen, and argue about the price of fish.', dict(emo='calm')),
+           ('HARU', 'We were hungry. We thought that a haunted place would be quiet.', dict(emo='fading_smile')),
            ('REN', 'You people cried in the right place.', dict(tone='quiet', emo='tender', hear='tears', post=1.6)), wide=None, every=9)
     s.amb(BIRDS, -8)
     s.music(LUTE, -7, t0='S1', fade_in=2.)
@@ -226,7 +230,7 @@ def s13():
     s.talk(('HARU', 'Japan has two emperors now. You know that. Every spring, the soldiers of one come and take our rice.', dict(emo='tired')),
            ('HARU', 'Every autumn, the soldiers of the other one come and take our men. They both say they are the real one.', dict(emo='firm')),
            ('REN', 'And if there were a third?', dict(emo='doubt')),
-           ('HARU', 'We did not wait for him. We died first. The dead do not pay tax.', dict(emo='firm', hear='smile', post=1.2)), wide=None, every=9)
+           ('HARU', 'There were forty of us once. We did not wait for him. We died first. The dead do not pay tax.', dict(emo='firm', hear='smile', post=1.2)), wide=None, every=9)
     s.amb(MANY, -6).amb(SEA, -12)
     return s
 
@@ -242,6 +246,10 @@ def s14():
            ('GRAN', 'I did not ask them to do it! They do it on their own!', dict(to='REN', emo='angry', post=.5)),
            ('HARU', 'Taro. What do we do when we need to cough?', dict(to='TARO', emo='firm')),
            ('TARO', 'Put my face in Grandma.', dict(to='HARU', emo='calm', post=.6)),
+           ('REN', 'And who are you, if a soldier asks?', dict(to='TARO', emo='calm')),
+           ('TARO', 'The emperor. I am six and a half.', dict(to='REN', emo='firm')),
+           ('REN', 'Just six. A ghost does not have a half.', dict(to='TARO', emo='smile', post=.6)),
+           ('GRAN', 'Sixty years I grew rice. Now I have to learn a trade.', dict(to='HARU', emo='tired')),
            ('REN', 'And nobody asks for more porridge while they are floating.', dict(to='GRAN', emo='smile', do=[('L0e', 'GRAN', 'emo', 'HC-MOT-053')], post=1.2)), wide=None, every=9)
     s.amb(BIRDS, -4)
     s.music(COMIC, -5, fade_in=1.)
@@ -308,12 +316,15 @@ def s18():
     s = soldiers(grave('S18', 'You are just in time', lua=9))
     s.who('REN', REN, 900, 1, KNEEL, V['REN'], hold=BIWA)
     s.who('GONZA', GONZA, 1400, -1, 'stand', V['GONZA'], hold={'f': 'HC-PRP-158'})
+    s.who('MAN', 'HC-CHR-057', 1480, -1, 'stand', V['MAN'])
     s.vfx('HC-VFX-002', 960, 880, z=30)
     s.place('The next night')
     s.tell('Eight soldiers walked into the graveyard, a good deal closer together than they needed to.', 'WS', on=['REN', 'GONZA'], cam=PUSH, do=[(.4, 'GONZA', 'move', 1230, dict(gait='HC-MOT-023'))], sfx=[(.3, FIRE, -2), (1., STRAW, -2)], post=.3)
     s.talk(('GONZA', 'Stop! Stop there! Man, or ghost?', dict(emo='afraid')),
            ('REN', 'Captain. You are just in time. We are about to begin.', dict(emo='calm')),
            ('GONZA', 'Begin what?', dict(emo='worried')),
+           ('MAN', 'Captain? I make it twenty-four.', dict(to='GONZA', emo='afraid', tone='quiet')),
+           ('GONZA', 'The village had twenty-three. You count like you march.', dict(to='MAN', emo='angry', tone='quiet', post=.5)),
            ('REN', 'The battle. They fight it again every night. Sit down, please. You are blocking the people behind you.', dict(emo='calm', hear='afraid', do=[('L0e', 'GONZA', 'gesture', 'HC-MOT-040')], post=1.4)), wide=None, every=9)
     s.amb(WIND, -4).amb(FIRE, -8)
     s.music(TENSE, -5, fade_in=1.)
@@ -372,6 +383,7 @@ def s22():
     s.place('Dawn')
     s.tell('There was a bay across the water that nobody had put on a tax list yet. The village left before sunrise, in the ferry.', 'WS', on=['REN', 'GRAN'], cam=SLIDE, sfx=[(.4, OARS, -4)], post=.3)
     s.talk(('HARU', 'Come with us.', dict(to='REN', emo='tender')),
+           ('HARU', 'You would eat every day. Well. Most days.', dict(to='REN', emo='smile', post=.4)),
            ('REN', 'And who would play for them?', dict(to='HARU', emo='calm')),
            ('HARU', 'For who? That was us. We are all leaving.', dict(to='REN', emo='surprised', post=.8)),
            ('REN', 'So you are. How silly of me.', dict(to='HARU', emo='fading_smile', post=.9)),
