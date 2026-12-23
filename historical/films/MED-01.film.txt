@@ -30,7 +30,7 @@
 @need: BG | Cánh đồng đêm có lửa ma trơi xa
 @need: BG | Mỏ đá núi An Tôn với vách đục dở
 @need: PRP | Khối đá vôi hai mươi tấn, con lăn gỗ và bi đá
-@need: PRP | Tiểu sành đựng xương phủ vải điều
+@need: PRP | Hũ cốt bằng sành phủ vải điều
 @need: VFX | Sương đất thấp và bụi tường sụp
 @need: SFX | Tiếng đá trườn, đá nứt và tường đổ xa
 @need: MUS | Khúc ma đêm chuyển thành khúc chèo đưa linh

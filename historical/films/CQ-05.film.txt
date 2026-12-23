@@ -30,7 +30,7 @@
 @need: BG | Cửa chợ Hàm Dương treo mành thẻ tre cao hai tầng
 @need: BG | Phòng xâu thẻ trong phủ, vách khung gỗ căng lụa thô
 @need: PRP | Mành thẻ tre khổng lồ có dây xâu
-@need: PRP | Hòm nghìn vàng có khóa đồng
+@need: PRP | Hòm nghìn vàng niêm dây lụa và đất sét
 @need: SFX | Mành tre va gió, nghìn thẻ lách cách
 @need: MUS | Khúc hài chợ, phách tre và sáo ngắn
 @need: WPN | Kích nghi lễ của lính gác hòm, cán quấn vải
