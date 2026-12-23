@@ -429,8 +429,8 @@ def s26():
     s.shot('MCU', on=['JAKOB', 'POHL'], lines=[('POHL', 'From the point of view of physics, that is correct. It only needs enough people.', dict(tone='quiet', wait=.4)), ('JAKOB', 'What number am I?', dict(tone='quiet', wait=.8))], do=[(0, 'JAKOB', 'look', 'EMIL'), (0, 'POHL', 'base', LEAN), (0, 'POHL', 'emo', 'HC-MOT-061')])
     s.shot('CU', on='EMIL', lines=[('EMIL', 'No numbers today. Just stand.', dict(tone='quiet', wait=.6))], do=[(0, 'EMIL', 'look', 'JAKOB'), (0, 'JAKOB', 'base', LEAN)], post=1.2)
     s.shot('WS', cam=PULL, dur=12.5, lines=[('KE', 'Forty-one people stood against that wall until noon.', dict(wait=1.)), ('KE', 'And Mr Pohl wrote down that it was warm.', dict(wait=.8))], do=[(0, 'JAKOB', 'emo', 'HC-MOT-051'), (0, 'EMIL', 'look', (1300, 900))], sfx=[(10., BELL, -12)])
-    s.text('THE END', 'E-5.4', 'E', y=890, size=96, spacing=8, plate=.6)
-    s.text('Fictional characters, real history. AI-generated voices.', 'E-5', 'E', y=970, size=46, c='#efe2c8')
+    s.text('THE END', 'E-5.4', 'E', y=780, size=96, spacing=8, plate=.6)
+    s.text('Fictional characters, real history. AI-generated voices.', 'E-5', 'E', y=860, size=46, c='#efe2c8')
     s.amb(SPARROWS, -8)
     return s
 

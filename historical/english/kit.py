@@ -84,12 +84,12 @@ class Sc(Scene):
             last = who if here else last
         return self
 
-    def card(self, big, small='', t0=.6, t1=5.4, y=880):
-        """Film title over the opening shot."""
+    def card(self, big, small='', t0=.6, t1=5.4, y=780):
+        """Film title over the opening shot, clear of two-line subtitles."""
         self.text(big, t0, t1, y=y, size=100, spacing=5, plate=.7)
         return self.text(small, t0, t1, y=y + 88, size=52, c='#efe2c8') if small else self
 
-    def place(self, s, t0=.5, t1=4.2, y=930):
+    def place(self, s, t0=.5, t1=4.2, y=860):
         """Small caption: place and date."""
         return self.text(s, t0, t1, x=110, y=y, size=58, align='left', c='#efe2c8', plate=.4)
 

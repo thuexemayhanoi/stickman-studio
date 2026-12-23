@@ -27,16 +27,17 @@ def shrink(name):
             f.unlink()
 
 
-HEAVY = threading.Lock()                                    # mix: 5,6 GB, technical check: 2,7 GB
+MIX, CHECK = threading.Lock(), threading.Lock()             # one mix (5,6 GB) and one technical check at a time
 
 
 def finish(name, code, began):
     """Technical check on the finished MP4, then the folder is slimmed down. Runs beside the next film."""
     qa = 0
     if not code:
-        with HEAVY:
+        with CHECK:
             qa = run(name, 'historical.qa.technical', f'EN-{name}', tag='.qa').wait()
-        shrink(name)
+        if not qa:                                          # còn mục hỏng thì giữ stem để sửa rồi kiểm lại
+            shrink(name)
     (BASE / 'work' / name).replace(BASE / ('failed' if code else 'done') / name)
     print(f'{name} FAILED' if code else f'{name} done, technical check {"PASS" if qa == 0 else "HAS FINDINGS"}, {(time.time() - began) / 60:.1f} min', flush=True)
 
@@ -61,7 +62,7 @@ def sound(taken, heard, gate):
             taken.discard(name)
             print(f'{name} FAILED the check with real voices, see {name}.voice.log', flush=True)
             continue
-        with HEAVY:
+        with MIX:
             run(name, 'historical.pipeline.build', f'EN-{name}', '--stage', 'audio', tag='.sound').wait()
         heard.append(name)
 
@@ -74,7 +75,7 @@ def main():
     for d in FOLDERS:
         (BASE / d).mkdir(parents=True, exist_ok=True)
     for p in (BASE / 'work').iterdir():                     # lần chạy trước dừng giữa chừng
-        threading.Thread(target=finish, args=(p.name, 0, time.time())).start()
+        p.replace(BASE / 'ready' / p.name)
     taken, heard, gate = set(), [], threading.Lock()
     for _ in range(o.voices):
         threading.Thread(target=sound, args=(taken, heard, gate), daemon=True).start()

@@ -48,7 +48,11 @@ def sync_picture(tl, path, count=6):
     talk = [(i, ln) for i, c in enumerate(tl.comps) for ln in c.lines if ln['who'] in c.actors and ln['t1'] - ln['t0'] > .8]
     for i, ln in talk[::max(1, len(talk) // count)][:count]:
         t = round((ln['t0'] + ln['t1']) / 2 * FPS) / FPS
-        r = Renderer(tl.comps[i])
+        c = tl.comps[i]
+        r = Renderer(c)
+        shot = c.shot_at(t)
+        if tl.film.luat == 3 and r.still(shot) and round((t - shot['t0']) * FPS) % 2:       # hình giữ hai khung: chọn khung đầu của cặp
+            t -= 1 / FPS
         want = {k: r.frame(t + k / FPS).resize(480, 270, skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)).toarray(colorType=skia.kRGBA_8888_ColorType)[..., :3].astype(np.float32) for k in (-3, -1, 0, 1, 3)}
         got = frame_at(path, tl.starts[i] + t - .5 / FPS)
         s = {k: psnr(got, v) for k, v in want.items()}

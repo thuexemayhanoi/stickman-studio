@@ -36,7 +36,7 @@ def _marks(g, r, x, y, n, c='#2a1c10', w=9, a=.85, k=1.):
             g.line([(q - d * math.cos(t), z - d * math.sin(t)), (q + d * math.cos(t), z + d * math.sin(t))], w, c, a)
 
 
-@asset('HC-PRP-970', 'Army list on bamboo, very close: three names side by side', era='CQ', basis='bamboo slips with invented strokes; full-frame insert')
+@asset('HC-PRP-935', 'Army list on bamboo, very close: three names side by side', era='CQ', basis='bamboo slips with invented strokes; full-frame insert')
 def ledger(g, moi=True, cao=None, sang=None):
     """moi: the fresh, blacker sign under the third name. cao: second at which a knife scrapes it off and a new one is written. sang: second at which the three names catch the light, one after another."""
     g.poly([(-1100, -620), (1100, -620), (1100, 620), (-1100, 620)], '#33241a', outline=False)
@@ -73,7 +73,7 @@ def ledger(g, moi=True, cao=None, sang=None):
     g.glow(-300, -350, 900, '#fff0c0', .18)
 
 
-@asset('HC-PRP-971', 'Plain cloth ground for a full-frame insert', era='CQ', basis='hemp cloth')
+@asset('HC-PRP-936', 'Plain cloth ground for a full-frame insert', era='CQ', basis='hemp cloth')
 def ground(g, c='#6a5a48', c2='#fff0cc'):
     g.poly([(-1100, -620), (1100, -620), (1100, 620), (-1100, 620)], c, outline=False)
     for i in range(60):
@@ -83,7 +83,7 @@ def ground(g, c='#6a5a48', c2='#fff0cc'):
     g.glow(-200, -260, 1000, c2, .30)
 
 
-@asset('HC-PRP-972', 'String of coins: one after another falls', era='CQ', basis='round coins with a square hole on a cord')
+@asset('HC-PRP-937', 'String of coins: one after another falls', era='CQ', basis='round coins with a square hole on a cord')
 def coins(g, t0=0., cao=300., n=7):
     """Origin on the floor; the coins drop from height cao."""
     r = random.Random('coin')
@@ -103,7 +103,7 @@ def coins(g, t0=0., cao=300., n=7):
         g.poly([(x - 4, y - 4 - 4 * k), (x + 4, y - 4 - 4 * k), (x + 4, y - 4 + 4 * k), (x - 4, y - 4 + 4 * k)], '#3a2c18', outline=False)
 
 
-@asset('HC-PRP-973', 'Bamboo strips under the ground', era='CQ', basis='slips found in the grave of a Qin clerk; mud rises, two thousand years later a light comes on')
+@asset('HC-PRP-938', 'Bamboo strips under the ground', era='CQ', basis='slips found in the grave of a Qin clerk; mud rises, two thousand years later a light comes on')
 def buried(g, bun=1., den=6., luoc=True):
     """bun: second at which the mud begins to rise. den: second at which the light comes on."""
     g.poly([(-1100, -620), (1100, -620), (1100, 620), (-1100, 620)], '#2a2018', outline=False)
@@ -174,8 +174,8 @@ def s1():
            do=[(0, 'CHAI', 'face', 1), (0, 'CHAI', 'look', 'MU'), (0, 'MU', 'look', 'CHAI'), ('L0', 'CHAI', 'gesture', 'HC-MOT-073'), ('L2', 'CHAI', 'gesture', 'HC-MOT-037')])
     s.shot('MCU', on='FU', lines=[('FU', 'Wipe your feet, please.', dict(wait=.7))], do=[(0, 'FU', 'look', (1080, 900)), ('L0', 'FU', 'look', 'CHAI')], post=.5)
     s.tell('Fu was the court clerk. He had written down four hundred cases. This was the only one in which both sides were afraid of winning.', 'FS', on=['FU', 'MU'], cam=PUSH, wait=.3, do=[(0, 'CHAI', 'face', -1), (0, 'CHAI', 'look', 'FU'), (0, 'MU', 'look', 'FU'), (0, 'FU', 'look', (1080, 860))], post=1.)
-    s.text('THE CASE OF THE LIGHT BOX', 'S3+5.', 'E', y=925, size=84, spacing=6, plate=.6)
-    s.text('A story from ancient China', 'S3+5.4', 'E', y=1005, size=42, c='#fff4dc')
+    s.text('THE CASE OF THE LIGHT BOX', 'S3+5.', 'E', y=790, size=84, spacing=6, plate=.6)
+    s.text('A story from ancient China', 'S3+5.4', 'E', y=870, size=42, c='#fff4dc')
     s.amb(RAIN, -2).amb(DRIP, -9)
     return s.cut('ripple')
 
@@ -272,7 +272,7 @@ def s8():
     s = office('S8', 'The third name', 'ww1_lan_dem')
     s.who('FU', FU, 900, 1, 'write_knee', V['FU'])
     s.prop('HC-PRP-020', 1060, 896, z=6)
-    s.prop('HC-PRP-970', **CAN, t0='S1', t1='S3', sang=.5)
+    s.prop('HC-PRP-935', **CAN, t0='S1', t1='S3', sang=.5)
     s.tell('He could not sleep. So he took down the army lists.', 'MLS', on='FU', dx=90, cam=PUSH, wait=.6, do=[(0, 'FU', 'look', (1060, 820))], sfx=[(.3, TALLY, 0)], post=.5)
     s.shot('AT', at=(960, 540, 1.), lines=[('FU', 'Chai. Mu. Tan. Three names in a row. So they shared one sleeping mat.', dict(wait=.4, tone='quiet'))])
     s.tell('Next to the third name, somebody had written one word. Deserted. The ink was newer than all the rest.', 'AT', at=(1130, 690, 1.9), cam=PUSH, wait=.4, post=.6)
@@ -422,7 +422,7 @@ def s17():
     s = court('S17', 'Tidy', 'cq_dem_vay', 'dem')
     s.who('JIU', JIU, 1330, -1, 'stand', V['JIU'])
     s.who('FU', FU, 1050, 1, 'formal', V['FU'])
-    s.prop('HC-PRP-972', 1120, 912, z=12, t0='S4+.3', cao=250.)
+    s.prop('HC-PRP-937', 1120, 912, z=12, t0='S4+.3', cao=250.)
     s.shot('MS', on=['FU', 'JIU'], lines=[('JIU', 'If a man dies on the road, you have to explain it. How he died. Who left him there. But a deserter is only one word.', dict(wait=.5, tone='quiet'))], do=[(0, 'JIU', 'look', 'FU'), (0, 'FU', 'look', 'JIU'), (0, 'JIU', 'emo', 'HC-MOT-051')])
     s.shot('MCU', on='JIU', lines=[('JIU', 'You keep the books. You like things to be tidy.', dict(wait=.4, tone='quiet'))], do=[(0, 'JIU', 'look', 'FU'), ('L0', 'JIU', 'gesture', 'HC-MOT-028'), ('L0', 'JIU', 'emo', 'HC-MOT-052')], sfx=[('L0+.6', COINS, 0)], post=.3)
     s.shot('MCU', on='FU', lines=[('FU', 'I do. I like things to be very tidy.', dict(wait=.8))], do=[(0, 'FU', 'look', (1160, 780)), ('L0', 'FU', 'look', 'JIU')])
@@ -465,7 +465,7 @@ def s19():
     s.who('MOTHER', MOTHER, 1700, -1, 'stick', V['MOTHER'], z=-10)
     s.prop(BOX, 1020, 900, z=6, t1='S1')
     s.prop(BOX, 1020, 900, z=6, t0='S2', t1='S4', vo=1., mo=1., do_=('dep', 'luoc'))
-    s.prop('HC-PRP-971', **CAN, t0='S1', t1='S2')
+    s.prop('HC-PRP-936', **CAN, t0='S1', t1='S2')
     s.prop(THINGS, 960, 700, scale=5.2, z=80, depth=2.01, t0='S1', t1='S2', nam_dat=True)
     s.tell('The magistrate held his sleeve in front of his nose. Everybody took one step back. And Fu broke the seal.', 'FS', on=['BA', 'MU'], cam=PUSH, wait=.6, do=[(0, 'FU', 'look', (1020, 860)), (0, 'BA', 'look', (1020, 860)), (.4, 'BA', 'gesture', 'HC-MOT-034'), (2., 'CHAI', 'move', 1270, dict(dur=1.)), (2., 'MU', 'move', 1420, dict(dur=1.)), (0, 'CHAI', 'look', (1020, 860)), (0, 'MU', 'look', (1020, 860))], sfx=[('L0e-.2', SNAP, 1)], post=1.)
     s.hush('AT', None, 5.6, at=(960, 620, 1.05), cam=PUSH, sfx=[(.5, WOOD, -4)])
@@ -516,7 +516,7 @@ def s22():
     s.who('MU', MU, 1130, -1, 'tired', V['MU'], z=-4)
     s.who('MOTHER', MOTHER, 1330, -1, 'stick', None)
     s.who('JIU', JIU, 1610, -1, 'stand', None, z=-8)
-    s.prop('HC-PRP-970', **CAN, t0='S3', t1='S4', cao=.7)
+    s.prop('HC-PRP-935', **CAN, t0='S3', t1='S4', cao=.7)
     s.tell('The magistrate stood up. Nobody had ever seen him do that before.', 'FS', on=['FU', 'JIU'], cam=PUSH, wait=.5, do=[(0, 'CHAI', 'look', 'BA'), (0, 'MU', 'look', 'BA'), (0, 'MOTHER', 'look', 'BA'), (0, 'BA', 'look', 'CHAI')])
     s.shot('MS', on=['BA', 'CHAI'], lines=[('BA', 'You both lied about a soldier\'s merit. You both lose one rank. Do you accept that?', dict(wait=.5))], do=[(0, 'BA', 'look', 'CHAI'), (0, 'CHAI', 'look', 'BA')])
     s.shot('MCU', on=['CHAI', 'MU'], lines=[('CHAI', 'Yes!', dict(wait=.0)), ('MU', 'Yes.', dict(wait=.3))], do=[(0, 'CHAI', 'look', 'BA'), (0, 'MU', 'look', 'BA'), (0, 'CHAI', 'emo', 'HC-MOT-052'), ('L1', 'MU', 'emo', 'HC-MOT-052')], post=.4)
@@ -559,7 +559,7 @@ def s24():
 
 def s25():
     s = Sc('S25', 'More than a thousand strips', None, 'trung_tinh', 'room')
-    s.prop('HC-PRP-973', **CAN, bun=1.2, den=6.4)
+    s.prop('HC-PRP-938', **CAN, bun=1.2, den=6.4)
     s.tell(['In 1975, the grave of a Qin clerk was opened. Around him lay more than a thousand strips of bamboo.',
             'One of them is a real model case. Two soldiers are fighting over the same credit.', 'It says that if a man is missing, his unit must be called, to come and look.'], 'AT', at=(960, 540, 1.), cam=PUSH, wait=4.6, post=.6)
     s.tell('It does not say whether anybody came.', 'AT', at=(960, 400, 2.3), cam=PUSH, wait=.6, post=7.6)

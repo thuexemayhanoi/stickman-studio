@@ -16,7 +16,7 @@ def harbour_room(b, gio='night', lua=1., rain=False, shadow=0.):
     b.mark('table', 960, 896)
     b.mark('hearth', 1400, 896)
     night = gio == 'night'
-    wall = '#8f8a86' if night else '#cfc8b8'
+    wall = '#b5a894' if night else '#cfc8b8'
 
     def back(g):
         kb.fill(g, kb.R(-500, -300, 2920, 1160), [kb.shade(wall, .05), kb.shade(wall, -.14)])
@@ -24,10 +24,6 @@ def harbour_room(b, gio='night', lua=1., rain=False, shadow=0.):
         for i in range(46):
             x, y = r.uniform(-300, 2200), r.uniform(40, 800)
             kb.E(g, x, y, r.uniform(40, 150), r.uniform(14, 46), kb.shade(wall, r.uniform(-.10, .10)), .30)
-        for x, y in ((640, 700), (1240, 210), (180, 560)):              # places where the plaster has gone
-            kb.fill(g, kb.S([(x, y), (x + 70, y - 24), (x + 128, y + 8), (x + 96, y + 52), (x + 22, y + 46)]), kb.shade('#a08468', -.25 if night else 0))
-            for i in range(3):
-                g.line([(x + 14 + i * 8, y + 8 + i * 13), (x + 104 - i * 6, y + 6 + i * 13)], 2.4, kb.shade('#7a604a', -.1), .7)
         for i in range(8):                                               # beams
             kb.B(g, -300 + i * 330, -40, 74, 120, kb.shade('#5d4636', -.15 if night else .08), k=.25)
         kb.B(g, -500, 66, 2920, 30, kb.shade('#4d392c', -.1 if night else .1), k=.3)
@@ -88,7 +84,7 @@ def harbour_room(b, gio='night', lua=1., rain=False, shadow=0.):
                 kb.E(g, x, y, 25, 25, k, min(1., a * 1.5))
 
     def floor(g):
-        c = '#6f6258' if not night else '#4d4550'
+        c = '#6f6258' if not night else '#6a5a50'
         kb.fill(g, kb.R(-500, 850, 2920, 560), [kb.shade(c, .06), kb.shade(c, -.22)])
         for i in range(7):
             y = 866 + i * i * 5 + i * 14
@@ -99,8 +95,9 @@ def harbour_room(b, gio='night', lua=1., rain=False, shadow=0.):
 
     def light(g):
         if lua:
-            kb.warm(g, 1595, 790, 820 * lua, '#ff9a4a', .50)
-        kb.falloff(g, 1300 if lua else 960, 760, 1500, '#120d1c' if night else '#3a3430', .46 if night else .22, .3, .5)
+            kb.warm(g, 1595, 790, 900 * lua, '#ff9a4a', .50)
+            kb.warm(g, 940, 700, 620, '#ffb060', .34 if night else .10)
+        kb.falloff(g, 1300 if lua else 960, 760, 1500, '#2a1c20' if night else '#3a3430', .26 if night else .20, .4, .5)
 
     b.layer(.86, back)
     b.layer(1., floor)
@@ -156,18 +153,20 @@ def crete(b, donkey=True):
             g.poly([(x - 130, y - 210), (x - 60, y - 236), (x + 60, y - 226), (x + 122, y - 240), (x + 128, y - 130), (x + 40, y - 96), (x - 70, y - 98), (x - 134, y - 130)], c, width=3)
             g.line([(x - 128, y - 200), (x - 156, y - 120)], 7, c)
             kb.E(g, x - 158, y - 108, 9, 18, k)
-            g.poly([(x + 84, y - 220), (x + 128, y - 330), (x + 190, y - 322), (x + 170, y - 220), (x + 126, y - 160)], c, width=3)
-            for ex, t in ((132, -16), (180, 14)):
-                g.poly([(x + ex - 13, y - 372), (x + ex + t, y - 470), (x + ex + 16, y - 374)], c, width=3)
-            g.poly([(x + 112, y - 380), (x + 200, y - 384), (x + 208, y - 316), (x + 190, y - 250), (x + 128, y - 248), (x + 108, y - 316)], c, width=3)
-            kb.E(g, x + 160, y - 268, 34, 26, '#d9d0c4')
-            for ex in (146, 174):
-                kb.E(g, x + ex, y - 270, 4, 7, k)
-            for ex in (132, 184):
-                kb.E(g, x + ex, y - 338, 11, 12, '#f7f2e6')
-                kb.E(g, x + ex, y - 336, 6, 7, k)
-                g.line([(x + ex - 14, y - 349), (x + ex + 13, y - 346)], 5, k)
-            g.line([(x + 146, y - 254), (x + 176, y - 254)], 3, k)
+            g.poly([(x + 70, y - 226), (x + 118, y - 306), (x + 176, y - 290), (x + 168, y - 210), (x + 126, y - 140)], c, width=3)
+            for i in range(7):
+                g.line([(x + 78 + i * 8, y - 236 - i * 13), (x + 66 + i * 8, y - 250 - i * 13)], 6, k)
+            for ex, t in ((122, -26), (170, 12)):
+                g.poly([(x + ex - 12, y - 330), (x + ex + t - 6, y - 414), (x + ex + t + 9, y - 412), (x + ex + 14, y - 334)], c, width=3)
+            g.poly([(x + 104, y - 338), (x + 184, y - 342), (x + 196, y - 290), (x + 194, y - 214), (x + 172, y - 190), (x + 138, y - 190), (x + 120, y - 212), (x + 106, y - 288)], c, width=3)
+            kb.E(g, x + 157, y - 212, 36, 26, '#d9d0c4')
+            for ex in (143, 171):
+                kb.E(g, x + ex, y - 218, 4, 7, k)
+            for ex in (128, 176):
+                kb.E(g, x + ex, y - 296, 11, 12, '#f7f2e6')
+                kb.E(g, x + ex, y - 294, 6, 7, k)
+                g.line([(x + ex - 14, y - 306), (x + ex + 13, y - 304)], 5, k)
+            g.line([(x + 142, y - 200), (x + 172, y - 200)], 3, k)
 
     b.layer(.06, sky)
     b.layer(.6, terraces)
@@ -259,10 +258,9 @@ def chalk(g, a=1., pot=False):
     for i in range(38):
         if r.uniform(0, 1) > a:
             continue
-        x = -190 + i * 10
-        y = -46 + i * 3.4
-        g.line([(x, y), (x + 13, y + 4.4)], 11, '#f4f1e6')
-        g.ellipse(x + r.uniform(-8, 12), y + r.uniform(-9, 12), 3, 2, '#f4f1e6')
+        x, y = 34 - i * 2.2, -70 + i * 4.
+        g.line([(x, y), (x - 2.6, y + 4.8)], 9 + i * .16, '#f4f1e6')
+        g.ellipse(x + r.uniform(-12, 12), y + r.uniform(-6, 6), 3, 2, '#f4f1e6', False)
     if pot:
         g.poly([(-46, -58), (46, -58), (40, -4), (-40, -4)], '#4a4c54', width=2.8)
         g.ellipse(0, -58, 47, 10, '#8a5a3c', width=2.6)
@@ -299,18 +297,24 @@ def tally(g, rows=6, short=(4, 2, 3), last=False, head='SHORT'):
         g.text(str(q), 236, -340 + (i + 1) * 36 + 2, 32, '#c0453a')
 
 
-def _stavros(coat):
+def _stavros(coat, key=True):
     s = chr5.thanasis()
     if not coat:
         P, D, K, M = chr5.P, chr5.D, chr5.K, chr5.M
         v = '#5a5f6c'
-        s.update(sleeve='#e8e2d4', cuff=1.2, wear=[*chr5.hai_quan('#5b5a60', b=1.94, w0=1.5, w1=1.7), ('trunk', P.torso, dict(c='#e8e2d4', chest=.060, waist=.056, hip=.060)), ('trunk', P.open_front, dict(c=v, inner='#e8e2d4', w=.034, lo=.02)), ('collar', D.chia_co, {}), ('hair', P.comb_over, dict(c='#3a3232')), ('hair', P.bald_fringe, dict(c='#3a3232')), ('face', M.ria, dict(c='#3a3232', w=.9, day=.12))])
+        neck = [('collar', D.chia_co, {})] if key else []
+        s.update(sleeve='#e8e2d4', cuff=1.2, wear=[*chr5.hai_quan('#5b5a60', b=1.94, w0=1.5, w1=1.7), ('trunk', P.torso, dict(c='#e8e2d4', chest=.060, waist=.056, hip=.060)), ('trunk', P.open_front, dict(c=v, inner='#e8e2d4', w=.034, lo=.02)), *neck, ('hair', P.comb_over, dict(c='#3a3232')), ('hair', P.bald_fringe, dict(c='#3a3232')), ('face', M.ria, dict(c='#3a3232', w=.9, day=.12))])
     return s
 
 
 @asset('HC-CHR-990', 'The harbour clerk in his shirt sleeves, key around the neck', era='WW2', base='HC-MOT-001', basis='HC-CHR-125 without the coat and the book')
 def clerk_shirt():
     return _stavros(False)
+
+
+@asset('HC-CHR-996', 'The harbour clerk in his shirt sleeves, without the key', era='WW2', base='HC-MOT-001', basis='HC-CHR-125 without the coat and the book')
+def clerk_no_key():
+    return _stavros(False, False)
 
 
 @asset('HC-CHR-991', 'The harbour clerk in his coat, without the book', era='WW2', base='HC-MOT-001', basis='HC-CHR-125')
@@ -320,11 +324,29 @@ def clerk_coat():
     return s
 
 
-def _hasan(tache):
+def _tache(g, S, c='#4f4742'):
+    """A moustache you could hide a pound of beans in."""
+    F = lambda a, lat: S.face(a, lat, 1.05)[0]
+    top = [F(-34, -44), F(-24, -30), F(-10, -21), F(0, -23), F(10, -21), F(24, -30), F(34, -44)]
+    low = [F(24, -44), F(12, -39), F(0, -36), F(-12, -39), F(-24, -44)]
+    g.poly(top + low, c, width=2.2, smooth=True)
+    for a in (-20, -9, 9, 20):
+        g.line([F(a, -28), F(a * 1.12, -36)], 1.8, '#9a938a')
+
+
+def _hasan(tache, sack=False):
     s = chr5.hasan()
-    s['wear'] = [q for q in s['wear'] if q[1] is not chr5.D.bao_vai and (tache or q[1] is not chr5.P.moustache)]
-    s['gait'] = 'HC-MOT-017'
+    s['wear'] = [q for q in s['wear'] if (sack or q[1] is not chr5.D.bao_vai) and q[1] not in (chr5.P.moustache, chr5.P.stubble)]
+    if tache:
+        s['wear'].append(('face', _tache, {}))
+    if not sack:
+        s['gait'] = 'HC-MOT-017'
     return s
+
+
+@asset('HC-CHR-995', 'The porter with a sack on his shoulder', era='WW2', base='HC-MOT-001', basis='HC-CHR-126 with a larger moustache')
+def porter_sack():
+    return _hasan(True, True)
 
 
 @asset('HC-CHR-992', 'The porter without his sack', era='WW2', base='HC-MOT-001', basis='HC-CHR-126')
@@ -345,7 +367,7 @@ def wife():
                       ('hair', chr5.P.cap_hair, dict(c='#3a2f30', line=50, part=0.)), ('hair', chr5.M.khan_vuong, dict(c=k, nut='gay'))])
 
 
-CHR = {k: f'HC-CHR-{n:03d}' for k, n in dict(STAV=990, COAT=991, HASAN=992, SACK=126, SHAVED=993, ELENI=994, DAPHNE=127, ALI=114, KELLER=157, MATE=138, P1=108, P2=57).items()}
+CHR = {k: f'HC-CHR-{n:03d}' for k, n in dict(STAV=990, COAT=991, NOKEY=996, HASAN=992, SACK=995, SHAVED=993, ELENI=994, DAPHNE=127, ALI=114, KELLER=157, MATE=138, P1=108, P2=57).items()}
 V = dict(STAV='EN-05', HASAN='EN-06', ELENI='EN-25', DAPHNE='EN-28', ALI='EN-04', KELLER='EN-10')
 SAY = {'Ayvalik': 'Eye-vah-lick', 'Piraeus': 'Pie-ree-us', 'Hasan': 'Hassan'}
 OPEN, SONG, LINK, LOW, DEEP, LIGHT, SAD, EMPTY, END = 'HC-MUS-018', 'HC-MUS-050', 'HC-MUS-078', 'HC-MUS-067', 'HC-MUS-066', 'HC-MUS-068', 'HC-MUS-019', 'HC-MUS-069', 'HC-MUS-070'
@@ -373,11 +395,11 @@ class S(Sc):
         return self.who(key, CHR[chr or key], x, face, base, V.get(key), **k)
 
 
-def wall(id, title, look, troi='xam', crowd=6, seed=3, coat=1, ship=False, **o):
+def wall(id, title, look, troi='xam', crowd=6, seed=3, coat=1, ship=False, x1=900, **o):
     """The long wall of the harbour: the same angle for every ship."""
     s = S(id, title, 'HC-BG-098', look, 'outdoor', bg_opts=dict(troi_=troi, tau_xa=ship, khoi_tau=ship, **o))
     if crowd:
-        s.crowd(WALL, crowd, 300, 900, 838, 858, SIT, faces=1, seed=seed, emo=['HC-MOT-060', 'HC-MOT-054'], dim=.18, s0=.84, s1=.92)
+        s.crowd(WALL, crowd, 300, x1, 838, 858, SIT, faces=1, seed=seed, emo=['HC-MOT-060', 'HC-MOT-054'], dim=.18, s0=.84, s1=.92)
     s.amb(WAVES, -9).amb(GULLS, -7)
     return s
 
@@ -393,7 +415,7 @@ def ship(id, title, look='ww1_ben_cang', coat=1, line=1., full=0, show=(), post=
     return s
 
 
-def home(id, title, look='ww1_lan_dem', food='beans', n=3, table=True, **o):
+def home(id, title, look='ww1_nha_may', food='beans', n=3, table=True, **o):
     s = S(id, title, 'HC-BG-973', look, 'room', bg_opts=o)
     if table:
         s.prop('HC-PRP-979', 960, 912, z=30, food=food, n=n)
@@ -536,7 +558,7 @@ def s9():
     s.prop('HC-PRP-099', 960, 330, z=60, scale=4.2, chi='chia', t0='S1', t1='S2')
     s.tell('An old iron key, on a string, with a flower cut into the handle.', 'AT', at=(960, 560, 1.75), do=[(0, q, 'hide') for q in ('STAV', 'HASAN')], sfx=[(.2, KEY, 0)])
     s.shot('MCU', on='HASAN', dur=2.4, do=[(0, 'HASAN', 'show'), (0, 'STAV', 'show'), (.2, 'HASAN', 'emo', 'HC-MOT-059'), (.2, 'HASAN', 'look', (780, 640)), (1.2, 'HASAN', 'gesture', 'HC-MOT-048')], sfx=[(1.5, BEANS, 3)])
-    s.prop('HC-PRP-101', 1010, 930, z=12, chi='ca', do=1., t0='S3', scale=1.1)
+    s.prop('HC-PRP-101', 1010, 930, z=12, chi='bao', do=1., t0='S3', scale=1.1)
     s.shot('MS', on='STAV', lines=[('STAV', 'God in heaven! What is wrong with your hands?', dict(wait=.3)), ('KE', 'Hasan was not looking at the beans. He was still looking at the key.', dict(wait=.6))], do=[(0, 'STAV', 'emo', 'HC-MOT-058'), (0, 'HASAN', 'look', 'STAV')], sfx=[(.1, BEANS, 0)], post=.4)
     s.talk(('KELLER', 'How many are missing?', dict(emo='firm', to='STAV', do=[(0, 'KELLER', 'show')])),
            ('STAV', 'I will tell you when I have counted them.', dict(emo='tired', to='KELLER')),
@@ -738,7 +760,7 @@ def s22():
 def s23():
     s = home('S23', 'Branches to the ground', table=False, lua=.7)
     s.prop('HC-PRP-012', 960, 900, z=-6, giay=None)
-    s.put('STAV', 1000, 1, 'sit_table', y=890, z=4)
+    s.put('STAV', 1000, 1, 'sit_table', chr='NOKEY', y=890, z=4)
     s.put('HASAN', 1290, -1)
     s.put('ELENI', 480, 1)
     s.tell('That evening Hasan carried the beans up to them himself. Stavros was sitting on his bed, and holding out the key.', 'WS', at=(930, 640, 1.35), cam=PUSH, do=[(0, 'STAV', 'hold', {'n': ('HC-PRP-099', dict(chi='chia'))}), (0, 'HASAN', 'look', 'STAV')])
@@ -804,7 +826,7 @@ def s26():
 
 
 def s27():
-    s = wall('S27', 'Another ship', 'cq_som_mai', crowd=4, seed=12, ship=True)
+    s = wall('S27', 'Another ship', 'cq_som_mai', crowd=4, seed=12, ship=True, x1=740)
     s.put('STAV', 960, 1, chr='COAT')
     s.put('ALI', 1500, -1)
     s.put('P1', 1700, -1)
@@ -815,7 +837,7 @@ def s27():
     s.tell('The last one had no moustache at all. He was walking across the open quay. And he ducked, under a low door that was not there.', 'MLS', at=(1250, 640, 1.45), do=[(0, 'ALI', 'hide'), (0, 'P1', 'hide'), (0, 'P2', 'hide'), (.2, 'HASAN', 'move', 1300, dict(dur=5., gait=WALK)), (5.6, 'HASAN', 'gesture', DUCK), (6.6, 'STAV', 'emo', 'HC-MOT-059')], post=.9)
     s.talk(('STAV', 'Where is the moustache?', dict(emo='HC-MOT-238', to='HASAN', wait=.4)),
            ('HASAN', 'The sea took it. It did not want the rest of us.', dict(emo='HC-MOT-052', to='STAV', post=.5)), wide=None)
-    s.prop('HC-PRP-099', 960, 700, z=60, scale=5., chi='o', hat=1., t0='S4', t1='S5')
+    s.prop('HC-PRP-099', 960, 800, z=60, scale=4.4, chi='o', hat=1., t0='S4', t1='S5')
     s.tell('He opened his hand. In it was the lock of a blue door. And in the keyhole there was one red seed.', 'AT', at=(960, 560, 1.7), do=[(0, q, 'hide') for q in ('STAV', 'HASAN')], sfx=[(3., KEY, 0)], post=1.)
     s.talk(('HASAN', 'Now my house cannot be locked. You can come in any time you like.', dict(emo='tender', to='STAV', do=[(0, 'STAV', 'show'), (0, 'HASAN', 'show')], post=1.)), wide=None)
     s.shot('MS', at=(1130, 650, 1.8), dur=3.2, do=[(0, 'STAV', 'emo', 'HC-MOT-055'), (.4, 'STAV', 'move', 1190, dict(dur=1., gait=WALK)), (1.4, 'STAV', 'gesture', 'HC-MOT-189'), (1.4, 'HASAN', 'emo', 'HC-MOT-238')])
@@ -823,19 +845,29 @@ def s27():
     return s.cut('door')
 
 
+def evening(s):
+    seated(s, 'STAV', 720, 1, chr='COAT')
+    s.put('HASAN', 1300, -1, chr='SHAVED')
+    s.put('DAPHNE', 1085, 1, y=872, z=8)
+    s.put('ELENI', 1450, -1)
+
+
 def s28():
     s = home('S28', 'One seed', 'med_lang_chieu', food='pot')
-    seated(s, 'STAV', 720, 1, chr='COAT')
-    s.put('HASAN', 1220, -1, chr='SHAVED')
-    s.put('DAPHNE', 965, 1, y=872, z=8)
-    s.put('ELENI', 1400, -1)
-    s.tell('That evening they planted it in a broken pot.', 'WS', at=(1000, 630, 1.35))
+    evening(s)
+    s.tell('That evening they planted it in a broken pot.', 'WS', at=(1040, 630, 1.35))
     s.talk(('STAV', 'One seed. From a tree with branches down to the ground?', dict(emo='HC-MOT-061', to='HASAN', post=.6, do=[('L0e', 'HASAN', 'look', 'ELENI')])),
            ('STAV', 'That tree stood there for twenty years, and never gave us one single pomegranate. My mother shouted at it every morning.', dict(emo='HC-MOT-052', to='HASAN')),
            ('HASAN', 'You knew? Then why did you say nothing?', dict(emo='HC-MOT-059', to='STAV', wait=.5)),
            ('STAV', 'You lied so beautifully. I wanted to hear more.', dict(emo='tender', to='HASAN', wait=.5, post=.9)),
            ('DAPHNE', 'So which tree is this seed from?', dict(emo='HC-MOT-061', to='HASAN')),
            ('HASAN', 'From the market.', dict(emo='HC-MOT-227', to='DAPHNE', wait=.9, post=.8)), wide=None)
+    return s
+
+
+def s29():
+    s = home('S29', 'The red column', 'med_lang_chieu', food='pot', shadow=1.)
+    evening(s)
     s.tell('Stavros opened his book one last time. Received: one seed. And in the red column he wrote: nothing.', 'WS', at=(980, 590, 1.14), cam=CRANE_UP, wait=.6, do=[(0, 'STAV', 'gesture', WRITE), (5., 'HASAN', 'emo', 'HC-MOT-052'), (5., 'ELENI', 'emo', 'HC-MOT-052')], sfx=[(1., PEN, 0)], post=7.2)
     s.text('THE END', 'E-5', 'E', y=890, size=96, spacing=8, plate=.6)
     s.text('Fictional characters, real history. AI-generated voices.', 'E-4.6', 'E', y=970, size=46, c='#efe2c8')
@@ -855,13 +887,13 @@ def respell(scenes):
 
 
 def film():
-    return make('WW2-07', 'The Short Column', respell([globals()[f's{n}']() for n in range(1, 29)]), voices=V,
+    return make('WW2-07', 'The Short Column', respell([globals()[f's{n}']() for n in range(1, 30)]), voices=V,
                 names=dict(STAV='Stavros', KELLER='Mr Keller'),
-                score=[dict(id=END, t0='S28', t1='S28e', gain=0, fade_in=1.5, fade_out=3.)],
+                score=[dict(id=END, t0='S28', t1='S29e', gain=0, fade_in=1.5, fade_out=3.)],
                 chapters=[('Two men on a quay', 'S1'), ('Ship one', 'S2'), ('Ordinary soup', 'S6'), ('Ship two', 'S7'), ('Ship three', 'S10'), ('Talking to the sea', 'S13'), ('Ship four', 'S18'), ('Ship five', 'S22'), ('Ship six', 'S26'), ('Another ship', 'S27')])
 
 
-THUMB = dict(scene='S9', at=9., text='WHO TOOK|THE FOOD?', side='left', zoom=1.15, dx=140, dy=0)
+THUMB = dict(scene='S4', at=24.6, text='WHO TOOK|THE FOOD?', side='left', zoom=1.22, dx=200, dy=20)
 SEO = dict(
     title='He Counted Every Bean. Someone Still Took Five Onions. Greece, 1941',
     alt_titles=['Two Men Who Insulted Each Other for Months | Animated WW2 Story', 'The Clerk, the Porter and the Missing Onions (Piraeus, 1941)'],

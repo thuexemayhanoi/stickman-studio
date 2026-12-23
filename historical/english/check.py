@@ -61,6 +61,10 @@ def look(name, voice=False):
         for c in tl.comps:
             for q in [*c.d['titles'], *c.d['vfx'], *c.d['props']]:
                 [c.when(q[k]) for k in ('t0', 't1') if q.get(k) is not None]
+        for i, c in enumerate(tl.comps):                    # chữ thấp hơn y=880 lúc có lời sẽ đè phụ đề
+            for q in c.d['titles']:
+                if q['y'] + .28 * q['size'] > 895 and any(min(c.when(q['t1']), ln['t1'] + .4) - max(c.when(q['t0']), ln['t0']) > .2 for ln in c.lines):
+                    bad.append(f"{c.d['id']}: text {q['s']!r} at y={q['y']} sits under the subtitles, use y <= 860")
     except (ValueError, KeyError, IndexError, TypeError) as e:
         bad.append(f'time mark: {e}')
     lines = F.speech(film)

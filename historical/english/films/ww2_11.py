@@ -939,7 +939,7 @@ def film():
                 chapters=[('One too many', 'S1'), ('The front step', 'S3'), ('A change of name', 'S5'), ('Springs', 'S9'), ('Dance hall, 1942', 'S10'), ('Ten minutes', 'S14'), ('Monday', 'S17'), ('The postcard', 'S20'), ('Green thread', 'S22'), ('Sunday', 'S27')])
 
 
-THUMB = dict(scene='S2', at=6.4, text="DON'T|SIT|THERE", side='left', zoom=1.25, dx=200, dy=30)
+THUMB = dict(scene='S9', at=7.3, text="DON'T|SIT|THERE", side='left', zoom=1.75, dx=230, dy=60)
 SEO = dict(
     title="Why Liverpool's Chinese Sailors Vanished in 1946 | The Broken Chair",
     alt_titles=["She Laid a Place for Him Every Sunday for 50 Years", 'The Broken Chair | A True Injustice of 1946, Animated'],

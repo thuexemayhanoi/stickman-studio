@@ -260,7 +260,7 @@ def s13():
     s.shot('MCU', on='PINA', lines=[('PINA', 'Luigi.', dict(tone='quiet', wait=.5)), ('PINA', 'Nino.', dict(tone='quiet', wait=.8))], do=[(0, 'PINA', 'base', 'HC-MOT-008'), (0, 'PINA', 'look', (1040, 830)), ('L0', 'PINA', 'emo', 'HC-MOT-061'), ('L1', 'PINA', 'emo', 'HC-MOT-057')], post=.6)
     s.prop(BOARD, 1040, 700, z=20, scale=3., chi='mot', t0='S2', t1='S3')
     s.shot('AT', at=(1040, 700, 2.1), lines=[('PINA', 'Tonio.', dict(tone='quiet', wait=1.2))], post=1.2)
-    s.text('TONIO', 'S2+.5', 'S3-.1', y=930, size=92, spacing=10, plate=.6)
+    s.text('TONIO', 'S2+.5', 'S3-.1', y=860, size=92, spacing=10, plate=.6)
     s.shot('MS', on=['PINA', 'MARTA'], lines=[('MARTA', 'Take your hands off that.', dict(wait=.2)), ('PINA', 'He owes you three sacks.', dict(tone='sad', wait=.6))], do=[(0, 'MARTA', 'show'), (0, 'MARTA', 'look', 'PINA'), (0, 'PINA', 'look', 'MARTA'), ('L0', 'MARTA', 'emo', 'HC-MOT-058'), ('L1', 'PINA', 'emo', 'HC-MOT-055'), ('L1e', 'MARTA', 'look', (1040, 830)), ('L1e+.3', 'MARTA', 'emo', 'HC-MOT-231')], post=1.2)
     s.shot('MCU', on='MARTA', lines=[('KE', 'Grave markers. Freshly painted, with a name on each. Thirteen names.', dict(wait=.4)), ('PINA', 'There is no date. Marta, they have left room for the date.', dict(tone='quiet', wait=.7))], do=[(0, 'MARTA', 'look', (1040, 830))], post=2.4)
     s.amb(HEART, 0).amb(BLIZZARD, -9)
