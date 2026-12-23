@@ -4,7 +4,8 @@ Cách dùng cho đạo diễn (số đo theo H, gốc ở đất giữa hai châ
 - Nền lặp: 092 nghỉ dưới gùi, 093 khắc đồng, 095 dậm chân, 097 chèo thuyền, 099 bào kéo, 110 miết giấy, 111 đạp máy khâu.
   Cả hàng cùng nhịp (095, 110) thì đổi nền bằng lệnh 'base' ở cùng một giây.
 - Dáng đi: 091 leo dốc dưới gùi, 094 đi vòng tránh, 113 vác củi qua tuyết.
-  107 (cử chỉ, không phải dáng đi): sáu bước đi tới .60 H rồi dừng ở giây `dung`, tay tìm đúng tay nắm cửa cao .47 ở giây `nam`; tay xa lướt tường cao .64.
+  107 (cử chỉ, không phải dáng đi): sáu bước đi tới .58 H rồi dừng ở giây `dung`, tay tìm đúng tay nắm cửa cao .47, cách chỗ đứng đầu clip .83 H, ở giây `nam`; tay xa lướt tường cao .64.
+  Cảnh PHẢI kèm các lệnh `move` ở meta `kem` (giây, quãng × chiều cao nhân vật, `dur`), chân đã tính sẵn theo đúng đường đi ấy; hết clip người đứng luôn ở chỗ mới.
   094 ghép giữa hai đoạn 017: đi tới, giảm nhịp đi vòng chừng .8 H, rồi đi tiếp. Người không đổi chiều sâu, sự kính nể nằm ở bước chân, tay và đầu.
 - Cử chỉ có dời thân: 090 lùi .15 H, 105 ngã ngồi về sau (nối nền HC-MOT-133 ở giây `nga`), 112 nhoài tới .10 H. Hết clip thân trôi về chỗ cũ,
   nên cắt cảnh trước khi hết hoặc đổi nền đúng giây ghi ở meta.
@@ -16,6 +17,7 @@ Cách dùng cho đạo diễn (số đo theo H, gốc ở đất giữa hai châ
 """
 from ...core.registry import asset
 from .kit_dien import BET, F, Fv, N, NGOI, Nv, QUY, buoc, chan, cu, di, k, lap, run
+from .kit_doi import lenh, theo
 
 
 # ================================================================ Thế chiến I
@@ -215,7 +217,10 @@ def cay_lua():
     return cu(9.6, *keys, fade=.36)
 
 
-@asset('HC-MOT-107', 'Đếm bước đi dọc hành lang, dừng đúng chỗ không nhìn', era='WW2', who='HC-CHR-113', base='HC-MOT-010', dung=3.55, nam=4.75,
+DI_107 = ((.42, .5775, 3.13),)
+
+
+@asset('HC-MOT-107', 'Đếm bước đi dọc hành lang, dừng đúng chỗ không nhìn', era='WW2', who='HC-CHR-113', base='HC-MOT-010', dung=3.55, nam=4.75, kem=lenh(DI_107),
        basis='người mắt mờ thuộc đường bằng số bước: sáu bước bằng nhau, miệng đếm, mu tay lướt tường, chụm chân đúng vạch rồi tay tìm trúng tay nắm cửa, mắt vẫn nhìn thẳng')
 def dem_buoc():
     di_ = (('f', .165), ('n', .275), ('f', .385), ('n', .495), ('f', .605), ('n', .550))
@@ -230,7 +235,7 @@ def dem_buoc():
         cu_ = r
     keys += [k(3.55, F(cu_ + .230, .640), shrug=-.05, breath=0), k(3.72, F(cu_ + .245, .646, h='point'), head=-7, breath=.9), k(4.05, roll=.35), k(4.35, N(cu_ + .16, .500, h='open')), k(4.75, N(cu_ + .255, .470, h='fist'), breath=-.4, roll=.1),
              k(5.15, smile=.35, lid=.85, head=-4), k(6.4, smile=.2, lid=1.)]
-    return cu(6.4, *keys, fade=.40, tre=.5)
+    return theo(DI_107, cu(6.4, *keys, fade=.40, tre=.5))
 
 
 @asset('HC-MOT-108', 'Tay tả một bức tranh trong không khí', era='WW2', who='HC-CHR-007', base='HC-MOT-002',

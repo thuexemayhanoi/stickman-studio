@@ -119,13 +119,16 @@ def scene_for(a):
             return s, [.2 + lau * q for q in (.08, .36, .64, .92)]
         if clip['kind'] == 'gait':
             s.d['cast']['a']['x'] = 700
-            s.shot('AT', at=(960, 720, 2.1), dur=3., do=[(.2, 'a', 'move', 1300, dict(gait=a.id))])
+            s.shot('AT', at=(960, 720, 2.1), dur=3., do=[(.2, 'a', 'move', 1300, dict(gait=a.id)), *((t, 'a', *lenh) for t, *lenh in a.meta.get('kem', ()))])
             return s, [.6, 1., 1.4, 1.8]
-        s.d['cast']['a']['x'] -= sum(q[2] for q in a.meta.get('kem', ()) if q[1] == 'move') * 165      # đi kèm lệnh move: canh cho quãng đi nằm giữa khung
+        cao = motion.height_of(registry.get(who)())
+        x0 = s.d['cast']['a']['x'] = 960 - cao / 2 * next((q[2] for q in reversed(a.meta.get('kem', ())) if q[1] == 'move'), 0.)      # đi kèm lệnh move: canh cho quãng đi nằm giữa khung
         d = clip.get('dur', 1.)
         frame = 'MCU' if clip['kind'] == 'face' else 'AT'
         cue = [] if clip['kind'] == 'base' else [(.0, 'a', 'emo' if clip['kind'] == 'face' else 'gesture', a.id)]
-        cue += [(t, 'a', lenh[0], 960 + lenh[1] * 165, *lenh[2:]) if lenh[0] == 'move' else (t, 'a', *lenh) for t, *lenh in a.meta.get('kem', ())]      # lệnh đạo diễn luôn đi kèm mã này: kem=((giây, 'face', -1),); quãng 'move' ghi theo H
+        cue += [(t, 'a', 'move', x0 + lenh[1] * cao, *lenh[2:]) if lenh[0] == 'move' else (t, 'a', *lenh) for t, *lenh in a.meta.get('kem', ())]      # lệnh đạo diễn luôn đi kèm mã này: kem=((giây, 'face', -1),); quãng 'move' tính từ chỗ đứng đầu clip, theo chiều cao nhân vật
+        for ma, dx, opts in a.meta.get('canh', ()):          # đạo cụ bày sẵn mà clip chạm tới: (mã, lệch x theo chiều cao nhân vật, tham số của s.prop, có thể kèm t0/t1)
+            s.prop(ma, x0 + dx * cao, **opts)
         for v, dx, dy, t0, t1 in a.meta.get('vfx', ()):      # hiệu ứng luôn đi kèm: (mã, lệch x, lệch y so với gót chân, từ giây, tới giây)
             s.vfx(v, 960 + dx, 880 + dy, t0=t0, t1=t1)
         s.shot(frame, on='a', at=(960, 720, 2.3), dur=max(1.2, d) + .4, do=cue)
@@ -155,6 +158,15 @@ def scene_for(a):
             s.prop(vat, x, y=y, **opts)
             s.shot('AT', at=(x, y - 95, z), dur=4., cam=a.id)
             return s, [.1, 1.3, 2.7, 3.9]
+        if a.meta.get('luot'):                             # cú máy đứng yên mà đời trôi: mỗi quãng một tốp người, giữa hai quãng là mối nối phim
+            moc = (0., *(u * 4. for u in a.meta['nam']), None)
+            for i, (top, t0, t1) in enumerate(zip(a.meta['luot'], moc, moc[1:])):
+                for j, (chr, x, face, base) in enumerate(top):
+                    s.cast(f'q{i}{j}', chr, x=x, face=face, base=base, hidden=i > 0)
+            s.shot('AT', at=a.meta['khung'], dur=4., cam=a.id, do=[(t, f'q{i + n}{j}', viec) for i, t in enumerate(moc[1:-1]) for n, viec in ((0, 'hide'), (1, 'show')) for j in range(len(a.meta['luot'][i + n]))])
+            for t in moc[1:-1]:
+                s.vfx(a.meta['noi'][0], screen=True, t0=t, t1=t + a.meta['noi'][1], opts=a.meta['noi'][2])
+            return s, [.1, *(t + .15 for t in moc[1:-1]), 3.9]
         s.cast('a', who, x=880, face=1, base=stand).cast('b', 'HC-CHR-902', x=1160, face=-1, base=stand)
         s.shot('MS', on=['a', 'b'], dur=4., cam=a.id)
         return s, [.1, 2., 3.9]

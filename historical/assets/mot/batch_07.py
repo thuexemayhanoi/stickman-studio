@@ -3,7 +3,9 @@
 Cách dùng cho đạo diễn (số đo theo H, gốc ở đất giữa hai chân):
 - Dáng đi (142–146, 148, 149, 151–155, 157, 158) gọi bằng gait của lệnh `move`. 146 cầm gậy dò ở tay xa (.315, .50), đầu gậy chạm đất chừng x = .62.
 - 150 là lớp CỘNG lên trên mọi dáng đi và dáng đứng: `amp` .2 (hơi mỏi) → .5 (rã rời) → 1 (sắp khuỵu). Dài 10 giây, mệt tăng dần trong clip rồi tan ở .5 giây cuối.
-- Cử chỉ có dời thân: 147 lùi .42 H rồi lưng chạm vật cản ở giây `cham`; 156 nhảy tới .62 H. Hết clip thân trôi về chỗ cũ, nên cắt cảnh hoặc `set x`.
+- Cử chỉ có dời thân: 156 nhảy tới .58 H; cảnh PHẢI kèm các lệnh `move` ở meta `kem` (giây, quãng × chiều cao nhân vật, `dur`), chân đã tính sẵn theo đúng đường đi ấy; hết clip người đứng luôn ở chỗ mới.
+  147 lùi .35 H rồi lưng chạm vật cản ở giây `cham`: lệnh `move` làm mặt quay theo hướng đi nên ở đây dùng lệnh `set` (meta `kem`) giữ người ở chỗ mới; cảnh sau đặt lại x.
+- 157 giày rộng là kênh `giay` của rig: đặt `set` giay=1 từ đầu cảnh (meta `kem`) thì lúc đứng giày cũng to như lúc đi.
 - 141, 142 cõng người: người trên lưng đặt lệch sau -.10 H; 141 hai tay móc dưới đùi ở (.055, .46) và (.225, .44), 142 ở (.06, .47).
 - 148 người khiêng: đòn trên vai cao .775, tay xa vịn đòn, tay gần giữ dây treo trước bụng (tay neo theo vai nên vật treo phải gắn vào người, không gắn vào đất); hai người cùng dáng, cùng `speed`, người trước xuất phát cùng giây.
 - Điểm chạm: 159 cửa bếp (.42, .12) | 160 miệng nồi (.34, .44) | 161 miệng nồi (.33, .42), bát chìa ra (.44, .55) giây 2.75 | 162 chậu (.24, .10) | 163 vật nhỏ (.215, .447) | 164 hai tay nắm cán ở (.205, .455) và (.150, .61), giẻ chạm đất từ .37 (kéo về) tới .73 (đẩy hết tầm).
@@ -13,6 +15,7 @@ import math
 
 from ...core.registry import asset
 from .kit_dien import BUONG, F, Fv, N, NGOI, Nv, XOM, buoc, chan, cu, di, k, lap, run
+from .kit_doi import lenh, theo
 
 
 @asset('HC-MOT-140', 'Bò bốn chân lần tìm', era='ALL', who='HC-CHR-002',
@@ -70,7 +73,7 @@ def nguoi_mu():
               pose=dict(fw=1., fx=.315, fy=.500, hf='hold', nw=1., nx=.120, ny=.520, hn='open', lid=.03, roll=-.40, brow=.30, neck=3., yaw=.25, smile=.05))
 
 
-@asset('HC-MOT-147', 'Lùi từng bước, mắt không rời', era='ALL', who='HC-CHR-010', base='HC-MOT-010', cham=4.15, toi=-.42,
+@asset('HC-MOT-147', 'Lùi từng bước, mắt không rời', era='ALL', who='HC-CHR-010', base='HC-MOT-010', cham=4.15, kem=((5.2, 'set', dict(rx=-.35, lnx=-.40, lfx=-.30), dict(fade=.3)),),
        basis='gặp điều không dám quay lưng lại: hai tay nâng nửa chừng, lùi gót trước, bước ngắn dần, lưng đụng vật cản thì bắn vai lên')
 def lui_buoc():
     return cu(6.0, k(0, BUONG, lean=2, bend=4, neck=6, head=0, yaw=.40, lookx=.6, lid=1, brow=0, shrug=0, roll=0, breath=0, mouth=0, looky=0, sad=0),
@@ -84,7 +87,7 @@ def lui_buoc():
        basis='hai người một đòn: bước ngắn và cùng chân để vật treo khỏi đu, tay vịn đòn, tay giữ dây, đầu nghiêng tránh đòn')
 def khieng():
     return di(stride=.35, lift=.040, bounce=.021, crouch=.034, dip=.02, lean=7., bend=8., head=-3., arm=0., elbow=0., duty=.66, sway=-.10, speed=.38,
-              pose=dict(shrug=.55, roll=-.65, yaw=.62, **Nv(.170, -.190, 0, 'fist'), **Fv(.205, .040, 0, 'flat'), lid=.85, brow=-.25, neck=4., mouth=.05))
+              pose=dict(shrug=.55, roll=-.65, yaw=.62, nw=1., nx=.165, ny=.500, hn='fist', fw=1., fx=.205, fy=.815, hf='flat', lid=.85, brow=-.25, neck=4., mouth=.05))
 
 
 @asset('HC-MOT-149', 'Đi bụng bầu, tay đỡ lưng', era='ALL', who='HC-CHR-012',
@@ -140,7 +143,10 @@ def duyet_binh():
               pose=dict(neck=0., shrug=.25, lid=1.1, brow=-.20, smile=-.30, breath=1.4, looky=.1, yaw=.40, hn='flat', hf='flat'))
 
 
-@asset('HC-MOT-156', 'Nhảy lò cò qua các ô', era='ALL', who='HC-CHR-043', base='HC-MOT-010', toi=.62, tiep=(.90, 1.36, 1.82, 2.28, 2.80),
+DI_156 = ((.68, .58, 2.12),)
+
+
+@asset('HC-MOT-156', 'Nhảy lò cò qua các ô', era='ALL', who='HC-CHR-043', base='HC-MOT-010', tiep=(.90, 1.36, 1.82, 2.28, 2.80), kem=lenh(DI_156),
        basis='trò lò cò: co một chân, tay giơ thăng bằng, ba nhảy nhỏ, suýt đổ, một nhảy dài, chụm hai chân xuống ô cuối rồi giơ tay ăn mừng')
 def lo_co():
     keys = [k(0, chan((-.05,), (.055,)), Nv(-.06, -.24, 0, 'open'), Fv(.10, -.22, 0, 'open'), rx=0, ry=0, lean=2, bend=4, neck=6, head=6, looky=-.7, lookx=.3, lid=1, brow=0, smile=.2, shrug=0, roll=0, breath=0, mouth=0, nb=-1)]
@@ -153,14 +159,14 @@ def lo_co():
     keys += [k(1.62, roll=.4, lean=1), k(2.18, Nv(-.215, .110), Fv(.160, -.120), roll=-.7, lean=-6, lid=1.35, brow=.9, mouth=.2), k(2.42, roll=.3, lean=12), k(2.60, chan((x - .02, .075, 10), (x + .06, .075, 10)), Nv(-.130, .200), Fv(.150, .210), rx=x + .02, ry=.055),
              k(2.80, chan((x - .045,), (x + .060,)), Nv(-.150, .040), Fv(.230, .030), rx=x, ry=-.090, lean=20, roll=0, mouth=0), k(3.10, Nv(-.080, .250, 0, 'open'), Fv(.130, .255, 0, 'open'), ry=.004, lean=-3, smile=1.0, brow=.6, lid=.85, head=-8, looky=.3, mouth=.25), k(3.5, dict(tnp=20, tfp=20), ry=.020), k(3.7, dict(tnp=0, tfp=0), ry=0),
              k(4.1, BUONG, lean=2, bend=4, head=0, smile=.7, mouth=0, brow=.2, looky=0, lid=1)]
-    return cu(4.4, *keys, fade=.22, tre=.45)
+    return theo(DI_156, cu(4.4, *keys, fade=.22, tre=.45))
 
 
-@asset('HC-MOT-157', 'Đi giày quá rộng, lẹp kẹp', era='ALL', who='HC-CHR-043',
-       basis='giày của người khác: không dám nhấc chân kẻo tuột, gót lê trên đất, mũi giày hếch, thân lắc sang hai bên, tay dang giữ thăng bằng, mắt canh dưới chân')
+@asset('HC-MOT-157', 'Đi giày quá rộng, lẹp kẹp', era='ALL', who='HC-CHR-043', kem=((0, 'set', dict(giay=1.), dict(fade=.01)),),
+       basis='giày của người khác: chân nhấc mà giày chưa chịu nhấc, gót tuột ra khỏi miệng giày, mũi giày quệt đất rồi vỗ bẹp xuống; một tay túm quần kéo gối lên, mắt canh hai mũi giày')
 def giay_rong():
-    return di(stride=.25, lift=.007, bounce=.026, crouch=.052, dip=.25, toe=-24., lean=-5., bend=17., head=17., arm=0., elbow=0., duty=.74, sway=1.05, speed=.23,
-              pose=dict(looky=-.8, lookx=.25, lid=1., brow=.35, smile=-.3, wry=.35, neck=12., shrug=.55, **Nv(-.130, -.205, 0, 'open'), **Fv(.190, -.170, 0, 'open')))
+    return di(stride=.32, lift=.030, bounce=.022, crouch=.040, dip=.18, kick=.085, lean=6., bend=12., head=13., arm=0., elbow=0., duty=.66, sway=.70, speed=.27, limp=.12,
+              pose=dict(giay=1., looky=-.8, lookx=.35, lid=1., brow=.35, smile=-.25, wry=.35, neck=11., shrug=.35, press=.5, **Nv(.060, -.200, 0, 'fist', -1), **Fv(.130, -.235, .1, 'open')))
 
 
 @asset('HC-MOT-158', 'Đi vênh váo ưỡn ngực', era='ALL', who='HC-CHR-020',

@@ -18,7 +18,7 @@
    "contrast": 28.2,
    "change": 2.14,
    "notes": [],
-   "seconds": 0.98,
+   "seconds": 0.67,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -38,7 +38,7 @@
    "contrast": 30.9,
    "change": 2.21,
    "notes": [],
-   "seconds": 0.78,
+   "seconds": 0.6,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -58,7 +58,7 @@
    "contrast": 33.1,
    "change": 2.84,
    "notes": [],
-   "seconds": 0.77,
+   "seconds": 0.61,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -78,7 +78,7 @@
    "contrast": 29.3,
    "change": 1.01,
    "notes": [],
-   "seconds": 0.72,
+   "seconds": 0.6,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -98,7 +98,7 @@
    "contrast": 28.5,
    "change": 1.44,
    "notes": [],
-   "seconds": 0.8,
+   "seconds": 0.61,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -118,7 +118,7 @@
    "contrast": 32.8,
    "change": 1.98,
    "notes": [],
-   "seconds": 0.69,
+   "seconds": 0.64,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -138,7 +138,7 @@
    "contrast": 29.6,
    "change": 3.31,
    "notes": [],
-   "seconds": 0.68,
+   "seconds": 0.61,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -158,7 +158,7 @@
    "contrast": 30.8,
    "change": 3.17,
    "notes": [],
-   "seconds": 0.7,
+   "seconds": 0.68,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -178,7 +178,7 @@
    "contrast": 29.4,
    "change": 4.05,
    "notes": [],
-   "seconds": 0.69,
+   "seconds": 0.62,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -192,13 +192,13 @@
    "license": "LicenseRef-StudioOriginal",
    "source": "Tự dựng bằng mã trong repo",
    "source_file": "historical/assets/mot/batch_10.py",
-   "code": "548f00e2e1e17d6b",
+   "code": "2ebc682ab291dcaa",
    "preview": "historical/previews/mot/HC-MOT-224.webp",
-   "preview_sha256": "e42f00da412c7b499c7c8b021a669f5b5e85848f9dcc0ea55222c4e17b94724d",
-   "contrast": 29.6,
-   "change": 1.62,
+   "preview_sha256": "0475e3b8b7ac58e335dfad6bc2931548554d2da9a1e0ec3cdfb3652bcfc562af",
+   "contrast": 29.5,
+   "change": 1.65,
    "notes": [],
-   "seconds": 0.71,
+   "seconds": 0.68,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -238,7 +238,7 @@
    "contrast": 24.7,
    "change": 1.27,
    "notes": [],
-   "seconds": 0.74,
+   "seconds": 0.64,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -258,7 +258,7 @@
    "contrast": 22.0,
    "change": 1.39,
    "notes": [],
-   "seconds": 0.74,
+   "seconds": 0.65,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -278,7 +278,7 @@
    "contrast": 28.1,
    "change": 2.32,
    "notes": [],
-   "seconds": 0.7,
+   "seconds": 0.61,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -298,7 +298,7 @@
    "contrast": 31.0,
    "change": 2.7,
    "notes": [],
-   "seconds": 0.73,
+   "seconds": 0.71,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -318,7 +318,7 @@
    "contrast": 31.4,
    "change": 4.26,
    "notes": [],
-   "seconds": 0.87,
+   "seconds": 0.68,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -338,7 +338,7 @@
    "contrast": 27.0,
    "change": 1.15,
    "notes": [],
-   "seconds": 0.73,
+   "seconds": 0.6,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -358,7 +358,7 @@
    "contrast": 32.7,
    "change": 1.45,
    "notes": [],
-   "seconds": 0.83,
+   "seconds": 0.65,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -378,7 +378,7 @@
    "contrast": 29.0,
    "change": 0.74,
    "notes": [],
-   "seconds": 0.69,
+   "seconds": 0.57,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -398,7 +398,7 @@
    "contrast": 30.7,
    "change": 4.5,
    "notes": [],
-   "seconds": 0.77,
+   "seconds": 0.66,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -418,7 +418,7 @@
    "contrast": 25.3,
    "change": 1.07,
    "notes": [],
-   "seconds": 0.8,
+   "seconds": 0.65,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -434,11 +434,11 @@
    "source_file": "historical/assets/mot/batch_10.py",
    "code": "a50e06280fe7592d",
    "preview": "historical/previews/mot/HC-MOT-236.webp",
-   "preview_sha256": "773dcfea4923bb30abe5bec6a9145012a7268c2c492a614162b7ee4266369824",
-   "contrast": 24.1,
+   "preview_sha256": "7baf7d767867d8264d858203e043884c3b4511a7d8651540594f7683c6c33b4a",
+   "contrast": 23.9,
    "change": 0.96,
    "notes": [],
-   "seconds": 0.7,
+   "seconds": 0.61,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -458,7 +458,7 @@
    "contrast": 25.2,
    "change": 3.19,
    "notes": [],
-   "seconds": 0.68,
+   "seconds": 0.66,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -478,7 +478,7 @@
    "contrast": 21.7,
    "change": 0.7,
    "notes": [],
-   "seconds": 0.69,
+   "seconds": 0.67,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -498,7 +498,7 @@
    "contrast": 26.2,
    "change": 4.36,
    "notes": [],
-   "seconds": 0.7,
+   "seconds": 0.66,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -518,7 +518,7 @@
    "contrast": 28.9,
    "change": 2.55,
    "notes": [],
-   "seconds": 0.69,
+   "seconds": 0.63,
    "technical": "PASS",
    "human_visual_score": null
   }

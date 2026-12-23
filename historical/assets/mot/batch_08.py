@@ -8,12 +8,13 @@ Cách dùng cho đạo diễn (số đo theo H, gốc ở đất giữa hai châ
   179 đầu que chạm đất .45–.70 | 180 bảng ở x = .37, dòng chữ cao .84 rồi .74.
 - Cử chỉ hai người: người kia đứng cách `cach` H. 182 người được chải tóc NGỒI quay cùng hướng, đỉnh đầu cao .77 | 183 vai người mặc áo cao .76, quay cùng hướng
   189 ôm: hai người cùng bật clip, cách .30 H, `face` ngược nhau.
-- 181 đi dọc hàng: bước ngang .22 H giữa hai lần phát, tổng .44 H.
+- 181 đi dọc hàng: bước ngang .22 H giữa hai lần phát, tổng .44 H; cảnh PHẢI kèm các lệnh `move` ở meta `kem` (giây, quãng × chiều cao nhân vật, `dur`), chân đã tính sẵn theo đúng đường đi ấy; hết clip người đứng luôn ở chỗ mới.
 """
 import math
 
 from ...core.registry import asset
 from .kit_dien import BUONG, F, Fv, N, NGOI, Nv, QUY, XOM, buoc, chan, cu, k, lap, run
+from .kit_doi import lenh, theo
 
 
 @asset('HC-MOT-165', 'Quét chổi, vun lại, đứng nhìn chỗ vừa sạch', era='ALL', who='HC-CHR-016',
@@ -213,17 +214,20 @@ def viet_bang():
 
 
 # ================================================================ cử chỉ chăm nhau
-@asset('HC-MOT-181', 'Phát thẻ, phát giấy dọc hàng', era='ALL', who='HC-CHR-002', base='HC-MOT-010', phat=(1.05, 2.75, 4.45), toi=.44,
+DI_181 = ((1.62, .2225, .80), (3.32, .4425, .80))
+
+
+@asset('HC-MOT-181', 'Phát thẻ, phát giấy dọc hàng', era='ALL', who='HC-CHR-002', base='HC-MOT-010', phat=(1.05, 2.75, 4.45), kem=lenh(DI_181),
        basis='phát từng người: rút tờ trên cùng, nhìn mặt mới đưa, bước ngang một bước; người cuối thì hết, xòe tay lật xấp giấy')
 def phat_the():
     def dua(t, x, het=False):
         return [k(t - .45, N(.215 + x, .570, h='hold'), F(.185 + x, .545, h='hold'), looky=-.55, lookx=.2, head=9, lean=5), k(t - .25, N(.250 + x, .600)),
                 k(t, N(.385 + x, .610), lean=10, head=-1, looky=.05, lookx=.7, brow=.3), k(t + .28, N(.375 + x, .605, h='open'), smile=.25), k(t + .52, N(.250 + x, .570), smile=.05, brow=0, lean=4)]
-    return cu(6.4, k(0, BUONG, rx=0, lean=3, bend=5, neck=7, head=2, yaw=.42, lookx=.3, looky=0, lid=.95, brow=0, smile=0, roll=0, shrug=0, breath=0, mouth=0), *dua(1.05, 0),
+    return theo(DI_181, cu(6.4, k(0, BUONG, rx=0, lean=3, bend=5, neck=7, head=2, yaw=.42, lookx=.3, looky=0, lid=.95, brow=0, smile=0, roll=0, shrug=0, breath=0, mouth=0), *dua(1.05, 0),
               *buoc(1.62, .40, (-.05, .055), ('f', .275), ('n', .170), lift=.028, nhon=6, ry=-.012, nhun=.006), *dua(2.75, .22),
               *buoc(3.32, .40, (.170, .275), ('f', .495), ('n', .390), lift=.028, nhon=6, ry=-.012, nhun=.006),
               k(4.10, F(.625, .545, h='hold'), N(.655, .575, h='hold'), looky=-.6, lookx=.2, head=11, lean=6), k(4.45, N(.690, .570)), k(4.62, N(.660, .585), brow=.5, lid=1.25), k(4.80, F(.610, .600), N(.680, .555), roll=.25), k(5.00, F(.620, .530), roll=-.2),   # lật xấp, hết rồi
-              k(5.40, Nv(.190, -.130, .1, 'open'), Fv(.250, -.120, .1, 'open'), shrug=1.1, lean=0, head=2, looky=0, lookx=.7, roll=.35, sad=.4, smile=-.2, brow=.7), k(6.1, shrug=.7), fade=.3)
+              k(5.40, Nv(.190, -.130, .1, 'open'), Fv(.250, -.120, .1, 'open'), shrug=1.1, lean=0, head=2, looky=0, lookx=.7, roll=.35, sad=.4, smile=-.2, brow=.7), k(6.1, shrug=.7), fade=.3))
 
 
 @asset('HC-MOT-182', 'Chải tóc, cắt tóc cho người ngồi', era='ALL', who='HC-CHR-017', base='HC-MOT-016', cach=.36, cat=(3.05, 3.45),

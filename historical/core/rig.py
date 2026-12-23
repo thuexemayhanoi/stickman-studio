@@ -12,6 +12,7 @@ Kênh chân:  lnx lny lfx lfy vị trí bàn chân gần/xa; tnp tfp độ nhón
 Kênh mặt:   brow (−1 cau … +1 nhướn), wry (lệch hai mày: + mày gần nhướn, mày xa cau; miệng nhếch theo), sad (đầu mày trong nhấc lên 0..1), lid (0 nhắm, 1 thường, 1.3 trợn),
             smile (−1..1), mouth (hé 0..1), lookx looky (−1..1), tear (0..1)
 Mặt thêm:   press môi mím lượn sóng, puff má phồng, crinkle nhăn mũi, wink nhắm một mắt (>0 mắt gần, <0 mắt xa); mặc định 0 thì mặt vẽ y như không có kênh
+Giày rộng:  giay 0..1 đổi giày của nhân vật thành giày thừa cỡ, gót tuột khỏi miệng giày khi nhấc chân; mặc định 0 thì giày vẽ y như cũ. Bật cả cảnh: (0, ai, 'set', dict(giay=1), dict(fade=.01))
 Kênh rời:   hn, hf: dáng bàn tay 'relax' 'open' 'fist' 'point' 'hold' 'flat', 'so0'…'so5' giơ số ngón đếm được; v: khẩu hình khi nói
 
 build['tilt']: vai gần thấp hơn vai xa (vì đeo nặng), theo H.
@@ -31,7 +32,7 @@ REST = dict(rx=0., ry=0., lean=2., bend=3., neck=6., head=0., roll=0., yaw=.36, 
             n1=6., n2=16., f1=10., f2=18., nx=0., ny=0., nw=0., fx=0., fy=0., fw=0., nk=0., fk=0., nb=0., fb=0.,
             lnx=-.05, lny=0., lfx=.055, lfy=0., tnp=0., tfp=0.,
             brow=0., wry=0., sad=0., lid=1., smile=0., mouth=0., lookx=0., looky=0., tear=0.,
-            press=0., puff=0., crinkle=0., wink=0.)
+            press=0., puff=0., crinkle=0., wink=0., giay=0.)
 BUILD = dict(h=1., head=.113, neck=.040, torso=.275, thigh=.232, shin=.232, upper=.152, fore=.148,
              shoulder=.068, hip=.05, arm_w=.031, leg_w=.037, hand=.022, foot=.078, hunch=0., belly=0.,
              long=1.06, wide=.95, jaw=.74, eye=1., nose=1., age=0., brow_w=1., lip=1., tilt=0.)
@@ -222,6 +223,21 @@ def draw_count(g, s, skin, n, out):
         g.limb([(s * .1, -s * .55), (s * .7, -s * .35), (s * .95, s * .15)], day * .8, day * .7, skin, shade_k=0)
 
 
+def draw_loose_shoe(g, S, q, turn, L, w, h, shoe, sock, k):
+    """Giày rộng quá cỡ (kênh `giay` 0..1): mũi giày thừa ra trước, bàn chân nhấc gót thì giày treo ở mũi chân, gót tuột ra khỏi miệng giày."""
+    px, py = q(L * .92, .0154 * h + w * .40)              # mũi bàn chân tì vào lòng giày: giày xoay quanh điểm này, chậm hơn bàn chân
+    a = turn * lerp(1., .15, k)
+    co, si = math.cos(a), math.sin(a)
+
+    def z(x, y):
+        return px + S.f * (x * co - y * si), py + x * si + y * co
+    dai, cao = lerp(.10, .88, k) * L, lerp(1., 1.75, k) * w
+    lung, mieng = -L * lerp(.98, 1.22, k), -L * .30
+    g.poly([z(lung + w * .1, -cao * .80), z((lung + mieng) / 2, -cao * 1.22), z(mieng + w * .2, -cao * .95), z((lung + mieng) / 2, -cao * .5)], shade(shoe, -.45), smooth=True)      # miệng giày há
+    g.poly([q(-.022 * h, -w * .75), q(w * .55, -w * .7), q(L * .8, .0154 * h - w * .3), q(L * .92, .0154 * h + w * .36), q(-.012 * h, .018 * h + w * .30), q(-.030 * h, .006 * h)], sock, smooth=True)
+    g.poly([z(lung, -w * .06), z(lung - w * .05, -cao * .82), z((lung + mieng) / 2, -cao * .72), z(mieng, -cao * .98), z(-L * .05, -cao * .92), z(dai * .72, -cao * .92), z(dai, -cao * .42), z(dai * .93, 0), z(-L * .3, w * .02)], shoe, smooth=True)
+
+
 def draw_leg(g, S, spec, side):
     b, far = S.b, side == 'f'
     dim = -.18 if far else 0.
@@ -234,7 +250,9 @@ def draw_leg(g, S, spec, side):
 
     def q(x, y):
         return an[0] + S.f * (x * co - y * si), an[1] + x * si + y * co
-    if form != 'bare':
+    if S.p.get('giay', 0.) > .01:
+        draw_loose_shoe(g, S, q, turn, L, w, h, shoe, shade(spec.get('sock', spec.get('skin', '#f0d7b4')), dim), min(1., S.p['giay']))
+    elif form != 'bare':
         g.poly([q(-.02 * h, -w * .55), q(w * .6, -w * .6), q(L - w * .3, .0154 * h - w * .75), q(L + w * .25, .0154 * h - w * .05),
                 q(L, .0154 * h + w * .42), q(-.02 * h, .018 * h + w * .28)], shoe, smooth=True)
     else:

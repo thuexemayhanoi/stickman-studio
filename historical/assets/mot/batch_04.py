@@ -7,7 +7,7 @@ Cách dùng cho đạo diễn (số đo theo H, gốc ở đất giữa hai châ
   (đi hết 4,5 H, chừng 1500 px, thì kiệt sức): cho một lệnh đi dài xuyên qua các cú cắt ngày đêm. Các dáng khác là thông số cố định, muốn mệt dần thì
   chồng HC-MOT-150 lên với `amp` .2 → 1; muốn đổi tâm trạng thì đổi nét mặt và chồng 041, 039, 040.
 - Điểm chạm: 065 đầu vồ vượt quá tay xa: tay xa tới (.445, .68) và (.42, .455), giây .80 và 2.72 | 066 mặt chuông x = .335, giây .95 | 070 vách đất x = .37
-  076 dây qua vai gần, chạy xuống hai tay (.40, .43) và (.475, .375) lúc dồn sức | 078 mâm cao .11, tâm (.36, .11), rổ bát sau hông x = −.15, lồng bàn đậy ở giây 5.0 | 084 vách x = .40 | 089 cột ngay sau lưng x = −.10, đầu cột cao .995.
+  076 dây qua vai gần, chạy xuống hai tay (.40, .43) và (.475, .375) lúc dồn sức | 078 đi kèm mâm PRP-056 theo meta `canh`: tâm mâm x = +.42, cỡ .62, lật mặt (`flip`), sáu lượt đổi trạng thái bát và lồng bàn trùng lúc tay che; người mặc áo dài tay, không đeo đai dài kẻo đuôi đai chạm sàn khi quỳ | 084 vách x = .40 | 089 cột ngay sau lưng x = −.10, đầu cột cao .995.
 - 067 quay mặt sang PHẢI thì tay xa là tay trái: kim nằm ở tay trái, đúng chi tiết của phim CQ-03. Quay sang trái là thành thuận tay phải.
 - 072 bật cho cả đám ở lệch nhau .0–.2 giây thì buồn cười hơn là đúng cùng lúc.
 """
@@ -181,20 +181,23 @@ def ganh_ron_ren():
               pose=dict(shrug=.6, nw=1., nx=.235, ny=.715, hn='fist', fw=1., fx=.300, fy=.560, hf='flat', lookx=.55, looky=-.25, roll=-.2, brow=.15))
 
 
-@asset('HC-MOT-078', 'Bày mâm, úp bát, đậy lồng bàn', era='MED', who='HC-CHR-006', base='HC-MOT-008', hit=1.10, day=5.0,
-       basis='dọn cơm mâm thấp: lấy bát trong rổ sau hông, soi lòng bát rồi úp đúng chỗ người ngồi; cái thứ hai lau mép; đậy lồng bàn rồi đặt tay lên một lúc')
+def mam_078(moc):
+    """Mâm PRP-056 đi kèm 078, lật trạng thái đúng lúc tay che: (từ giây, tới giây, lồng bàn, bát nào đã úp). Tâm mâm cách gối .42 chiều cao người."""
+    return tuple(('HC-PRP-056', .42, dict(z=-5, scale=.62, flip=True, t0=a, t1=b, long_=lb, up=up, com=(0,) * 5, dua=5, hoi=False)) for a, b, lb, up in moc)
+
+
+@asset('HC-MOT-078', 'Bày mâm, úp bát, đậy lồng bàn', era='MED', who='HC-CHR-080', base='HC-MOT-008', hit=4.05, day=5.72,
+       canh=mam_078(((None, .78, 'dung', (0, 2)), (.78, 2.62, 'dung', (0, 2, 3)), (2.62, 4.05, 'dung', (0, 1, 2, 3)), (4.05, 4.98, 'dung', (0, 1, 2, 3, 4)), (4.98, 5.72, 'nhac', (0, 1, 2, 3, 4)), (5.72, None, 'day', (0, 1, 2, 3, 4)))),
+       basis='dọn cơm mâm thấp cho năm người: úp từng cái bát, cái thứ hai lau mép rồi mới úp, cái cuối cầm lên nhìn một lúc; với lồng bàn dựng sau hông đậy lại rồi đặt tay lên')
 def bay_mam():
-    return cu(7.2, k(0, N(.100, .150, h='relax'), F(.210, .160, h='flat'), lean=6, bend=9, neck=9, head=9, looky=-.7, lookx=0, roll=0, shrug=0, lid=.9, brow=0, yaw=.36, rx=0, nb=-1, fb=-1),
-              k(.36, N(-.150, .120, h='hold'), F(.190, .180), yaw=-.35, lookx=-.5, looky=-.6, lean=-8, bend=4, roll=-.3, head=10),                                                  # một: với ra rổ sau hông
-              k(.72, N(.205, .400), yaw=.40, lookx=.2, looky=-.1, lean=2, bend=3, roll=.35, head=2, shrug=.3), k(.86, N(.205, .405), dict(hn='flat')),                                  # giơ ngang mắt, lật
-              k(1.10, N(.360, .150), lean=26, bend=17, roll=0, looky=-.75, head=8, shrug=0), k(1.22, N(.355, .145)), k(1.45, N(.330, .195), lean=20),
-              k(1.78, N(.120, .260, h='hold'), F(.330, .150, h='hold'), lean=13, bend=12, head=11), k(2.10, N(.215, .290, h='flat'), F(.300, .300), lean=3, bend=8, head=14, looky=-.45, brow=-.25),   # hai: tay kia cầm bát, tay này lau mép
-              *[k(2.10 + .16 * i, N(.215 + .030 * math.cos(i * 1.57), .290 + .024 * math.sin(i * 1.57)), roll=.12 * (-1) ** i) for i in range(1, 7)],
-              k(3.25, N(.180, .230, h='relax'), F(.325, .345), looky=0, head=2, roll=.4, brow=.2, lid=.7), k(3.62, F(.400, .150, h='flat'), lean=20, bend=15, roll=0, looky=-.75, head=8, brow=0, lid=.9), k(3.80, F(.390, .180)),
-              k(4.15, N(-.010, .160, h='hold'), F(.215, .165, h='hold'), lean=7, bend=12, yaw=.10, lookx=-.2, head=12), k(4.55, N(.150, .500), F(.350, .520), lean=-7, bend=-2, yaw=.40, lookx=.1, looky=-.2, head=4, shrug=.55, breath=.8),   # ba: nhấc bổng lồng bàn
-              k(5.0, N(.225, .200), F(.420, .200), lean=25, bend=15, head=9, looky=-.8, shrug=0, breath=0), k(5.12, N(.225, .206), F(.418, .206), dict(hn='open', hf='open')),
-              k(5.55, N(.320, .275, h='flat'), F(.235, .165, h='relax'), lean=15, bend=13), k(5.9, N(.320, .266), lid=.45, head=14, sad=.4, breath=.7), k(6.5, N(.320, .268), breath=-.5, shrug=-.35),
-              k(7.2, N(.130, .180, h='relax'), F(.200, .175), lean=4, bend=5, head=6, neck=6, lid=.9, sad=0, shrug=0, breath=0), fade=.36)
+    return cu(7.6, k(0, N(.120, .170, h='relax'), F(.300, .200, h='relax'), lean=9, bend=9, neck=9, head=9, looky=-.7, lookx=.3, roll=0, shrug=0, lid=.9, brow=0, yaw=.40, rx=0, sad=0, breath=0, nb=-1, fb=-1),
+              k(.40, F(.415, .140, h='hold'), lean=24, bend=15, head=7), k(.62, F(.440, .185)), k(.78, F(.452, .165, h='flat'), roll=.15), k(.95, F(.433, .142)), k(1.20, F(.400, .220, h='relax'), lean=14, bend=11, roll=0),   # một: lật úp gọn
+              k(1.45, N(.285, .185, h='hold'), F(.345, .200, h='flat'), lean=19, bend=15, head=12), *[k(1.62 + .15 * i, F(.325 + .026 * math.cos(i * 1.57), .200 + .012 * math.sin(i * 1.57)), roll=.10 * (-1) ** i) for i in range(6)],      # hai: tay giữ, tay lau mép
+              k(2.46, F(.385, .270, h='relax'), N(.300, .200), head=9), k(2.62, N(.340, .210, h='flat')), k(2.80, N(.327, .188)),
+              k(3.10, N(.272, .150, h='hold'), F(.330, .235, h='relax'), lean=12, bend=14, head=14), k(3.40, lookx=.1, sad=.55, brow=.2, lid=.7, breath=.8, lean=9), k(3.82, breath=-.4), k(4.05, N(.300, .165, h='flat')), k(4.25, N(.289, .150), lid=.5),      # ba: cái bát cuối, chần chừ
+              k(4.68, N(-.085, .262, h='hold'), F(.165, .305, h='hold'), lean=-3, bend=6, yaw=.10, lookx=-.4, looky=-.4, head=7, sad=.2, lid=.95), k(4.82, N(-.090, .252), F(.158, .296), lean=-5), k(5.12, N(.215, .385), F(.410, .505), lean=-4, bend=0, yaw=.42, lookx=.3, looky=-.3, head=3, shrug=.55, breath=.8),   # nhấc bổng lồng bàn
+              k(5.45, N(.212, .372), F(.408, .490)), k(5.80, N(.205, .165), F(.415, .302), lean=16, bend=12, head=9, looky=-.75, shrug=0, breath=0), k(5.95, N(.205, .172), F(.415, .306), dict(hn='open')),
+              k(6.40, N(.330, .300, h='flat'), F(.300, .225, h='relax'), lean=13, bend=12, sad=.5), k(6.75, N(.330, .292), lid=.4, head=14, breath=.7), k(7.6, N(.300, .250, h='relax'), F(.260, .210), lean=8, bend=8, head=8, neck=7, lid=.9, sad=.2, breath=0), fade=.36)
 
 
 @asset('HC-MOT-079', 'Ăn vội rồi khựng lại, ăn chậm dần', era='MED', who='HC-CHR-010', base='HC-MOT-008', khung=2.55,

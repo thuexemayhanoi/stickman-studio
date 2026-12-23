@@ -103,13 +103,14 @@ def cuoi_gap():
 @asset('HC-MOT-224', 'Quay đi khóc, vai rung', era='ALL', who='HC-CHR-002', base='HC-MOT-010', quay=.85,
        basis='không cho ai thấy: ngửa mặt giữ nước mắt, quay mặt hẳn đi, vai giật không tiếng, tay đưa ra sau xua đừng lại gần, quệt mặt, hít một hơi, quay lại')
 def quay_khoc():
-    keys = [k(0, DUNG, BUONG, nb=-1), k(.35, sad=.8, head=-8, looky=.6, lid=.9, breath=1.1), k(.85, yaw=-1.35, head=12, neck=11, bend=15, lookx=-.8, looky=-.5, lid=.3, tear=.4)]
+    keys = [k(0, DUNG, BUONG, nb=1), k(.35, sad=.8, head=-8, looky=.6, lid=.9, breath=1.1), k(.85, yaw=-1.35, head=12, neck=11, bend=15, lookx=-.8, looky=-.5, lid=.3, tear=.4)]
     for i in range(4):
         t = 1.15 + i * .42
         keys += [k(t, shrug=1.2, breath=.9), k(t + .12, shrug=.5), k(t + .22, shrug=.95), k(t + .36, shrug=.2, breath=-.7)]
     keys += [k(2.0, F(.245, .560, .1, 'open')), k(2.20, F(.300, .565, .1)), k(2.40, F(.240, .558, .1)), k(2.60, F(.300, .565, .1)), k(2.95, F(.130, .500, h='relax')),
-             k(3.35, N(-.120, .770, .1, 'fist'), head=8), k(3.55, N(-.060, .785, .1)), k(3.72, N(-.130, .765, .1)), k(4.10, N(-.050, .520, h='relax'), breath=1.6, shrug=.7, bend=3, head=-3, lid=.6), k(4.55, yaw=.38, lookx=.6, looky=0, breath=-.8, shrug=0, lid=.8, sad=.6, smile=.25, tear=.15, bend=5, neck=6, head=0)]
-    return cu(5.2, *keys, fade=.3, tre=.5)
+             k(3.32, N(-.064, .893, .05, 'fist'), head=13, lid=.12), k(3.50, N(-.050, .880, .05), head=9), k(3.66, N(-.070, .898, .05)), k(3.84, N(-.045, .872, .05), head=6), k(4.02, N(-.110, .760, .1), lid=.5),   # nắm tay dụi đúng mắt, hai lượt, mắt nhắm
+             k(4.32, N(-.030, .455, h='relax'), breath=1.6, shrug=.7, bend=3, head=-3, lid=.6), k(4.60, BUONG), k(4.75, yaw=.38, lookx=.6, looky=0, breath=-.8, shrug=0, lid=.8, sad=.6, smile=.25, tear=.15, bend=5, neck=6, head=0)]
+    return cu(5.4, *keys, fade=.3, tre=.5)
 
 
 # ================================================================ nét mặt có diễn tiến

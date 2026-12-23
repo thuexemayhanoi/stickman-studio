@@ -32,15 +32,17 @@ def through_sheets(u, t, amount=430., lop=(.20, .46, .72), thap=640., gan=.75):
     return dict(dx=amount * (2 * p - 1), dy=thap + 62 * sum(chui) + 5 * math.sin(TAU * 1.9 * t) * (1 - soft((u - .82) / .1)), zoom=1 + gan + .09 * sum(chui), rot=2.6 * ngang)
 
 
-@asset('HC-CAM-042', 'Máy cố định đầu bàn, thời gian trôi quanh cái ghế', era='WW2', bg='HC-BG-031', nam=(.24, .50, .74), basis='WW2-11: khung bàn ăn đứng nguyên qua nhiều năm; mọi thứ quanh cái ghế đổi, chỉ khung hình và cái ghế thì không')
-def head_of_table(u, t, amount=1., nam=(.24, .50, .74), lech=((0., 0., 0.), (2.6, -1.6, .10), (-2.2, 1.8, -.12), (.6, .4, .03))):
-    """Máy đứng nguyên một chỗ suốt cỡ máy: không lia, không đẩy. Thời gian chỉ lộ ở mối nối: sang mỗi quãng năm (u trong `nam`) khung giật nhẹ như hai cuộn phim dán lại, rồi nằm lệch đi vài px so với quãng trước, vì chẳng ai đặt lại chân máy đúng y chỗ cũ.
-    Đổi người, đổi mùa, đổi đồ trên bàn đúng ở các mốc `nam`; cái ghế thì để yên."""
+@asset('HC-CAM-042', 'Máy cố định đầu bàn, thời gian trôi quanh cái ghế', era='WW2', bg='HC-BG-031', nam=(.24, .50, .74), khung=(1290, 660, 1.75),
+       luot=((('HC-CHR-138', 1035, 1, 'HC-MOT-010'), ('HC-CHR-137', 1540, -1, 'HC-MOT-010')), (('HC-CHR-137', 1035, 1, 'HC-MOT-010'),), (('HC-CHR-139', 1540, -1, 'HC-MOT-010'),), ()), noi=('HC-VFX-101', .42, dict(ro=((-.08, .42),), lo=False, noi=0.)),
+       basis='WW2-11: khung bàn ăn đứng nguyên qua nhiều năm; mọi thứ quanh cái ghế đổi, chỉ khung hình và cái ghế thì không')
+def head_of_table(u, t, amount=1., nam=(.24, .50, .74), lech=((0., 0., 0., 1.), (17., -10., .38, 1.018), (-15., 11., -.42, 1.034), (6., 3., .14, 1.010))):
+    """Máy đứng nguyên một chỗ suốt cỡ máy: không lia, không đẩy. Năm tháng chỉ lộ ở mối nối: sang mỗi quãng năm (u trong `nam`) khung hình tuột khỏi cửa phim, nhảy dọc hai nấc rồi mới ngồi vào chỗ; quãng mới nằm lệch hẳn quãng trước, vì chẳng ai đặt lại chân máy đúng y chỗ cũ.
+    Đúng các mốc `nam`, cảnh PHẢI kèm ba việc: vệt sáng nối phim (meta `noi`: HC-VFX-101, bật .42 giây), đổi người bằng hide/show, đổi đồ trên bàn. Cái ghế thì để yên. Mẫu bốn quãng ở meta `luot`."""
     i = sum(u >= q for q in nam)
-    x, y, r = lech[min(i, len(lech) - 1)]
+    x, y, r, z = lech[min(i, len(lech) - 1)]
     s = (u - nam[i - 1]) * giay(u, t) if i else 9.
-    nay = math.exp(-22 * s) if s < 1 else 0.
-    return dict(dx=amount * x, dy=amount * (y - 9 * nay), rot=amount * r)
+    tuot = -96. if s < .125 else 38. if s < .21 else -12. if s < .26 else 0.      # hai khung phim trượt lên, hai khung bật xuống, một khung lắng
+    return dict(dx=amount * x, dy=amount * (y + tuot), rot=amount * r, zoom=1 + amount * (z - 1 + (.05 if s < .21 else 0.)))
 
 
 @asset('HC-CAM-043', 'Đảo khung hình lộn ngược theo tờ báo', era='WW2', bg='HC-BG-032', basis='WW2-12: người mù chữ cầm báo ngược; máy nghiêng đầu đọc thử, rồi lộn hẳn cho vừa tờ báo')
