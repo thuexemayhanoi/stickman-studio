@@ -3,7 +3,8 @@
     python -m historical.matrix.needmap           # thêm nhu cầu mới vào NEED_MAP.csv, không đổi dòng cũ
     python -m historical.matrix.needmap --review  # in các dòng nối tự động vào mã lõi để người soát
 
-Cột `cách_nối`: 'lõi' = mã lõi đã đủ dùng, 'mở rộng' = mã mới dành cho nhu cầu này, 'soát' = nối tự động, cần người soát.
+Cột `cách_nối`: 'lõi' = mã lõi đã đủ dùng, 'mở rộng' = mã mới dành cho nhu cầu này,
+'nối tay' = dùng chung mã lõi theo quyết định trong HAND, 'soát' = nối tự động theo chữ, đã đọc lại một lượt.
 """
 import csv
 import re
@@ -16,6 +17,14 @@ from . import filmfmt
 PATH = registry.ROOT / 'matrix/NEED_MAP.csv'
 COLS = ['kind', 'need', 'film', 'code', 'cách_nối']
 TRIALS = ('WW1-01', 'CQ-01', 'WW3-01')      # mã lõi được làm theo ba phim này
+# Quyết định nối tay sau khi soát; None = trùng chữ nhưng khác việc, phải làm mã mới.
+HAND = {
+    ('WW2-09', 'Voi đi rón rén qua phố đêm'): None,                                     # dáng voi, không dùng dáng người
+    ('MED-01', 'Gánh tiểu sành rón rén qua ruộng đêm'): None,                           # hai người gánh chung một đòn
+    ('CQ-07', 'Cổng thành đất nện có mái hiên hẹp, vọng lâu gỗ'): 'HC-BG-018',
+    ('WW2-06', 'Bếp nhà dân thành lớp học lén'): 'HC-BG-031',
+    ('WW3-04', 'Khoang toa ngủ trẻ em có dây phơi và tranh dán'): 'HC-BG-023',
+}
 STOP = set('và của là có cho với trong trên dưới một hai ba bốn các bộ mẫu cảnh chủ đề tiếng cái kiểu máy đèn người nhỏ lớn cũ mới dáng áo mũ tay để khi về ra vào không theo từ đến'.split())
 
 
@@ -37,10 +46,11 @@ def load():
 
 def update():
     from .registry_csv import TOTAL, core_names, is_core
-    rows, core = load(), core_names()
+    rows, made = load(), registry.load_all()
+    core = {**core_names(), **{i: (a.era, a.name) for i, a in made.items() if int(i[-3:]) < 900}}      # mã đã làm ngoài lõi cũng được nối, không bị cấp lại
     done = {(r['kind'], r['need'], r['film']) for r in rows}
     used = {r['code'] for r in rows}
-    free = {k: [f'HC-{k}-{n:03d}' for n in range(1, total + 1) if not is_core(k, n) and f'HC-{k}-{n:03d}' not in used] for k, total in TOTAL.items()}
+    free = {k: [f'HC-{k}-{n:03d}' for n in range(1, total + 1) if not is_core(k, n) and f'HC-{k}-{n:03d}' not in used and f'HC-{k}-{n:03d}' not in made] for k, total in TOTAL.items()}
     for film in filmfmt.load_all():
         era = film['id'].split('-')[0]
         for n in film['needs']:
@@ -49,9 +59,12 @@ def update():
                 continue
             twin = next((r for r in rows if r['kind'] == k and likeness(r['need'], n['name']) > .8), None)
             near = max(((likeness(n['name'], name), i) for i, (e, name) in core.items() if i.split('-')[1] == k and e in (era, 'ALL')), default=(0, ''))
-            if twin:
+            hand = HAND.get((film['id'], n['name']), '')
+            if hand:
+                code, how = hand, 'nối tay'
+            elif twin and hand is not None:
                 code, how = twin['code'], twin['cách_nối']
-            elif near[0] >= (.5 if film['id'] in TRIALS else .8):
+            elif hand is not None and near[0] >= (.5 if film['id'] in TRIALS else .8):
                 code, how = near[1], 'soát'
             elif k == 'WPN' and era in ('WW1', 'WW3', 'CQ'):
                 pack = [i for i, (e, _) in core.items() if i.split('-')[1] == 'WPN' and e == era]
@@ -75,7 +88,7 @@ if __name__ == '__main__':
     table = load() if '--review' in sys.argv else update()
     print(len(table), 'nhu cầu', dict(Counter(r['cách_nối'] for r in table)))
     if '--review' in sys.argv:
-        names = core_names()
+        names = {**core_names(), **{i: (a.era, a.name) for i, a in registry.load_all().items()}}
         for r in table:
             if r['cách_nối'] == 'soát':
                 print(r['film'], r['need'], '->', r['code'], names[r['code']][1])

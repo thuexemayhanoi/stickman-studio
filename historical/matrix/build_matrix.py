@@ -85,10 +85,10 @@ def main():
                      join(f"Hồi {a['n']}. {a['title']}: {a['summary']}" for a in f['acts']) if f else '',
                      join(f"{s['id']}. {s['title']} ({s['publisher']}) {s['url']}" for s in f['sources']) if f and f['sources'] else ('Hư cấu hoàn toàn' if f else ''),
                      f'=COUNTIF(Cảnh!$A:$A,A{k})', f'=SUMIF(Cảnh!$A:$A,A{k},Cảnh!$G:$G)/60', f"=COUNTIFS('Nhu cầu'!$A:$A,A{k},'Nhu cầu'!$F:$F,\"ĐÃ KIỂM\")",
-                     f"=COUNTIF('Nhu cầu'!$A:$A,A{k})-Q{k}", join(ready, ' '), join(short, ' '), state])
+                     f"=COUNTIF('Nhu cầu'!$A:$A,A{k})-Q{k}", join(ready, ' '), join(short, ' '), state, f'../films/storyboard/{i}.webp' if (registry.ROOT / f'films/storyboard/{i}.webp').exists() else ''])
     ws = sheet(wb, '40 phim', [('Mã', 9), ('Thời kỳ', 15), ('Tên phim', 24), ('Tóm một câu', 42), ('Tiền đề', 42), ('Thời gian', 18), ('Địa điểm', 22), ('Nhân vật', 52), ('Xung đột', 42), ('Cú chuyển', 42), ('Chủ đề', 32), ('Thật và hư cấu', 46),
-                               ('Ba hồi', 46), ('Nguồn', 52), ('Số cảnh', 9), ('Thời lượng dự kiến (phút)', 12), ('Nhu cầu đã đủ mã', 11), ('Nhu cầu còn thiếu', 11), ('Mã đã đủ', 34), ('Mã còn thiếu', 40), ('Trạng thái', 26)],
-               rows, wrap=('Tên phim', 'Tóm một câu', 'Tiền đề', 'Thời gian', 'Địa điểm', 'Nhân vật', 'Xung đột', 'Cú chuyển', 'Chủ đề', 'Thật và hư cấu', 'Ba hồi', 'Nguồn', 'Mã đã đủ', 'Mã còn thiếu', 'Trạng thái'), freeze='D2', height=190)
+                               ('Ba hồi', 46), ('Nguồn', 52), ('Số cảnh', 9), ('Thời lượng dự kiến (phút)', 12), ('Nhu cầu đã đủ mã', 11), ('Nhu cầu còn thiếu', 11), ('Mã đã đủ', 34), ('Mã còn thiếu', 40), ('Trạng thái', 26), ('Storyboard phác', 34)],
+               rows, wrap=('Tên phim', 'Tóm một câu', 'Tiền đề', 'Thời gian', 'Địa điểm', 'Nhân vật', 'Xung đột', 'Cú chuyển', 'Chủ đề', 'Thật và hư cấu', 'Ba hồi', 'Nguồn', 'Mã đã đủ', 'Mã còn thiếu', 'Trạng thái'), links=('Storyboard phác',), freeze='D2', height=190)
     for r in range(2, ws.max_row + 1):
         ws.cell(r, 16).number_format = '0.0'
         ws.cell(r, 1).fill = ws.cell(r, 2).fill = PatternFill('solid', fgColor=ERA_FILL[ws.cell(r, 1).value.split('-')[0]])
@@ -157,6 +157,8 @@ def main():
              'CẦN KIỂM: đã dựng nhưng biên nhận thiếu, lỗi hoặc cũ hơn mã nguồn. LÕI, CHỜ LÀM: thuộc 400 mã lõi, chưa dựng. KẾ HOẠCH: chờ mở rộng sau khi duyệt ba đoạn thử.',
              'Thế chiến III là giả tưởng: thời gian, địa danh, cuộc chiến và tổ chức đều hư cấu.',
              'Thời lượng là dự kiến trong kịch bản, chưa phải số đo. Chưa phim dài nào được render.',
+             'Nguồn lịch sử phần lớn được đối chiếu qua trích đoạn, chưa đọc toàn văn. Cần người am hiểu lịch sử duyệt trước khi làm phim dài.',
+             'Storyboard phác được vẽ tự động từ shot list để dàn cảnh, không phải hình của phim.',
              'Mã đạo cụ vũ khí là đạo cụ sân khấu cách điệu, không vận hành và không mô phỏng cơ cấu thật.']
     for k, n in enumerate(notes, end + 4):
         put(f'A{k}', n, 10, color='444444')
