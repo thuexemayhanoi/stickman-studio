@@ -598,7 +598,7 @@ def film():
                           ('The best bell', 'S15'), ('Count people', 'S18'), ('On the ox cart', 'S22'), ('For keeping', 'S25')])
 
 
-THUMB = dict(scene='S16', at=16., text='NO BELL,|NO PLAYER', side='right', zoom=1.35, dx=-330, dy=-10)
+THUMB = dict(scene='S16', at=16., text='NO BELL,|NO PLAYER', side='right', zoom=1.35, dx=-350, dy=-10)
 SEO = dict(
     title='65 Bells Were Buried With Him. One Did Not Belong.',
     alt_titles=['The Second Note | A Story from Ancient China', 'The Deaf Bell Maker Who Chose the Wrong Bell on Purpose', 'He Wrote Down the Music. Then Nobody Needed the Musicians.'],

@@ -63,8 +63,8 @@ def piano(g, trunk=0., breath=1.):
     c = '#d9d2c2'
     if trunk > .02:
         k = trunk
-        g.limb([(-318, -120), (-392, -126), (-430 - 40 * k, -190 - 70 * k), (-470 - 70 * k, -236 - 60 * k)], 30, 15, '#8d8f9c')
-        g.ellipse(-472 - 70 * k, -240 - 60 * k, 9, 7, '#c99a9a', outline=False)
+        g.limb([(-318, -120), (-392, -126), (-430 - 40 * k, -150 - 30 * k), (-470 - 60 * k, -176 - 24 * k)], 30, 15, '#8d8f9c')
+        g.ellipse(-472 - 60 * k, -178 - 24 * k, 9, 7, '#c99a9a', outline=False)
     pts = [(-372, 0), (-356, -96), (-332, -214 - b * .4), (-268, -286 - b * .6), (-196, -274 - b * .7), (-120, -326 - b), (20, -356 - b * 1.2), (170, -338 - b), (282, -262 - b * .7), (344, -138), (372, 0)]
     g.path(smooth_path(pts, True), c)
     for x, y, u, v in ((-300, -250, -336, -20), (-206, -262, -214, -14), (-60, -330, -96, -18), (70, -342, 60, -22), (196, -318, 214, -16), (290, -236, 330, -24)):
@@ -151,14 +151,26 @@ def bicycle(rng):
     return dsp.space(out, 'yard', -20)
 
 
+@asset('HC-PRP-933', 'Lined letter, hand size', era='WW2', basis='HC-PRP-104, smaller so that it does not hide the face', w=80, h=110, held=True)
+def letter(g, held=True):
+    with g.at(0, 0, scale=.5):
+        get('HC-PRP-104')(g, chi='thu', held=held)
+
+
+@asset('HC-PRP-934', "Warden's log, hand size", era='WW2', basis='HC-PRP-105, smaller so that it does not hide the face', w=90, h=70, held=True)
+def log(g, held=True):
+    with g.at(0, 0, scale=.5):
+        get('HC-PRP-105')(g, held=held)
+
+
 BIKE, KIRK, NORA, DUCHESS, AGNEW, BOYD, PIKE = 'HC-CHR-131', 'HC-CHR-933', 'HC-CHR-132', 'HC-CHR-133', 'HC-CHR-117', 'HC-CHR-934', 'HC-CHR-157'
 TOMMY, DUNN, BAKER = 'HC-CHR-930', 'HC-CHR-130', 'HC-CHR-125'
 V = dict(KIRK='EN-07', NORA='EN-18', TOMMY='EN-29', AGNEW='EN-27', BOYD='EN-21', PIKE='EN-08', DUNN='EN-12', BAKER='EN-16', CHIEF='EN-13')
 STREET = ['HC-CHR-124', 'HC-CHR-130', 'HC-CHR-115', 'HC-CHR-123', 'HC-CHR-128', 'HC-CHR-122']
 TUBA, SOFT, BREATH, SQUEAK, TRUMPET, SIREN = 'HC-MUS-052', 'HC-MUS-066', 'HC-SFX-093', 'HC-SFX-931', 'HC-SFX-930', 'HC-SFX-093'
 WIND, CLOCK, ROOM = 'HC-SFX-002', 'HC-SFX-020', 'HC-SFX-179'
-LOG = {'n': 'HC-PRP-105'}
-LETTER = {'n': ('HC-PRP-104', dict(chi='thu'))}
+LOG = {'n': 'HC-PRP-934'}
+LETTER = {'n': 'HC-PRP-933'}
 
 
 def street(id, title, canh='dem', **o):
@@ -193,9 +205,11 @@ def s2():
     s.place("The wardens' post, in a cellar")
     s.shot('WS', on=['KIRK', 'DUNN'], cam=PUSH, dur=2.6)
     s.shot('MS', on='KIRK', lines=[('KIRK', 'There are strange nosies at number fourteen, Larch Street. Please come at night.', dict(wait=.4))], do=[(0, 'KIRK', 'gesture', 'HC-MOT-036')], post=.5)
-    note(s, ['There are strange NOSIES', 'at number 14, Larch Street.', 'Please come at night.'], 'S1+.2', 'S2', 92)
+    note(s, ['There are strange NOSIES', 'at number 14, Larch Street.', 'Please come at night.'], 'S1+.1', 'S2', 92, speed=26.)
     s.talk(('DUNN', 'Nosies?', dict(emo='doubt', wait=.4)),
            ('KIRK', 'Either a spelling mistake, or a family.', dict(emo='firm', wait=.6)),
+           ('DUNN', 'Maybe it means noses.', dict(emo='doubt', wait=.4)),
+           ('KIRK', 'Strange noses. Then I shall need a witness.', dict(emo='firm', wait=.5)),
            ('DUNN', 'Who is it from?', dict(emo='calm')),
            ('KIRK', "It doesn't say. Good paper, though. It has lines on it.", dict(emo='doubt', post=.9)), wide=None, every=9)
     return s
@@ -268,11 +282,27 @@ def s6():
     s.who('KIRK', BIKE, 'cua-300', 1, 'stand', V['KIRK'])
     s.tell('In the next three weeks there were three more letters.', 'WS', on=['KIRK', 'TOMMY'], cam=PUSH, sfx=[(.1, SQUEAK, 0)], do=[(0, 'KIRK', 'look', 'TOMMY'), (0, 'TOMMY', 'look', 'KIRK')], post=.2)
     s.shot('MS', on='KIRK', lines=[('KIRK', 'The nosies are loudest at half past nine. The best place to hear them is next to number twelve. Please bring bread.', dict(wait=.3))], do=[(0, 'KIRK', 'gesture', 'HC-MOT-036')], post=.4)
-    note(s, ['The NOSIES are loudest', 'at half past nine.', 'The best place to hear them', 'is next to number 12.', 'Please bring bread.'], 'S1+.1', 'S2', 74, speed=22.)
+    note(s, ['The NOSIES are loudest', 'at half past nine.', 'The best place to hear them', 'is next to number 12.', 'Please bring bread.'], 'S1+.1', 'S2', 74, speed=30.)
     s.shot('MCU', on='KIRK', lines=[('KIRK', 'This person is very well organised.', dict(wait=.5))], do=[(0, 'KIRK', 'look', (1400, 500)), (0, 'KIRK', 'emo', 'HC-MOT-061')], post=.5)
     s.talk(('TOMMY', 'Do wardens ever get scared?', dict(emo='worried', wait=.4)),
            ('KIRK', "There is no box for that on the form.", dict(emo='firm', wait=.5, hear='listening')),
-           ('TOMMY', 'Would you like to sit down?', dict(emo='smile', wait=.7, post=.9)), wide='MS', every=9)
+           ('TOMMY', 'What do you do when you are scared?', dict(emo='listening', wait=.4)),
+           ('KIRK', 'I fill in the form.', dict(emo='tender', wait=.7, post=.9)), wide='MS', every=9)
+    return s
+
+
+def s6b():
+    s = step('S61', 'Four hundred and twelve', canh='dem')
+    s.d['look'] = 'ww1_lan_dem'
+    s.who('KIRK', BIKE, 'cua-300', 1, 'stand', V['KIRK'])
+    s.talk(('TOMMY', 'I counted the stars. There are more of them since they turned the lamps off.', dict(emo='smile', to=(900, 120), wait=.8)),
+           ('KIRK', 'How many?', dict(emo='calm')),
+           ('TOMMY', 'Four hundred and twelve. Then I fell asleep.', dict(emo='calm')),
+           ('KIRK', 'Out here? On the step?', dict(emo='worried', wait=.4)),
+           ('TOMMY', "It's better than inside. It's very quiet inside.", dict(tone='quiet', emo='sad', wait=.6, hear='sad', post=1.2)),
+           ('TOMMY', "Would you like to sit down? I've swept it.", dict(emo='smile', wait=.5, post=.8)), wide='WS', every=9)
+    s.shot('MS', on='KIRK', lines=[('KIRK', 'Not on duty. Perhaps for one minute.', dict(wait=.9))], do=[(0, 'KIRK', 'look', 'TOMMY'), ('L0', 'KIRK', 'emo', 'HC-MOT-062')], post=1.4)
+    s.music(SOFT, -5, t0='S3', fade_in=2.)
     return s.cut('page')
 
 
@@ -284,6 +314,7 @@ def s7():
     s.who('NORA', NORA, 'hieu+990', -1, 'stand', V['NORA'])
     s.place('Twenty to six in the morning')
     s.tell("Every morning, before the street was awake, Nora walked the elephant back to the zoo. On the way, they stopped for yesterday's bread.", 'WS', on=['BAKER', 'KIRK', 'DUCHESS', 'NORA'], cam=PUSH, sfx=[(.4, BREATH, -4, .2, 4.)], do=[(0, 'KIRK', 'look', (500, 690)), (0, 'NORA', 'look', 'DUCHESS')], post=.6)
+    s.shot('MS', on=['BAKER', 'KIRK'], lines=[('BAKER', 'Next! And who is that behind you?', dict(wait=.3)), ('KIRK', "I haven't looked.", dict(wait=.6)), ('BAKER', 'The same as yesterday, then.', dict(wait=.5))], do=[(0, 'BAKER', 'look', 'KIRK'), (0, 'KIRK', 'look', 'BAKER'), ('L0+.8', 'BAKER', 'look', 'DUCHESS')], post=.4)
     s.shot('MS', on='KIRK', dx=150, lines=[('KIRK', 'Log. Five forty. One piece of bread is missing from my pocket. No suspects.', dict(wait=1.4))], do=[(0, 'KIRK', 'look', (500, 690)), (.8, 'KIRK', 'emo', 'HC-MOT-059'), ('L0', 'KIRK', 'emo', 'HC-MOT-063')], sfx=[(.5, 'HC-SFX-040', 0, .2, 1.)], post=.6)
     s.shot('MCU', on='NORA', lines=[('NORA', 'Would you like to turn around, Mr. Kirk?', dict(wait=.3))], do=[(0, 'NORA', 'look', 'KIRK'), (0, 'NORA', 'emo', 'HC-MOT-052')])
     s.shot('MCU', on='KIRK', dx=70, lines=[('KIRK', 'Miss Quinn, if I turn around, I have to write it down.', dict(wait=.6))], do=[(0, 'KIRK', 'look', (500, 690))], post=1.2)
@@ -297,8 +328,8 @@ def s8():
     s.who('KIRK', KIRK, 'cua-110', 1, 'stand', V['KIRK'], emo='worried')
     s.place('April 1941')
     s.tell('In April the first planes came. Larch Street saw only a red sky, a long way off. And one lamp, in the wrong window.', 'WS', on='KIRK', dx=-140, cam=PUSH, sfx=[(.2, 'HC-SFX-054', 0), (1.2, 'HC-SFX-106', -6)], do=[(0, 'KIRK', 'look', (600, 300)), ('L0e-1.4', 'KIRK', 'look', (1340, 600))], post=.3)
-    s.shot('MS', on='KIRK', dx=60, lines=[('KIRK', "Put that light out! Who's in there?", dict(wait=1.2)), ('BOY', 'Nobody, sir.', dict(tone='quiet', wait=.7, space='room', gain=-4))], sfx=[(.2, 'HC-SFX-162', 2)], do=[(0, 'KIRK', 'look', (1340, 640)), ('L1', 'KIRK', 'emo', 'HC-MOT-061')], post=1.)
-    s.shot('CU', on='KIRK', lines=[('KIRK', 'Then nobody should sit on the floor, away from the window. I will stand here until the siren stops.', dict(tone='quiet', wait=.3)), ('BOY', 'The whole siren?', dict(tone='quiet', wait=.6, space='room', gain=-4)), ('KIRK', 'The whole siren.', dict(tone='quiet', wait=.5))], do=[(0, 'KIRK', 'look', (1340, 640)), (0, 'KIRK', 'emo', 'HC-MOT-062')], post=1.4)
+    s.shot('MS', on='KIRK', dx=60, lines=[('KIRK', "Put that light out! Who's in there?", dict(wait=1.2)), ('TOMMY', 'Nobody, sir.', dict(tone='quiet', wait=.7, space='room', gain=-4))], sfx=[(.2, 'HC-SFX-162', 2)], do=[(0, 'KIRK', 'look', (1340, 640)), ('L1', 'KIRK', 'emo', 'HC-MOT-061')], post=1.)
+    s.shot('CU', on='KIRK', lines=[('KIRK', 'Then nobody should sit on the floor, away from the window. I will stand here until the siren stops.', dict(tone='quiet', wait=.3)), ('TOMMY', 'The whole siren?', dict(tone='quiet', wait=.6, space='room', gain=-4)), ('KIRK', 'The whole siren.', dict(tone='quiet', wait=.5))], do=[(0, 'KIRK', 'look', (1340, 640)), (0, 'KIRK', 'emo', 'HC-MOT-062')], post=1.4)
     s.shot('WS', on='KIRK', dx=-140, cam=PULL, dur=3.6, do=[(0, 'KIRK', 'face', -1), (0, 'KIRK', 'look', (600, 300))])
     s.music('HC-MUS-067', -6, fade_in=2.)
     return s
@@ -309,7 +340,7 @@ def s9():
     s.who('KIRK', KIRK, 'den-60', 1, 'stand', V['KIRK'])
     s.prop('HC-PRP-104', 'den+230', z=6, so_=8, mo=0.)
     s.tell('Letter seven. Letter eight. The nosies were getting louder. Could he come earlier, and leave later?', 'FS', on='KIRK', dx=110, cam=PUSH, do=[(0, 'KIRK', 'look', (1180, 820))], post=.4)
-    s.shot('MCU', on='KIRK', lines=[('CHIEF', 'Kirk. Why are you always on Larch Street?', dict(space='phone', wait=.7)), ('KIRK', "It's a complicated street, sir.", dict(wait=.4)), ('CHIEF', 'Complicated how?', dict(space='phone', wait=.3)), ('KIRK', 'I am looking into it.', dict(wait=.9))], do=[(.1, 'KIRK', 'gesture', 'HC-MOT-047'), ('L0', 'KIRK', 'look', 'cam'), ('L2e', 'KIRK', 'emo', 'HC-MOT-061')], sfx=[(.0, 'HC-SFX-046', -4, 0., .7)], post=.8)
+    s.shot('MCU', on='KIRK', lines=[('CHIEF', 'Kirk. You have forty streets. Why are you always on Larch Street?', dict(space='phone', wait=.7)), ('KIRK', "It's a complicated street, sir.", dict(wait=.4)), ('CHIEF', 'Complicated how?', dict(space='phone', wait=.3)), ('KIRK', 'I am looking into it.', dict(wait=.9))], do=[(.1, 'KIRK', 'gesture', 'HC-MOT-047'), ('L0', 'KIRK', 'look', 'cam'), ('L2e', 'KIRK', 'emo', 'HC-MOT-061')], sfx=[(.0, 'HC-SFX-046', -4, 0., .7)], post=.8)
     return s
 
 
@@ -319,7 +350,7 @@ def s10():
     s.who('DUNN', DUNN, 'den+190', -1, 'stand', V['DUNN'])
     s.place('Easter Tuesday, 15 April 1941')
     s.shot('MS', on='KIRK', lines=[('KIRK', 'Please come tonight. Even if there are no nosies.', dict(wait=1.))], do=[(0, 'KIRK', 'gesture', 'HC-MOT-036')], post=1.2)
-    note(s, ['Please come tonight.', 'Even if there are', 'no NOSIES.'], .2, 'S1', 100, speed=13.)
+    note(s, ['Please come tonight.', 'Even if there are', 'no NOSIES.'], .2, 'S1', 100, speed=20.)
     s.talk(('KIRK', "That's a strange report. It says please.", dict(emo='doubt', wait=.3)),
            ('DUNN', "You're down at the docks tonight.", dict(emo='calm')),
            ('KIRK', 'I was. Now you are.', dict(emo='firm', wait=.6, act='write')),
@@ -354,12 +385,12 @@ def s12():
     walk = dict(dur=11., gait='HC-MOT-018')
     s.who('NORA', NORA, 1240, 1, 'stand', V['NORA'])
     s.who('DUCHESS', DUCHESS, 930, 1, 'stand', None, z=-4)
-    s.who('TOMMY', TOMMY, 640, 1, 'stand', V['TOMMY'])
-    s.who('AGNEW', AGNEW, 500, 1, 'stand', V['AGNEW'])
+    s.who('TOMMY', TOMMY, 700, 1, 'stand', V['TOMMY'])
+    s.who('AGNEW', AGNEW, 560, 1, 'stand', V['AGNEW'])
     s.crowd(STREET, 5, 40, 380, 872, 900, ['HC-MOT-017', 'HC-MOT-018'], faces=1, seed=9, dim=.2, drift=26., s0=.92, s1=1.)
-    keys = [('NORA', 1240), ('DUCHESS', 930), ('TOMMY', 640), ('AGNEW', 500)]
+    keys = [('NORA', 1240), ('DUCHESS', 930), ('TOMMY', 700), ('AGNEW', 560)]
     s.shot('WS', on=['NORA', 'DUCHESS', 'TOMMY', 'AGNEW'], dx=-60, lines=[('KE', 'In the dark, nobody could see the path. But everybody could see the elephant.', dict(wait=.8))], do=[(0, k, 'move', x + 110, dict(dur=7., gait='HC-MOT-018')) for k, x in keys], sfx=[(.2, 'HC-SFX-037', -6), (3.2, 'HC-SFX-037', -6)], post=.8)
-    s.shot('MS', on=['TOMMY', 'AGNEW'], lines=[('AGNEW', "I still don't see an elephant.", dict(wait=.4)), ('TOMMY', "You're holding my hand, and I'm holding its tail.", dict(wait=.5)), ('AGNEW', "Then don't let go of it.", dict(wait=.7))], do=[(0, 'AGNEW', 'look', 'TOMMY'), (0, 'TOMMY', 'look', 'DUCHESS'), ('L1', 'TOMMY', 'look', 'AGNEW'), ('L2', 'AGNEW', 'emo', 'HC-MOT-062')], post=.6)
+    s.shot('MS', on=['TOMMY', 'AGNEW'], lines=[('AGNEW', "I still don't see an elephant.", dict(wait=.4)), ('TOMMY', "You're holding my hand, and I'm holding its tail.", dict(wait=.5)), ('AGNEW', "Then don't let go of it.", dict(wait=.7))], do=[(0, 'AGNEW', 'look', 'TOMMY'), (0, 'TOMMY', 'set', dict(fw=1., fx=.30, fy=.78)), (0, 'AGNEW', 'set', dict(fw=1., fx=.17, fy=.42)), (0, 'TOMMY', 'look', 'DUCHESS'), ('L1', 'TOMMY', 'look', 'AGNEW'), ('L2', 'AGNEW', 'emo', 'HC-MOT-062')], post=.6)
     s.tell('People from other streets joined the end of the line. They did not ask what was at the front.', 'WS', on=['NORA', 'DUCHESS', 'TOMMY', 'AGNEW'], dx=-140, cam=PULL, sfx=[(.2, 'HC-SFX-037', -6)], post=1.2)
     s.amb('HC-SFX-054', -8).amb('HC-SFX-118', -6)
     s.music(SOFT, -4, fade_in=2.)
@@ -370,12 +401,14 @@ def s13():
     s = Sc('S13', 'The dark part', 'HC-BG-104', 'ww3_ga_dem', 'outdoor', bg_opts=dict(gio='do', nguoi=True))
     s.who('DUCHESS', DUCHESS, 600, 1, 'stand', None, z=-8)
     s.who('KIRK', KIRK, 1000, 1, 'sit_floor', V['KIRK'])
+    s.who('NORA', NORA, 800, 1, 'stand', V['NORA'], emo='tired', hidden=True)
     s.who('TOMMY', TOMMY, 1190, 1, 'sit_floor', V['TOMMY'])
     s.shot('WS', on=['DUCHESS', 'KIRK', 'TOMMY'], cam=PUSH, lines=[('KE', 'There were hundreds of people on that hill. The elephant stood where the wind came from.', dict(wait=1.4))], do=[(0, 'KIRK', 'look', (1800, 760)), (0, 'TOMMY', 'look', (1800, 760))], post=.8)
     s.talk(('TOMMY', 'Is the mill in the bright part, or in the dark part?', dict(tone='quiet', emo='afraid', to=(1800, 760), wait=.8)),
            ('KIRK', 'In the dark part.', dict(tone='quiet', emo='tender', wait=1.)),
            ('TOMMY', 'Are you sure?', dict(tone='quiet', emo='worried', wait=.4)),
-           ('KIRK', "Tomorrow I'll check it.", dict(tone='quiet', emo='sad', wait=1.1, post=2.)), wide=None, over=False)
+           ('KIRK', "Tomorrow I'll check it.", dict(tone='quiet', emo='sad', wait=1.1, post=1.8)), wide=None, over=False)
+    s.shot('MS', on=['NORA', 'KIRK'], lines=[('NORA', 'Are you going to write her down now, Mr. Kirk?', dict(tone='quiet', wait=.6)), ('KIRK', "It's too dark to write, Miss Quinn.", dict(tone='quiet', wait=.8))], do=[(0, 'NORA', 'show'), (0, 'NORA', 'look', 'KIRK'), (0, 'KIRK', 'look', (1800, 700)), ('L0e', 'KIRK', 'look', 'NORA')], post=1.4)
     s.amb('HC-SFX-118', -6).amb('HC-SFX-054', -14)
     return s
 
@@ -384,15 +417,16 @@ def s14():
     s = street('S14', 'Up here', 'ngay')
     s.d['look'] = 'cq_som_mai'
     s.who('BOYD', BOYD, 'giua+120', -1, 'stand', V['BOYD'], emo='afraid')
+    s.who('KIRK', KIRK, 'giua+380', -1, 'stand', V['KIRK'], hidden=True)
     s.who('DUCHESS', DUCHESS, 'doi-60', 1, 'stand', None, z=-6, hidden=True)
-    s.who('TOMMY', TOMMY, 'doi+10', 1, 'sit_floor', V['TOMMY'], y=606, z=-5, hidden=True)
+    s.who('TOMMY', TOMMY, 'doi+10', 1, 'sit_floor', V['TOMMY'], y=642, z=-5, hidden=True)
     s.crowd(STREET, 4, 1480, 1860, 868, 898, ['HC-MOT-012', 'HC-MOT-010'], faces=-1, seed=14, dim=.2, emo='HC-MOT-054', s0=.9, s1=1.)
-    s.vfx('HC-VFX-002', 1250, 900, z=40)
-    s.tell('In the morning, half of Larch Street was still there. Number twelve had no roof.', 'WS', on='BOYD', cam=PUSH, wait=1.2, do=[(0, 'BOYD', 'face', 1), (0, 'BOYD', 'look', (1300, 400))], post=.6)
+    s.tell('In the morning, Mrs. Boyd ran all the way home from the mill. This end of Larch Street was still there. Number twelve was at the other end.', 'WS', on='BOYD', cam=PUSH, wait=1.2, do=[(0, 'BOYD', 'face', 1), (0, 'BOYD', 'look', (1300, 400))], post=.6)
     s.shot('MCU', on='BOYD', lines=[('BOYD', 'Tommy!', dict(wait=.4)), ('BOYD', 'Tommy!', dict(wait=1.2))], do=[(0, 'BOYD', 'look', (1300, 400)), ('L1-.4', 'BOYD', 'face', -1)], post=1.4)
     s.shot('WS', on=['BOYD', 'DUCHESS'], lines=[('TOMMY', 'Up here!', dict(wait=1.))], do=[(0, 'DUCHESS', 'show'), (0, 'TOMMY', 'show'), (0, 'TOMMY', 'look', 'BOYD'), ('L0+.2', 'BOYD', 'look', 'TOMMY'), ('L0+.5', 'BOYD', 'emo', 'HC-MOT-059')], post=2.2)
     s.shot('MS', on='TOMMY', lines=[('TOMMY', "Mum, I opened the door to somebody. I'm sorry.", dict(wait=.4))], do=[(0, 'TOMMY', 'look', 'BOYD'), (0, 'TOMMY', 'emo', 'HC-MOT-054')], post=.4)
     s.shot('CU', on='BOYD', dur=3.2, do=[(0, 'BOYD', 'look', 'TOMMY'), (.3, 'BOYD', 'emo', 'HC-MOT-055')])
+    s.shot('FS', on=['BOYD', 'KIRK'], lines=[('BOYD', 'You were at our door before the siren had even stopped. Why?', dict(tone='quiet', wait=1.)), ('KIRK', 'There was a report, Mrs. Boyd. About a noise.', dict(tone='quiet', wait=.6))], do=[(0, 'KIRK', 'show'), (0, 'BOYD', 'face', 1), (0, 'BOYD', 'look', 'KIRK'), (0, 'KIRK', 'look', 'BOYD'), (0, 'KIRK', 'emo', 'HC-MOT-060')], post=1.4)
     return s
 
 
@@ -415,7 +449,7 @@ def s16():
     s.who('NORA', NORA, 640, 1, 'stand', V['NORA'])
     s.place('Belfast Zoo, 19 April 1941')
     s.shot('WS', on='NORA', dx=150, dy=-40, lines=[('NORA', 'Morning, Bruno. Morning, Felix. Morning, Lady.', dict(wait=.8))], do=[(.2, 'NORA', 'move', 1180, dict(dur=5., gait='HC-MOT-017')), (0, 'NORA', 'emo', 'HC-MOT-062')], post=.9)
-    s.shot('MS', on='NORA', cam=PUSH, lines=[('KE', 'Four days after the raid, an order came to the zoo. If a bomb broke the cages, dangerous animals could get out. So there was a list. It had thirty-three names on it.', dict(wait=.4))], do=[(0, 'NORA', 'look', (1300, 640)), ('L0+4', 'NORA', 'emo', 'HC-MOT-057')], post=1.)
+    s.shot('MS', on='NORA', cam=PUSH, lines=[('KE', 'Four days after the raid, an order came to the zoo. If a bomb broke the cages, dangerous animals could get out.', dict(wait=.4)), ('KE', 'So there was a list. It had thirty-three names on it.', dict(wait=.5))], do=[(0, 'NORA', 'look', (1300, 640)), ('L0+4', 'NORA', 'emo', 'HC-MOT-057')], post=1.)
     s.amb('HC-SFX-112', 0).amb('HC-SFX-114', -10)
     return s
 
@@ -452,6 +486,8 @@ def s17():
            ('KIRK', "It's a windy street.", dict(emo='firm', wait=.5)),
            ('PIKE', 'How heavy was this wind?', dict(emo='doubt', wait=.4)),
            ('KIRK', "I didn't weigh it.", dict(emo='worried', wait=.7)),
+           ('PIKE', 'You were not curious?', dict(emo='doubt', wait=.3)),
+           ('KIRK', "I'm a warden, Mr. Pike. I am only curious about lamps.", dict(emo='firm', wait=.4)),
            ('PIKE', 'I shall see it for myself. Tomorrow, at three. And I shall see who wrote these.', dict(emo='firm', wait=.4, post=1.)), wide=None, every=9)
     return s
 
@@ -463,7 +499,7 @@ def s18():
     s.who('TOMMY', TOMMY, 'bep-330', 1, 'HC-MOT-012', V['TOMMY'])
     s.tell('The Boyds were staying with Mrs. Agnew now. Mr. Kirk came to ask her about the handwriting. He did not get that far.', 'WS', on=['TOMMY', 'KIRK', 'AGNEW'], cam=PUSH, do=[(0, 'KIRK', 'look', 'AGNEW'), ('L0e-2', 'KIRK', 'look', (1160, 760)), ('L0e-1', 'KIRK', 'emo', 'HC-MOT-061')], post=.5)
     s.shot('MCU', on='KIRK', lines=[('KIRK', "My dad's ship makes a very loud nosie.", dict(tone='quiet', wait=1.8))], do=[(0, 'KIRK', 'look', (1160, 760)), (.4, 'KIRK', 'emo', 'HC-MOT-059')], sfx=[(.2, 'HC-SFX-124', -2)], post=1.6)
-    note(s, ['My Dad. By Tommy Boyd.', "My dad's ship makes", 'a very loud NOSIE.'], 'S1+.1', 'S2', 92, speed=17.)
+    note(s, ['My Dad. By Tommy Boyd.', "My dad's ship makes", 'a very loud NOSIE.'], 'S1+.1', 'S2', 92, speed=34.)
     s.shot('MS', on='TOMMY', dur=2.8, do=[])
     return s
 
@@ -505,9 +541,9 @@ def garage(id, title):
 
 def s19():
     s = garage('S19', 'Out of tune')
-    s.prop('HC-PRP-930', 1130, 900, z=-6, scale=.94, t1='S3+1.')
-    s.prop('HC-PRP-930', 1130, 900, z=-6, scale=.94, t0='S3+1.', t1='S4', trunk=1.)
-    s.prop('HC-PRP-930', 1130, 900, z=-6, scale=.94, t0='S4')
+    s.prop('HC-PRP-930', 1130, 900, z=-6, scale=.94, t1='S6+.2')
+    s.prop('HC-PRP-930', 1130, 900, z=-6, scale=.94, t0='S6+.2', t1='S7+.6', trunk=1.)
+    s.prop('HC-PRP-930', 1130, 900, z=-6, scale=.94, t0='S7+.6')
     s.who('PIKE', PIKE, 600, 1, 'stand', V['PIKE'])
     s.who('NORA', NORA, 860, -1, 'stand', V['NORA'])
     s.who('AGNEW', AGNEW, 1560, -1, 'HC-MOT-169', V['AGNEW'])
@@ -521,8 +557,9 @@ def s19():
     s.shot('FS', on=['PIKE', 'NORA'], dx=240, lines=[('PIKE', 'Does it play?', dict(wait=2.2))], sfx=[(.2, BREATH, 3, .3, 4.)], do=[(0, 'PIKE', 'look', (1100, 640)), (0, 'NORA', 'look', (1100, 640))])
     s.shot('MS', on='NORA', lines=[('NORA', "It's out of tune.", dict(wait=.4))], do=[(0, 'NORA', 'look', 'PIKE'), (0, 'NORA', 'emo', 'HC-MOT-057')])
     s.shot('MCU', on='AGNEW', lines=[('AGNEW', "It's the damp. All pianos do that.", dict(wait=.4))], do=[(0, 'AGNEW', 'look', 'PIKE')], post=.4)
+    s.shot('MS', on=['PIKE', 'NORA'], dx=60, lines=[('PIKE', 'This piano has toes.', dict(wait=.9)), ('NORA', "It's a very good piano.", dict(wait=.6))], do=[(0, 'PIKE', 'look', (900, 880)), ('L1', 'PIKE', 'look', 'NORA'), (0, 'NORA', 'look', 'PIKE'), ('L0', 'PIKE', 'emo', 'HC-MOT-061')], post=.4)
     s.shot('MS', on=['KIRK', 'PIKE'], lines=[('PIKE', 'My biscuit has gone.', dict(wait=.8)), ('KIRK', 'The wind.', dict(wait=.7))], do=[(0, 'PIKE', 'look', (760, 800)), (0, 'KIRK', 'look', 'PIKE'), ('L0', 'PIKE', 'emo', 'HC-MOT-059')], post=1.2)
-    s.music(TUBA, -6, t1='S6', fade_in=1.)
+    s.music(TUBA, -6, t1='S7', fade_in=1.)
     return s
 
 
@@ -554,7 +591,9 @@ def s21():
     s.who('KIRK', KIRK, 'den-130', 1, 'stand', V['KIRK'])
     s.talk(('PIKE', 'One piano.', dict(tone='quiet', emo='tired', act='write', wait=1.4, post=.5)),
            ('PIKE', 'A piano needs somebody to look after it. At night. Whose name do I put?', dict(tone='quiet', wait=.3)),
-           ('KIRK', 'Put the whole street.', dict(tone='quiet', emo='tender', wait=.6, post=.8)), wide='FS', every=9)
+           ('KIRK', 'Put the whole street.', dict(tone='quiet', emo='tender', wait=.6)),
+           ('PIKE', 'And its condition?', dict(tone='quiet', emo='calm', act='write', wait=.5)),
+           ('KIRK', 'A little damp.', dict(tone='quiet', emo='calm', wait=.5, post=.8)), wide='FS', every=9)
     s.shot('MCU', on='PIKE', cam=PUSH, lines=[('KE', "Mr. Pike had lost his own house on that same Tuesday. He hadn't told anybody.", dict(wait=.4))], do=[(0, 'PIKE', 'look', (1000, 800)), (0, 'PIKE', 'emo', 'HC-MOT-054')], post=.8)
     s.shot('MS', on=['KIRK', 'PIKE'], lines=[('KIRK', "There's room on the hill, Mr. Pike. Bring a blanket.", dict(tone='quiet', wait=.5))], do=[(0, 'KIRK', 'look', 'PIKE'), ('L0', 'PIKE', 'look', 'KIRK'), ('L0e', 'PIKE', 'emo', 'HC-MOT-062')], post=1.8)
     return s.cut('page')
@@ -568,7 +607,7 @@ def s22():
     s.place('May 1941')
     s.tell('In May, Tommy got a letter. Nobody had signed it.', 'FS', on='TOMMY', cam=PUSH, do=[(0, 'KIRK', 'hide'), (0, 'TOMMY', 'gesture', 'HC-MOT-036')], post=.4)
     s.shot('MCU', on='TOMMY', lines=[('KIRK', 'Dear Mr. Boyd. About the strange nosies. We must check them every evening. The officer will bring bread.', dict(space='narrator', wait=.4))], do=[(0, 'KIRK', 'hide'), (0, 'TOMMY', 'emo', 'HC-MOT-062')], post=.8)
-    note(s, ['Dear Mr. Boyd,', 'About the strange NOSIES.', 'We must check them every evening.', 'The officer will bring bread.'], 'S1+.1', 'S2', 78, speed=20.)
+    note(s, ['Dear Mr. Boyd,', 'About the strange NOSIES.', 'We must check them every evening.', 'The officer will bring bread.'], 'S1+.1', 'S2', 78, speed=28.)
     s.shot('MCU', on='TOMMY', dur=2.6, do=[(.2, 'TOMMY', 'drop', 'n'), (0, 'TOMMY', 'look', (500, 700)), (.6, 'TOMMY', 'emo', 'HC-MOT-052')], sfx=[(.1, SQUEAK, -4, -.6, 2.4)])
     s.shot('FS', on=['KIRK', 'TOMMY'], dur=3., do=[(0, 'KIRK', 'show'), (0, 'KIRK', 'move', 'cua-270', dict(dur=2.4)), (0, 'TOMMY', 'look', 'KIRK')], sfx=[(.0, SQUEAK, 0, -.3, 2.4)])
     s.talk(('TOMMY', 'Mr. Kirk? In noises, the I comes before the S.', dict(emo='calm', wait=.5)),
@@ -588,6 +627,19 @@ def s23():
            ('KIRK', "I haven't reached a conclusion yet, Mrs. Boyd.", dict(emo='firm', to='BOYD', wait=.5, hear='smile', post=.6)),
            ('TOMMY', "My dad's written! His ship is all right! And he spells nosies the same as me!", dict(emo='smile', to='KIRK', tone='laugh', wait=.4, post=1.2)), wide=None, over=False)
     s.music('HC-MUS-079', -5)
+    return s
+
+
+def s23b():
+    s = step('S231', 'He would get bread', boy='HC-CHR-932', canh='dem')
+    s.who('KIRK', KIRK, 'cua-290', 1, 'HC-MOT-006', V['KIRK'])
+    s.prop('HC-PRP-006', 'cua-290', z=-6)
+    s.place('1944')
+    s.talk(('TOMMY', 'Mr. Kirk, did you ever find out who wrote those letters?', dict(tone='quiet', emo='calm', wait=1.)),
+           ('KIRK', 'No. The evidence was very badly spelled.', dict(tone='quiet', emo='calm', wait=.7)),
+           ('TOMMY', 'Would he get into trouble?', dict(tone='quiet', emo='worried', wait=.6)),
+           ('KIRK', 'He would get bread.', dict(tone='quiet', emo='tender', wait=.7, hear='smile', post=1.8)), wide='MS', over=False, every=9)
+    s.music(SOFT, -5, fade_in=2.)
     return s.cut('lights')
 
 
@@ -596,30 +648,31 @@ def s24():
     s.who('KIRK', KIRK, 'giua-330', 1, 'stand', V['KIRK'], hold=LETTER)
     s.who('TOMMY', 'HC-CHR-932', 'giua-90', -1, 'stand', V['TOMMY'])
     s.who('DUCHESS', DUCHESS, 'giua+330', -1, 'stand', None, z=-10, scale=1.3)
-    s.who('NORA', NORA, 'giua+720', -1, 'stand', V['NORA'])
-    s.who('PIKE', PIKE, 'giua-620', 1, 'stand', V['PIKE'])
-    s.crowd([AGNEW, BOYD, BAKER, *STREET], 7, 1600, 2050, 866, 900, ['HC-MOT-016', 'HC-MOT-003'], faces=-1, seed=24, dim=.08, emo='HC-MOT-052', s0=.9, s1=1.)
+    s.who('NORA', NORA, 'giua+700', -1, 'stand', V['NORA'])
+    s.who('PIKE', PIKE, 'giua+930', -1, 'stand', V['PIKE'])
+    s.crowd([AGNEW, BOYD, BAKER, *STREET], 5, 2010, 2200, 866, 900, ['HC-MOT-016', 'HC-MOT-003'], faces=-1, seed=24, dim=.08, emo='HC-MOT-052', s0=.9, s1=1.)
     s.place('May 1945')
     s.tell('In May 1945 they switched the street lights on again. That week, the tenth letter came.', 'WS', on=['KIRK', 'TOMMY', 'DUCHESS', 'NORA'], cam=PUSH, wait=1., post=.4)
     s.shot('MCU', on='KIRK', lines=[('TOMMY', 'There are no more strange noises. But please keep coming.', dict(space='narrator', wait=.8))], do=[(0, 'KIRK', 'gesture', 'HC-MOT-036'), ('L0e', 'KIRK', 'emo', 'HC-MOT-062')], post=1.2)
-    note(s, ['There are no more', 'strange NOISES.', 'But please keep coming.'], 'S1+.2', 'S2', 96, speed=14.)
+    note(s, ['There are no more', 'strange NOISES.', 'But please keep coming.'], 'S1+.2', 'S2', 96, speed=44.)
     s.shot('MS', on='KIRK', dx=160, lines=[('KIRK', "Warden's log. Twenty-one hundred hours. Larch Street.", dict(wait=.8)), ('KIRK', 'One elephant.', dict(wait=1.1))], do=[(0, 'KIRK', 'hold', LOG), (0, 'KIRK', 'look', (1000, 600)), ('L1', 'KIRK', 'emo', 'HC-MOT-052')], post=.5)
+    s.shot('MS', on=['NORA', 'PIKE'], lines=[('PIKE', 'Good evening, Miss Quinn. How is the piano?', dict(wait=.6)), ('NORA', 'Somebody tuned it.', dict(wait=.6))], do=[(0, 'NORA', 'face', 1), (0, 'NORA', 'look', 'PIKE'), ('L0', 'PIKE', 'gesture', 'HC-MOT-044'), ('L1', 'NORA', 'emo', 'HC-MOT-052')], post=.2)
     s.shot('WS', on=['KIRK', 'TOMMY', 'DUCHESS', 'NORA'], dur=3., sfx=[(.3, TRUMPET, 2, .2)], do=[(.4, 'TOMMY', 'gesture', 'HC-MOT-048'), (.5, 'TOMMY', 'look', 'DUCHESS')])
     s.shot('MS', on=['KIRK', 'TOMMY'], lines=[('KIRK', 'One boy. Some noise.', dict(wait=.5)), ('TOMMY', "You've left something out. One warden.", dict(wait=.6))], do=[(0, 'TOMMY', 'look', 'KIRK'), (0, 'KIRK', 'look', 'TOMMY'), ('L1', 'TOMMY', 'emo', 'HC-MOT-052')], post=.3)
-    s.shot('WS', on=['PIKE', 'KIRK', 'TOMMY', 'DUCHESS', 'NORA'], dy=-30, cam=CRANE_UP, lines=[('KIRK', "That hasn't been checked.", dict(wait=.9))], do=[(0, 'KIRK', 'look', 'TOMMY'), (1.2, 'KIRK', 'emo', 'HC-MOT-052')], post=7.2)
+    s.shot('WS', on=['KIRK', 'TOMMY', 'DUCHESS', 'NORA'], dy=-30, cam=CRANE_UP, lines=[('KIRK', "That hasn't been checked.", dict(wait=.9))], do=[(0, 'KIRK', 'look', 'TOMMY'), (1.2, 'KIRK', 'emo', 'HC-MOT-052')], post=7.2)
     s.text('THE END', 'E-5.4', 'E', y=890, size=96, spacing=8, plate=.6)
     s.text('Fictional characters, real history. AI-generated voices.', 'E-5', 'E', y=970, size=46, c='#efe2c8')
     return s
 
 
 def film():
-    return make('WW2-09', 'The Elephant on Larch Street', [f() for f in (s1, s2, s3, s4, s5, s6, s7, s8, s9, s10, s11, s12, s13, s14, s15, s16, s16b, s16c, s17, s18, s18b, s18c, s19, s20, s21, s22, s23, s24)],
-                voices=dict(BOY='EN-29', CHIEF=V['CHIEF']), score=[dict(id=TUBA, t0='S24', t1='S24e', gain=0, fade_in=2., fade_out=3.)],
+    return make('WW2-09', 'The Elephant on Larch Street', [f() for f in (s1, s2, s3, s4, s5, s6, s6b, s7, s8, s9, s10, s11, s12, s13, s14, s15, s16, s16b, s16c, s17, s18, s18b, s18c, s19, s20, s21, s22, s23, s23b, s24)],
+                voices=dict(TOMMY=V['TOMMY'], CHIEF=V['CHIEF']), score=[dict(id=TUBA, t0='S24', t1='S24e', gain=0, fade_in=2., fade_out=3.)],
                 chapters=[('It was the wind', 'S1'), ('A cold in the garage', 'S3'), ('What counts as a reason', 'S5'), ('The queue for bread', 'S7'), ('The ninth letter', 'S10'), ('Up the hill', 'S11'),
                           ('Belfast Zoo, 19 April 1941', 'S16'), ("Tommy's homework", 'S18'), ('Out of tune', 'S19'), ('May 1945', 'S24')])
 
 
-THUMB = dict(scene='S7', at=11., text='THERE IS NO|ELEPHANT', side='left', zoom=1.0, dx=0, dy=0)
+THUMB = dict(scene='S24', at=15., text='NO|ELEPHANT|HERE', side='left', zoom=1.5, dx=-430, dy=60)
 SEO = dict(
     title='An Elephant Hid on This Street During the Belfast Blitz',
     alt_titles=['The Elephant on Larch Street | A World War 2 Story', 'Nine Secret Letters and One Elephant: Belfast, 1941'],
