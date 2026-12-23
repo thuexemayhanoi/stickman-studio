@@ -88,13 +88,14 @@ class Scene:
         self.d['props'].append(dict(id=id, x=x, y=y, z=z, scale=scale, rot=rot, flip=flip, depth=depth, t0=t0, t1=t1, opts=opts))
         return self
 
-    def vfx(self, id, x=0., y=0., z=50., depth=1., t0=None, t1=None, scale=1., screen=False, **opts):
+    def vfx(self, id, x=0., y=0., z=50., depth=1., t0=None, t1=None, scale=1., screen=False, opts=None, **more):
         """t0/t1 là mốc cảnh ('S2', 'S2+.4', giây). screen=True: tọa độ màn hình 1920×1080, đè lên mọi thứ."""
-        self.d['vfx'].append(dict(id=id, x=x, y=y, z=z, depth=depth, t0=t0, t1=t1, scale=scale, screen=screen, opts=opts))
+        self.d['vfx'].append(dict(id=id, x=x, y=y, z=z, depth=depth, t0=t0, t1=t1, scale=scale, screen=screen, opts={**(opts or {}), **more}))
         return self
 
     def crowd(self, chars, n, x0, x1, y0, y1, bases, faces=None, seed=1, depth=1., s0=.80, s1=1., look=None, emo=None, gap=None, drift=0., dim=.25):
         """Đám đông: n người rải trong khung chữ nhật mặt đất, hàng xa nhỏ và nhạt hơn. gap: khoảng trống (x0, x1) cho vai chính."""
+        faces, emo = ([q] if isinstance(q, (int, str)) else q for q in (faces, emo))
         self.d['crowds'].append(dict(chars=list(chars), n=n, x0=x0, x1=x1, y0=y0, y1=y1, bases=list(bases), faces=faces, seed=seed, depth=depth,
                                      s0=s0, s1=s1, look=look, emo=emo, gap=gap, drift=drift, dim=dim))
         return self
@@ -658,6 +659,7 @@ class Renderer:
         items.sort(key=lambda q: (q[0], q[1]))
         z = cam[2]
         light = L.light()
+        hide = s.actors[shot['over']] if shot['over'] else None     # người nghe đã thành bóng vai tiền cảnh
         for depth, _, kind, i, q in items:
             m, scale = self.layer_matrix(cam, depth)
             c.save()
@@ -685,7 +687,8 @@ class Renderer:
                 elif kind == 'crowd':
                     self.draw_crowd(g, i, q, t)
                 elif kind == 'actor':
-                    self.draw_actor(g, q, t)
+                    if q is not hide:
+                        self.draw_actor(g, q, t)
                 elif kind == 'lamp':
                     (x, y, r, col, al, fl, _d, seed), k = q
                     g.glow(x, y, r, col, al * k * self.flicker(seed, t, fl))

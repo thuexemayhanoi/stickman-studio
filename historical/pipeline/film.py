@@ -22,7 +22,20 @@ class Film:
 
 def load(name):
     """'WW1-01' -> historical/trials/ww1_01.py: film()"""
-    return importlib.import_module('historical.trials.' + name.lower().replace('-', '_')).film()
+    return breathe(importlib.import_module('historical.trials.' + name.lower().replace('-', '_')).film())
+
+
+def breathe(film):
+    """Chừa chỗ cho chuyển cảnh: câu đầu chờ hình cũ tan hết, câu cuối dứt trước khi hình mới vào."""
+    for i, sc in enumerate(film.scenes):
+        head = film.scenes[i - 1].d['into'] if i else None
+        first, last = sc.d['shots'][0], sc.d['shots'][-1]
+        if head and first['lines']:
+            wait = first['lines'][0].get('wait', 0.)
+            first['pre'] = max(first['pre'], head['dur'] + .25 - wait)
+        if sc.d['into'] and last['lines']:
+            last['post'] = max(last['post'], sc.d['into']['dur'] + .25)
+    return film
 
 
 def speech(film):
