@@ -119,6 +119,16 @@ def entries(cue_sheet, base=Path('.')):
         if out and a - out[-1][1] < GAP:
             out[-1][1] = max(out[-1][0] + .3, a - GAP)
         out.append([a, min(b, end), text])
+    for i, q in enumerate(out):                             # nói nhanh, sát câu sau: cho phụ đề hiện sớm lên một chút, thiếu nữa thì câu sau hiện muộn lại
+        lack = len(q[2]) / CPS - (q[1] - q[0])
+        if lack > 0:
+            q[0] = max(q[0] - min(lack, .35), out[i - 1][1] + GAP if i else 0.)
+            lack = len(q[2]) / CPS - (q[1] - q[0])
+            if lack > 0 and i + 1 < len(out):
+                n = out[i + 1]
+                move = max(0., min(lack, .3, n[1] - n[0] - max(SHORTEST, len(n[2]) / CPS)))
+                if n[0] - q[1] < GAP + .02:
+                    q[1], n[0] = q[1] + move, n[0] + move
     return [(a, b, t if '\n' in t else wrap(t, weak)) for a, b, t in out]
 
 

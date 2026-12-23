@@ -475,7 +475,7 @@ def s26():
     s.prop('HC-PRP-981', 962, 560, z=80, depth=2., t0='S2', t1='S3', big=9., held=False)
     s.tell('The snow went. She had taken him a bun every day for a year. That morning, he opened his hand.', 'FS', on=['LIU', 'BOY'], cam=PUSH, wait=.8, do=[*BOY9, (0, 'BOY', 'look', (1350, 1000)), (0, 'LIU', 'look', 'BOY'), (0, 'ZAO', 'look', 'BOY'), ('L0+2.2', 'LIU', 'gesture', 'HC-MOT-028')], post=.4)
     s.shot('MCU', on='BOY', dur=3., do=[(0, 'BOY', 'look', 'LIU'), (.3, 'BOY', 'set', dict(fw=1., fx=.30, fy=.66, hf='open', neck=4, head=2)), (.3, 'BOY', 'hold', {'f': 'HC-PRP-981'})])
-    s.shot('AT', at=(960, 560, 1.25), dur=3.2, do=[(0, 'LIU', 'hide'), (0, 'ZAO', 'hide'), (0, 'BOY', 'hide'), ('E', 'LIU', 'show'), ('E', 'ZAO', 'show'), ('E', 'BOY', 'show')])
+    s.shot('AT', at=(960, 560, 1.25), cam=PUSH, dur=3.2, do=[(0, 'LIU', 'hide'), (0, 'ZAO', 'hide'), (0, 'BOY', 'hide'), ('E', 'LIU', 'show'), ('E', 'ZAO', 'show'), ('E', 'BOY', 'show')])
     s.shot('CU', on='LIU', dur=3.4, do=[(0, 'LIU', 'look', (1420, 760)), (.6, 'LIU', 'emo', 'HC-MOT-059'), (2.2, 'LIU', 'emo', 'HC-MOT-062')])
     s.shot('MS', on=['ZAO', 'BOY'], lines=[('ZAO', 'He is talking! He is very quiet. He says, this was Stone\'s spoon.', dict(tone='quiet', wait=.8)), ('ZAO', 'He says Stone told him: they only let the small ones go. You are small. Bend down, and be smaller.', dict(tone='quiet', wait=.7))],
            do=[(0, 'ZAO', 'look', 'BOY'), (0, 'BOY', 'look', 'ZAO'), (.1, 'ZAO', 'set', dict(lean=10, neck=8)), ('L1', 'ZAO', 'face', -1), ('L1', 'ZAO', 'look', 'LIU')], post=.4)
@@ -508,7 +508,7 @@ def film():
                           ('Somebody else\'s horn', 'S25'), ('The spoon', 'S26'), ('The new tally', 'S27')])
 
 
-THUMB = dict(scene='S1', at=9., text='HIS LIE|FED A CITY', side='left', zoom=1.12, dx=70, dy=60)
+THUMB = dict(scene='S1', at=9., text='HIS LIE|FED A CITY', side='left', zoom=1.12, dx=70, dy=60, hide=['ZAO'])
 SEO = dict(
     title='He Lied About the Food in a Starving City. For Two Years.',
     alt_titles=['Three Thousand Sacks | A Story from the Siege of Handan', 'The Clerk Who Lied to a Starving City', 'An Empty Granary, a Fake Number and a Queue That Never Left'],

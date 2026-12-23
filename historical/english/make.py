@@ -20,6 +20,7 @@ from ..matrix import filmfmt
 from ..pipeline import film as F
 from ..pipeline.build import OUT, build
 from .check import module
+from .sources import name as source
 
 PACK = registry.ROOT.parent / 'out/english'
 ERA = {'WW1': 'World War I', 'WW2': 'World War II', 'WW3': 'World War III (fiction)', 'MED': 'the Middle Ages', 'CQ': "China's Warring States period"}
@@ -32,9 +33,11 @@ def heavy():
 
 
 def thumbnail(tl, q, path):
-    """q: scene, at (seconds into the scene), text ('TWO|LINES'), side left/right, zoom, dx, dy (pixels at 1920 wide), accent."""
+    """q: scene, at (seconds into the scene), text ('TWO|LINES'), side left/right, zoom, dx, dy (pixels at 1920 wide), accent, hide [cast keys]."""
     c = next(c for c in tl.comps if c.d['id'] == q['scene'])
     c.d['titles'], keep = [], c.d['titles']
+    for k in q.get('hide', ()):
+        c.actors[k].cue(0., 'hide', None, {})
     img = Renderer(c).frame(q['at'])
     c.d['titles'] = keep
     surf = skia.Surface(1280, 720)
@@ -94,7 +97,7 @@ def pack(name):
     fiction = 'World War III in this film is entirely fictional.' if name.startswith('WW3') else f'The characters and the story are fictional, set against real history ({ERA[name.split("-")[0]]}).'
     body = [seo['description'].strip(), 'CHAPTERS\n' + '\n'.join(f"{q['time']} {q['title']}" for q in chapters), f'{fiction} {VOICE}']
     if script['sources']:
-        body.insert(2, 'HISTORICAL SOURCES\n' + '\n'.join(f"- {s['title']} ({s['publisher']}): {s['url']}" for s in script['sources']))
+        body.insert(2, 'HISTORICAL SOURCES\n' + '\n'.join(f"- {source(s['title'])} ({source(s['publisher'])}): {s['url']}" for s in script['sources']))
     body.append(' '.join(seo['hashtags']))
     sha = hashlib.sha256(video.read_bytes()).hexdigest() if video.exists() else None
     data = dict(id=name, series='Stickman Historical Cinema', era=ERA[name.split('-')[0]], title=seo['title'], alternative_titles=seo['alt_titles'], description='\n\n'.join(body), keywords=seo['keywords'],
