@@ -1,6 +1,6 @@
 {
  "film": "WW1-01",
- "mp4_sha256": "6540fae7516736e090fe32ef0953d4f1b8725414820f6cd82d602428dfcf3e7b",
+ "mp4_sha256": "78cadf125a7bda63c0d7201f97dfcda8d01434d85bd08e5a63e3a6f842b66958",
  "passed": 16,
  "total": 16,
  "ok": true,
@@ -23,46 +23,39 @@
   "mọi mã tài sản có biên nhận kiểm": true
  },
  "info": {
-  "duration": 183.667,
-  "planned": 183.667,
-  "frames": 4408,
-  "planned_frames": 4408,
-  "bitrate_mbps": 5.25,
-  "bytes": 120471446,
+  "duration": 213.125,
+  "planned": 213.125,
+  "frames": 5115,
+  "planned_frames": 5115,
+  "bitrate_mbps": 5.3,
+  "bytes": 141101052,
   "video": "h264 1920x1080 24/1 yuv420p bt709",
   "audio": "aac 48000 2ch",
   "black": [],
   "freeze": [],
-  "lufs": -15.0,
-  "true_peak": -1.7,
+  "lufs": -15.1,
+  "true_peak": -1.5,
   "mix": {
-   "lufs": -15.02,
+   "lufs": -15.06,
    "true_peak_dbtp": -1.7,
    "voice_over_music_db": {
     "median": 14.0,
     "min": 14.0,
-    "phrases": 11
+    "phrases": 16
    },
-   "stem_sum_error_db": -126.9,
+   "stem_sum_error_db": -126.1,
    "quiet": [
     {
-     "t0": 63.375,
-     "t1": 74.2083,
-     "mix_lufs": -26.8,
+     "t0": 124.0,
+     "t1": 128.8667,
+     "mix_lufs": -14.0,
      "music_dbfs": -120.0,
      "has_event": true
     },
     {
-     "t0": 108.3333,
-     "t1": 113.2,
-     "mix_lufs": -14.2,
-     "music_dbfs": -120.0,
-     "has_event": true
-    },
-    {
-     "t0": 127.0833,
-     "t1": 131.875,
-     "mix_lufs": -45.6,
+     "t0": 146.125,
+     "t1": 150.3333,
+     "mix_lufs": -44.6,
      "music_dbfs": -120.0,
      "has_event": true
     }
@@ -73,28 +66,15 @@
   "srt_cues": 48,
   "text_clash": [],
   "dialogue": {
-   "lines": 36,
-   "cer_mean": 0.077,
-   "doubtful": [
-    {
-     "key": "S3.04.0",
-     "text": "Áo đâu?",
-     "heard": "ẢO ĐÔU",
-     "cer": 0.4
-    }
-   ]
+   "lines": 39,
+   "cer_mean": 0.039,
+   "doubtful": []
   },
   "lipsync": {
-   "lines": 27,
-   "within_2_frames": 27,
-   "median_r": 0.72,
+   "lines": 29,
+   "within_2_frames": 29,
+   "median_r": 0.73,
    "worst": [
-    {
-     "line": "S9.01.2",
-     "r_at_zero": 0.47,
-     "best_lag_frames": 1,
-     "r_best": 0.53
-    },
     {
      "line": "S2.02.0",
      "r_at_zero": 0.54,
@@ -102,95 +82,101 @@
      "r_best": 0.74
     },
     {
-     "line": "S2.01.0",
-     "r_at_zero": 0.56,
-     "best_lag_frames": 1,
-     "r_best": 0.66
-    },
-    {
      "line": "S1.04.0",
-     "r_at_zero": 0.58,
+     "r_at_zero": 0.57,
      "best_lag_frames": 1,
      "r_best": 0.76
+    },
+    {
+     "line": "S2.01.0",
+     "r_at_zero": 0.59,
+     "best_lag_frames": 1,
+     "r_best": 0.71
     },
     {
      "line": "S2.03.0",
      "r_at_zero": 0.61,
      "best_lag_frames": 1,
      "r_best": 0.7
+    },
+    {
+     "line": "S3.01.0",
+     "r_at_zero": 0.65,
+     "best_lag_frames": 1,
+     "r_best": 0.71
     }
    ]
   },
   "picture_sync": [
    {
     "line": "S1.02.0",
-    "t": 16.75,
+    "t": 19.208,
     "psnr": {
-     "-3": 33.4,
-     "-1": 36.9,
-     "0": 40.8,
-     "1": 38.4,
-     "3": 34.1
+     "-3": 35.3,
+     "-1": 38.7,
+     "0": 41.0,
+     "1": 39.6,
+     "3": 37.5
     },
     "ok": true
    },
    {
-    "line": "S2.00.0",
-    "t": 26.417,
+    "line": "S2.01.0",
+    "t": 32.25,
     "psnr": {
-     "-3": 39.8,
-     "-1": 40.8,
-     "0": 41.7,
-     "1": 41.3,
-     "3": 38.9
+     "-3": 29.2,
+     "-1": 33.3,
+     "0": 41.0,
+     "1": 34.7,
+     "3": 31.0
     },
     "ok": true
    },
    {
-    "line": "S3.01.0",
-    "t": 45.75,
-    "psnr": {
-     "-3": 38.6,
-     "-1": 38.9,
-     "0": 40.8,
-     "1": 38.5,
-     "3": 34.4
-    },
-    "ok": true
-   },
-   {
-    "line": "S3.05.0",
-    "t": 60.5,
+    "line": "S3.02.0",
+    "t": 53.292,
     "psnr": {
      "-3": 32.5,
-     "-1": 35.7,
-     "0": 42.1,
-     "1": 35.8,
-     "3": 32.4
+     "-1": 34.0,
+     "0": 40.5,
+     "1": 33.2,
+     "3": 31.6
     },
     "ok": true
    },
    {
-    "line": "S4.03.0",
-    "t": 83.208,
+    "line": "S4.02.0",
+    "t": 83.458,
     "psnr": {
-     "-3": 26.3,
-     "-1": 33.7,
-     "0": 41.0,
-     "1": 29.8,
-     "3": 26.2
+     "-3": 31.2,
+     "-1": 37.4,
+     "0": 40.0,
+     "1": 37.3,
+     "3": 31.0
     },
     "ok": true
    },
    {
-    "line": "S6.01.0",
-    "t": 107.0,
+    "line": "S5.01.0",
+    "t": 105.25,
     "psnr": {
-     "-3": 28.1,
-     "-1": 31.0,
-     "0": 38.8,
-     "1": 30.5,
-     "3": 27.5
+     "-3": 20.9,
+     "-1": 22.6,
+     "0": 40.5,
+     "1": 22.9,
+     "3": 20.8
+    },
+    "ok": true
+   },
+   {
+    "line": "S6.02.0",
+    "t": 122.667,
+    "psnr": {
+     "-3": 27.8,
+     "-1": 32.5,
+     "0": 38.4,
+     "1": 32.2,
+     "3": 27.4
     },
     "ok": true
    }
@@ -200,13 +186,11 @@
    "HC-BG-002",
    "HC-BG-004",
    "HC-BG-008",
-   "HC-BG-032",
    "HC-CAM-001",
    "HC-CAM-002",
    "HC-CAM-003",
    "HC-CAM-005",
    "HC-CAM-006",
-   "HC-CAM-018",
    "HC-CHR-001",
    "HC-CHR-002",
    "HC-CHR-003",
@@ -220,11 +204,9 @@
    "HC-MOT-003",
    "HC-MOT-005",
    "HC-MOT-006",
-   "HC-MOT-007",
    "HC-MOT-008",
-   "HC-MOT-009",
    "HC-MOT-010",
-   "HC-MOT-012",
+   "HC-MOT-011",
    "HC-MOT-014",
    "HC-MOT-016",
    "HC-MOT-017",
@@ -232,12 +214,12 @@
    "HC-MOT-019",
    "HC-MOT-024",
    "HC-MOT-027",
-   "HC-MOT-030",
+   "HC-MOT-028",
    "HC-MOT-031",
+   "HC-MOT-032",
    "HC-MOT-036",
    "HC-MOT-041",
    "HC-MOT-043",
-   "HC-MOT-050",
    "HC-MOT-052",
    "HC-MOT-053",
    "HC-MOT-054",
@@ -246,11 +228,9 @@
    "HC-MOT-059",
    "HC-MOT-060",
    "HC-MOT-061",
-   "HC-MOT-062",
    "HC-MOT-064",
    "HC-MUS-001",
    "HC-MUS-002",
-   "HC-MUS-006",
    "HC-PRP-001",
    "HC-PRP-002",
    "HC-PRP-003",
@@ -267,7 +247,10 @@
    "HC-SFX-014",
    "HC-SFX-020",
    "HC-SFX-026",
+   "HC-SFX-027",
    "HC-SFX-031",
+   "HC-SFX-038",
+   "HC-SFX-040",
    "HC-SFX-041",
    "HC-VFX-002",
    "HC-VFX-003",
