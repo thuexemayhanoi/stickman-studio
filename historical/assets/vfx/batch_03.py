@@ -53,11 +53,12 @@ def newsprint_play(g, dur=8., tit='TIN TỪ BIỂN LỚN', cues=(.3, 1.5, 3.3, 4
     p, tw = chu(tit, 108, 'Regular')
     z = min(1., 820 / tw)
     g.c.save()
-    g.c.translate(0, -34)
-    g.c.scale(z, z * 1.15)
+    g.c.translate(0, -40)
+    g.c.scale(z, z * 1.12)
     g.c.drawPath(p, g.paint('#2a241c'))
     g.c.restore()
-    g.line([(-410, -160), (410, -160)], 8, '#2a241c')
+    g.line([(-420, -17), (420, -17)], 6, '#2a241c')
+    g.line([(-410, -186), (410, -186)], 8, '#2a241c')
     for col in range(4):
         for r in range(9):
             dash_text(g, -404 + 207 * col, -372 + 25 * r, 184, 23, '#4a4336', .50, f'cột{col}{r}', 5)
@@ -78,8 +79,8 @@ def newsprint_play(g, dur=8., tit='TIN TỪ BIỂN LỚN', cues=(.3, 1.5, 3.3, 4
         up = ease((t - bay + .5 - .12 * i) / .6)
         if up > 0:
             x = 26 * math.sin(t * 1.5 + i * 1.7)
-            top, half = -214 + 40 * i + 66 * (1 - up), 348 + 34 * i
-            base = -178 + 34 * i
+            top, half = -244 + 34 * i + 60 * (1 - up), 340 + 26 * i
+            base = -196 + 25 * i                # lớp trước cùng dừng trên dòng tít, dấu chữ không bị che
             pts = [(-half, base)] + [(-half + half / 7 * j + (x if 0 < j < 14 else 0), min(base, top - (24 if j % 2 else -12))) for j in range(15)] + [(half, base)]
             _giay_bao(g, line_path(pts), f'sóng{i}', 18, mix(giay, '#6f9aa4', .45 + .15 * i), 8, .8, .4)
     e = t - bay
@@ -125,7 +126,7 @@ def newsprint_play(g, dur=8., tit='TIN TỪ BIỂN LỚN', cues=(.3, 1.5, 3.3, 4
             if up <= 0:
                 continue
             hop = 38 * abs(math.sin(t * 5 + i * .7)) * min(1, e)
-            x, y = 92 + 80 * i, -40 - hop
+            x, y = 92 + 80 * i, -120 - hop
             s = 205 * up
             arm = .42 + .10 * math.sin(t * 5 + i * .7)
             m = line_path([(x - .10 * s, y), (x - .17 * s, y - .02 * s), (x - .10 * s, y - .46 * s), (x - .26 * s, y - (.46 + arm) * s), (x - .19 * s, y - (.50 + arm) * s), (x - .06 * s, y - .72 * s), (x + .06 * s, y - .72 * s), (x + .19 * s, y - (.50 + arm) * s), (x + .26 * s, y - (.46 + arm) * s), (x + .10 * s, y - .46 * s), (x + .17 * s, y - .02 * s), (x + .10 * s, y), (x, y - .34 * s)])
@@ -597,9 +598,10 @@ def fox_fires(g, dur=8., n=7, y=800, x=(420, 1850), toc=95., sac=('#1c7fa6', '#5
         turn = math.floor(t / per + a)
         r1 = rand(f'chỗ{i}{turn % 17}', 1, 3)[0]
         z = .55 + .85 * (i % 3) / 2
-        px = x[0] + (span * (i + .8 * r1[0]) / n + toc * t) % span
+        run = (span * (i + .8 * r1[0]) / n + toc * t) % span
+        px = x[0] + run
         py = y - 90 - 40 * (i % 3 == 0) + 60 * (z - .55) - 16 * math.sin(t * 2.2 + i) - 26 * r1[1]
-        k = ease(ph / .16) * ease((1 - ph) / .30)
+        k = ease(ph / .16) * ease((1 - ph) / .30) * ease(run / 170) * ease((span - run) / 170)      # tắt hẳn ở chỗ quay vòng đầu kia
         if k < .02:
             continue
         h = 150 * z * k
@@ -665,8 +667,9 @@ def torch_chain(g, dur=8., n=9, x=(330, 1880), y=(700, 850), cao=(150, 330), sta
 
 # ================================================================ sáng tối đi qua phòng
 @asset('HC-VFX-072', 'Đèn xe quét qua tường, bóng cửa sổ chạy', era='ALL', basis='xe chạy ngoài đường ban đêm: ô sáng cửa sổ lướt ngược chiều xe, bóng đồ vật giãn ra', tags=('anh_sang',), at=(0, 0), z=-5, dur=5., look='ww1_lan_dem')
-def headlight_sweep(g, dur=5., luot=((.1, 2.0), (1.7, 3.5), (3.3, 4.95)), huong=(1, -1, 1), y=(210, 720), c='#ffe9b4', bong=((780, SAN, 330), (1560, SAN, 250)), o=3):
-    """Gốc góc trên trái cảnh toàn. luot: (đầu, cuối) giây từng chuyến xe, huong: 1 sáng chạy sang phải. bong: (x, sàn, cao) vật chắn sáng, bóng của nó quét ngược."""
+def headlight_sweep(g, dur=5., luot=((.05, 2.05), (1.7, 3.5), (3.3, 4.95)), huong=(1, 1, 1), y=(210, 720), c='#ffe9b4', bong=((780, SAN, 330), (1560, SAN, 250)), o=2):
+    """Gốc góc trên trái cảnh toàn. luot: (đầu, cuối) giây từng chuyến xe, huong: 1 sáng chạy sang phải; hai xe liền nhau ngược chiều thì để cách nhau hơn một giây. bong: (x, sàn, cao) vật chắn sáng, bóng của nó quét ngược.
+    o: số cánh cửa; giữ 1–2 vì mỗi cánh lướt qua là một lần chớp (đo bằng qa.chop). Song giữa chỉ tối hơn kính một chút."""
     t = g.t
     for (a, b), d in zip(luot, huong):
         if not a < t < b:
@@ -677,21 +680,23 @@ def headlight_sweep(g, dur=5., luot=((.1, 2.0), (1.7, 3.5), (3.3, 4.95)), huong=
         k = math.sin(math.pi * s) ** .5
         zoom = .75 + .7 * abs(q - .5) * 2
         skew = (q - .5) * -360
-        w = 250 * zoom
+        w = (250 if o > 2 else 330) * zoom
         g.glow(x + w * 1.2, 480, 820, c, .24 * k)
-        for i in range(o):                      # ba ô kính, mỗi ô chia bốn
+        for i in range(o):                      # từng cánh cửa, mỗi cánh chia bốn ô kính
+            x0, sk = x + i * (w + 60 * zoom), (skew * .02, skew * .98)
+            g.beam([(x0 + sk[0], y[0] + 8), (x0 + w * .98 + sk[0], y[0] + 18), (x0 + w * .98 + sk[1], y[1] + 2), (x0 + sk[1], y[1] - 8)], c, .64 * k, 7)
             for u in (0, 1):
                 for v in (0, 1):
-                    x0 = x + i * (w + 44 * zoom) + u * w * .52
+                    x0 = x + i * (w + 60 * zoom) + u * w * .52
                     y0 = lerp(y[0], y[1], .02 + .50 * v)
                     y1 = lerp(y[0], y[1], .48 + .50 * v)
                     sk0, sk1 = skew * (y0 - y[0]) / (y[1] - y[0]), skew * (y1 - y[0]) / (y[1] - y[0])
-                    g.beam([(x0 + sk0, y0), (x0 + w * .46 + sk0, y0 + 10), (x0 + w * .46 + sk1, y1 + 10), (x0 + sk1, y1)], c, .82 * k, 5)
+                    g.beam([(x0 + sk0, y0), (x0 + w * .46 + sk0, y0 + 10), (x0 + w * .46 + sk1, y1 + 10), (x0 + sk1, y1)], c, .42 * k, 5)
         for bx, by, bh in bong:                 # bóng người đổ lên tường, kéo dài và lướt ngược
             off = (bx - x - w * 1.4) * .42
             near = math.exp(-((bx - x - w * 1.4) / 620) ** 2) * k
             if near > .04:
-                with veil(g, bx + off - bh, by - bh * 1.9, bh * 2.2, bh * 1.9, .3, .62 * near) as p:
+                with veil(g, bx + off - bh, by - bh * 1.9, bh * 2.2, bh * 1.9, .3, .48 * near) as p:
                     p.c.translate(bx + off, by)
                     p.c.skew(-off / 620, 0)
                     p.c.scale(1.06, 1.42)
@@ -700,7 +705,7 @@ def headlight_sweep(g, dur=5., luot=((.1, 2.0), (1.7, 3.5), (3.3, 4.95)), huong=
 
 
 @asset('HC-VFX-073', 'Bóng dầm cầu đánh nhịp', era='ALL', basis='tàu qua cầu sắt: dầm chéo cắt nắng thành nhịp sáng tối đều; bóng, không mô tả công trình cụ thể', tags=('anh_sang',), screen=True, at=(0, 0), dur=6., look='ww2_pho_mua')
-def girder_beat(g, dur=6., nhip=2.6, tu=.7, den=5.2, toi=.62, nang='#ffd79a', huong=-1):
+def girder_beat(g, dur=6., nhip=1.15, tu=.7, den=5.2, toi=.58, nang='#ffd79a', huong=-1):
     """nhip: số dầm mỗi giây. tu..den: giây tàu lên cầu và ra khỏi cầu. Dầm đứng và thanh chéo tạo thành hàng chữ N chạy ngang khung."""
     t = g.t
     gap = 620.
@@ -1599,11 +1604,15 @@ def paper_storm(g, dur=8., n=26, gio=1., bat=0., het=None, san=930):
 
 
 @asset('HC-VFX-089', 'Cột khói xa đổi hướng ở chân trời', era='ALL', basis='dân làng nhìn cột khói xa để đoán chuyện gì, gió đổi chiều thì lòng người đổi theo; không thấy nguồn khói', tags=('khong_khi',), at=(0, 0), z=-20, dur=9., bg='HC-BG-990', look='cq_ngay_gio')
-def far_smoke(g, dur=9., goc=((1390, 668, 1.), (1600, 690, .55)), gio=(-1., .9), doi=(2.2, 4.4), c=('#3c3b42', '#8d8890'), dat='#4b4a45'):
-    """Gốc góc trên trái cảnh toàn, vẽ sau diễn viên. goc: (x, y, cỡ) từng cột. gio: hướng gió đầu và cuối; doi: giây gió đổi. Khói mới ngả trước, khói cũ trên cao ngả sau."""
+def far_smoke(g, dur=9., goc=((1390, 20, 1.), (1600, 14, .55)), gio=(-1., .9), doi=(2.2, 4.4), c=('#3c3b42', '#8d8890'), dat='#4b4a45'):
+    """Gốc góc trên trái cảnh toàn, vẽ sau diễn viên. goc: (x, chìm sau sườn đồi bao nhiêu px, cỡ) từng cột. gio: hướng gió đầu và cuối; doi: giây gió đổi. Khói mới ngả trước, khói cũ trên cao ngả sau."""
     t = g.t
-    for x, y, z in goc:
-        n = 30
+
+    def suon(xx, j, dy, amp):                   # sườn đồi thứ j tại xx
+        return 700 + dy - amp * (.5 + .5 * math.sin(xx * (.0041 + .0013 * j) + j * 1.7)) - (7 * math.sin(xx * .05) if j == 1 else 0)
+    for x, chim, z in goc:
+        y, n = suon(x, 0, 0, 40) + chim, 30
+        g.glow(x, y, 120 * z, '#ff9a4d', .16 + .04 * wob(t, x, 5.), sy=.45)              # ánh hồng mờ, phần lớn khuất sau đồi
         for i in range(n - 1, -1, -1):          # cuộn cũ ở trên vẽ trước
             u = ((i + (t * 2.1) % 1.) / n)
             born = t - u * n / 2.1
@@ -1616,11 +1625,10 @@ def far_smoke(g, dur=9., goc=((1390, 668, 1.), (1600, 690, .55)), gio=(-1., .9),
             age = u * n / 2.1
             px = x + z * (w * 34 * age ** 1.25 + 26 * (q[0] - .5) * (1 + 3 * u))
             py = y - z * (74 * age ** .80) + z * 26 * (q[1] - .5)
-            r = z * (24 + 120 * u ** .8) * (.85 + .3 * q[2])
-            sprite(g, puff(f'kx{key % 4}', *c, 130, .72), px, py, r, .92 * (1 - u) ** .55 * min(1., u * n / 1.5), (key * 47) % 360 + 9 * age, .92)
-        g.glow(x, y - 6, 120 * z, '#ff9a4d', .42 + .10 * wob(t, x, 5.), sy=.5)
+            r = z * (30 + 114 * u ** .8) * (.85 + .3 * q[2])
+            sprite(g, puff(f'kx{key % 4}', *c, 130, .72), px, py, r, .92 * (1 - u) ** .55 * min(1., u * n / .5), (key * 47) % 360 + 9 * age, .92)
     for j, (dy, amp, cc) in enumerate(((0, 40, mix(dat, '#9aa0a8', .55)), (52, 58, dat), (120, 36, shade(dat, -.3)))):
-        pts = [(float(xx), 700 + dy - amp * (.5 + .5 * math.sin(xx * (.0041 + .0013 * j) + j * 1.7)) - (7 * math.sin(xx * .05) if j == 1 else 0)) for xx in range(-420, W + 421, 60)]
+        pts = [(float(xx), suon(xx, j, dy, amp)) for xx in range(-420, W + 421, 60)]
         f = smooth_path(pts)
         f.lineTo(W + 420, 700 + dy + 100)
         f.lineTo(-420, 700 + dy + 100)
@@ -1643,7 +1651,7 @@ def far_smoke(g, dur=9., goc=((1390, 668, 1.), (1600, 690, .55)), gio=(-1., .9),
 def window_flash(g, dur=6., w=560, h=560, nhip=(.62, .84, 2.72, 2.94, 4.8, 5.06), c='#ffe3b0', troi=('#1c2440', '#4a4a6a'), dan=True):
     """Gốc giữa cửa sổ. nhip: giây từng chớp ở xa; kính rung trễ .45 giây (tiếng tới sau). dan: giấy dán chéo trên kính."""
     t = g.t
-    fl = lambda s: sum(math.exp(-(t - a - s) * 3.4) * (.62 + .38 * math.sin((t - a - s) * 34)) for a in nhip if t >= a + s)      # noqa: E731
+    fl = lambda s: sum(math.exp(-(t - a - s) * 3.4) * (.84 + .16 * math.sin((t - a - s) * 34)) for a in nhip if t >= a + s)      # noqa: E731
     f = clamp(fl(0))
     shake = clamp(fl(.45), 0, 1.3)
     dx, dy = 5 * shake * math.sin(t * 71), 4 * shake * math.sin(t * 83 + 1)

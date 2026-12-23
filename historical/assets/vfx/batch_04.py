@@ -359,7 +359,7 @@ def door_seasons(g, dur=10., w=470, h=720, mua=(0, 1, 2, 3), khung='#6a4a30'):
 
 
 @asset('HC-VFX-096', 'Tờ lịch rơi', era='ALL', basis='lịch bóc từng tờ, in sẵn số ngày; năm tháng để trống cho phim điền', tags=('do_hoa', 'chu'), at=(1290, 470), dur=7., look='ww2_pho_mua')
-def calendar_fall(g, dur=7., tu=1, so=16, chu_tren='THÁNG BA', nhanh=(.4, 6.4), do='#a8322a', w=330, h=400):
+def calendar_fall(g, dur=7., tu=1, so=14, chu_tren='THÁNG BA', nhanh=(.4, 6.4), do='#a8322a', w=330, h=400):
     """Gốc giữa tờ lịch trên tường. tu: ngày đầu, so: số tờ bóc. nhanh: giây bóc tờ đầu và tờ cuối, nhịp gấp dần rồi chậm lại ở tờ cuối."""
     t = g.t
 
@@ -568,15 +568,16 @@ def _nhiem_vien(kind):
 
 
 @asset('HC-VFX-100', 'Phim câm thập niên 1910 xước, nháy', era='WW1', basis='phim nitrat quay tay trước 1918: đơn sắc ngả nâu, nháy sáng không đều, xước dọc, bốn góc tối tròn', tags=('do_hoa',), screen=True, at=(0, 0), dur=5., look='ww1_ben_cang')
-def silent_film(g, dur=5., nhip=16, am=('#1a120b', '#f6e6c4'), xuoc=5, nhay=.13, muc=1.):
-    """Đổi cả khung sang đơn sắc rồi rung theo nhịp quay tay. nhip: khung hình mỗi giây của máy quay cũ. muc: 0..1 độ ngả sang phim câm."""
+def silent_film(g, dur=5., nhip=16, am=('#1a120b', '#f6e6c4'), xuoc=5, nhay=.05, muc=1.):
+    """Đổi cả khung sang đơn sắc rồi rung theo nhịp quay tay. nhip: khung hình mỗi giây của máy quay cũ. muc: 0..1 độ ngả sang phim câm.
+    nhay: biên độ nháy sáng; quá .06 là chớp quá 3 lần mỗi giây trên diện rộng (đo bằng qa.chop), đừng tăng."""
     t = g.t
     f = int(t * nhip)
     r = rand('nhịp quay', 97, 5)[f % 97]
     img = nen(g, 960, 540)
     if img is not None:
         a = pixels(img) @ np.array([.24, .60, .16], np.float32) / 255
-        a = np.clip((a - .09) * 1.75, 0, 1) * (1 + nhay * (r[0] - .5) * 2) + .03
+        a = np.clip((a - .09) * 1.75, 0, 1) * (1 + nhay * (r[0] - .5) * 2 + .05 * wob(t, .7, 5.)) + .03
         grain_ = tile('hạt nitrat', 240, 135, .55)[(np.arange(135) + f * 37) % 135][:, (np.arange(240) + f * 83) % 240]
         a = a + .075 * (np.repeat(np.repeat(grain_, 4, 0), 4, 1) - .5)
         lo, hi = np.asarray(rgb(am[0]), np.float32), np.asarray(rgb(am[1]), np.float32)
@@ -586,7 +587,7 @@ def silent_film(g, dur=5., nhip=16, am=('#1a120b', '#f6e6c4'), xuoc=5, nhay=.13,
             out[..., 2 - q] = lo[q] + (hi[q] - lo[q]) * k
         out[..., 3] = 255
         film = skia.Image.fromarray(out, colorType=skia.kBGRA_8888_ColorType, alphaType=skia.kPremul_AlphaType)
-        dx, dy = 5 * (r[1] - .5), 9 * (r[2] - .5) + (26 if r[4] > .96 else 0)
+        dx, dy = 5 * (r[1] - .5), 9 * (r[2] - .5) + (14 if r[4] > .96 else 0)
         g.c.drawImageRect(film, skia.Rect.MakeXYWH(-12 + dx, -14 + dy, W + 24, H + 28), LIN, skia.Paint(Alphaf=muc))
     cover(g, _nhiem_vien('câm') * muc, '#070402')
     for i in range(xuoc):                       # xước dọc trôi ngang chậm
@@ -1204,8 +1205,9 @@ def tr_breath(g, a, b, u, suong='#6d8698', tay='#d3a27c', ao='#4a5866', go='#2b1
 
 @lru_cache(maxsize=2)
 def _toa_tau(c):
-    """Hai toa tàu nối nhau, vẽ một lần ở nửa cỡ."""
-    LW = 4300
+    """Hai toa tàu nối nhau, vẽ một lần ở nửa cỡ rồi nhòe ngang cỡ một khung hình chạy.
+    Cửa sổ là dải đèn vàng mờ, cột cửa mảnh, cửa lên xuống không có kính: mỗi toa qua chỉ là một lượt sáng, không chớp theo từng ô."""
+    LW, kinh, bong = 4300, '#c3a066', '#a48655'
 
     def draw(p):
         p.c.drawRect(skia.Rect.MakeWH(LW, H), p.paint('#0b0c0f'))
@@ -1216,23 +1218,25 @@ def _toa_tau(c):
             p.rect(x, 690, 2060, 26, '#d8b567', width=6)
             for j in range(26):
                 p.ellipse(x + 40 + 79 * j, 860, 8, 8, shade(c, .35), outline=False, shade_k=0)
+            cua = x + 1790 if i == 0 else x + 40                    # cửa lên xuống ở chỗ hai toa nối nhau
+            p.rect(cua, 170, 230, 730, shade(c, -.22), width=9, r=14)
+            p.rect(cua + 40, 226, 150, 250, shade(c, -.40), width=8, r=12, shade_k=0)
+            p.line([(cua + 198, 540), (cua + 198, 640)], 14, '#d8b567')
+            x0 = x + (70 if i == 0 else 330)
+            p.rect(x0, 206, 1660, 350, kinh, width=12, r=22, shade_k=0)
+            p.c.drawRect(skia.Rect.MakeXYWH(x0 + 8, 212, 1644, 90), p.paint('#dcbd84', .22, 14))     # đèn trần
             for j in range(6):
-                wx = x + 120 + 310 * j
-                if j in (0, 5) and (j == 0) == (i == 1):
-                    p.rect(wx - 14, 170, 230, 730, shade(c, -.22), width=9, r=14)
-                    p.rect(wx + 22, 220, 158, 260, '#f7d590', width=9, r=12, shade_k=0)
-                    p.line([(wx + 184, 540), (wx + 184, 640)], 14, '#d8b567')
-                    continue
-                p.rect(wx, 210, 250, 340, '#ffdf9c', width=12, r=20, shade_k=0)
+                wx = x0 + 277 * j
                 r = rand(f'khách{i}{j}', 3, 3)
                 for z in range(1 + int(r[0, 0] * 2)):
-                    hx = wx + 78 + 96 * z
                     p.c.save()
-                    p.c.clipRect(skia.Rect.MakeXYWH(wx + 6, 216, 238, 328))
-                    nguoi(p, hx, 760, 460, 'dung', '#3a2418', hat=('mu', 'khan', 'bui', 'mu_canh', '')[int(r[z, 1] * 5)], face=1 if r[z, 2] > .5 else -1, thick=1.35)
+                    p.c.clipRect(skia.Rect.MakeXYWH(x0 + 8, 212, 1644, 338))
+                    nguoi(p, wx + 90 + 96 * z, 760, 460, 'dung', bong, hat=('mu', 'khan', 'bui', 'mu_canh', '')[int(r[z, 1] * 5)], face=1 if r[z, 2] > .5 else -1, thick=1.35)
                     p.c.restore()
-                p.line([(wx + 6, 380), (wx + 244, 380)], 10, '#2b1d14')
-                p.rect(wx - 8, 556, 266, 22, shade(c, .22), width=6, r=6)
+                if j:
+                    p.c.drawRect(skia.Rect.MakeXYWH(wx - 11, 206, 22, 350), p.paint(mix(shade(c, -.30), kinh, .30)))
+            p.line([(x0 + 8, 380), (x0 + 1652, 380)], 9, '#7d653f')
+            p.rect(x0 - 10, 560, 1680, 22, shade(c, .22), width=6, r=6)
             for j in (150, 480, 1380, 1710):    # bánh
                 p.ellipse(x + j + 90, 968, 104, 104, '#2b2e33', width=12, shade_k=.1)
                 p.ellipse(x + j + 90, 968, 40, 40, '#6a6f76', width=8, shade_k=0)
@@ -1240,7 +1244,10 @@ def _toa_tau(c):
         for j in range(5):
             p.line([(2108 + 21 * j, 126), (2108 + 21 * j, 834)], 6, '#34383f')
         p.c.drawRect(skia.Rect.MakeXYWH(0, 1058, LW, 30), p.paint('#5a5048'))
-    return bake(LW, H, draw, .5), LW
+    img = bake(LW, H, draw, .5)
+    s = skia.Surface(img.width(), img.height())
+    s.getCanvas().drawImage(img, 0, 0, skia.SamplingOptions(), skia.Paint(ImageFilter=skia.ImageFilters.Blur(13, 0, skia.TileMode.kClamp)))
+    return s.makeImageSnapshot(), LW
 
 
 @asset('HC-VFX-112', 'Chuyển: toa tàu lướt qua tiền cảnh', era='ALL', basis='tàu khách thời nửa đầu thế kỷ 20, cách điệu; tàu đi qua thì cảnh đã đổi', tags=('transition',), dur=2.2)
@@ -1251,10 +1258,7 @@ def tr_train(g, a, b, u, c='#2f5a4c', huong=-1):
     img, L = _toa_tau(c)
     x = lerp(W + 150, -L - 150, u) if huong < 0 else lerp(-L - 150, W + 150, u)
     j = 5 * math.sin(u * 75)
-    v = clamp((u - .02) / .04) * clamp((.98 - u) / .04)
-    for s, al in ((0, 1.), (30, .20), (-30, .20)):          # nhòe ngang theo chiều chạy
-        if al == 1. or v > .5:
-            g.c.drawImageRect(img, skia.Rect.MakeXYWH(x + s, j, L, H), LIN, skia.Paint(Alphaf=al))
+    g.c.drawImageRect(img, skia.Rect.MakeXYWH(x, j, L, H), LIN, skia.Paint())
     for i, (p, q, r, w_) in enumerate(rand('gió tàu', 22, 4)):
         xx = (p * 2600 - u * 7000 * (1 if huong < 0 else -1)) % 2600 - 340
         if x < xx < x + L:
@@ -1548,7 +1552,7 @@ def tr_slit(g, a, b, u, x=1210, c='#ffdca0', toi='#07060a'):
 
 
 @asset('HC-VFX-118', 'Chuyển: gợn nước vòng đồng tâm mở cảnh mới', era='ALL', basis='giọt rơi xuống mặt nước: vòng nào lan qua thì cảnh đổi tới đó', tags=('transition',), dur=2.2)
-def tr_ripple(g, a, b, u, x=1140, y=580, vong=6, day=150, sang='#eefaff', nuoc=('#0d3f52', '#03141f')):
+def tr_ripple(g, a, b, u, x=1140, y=580, vong=4, day=215, sang='#eefaff', nuoc=('#0d3f52', '#03141f')):
     if ends(g, a, b, u):
         return
     put(g, a)
@@ -1582,7 +1586,7 @@ def tr_ripple(g, a, b, u, x=1140, y=580, vong=6, day=150, sang='#eefaff', nuoc=(
         else:
             g.c.drawImageRect(img, skia.Rect.MakeXYWH(x - x * z, y - y * z, W * z, H * z), LIN, skia.Paint())
         if i < vong:                            # trong vòng là nước: nhuốm màu, đậm dần xuống dưới
-            a_ = (.88 if i % 2 else .50) * (1 - .06 * i) * min(1., (1 - u) * 5)
+            a_ = (.74 if i % 2 else .58) * (1 - .06 * i) * min(1., (1 - u) * 5)
             g.c.drawRect(skia.Rect.MakeLTRB(x - r, y - ry, x + r, y + ry), skia.Paint(Shader=linear((x, y - ry), (x, y + ry), [(nuoc[0], a_ * .75), (nuoc[1], a_)])))
         g.c.restore()
         al = 1 - i / (vong + 1)
@@ -1636,11 +1640,11 @@ def _co_trang(i):
 
 
 @asset('HC-VFX-119', 'Chuyển: đàn cò trắng bay che khung', era='ALL', basis='cò ruộng bay lên cả đàn khi có người đi qua; loài cò trắng quen ở đồng lúa', tags=('transition',), dur=2.2)
-def tr_egrets(g, a, b, u, n=40, troi=('#16293a', '#35556a')):
+def tr_egrets(g, a, b, u, n=40, troi=('#5f7c8c', '#7690a0'), long=('#4a6373', '#8b9fac')):
     if ends(g, a, b, u):
         return
     put(g, a if u < .5 else b)
-    fill = ease((u - .33) / .15) if u < .5 else 1 - ease((u - .52) / .17)
+    fill = ease((u - .14) / .20) if u < .5 else 1 - ease((u - .52) / .17)
     if fill > 0:
         g.c.drawRect(FULL, skia.Paint(Alphaf=fill, Shader=linear((0, 0), (0, H), [(troi[0], 1), (troi[1], 1)])))
     q, out = rand('đàn cò', n, 6), []
@@ -1656,18 +1660,19 @@ def tr_egrets(g, a, b, u, n=40, troi=('#16293a', '#35556a')):
         yy = H * (1.12 * y + .05) - 420 * (v - .4) * (.4 + .6 * e) + 26 * math.sin(v * 9 + i)
         out.append((x, yy, -12 - 8 * e, z, int((u * (5 + 2 * f) + f) * 12) % 12))
     if out:
+        suong = skia.Paint(ColorFilter=skia.ColorFilters.Matrix([v for i, (p, q) in enumerate(zip(*map(rgb, long))) for v in (*((q - p) / 255 if j == i else 0. for j in range(4)), p / 255)] + [0., 0., 0., 1., 0.]))     # cò trắng trong sương sớm: sát độ sáng của trời để cả đàn vỗ cánh không thành chớp
         with veil(g, 0, 0, W, H, .5) as p:      # cả đàn vẽ nửa cỡ rồi phóng lên
             for x, y, ang, z, ph in out:
                 p.c.save()
                 p.c.translate(x, y)
                 p.c.rotate(ang)
-                p.c.drawImageRect(_co_trang(ph), skia.Rect.MakeXYWH(0, -360 * z, 700 * z, 700 * z), LIN, skia.Paint())
+                p.c.drawImageRect(_co_trang(ph), skia.Rect.MakeXYWH(0, -360 * z, 700 * z, 700 * z), LIN, suong)
                 p.c.restore()
     for i, (x0, y0, r, s, w_, p) in enumerate(rand('lông cò', 16, 6)):       # vài sợi lông rơi lại
         v = (u - .25 - .3 * x0) / .42
         if 0 < v < 1:
             with g.at(W * y0 + 80 * math.sin(v * 7 + i), H * (.1 + .5 * r) + 420 * v, rot=60 * math.sin(v * 8 + i) + 40):
-                g.path(smooth_path([(-46, 0), (0, -13), (50, 0), (0, 11)], True), '#ffffff', width=3.5, shade_k=0, alpha=min(1, (1 - v) * 4))
+                g.path(smooth_path([(-46, 0), (0, -13), (50, 0), (0, 11)], True), mix(long[1], '#ffffff', .45), width=3.5, shade_k=0, alpha=min(1, (1 - v) * 4))
                 g.line([(-58, 0), (46, 0)], 2.5, '#9aa8b2', min(1, (1 - v) * 4))
 
 
@@ -1686,25 +1691,33 @@ def tr_rewind(g, a, b, u, khung=9, phim='#120d0b'):
     cy = H / 2
     g.c.drawRect(FULL, g.paint(phim))
     i0 = math.floor(pos)
+    fast = clamp(v / 10) * k
+    a1, b1 = (q.resize(120, 1, K.MIP).resize(120, 4, LIN) for q in (a, b))                 # chạy nhanh thì ảnh kéo thành vệt dọc
+    qua = ease((pos - khung // 2 + .1) / .8)                                               # vệt cảnh cũ sang vệt cảnh mới
     for i in (i0 - 1, i0, i0 + 1, i0 + 2):
         y = cy - fh / 2 - (i - pos) * gap       # khung kế nằm phía trên, trôi xuống: phim chạy ngược
         if y > H or y + fh < 0:
             continue
-        img = a if i <= khung // 2 else b
-        g.c.drawImageRect(img, skia.Rect.MakeXYWH(x0, y, fw, fh), LIN, skia.Paint())
-        if k > 0 and i not in (0, khung):       # khung giữa cuộn: mỗi khung lệch sáng một chút
-            g.c.drawRect(skia.Rect.MakeXYWH(x0, y, fw, fh), g.paint('#f4c98a' if i % 2 else '#1d120c', .22 * k))
+        g.c.drawImageRect(a if i <= khung // 2 else b, skia.Rect.MakeXYWH(x0, y, fw, fh), LIN, skia.Paint())
+    if fast > .01:
+        khe = skia.Rect.MakeXYWH(x0, -10, fw, H + 20)
+        g.c.drawImageRect(a1, khe, LIN, skia.Paint(Alphaf=.90 * fast))
+        if qua > 0:
+            g.c.drawImageRect(b1, khe, LIN, skia.Paint(Alphaf=.90 * fast * qua))
+        for i in (i0 - 1, i0, i0 + 1, i0 + 2):  # vạch ngăn khung vẫn thấy lướt qua, nhưng chỉ sẫm nhẹ và nhòe
+            y = cy - fh / 2 - (i - pos) * gap - 23 * k
+            g.c.drawRect(skia.Rect.MakeXYWH(x0, y - 34, fw, 68), g.paint(phim, .16 * fast, 14))
     if k > .01:
         for sx in (-1, 1):                      # hai dải phim và lỗ kéo
             bx = x0 - 236 if sx < 0 else x0 + fw
             g.c.drawRect(skia.Rect.MakeXYWH(bx, 0, 236, H), g.paint(phim))
             step_ = gap / 4
             off = (pos * gap) % step_
+            g.c.drawRect(skia.Rect.MakeXYWH(bx + 72, -20, 92, H + 40), g.paint('#f2e2c0', .30 * fast, 5))       # lỗ kéo nhòe thành dải
             for j in range(-1, int(H / step_) + 2):
                 y = j * step_ + off
                 cx = bx + 118
-                g.c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(cx - 50, y - 38, 100, 76), 18, 18), g.paint('#f2e2c0', .92))
-    fast = clamp(v / 14) * k
+                g.c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(cx - 50, y - 38, 100, 76), 18, 18), g.paint('#f2e2c0', .92 * (1 - .90 * fast)))
     if fast > .02:                              # vệt dọc khi chạy nhanh, dấu tua
         for p, q, r, w_ in rand('vệt tua', 34, 4):
             y = ((q + pos * (.8 + .5 * r)) % 1.) * (H + 700) - 500

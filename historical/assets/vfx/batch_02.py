@@ -342,7 +342,7 @@ def hearing(g, dur=6., hits=((.1, 1180, 905), (1.5, 1330, 905), (2.9, 1470, 905)
     n = sum(t >= h[0] for h in hits)
     walk = min(2, max(0, n - 1))
     who = who or ((1180 + 145 * walk, 905, 520, 'di' if walk % 2 == 0 else 'di2', 1, 'khan', 0.), (420, 905, 400, 'ngoi', 1, 'bui', 0.), (1690, 905, 560, 'nghe', -1, '', 1.))
-    bump, body, edge = _nghe(tuple(who), gw, gh)
+    bump, body, edge = _nghe(tuple(tuple(w) for w in who), gw, gh)
     x, y = grid(gw, gh)
     glow, rim, wash = (np.zeros((gh, gw), np.float32) for _ in range(3))
     for h, hx, hy in hits:
@@ -753,56 +753,75 @@ def bark_genres(g, dur=9., manh=('Ba lần nó tìm đến', 'đã đốt cả',
         motes(g, (q[:, 2] - .5) * w * 1.2 + 40 * wob(t, q[:, 3] * TAU, 2.), 60 - 430 * age, 2. + 3 * q[:, 4], step(age, 0, .1) * (1 - age), '#ffb84e')
 
 
-@asset('HC-VFX-042', 'Mưa rửa trôi phấn hóa trang trong vườn', era='MED', basis='phấn trắng và bồ hóng vẽ mày thời trung đại Nhật gặp mưa; chỉ là phấn trôi, không khóc lóc máu me', tags=('khong_khi',), at=(780, 888), dur=7., bg='HC-BG-990', look='ww2_pho_mua')
-def powder_rain(g, dur=7., cao=318, rong=30, grow=5.5, vung=(150, 74, 640, 78), phan='#fbf6ec', muoi='#24222b', bun='#5a4634', mua=True):
-    """Gốc ở chân người. cao, rong: chỗ phấn (mặt) so với chân. vung: (x, y, rx, ry) vũng bùn hứng phấn, tính từ gốc."""
+@asset('HC-VFX-042', 'Mưa rửa trôi phấn hóa trang trong vườn', era='MED', basis='phấn trắng và bồ hóng vẽ mày thời trung đại Nhật gặp mưa; chỉ là phấn trôi, không khóc lóc máu me', tags=('khong_khi',), at=(780, 880), dur=7., bg='HC-BG-990', look='ww2_pho_mua', who='HC-CHR-068')
+def powder_rain(g, dur=7., dau=(13, -294, 37), quay=30., huong=1, grow=5.2, co=46, vung=(34, 30, 250, 30), phan='#fbf6ec', da='#e2ab86', muoi='#24222b', bun='#4a4038', mua=True):
+    """Gốc ở chân người. dau: (x, y, bán kính) tâm đầu so với chân; quay: mặt quay bao nhiêu độ; huong: 1 nhìn sang phải, −1 sang trái.
+    co: vệt phấn chảy quá cằm bao nhiêu px thì tắt. vung: (x, y, rx, ry) vũng mưa dưới chân, phấn chỉ loang thành sợi mờ. Hợp nhất với nhân vật mặt đánh phấn."""
     t = g.t
+    hx, hy, r = dau
     vx, vy, rx, ry = vung
-    k = ease(t / grow) * .85 + .15 * clamp(t / grow)
-    gw, gh = 300, 72
-    yy, xx = np.mgrid[0:gh, 0:gw].astype(np.float32)
-    u, v = (xx / gw - .5) * 2.1, (yy / gh - .5) * 2.1
-    n = tile('vân sữa', 300, 72, 2.4)
-    r = np.sqrt(u * u + v * v)
-    ang = np.arctan2(v, u) + 2.6 * np.exp(-r * 1.6) * (t * .42 + 1.2) + 1.7 * (n - .5)
-    edge = 1 - step(r + .22 * (n - .5), .86, .97)
-    band = np.sin(ang * 3 + r * 8.5 - t * .8 + 3 * (np.roll(n, 40, 1) - .5))
-    full = step(k * 1.5 - r - .30 * (n - .5), 0, .22)
-    white = np.clip((.28 + .72 * step(band, -.75, .75)) * full, 0, 1)
-    soot = step(np.sin(ang * 2 - r * 6 + 1.), .82, .97) * full
-    c0, c1, c2 = (np.asarray(rgb(c), np.float32) for c in (bun, phan, muoi))
-    col = c0 * (.72 + .3 * n[..., None]) * (1 - white[..., None]) + c1 * white[..., None]
-    col = col * (1 - .8 * soot[..., None]) + c2 * .8 * soot[..., None]
-    lay(g, premul(edge * .97, col), vx - rx * 1.05, vy - ry * 1.05, rx * 2.1, ry * 2.1)
-    q = rand('vệt phấn', 15, 6)
-    for i, (a, b, c, d, e, f) in enumerate(q):  # vệt phấn chảy dọc người rồi bò ra vũng
-        lag = 2.6 * b
-        s = clamp((t - .2 - lag) / (1.5 + .8 * c))
+    k = ease(t / grow)
+
+    def mat(lon, lat, out=1.):                  # điểm trên mặt cầu đầu, để vệt cong theo má
+        a, b = math.radians(quay + lon), math.radians(lat)
+        return hx + huong * r * .92 * out * math.sin(a) * math.cos(b), hy - r * 1.10 * out * math.sin(b)
+
+    g.c.drawOval(skia.Rect.MakeLTRB(vx - rx, vy - ry, vx + rx, vy + ry), skia.Paint(AntiAlias=True, Shader=linear((0, vy - ry), (0, vy + ry), [(shade(bun, .22), .55), (shade(bun, -.25), .75)])))
+    for i in range(5):                          # phấn trong vũng chỉ còn sợi mờ xoáy chậm
+        a = i * 1.9 + .16 * t
+        pts = [(vx + rx * (.16 + .13 * i) * m * math.cos(a + 1.5 * m), vy + ry * (.16 + .13 * i) * m * math.sin(a + 1.5 * m)) for m in np.linspace(.35, 1.25, 7)]
+        g.c.drawPath(smooth_path(pts), g.stroke_paint(phan, 7 - i * .7, .26 * k * (1 - .10 * i), 3))
+    dome = smooth_path([mat(lon, lat) for lon, lat in ((-58, 34), (-30, 50), (20, 50), (56, 30), (60, -10), (46, -44), (0, -80), (-38, -46), (-60, -8))], True)
+    g.c.save()
+    g.c.clipPath(dome, skia.ClipOp.kIntersect, True)
+    g.c.drawPath(dome, g.paint(phan, .42 * (1 - .8 * k), mode='Screen'))                                    # lớp phấn: làm trắng da, mắt mày vẫn rõ
+    g.c.drawPath(dome, g.paint(da, .28 * k, mode='Multiply'))                                               # phấn trôi bớt thì da ấm lại
+    for lon, lat, b, w in ((-44, 6, .2, 3.6), (-27, -14, 1.3, 3.0), (12, 47, .0, 3.0), (31, -12, .7, 3.4), (50, 20, 1.7, 2.8)):      # nước mưa rửa thành vệt mảnh, cong theo má, tránh mắt
+        s = ease((t - .5 - 1.1 * b) / 2.1)
         if s <= 0:
             continue
-        x0, y0 = (a - .5) * 1.7 * rong, -cao + 40 * d
-        x1 = x0 * .5 + (e - .5) * 26
-        pts = [(lerp(x0, x1, m) + 5 * math.sin(m * 9 + i), lerp(y0, 4 + 14 * f, m)) for m in np.linspace(0, 1, 12)]
-        tx, ty = vx + (a - .5) * rx * .9, vy + (c - .5) * ry
-        pts += [(lerp(x1, tx, m) + 10 * math.sin(m * 7 + i), lerp(10 + 14 * f, ty, m ** .8)) for m in (.2, .45, .7, 1.)]
-        head = smooth_path(pts)
-        fade = 1 - after(t, grow + lag * .3 - 1.2, 2.2) * .75
-        part, tip = net_dan(head, s, max(0., s - .62) if s < 1 else .30 * clamp((t - .2 - lag) / 4 - .4))
-        dark = i % 5 == 2
-        wd = 2.4 + 2.8 * f
-        g.c.drawPath(part, g.stroke_paint(muoi if dark else phan, wd + 4, .28 * fade, 3))
-        g.c.drawPath(part, g.stroke_paint(muoi if dark else phan, wd, .88 * fade))
-        if tip is not None and s < 1:
-            px, py = (tip.x(), tip.y()) if hasattr(tip, 'x') else tip
-            g.ellipse(px, py, wd * 1.1, wd * 1.7, muoi if dark else phan, outline=False, shade_k=0)
-    w = rand('giọt vườn', 30, 5)                # giọt mưa điểm trên vũng
+        lo = lerp(lat, 12 if lat > 40 else -66, s)
+        pts = [mat(lon * (1 - .22 * (lat - m) / 90) + 2.6 * math.sin(m * .11 + lon), m) for m in np.linspace(lat, lo, 8)]
+        p = smooth_path(pts)
+        g.c.drawPath(p, g.stroke_paint(phan, w + 3.4, .62 * (1 - .4 * k), 1))
+        g.c.drawPath(p, g.stroke_paint(da, w, .85, 1, mode='Multiply'))
+        if s < 1:
+            g.ellipse(*pts[-1], w * .75, w * 1.05, phan, outline=False, shade_k=0, alpha=.9)
+    for lon in (-24, 27):                       # bồ hóng vẽ mày nhòe xuống một chút
+        s = ease((t - 1.6 - .02 * lon) / 2.6)
+        if s > 0:
+            pts = [mat(lon * 1.12, 27 - 12 * s * m) for m in (0, .5, 1)]
+            pn = g.stroke_paint(muoi, 3.4, 1., 1)
+            pn.setShader(linear((0, pts[0][1]), (0, pts[-1][1] + 1), [(muoi, .42), (muoi, 0)]))
+            g.c.drawPath(smooth_path(pts), pn)
+    g.c.restore()
+    for i, (lon, b, wd) in enumerate(((-47, .4, 3.4), (-20, 1.0, 2.6), (16, .1, 3.8), (40, .8, 2.8))):       # quá quai hàm: vệt mảnh, ngắn, nhạt dần rồi tắt
+        s = ease((t - 1.9 - 1.1 * b) / 2.6)
+        if s <= 0:
+            continue
+        x0, y0 = mat(lon, -56 - 14 * math.cos(math.radians(lon)))
+        ln = co * (.55 + .45 * abs(math.cos(i * 1.7))) * s
+        pts = [(x0 - huong * lon * .05 * m + 1.6 * math.sin(m * 5 + i), y0 + ln * m) for m in np.linspace(0, 1, 6)]
+        fade = .62 * (1 - .5 * after(t, 4.6 + .6 * b, 1.8))
+        pn = g.stroke_paint(phan, wd, 1.)
+        pn.setShader(linear((0, y0), (0, y0 + ln + 1), [(phan, fade), (phan, .55 * fade), (phan, 0)], [0, .45, 1]))
+        g.c.drawPath(smooth_path(pts), pn)
+    for i in range(3):                          # giọt đục rời cằm rơi xuống vũng, thưa dần
+        per = 1.15 + .23 * i
+        f, turn = (t / per + .37 * i) % 1., math.floor(t / per + .37 * i)
+        if t < 1.7 or f > .42:
+            continue
+        x0, y0 = mat((-40, 2, 34)[i], -72, 1.04)
+        f /= .42
+        g.ellipse(x0 + 3 * (turn % 3 - 1), lerp(y0, vy, f * f), 2.8, 4.4 + 4 * f, mix(phan, '#c9d6dc', k), outline=False, shade_k=0, alpha=.85 * (1 - .5 * k))
+    w = rand('giọt vườn', 22, 5)                # giọt mưa điểm trên vũng
     for a, b, c, d, e in w:
         per = .8 + .7 * c
         s, turn = (t / per + d) % 1., math.floor(t / per + d)
         px = vx + rx * 1.7 * ((math.sin((turn + 1) * 7.7 + a * 50) * 437.5) % 1. - .5)
         py = vy + ry * 1.5 * ((math.sin((turn + 1) * 3.1 + b * 70) * 918.7) % 1. - .5)
-        rr = 6 + 46 * s
-        g.c.drawOval(skia.Rect.MakeLTRB(px - rr, py - rr * .22, px + rr, py + rr * .22), g.stroke_paint('#ffffff', 2.6, .7 * (1 - s)))
+        rr = 5 + 34 * s
+        g.c.drawOval(skia.Rect.MakeLTRB(px - rr, py - rr * .20, px + rr, py + rr * .20), g.stroke_paint('#e6f0f4', 2.4, .6 * (1 - s)))
         if mua and s < .16:
             g.line([(px + 8, py - 190 * (1 - s * 5) - 60), (px, py - 190 * (1 - s * 5))], 3, '#dfe8ec', .7)
     if mua:
@@ -885,31 +904,33 @@ def ruler_terraces(g, dur=8., start=1.1, morph=3.4, y=470, gap=118, xanh=('#5f9a
 
 
 @asset('HC-VFX-044', 'Tuyết bay ngang quầng đèn bão, hơi thở trắng', era='WW1', basis='đèn bão treo ngoài trời gió tuyết: chỉ thấy bông tuyết khi chúng vào quầng sáng', tags=('khong_khi', 'anh_sang'), at=(1120, 520), dur=6., bg='HC-BG-990', look='ww1_lan_dem')
-def lantern_snow(g, dur=6., reach=470, wind=780., n=620, c='#ffc06a', tho=((-318, 118, 1), (420, 140, -1)), den=True):
-    """Gốc ở ngọn đèn. wind: px/giây, âm là thổi sang trái. tho: (x, y, hướng) từng miệng thở so với đèn."""
+def lantern_snow(g, dur=6., reach=430, wind=620., n=330, c='#ffc06a', tho=((-296, 84, 1),), den=True):
+    """Gốc ở ngọn đèn. wind: px/giây, âm là thổi sang trái. reach: bán kính quầng, tuyết chỉ hiện trong đó. tho: (x, y, hướng) từng miệng thở so với đèn; bao nhiêu người thì khai bấy nhiêu."""
     t = g.t
     sw = 7 * wob(t, .4, 2.6)
     f = .90 + .10 * wob(t, 2., 9.)
     with veil(g, -1500, -900, 3000, 1800, .2) as p:             # ngoài quầng là đêm
-        p.c.drawRect(skia.Rect.MakeXYWH(-1500, -900, 3000, 1800), skia.Paint(Shader=radial(0, 0, reach * 1.9, [('#050912', 0), ('#050912', .04), ('#050912', .20), ('#050912', .26)], [0, .36, .72, 1])))
-    g.glow(0, 0, reach * .62, c, .34 * f)
+        p.c.drawRect(skia.Rect.MakeXYWH(-1500, -900, 3000, 1800), skia.Paint(Shader=radial(0, 0, reach * 2.05, [('#050912', 0), ('#050912', .05), ('#050912', .24), ('#050912', .32)], [0, .36, .72, 1])))
+    g.glow(0, 0, reach * 1.02, c, .20 * f)
+    g.glow(0, 0, reach * .60, c, .30 * f)
     g.glow(0, 0, reach * .24, '#fff0cf', .70 * f)
-    q = rand(f'{g.seed}tuyết ngang', n, 6)
-    v = wind * (.65 + .8 * q[:, 2])
-    x = (q[:, 0] * 2600 + t * v) % 2600 - 1300
-    gust = 30 * wob(t, q[:, 3] * TAU, 1.7)
-    y = (q[:, 1] - .5) * 1300 + gust + .16 * np.abs(x) * (q[:, 4] - .3)
+    q = rand(f'{g.seed}tuyết ngang', n, 7)
+    d, half = np.sign(wind), reach * 1.25
+    v = wind * (.60 + .75 * q[:, 2])
+    x = (q[:, 0] * 2 * half + t * v) % (2 * half) - half
+    y = (q[:, 1] - .5) * 2.1 * reach + (16 + 22 * q[:, 5]) * np.sin(t * (1.3 + 1.5 * q[:, 4]) + q[:, 3] * TAU) + .10 * d * x * (q[:, 4] - .2)
     r = np.hypot(x, y)
-    bend = 62 * np.exp(-(r / 150) ** 2) * np.sign(y + 1e-3)              # gió rẽ quanh thân đèn
-    y = y + bend
-    lit = np.clip(1.15 - r / (reach * 1.45), 0, 1) ** .7
-    d = np.sign(wind)
-    ln = (20 + 62 * q[:, 5]) * (.6 + .6 * lit)
-    for lo, hi, wd, a in ((.02, .30, 4., .45), (.30, .62, 6.5, .85), (.62, 1.1, 9., 1.)):
-        k = (lit >= lo) & (lit < hi)
-        strokes(g, x[k] - d * ln[k], y[k] - .10 * ln[k], x[k], y[k], wd, a, '#fff3dc')
-    k = lit < .02
-    motes(g, x[k], y[k], 2.2, .22, '#a9b9d2', levels=1, sizes=1)
+    y = y + 58 * np.exp(-(r / 150) ** 2) * np.sign(y + 1e-3)    # gió rẽ quanh thân đèn
+    lit = np.clip(1.06 - np.hypot(x, y) / reach, 0, 1) ** .75   # ra khỏi quầng là mất
+    z = .45 + q[:, 5] ** 2 * 1.05                               # gần xa: đa số bông nhỏ
+    dot = q[:, 6] < .55
+    motes(g, x[dot], y[dot], 2.2 + 3.6 * z[dot], np.minimum(1, 1.5 * lit[dot]), '#fff3dc', levels=5, sizes=4)
+    ln = 5 + 12 * z * np.abs(v) / abs(wind)
+    dip = .08 + .16 * np.cos(t * (1.3 + 1.5 * q[:, 4]) + q[:, 3] * TAU) * (.3 + q[:, 5])     # vệt nghiêng theo đường bông tuyết đang lượn
+    for lo, hi, a in ((.02, .22, .30), (.22, .50, .70), (.50, 1.2, 1.)):
+        for z0, z1, wd in ((0, .60, 3.2), (.60, 1., 5.), (1., 2., 7.4)):
+            k = ~dot & (lit >= lo) & (lit < hi) & (z >= z0) & (z < z1)
+            strokes(g, x[k] - d * ln[k], y[k] - dip[k] * ln[k], x[k], y[k], wd, a, '#fff3dc')
     for mx, my, face in tho:
         for turn in (math.floor(t / 2.6), math.floor(t / 2.6) - 1):
             for i in range(9):
@@ -918,8 +939,8 @@ def lantern_snow(g, dur=6., reach=470, wind=780., n=620, c='#ffc06a', tho=((-318
                     continue
                 a, b, e = rand(f'thở{mx}', 40, 3)[(turn * 9 + i) % 40]
                 push = 1 - (1 - age) ** 2.2
-                bx = mx + face * 120 * push + wind * .32 * max(0, age - .22) ** 1.5
-                sprite(g, puff(f'hb{i % 3}', '#dbe6f2', '#ffffff', 96, .55), bx, my - 34 * age + 12 * (a - .5), 12 + 62 * age ** .8, .62 * ease(age / .12) * (1 - age) ** 1.2, rot=360 * b, sy=.8)
+                bx = mx + face * 105 * push + wind * .22 * max(0, age - .22) ** 1.5
+                sprite(g, puff(f'hb{i % 3}', '#dbe6f2', '#ffffff', 96, .55), bx, my - 34 * age + 12 * (a - .5), 10 + 54 * age ** .8, .62 * ease(age / .12) * (1 - age) ** 1.2, rot=360 * b, sy=.8)
     if den:
         with g.at(0, 0, rot=sw):
             g.line([(0, -170), (0, -92)], 6, '#1a1712')
@@ -1585,55 +1606,83 @@ def curtain_shadows(g, dur=8., w=1080, h=690, vai='#3f7f86', den='#ffdf9a', c='#
         g.ellipse(-w / 2 + w * i / n, -h, 7, 11, '#b08a4a', width=3)
 
 
-@asset('HC-VFX-055', 'Khói hơi thở hiện thành chữ số, bản đồ', era='WW2', basis='lớp học lén mùa đông Na Uy không có sưởi, thầy trò thở ra khói; chữ số và bờ biển là tưởng tượng', tags=('khong_khi', 'chu'), at=(815, 545), dur=9., look='ww1_lan_dem')
-def breath_figures(g, dur=9., phep='7 × 8 = 56', cho=(470, -70), cues=(.05, 5.2), size=236, c='#eaf3fb', w=760):
-    """Gốc ở miệng người thở. cues: giây hai lần thở ra; lần một thành phép tính, lần hai thành đường bờ biển có một chấm nhà."""
+# bản đồ hư cấu: đất bên phải và trên, biển bên trái và dưới
+BO_BIEN = ((-330, -262), (-296, -214), (-316, -168), (-256, -136), (-280, -92), (-214, -72), (-170, -108), (-132, -82), (-146, -34), (-194, 4), (-184, 48), (-126, 56), (-96, 92), (-138, 134), (-110, 184), (-48, 194), (-10, 154), (24, 172), (42, 224), (98, 240), (132, 200), (190, 212), (218, 262), (300, 272))
+THANH_PHO = ((-40, -176), (238, 122), (52, -18), (196, -196))
+
+
+@lru_cache(maxsize=1)
+def _ban_do():
+    """Các điểm hơi của bản đồ: (toạ độ, bán kính từng điểm). Bờ biển đậm nhất, sông và ký hiệu nhỏ hơn."""
+    net = [(BO_BIEN, False, 250, 11.)]
+    net += [([(cx + rx * math.cos(a) * (1 + .18 * math.sin(3 * a + p)), cy + ry * math.sin(a)) for a in np.linspace(0, TAU, 9)[:-1]], True, m, 9.) for cx, cy, rx, ry, p, m in ((-268, 96, 46, 26, 0, 34), (-322, 22, 24, 17, 2, 20))]
+    net += [([(338, -150), (286, -166), (238, -118), (176, -112), (142, -52), (84, -52), (52, -18), (18, 34), (-44, 42), (-96, 92)], False, 96, 7.5)]              # sông chính ra vịnh
+    net += [([(120, -262), (106, -214), (136, -170), (118, -112), (142, -52)], False, 42, 6.5)]                                                                  # nhánh sông
+    net += [([(cx - 26, cy + 20), (cx - 3, cy - 22), (cx + 26, cy + 20)], None, 15, 7.) for cx, cy in ((230, -28), (284, 0), (246, 32))]                          # núi
+    net += [([(cx - 38, cy), (cx - 19, cy - 9), (cx, cy), (cx + 19, cy + 9), (cx + 38, cy)], False, 13, 6.5) for cx, cy in ((-250, 176), (-44, 252), (-352, -76))]     # sóng
+    sao = [(-322 + (50 if i % 4 == 0 else 34 if i % 2 == 0 else 11) * math.sin(TAU * i / 8), 236 - (50 if i % 4 == 0 else 34 if i % 2 == 0 else 11) * math.cos(TAU * i / 8)) for i in range(8)]
+    net += [(sao, None, 46, 6.5), ([(-337, 174), (-337, 140), (-307, 174), (-307, 140)], None, 30, 5.)]                                                         # hoa gió, chữ N
+    P, r = [], []
+    for pts, khep, m, b in net:
+        p = line_path(list(pts), len(pts) == 8) if khep is None else smooth_path(list(pts), khep)
+        o = skia.PathMeasure(p, False)
+        L = o.getLength()
+        for i in range(m):
+            q = o.getPosTan(L * i / (m if khep or len(pts) == 8 else m - 1))[0]
+            P.append((q.x(), q.y()) if hasattr(q, 'x') else tuple(q))
+            r.append(b)
+    return np.array(P, np.float32), np.array(r, np.float32)
+
+
+@asset('HC-VFX-055', 'Khói hơi thở hiện thành chữ số, bản đồ', era='WW2', basis='lớp học lén mùa đông Na Uy không có sưởi, thầy trò thở ra khói; chữ số và bờ biển là tưởng tượng, không vẽ nước nào có thật', tags=('khong_khi', 'chu'), at=(822, 603), dur=9., look='ww1_lan_dem')
+def breath_figures(g, dur=9., phep='7 × 8 = 56', cho=(463, -128), cues=(.05, 5.2), size=236, c='#eaf3fb', w=760, nha=2):
+    """Gốc ở miệng người thở. cues: giây hai lần thở ra; lần một thành phép tính, lần hai thành bản đồ: bờ biển, đảo, sông, núi, thành phố, hoa gió. nha: thành phố nào sáng đèn (0..3), None là không."""
     t = g.t
-    coast = [(-150, -250), (-120, -200), (-160, -170), (-110, -130), (-170, -96), (-130, -60), (-190, -20), (-140, 6), (-200, 50), (-170, 100), (-215, 140), (-160, 190), (-100, 214), (-60, 180), (-20, 206), (10, 150), (30, 60), (70, -30), (130, -120), (210, -210), (270, -262), (210, -290), (120, -262), (40, -286), (-40, -258)]
     n = 460
     A = diem((phep, size), n)
-    B = _dem_duong(tuple(coast), n) * .84
-    q = rand('hơi hình', n, 6)
+    B, lon = _ban_do()
     for j, (s, P) in enumerate(zip(cues, (A, B))):
         e = t - s
         end = (cues[1] if j == 0 else dur + 1.5) - s
         if not 0 < e < end + .9:
             continue
+        q = rand('hơi hình', len(P), 6)
         lag = .55 * q[:, 0]
         k = np.clip((e - lag) / .95, 0, 1)
         k = k * k * (3 - 2 * k)
         out = np.clip((e - end + .1 + .3 * q[:, 1]) / 1., 0, 1)
         tx, ty = cho[0] + P[:, 0], cho[1] + P[:, 1]
-        bend = np.sin(np.pi * k)
-        x = tx * k + bend * 60 * (q[:, 2] - .5) + 9 * wob(t, q[:, 3] * TAU, .9) * k + 130 * out * (q[:, 4])
-        y = ty * k + bend * (90 * (q[:, 5] - .5) - 30) + 9 * wob(t, q[:, 4] * TAU, .8) * k - 120 * out * q[:, 2]
-        r = 11 + 7 * j + 26 * bend + 4 * q[:, 1] + 46 * out
-        a = np.where(e > lag, .90, 0) * (1 - out) * (.45 + .55 * k)
-        im = soft_dot(c, 48, .10)
-        g.glow(cho[0], cho[1], w * .52, '#c9dcf0', .22 * float(k.mean()) * (1 - float(out.mean())), sy=.55)
+        bend, lay_ = np.sin(np.pi * k), 9 - 5 * j                # bản đồ rung ít hơn để đọc được nét
+        x = tx * k + bend * 60 * (q[:, 2] - .5) + lay_ * wob(t, q[:, 3] * TAU, .9) * k + 130 * out * (q[:, 4])
+        y = ty * k + bend * (90 * (q[:, 5] - .5) - 30) + lay_ * wob(t, q[:, 4] * TAU, .8) * k - 120 * out * q[:, 2]
+        r = (lon if j else 11) + (26 - 8 * j) * bend + 4 * q[:, 1] * (1 - j) + 46 * out
+        a = np.where(e > lag, .90, 0) * (1 - out) * (.14 + .86 * k ** 3 if j else .45 + .55 * k)      # đang bay thì mờ, tới chỗ mới rõ nét
+        im = soft_dot(c, 48, .10 + .25 * j)
+        live = float(k.mean()) * (1 - float(out.mean()))
+        g.glow(cho[0], cho[1], w * .52, '#c9dcf0', .22 * live, sy=.55)
+        if j == 1 and live > .02:               # đất liền phủ sương mỏng, biển để tối
+            with veil(g, cho[0] - 420, cho[1] - 330, 840, 660, .25, .50 * live) as p:
+                dat = smooth_path([(cho[0] + u, cho[1] + v) for u, v in BO_BIEN])
+                dat.lineTo(cho[0] + 360, cho[1] + 250)
+                dat.lineTo(cho[0] + 360, cho[1] - 270)
+                dat.close()
+                p.c.drawPath(dat, p.paint('#b9cfe4', 1., 12, shader=radial(cho[0] + 60, cho[1] - 20, 370, [('#b9cfe4', 1), ('#b9cfe4', .9), ('#b9cfe4', 0)], [0, .5, 1])))
         for i in np.flatnonzero(a > .02):
-            sprite(g, im, float(x[i]), float(y[i]), float(r[i]), float(a[i]) * .8)
-        if j == 1 and e > 2.2:                  # chấm nhà
-            z = spring(e - 2.2) * (1 - float(out.mean()))
-            g.glow(cho[0] - 62, cho[1] + 84, 74 * z, '#ffc766', .95)
-            g.ellipse(cho[0] - 62, cho[1] + 84, 14 * z, 14 * z, '#ffe2a0', outline=False, shade_k=0)
+            sprite(g, im, float(x[i]), float(y[i]), float(r[i]), float(a[i]) * (.8 + .2 * j))
+        if j == 1:
+            for i, (u, v) in enumerate(THANH_PHO):               # chấm thành phố; nhà mình thì sáng đèn
+                z = spring(e - 1.5 - .22 * i - .6 * (i == nha)) * (1 - float(out.mean()))
+                if z <= 0:
+                    continue
+                if i == nha:
+                    g.glow(cho[0] + u, cho[1] + v, 78 * z, '#ffc766', .95)
+                g.ellipse(cho[0] + u, cho[1] + v, 13 * z, 13 * z, '#ffe2a0' if i == nha else '#ffffff', outline=False, shade_k=0)
+                g.c.drawCircle(cho[0] + u, cho[1] + v, 22 * z, g.stroke_paint('#ffd48a' if i == nha else '#ffffff', 4, .9 * min(1, z)))
     for turn in cues:                           # luồng hơi đầu miệng
         for i in range(8):
             a = (t - turn - i * .10) / 1.3
             if 0 < a < 1:
                 sprite(g, puff(f'hm{i % 3}', '#cfdeec', '#ffffff', 96, .5), 20 + 190 * a, -38 * a + 16 * math.sin(i * 2.4), 16 + 74 * a, .55 * (1 - a), rot=i * 70)
-
-
-@lru_cache(maxsize=8)
-def _dem_duong(pts, n):
-    """n điểm rải đều theo đường khép kín."""
-    m = skia.PathMeasure(smooth_path(list(pts), True), False)
-    L = m.getLength()
-    out = []
-    for i in range(n):
-        p = m.getPosTan(L * i / n)[0]
-        out.append((p.x(), p.y()) if hasattr(p, 'x') else tuple(p))
-    return np.array(out, np.float32)
 
 
 # ================================================================ chữ của hai người, chữ khi giấy khô
@@ -1819,7 +1868,8 @@ def torch_elephant(g, dur=9., x=640, y=120, scale=.84, r=225, tay=(872, 650), di
     lui = 1 - .80 * step(tay[0] + 330 - gx, 0, 620)             # phía người đứng còn sáng trời, chỗ con voi mới tối hẳn
     K.cover(g, np.clip(dark * lui - .30 * cone * on, 0, 1) * (1 - hole * on * .15), '#04060b')
     R = r * 1.14
-    box = skia.Rect.MakeLTRB(px - R, py - R, px + R, py + R)
+    m_ = R + 24                                 # vùng cắt rộng hơn quầng sáng, chỗ mép đã trong suốt nên không lộ đường kẻ
+    box = skia.Rect.MakeLTRB(math.floor(px - m_), math.floor(py - m_), math.ceil(px + m_), math.ceil(py + m_))
     g.c.saveLayer(box, skia.Paint(Alphaf=on))
     g.c.drawRect(box, g.paint('#4a4038'))
     m = skia.Matrix()
@@ -1827,7 +1877,7 @@ def torch_elephant(g, dur=9., x=640, y=120, scale=.84, r=225, tay=(872, 650), di
     m.postTranslate(x + w + 3 * math.sin(t * 1.4), y + 5 * math.sin(t * 1.4))
     g.c.drawRect(box, skia.Paint(Shader=_voi().makeShader(skia.TileMode.kDecal, skia.TileMode.kDecal, LIN, m)))
     g.c.drawRect(box, skia.Paint(BlendMode=skia.BlendMode.kMultiply, Shader=radial(px, py, R, [('#fff2d2', 1), (c, 1), ('#8b6a3c', 1)], [0, .55, 1])))
-    g.c.drawRect(box, skia.Paint(BlendMode=skia.BlendMode.kDstIn, Shader=radial(px, py, R, [('#ffffff', 1), ('#ffffff', 1), ('#ffffff', 0)], [0, .84, 1])))
+    g.c.drawRect(box, skia.Paint(BlendMode=skia.BlendMode.kDstIn, Shader=radial(px, py, R, [('#ffffff', 1), ('#ffffff', 1), ('#ffffff', 0), ('#ffffff', 0)], [0, .84, .985, 1])))
     g.c.restore()
     g.c.drawCircle(px, py, r * .97, g.stroke_paint('#fff4d6', 5, .5 * on, 3))
     K.cover(g, np.clip(cone * .17 * on * (1 - hole), 0, 1), c, .8)
