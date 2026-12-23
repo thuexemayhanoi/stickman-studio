@@ -420,6 +420,173 @@ def _front(c):
     return tuple(min(255, round(v * 1.62)) for v in rgb(c))
 
 
+@asset('HC-BG-003', 'Nhà ăn khu lán, bàn dài, hơi cháo', era='WW1', basis='nhà ăn tập thể bằng ván trong khu lán lao động thuộc địa Pháp 1916–1918, dựng khái quát', look='ww1_van_phong')
+def nha_an(b, hoi=True, dong=True, bat=True):
+    """Nhìn ngang gian nhà ăn: vách cửa sổ cao đổ nắng trưa chéo xuống, bếp chia cháo bên trái, hai dãy bàn dài phía sau, lối đi rộng phía trước.
+    'ban' là chỗ đứng hoặc đặt HC-PRP-009; 'cua' là cửa ra sân bên phải. hoi: hơi nồi cháo; dong: có trời và sân ngoài cửa sổ; bat: bát trên bàn."""
+    b.floor = 890
+    b.mark('ban', 900)
+    b.mark('cua', 1690)
+    b.mark('bep', 190, 868)
+    wood, WX = '#a58f72', (500, 780, 1060, 1340)
+    door = R(1596, 420, 190, 420)
+
+    def outside(g):
+        g.vgrad(-500, -200, 2920, 1200, ['#dfe8ec', '#fbf4e0', '#efe7d2'], [0, .55, 1.])
+        g.glow(960, 420, 900, '#fffbe9', .7)
+        for x, h in ((620, 250), (700, 210), (1180, 260)):
+            fill(g, L([(x - 13, 560), (x - 9, 560 - h), (x + 9, 560 - h), (x + 13, 560)]), ['#a2a3a8', '#b5b4b4'])
+            for i in range(6):
+                u = i / 5
+                soft(g, O(x + 120 * u, 550 - h - 46 * u, 9 + 26 * u, 8 + 14 * u), '#9a9ba2', .4 * (1 - u * .7), 8)
+        g.poly([(-500, 560), (300, 540), (900, 552), (1500, 536), (2420, 556), (2420, 1000), (-500, 1000)], '#c7c1b2', outline=False, shade_k=0)
+        for x in (440, 860, 1400, 1700):
+            bare_tree(g, x, 580, 210, key=f'sân{x}', c='#8d8a86', w=7, spread=17, levels=5)
+        fill(g, R(1500, 640, 500, 300), ['#dcd5c4', '#b9b09c'])
+
+    def wall(g):
+        holes = [R(x - 86, 306, 172, 292) for x in WX] + [door]
+        face = cut(R(-500, -300, 2920, 1220), *holes)
+        planks_v(g, -500, 2420, -300, 920, 44, wood, 'vách ăn', path=face)
+        fill(g, cut(R(-500, 706, 2920, 12), door), [shade(wood, .1), shade(wood, -.3)])
+        for x in WX:
+            for q in ([(x - 86, 300), (x - 86, 604)], [(x + 86, 300), (x + 86, 604)], [(x - 98, 302), (x + 98, 302)]):
+                timber(g, q, 15, c=shade(wood, -.24))
+            timber(g, [(x, 306), (x, 598)], 7, c=shade(wood, -.3))
+            for y in (402, 500):
+                timber(g, [(x - 86, y), (x + 86, y)], 6, c=shade(wood, -.3))
+            fill(g, R(x - 106, 598, 212, 16), [shade(wood, .24), shade(wood, -.2)])
+        for q in ([(1590, 850), (1590, 408)], [(1792, 850), (1792, 408)], [(1574, 412), (1808, 412)]):
+            timber(g, q, 20, c=shade(wood, -.26))
+        # giá treo nón, áo bên phải cửa
+        timber(g, [(1850, 486), (2300, 486)], 13, c=shade(wood, -.3))
+        for i, c in enumerate(('#6f7466', '#7d7460', '#626a72', '#74705e')):
+            x = 1890 + i * 100
+            _coat(g, x, 492, 200, c, f'áo ăn{i}')
+        # bảng thực đơn chỉ có vạch
+        fill(g, R(232, 330, 150, 190), ['#4b4a44', '#33332f'])
+        timber(g, [(226, 330), (388, 330)], 9, c=shade(wood, -.2))
+        for i in range(6):
+            g.line([(252, 362 + i * 25), (252 + (96, 72, 104, 60, 88, 40)[i], 360 + i * 25)], 4, '#d8d3c2', .6)
+        for x in WX:                                                              # nắng ăn vào mép ván
+            warm(g, x, 610, 210, '#fff0cc', .24)
+        fill(g, R(-500, 560, 2920, 260), [('#1c1713', 0), ('#1c1713', .42)])
+        falloff(g, 920, 470, 1300, '#1f1a18', .66, inner=.18)
+        fill(g, R(-500, -300, 2920, 560), [('#1c1713', .72), ('#1c1713', 0)])
+
+    def roof(g):
+        """Vì kèo gỗ lặp ngang gian nhà, ống khói bếp chọc mái."""
+        planks_h(g, -500, 2420, -300, 106, 40, shade(wood, -.34), 'trần ăn')
+        for x in (-330, 250, 920, 1590, 2210):
+            timber(g, [(x - 320, 206), (x, 12)], 20, c=shade(wood, -.20))
+            timber(g, [(x + 320, 206), (x, 12)], 20, c=shade(wood, -.20))
+            timber(g, [(x, 14), (x, 214)], 18, c=shade(wood, -.16))
+            for k in (-1, 1):
+                timber(g, [(x + k * 14, 200), (x + k * 150, 100)], 12, c=shade(wood, -.24))
+        timber(g, [(-500, 218), (2420, 218)], 30, c=shade(wood, -.12))
+        falloff(g, 960, 420, 1500, '#17120f', .60, inner=.15, sy=.7)
+        g.limb([(190, 640), (190, -300)], 44, 44, '#5b5a5a', outline=False)
+        for y in (60, 260, 440):
+            g.rect(162, y, 56, 13, '#77736e', outline=False, r=3)
+
+    def far_tables(g):
+        """Hai dãy bàn chạy ngang, ghế băng, bát sắt."""
+        rnd = g.rng('bát xa')
+        fill(g, R(-500, 780, 2920, 200), ['#8d7a62', '#77654f'])
+        for y, h, c, x0, x1 in ((726, 78, '#9a8059', 450, 1490), (776, 100, '#b3925f', 390, 1540)):
+            soft(g, R(x0, y + h, x1 - x0, 14), '#1a1410', .5, 9)
+            for x in range(x0 + 40, x1, 250):
+                timber(g, [(x - 24, y + h + 4), (x + 22, y + 12)], 11, c=shade(c, -.3))
+                timber(g, [(x + 24, y + h + 4), (x - 22, y + 12)], 11, c=shade(c, -.25))
+            fill(g, L([(x0 + 16, y - 16), (x1 - 16, y - 16), (x1, y + 2), (x0, y + 2)]), [shade(c, .40), shade(c, .18)])
+            fill(g, R(x0, y + 1, x1 - x0, 13, 2), [shade(c, .04), shade(c, -.30)])
+            g.line([(x0, y + 2), (x1, y + 2)], 2.4, '#fbe9c6', .75)
+            if bat:
+                for x in range(x0 + 60, x1 - 40, 96):
+                    q = x + rnd.uniform(-14, 14)
+                    fill(g, S([(q - 19, y - 24), (q - 11, y - 7), (q + 11, y - 7), (q + 19, y - 24)]), ['#f4f5ef', '#8f999d'])
+                    g.ellipse(q, y - 24, 19, 4.4, '#e9dfc0', outline=False, shade_k=0)
+            fill(g, R(x0 + 10, y + h * .55, x1 - x0 - 20, 11, 2), [shade(c, .05), shade(c, -.3)])            # ghế băng
+        falloff(g, 960, 760, 1300, '#1f1a18', .45, inner=.3, sy=.7)
+
+    def counter(g):
+        """Quầy chia cháo: bếp gạch, hai nồi lớn, chồng bát."""
+        contact(g, 150, 868, 330, 14, .5)
+        bricks(g, -500, 420, 716, 866, '#a07662', 46, 20, 'bếp gạch')
+        fill(g, R(-510, 698, 946, 24, 3), ['#c9c2b2', '#8f887a'])
+        for x in (40, 320):
+            fill(g, S([(x - 34, 862), (x - 36, 812), (x, 784), (x + 36, 812), (x + 34, 862)]), ['#2a1a14', '#8a3c18'])
+            warm(g, x, 850, 110, '#ff8f3c', .6)
+        for x, r, h in ((40, 104, 96), (296, 84, 80)):
+            q = S([(x - r, 700 - h), (x - r * 1.04, 700 - h * .4), (x - r * .72, 698), (x + r * .72, 698), (x + r * 1.04, 700 - h * .4), (x + r, 700 - h)])
+            fill(g, q, ['#93979a', '#5a5e62', '#33363a'], (x - r, 0), (x + r, 0))
+            g.ellipse(x, 700 - h, r, r * .16, '#d8ccaa', outline='#a9adb0', width=7, shade_k=0)
+            g.curve([(x - r * .8, 690 - h * .5), (x - r * .84, 690 - h * .8)], 5, '#d5dadd', .7)
+        g.limb([(70, 604), (138, 500)], 7, 7, '#a98358', outline=False)
+        for i in range(6):
+            fill(g, S([(-150 + i, 690 - i * 9), (-144 + i, 700 - i * 9), (-86 + i, 700 - i * 9), (-80 + i, 690 - i * 9)]), ['#e6e8e2', '#9aa2a4'])
+        falloff(g, 520, 700, 1000, '#1f1a18', .5, inner=.2)
+
+    def steam_(g):
+        for x, y, w, p in ((40, 600, 120, 'nồi a'), (296, 616, 96, 'nồi b')):
+            steam(g, x, y, 430, w, '#fff8ea', .55, 5, .15, p, 40.)
+        if bat:
+            for x in (620, 1010, 1330):
+                steam(g, x, 748, 130, 30, '#fff8ea', .26, 3, .24, f'bát {x}')
+
+    def floor(g):
+        floor_planks(g, 826, 1390, 960, 300, '#94805f', step=112)
+        for x in WX:                                                              # ô nắng cửa sổ in xuống sàn
+            q = x + 150
+            for k in (0, 1):
+                fill(g, L([(q + k * 116, 872), (q + 104 + k * 116, 872), (q + 210 + k * 138, 1010), (q + 86 + k * 138, 1010)]), [('#fff0c8', .40), ('#fff0c8', .12)], (0, 872), (0, 1010), blur=5)
+        rnd = g.rng('sàn ăn')
+        for _ in range(26):
+            x, y = rnd.uniform(-400, 2300), rnd.uniform(870, 1150)
+            g.ellipse(x, y, rnd.uniform(10, 40), rnd.uniform(2, 6), '#5d4a36', outline=False, shade_k=0, alpha=.22)
+        falloff(g, 1000, 900, 1500, '#1b1512', .52, inner=.2, sy=.5)
+        fade_top(g, 826, 870)
+
+    kho = {}
+
+    def rays(g):
+        """Tia nắng qua cửa sổ: làm nhòe một lần rồi giữ ảnh, mỗi khung chỉ đổi độ sáng."""
+        box = skia.Rect.MakeLTRB(360, 290, 1840, 1000)
+        if not kho:
+            surf = skia.Surface(int(box.width() / 2), int(box.height() / 2))
+            q = type(g)(surf.getCanvas(), 0., g.light)
+            q.c.scale(.5, .5)
+            q.c.translate(-box.left(), -box.top())
+            for x in WX:
+                shaft(q, [(x - 80, 330), (x + 80, 330), (x + 420, 960), (x + 190, 960)], '#ffedc2', .34, 12)
+            kho['ảnh'] = surf.makeImageSnapshot()
+        p = skia.Paint(Alphaf=.88 + .12 * math.sin(g.t * .6))
+        g.c.drawImageRect(kho['ảnh'], box, skia.SamplingOptions(skia.FilterMode.kLinear), p)
+
+    def near(g):
+        """Mép bàn gần máy với bát, bánh, mờ."""
+        fill(g, L([(-600, 1096), (1180, 1070), (1240, 1400), (-600, 1400)]), [_front('#a88a62'), _front('#6e5638')])
+        for x, y in ((40, 1086), (420, 1080), (820, 1074)):
+            fill(g, S([(x - 88, y - 66), (x - 58, y - 8), (x + 58, y - 8), (x + 88, y - 66)]), [_front('#c9cdc8'), _front('#7c8486')])
+            g.ellipse(x, y - 66, 88, 17, _front('#b5ab8c'), outline=_front('#8e979a'), width=8, shade_k=0)
+        timber(g, [(2330, 1400), (2330, -300)], 130, c=_front('#7d6a50'))
+
+    if dong:
+        b.layer(.3, outside)
+    b.layer(.74, wall)
+    b.layer(.80, roof)
+    b.layer(.88, far_tables)
+    b.layer(.95, counter)
+    if hoi:
+        b.layer(.95, steam_, live=True)
+    b.layer(1., floor)
+    b.layer(1., rays, live=True)
+    b.layer(1.5, near, blur=9)
+    b.light(920, 470, 900, '#fff0cf', .26, depth=.74)
+    b.light(1690, 640, 300, '#fff4dc', .34, depth=.74)
+    b.light(100, 850, 260, '#ff8f3c', .30, flicker=.24, depth=.95)
+
+
 @asset('HC-BG-004', 'Phòng kiểm duyệt thư', era='WW1', basis='dựng từ dấu kiểm duyệt mở thư ở Marseille; căn phòng là dàn cảnh hư cấu', look='ww1_van_phong')
 def kiem_duyet(b, ban=True, rong=False, den=True):
     """Tường ngăn thư kín tới trần, trần thấp, một bàn lớn có đèn chụp xanh.
@@ -574,6 +741,481 @@ def kiem_duyet(b, ban=True, rong=False, den=True):
     if den:
         b.light(LX, LY + 10, 170, '#7dffb4', .50, flicker=.05, depth=1.02 if ban else 1.)
         b.light(LX - 40, LY + 60, 560, '#ffedb0', .42, flicker=.05, depth=.9)
+
+
+@asset('HC-BG-005', 'Sân nhà máy, ống khói, đường goòng, sương', era='WW1', basis='nhà máy thuốc súng quốc gia Pháp 1916–1918: xưởng mái răng cưa, đường ray khổ hẹp, ống khói gạch; dựng khái quát', look='ww1_ben_cang')
+def san_nha_may(b, khoi=True, suong=1., mo_cua=False):
+    """Đường goòng chạy ngang dưới chân nhân vật rồi uốn vào cổng xa bên trái; xưởng răng cưa lùi dần bên phải; cầu ống bắc ngang trên cao; chuông xưởng.
+    khoi: ống khói còn nhả khói; suong: 0..1; mo_cua: cửa sổ xưởng mở toang (ngày chuông mười một giờ)."""
+    b.floor = 892
+    b.mark('cong', 420, 838)
+    b.mark('goong', 1240)
+    b.mark('chuong', 850, 850)
+    P = Persp(330, 600, 892)
+    brick = '#a5705c'
+
+    def sky(g):
+        g.vgrad(-500, -300, 2920, 1000, ['#9fabb8', '#c5c8c6', '#efdfc4', '#e2dccf'], [0, .45, .84, 1.])
+        g.glow(240, 540, 760, '#ffe6b8', .85)
+        smoke_tex(g, R(-500, -300, 2920, 900), '#f4efe6', .55, 3., sx=2.6)
+
+    def stacks(g):
+        for x, h, w in ((640, 470, 40), (800, 560, 46), (930, 420, 38), (1500, 520, 44), (2050, 470, 42)):
+            q = L([(x - w * .5, 640), (x - w * .33, 640 - h), (x + w * .33, 640 - h), (x + w * .5, 640)])
+            fill(g, q, ['#a98d84', '#8b7470', '#9b8882'], (x - w / 2, 0), (x + w / 2, 0))
+            g.c.save(); g.c.clipPath(q)
+            for k in range(20):
+                g.line([(x - w, 640 - h + k * 28), (x + w, 640 - h + k * 28)], 2, '#7c655f', .35)
+            g.c.restore()
+            g.rect(x - w * .42, 640 - h - 7, w * .84, 16, '#7c6661', outline=False, r=2)
+            for k in (.30, .36):
+                g.line([(x - w * .4, 640 - h * (1 - k)), (x + w * .4, 640 - h * (1 - k))], 5, '#cfc3b8', .6)
+        g.poly([(-500, 640), (-500, 566), (-120, 572), (140, 560), (180, 588), (560, 584), (560, 540), (1000, 540), (1000, 580), (2420, 560), (2420, 700), (-500, 700)], '#a3a5a8', outline=False, shade_k=0)
+        for x in (1080, 1240, 1390):                                              # bồn chứa tròn
+            fill(g, R(x - 60, 540, 120, 110), ['#b5b3af', '#8b8b8d'], (x - 60, 0), (x + 60, 0))
+            g.ellipse(x, 540, 60, 13, '#c4c2bc', outline=False, shade_k=0)
+        mist(g, 640, 80, '#ece6db', .75, 'sương ống')
+
+    def smokes(g):
+        for x, h, k in ((640, 470, 0), (1500, 520, 2)):
+            smoke(g, x + 4, 640 - h, 170, 62, '#77757e', .70, 8, .035, f'khói{k}', 300)
+
+    def shops(g):
+        """Dãy xưởng mái răng cưa lùi về điểm tụ bên trái."""
+        fill(g, R(-500, 660, 2920, 400), ['#aaa396', '#8e8577'])
+        zz = P.depth(.20, 1.02, 7)
+        X = 640
+        for i in range(7):
+            s0, s1 = zz[i], zz[i + 1]
+            a, c = P(X, 0, s0), P(X, 0, s1)
+            H = 380
+            wall_ = L([P(X, 0, s0), P(X, H, s0), P(X, H, s1), P(X, 0, s1)])
+            fill(g, wall_, [shade(brick, .16 - .03 * i), shade(brick, -.12 - .02 * i)], (a[0], 0), (c[0], 0))
+            tex(g, wall_, 'dat', 1.2, .34, 'Overlay')
+            g.c.save(); g.c.clipPath(wall_, skia.ClipOp.kIntersect, True)
+            for k in range(26):                                                   # mạch gạch theo phối cảnh
+                g.line([P(X, k * 15, s0), P(X, k * 15, s1)], 1.4 * s1 + .3, '#6f473c', .32)
+            g.c.restore()
+            m = lerp(s0, s1, .42)
+            tooth = [P(X, H, s0), P(X, H + 190, lerp(s0, s1, .16)), P(X, H, s1)]             # răng cưa: mặt kính dựng, mặt mái dốc
+            fill(g, L(tooth), ['#8e8b8c', '#6c6a6e'])
+            g.line(tooth, 7 * s1 + 1, '#57545a')
+            u0, u1 = lerp(s0, s1, .24), lerp(s0, s1, .74)
+            fill(g, L(P.quad(X, X, 120, 300, u0, u1)), ['#e9c98a', '#c79a5e'] if mo_cua else ['#7d8a93', '#59646e'])
+            for q in (.33, .66):
+                v = lerp(u0, u1, q)
+                g.line([P(X, 120, v), P(X, 300, v)], 3 * s1 + .8, '#4d4a48')
+            for y in (180, 240):
+                g.line([P(X, y, u0), P(X, y, u1)], 3 * s1 + .6, '#4d4a48')
+            g.line([P(X, 118, u0), P(X, 118, u1)], 10 * s1, '#cfc4b0')
+        # nhà bốc hàng thấp bên phải: mái tôn, cột, kiện hàng
+        fill(g, R(1560, 560, 900, 160), ['#5e5f66', '#75726f'])
+        for i in range(9):
+            x = 1590 + i * 104
+            w, h = 70 + (i * 23 % 26), 44 + (i * 37 % 40)
+            fill(g, R(x, 716 - h, w, h), [('#a68a63', '#8f7a5c', '#96846a')[i % 3], '#6d5b43'])
+            g.line([(x, 716 - h * .5), (x + w, 716 - h * .5)], 3, '#54442f', .6)
+        for x in range(1552, 2440, 148):
+            timber(g, [(x, 724), (x, 556)], 13, c='#6f6458')
+        fill(g, R(1520, 716, 940, 26), ['#b0a999', '#857d6e'])
+        fill(g, L([(1520, 562), (1590, 492), (2460, 492), (2460, 562)]), ['#8b8e92', '#6e7075'])
+        for x in range(1600, 2460, 34):
+            g.line([(x, 494), (x - 14, 560)], 2, '#5b5d62', .5)
+        g.line([(1518, 563), (2460, 563)], 7, '#55565b')
+        # cổng xưởng xa bên trái
+        for x in (196, 470):
+            bricks(g, x - 22, x + 22, 520, 704, brick, 15, 8, f'trụ{x}')
+            g.rect(x - 28, 508, 56, 15, '#c7bba6', outline=False)
+            g.ellipse(x, 498, 11, 11, '#c7bba6', outline=False)
+        for x in range(222, 330, 15):
+            g.line([(x, 700), (x, 556 + abs(x - 276) * .3)], 3.4, '#5a565a')
+        for i in range(6):
+            g.line([(454 - i * 5, 700 + i * 5), (454 - i * 5, 560 + i * 3)], 3.4, '#5a565a')
+        for y in (592, 672):
+            g.line([(220, y), (330, y)], 4.4, '#5a565a')
+        rubble(g, -500, 174, 588, 706, '#9b9182', 34, 'tường rào')
+        g.rect(-500, 578, 676, 13, '#bdb3a0', outline=False)
+        mist(g, 690, 60, '#ece6db', .62, 'sương xưởng')
+
+    def pipes(g):
+        """Cầu ống bắc ngang trên cao, cột thép, chuông xưởng treo giá."""
+        steel = '#6b6a6c'
+        for x in (610, 1760):
+            contact(g, x, 852, 44, 8, .4)
+            for k in (-26, 26):
+                timber(g, [(x + k, 852), (x + k * .7, 210)], 13, c=steel, grain=0)
+            for i in range(7):
+                y = 830 - i * 88
+                g.line([(x - 25, y), (x + 22, y - 84)], 5, shade(steel, -.2))
+                g.line([(x - 24, y - 84), (x + 24, y - 84)], 5, shade(steel, -.1))
+        for y, w, c in ((196, 40, '#8b8478'), (238, 26, '#a07a5c'), (158, 22, '#76797c')):
+            g.limb([(-600, y + 8), (610, y), (1760, y), (2520, y + 10)], w, w, c, outline=False)
+            g.line([(-600, y + 8 - w * .28), (610, y - w * .28), (1760, y - w * .28), (2520, y + 10 - w * .28)], w * .16, shade(c, .4), .6)
+            for x in range(-420, 2420, 236):
+                g.rect(x, y - w * .62 + 4, 14, w * 1.24, shade(c, -.22), outline=False, r=2)
+        x = 850                                                                   # giá chuông
+        contact(g, x, 852, 70, 8, .4)
+        for k in (-46, 46):
+            timber(g, [(x + k, 852), (x + k * .8, 560)], 15, c='#75614c')
+        timber(g, [(x - 62, 566), (x + 62, 566)], 17, c='#806b54')
+        fill(g, S([(x - 30, 636), (x - 22, 596), (x, 582), (x + 22, 596), (x + 30, 636)]), ['#d2ab62', '#7d5f30'], (x - 30, 0), (x + 30, 0))
+        g.ellipse(x, 640, 6, 6, '#5b4626', outline=False)
+        g.line([(x, 646), (x + 3, 730)], 3, '#bfae8a')
+
+    def fog(g):
+        drift(g, 760, 130, '#f2ece2', .52 * suong, 5, 9.)
+
+    def yard(g):
+        ground(g, 772, '#938b7d', pebbles=110, top='#a8a092')
+        rnd = g.rng('đá rải')
+        for _ in range(160):
+            x, y = rnd.uniform(-480, 2400), rnd.uniform(846, 950)
+            g.ellipse(x, y, rnd.uniform(3, 9), rnd.uniform(2, 4.6), shade('#8d8577', rnd.uniform(-.35, .3)), outline=False, shade_k=0, alpha=.8)
+
+        def track(off):                                                           # đường cong của một thanh ray
+            return [(2460, 892 + off * .55), (1500, 892 + off * .55), (1050, 890 + off * .5), (760, 868 + off * .42), (560, 822 + off * .30), (440, 766 + off * .18), (376, 712 + off * .10)]
+        up, dn = track(-22), track(30)
+        for i in range(56):                                                       # tà vẹt
+            u = i / 55
+            k = u * 6
+            j = min(5, int(k))
+            f = k - j
+            a = (lerp(up[j][0], up[j + 1][0], f), lerp(up[j][1], up[j + 1][1], f))
+            d = (lerp(dn[j][0], dn[j + 1][0], f), lerp(dn[j][1], dn[j + 1][1], f))
+            w = lerp(26, 5, u ** 1.6)
+            g.poly([(a[0] - w * .4, a[1] - 5), (a[0] + w * .4, a[1] - 5), (d[0] + w * .7, d[1] + 6), (d[0] - w * .5, d[1] + 6)], '#6a5642', outline=False, shade_k=0, alpha=.9)
+        for q in (up, dn):
+            g.curve([(x, y + 3) for x, y in q], 8, '#4a4441')
+            g.curve(q, 5, '#a8a29a')
+            g.curve([(x, y - 1.4) for x, y in q], 1.8, '#f0e8da', .85)
+        for x, y, w in ((1700, 1000, 150), (360, 960, 120), (2100, 940, 90)):      # vũng nước
+            g.ellipse(x, y, w, w * .11, '#c9d0d2', outline=False, shade_k=0, alpha=.75)
+            g.ellipse(x - w * .2, y - 2, w * .5, w * .04, '#fbf3e2', outline=False, shade_k=0, alpha=.7)
+        pool(g, 420, 800, 700, 80, '#ffeac2', .45)
+        falloff(g, 760, 820, 1700, '#1c1f28', .46, inner=.25, sy=.5)
+        fade_top(g, 772, 836)
+
+    def near(g):
+        """Ống thép có van và đống thùng gỗ sát máy."""
+        fill(g, L([(-700, 1010), (90, 1040), (170, 1400), (-700, 1400)]), [_front('#8b8578'), _front('#5f594f')])
+        for k in range(3):
+            g.limb([(-700, 1030 + k * 62), (110 + k * 16, 1050 + k * 66)], 40, 40, _front(('#8a7f72', '#a07a5c', '#7a7c80')[k]), outline=False)
+        for x, y, w, h in ((1900, 1080, 330, 330), (2130, 900, 300, 190)):
+            fill(g, R(x, y, w, h), [_front('#a3845e'), _front('#6d5538')])
+            for k in (.33, .66):
+                g.line([(x, y + h * k), (x + w, y + h * k)], 8, _front('#4a3825'))
+
+    b.layer(.08, sky)
+    b.layer(.24, stacks)
+    if khoi:
+        b.layer(.24, smokes, live=True)
+    b.layer(.62, shops)
+    if suong > 0:
+        b.layer(.70, fog, live=True)
+    b.layer(.92, pipes)
+    b.layer(1., yard)
+    b.layer(1.55, near, blur=9)
+    b.light(240, 560, 560, '#ffdca4', .46, depth=.24)
+    b.light(330, 700, 620, '#fff0cf', .20)
+
+
+@asset('HC-BG-006', 'Quầy bưu điện quân sự gỗ, lưới sắt', era='WW1', basis='quầy bưu vụ quân sự miễn cước thời Thế chiến I: quầy gỗ, chấn song, tủ ngăn, cân thư; dựng khái quát, không có biển hiệu thật', look='ww1_van_phong')
+def quay_buu(b, den=True, mo=1, nguoi=False):
+    """Quầy gỗ sồi có ba ô cửa lưới chiếm hai phần ba khung bên phải, đèn chụp trên từng ô; bên trái là khoảng chờ có ghế băng và cửa kính.
+    'quay' là chỗ khách đứng trước ô giữa; 'trong' là chỗ nhân viên đứng sau lưới. mo: số thứ tự ô đang mở (0..2); nguoi: bóng nhân viên sau ô mở."""
+    b.floor = 892
+    b.mark('quay', 1130)
+    b.mark('trong', 1330, 830)
+    oak, CX = '#8f6a45', (960, 1330, 1700)
+
+    def arch(x, w=128, top=318):
+        return L([(x - w, 676), *[(x - w * math.cos(a * math.pi / 14), top + 100 - 100 * math.sin(a * math.pi / 14)) for a in range(15)], (x + w, 676)])
+
+    def back(g):
+        """Phòng sau quầy: kệ kiện hàng và tủ chia thư."""
+        fill(g, R(-500, -300, 2920, 1220), ['#7d6e56', '#5d5040'])
+        rnd = g.rng('kiện')
+        for j in range(5):
+            y = 250 + j * 122
+            for x in range(640, 2420, 118):
+                k = rnd.random()
+                if k < .45:
+                    w, h = rnd.uniform(60, 100), rnd.uniform(44, 88)
+                    c = rnd.choice(('#b3936a', '#a08560', '#c2a878', '#8f8570'))
+                    fill(g, R(x + 6, y - h, w, h, 2), [shade(c, .15), shade(c, -.22)])
+                    g.line([(x + 6 + w * .5, y - h), (x + 6 + w * .5, y)], 3, '#5b4a34', .7)
+                    g.line([(x + 6, y - h * .5), (x + 6 + w, y - h * .5)], 3, '#5b4a34', .7)
+                elif k < .85:
+                    n = rnd.randint(4, 10)
+                    for q in range(n):
+                        fill(g, R(x + 10 + rnd.uniform(-3, 3), y - 8 - q * 7.4, 84, 6.4), rnd.choice(('#e2d4b2', '#d2c198', '#ece0c2')))
+            timber(g, [(620, y + 6), (2420, y + 6)], 14, c='#6e5439')
+        for x in range(640, 2430, 356):
+            timber(g, [(x, 120), (x, 900)], 17, c='#6e5439')
+        warm(g, CX[mo], 500, 420, '#ffdf9a', .35)
+        falloff(g, 1330, 520, 1100, '#120e0c', .55, inner=.2)
+
+    def wall(g):
+        """Vách khoảng chờ: cửa kính, ghế băng, bảng thông báo toàn vạch."""
+        fill(g, R(-500, -300, 1180, 1220), ['#b9ab8a', '#a3936f'])
+        tex(g, R(-500, -300, 1180, 1220), 'may', 2.4, .35, 'Overlay')
+        planks_v(g, -500, 680, 640, 920, 40, '#86684a', 'chân tường')
+        timber(g, [(-500, 638), (680, 638)], 18, c='#75593d')
+        fill(g, R(-60, 330, 240, 560), ['#7d6145', '#5c4630'])                      # cửa ra phố
+        fill(g, R(-32, 362, 184, 268), ['#dfe5e6', '#c5c9c4'])
+        for x in (30, 90):
+            g.line([(x, 362), (x, 630)], 6, '#6b523a')
+        g.line([(-32, 496), (152, 496)], 6, '#6b523a')
+        g.ellipse(160, 690, 9, 9, '#c9a65c', outline=False)
+        for x, y, w, h, c in ((292, 380, 118, 152, '#ddd2b4'), (424, 360, 132, 98, '#cfc29e'), (428, 474, 104, 124, '#e5dbbf')):
+            fill(g, R(x, y, w, h), [shade(c, .06), shade(c, -.1)])
+            for i in range(int(h / 18) - 1):
+                g.line([(x + 12, y + 18 + i * 17), (x + w - 14 - (i * 23 % 30), y + 18 + i * 17)], 3, '#6b604a', .6)
+        g.c.drawPath(O(560, 250, 46, 46), g.paint('#e8dfc6'))                      # đồng hồ treo, không số
+        g.c.drawPath(O(560, 250, 46, 46), g.stroke_paint('#5c4630', 9))
+        for i in range(12):
+            a = i * math.pi / 6
+            g.line([(560 + 34 * math.cos(a), 250 + 34 * math.sin(a)), (560 + 39 * math.cos(a), 250 + 39 * math.sin(a))], 3, '#4a3b2a')
+        g.line([(560, 250), (560, 222)], 4, '#3a2f24')
+        g.line([(560, 250), (582, 262)], 4, '#3a2f24')
+        fill(g, R(-500, -300, 1180, 620), [('#1c1612', .6), ('#1c1612', 0)])
+        falloff(g, 640, 640, 1200, '#1a1412', .5, inner=.2)
+        warm(g, 60, 500, 420, '#eef2f2', .25)
+
+    def screen(g):
+        """Khung quầy phía trên: chấn song đồng, ba ô vòm, diềm gỗ."""
+        fill(g, cut(R(690, 118, 1800, 560), *[arch(x) for x in CX], R(1880, 306, 600, 372)), [shade(oak, .12), shade(oak, -.2)])
+        tex(g, cut(R(690, 118, 1800, 190), R(0, 0, 1, 1)), 'go', 1.2, .35, 'Overlay', rot=90)
+        planks_v(g, 676, 2490, -300, 106, 92, shade(oak, -.10), 'vách trên quầy', nails=False)
+        fill(g, R(676, -300, 1814, 406), [('#17110d', .72), ('#17110d', .10)])
+        for y, w in ((118, 26), (150, 10), (292, 9)):
+            timber(g, [(676, y), (2480, y)], w, c=shade(oak, .08))
+        for x in (690, 776, 1145, 1515, 1885):
+            timber(g, [(x, 126), (x, 690)], 24, c=shade(oak, .02))
+            g.ellipse(x, 208, 13, 13, shade(oak, .3), outline=False)
+        for i, x in enumerate(CX):
+            half = i == mo
+            for k in range(-3, 4):                                                # chấn song; ô mở có khoảng trống dưới
+                y0 = 418 - 100 * math.sqrt(1 - (k * 34 / 128) ** 2)
+                g.line([(x + k * 34, y0), (x + k * 34, 560 if half else 676)], 5, '#b58f4c')
+                g.line([(x + k * 34 - 1.4, y0 + 4), (x + k * 34 - 1.4, 556 if half else 672)], 1.6, '#f3d793', .8)
+            for y in (440, 560) if half else (440, 560, 662):
+                g.line([(x - 124, y), (x + 124, y)], 6, '#a07c3e')
+            q = arch(x)
+            g.c.drawPath(q, g.stroke_paint(shade(oak, -.35), 11))
+            g.c.drawPath(q, g.stroke_paint(shade(oak, .22), 4))
+            g.poly([(x - 56, 262), (x + 56, 262), (x + 56, 284), (x - 56, 284)], '#d9cba6', outline=False, shade_k=0)          # bảng tên ô chỉ là vạch
+            g.line([(x - 40, 273), (x + (28, 12, 34)[i], 273)], 4, '#5b4a34', .8)
+        for x in range(1920, 2440, 34):
+            g.line([(x, 306), (x, 678)], 5, '#b58f4c')
+        falloff(g, 1330, 540, 1100, '#120e0c', .5, inner=.2)
+
+    def lamps(g):
+        for i, x in enumerate(CX):
+            r = 1.2 * math.sin(g.t * .8 + i)
+            with g.at(x, 118, rot=r):
+                g.line([(0, 0), (0, 96)], 4, '#3a332c')
+                on = den and i == mo
+                if on:
+                    g.glow(0, 128, 90, '#ffdf9a', .8)
+                fill(g, L([(-14, 92), (14, 92), (46, 124), (-46, 124)]), ['#4e6b58', '#2f4438'])
+                if on:
+                    g.ellipse(0, 125, 40, 6, '#fff1c9', outline=False, shade_k=0)
+
+    def clerk(g):
+        x = CX[mo]
+        soft(g, S([(x - 70, 700), (x - 62, 610), (x - 26, 580), (x + 26, 580), (x + 62, 610), (x + 70, 700)]), '#2a221c', .85, 6)
+        soft(g, O(x, 536, 33, 40), '#2a221c', .85, 5)
+
+    def counter(g):
+        """Mặt quầy và thân quầy gỗ ô pa-nô; cân thư, dấu, bó thư ở hai đầu."""
+        contact(g, 1580, 890, 960, 16, .55)
+        fill(g, R(672, 700, 1820, 192), [shade(oak, .02), shade(oak, -.38)])
+        tex(g, R(672, 700, 1820, 192), 'go', 1.3, .4, 'Overlay')
+        for x in range(700, 2440, 184):
+            fill(g, R(x, 734, 152, 126, 2), [shade(oak, -.26), shade(oak, -.08)])
+            fill(g, R(x + 14, 748, 124, 98, 2), [shade(oak, .08), shade(oak, -.18)])
+        fill(g, R(672, 868, 1820, 24), [shade(oak, -.3), shade(oak, -.55)])
+        fill(g, R(648, 676, 1860, 30, 5), [shade(oak, .34), shade(oak, -.08)])
+        g.line([(652, 680), (2500, 680)], 3.4, '#ffdfae', .75)
+        for x in (1010, 1290, 1650):                                              # mặt gỗ mòn chỗ tì tay
+            g.ellipse(x, 690, 90, 8, '#e0b98a', outline=False, shade_k=0, alpha=.4, blur=6)
+        x = 790                                                                   # cân thư đĩa đồng
+        fill(g, R(x - 44, 662, 88, 16, 3), ['#6d5038', '#46331f'])
+        g.limb([(x, 662), (x, 600)], 8, 6, '#b58f4c', outline=False)
+        g.line([(x - 48, 606), (x + 48, 598)], 5, '#c9a65c')
+        for k, y in ((-48, 606), (48, 598)):
+            g.line([(x + k, y), (x + k - 16, y + 36)], 1.8, '#c9a65c')
+            g.line([(x + k, y), (x + k + 16, y + 36)], 1.8, '#c9a65c')
+            fill(g, S([(x + k - 22, y + 36), (x + k - 13, y + 45), (x + k + 13, y + 45), (x + k + 22, y + 36)]), ['#e6c67c', '#8a6a34'])
+        _bundle(g, 1560, 678, 6, 34, 'bó quầy', '#e2d4b2')
+        for q in range(5):
+            fill(g, R(1880 + (q * 13 % 9), 670 - q * 7, 92, 6.6), ('#e2d4b2', '#d2c198')[q % 2])
+        falloff(g, 1300, 700, 1200, '#120e0c', .5, inner=.25)
+        if den:
+            warm(g, CX[mo], 680, 330, '#ffd892', .5)
+
+    def floor(g):
+        floor_planks(g, 820, 1390, 780, 330, '#8b745a', step=126)
+        fill(g, L([(-60, 892), (180, 892), (330, 1090), (-10, 1090)]), [('#eef0ea', .34), ('#eef0ea', 0)], (0, 892), (0, 1090), blur=8)
+        if den:
+            pool(g, 1250, 930, 560, 80, '#ffd892', .40)
+        falloff(g, 1130, 900, 1400, '#17110e', .56, inner=.2, sy=.5)
+        fade_top(g, 820, 862)
+
+    def bench(g):
+        """Ghế băng khoảng chờ, có gói giấy bỏ quên."""
+        contact(g, 440, 874, 200, 9, .45)
+        for x in (282, 584):
+            fill(g, R(x, 806, 18, 66), ['#7a5d40', '#523d29'])
+        timber(g, [(296, 846), (590, 846)], 9, c='#6e5236')
+        fill(g, R(258, 786, 366, 20, 3), ['#b08a60', '#7a5c3e'])
+        g.line([(262, 788), (620, 788)], 2.4, '#e0bd8c', .7)
+        fill(g, R(520, 752, 72, 35, 3), ['#c2a878', '#94794f'])
+        g.line([(556, 752), (556, 786)], 2.6, '#5b4a34')
+        g.line([(520, 768), (592, 768)], 2.6, '#5b4a34')
+
+    def near(g):
+        """Bao thư và cột sát máy bên trái."""
+        if True:
+            _sack(g, -120, 1390, 620, 1., 'bao gần', _front('#a08a64'))
+        fill(g, R(2290, -300, 260, 1700), [_front('#6e5236'), _front('#4a3724')])
+
+    b.layer(.70, back)
+    b.layer(.84, wall)
+    if nguoi:
+        b.layer(.90, clerk)
+    b.layer(.94, screen)
+    b.layer(.94, lamps, live=True)
+    b.layer(.97, counter)
+    b.layer(1., floor)
+    b.layer(1., bench)
+    b.layer(1.6, near, blur=10)
+    if den:
+        b.light(CX[mo], 250, 230, '#ffdf9a', .50, flicker=.05, depth=.94)
+        b.light(CX[mo] - 60, 620, 520, '#ffd08a', .32, flicker=.05, depth=.97)
+    b.light(60, 500, 420, '#eef4f4', .24, depth=.84)
+
+
+@asset('HC-BG-007', 'Khoảnh nghĩa trang nhỏ ngoài tường, cọc gỗ trong sương giá', era='WW1', basis='khoảnh chôn cất nhỏ cạnh khu lao động ở Pháp mùa đông 1917; cọc gỗ trơn, không ký hiệu tôn giáo hay tên người thật', look='ww1_binh_minh')
+def nghia_trang(b, suong=1., hoa=False):
+    """Chân trời thấp, trời rất rộng. Tường đá chạy chéo từ phải gần vào giữa xa; các hàng cọc gỗ thấp dần trong cỏ sương giá.
+    'coc' là chiếc cọc mới, đất còn sẫm. hoa: có bó cành khô đặt ở chân cọc."""
+    b.floor = 896
+    b.mark('coc', 1180, 880)
+    b.mark('dung', 860)
+
+    def sky(g):
+        g.vgrad(-500, -300, 2920, 1000, ['#8fa3b8', '#bcc6cc', '#ecdcc4', '#f2d9b8'], [0, .5, .86, 1.])
+        g.glow(640, 600, 820, '#ffe0ac', .9)
+        g.ellipse(640, 588, 34, 34, '#fff3d6', outline=False, shade_k=0)
+        smoke_tex(g, R(-500, -300, 2920, 860), '#fbf3e6', .45, 3.4, sx=4.)
+
+    def fields(g):
+        g.poly([(-500, 634), (-60, 618), (420, 630), (900, 616), (1500, 632), (2420, 612), (2420, 800), (-500, 800)], '#aab0ae', outline=False, shade_k=0)
+        for i in range(13):                                                       # hàng dương xa
+            x = -430 + i * 92 + (i * 31 % 23)
+            h = 128 + (i * 17 % 44)
+            fill(g, S([(x - 5, 640), (x - 15, 640 - h * .3), (x - 10, 640 - h * .75), (x, 640 - h), (x + 10, 640 - h * .72), (x + 15, 640 - h * .3), (x + 5, 640)]), ['#a5adad', '#8e989b'], a=.8)
+        for x, w in ((1700, 150), (1880, 110)):                                    # mái làng xa, tháp vuông trơn
+            g.poly([(x - w, 640), (x - w, 604), (x - w * .5, 574), (x + w * .5, 574), (x + w, 604), (x + w, 640)], '#a2a6a8', outline=False, shade_k=0)
+        mist(g, 644, 60, '#f2e8d8', .8, 'sương đồng')
+
+    def wall(g):
+        """Tường rào đá của khu lán, chéo sâu; vài cây trụi phía sau."""
+        for x, h, k in ((1330, 380, 'a'), (1640, 460, 'b'), (2010, 560, 'c')):
+            bare_tree(g, x, 700, h, key=f'sau tường{k}', c='#817c7a', w=17, spread=23, levels=6)
+        q = [(1010, 664), (1010, 628), (2440, 420), (2440, 860), ]
+        rubble(g, 1000, 2440, 410, 870, '#a59b8c', 58, 'tường đá', path=L(q))
+        fill(g, L(q), [('#6f6a70', .30), ('#6f6a70', 0)], (1010, 0), (2300, 0))
+        g.line([(1006, 628), (2440, 418)], 17, '#c2b8a6')
+        g.line([(1006, 621), (2440, 406)], 8, '#f3f5f4', .95)
+        falloff(g, 640, 640, 1900, '#262a36', .38, inner=.3)
+
+    def ground_(g):
+        """Nền cỏ sương giá, luống đất thấp, đường mòn."""
+        fill(g, L([(-500, 668), (1010, 664), (2440, 846), (2440, 1390), (-500, 1390)]), ['#d6dbd8', '#b6b9ad', '#97967f'], (0, 664), (0, 1150))
+        tex(g, R(-500, 660, 2920, 740), 'dat', 1.5, .36, 'Overlay', sx=2.2)
+        fill(g, L([(470, 668), (500, 668), (590, 730), (700, 800), (960, 930), (700, 960), (520, 820), (500, 730)]), ['#b9ae97', '#978a70'], a=.7, blur=7)
+        rnd = g.rng('cỏ giá')
+        for j in range(9):                                                        # cỏ phủ sương
+            y = 690 + j * j * 6.2
+            grass(g, -480, 2420, y, 9 + j * 3.4, ('#dfe5e1', '#a9ad92')[j % 2], f'cỏ giá{j}', 170, 1.6 + j * .16, jitter=8 + j * 2)
+        falloff(g, 760, 720, 1700, '#23283a', .42, inner=.25, sy=.6)
+
+    def stakes(g):
+        """Hàng cọc xa dần; mỗi cọc là một tấm ván đẽo vát đầu, khắc vài vạch."""
+        rnd = g.rng('cọc')
+        rows_ = ((708, .34, 8, 640, 104), (742, .46, 8, 420, 150), (792, .64, 7, 180, 222))
+        for y, s, n, x0, dx in rows_:
+            for i in range(n):
+                x = x0 + i * dx + rnd.uniform(-8, 8)
+                if 540 < x < 740 and y > 720:
+                    continue
+                g.ellipse(x + 44 * s, y + 4 * s, 92 * s, 15 * s, '#8d8570', outline=False, shade_k=0, alpha=.85)       # luống đất
+                g.ellipse(x + 44 * s, y - 2 * s, 80 * s, 9 * s, '#dfe4e2', outline=False, shade_k=0, alpha=.7)
+                self_(g, x, y, s, rnd.uniform(-5, 5), '#7d6a56')
+
+    def self_(g, x, y, s, r, c):
+        with g.at(x, y, rot=r, scale=s):
+            fill(g, L([(-17, 6), (-19, -116), (-6, -138), (17, -124), (18, 6)]), [shade(c, .26), shade(c, -.12)], (-18, 0), (18, 0))
+            for k in (-8, 1, 9):
+                g.line([(k, -112), (k + 1, 0)], 1.8, shade(c, -.4), .5)
+            for k, w in enumerate((20, 14, 18, 9)):                              # vài vạch khắc thay cho tên
+                g.line([(-11, -104 + k * 13), (-11 + w, -104 + k * 13)], 3, '#33291f', .8)
+            g.line([(-19, -117), (-6, -139), (17, -125)], 5, '#f4f7f7', .95)
+            g.line([(-18, -112), (-17, 0)], 3, '#f4f7f7', .5)
+
+    def fog(g):
+        drift(g, 730, 80, '#f7eee0', .50 * suong, 6, 7., 'sương mộ', 460)
+
+    def front(g):
+        """Mảnh đất trước mặt với chiếc cọc mới."""
+        ground(g, 800, '#a39d86', pebbles=40, top='#b3b2a2')
+        for j in range(5):
+            grass(g, -480, 2420, 826 + j * 62, 24 + j * 7, ('#e3e8e4', '#a5a98c')[j % 2], f'cỏ gần{j}', 120, 2.4, jitter=16)
+        x, y = 1180, 880
+        contact(g, x + 190, y + 26, 200, 12, .4)
+        fill(g, S([(x + 4, y + 22), (x + 34, y - 10), (x + 110, y - 34), (x + 210, y - 40), (x + 310, y - 20), (x + 362, y + 20), (x + 250, y + 34), (x + 100, y + 33)]), ['#a08660', '#6d573d', '#4d3c2a'])
+        rnd = g.rng('đất mới')
+        for _ in range(46):
+            u = rnd.uniform(-1, 1)
+            v = rnd.uniform(0, 1)
+            g.ellipse(x + 184 + 166 * u, y + 24 - 56 * v * (1 - u * u), rnd.uniform(5, 14), rnd.uniform(3, 7), shade('#755d40', rnd.uniform(-.34, .16)), outline=False, shade_k=0)
+        pool(g, 760, 850, 800, 70, '#ffe6ba', .34)
+        falloff(g, 960, 860, 1500, '#23283a', .46, inner=.25, sy=.5)
+        fade_top(g, 800, 862)
+
+    def new_stake(g):
+        x, y = 1180, 880
+        contact(g, x, y + 4, 30, 6, .5)
+        self_(g, x, y, 1.34, -2.5, '#b08e62')
+        if hoa:
+            for k in range(7):
+                g.curve([(x + 16, y + 6), (x + 44 + k * 5, y - 4 - k * 3), (x + 74 + k * 6, y - 10 - k * 6)], 3, '#7a6a48')
+                g.ellipse(x + 75 + k * 6, y - 11 - k * 6, 5, 4, '#d8c9a8', outline=False, shade_k=0)
+            g.line([(x + 34, y - 6), (x + 38, y + 5)], 5, '#a5473a')
+
+    def near(g):
+        """Cành trụi rủ góc trên và cỏ cao mờ ở mép dưới."""
+        bare_tree(g, -420, 1500, 2700, key='cành trước', c=_front('#5d5552'), w=92, spread=22, lean=15, levels=6)
+        for i in range(60):
+            q = g.rng(f'cỏ mờ{i}')
+            x = q.uniform(-500, 2420)
+            g.curve([(x, 1400), (x + q.uniform(-20, 20), 1240), (x + q.uniform(-70, 70), q.uniform(1090, 1190))], 9, _front('#c5c9bd'), .8)
+
+    b.layer(.06, sky)
+    b.layer(.2, fields)
+    b.layer(.62, wall)
+    b.layer(.74, ground_)
+    b.layer(.76, stakes)
+    if suong > 0:
+        b.layer(.80, fog, live=True)
+    b.layer(1., front)
+    b.layer(1., new_stake)
+    b.layer(1.6, near, blur=11)
+    b.light(640, 600, 560, '#ffd9a0', .50, depth=.12)
+    b.light(700, 760, 700, '#ffecc8', .18)
 
 
 @asset('HC-BG-008', 'Quán nước đầu làng dưới gốc đa', era='WW1', basis='làng ven sông Thái Bình đầu thế kỷ 20: quán lá, chõng tre, gốc đa, đê; dựng khái quát', look='ww1_binh_minh')
@@ -803,6 +1445,175 @@ def _tile_gate_roof(g, x0, x1, y0, y1, over, cols, rows, c='#77736b', tuyet=Fals
         n = 11
         low = [(lerp(x0 + 14, x1 - 14, i / n), y1 - (y1 - y0) * rnd.uniform(.12, .46)) for i in range(n + 1)]
         fill(g, S([(x0 + over - 10, y0 - 16), (x1 - over + 10, y0 - 16), *low[::-1]]), ['#f4f6f8', '#cdd6df'], a=.95)
+
+
+@asset('HC-BG-009', 'Bến tàu Marseille bình minh, mạn tàu lớn', era='WW1', basis='cầu cảng Marseille nơi tàu chở lao động Đông Dương cập và rời 1915–1919; tàu hơi nước mạn tán đinh, dựng khái quát, không tên tàu', look='ww1_binh_minh')
+def ben_tau(b, khoi=True, cau=True, hoi_huong=False):
+    """Mạn tàu sẫm chiếm nửa phải và vượt khỏi mép trên; cầu thang ván dốc từ kè lên cửa mạn; bên trái là vũng cảng hứng nắng sớm, cần cẩu, đê chắn sóng.
+    'cau' là chân cầu thang, 'mep' là mép kè nhìn ra nước. khoi: khói tàu xa; cau: có cầu thang; hoi_huong: nắng ấm hơn cho chuyến về."""
+    b.floor = 892
+    b.mark('cau', 1210, 886)
+    b.mark('mep', 700, 874)
+    warm_ = '#ffd08e' if hoi_huong else '#ffe2b4'
+
+    def sky(g):
+        g.vgrad(-500, -300, 2920, 900, ['#7f93b2', '#a9b4c0', '#efc99a', '#f7dcae'], [0, .48, .88, 1.])
+        g.glow(420, 540, 900, warm_, .95)
+        g.ellipse(420, 520, 46, 46, '#fff6dc', outline=False, shade_k=0)
+        for x, y, w, h in ((-160, 250, 420, 26), (260, 330, 520, 20), (760, 210, 460, 30), (80, 410, 360, 14), (1000, 380, 380, 18)):
+            soft(g, O(x, y, w, h), '#fbe2bd' if y > 300 else '#c9c8cc', .7, 14)
+
+    def sea(g):
+        fill(g, R(-500, 566, 2920, 400), ['#f3d6a6', '#b7b7ae', '#6f8798'], (0, 566), (0, 840))
+        rnd = g.rng('sóng cảng')
+        for _ in range(170):
+            v = rnd.random() ** 1.5
+            y = lerp(572, 830, v)
+            x = rnd.uniform(-500, 1500)
+            w = lerp(14, 120, v) * rnd.uniform(.5, 1.4)
+            near_sun = clamp(1 - abs(x - 420) / 420)
+            g.line([(x, y), (x + w, y + rnd.uniform(-1, 1))], lerp(1.4, 4.4, v), '#fff3d2' if rnd.random() < .35 + .5 * near_sun else '#5d7688', rnd.uniform(.25, .75))
+        g.poly([(-500, 562), (120, 560), (128, 548), (152, 548), (160, 560), (760, 566), (760, 578), (-500, 580)], '#8d8f96', outline=False, shade_k=0)          # đê chắn sóng, hải đăng
+        fill(g, L([(130, 548), (133, 458), (148, 458), (151, 548)]), ['#a5a3a4', '#8a8a90'])
+        g.rect(128, 446, 25, 14, '#7a7a82', outline=False)
+        for x, h, k in ((690, 150, 1), (820, 118, .8)):                              # cần cẩu xa
+            for q in (-15, 15):
+                g.line([(x + q * k, 566), (x + q * .3 * k, 566 - h * .62)], 5 * k, '#74767e')
+            g.line([(x, 566 - h * .6), (x - 110 * k, 566 - h * 1.25)], 6 * k, '#74767e')
+            g.line([(x, 566 - h * .6), (x + 40 * k, 566 - h * .7)], 7 * k, '#74767e')
+            g.line([(x + 40 * k, 566 - h * .7), (x - 110 * k, 566 - h * 1.25)], 1.6, '#74767e')
+            g.line([(x - 108 * k, 566 - h * 1.24), (x - 108 * k, 566 - h * .5)], 1.6, '#74767e')
+        for x, s in ((-180, 1.), (330, .7), (560, .55)):                            # thuyền buồm hạ, tàu kéo
+            with g.at(x, 600 if s > .8 else 588, scale=s):
+                g.poly([(-80, -20), (92, -26), (70, 8), (-60, 8)], '#565a66', outline=False)
+                g.line([(-6, -20), (-2, -170)], 5, '#5b5d68')
+                g.line([(-2, -150), (62, -34)], 2, '#5b5d68')
+                g.line([(-2, -150), (-66, -26)], 2, '#5b5d68')
+                g.limb([(-2, -128), (54, -112)], 9, 6, '#b8a58c', outline=False)
+
+    def glitter(g):
+        rnd = g.rng('lấp lánh')
+        for i in range(26):
+            v = rnd.random()
+            x, y, p = 420 + rnd.gauss(0, 60 + 190 * v), lerp(584, 800, v), rnd.uniform(0, 6)
+            k = max(0., math.sin(g.t * rnd.uniform(1.2, 2.4) + p))
+            if k > .05:
+                g.line([(x - 16 - 34 * v, y), (x + 16 + 34 * v, y)], 1.6 + 2.6 * v, '#fff6dc', .8 * k)
+
+    def tug(g):
+        smoke(g, 1000, 470, 230, 24, '#8f8f98', .36, 6, .06, 'khói cảng', -190)
+
+    def hull(g):
+        """Mạn tàu: đường cong mũi bên trái, tôn tán đinh, cửa sổ tròn, dải sơn sáng, vệt gỉ."""
+        body = S([(930, -420), (968, -120), (1010, 200), (1066, 520), (1130, 760), (1180, 960), (1500, 1000), (2700, 1000), (2700, -420)])
+        fill(g, body, ['#5c5e68', '#474953', '#33353e'], (930, 0), (2100, 0))
+        g.c.save()
+        g.c.clipPath(body, skia.ClipOp.kIntersect, True)
+        tex(g, body, 'xuoc', 2.2, .4, 'Overlay')
+        tex(g, body, 'dat', 1.8, .3, 'Overlay')
+        for j in range(12):                                                       # mí tôn ngang, hàng đinh tán
+            y = -260 + j * 104
+            q = [(900, y - 24), (1400, y - 6), (1900, y), (2500, y)]
+            g.curve(q, 3.4, '#1e2028', .75)
+            g.curve([(x, k + 4) for x, k in q], 2, '#8b8e98', .5)
+            for i in range(66):
+                x = 960 + i * 23
+                yy = y - 22 * clamp((1500 - x) / 600) ** 1.4
+                g.ellipse(x, yy - 9, 2.1, 2.1, '#8b8e98', outline=False, shade_k=0, alpha=.55)
+        for i in range(9):                                                        # mí đứng
+            x = 1160 + i * 170
+            g.line([(x - 40, -300), (x, 1000)], 2.6, '#1e2028', .5)
+        g.poly([(900, 40), (1500, 58), (2700, 60), (2700, 86), (1500, 84), (900, 66)], '#d9cfb8', outline=False, shade_k=0, alpha=.9)
+        for i in range(6):                                                        # cửa sổ tròn
+            x = 1290 + i * 190
+            g.ellipse(x, 230, 34, 34, '#23252c', outline='#8b8478', width=8, shade_k=0)
+            g.ellipse(x - 8, 222, 15, 13, '#e6b878' if i % 3 == 0 else '#5f6a78', outline=False, shade_k=0, alpha=.8)
+        rnd = g.rng('gỉ')
+        for _ in range(26):
+            x, y, h = rnd.uniform(1040, 2400), rnd.choice((268, 60, 380, 500)), rnd.uniform(60, 220)
+            fill(g, L([(x - 5, y), (x + 5, y), (x + 2, y + h), (x - 2, y + h)]), [('#a5603a', .55), ('#a5603a', 0)], (0, y), (0, y + h))
+        # lỗ neo và neo
+        g.ellipse(1096, 236, 24, 30, '#1b1c22', outline='#777a84', width=6, shade_k=0)
+        g.limb([(1096, 250), (1106, 356)], 17, 17, '#6d6f78', outline=False)
+        g.curve([(1062, 330), (1080, 376), (1108, 384), (1136, 370), (1146, 324)], 14, '#6d6f78')
+        # cửa mạn mở, sáng đèn bên trong
+        fill(g, R(1690, 372, 146, 240, 4), ['#e0a860', '#8a5e34'])
+        for q in ([(1684, 366), (1842, 366)], [(1684, 366), (1684, 618)], [(1842, 366), (1842, 618)]):
+            g.line(q, 11, '#7d808a')
+        fill(g, L([(1690, 612), (1836, 612), (1836, 560), (1690, 590)]), [('#3a2a1c', .7), ('#3a2a1c', .2)])
+        fill(g, R(900, 700, 1900, 320), [('#14161e', 0), ('#14161e', .75)])
+        warm(g, 900, 560, 640, warm_, .42)                                          # nắng hắt lên mũi tàu
+        g.c.restore()
+        rope(g, (1100, 262), (566, 838), 9, '#a8946c', 70)
+        rope(g, (1100, 268), (900, 842), 9, '#a8946c', 30)
+
+    def quay(g):
+        fill(g, R(-500, 812, 2920, 26), ['#c9bfa9', '#8b8270'])                      # gờ đá mép kè
+        for x in range(-500, 2420, 152):
+            g.line([(x, 812), (x - 6, 838)], 3, '#6c6354', .8)
+        fill(g, R(-500, 836, 2920, 560), ['#a79b86', '#8a7e6a', '#6f6554'], (0, 836), (0, 1250))
+        rnd = g.rng('đá lát')
+        y, h = 838, 12.
+        while y < 1390:                                                           # đá cuội vuông, lớn dần
+            w = h * 2.5
+            x = -500 - rnd.uniform(0, w)
+            while x < 2420:
+                g.rect(x + 1.4, y + 1, w * rnd.uniform(.86, .97), h - 2, shade('#9c907b', rnd.uniform(-.20, .20)), outline=False, r=h * .28, shade_k=0, alpha=.85)
+                x += w
+            y += h
+            h *= 1.085
+        tex(g, R(-500, 836, 2920, 560), 'dat', 1.3, .3, 'Overlay', sx=2)
+        fill(g, L([(1180, 838), (2420, 838), (2420, 1390), (1560, 1390)]), [('#161a26', .55), ('#161a26', .15)])             # bóng tàu đổ
+        for x, y in ((566, 862), (900, 864)):                                      # cọc bích
+            contact(g, x, y + 2, 40, 7, .5)
+            fill(g, S([(x - 25, y), (x - 19, y - 38), (x - 32, y - 52), (x - 24, y - 64), (x + 24, y - 64), (x + 32, y - 52), (x + 19, y - 38), (x + 25, y)]), ['#5c5e66', '#2c2d34'], (x - 30, 0), (x + 30, 0))
+            for k in range(3):
+                g.curve([(x - 21, y - 34 + k * 9), (x, y - 28 + k * 9), (x + 21, y - 34 + k * 9)], 7, '#b39d72')
+        contact(g, 214, 972, 118, 14, .5)
+        for k in range(5):                                                        # cuộn thừng trên kè
+            g.c.drawPath(O(214, 962 - k * 11, 100 - k * 3, 23), g.stroke_paint(('#b39d72', '#94805a')[k % 2], 12))
+        fill(g, O(214, 918, 70, 14), ['#3a3128', '#5a4d3c'])
+        for x, y, w in ((470, 990, 120), (1010, 1010, 100)):
+            g.ellipse(x, y, w, w * .10, '#f6dcae', outline=False, shade_k=0, alpha=.45)
+        pool(g, 480, 880, 760, 70, warm_, .45)
+        falloff(g, 760, 870, 1700, '#1a1e2c', .48, inner=.2, sy=.5)
+
+    def gangway(g):
+        """Cầu thang ván có lan can dây."""
+        a, d = (1236, 878), (1762, 612)
+        n = 17
+        for s, w in ((0, 15), (-20, 11)):
+            timber(g, [(a[0] + s, a[1] + s * .1), (d[0] + s, d[1] + s * .1)], w, c='#8d7350')
+        for i in range(n + 1):
+            u = i / n
+            x, y = lerp(a[0], d[0], u), lerp(a[1], d[1], u)
+            fill(g, L([(x - 26, y - 7), (x + 12, y - 7), (x + 17, y + 3), (x - 22, y + 3)]), ['#c4a578', '#8d7350'])
+        for i in range(0, n + 1, 4):
+            u = i / n
+            x, y = lerp(a[0], d[0], u), lerp(a[1], d[1], u)
+            g.line([(x, y), (x, y - 104)], 7, '#75603f')
+        for k in (100, 56):
+            rope(g, (a[0], a[1] - k), (d[0], d[1] - k), 5, '#cdb98e', 8)
+        contact(g, a[0], a[1] + 4, 60, 8, .5)
+
+    def near(g):
+        """Hòm gỗ và mép mái kho mờ sát máy."""
+        fill(g, R(-620, 1040, 420, 400), [_front('#94774f'), _front('#5f4a2e')])
+        fill(g, L([(-700, -300), (560, -300), (-60, 30), (-700, 150)]), [_front('#4d4b50'), _front('#3b3a40')])
+
+    b.layer(.07, sky)
+    b.layer(.30, sea)
+    b.layer(.30, glitter, live=True)
+    if khoi:
+        b.layer(.34, tug, live=True)
+    b.layer(.86, hull)
+    b.layer(1., quay)
+    if cau:
+        b.layer(1., gangway)
+    b.layer(1.55, near, blur=10)
+    b.light(420, 540, 640, warm_, .55, depth=.12)
+    b.light(640, 780, 720, warm_, .22)
+    b.light(1764, 480, 220, '#ffb866', .34, flicker=.05, depth=.86)
 
 
 @asset('HC-BG-010', 'Cổng kho thóc phường Đông', era='CQ', basis='kiến trúc Chiến Quốc: tường đất nện, khung cột gỗ, ngói ống đầu tròn; kho phường Đông hư cấu', look='cq_ngay_gio')
@@ -1618,6 +2429,351 @@ def mat_thanh(b, lua=True, troi='dem'):
     b.layer(1.7, near, blur=9)
 
 
+@asset('HC-BG-015', 'Sân giếng phường buổi sáng', era='CQ', basis='giếng thành gỗ và cần vọt (kiết cao) được sách Trang Tử nhắc tới; sân phường Hàm Đan dựng khái quát', look='cq_som_mai')
+def san_gieng(b, xuan=False, suong=.8, gau=True):
+    """Sân chung hình chữ U: tường đất có ngõ bên trái, giếng thành gỗ với cần vọt ở giữa trái, nhà hiên thấp mái tranh chạy hết bên phải.
+    'gieng' là chỗ đứng bên phải thành giếng (giếng ở x 430..590); 'hien' là chỗ ngồi hoặc đứng trước bậc hiên. xuan: cây nảy lộc; gau: có gàu treo."""
+    b.floor = 888
+    b.mark('gieng', 720)
+    b.mark('hien', 1500, 880)
+    earth, wood = '#b7a07a', '#7d6146'
+
+    def sky(g):
+        g.vgrad(-500, -300, 2920, 1000, ['#9fb8c4', '#cdd8d2', '#f3e6c6', '#f0dfba'], [0, .5, .86, 1.])
+        g.glow(60, 430, 700, '#fff0c8', .85)
+        smoke_tex(g, R(-500, -300, 2920, 800), '#fdf7e6', .5, 3., sx=2.8)
+
+    def far(g):
+        """Nóc nhà phường và chòi canh thành xa."""
+        rammed(g, L([(-500, 470), (2420, 440), (2420, 640), (-500, 640)]), '#c0b492', 'thành sau', 15)
+        for i in range(33):
+            x = -480 + i * 90
+            g.rect(x, 448 - i * .9, 46, 24, '#bcb08e', outline=False, shade_k=0)
+        for x in (742, 838):
+            timber(g, [(x, 470), (x + (4 if x < 800 else -4), 330)], 12, c='#9c8d74')
+        g.rect(728, 344, 126, 36, '#a2937a', outline=False, shade_k=0)
+        tiles(g, [(752, 262), (828, 262), (884, 322), (696, 322)], 12, 3, '#9a978c', 'chòi sau')
+        for i, (x, w, y) in enumerate(((-380, 300, 568), (0, 280, 552), (420, 330, 566), (880, 300, 548))):
+            thatch(g, [(x + 46, y - 84), (x + w - 46, y - 84), (x + w, y), (x, y)], '#b0a07a', f'nóc{i}', 4, 30)
+            g.rect(x + 22, y, w - 44, 100, '#bba985', outline=False, shade_k=0)
+        mist(g, 600, 70, '#f6eeda', .75)
+
+    def back(g):
+        """Tường đất cuối sân, ngõ ra phố đón nắng, dây phơi."""
+        lane = [(-10, 830), (-10, 560), (150, 560), (150, 830)]
+        fill(g, L(lane), ['#fff2d0', '#e8d2a2'])
+        g.poly([(-10, 830), (-10, 640), (40, 660), (40, 810)], '#cdb88e', outline=False, shade_k=0)
+        rammed(g, cut(R(-500, 536, 2920, 340), L(lane)), earth, 'tường sân', 25)
+        for x in (-16, 156):
+            timber(g, [(x, 838), (x, 548)], 21, c=wood)
+        timber(g, [(-48, 552), (188, 552)], 22, c=wood)
+        thatch(g, [(-500, 486), (1580, 486), (1600, 548), (-500, 548)], '#a8946a', 'nóc tường', 3, 110)
+        fill(g, R(-500, 548, 2100, 46), [('#2a1c14', .42), ('#2a1c14', 0)])
+        warm(g, 70, 720, 380, '#fff0c4', .5)
+        falloff(g, 260, 700, 1300, '#30241f', .40, inner=.2)
+        for x, h, w in ((250, 74, 30), (324, 96, 38), (1010, 82, 34)):             # chum vại sát tường
+            contact(g, x, 846, w * 1.2, 7, .4)
+            fill(g, S([(x - w * .6, 844), (x - w, 844 - h * .5), (x - w * .66, 844 - h * .92), (x + w * .66, 844 - h * .92), (x + w, 844 - h * .5), (x + w * .6, 844)]), ['#9a8671', '#6c594a', '#42362e'], (x - w, 0), (x + w, 0))
+            g.ellipse(x, 844 - h * .94, w * .66, 6, '#2c231d', outline='#8f7b68', width=4, shade_k=0)
+
+    def tree(g):
+        """Cây hòe già giữa sân sau giếng."""
+        contact(g, 880, 856, 110, 12, .4)
+        bare_tree(g, 880, 856, 740, key='hòe', c='#75614d', w=50, spread=27, levels=7, lean=-4)
+        if xuan:
+            rnd = g.rng('lộc')
+            for _ in range(420):
+                a, d = rnd.uniform(0, math.tau), rnd.random() ** .5
+                g.ellipse(850 + 330 * d * math.cos(a), 330 + 210 * d * math.sin(a), rnd.uniform(3, 7), rnd.uniform(2, 4), rnd.choice(('#a9c06a', '#8fae58', '#c9d48a')), outline=False, shade_k=0, alpha=.85)
+
+    def house(g):
+        """Nhà hiên: vách trát, cửa chấn song gỗ, mái tranh chìa ra, nền cao một bậc."""
+        rammed(g, R(1180, 400, 1300, 470), shade(earth, .10), 'vách nhà', 60)
+        for x, w in ((1300, 150), (1660, 150), (2010, 150)):                        # cửa sổ song gỗ, cửa kéo màn cói
+            y0, y1 = (560, 720) if x != 1660 else (540, 838)
+            g.rect(x, y0, w, y1 - y0, '#33271f', outline=False, shade_k=0)
+            if x == 1660:
+                fill(g, R(x + 6, y0, w - 60, y1 - y0), ['#b89d6b', '#8d744a'])      # màn cói vén nửa
+                for i in range(12):
+                    g.line([(x + 6, y0 + 12 + i * 24), (x + w - 54, y0 + 14 + i * 24)], 3, '#6f5937', .5)
+            else:
+                for k in range(6):
+                    timber(g, [(x + 14 + k * 24.4, y0), (x + 14 + k * 24.4, y1)], 9, c=shade(wood, .1), grain=0)
+            for q in ([(x - 8, y0 - 6), (x + w + 8, y0 - 6)], [(x - 8, y1 + 4), (x + w + 8, y1 + 4)], [(x - 5, y0), (x - 5, y1)], [(x + w + 5, y0), (x + w + 5, y1)]):
+                timber(g, q, 14, c=wood)
+        for x in (1530, 1890, 2230):                                                # xâu ngũ cốc rỗng, giỏ treo vách
+            g.line([(x, 520), (x, 580)], 3, '#8d744a')
+            fill(g, S([(x - 30, 584), (x - 24, 632), (x + 24, 632), (x + 30, 584)]), ['#c4a872', '#8a6f42'])
+            for k in range(3):
+                g.line([(x - 27 + k, 596 + k * 12), (x + 27 - k, 596 + k * 12)], 2.4, '#6b5432', .6)
+        fill(g, R(1180, 400, 1300, 230), [('#23170f', .78), ('#23170f', 0)])
+        falloff(g, 1000, 760, 1400, '#2c201a', .52, inner=.2)
+        fill(g, L([(1140, 838), (2480, 838), (2480, 872), (1112, 872)]), [shade(earth, .24), shade(earth, .02)])       # nền hiên
+        fill(g, R(1112, 870, 1370, 28), [shade(earth, -.22), shade(earth, -.42)])
+        g.line([(1112, 871), (2480, 871)], 3, shade(earth, .5), .7)
+
+    def eave(g):
+        for x in (1190, 1580, 1960, 2340):
+            contact(g, x, 866, 32, 6, .45)
+            post(g, x, 420, 862, 27, '#8a6a4c', round_=True, base='#a89a82')
+        timber(g, [(1120, 424), (2480, 424)], 25, c='#7f6145')
+        for x in range(1130, 2480, 58):
+            timber(g, [(x, 418), (x - 22, 446)], 11, c='#94734f', grain=0)
+        thatch(g, [(1230, 40), (2560, 40), (2560, 436), (1060, 436)], '#b59c68', 'mái hiên', 8, 80)
+        rnd = g.rng('rủ')
+        for _ in range(210):
+            x = rnd.uniform(1062, 2480)
+            g.line([(x, 428), (x + rnd.uniform(-5, 5), 440 + rnd.uniform(4, 22))], 2.6, shade('#b59c68', rnd.uniform(-.4, .2)), .85)
+        falloff(g, 1000, 420, 1500, '#2c201a', .42, inner=.2)
+
+    def yard(g):
+        ground(g, 794, '#b19c76', pebbles=70, top='#c6b48e')
+        rnd = g.rng('sân')
+        for i in range(24):                                                       # đá lát quanh giếng, ướt nước
+            a = i / 24 * math.tau
+            x, y = 510 + 176 * math.cos(a) * rnd.uniform(.84, 1.1), 872 + 42 * math.sin(a) * rnd.uniform(.84, 1.1)
+            fill(g, S([(x - 30, y), (x - 18, y - 9), (x + 18, y - 9), (x + 30, y + 1), (x + 14, y + 9), (x - 20, y + 8)]), [shade('#9c9484', .16), shade('#9c9484', -.24)])
+        g.ellipse(690, 926, 120, 13, '#dfe6de', outline=False, shade_k=0, alpha=.6)
+        g.ellipse(660, 924, 60, 5, '#ffffff', outline=False, shade_k=0, alpha=.5)
+        fill(g, L([(-10, 830), (150, 830), (980, 1090), (420, 1160)]), [('#fff0c4', .55), ('#fff0c4', 0)], (0, 830), (300, 1130), blur=16)
+        shaft(g, [(-60, 520), (150, 560), (1180, 1010), (560, 1060)], '#ffeec2', .34, 26, (20, 540), (900, 1040))
+        falloff(g, 480, 850, 1650, '#2a1f1c', .48, inner=.25, sy=.5)
+        fade_top(g, 794, 846)
+
+    def well(g):
+        """Thành giếng gỗ xếp lồng, cột chạc và cần vọt đối trọng đá."""
+        x = 510
+        contact(g, 250, 868, 44, 8, .45)
+        timber(g, [(250, 868), (252, 556)], 27, 22, c='#84684a')
+        for k in (-1, 1):
+            timber(g, [(251, 580), (251 + k * 26, 520)], 15, c='#84684a')
+        contact(g, x, 884, 118, 12, .5)
+        g.poly([(x - 84, 800), (x + 84, 800), (x + 62, 782), (x - 62, 782)], '#1d1613', outline=False, shade_k=0)
+        for j in range(4):                                                        # thành giếng: xà chồng so le, đầu thò ra
+            y = 868 - j * 21
+            timber(g, [(x - 96 - (j % 2) * 12, y), (x + 96 + (j % 2) * 12, y)], 22, c=('#8f7151', '#7c6146')[j % 2])
+            for k in (-1, 1):
+                g.ellipse(x + k * (72 + (j % 2) * 4), y, 9, 9, '#a98a66', outline=False)
+                g.ellipse(x + k * (72 + (j % 2) * 4), y, 4, 4, '#6d5439', outline=False, shade_k=0)
+        for k in (-1, 1):
+            timber(g, [(x + k * 86, 806), (x + k * 60, 780)], 15, c='#7c6146')
+        timber(g, [(x - 66, 781), (x + 66, 781)], 12, c='#6d5439')
+        g.line([(x - 92, 794), (x + 92, 794)], 3, '#e3c79a', .7)
+
+    def sweep(g):
+        """Cần vọt nhún rất nhẹ, dây và gàu đung đưa."""
+        r = .8 * math.sin(g.t * .7)
+        with g.at(252, 540, rot=r):
+            g.limb([(-226, 142), (0, 0), (260, -164)], 25, 11, '#94744f')
+            for k in (-9, 0, 9):
+                g.line([(k, -13), (k + 7, 13)], 4, '#cdb27e')
+            g.ellipse(-206, 160, 40, 33, '#8d8778')
+            g.line([(-232, 142), (-180, 178)], 5, '#cdb27e')
+            g.line([(-180, 138), (-232, 180)], 5, '#cdb27e')
+        tip = 252 + 260 * math.cos(math.radians(r)) + 164 * math.sin(math.radians(r)), 540 - 164 * math.cos(math.radians(r)) + 260 * math.sin(math.radians(r))
+        if gau:
+            q = 5 * math.sin(g.t * .9 + 1)
+            y = tip[1] + 290
+            g.line([tip, (tip[0] + q, y)], 4, '#a98f5e')
+            with g.at(tip[0] + q, y, rot=q * .8):
+                g.curve([(-26, 26), (0, 0), (26, 26)], 4, '#5f4a33')
+                g.poly([(-30, 24), (30, 24), (22, 72), (-22, 72)], '#a27e55')
+                for k in (36, 58):
+                    g.line([(-27 + (k - 24) * .16, k), (27 - (k - 24) * .16, k)], 4, '#5f4a33')
+                g.ellipse(0, 24, 30, 6, '#cfdcd6')
+
+    def cloth(g):
+        """Hai tấm vải gai phơi giữa cây và cột hiên."""
+        a, c = (900, 606), (1186, 560)
+        g.curve([a, (1040, 606), c], 2.6, '#7d6a4e')
+        for u, w, h, col in ((.26, 74, 118, '#d6cbb0'), (.62, 92, 140, '#a9b0a2')):
+            x, y = lerp(a[0], c[0], u), lerp(a[1], c[1], u) + 20 * 4 * u * (1 - u) * .5
+            q = 6 * math.sin(g.t * 1.1 + u * 7)
+            fill(g, L([(x - w / 2, y), (x, y + 3), (x + w / 2, y - 6), (x + w / 2 + q * .4, y + h * .5), (x + w / 2 + q, y + h), (x + q * .6, y + h - 7), (x - w / 2 + q, y + h + 3), (x - w / 2 + q * .4, y + h * .5)]), [shade(col, .1), shade(col, -.16)])
+            g.line([(x - 6, y + 10), (x - 6 + q * .7, y + h - 10)], 3, shade(col, -.25), .6)
+
+    def fog(g):
+        drift(g, 770, 80, '#fbf5e6', .42 * suong, 6, 8.)
+
+    def near(g):
+        fill(g, L([(-700, -300), (-120, -300), (-190, 60), (-700, 120)]), [_front('#a08a5e'), _front('#7d6943')])
+        g.limb([(-290, -300), (-280, 1400)], 90, 96, _front('#8a6a4c'), outline=False)
+        for x, y, w, h in ((2230, 1230, 150, 330), (2010, 1330, 110, 200)):
+            fill(g, S([(x - w * .6, y + h * .5), (x - w, y), (x - w * .5, y - h * .46), (x + w * .5, y - h * .46), (x + w, y), (x + w * .6, y + h * .5)]), [_front('#9a8671'), _front('#4d4036')], (x - w, 0), (x + w, 0))
+
+    b.layer(.08, sky)
+    b.layer(.26, far)
+    b.layer(.74, back)
+    if suong > 0:
+        b.layer(.76, fog, live=True)
+    b.layer(.86, tree)
+    b.layer(1., yard)
+    b.layer(1., house)
+    b.layer(1., cloth, live=True)
+    b.layer(1., eave)
+    b.layer(1., well)
+    b.layer(1., sweep, live=True)
+    b.layer(1.55, near, blur=10)
+    b.light(70, 640, 560, '#ffe4a6', .62, depth=.74)
+    b.light(560, 820, 760, '#ffeabc', .30)
+
+
+@asset('HC-BG-016', 'Mái hiên bếp cháo', era='CQ', basis='bếp đất đắp và nồi gốm đáy tròn thời Chiến Quốc; việc phát cháo khi thành bị vây dựng khái quát', look='cq_som_mai')
+def bep_chao(b, lua=True, hoi=True, tuyet=False):
+    """Đứng trong lán nhìn ra phố: mép mái rạ chạy suốt phía trên, hai cột chia khung, phố sớm mù sáng phía sau.
+    Bếp đất hai nồi đứng TRƯỚC người nấu ('noi', chỉ thấy từ hông trở lên); 'hang' là đầu hàng người bên phải bếp, chỗ rộng tới x=2100."""
+    b.floor = 890
+    b.mark('noi', 420, 852)
+    b.mark('hang', 1180)
+    earth, wood = '#b39a72', '#76593f'
+
+    def sky(g):
+        g.vgrad(-500, -300, 2920, 1300, ['#b3c0c4', '#dcdccb', '#f7ebcd', '#f3e4c2'], [0, .35, .62, 1.])
+        g.glow(1420, 430, 760, '#fff4d4', .9)
+
+    def across(g):
+        """Dãy nhà bên kia phố trong mù."""
+        for i, (x, w, y, t) in enumerate(((-420, 520, 470, 0), (160, 440, 500, 1), (900, 420, 486, 0), (1640, 460, 474, 1), (2130, 420, 500, 0))):
+            rammed(g, R(x + 30, y, w - 60, 260), '#c4b38e', f'nhà{i}', 24)
+            g.rect(x + w * .42, y + 70, 70, 190, '#8f7f66', outline=False, shade_k=0)
+            for k in range(2):
+                g.rect(x + w * (.18 + .5 * k), y + 84, 48, 52, '#97876d', outline=False, shade_k=0)
+            q = [(x + 60, y - 120), (x + w - 60, y - 120), (x + w, y + 14), (x, y + 14)]
+            tiles(g, q, 26, 5, '#a8a497', f'mái{i}') if t else thatch(g, q, '#bda97c', f'mái{i}', 5, 46)
+            if tuyet:
+                snow_line(g, [(x + 62, y - 100), (x + w - 62, y - 100)], 20, key=f'nóc{i}')
+        for x in (700, 1420):
+            bare_tree(g, x, 740, 360, key=f'phố{x}', c='#9c8d78', w=16, spread=25, levels=6)
+        fill(g, R(-500, 730, 2920, 700), ['#d2c29b', '#bda984'] if not tuyet else ['#e6e6e0', '#cbc8bc'])
+        mist(g, 700, 90, '#fbf4e0', .85)
+
+    def street(g):
+        """Mép phố: rãnh nước, xe cút kít dựng, sọt không."""
+        fill(g, R(-500, 776, 2920, 120), ['#bfab82', '#a8946c'])
+        tex(g, R(-500, 776, 2920, 120), 'dat', 1.3, .3, 'Overlay', sx=2.4)
+        fill(g, R(-500, 822, 2920, 9), ['#7b6a4e', '#8f7c5a'])
+        x, y = 1900, 806                                                          # xe cút kít một bánh
+        contact(g, x, y + 4, 120, 9, .4)
+        g.c.drawPath(O(x - 60, y - 36, 38, 38), g.stroke_paint('#6d543b', 9))
+        for a in range(0, 180, 45):
+            r = math.radians(a)
+            g.line([(x - 60 - 34 * math.cos(r), y - 36 - 34 * math.sin(r)), (x - 60 + 34 * math.cos(r), y - 36 + 34 * math.sin(r))], 5, '#80664a')
+        timber(g, [(x - 74, y - 40), (x + 128, y - 74)], 12, c='#80664a')
+        timber(g, [(x + 52, y - 60), (x + 62, y)], 10, c='#80664a')
+        for k in range(4):
+            fill(g, S([(x - 20 + k * 3, y - 62 - k * 17), (x + 60 - k * 2, y - 72 - k * 17), (x + 58 - k * 2, y - 58 - k * 17), (x - 22 + k * 3, y - 48 - k * 17)]), ['#bfa871', '#8f7a4c'])
+        falloff(g, 1300, 780, 1500, '#3a2c20', .30, inner=.3)
+
+    def roof(g):
+        """Mặt dưới mái rạ, xà, cột, đồ treo: khung tối quanh phố sáng."""
+        under = L([(-500, -300), (2420, -300), (2420, 236), (-500, 236)])
+        fill(g, under, ['#2c211a', '#5b4631'])
+        g.c.save()
+        g.c.clipPath(under)
+        for x in range(-900, 2900, 104):                                          # rui chạy về điểm tụ xa
+            timber(g, [(960 + (x - 960) * 1.5, -300), (x, 236)], 17, 13, c='#6d5239')
+        for y in (-120, 40, 160):
+            g.line([(-500, y), (2420, y)], 9, '#7d6244', .7)
+        rnd = g.rng('rạ dưới')
+        for _ in range(420):
+            x, y = rnd.uniform(-500, 2420), rnd.uniform(-200, 236)
+            g.line([(x, y), (x + rnd.uniform(-7, 7), y + rnd.uniform(14, 40))], 2.4, rnd.choice(('#8a704a', '#6d5638', '#a68a5c')), .5)
+        g.c.restore()
+        timber(g, [(-500, 244), (2420, 244)], 34, c=wood)
+        for _ in range(460):                                                      # mép rạ rủ, bắt sáng ngược
+            x, h = rnd.uniform(-500, 2420), rnd.uniform(10, 46)
+            g.line([(x, 256), (x + rnd.uniform(-6, 6), 262 + h)], rnd.uniform(1.8, 3.6), rnd.choice(('#c9ad72', '#a08550', '#e6cf98')), .85)
+        for x in (840, 1560, 2260, -300):
+            contact(g, x, 884, 46, 8, .45)
+            post(g, x, 232, 878, 36, wood, round_=True, base='#8f836e')
+            for k in (-1, 1):
+                timber(g, [(x, 330), (x + k * 80, 250)], 14, c=shade(wood, -.1))
+        for i, x in enumerate((930, 985, 1046, 1100)):                            # muôi, rá, bó hành khô treo xà
+            g.line([(x, 262), (x, 312 + i * 7)], 3, '#a08550')
+            if i == 0:
+                g.line([(x, 312), (x, 372)], 6, '#8d6d49')
+                g.ellipse(x, 384, 17, 14, '#a5825a', outline=False)
+            elif i == 2:
+                fill(g, O(x, 356, 34, 32), ['#c4a872', '#8a6f42'])
+                for k in range(-2, 3):
+                    g.line([(x - 30, 356 + k * 11), (x + 30, 356 + k * 11)], 2, '#6b5432', .6)
+            else:
+                for k in range(-2, 3):
+                    g.curve([(x, 318 + i * 7), (x + k * 5, 346 + i * 7), (x + k * 8, 380 + i * 7)], 5, ('#b7a26a', '#97834f')[k % 2])
+        falloff(g, 1240, 560, 1450, '#1d130e', .46, inner=.3)
+        warm(g, 480, 420, 520, '#ffb866', .22)
+
+    def floor(g):
+        ground(g, 836, '#a18a64', pebbles=50, top='#b9a47c')
+        fill(g, L([(870, 844), (2300, 844), (1960, 1120), (640, 1120)]), [('#fff2cf', .50), ('#fff2cf', 0)], (0, 844), (0, 1110), blur=14)       # sáng phố hắt vào
+        for x in (1560, 840):
+            fill(g, L([(x - 22, 880), (x + 22, 880), (x - 90, 1130), (x - 170, 1130)]), [('#2a1c14', .45), ('#2a1c14', 0)], (0, 880), (0, 1130), blur=9)
+        rnd = g.rng('rơm sàn')
+        for _ in range(110):
+            x, y = rnd.uniform(-300, 2300), rnd.uniform(868, 1130)
+            g.line([(x, y), (x + rnd.uniform(-22, 22), y + rnd.uniform(-5, 5))], 2.6, rnd.choice(('#d6bd80', '#b99e63')), .7)
+        falloff(g, 1300, 850, 1500, '#1f150f', .60, inner=.22, sy=.5)
+        fade_top(g, 836, 872)
+
+    def stove(g):
+        """Bếp đất dài đứng trước người nấu, hai nồi gốm, chồng bát gỗ, củi."""
+        contact(g, 400, 948, 440, 16, .6)
+        top = L([(20, 792), (770, 792), (792, 816), (-6, 816)])
+        body = L([(-2, 814), (-10, 870), (-18, 944), (812, 944), (802, 870), (788, 814)])
+        fill(g, body, [_front('#8a7052'), _front('#4c3a28')])
+        tex(g, body, 'dat', 1.2, .5, 'Overlay')
+        fill(g, top, [_front('#9c8262'), _front('#86694a')])
+        for x in (222, 560):                                                      # cửa lò
+            fill(g, S([(x - 50, 944), (x - 52, 892), (x, 862), (x + 52, 892), (x + 50, 944)]), ['#2a130a', _front('#a03e12')] if lua else ['#160d09', '#2a1c14'])
+            soft(g, S([(x - 40, 866), (x, 836), (x + 40, 866)]), '#17100c', .55, 9)
+        for x, r, h in ((222, 104, 92), (560, 94, 84)):                            # nồi gốm vai tròn đặt lút miệng lò
+            q = S([(x - r * .74, 800 - h), (x - r, 800 - h * .62), (x - r * .9, 800 - h * .16), (x - r * .5, 806), (x + r * .5, 806), (x + r * .9, 800 - h * .16), (x + r, 800 - h * .62), (x + r * .74, 800 - h)])
+            fill(g, q, [_front('#a08874'), _front('#7a624f'), _front('#382a22')], (x - r, 0), (x + r, 0))
+            g.curve([(x - r * .97, 800 - h * .56), (x, 800 - h * .40), (x + r * .97, 800 - h * .56)], 3, _front('#4d3c30'), .7)
+            g.ellipse(x, 800 - h, r * .76, 14, _front('#9b8f74'), outline=_front('#7d6655'), width=8, shade_k=0)
+        g.limb([(262, 716), (330, 620)], 9, 9, _front('#8d6d49'), outline=False)      # muôi gác trong nồi
+        for i in range(7):                                                        # bát gỗ úp chồng
+            y = 798 - i * 11
+            fill(g, S([(690, y), (697, y - 17), (743, y - 17), (750, y)]), [_front('#96734e'), _front('#573e28')])
+        rnd = g.rng('củi')
+        for i in range(8):
+            x, y = 344 + rnd.uniform(0, 70), 936 - (i // 4) * 15
+            g.limb([(x - 40, y + rnd.uniform(-4, 4)), (x + 48, y + rnd.uniform(-4, 4))], 15, 13, _front(rnd.choice(('#7d6246', '#6a5139', '#8f7352'))), outline=False)
+        if lua:
+            warm(g, 222, 930, 150, '#ff8a36', .75)
+            warm(g, 560, 930, 150, '#ff8a36', .75)
+
+    def fire(g):
+        for x, k in ((204, 0), (240, 2.1), (222, 3.3), (542, 4), (578, 1.2), (560, 5.1)):
+            flame(g, x, 946, 58 if k in (3.3, 5.1) else 40, phase=k, sp=8 + k * .4)
+
+    def vapor(g):
+        keep, g.tint = g.tint, None                                              # lớp trước nhân vật bị lõi làm tối; hơi nước thì phải sáng
+        for x, y, w, k in ((222, 700, 104, 'nồi lớn'), (560, 712, 90, 'nồi nhỏ')):
+            steam(g, x, y, 470, w, '#f6ecd6', .42, 6, .13, k, 56.)
+        g.tint = keep
+
+    def near(g):
+        """Mép cột và chồng sọt mờ sát máy bên phải."""
+        g.limb([(2330, -300), (2340, 1400)], 150, 150, _front('#6a5039'), outline=False)
+        fill(g, L([(-700, 1230), (2500, 1300), (2500, 1420), (-700, 1420)]), [_front('#5c4632'), _front('#3b2c1f')])
+
+    b.layer(.10, sky)
+    b.layer(.40, across)
+    b.layer(.78, street)
+    b.layer(1., floor)
+    b.layer(1., roof)
+    b.layer(1.02, stove)
+    if lua:
+        b.layer(1.02, fire, live=True)
+        b.light(390, 900, 420, '#ff8f3c', .46, flicker=.24, depth=1.)
+    if hoi and lua:
+        b.layer(1.02, vapor, live=True)
+    b.layer(1.6, near, blur=11)
+    b.light(1420, 520, 760, '#fff2d0', .34, depth=.40)
+    b.light(1300, 760, 700, '#fff0cc', .18)
+
+
 @asset('HC-BG-017', 'Trong nhà bà Lựu, bếp nhỏ, chiếu', era='CQ', basis='nhà dân tường đất mái tranh, bếp đất, chiếu cói, mâm thấp; dựng khái quát theo mô hình nhà gốm Chiến Quốc–Hán', look='cq_dem_vay')
 def nha_ba_luu(b, den=True, mam=True, ngua=False):
     """Gian nhà một mái dốc thấp dần về trái, một cửa sổ song gỗ, đèn đĩa trong hốc tường, bếp đất góc phải.
@@ -1809,3 +2965,205 @@ def nha_ba_luu(b, den=True, mam=True, ngua=False):
     b.light(1480, 850, 330, '#ff8a3a', .62, flicker=.30)
     b.light(570, 560, 420, '#8fa8ff', .20, depth=.82)
     b.layer(1.5, near, blur=9)
+
+
+@asset('HC-BG-018', 'Cổng thành sáng sau vòng vây, đường dài', era='CQ', basis='tường thành đất nện, cổng khung gỗ trần phẳng (chưa có vòm gạch) thời Chiến Quốc; Hàm Đan 257 TCN dựng khái quát', look='cq_ngay_gio')
+def cong_thanh(b, mo=True, xuan=False, tan_tich=True):
+    """Đứng ngoài thành: tường thành chạy chéo từ sát máy bên trái về chân trời bên phải, cổng gỗ mở ở quãng giữa trái, đường đất dài uốn ra xa trong nắng sớm.
+    'cong' là trước cửa thành, 'duong' là trên đường nhìn ra xa; khoảng giữa rộng cho đám đông. mo: cánh cổng mở; xuan: cỏ non, liễu nảy lộc; tan_tich: rào gỗ, bánh xe bỏ lại."""
+    b.floor = 892
+    b.mark('cong', 640, 868)
+    b.mark('duong', 1440)
+    P = Persp(1560, 540, 900)
+    earth, wood = '#b79c72', '#76573c'
+    W = -1500                                                                     # mặt ngoài tường thành
+
+    def sky(g):
+        g.vgrad(-500, -300, 2920, 1000, ['#8fb0c4', '#c3d3d0', '#f6e3b8', '#f8dda6'], [0, .46, .84, 1.])
+        g.glow(1560, 510, 900, '#ffedbe', 1.)
+        g.ellipse(1560, 486, 40, 40, '#fffaea', outline=False, shade_k=0)
+        smoke_tex(g, R(-500, -300, 2920, 820), '#fff6e0', .5, 3.2, sx=3.6)
+
+    def hills(g):
+        g.poly([(-500, 556), (500, 540), (900, 506), (1240, 530), (1520, 516), (1880, 488), (2160, 520), (2420, 500), (2420, 640), (-500, 640)], '#b3bdb4', outline=False, shade_k=0)
+        g.poly([(-500, 576), (900, 560), (1300, 548), (1900, 556), (2420, 540), (2420, 660), (-500, 660)], '#a8ad95', outline=False, shade_k=0)
+        fill(g, L([(1548, 572), (1572, 572), (1640, 640), (1512, 640)]), ['#f3e2b6', '#dcc592'])
+        for i in range(16):                                                       # hàng liễu xa
+            x = 900 + i * 96 + (i * 29 % 40)
+            if abs(x - 1560) > 70:
+                soft(g, O(x, 556, 20 + (i * 7 % 12), 22 + (i * 5 % 10)), '#8f9a7c' if xuan else '#9c957f', .8, 3)
+        mist(g, 590, 60, '#fff2d2', .85)
+
+    def fields(g):
+        """Đồng bỏ hoang, đường dài uốn, dấu trại cũ."""
+        fill(g, L([(-500, 612), (2420, 600), (2420, 900), (-500, 900)]), ['#c2bb8c', '#a99b6c'] if xuan else ['#cfc095', '#ae9a6e'])
+        tex(g, R(-500, 600, 2920, 300), 'dat', 1.5, .28, 'Overlay', sx=4)
+        fill(g, S([(1500, 612), (1640, 612), (1700, 660), (1620, 706), (1560, 760), (1700, 900), (1150, 900), (1360, 760), (1500, 700), (1560, 660)]), ['#efdcae', '#cdb684'])
+        rnd = g.rng('luống')
+        for j in range(8):
+            y = 640 + j * j * 3.2
+            g.line([(1760 + j * 8, y), (2420, y - 5)], 1.6 + j * .3, '#8f8056', .5)
+            g.line([(700, y), (1330 - j * 14, y - 2)], 1.6 + j * .3, '#8f8056', .4)
+        for x, y, h in ((1790, 690, 210), (2090, 720, 300)):
+            bare_tree(g, x, y, h, key=f'liễu{x}', c='#7d6c54', w=h * .055, spread=24, levels=6)
+            if xuan:
+                for _ in range(90):
+                    a, d = rnd.uniform(0, math.tau), rnd.random() ** .5
+                    g.ellipse(x + h * .42 * d * math.cos(a), y - h * .72 + h * .30 * d * math.sin(a), 3.4, 2.4, rnd.choice(('#a9c06a', '#c9d48a')), outline=False, shade_k=0, alpha=.85)
+        if tan_tich:                                                              # nền lều cũ, cọc rào gãy
+            for x, y in ((1900, 742), (2230, 700), (2330, 770)):
+                g.ellipse(x, y, 60, 9, '#8d7c56', outline=False, shade_k=0, alpha=.6)
+                for k in range(4):
+                    timber(g, [(x - 40 + k * 26, y + 4), (x - 46 + k * 26 + rnd.uniform(-12, 12), y - rnd.uniform(20, 52))], 6, c='#7a6548', grain=0)
+        falloff(g, 1560, 640, 1500, '#4a3a2c', .30, inner=.3)
+
+    def ground_(g):
+        """Mặt đất trước thành: đường từ cổng nhập vào đường lớn."""
+        ground(g, 742, '#b49d72', pebbles=110, top='#c9b588')
+        fill(g, L([(1500, 742), (1610, 742), (1660, 900), (1500, 1400), (240, 1400), (820, 1000), (420, 930), (300, 838), (720, 762), (1180, 800)]), [('#ecd8a8', .75), ('#c9ae78', .65)], (0, 742), (0, 1200), blur=9)
+        for d in (-1, 0, 1, 2):                                                   # vệt bánh xe dài
+            g.curve([(1560 + d * 9, 744), (1500 + d * 34, 850), (1260 + d * 90, 1010), (800 + d * 170, 1390)], 6 + abs(d), '#8a7148', .30, blur=2)
+        rnd = g.rng('dấu chân')
+        for _ in range(130):
+            u = rnd.random()
+            x, y = lerp(500, 1480, u) + rnd.gauss(0, 60), 880 + rnd.uniform(-20, 120)
+            g.ellipse(x, y, rnd.uniform(5, 11), rnd.uniform(2, 3.4), '#7d6540', outline=False, shade_k=0, alpha=.22)
+        for j in range(4):
+            grass(g, 1700, 2420, 780 + j * 60, 18 + j * 7, '#a3a862' if xuan else '#b5a266', f'cỏ đường{j}', 60, 2.4)
+        fill(g, L([(-500, 1390), (-500, 860), (300, 838), (700, 762), (900, 742), (760, 860), (300, 1080), (0, 1390)]), [('#3a2c26', .30), ('#3a2c26', .10)], blur=14)      # bóng tường
+        pool(g, 1500, 850, 760, 90, '#ffedbe', .42)
+        falloff(g, 1360, 860, 1700, '#35271f', .44, inner=.25, sy=.5)
+        fade_top(g, 742, 800)
+
+    def inside(g):
+        """Phố trong thành nhìn qua lòng cổng."""
+        g.vgrad(200, 300, 620, 620, ['#fff3d2', '#f2dcaa', '#d9c08a'], [0, .5, 1.])
+        for x, w, y, c in ((250, 190, 560, '#b7a071'), (420, 170, 578, '#a8925f')):
+            rammed(g, R(x + 14, y, w - 28, 120), '#cdb688', f'trong{x}', 18)
+            g.rect(x + w * .42, y + 34, 30, 90, '#8d7853', outline=False, shade_k=0)
+            thatch(g, [(x + 34, y - 66), (x + w - 34, y - 66), (x + w, y + 6), (x, y + 6)], c, f'trong mái{x}', 4, 26)
+        g.poly([(200, 668), (800, 668), (800, 900), (200, 900)], '#dcc48e', outline=False, shade_k=0)
+        tex(g, R(200, 668, 600, 232), 'dat', 1.2, .35, 'Overlay')
+        mist(g, 650, 34, '#fff2d0', .45, 'mù phố', x0=200, x1=800)
+        for x, h in ((352, 74), (384, 78), (420, 58)):                             # vài bóng người đi vào thành
+            soft(g, O(x + 2, 706, 20, 4), '#5a4630', .4, 3)
+            g.poly([(x - 6, 706 - h * .74), (x + 6, 706 - h * .74), (x + 11, 706), (x - 10, 706)], '#7d6748', outline=False, shade_k=0)
+            g.ellipse(x, 706 - h * .87, 8, 9, '#7d6748', outline=False, shade_k=0)
+
+    def wall(g):
+        """Tường thành theo phối cảnh: gần thì vượt mép khung, xa thì chìm vào chân trời."""
+        H, s0, s1 = 1250, .035, 1.75
+        ga, gb, GH = .55, .86, 620                                                # cổng nằm giữa hai độ sâu này
+        TH = 380                                                                  # bề dày tường
+        fill(g, L([P(W, 0, s0), P(W, 0, s1), P(W + 420, 0, s1), P(W + 260, 0, s0)]), [('#3a2c26', .55), ('#3a2c26', 0)], P(W, 0, 1.), P(W + 380, 0, 1.12), blur=6)
+        face = L(P.quad(W, W, 0, H, s0, s1))
+        gate = L(P.quad(W, W, 0, GH, ga, gb))
+        g.c.save()
+        g.c.clipPath(gate, skia.ClipOp.kIntersect, True)
+        inside(g)
+        x0, y0 = P(W, 0, ga)
+        x1, yt = P(W - TH, GH, ga)
+        rammed(g, R(x1, yt, x0 - x1, y0 - yt), shade(earth, -.18), 'má cổng', 18)
+        q = [(x1 + 10, y0), (x1 + 10, yt + 14), (x0 - 26, yt + 14), (x0 - 26, y0)]
+        if mo:                                                                    # cánh cổng mở vào trong, gập sát má tường
+            leaf_(g, q, 6)
+        fill(g, R(x1, yt, x0 - x1, y0 - yt), [('#2a1c14', .55), ('#2a1c14', .12)], (x0, 0), (x1, 0))
+        g.c.drawPath(L([P(W, GH, ga), P(W, GH, gb), P(W - TH, GH, gb), P(W - TH, GH, ga)]), g.paint('#38281c'))
+        for s in P.depth(ga, gb, 5):                                              # xà trần lòng cổng
+            timber(g, [P(W, GH, s), P(W - TH, GH, s)], 15 * s + 4, c=shade(wood, -.15))
+        if not mo:
+            m = (ga * gb) ** .5
+            leaf_(g, P.quad(W, W, 0, GH, ga, m), 6)
+            leaf_(g, P.quad(W, W, 0, GH, m, gb), 6)
+        g.c.restore()
+        solid = cut(face, gate)
+        rammed(g, solid, earth, 'mặt thành', 34)
+        g.c.save()
+        g.c.clipPath(solid, skia.ClipOp.kIntersect, True)
+        fill(g, face, [('#4a372a', .56), ('#4a372a', .20), ('#ffe9b8', .10), ('#ffe9b8', .55)], (0, 0), (1500, 0))
+        for k in range(1, 31):                                                    # lớp nện chạy về điểm tụ
+            g.line([P(W, H * k / 31, s0), P(W, H * k / 31, s1)], 2.4, '#7d6542', .30)
+        for s in P.depth(.2, 1.7, 13):                                            # hàng lỗ giàn giáo
+            for y in (300, 700, 1040):
+                if y == 300 and ga * .9 < s < gb * 1.1:
+                    continue
+                g.ellipse(*P(W, y, s), 7 * s + 1, 8 * s + 1, '#4d3a28', outline=False, shade_k=0, alpha=.7)
+        rnd = g.rng('sẹo')
+        for _ in range(20):                                                       # vết lở sau vòng vây
+            s, y = rnd.uniform(.25, 1.5), rnd.uniform(660, 1200) if rnd.random() < .7 else rnd.uniform(40, 200)
+            x, yy = P(W, y, s)
+            z = rnd.uniform(20, 60) * s
+            fill(g, S([(x - z, yy), (x - z * .3, yy - z * .8), (x + z * .7, yy - z * .5), (x + z, yy + z * .3), (x + z * .1, yy + z * .7)]), [shade(earth, -.34), shade(earth, .08)], a=.6)
+        g.c.restore()
+        for s in P.depth(.05, .9, 40):                                              # răng tường
+            g.poly(P.quad(W, W, H - 3, H + 96, s, 1 / (1 / s - .25)), shade(earth, .10 - .2 * clamp((s - .4) / .6)), outline=False, shade_k=0)
+        for s, w in ((ga, 26), (gb, 42)):                                          # khung cổng gỗ
+            a, c = P(W, 0, s), P(W, GH + 14, s)
+            contact(g, a[0], a[1] + 4, w * 1.3, 6, .5)
+            timber(g, [(a[0], a[1] + 4), c], w, c=wood)
+        timber(g, [P(W, GH + 20, ga * .93), P(W, GH + 20, gb * 1.06)], 34, 54, c=shade(wood, .06))
+        timber(g, [P(W, GH + 86, ga * .93), P(W, GH + 86, gb * 1.06)], 20, 32, c=shade(wood, -.05))
+        for s in P.depth(ga, gb, 7):                                              # đầu xà tròn giữa hai thanh ngang
+            x, y = P(W, GH + 54, s)
+            g.ellipse(x, y, 17 * s, 17 * s, '#9c7650', outline=False)
+            g.ellipse(x, y, 8 * s, 8 * s, '#5f452f', outline=False, shade_k=0)
+        x, y = P(W, H, .262)                                                       # chòi canh nhỏ trên tường phía xa
+        for k in (-40, 0, 40):
+            timber(g, [(x + k, y + 6 + k * .55), (x + k * .92, y - 92)], 8, c='#8d7354', grain=0)
+        g.poly([(x - 48, y - 46), (x + 46, y - 34), (x + 46, y - 6), (x - 48, y - 20)], '#917859', outline=False, shade_k=0)
+        tiles(g, [(x - 26, y - 142), (x + 26, y - 142), (x + 68, y - 86), (x - 68, y - 86)], 13, 3, '#97917f', 'chòi xa')
+        timber(g, [(x - 34, y - 145), (x + 34, y - 145)], 9, c='#8a8473')
+
+    def leaf_(g, q, n):
+        fill(g, L(q), [shade(wood, .22), shade(wood, -.12)])
+        for i in range(n + 1):
+            u = i / n
+            g.line([(lerp(q[0][0], q[3][0], u), lerp(q[0][1], q[3][1], u)), (lerp(q[1][0], q[2][0], u), lerp(q[1][1], q[2][1], u))], 3, shade(wood, -.5), .8)
+        for v in (.12, .37, .63, .88):
+            a = lerp(q[0][0], q[1][0], v), lerp(q[0][1], q[1][1], v)
+            c = lerp(q[3][0], q[2][0], v), lerp(q[3][1], q[2][1], v)
+            timber(g, [a, c], 13, 15, c=shade(wood, -.05))
+            for i in range(1, n):
+                g.ellipse(lerp(a[0], c[0], i / n), lerp(a[1], c[1], i / n), 4, 4, '#c4a668', outline=False)
+
+    def relics(g):
+        """Bánh xe và cọc rào bỏ lại bên đường."""
+        x, y = 1830, 852
+        contact(g, x, y + 4, 90, 9, .4)
+        g.c.drawPath(O(x, y - 58, 60, 62), g.stroke_paint('#6d543b', 13))
+        for a in range(0, 180, 30):
+            r = math.radians(a + 8)
+            g.line([(x - 54 * math.cos(r), y - 58 - 56 * math.sin(r)), (x + 54 * math.cos(r), y - 58 + 56 * math.sin(r))], 6, '#80664a')
+        g.ellipse(x, y - 58, 13, 13, '#8f7352', outline=False)
+        for k, (dx, h) in enumerate(((120, 120), (168, 84), (214, 132))):
+            timber(g, [(x + dx, y + 6), (x + dx + 30 - k * 24, y - h)], 15, 11, c='#7d6246')
+        rope(g, (x + 132, y - 60), (x + 218, y - 70), 5, '#b39d72', 20)
+
+    def dust(g):
+        rnd = g.rng('bụi nắng')
+        for i in range(22):
+            x = (rnd.uniform(900, 2100) + g.t * rnd.uniform(6, 16)) % 2400
+            y = rnd.uniform(520, 860) + 9 * math.sin(g.t * .6 + i)
+            g.ellipse(x, y, 2.4, 2.4, '#fff4d0', outline=False, shade_k=0, alpha=.35 + .3 * math.sin(g.t * .9 + i * 2))
+
+    def fog(g):
+        drift(g, 680, 60, '#fff3d4', .42, 6, 8., 'sương đồng', 440)
+
+    def near(g):
+        for i in range(70):
+            q = g.rng(f'cỏ gần{i}')
+            x = q.choice((q.uniform(-500, 500), q.uniform(1700, 2420)))
+            g.curve([(x, 1400), (x + q.uniform(-20, 20), 1230), (x + q.uniform(-80, 80), q.uniform(1040, 1160))], 11, _front('#b9b070' if xuan else '#c2ad72'), .85)
+
+    b.layer(.06, sky)
+    b.layer(.22, hills)
+    b.layer(.72, fields)
+    b.layer(.74, fog, live=True)
+    b.layer(1., ground_)
+    b.layer(1., wall)
+    if tan_tich:
+        b.layer(1., relics)
+    b.layer(1., dust, live=True)
+    b.layer(1.7, near, blur=11)
+    b.light(1560, 500, 700, '#ffe3a4', .58, depth=.10)
+    b.light(1400, 800, 800, '#ffedc4', .22)
