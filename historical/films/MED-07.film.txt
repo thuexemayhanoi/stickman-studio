@@ -1,0 +1,255 @@
+# MED-07 | Thư vỏ bạch dương
+@logline: Hai đứa trẻ nhặt được một mảnh thư vỏ bạch dương bị xé, tưởng là thư tình. Mỗi mảnh tìm thêm lại biến bức thư thành một chuyện khác, và cả phố lần lượt nhận tội thay cho người viết.
+@period: Khoảng năm 1100
+@place: Novgorod, bên sông Volkhov
+@premise: Ở phố thợ da, ai cũng học chữ với bà Marfa nên cả phố viết cùng một nét, không ai nhận ra chữ của ai. Lada và Oleg đi tìm người viết và người xé.
+@conflict: Bà Marfa và con gái Vera sống chung một nhà mà chín năm không nói với nhau, chỉ nhắn qua Lada. Một mảnh thư rơi vào tay lão buôn da Fyodor và trở thành bằng chứng đòi nợ nhà Oleg.
+@twist: Bà Marfa viết lời xin lỗi con gái vì tin chắc con không biết chữ. Nhưng người không biết chữ thì không xé thư. Vera đã học lỏm từ phía bên kia bàn, đọc ngược, và chín năm nay vẫn dệt câu trả lời lên chiếc đai mẹ đeo.
+@theme: Có hai người viết cho nhau những điều chắc chắn người kia không đọc được.
+@fiction: Có thật: hơn một nghìn thư khắc trên vỏ bạch dương ở Novgorod, do cả phụ nữ và trẻ em viết, nội dung nợ nần, kiện cáo, chuyện nhà, có bài tập của cậu bé Onfim, và có một bức thư tình khoảng chín trăm năm tuổi bị xé rồi vứt đi. Bức thư trong phim là hư cấu hoàn toàn, chỉ lấy cảm hứng từ việc ấy, không trích lại nguyên văn thư nào. Hư cấu: Marfa, Vera, Lada, Oleg, Fyodor, Ilya, phiên phân xử và mọi lời thoại.
+@char: Lada | cháu gái, 9 tuổi, người đưa lời cho cả nhà | tóc bện, ủng to, chạy lạch bạch | trẻ em, nhanh, lý sự
+@char: Oleg | con trai thợ thuộc da, 10 tuổi | gầy, mũ sụp che mắt, hay giơ tay xin nói | trẻ em, nghiêm trọng hóa mọi chuyện
+@char: Bà Marfa | bà ngoại, 61 tuổi, dạy cả phố biết chữ | thấp chắc, đai lưng dệt hoa, que xương cài tóc | nữ già, rành rọt, ngang
+@char: Vera | mẹ Lada, 30 tuổi, thợ dệt | lưng thẳng, tay không bao giờ nghỉ, quay mặt vào khung cửi | nữ, ít lời, sắc
+@char: Fyodor | lão buôn da, 52 tuổi | bụng to, áo lông, túi da đầy thư nợ | nam trung niên, oang oang, dễ xấu hổ
+@char: Ông lái đò | người già ở bến Volkhov, 70 tuổi | râu dài, sào chống ngang vai | nam già, rè rè
+@source: S1 | Birch bark manuscript | Wikipedia | https://en.wikipedia.org/wiki/Birch_bark_manuscript | số lượng thư, đất sét úng nước, bút nhọn, bài tập Onfim
+@source: S2 | Love in a Wet Climate | History Today | https://www.historytoday.com/archive/love-wet-climate | bức thư tình cổ ở Novgorod
+@source: S3 | Digging Love in Novgorod's Clay | The Moscow Times | https://www.themoscowtimes.com/archive/digging-love-in-novgorods-clay | thư tìm thấy thành các dải vỏ bị xé và vứt
+@source: S4 | Trang trực quan hóa thư vỏ bạch dương | Harvard University, Joint Center for History and Economics | https://histecon.fas.harvard.edu/visualizing/birchbark | số thư và khoảng niên đại
+@source: S5 | Engines of Our Ingenuity, số 1214 | University of Houston | https://engines.egr.uh.edu/episode/1214 | phụ nữ cũng viết thư
+@fact: Phần lớn thư vỏ bạch dương được tìm thấy ở Novgorod, tính đến 2018 là 1113 trên 1222 bản | S1
+@fact: Đất sét úng nước đã giữ được vỏ cây suốt nhiều thế kỷ | S1
+@fact: Người ta khắc chữ bằng bút nhọn sắt, đồng hoặc xương, có cả bài tập của trẻ em | S1
+@fact: Có một bức thư tình khoảng chín trăm năm tuổi, tìm thấy thành các dải vỏ bị xé | S2,S3
+@fact: Phụ nữ cũng viết và nhận thư | S5
+@fact: Thư được viết trong khoảng từ đầu thế kỷ 11 đến khoảng năm 1500 | S4
+@need: CHR | Trẻ em Novgorod áo len, ủng to
+@need: CHR | Bà giáo phố cổ, que xương cài tóc
+@need: CHR | Lái buôn da áo lông, túi thư nợ
+@need: MOT | Khắc chữ lên vỏ cây, ấn mạnh, thổi vụn
+@need: MOT | Dệt đai trên khung nhỏ, tay thoăn thoắt
+@need: BG | Phố lát gỗ Novgorod mùa bùn
+@need: BG | Bến sông Volkhov băng đang vỡ
+@need: PRP | Sáu mảnh vỏ bạch dương ghép được thành một
+@need: PRP | Đai dệt hoa văn chữ lộn ngược
+@need: VFX | Chữ khắc phát sáng, đổi thể loại phim theo từng mảnh
+@need: SFX | Que xương trên vỏ cây, khung cửi, băng nứt
+@need: MUS | Đàn gusli, một điệu bốn cách kể
+@need: TPL | Mẫu cảnh ghép mảnh, nghĩa cả câu thay đổi
+## HỒI 1 | Mảnh thứ nhất là chuyện tình | Ba mảnh thư, ba thể loại, cả phố nhận tội.
+### 1 | Bùn | Phố lát gỗ | sáng mưa đầu xuân | 95s | giọt mưa rơi vào nét khắc
+Ý: Hai đứa trẻ nhặt vỏ cây làm thuyền, nhặt phải mảnh thư.
+Hình: Phố lát ván, bùn trồi qua khe. Lada và Oleg moi vỏ cây thả thuyền. Một mảnh có chữ. Oleg đọc từng chữ, càng đọc mắt càng to.
+Âm: Mưa trên ván. Gusli nghịch ngợm.
+Shot: WS phố gỗ; ECU mảnh vỏ cây; MS hai đứa chụm đầu
+Oleg: Ba... lần... nó... tìm... đến.
+Lada: Ai tìm đến ai?
+Oleg: Rách mất rồi. Nhưng mà ba lần thì chắc chắn là yêu.
+Lada: Bố cậu tìm đến lão Fyodor đòi nợ bảy lần đấy thôi.
+### 2 | Nhà ba người, hai câu chuyện | Nhà Lada | trưa | 100s | bát súp trượt qua lại trên bàn
+Ý: Bà và mẹ không nói với nhau, mọi lời qua Lada. Hài. Cài cái đai.
+Hình: Bàn ăn. Marfa đầu này, Vera đầu kia, cách nhau một cánh tay. Lada ngồi giữa, quay đầu như xem bóng. Vera thắt cho mẹ cái đai mới, không nhìn mặt.
+Âm: Thìa gỗ. Khung cửi còn rung.
+Shot: WS bàn ăn đối xứng; MCU Lada quay đầu; ECU hoa văn đai
+Bà Marfa: Lada, bảo mẹ cháu súp mặn.
+Lada: Mẹ, súp mặn.
+Vera: Bảo bà là bà tự nêm.
+Lada: Bà, bà... Bà nghe rồi mà!
+Bà Marfa: Nghe gì. Bà già rồi, nặng tai.
+### 3 | Lớp học cả phố | Hiên nhà bà Marfa | chiều | 100s | bốn mươi chữ què giống hệt nhau
+Ý: Cả phố học một thầy nên cùng một nét chữ.
+Hình: Người lớn trẻ con ngồi khắc. Chữ của Marfa có một nét chân bị què vì ngón tay bà từng gãy. Mọi học trò đều chép luôn cái què. Vera đi qua, bưng sợi, không ngó.
+Âm: Bốn mươi que khắc sột soạt.
+Shot: MS lớp học; Chuỗi ECU cùng một chữ què; MCU Marfa
+Bà Marfa: Nét này đừng có què. Bà bị gãy ngón thì nó mới què.
+ĐÁM ĐÔNG: Thưa bà, không què nhìn nó thiếu thiếu.
+Oleg: Cô Vera có học không ạ?
+Bà Marfa: Con ấy à. Dạy cả phố được, dạy mỗi nó không. Nó không chịu cầm que.
+### 4 | Người bị tình nghi | Gầm sàn nhà Oleg | tối | 90s | bóng người yêu hiện trên vách
+Ý: Hai đứa lập danh sách kẻ đang yêu.
+Hình: Dưới gầm sàn, nến, hai đứa bày hạt đậu làm người trong phố. Phim chuyển màu lãng mạn, tưởng tượng từng cặp, cặp nào cũng vô lý.
+Âm: Gusli sướt mướt, hỏng nhịp.
+Shot: TOP bàn hạt đậu; VFX các cặp tưởng tượng; MCU Oleg nghiêm trọng
+Lada: Chú đóng thùng với cô bán cá?
+Oleg: Cô bán cá ghét chú ấy.
+Lada: Thì thế mới ba lần.
+Oleg: Có lý. Ghi vào.
+### 5 | Mảnh thứ hai là án phóng hỏa | Dưới tấm ván phố | sáng | 100s | chữ thư chuyển màu lửa
+Ý: Mảnh hai ghép vào, nghĩa đảo ngược.
+Hình: Con lợn ủi ván, dưới có mảnh hai. Hai đứa ghép: phim đổi sang màu lửa. Cả thành phố bằng gỗ, một đốm lửa là hết. Mặt hai đứa tái đi.
+Âm: Gusli gằn. Lửa tưởng tượng.
+Shot: ECU hai mảnh khớp nhau; VFX phố bốc màu đỏ; MCU hai đứa
+Oleg: Ba lần nó tìm đến... đã đốt cả.
+Lada: Đốt cái gì cả?
+Oleg: Cả! Người ta viết là cả!
+Lada: Phố mình toàn gỗ.
+Oleg: Thì tớ đang sợ đây.
+### 6 | Rình kẻ đốt | Sân nhà Fyodor | đêm | 105s | khói mỏng qua khe rào
+Ý: Hai đứa bắt quả tang Fyodor đốt thứ gì đó.
+Hình: Lão Fyodor lén đốt từng miếng vỏ cây, nhìn trước nhìn sau. Hai đứa xông ra với xô nước, dội ướt lão. Trong tro: những hàng chữ tập viết nguệch ngoạc.
+Âm: Xô nước. Lão rú khẽ.
+Shot: POV khe rào; MS lão ướt sũng; ECU chữ tập viết cháy dở
+Lada: Kẻ đốt phố! Đầu hàng!
+Fyodor: Khẽ chứ! Khẽ! Tôi... tôi đốt bài tập.
+Oleg: Bác lớn thế mà còn bài tập?
+Fyodor: Cả phố biết chữ, có mỗi tôi viết sai tên mình. Hai đứa mà nói ra thì tôi tính lãi.
+### 7 | Mảnh thứ ba là món nợ | Chuồng ngựa | hôm sau | 100s | chữ thư hóa thành quả cân
+Ý: Mảnh ba rơi vào tay Fyodor.
+Hình: Mảnh ba dính dưới ủng của Fyodor. Lão đọc rất chậm, tự hào vì đọc được. Rồi mắt lão sáng lên. Lão nhớ ra bố Oleg nợ lão tiền da.
+Âm: Bạc lắc trong túi.
+Shot: ECU đế ủng có mảnh thư; MCU Fyodor đánh vần; MCU Oleg tái mặt
+Fyodor: Món... nợ... ấy... chưa... trả. Ha! Tôi đọc được!
+Fyodor: Nét què này là nét phố ta. Bố cháu thú nhận rồi nhé.
+Oleg: Bố cháu bảo trả rồi mà.
+Fyodor: Trả rồi thì ai viết cái này?
+### 8 | Cả phố nhận tội | Phố lát gỗ | chiều | 110s | cửa nhà nọ bật mở theo cửa nhà kia
+Ý: Tin về bức thư lan ra, nhà nào cũng tưởng viết về mình.
+Hình: Từng cửa mở: chú đóng thùng thú nhận lấy ván của hàng xóm, cô bán cá thú nhận cân thiếu, ông từ thú nhận ngủ gật khi gác lửa. Lada đứng giữa phố cầm hai mảnh, choáng.
+Âm: Tiếng nhận tội chồng lên nhau thành hợp xướng.
+Shot: Chuỗi MS từng cửa; WS phố náo loạn; MCU Lada
+ĐÁM ĐÔNG: Thôi được, tôi nói! Con gà năm ngoái là tôi!
+Lada: Cháu có hỏi gì đâu ạ.
+ĐÁM ĐÔNG: Đừng nhìn tôi như thế! Cả cái nồi nữa!
+## HỒI 2 | Cả phố một nét chữ | Tìm người viết, và người xé.
+### 9 | Hỏi bà | Bếp nhà Lada | tối | 105s | ánh lửa run trên tay bà
+Ý: Lada đưa bà xem hai mảnh. Bà nói dối.
+Hình: Marfa cầm hai mảnh, tay run một nhịp rồi giấu vào đai. Bà bảo chữ của người dưng. Sau lưng, khung cửi của Vera ngừng đúng một nhịp, rồi chạy tiếp.
+Âm: Khung cửi hụt một nhịp.
+Shot: ECU tay Marfa; MCU Marfa; CU con thoi khựng lại
+Lada: Bà ơi, chữ của ai đây?
+Bà Marfa: Của... người viết vội.
+Lada: Bà bảo nhìn chữ là biết người mà.
+Bà Marfa: Người ta xé là người ta không muốn ai đọc. Vứt đi cháu.
+### 10 | Cuộc thi viết chữ | Sân nhà Fyodor | trưa | 110s | bốn mươi mảnh vỏ cây xếp hàng
+Ý: Fyodor bắt cả phố viết cùng một câu để tìm thủ phạm. Hài.
+Hình: Bốn mươi người khắc cùng câu. Fyodor soi: giống hệt nhau, nét què cùng một góc. Chỉ có một mảnh khác, viết rất xấu, ai cũng ồ lên. Là của Fyodor.
+Âm: Trống phiên tòa. Cười rúc rích.
+Shot: WS hàng người khắc chữ; TOP bốn mươi mảnh; MCU Fyodor đỏ mặt
+Fyodor: Trong bốn mươi mảnh này có một kẻ... ơ.
+ĐÁM ĐÔNG: Cái mảnh kia viết xấu thế, của ai đấy?
+Fyodor: Bỏ qua mảnh ấy! Mảnh ấy... để làm mẫu.
+Oleg: Cháu xin nói ạ. Cô Vera chưa viết.
+Vera: Tôi không biết chữ.
+### 11 | Mắt người dệt | Phòng khung cửi | chiều | 105s | sợi chỉ chạy như dòng chữ
+Ý: Lada để ý mẹ nhìn nhãn thùng hàng, mắt đi từ đầu dòng tới cuối dòng.
+Hình: Lái buôn mang sợi tới, nhãn khắc ghi thiếu một cuộn. Vera chưa đếm đã bảo thiếu. Lada nhìn mắt mẹ. Trên khung là một dải đai mới, hoa văn móc câu lạ, giống cái gì đó mà em chưa nghĩ ra.
+Âm: Khung cửi đều, lòng Lada thì không.
+Shot: ECU mắt Vera lướt theo nhãn; CU dải đai hoa văn; MCU Lada
+Vera: Nhãn ghi mười hai. Có mười một.
+Lada: Mẹ đọc được nhãn à?
+Vera: Nhìn thùng là biết.
+Lada: Mẹ chưa nhìn thùng.
+Vera: Đi ăn đi, súp nguội.
+### 12 | Mảnh thứ tư là một lời hẹn | Mép kênh | sáng | 95s | chữ thư nứt như mặt băng
+Ý: Mảnh bốn: sẽ về trước khi băng tan. Quay lại chuyện tình, buồn hơn.
+Hình: Mảnh bốn kẹt trong bàn chải ngựa. Hai đứa ghép bốn mảnh. Màu phim thành xanh lạnh. Oleg cởi mũ như đứng trước mộ.
+Âm: Băng nứt xa. Gusli chậm.
+Shot: ECU bốn mảnh; VFX màu lạnh tràn; WS hai đứa bên kênh
+Oleg: Ba lần nó tìm đến. Đã đốt cả. Nó viết sẽ về trước khi băng tan.
+Lada: Đốt thư! Người ta đốt thư, không phải đốt phố!
+Oleg: Đốt thư còn ác hơn.
+### 13 | Bến sông | Bến Volkhov | trưa, băng vỡ | 110s | tảng băng trôi như trang giấy
+Ý: Người lái đò già kể có chàng trai ba lần tìm đến phố thợ da trong cùng một mùa băng tan.
+Hình: Bến đông, băng trôi. Ông lái đò kể, tay vẽ trong không khí. FLASH: một chàng trai đứng trước một cánh cửa, gõ, cửa mở hé, cánh tay một người đàn bà chỉ ra đường. Trên tay ấy có que xương.
+Âm: Băng va nhau. Giọng già rè rè.
+Shot: WS bến sông; FLASH cánh cửa hé; ECU que xương trong bàn tay
+Ông lái đò: Thằng Ilya lái thuyền chứ ai. Ba lần nó tìm đến phố thợ da, ba lần quay về tay không.
+Lada: Người ta bảo gì chú ấy ạ?
+Ông lái đò: Bảo cô ấy không có nhà. Mà nó nghe rõ tiếng khung cửi.
+### 14 | Fyodor đưa thư | Kho da | chiều | 105s | gói thư trong túi da cũ
+Ý: Fyodor từng là người đưa thư cho Ilya.
+Hình: Lada hỏi thẳng Fyodor. Lão ngồi phịch lên đống da. Lão không biết đọc nên hồi ấy chỉ biết giao. Lão giao bốn bức, tận tay một người. Lão nhìn cái que xương vẽ trên đất, gật.
+Âm: Da kêu cọt kẹt. Im.
+Shot: MCU Fyodor; ECU que xương vẽ trên bụi; MCU Lada hiểu ra
+Fyodor: Hồi ấy tôi chưa biết chữ, thư nào cũng như thư nào. Tôi đưa tận tay.
+Lada: Tay mẹ cháu ạ?
+Fyodor: Tay bà giáo. Bà bảo con bé không biết chữ, để bà đọc cho.
+### 15 | Người không biết chữ thì không xé thư | Bếp nhà Lada | tối | 125s | bốn mảnh xếp lại dưới đèn
+Ý: Cú chuyển giữa phim. Bà nhận là mình viết, rồi hiểu ra điều kinh khủng hơn.
+Hình: Lada đặt bốn mảnh trước bà. Marfa định chối, rồi thôi. Bà nói thư bà nhét vào giỏ sợi của Vera, vì tin nó không đọc được. Lada hỏi thế thì ai xé. Marfa ngồi xuống, rất chậm. Trong phòng trong, khung cửi im hẳn.
+Âm: Lửa bếp. Không khung cửi.
+Shot: MCU Marfa; ECU mép xé; MCU Lada; WS cánh cửa phòng dệt
+Bà Marfa: Bà viết vì mẹ cháu không đọc được. Viết cho nhẹ người thôi.
+Lada: Thế ai xé ạ?
+Bà Marfa: Gió. Chó. Hay là...
+Lada: Bà ơi, người không biết chữ thì không xé thư.
+### 16 | Bức thư đọc sai | FLASH mười một năm trước, bên bếp | đêm | 115s | môi bà nói một đằng, chữ sáng một nẻo
+Ý: Việc bà đã làm.
+Hình: Vera mười chín tuổi, mặt sáng bừng, chìa thư nhờ mẹ đọc. Trên thư chữ sáng lên: sẽ về trước khi băng tan, chờ anh. Miệng Marfa đọc: đừng chờ. Bà run nhưng đọc trôi chảy. Bà bỏ thư vào bếp. Vera nhìn chữ cháy.
+Âm: Hai giọng chồng nhau, một thật một bịa.
+Shot: MCU Vera trẻ; ECU chữ thật sáng lên; MCU Marfa đọc dối; CU thư cháy
+Bà Marfa: Nó viết... nó bảo đừng chờ.
+Vera: Mẹ đọc lại đi. Dài thế kia mà chỉ có thế thôi à?
+Bà Marfa: Người ta viết dài để nói một câu ngắn.
+## HỒI 3 | Những điều chắc chắn không ai đọc | Lá thư được đọc to, đúng từng chữ.
+### 17 | Bên kia bàn | FLASH các năm sau đó | nhiều mùa | 110s | chữ lộn ngược xoay dần
+Ý: Vera học chữ thế nào.
+Hình: Lớp học của Marfa. Vera ngồi dệt ở đầu bàn đối diện, nhìn chữ lộn ngược hết năm này sang năm khác. Đêm, cô khắc trộm dưới đáy khung cửi, chữ nào cũng lộn đầu. Rồi một đêm cô đọc được mẩu thư cháy sót lại trong tro cũ.
+Âm: Que khắc và khung cửi thành một nhịp.
+Shot: POV chữ lộn ngược; ECU đáy khung cửi khắc chữ; MCU Vera với mẩu thư cháy
+Vera: Chờ... anh...
+KỂ: Từ hôm ấy cô thôi nói chuyện với mẹ. Mẹ cô tưởng tại nồi súp.
+### 18 | Fyodor kiện | Cổng nhà Oleg | sáng | 100s | dấu than trên cửa nhà
+Ý: Mảnh nợ thành chuyện thật: nhà Oleg sắp mất nhà.
+Hình: Fyodor cùng hai người làm chứng đánh dấu than lên cửa. Bố Oleg cúi đầu. Oleg cầm mũ, lần đầu không giơ tay xin nói mà hét. Lada chạy.
+Âm: Than quẹt trên gỗ.
+Shot: ECU dấu than; MCU Oleg; WS Lada chạy qua phố
+Oleg: Đấy không phải nợ tiền! Bác đọc thiếu!
+Fyodor: Tôi đọc đúng từng chữ! Mãi tôi mới đọc đúng được một câu!
+Oleg: Đúng từng chữ mà sai cả câu!
+### 19 | Lada nghỉ việc | Nhà Lada | tối | 110s | cái bàn ăn trống ở giữa
+Ý: Lada từ chối làm người đưa lời.
+Hình: Bàn ăn. Marfa bảo Lada nói với mẹ. Vera bảo Lada nói với bà. Lada đặt thìa, bước ra khỏi chỗ giữa, ngồi xuống sàn. Hai người lớn đối mặt với khoảng trống.
+Âm: Im rất dài. Súp nguội cũng thành tiếng.
+Shot: WS bàn ăn, ghế giữa trống; MCU Lada ngồi sàn; MCU hai người hai đầu bàn
+Bà Marfa: Lada, bảo mẹ cháu...
+Lada: Cháu nghỉ rồi.
+Vera: Lada, bảo bà...
+Lada: Ghế này trống đấy. Hai người tự nói qua nó đi. Mai nhà Oleg mất nhà.
+### 20 | Bà giáo đọc thư | Sân phân xử | trưa hôm sau | 135s | năm mảnh thư giơ lên trời
+Ý: Marfa đứng ra trước cả phố, đọc to bức thư của mình, lần này đọc đúng.
+Hình: Cả phố đứng vòng. Mảnh nợ của Fyodor cần chỗ. Oleg chìa mảnh thứ năm, vừa gỡ được trong ổ sẻ dưới mái hiên. Marfa ghép năm mảnh lên ván. Bà có thể đọc dối như hồi ấy. Bà lấy hơi. Bà đọc đúng từng chữ. Đến chỗ thiếu mảnh cuối, bà dừng, không nhớ nổi hay không nói nổi.
+Âm: Một giọng già. Bốn mươi người nín.
+Shot: LOW Marfa trước ván; ECU các mảnh khớp; MCU Fyodor hạ tay; WS cả phố
+Bà Marfa: Vera. Ba lần nó tìm đến, mẹ bảo con không có nhà. Thư nó mẹ đã đốt cả.
+Bà Marfa: Nó viết sẽ về trước khi băng tan. Món nợ ấy mẹ chưa trả cho con.
+Bà Marfa: Con không biết chữ nên mẹ mới dám viết. Con cứ việc không tha. Mẹ...
+Fyodor: Mẹ gì? Thiếu một mảnh!
+### 21 | Mảnh cuối | Sân phân xử | tiếp | 120s | nắp hộp thoi mở ra
+Ý: Vera đọc nốt, trước cả phố. Ai cũng biết cô biết chữ.
+Hình: Vera bước ra khỏi đám đông, mở hộp thoi, lấy mảnh thứ sáu. Cô cầm ngược theo thói quen, rồi đọc. Marfa nhìn con cầm chữ lộn đầu mà đọc trôi, hiểu ra con đã ngồi đối diện mình bao nhiêu năm.
+Âm: Hộp thoi bật nắp. Rồi gió.
+Shot: ECU mảnh thư cầm ngược; MCU Vera; MCU Marfa; WS cả phố ngả mũ
+Vera: Mẹ xin lỗi.
+Bà Marfa: ... Con cầm ngược.
+Vera: Con ngồi bên kia bàn. Mười một năm.
+Fyodor: Thế... thế là nợ xin lỗi à? Cái đấy tôi không tính lãi được.
+### 22 | Cái đai | Nhà Lada | tối | 125s | mặt nước trong chậu lật ngược hoa văn
+Ý: Cú chuyển thứ hai. Con cũng đã viết cho mẹ.
+Hình: Marfa tháo đai rửa mặt, đai rơi vào chậu nước. Lada nhìn bóng nước, hoa văn lộn lại thành chữ. Em đọc. Marfa mở rương: chín cái đai, chín năm, cái nào cũng có chữ. Bà đã đeo thư của con đi khắp phố.
+Âm: Nước lặng. Gusli một dây.
+Shot: ECU bóng đai trong nước; TOP chín cái đai trải ra; MCU Marfa
+Lada: Mẹ... đọc... sai. Con... đợi... mẹ... nói.
+Bà Marfa: Cái này nó dệt năm nào?
+Lada: Bà đeo từ hồi cháu chưa biết đi.
+Bà Marfa: Tôi dạy cả phố đọc chữ mà đi chợ với cái này ngang bụng.
+### 23 | Tên con thuyền | Bên khung cửi | khuya | 125s | cái ghế giữa được đẩy vào sát tường
+Ý: Hai mẹ con nói thẳng lần đầu. Không ôm nhau, chưa.
+Hình: Marfa kéo ghế ngồi cạnh con, cùng một phía bàn. Vera kể Fyodor nói Ilya còn sống, có vợ con ở thượng nguồn, thuyền sơn tên Vera. Marfa nghe hết, không đỡ lời. Lada nằm nghe sau vách, lần đầu không phải nhắc lại câu nào.
+Âm: Khung cửi chậm. Hai giọng, không người đưa.
+Shot: MS hai mẹ con cùng phía bàn; MCU Vera; MCU Marfa; CU Lada nghe lén
+Vera: Vợ anh ấy tưởng Vera là tên bà nội.
+Bà Marfa: Con có tiếc không?
+Vera: Bố cái Lada tốt. Con không tiếc bố nó. Con tiếc cái lúc con không được chọn.
+Bà Marfa: Ừ. Mẹ mà nói thêm thì lại thành đọc sai.
+### 24 | Ai thèm nhặt | Phố lát gỗ | sáng, mùa nước | 140s | mưa lấp nét khắc, tối dần
+Ý: Bức thư ghép đủ bị vứt lại ra bùn, lần này vì không cần nữa.
+Hình: Lớp học: Vera dạy một nửa phố, ngồi đối diện, học trò của cô chữ nào cũng lộn đầu. Fyodor viết đúng tên mình, khoe từng người. Vera và Marfa cãi nhau trực tiếp về súp. Vera quẳng bó mảnh thư ra đường lót lối đi. Máy xuống qua khe ván, qua bùn, đất sét khép lại quanh vỏ cây.
+Âm: Cãi nhau vui. Rồi mưa, rồi đất, rồi yên.
+Shot: MS lớp học hai chiều; MCU Marfa và Vera cãi; ECU mảnh thư chìm trong bùn; đen
+Bà Marfa: Súp mặn.
+Vera: Mẹ tự nêm.
+Lada: Ôi, sướng cả tai.
+Oleg: Vứt thư thật à cô? Nhỡ sau này có ai nhặt được?
+Vera: Vỏ cây ấy mà. Mai mưa là mất, ai thèm nhặt.

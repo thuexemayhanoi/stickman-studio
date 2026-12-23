@@ -1,0 +1,248 @@
+# CQ-02 | Hai tiếng trong một quả chuông
+@logline: Cậu học trò khắc tên nốt lên bộ chuông của nước Tăng để những cô gái gõ chuông được về nhà, rồi hiểu ra chính những chữ ấy khiến họ không còn cần được giữ lại.
+@period: Khoảng 435–433 TCN
+@place: Nước Tăng, vùng Tùy Châu, bên sông Vân
+@premise: Mỗi quả chuông của bộ chuông lớn kêu được hai tiếng, gõ giữa một tiếng, gõ bên một tiếng. Chỉ các cô gái gõ chuông thuộc lòng chỗ gõ.
+@conflict: Vị hầu già ốm nặng. Sênh khắc chữ lên chuông để ai cũng gõ được, tin rằng như thế các cô được tự do. Triều đình đọc việc ấy theo nghĩa khác.
+@twist: Khi phải bỏ bớt một quả chuông để nhường chỗ cho chuông vua Sở tặng, ông thợ già nặng tai chọn bỏ quả hay nhất, ai cũng cười ông lẫn. Ông không chọn chuông, ông chọn người gõ quả chuông ấy.
+@theme: Có tri thức được ghi lại để cứu người mà lại làm người ta hóa thừa, và có cái dại cố ý khôn hơn mọi sự đúng.
+@fiction: Có thật: mộ Tăng hầu Ất, bộ 65 quả chuông hai âm, 3.755 chữ khắc, quả chuông bác do Sở Huệ vương tặng treo giữa giàn dưới, 21 cô gái trẻ chôn theo. Hư cấu: Sênh, Lão Đồng, Vi, Nhạn, quan nhạc Tôn, lý do bỏ bớt quả chuông, danh sách hai mươi hai người và mọi lời thoại. Chưa ai biết các cô gái trong mộ có phải người gõ chuông hay không.
+@char: Sênh | học trò chỉnh âm, 20 tuổi | cao lêu đêu, tai to, ống tay cột dây, hay nghiêng đầu nghe | nam trẻ, háo hức rồi lặng dần
+@char: Lão Đồng | thợ chỉnh chuông bậc nhất, 66 tuổi, tai nặng dần | lùn chắc, lưng gù, luôn đặt tay lên chuông để nghe bằng da | nam già, khàn, nói to hơn cần thiết
+@char: Vi | người gõ chuông tầng giữa, 21 tuổi | dáng thẳng, hai búi tóc thấp, cầm vồ gỗ như cầm bút | nữ trẻ, trầm, ít lời
+@char: Nhạn | người gõ quả chuông lớn góc dưới, 13 tuổi | nhỏ nhất đội mà cầm cây vồ dài nhất, đi nhón chân | nữ nhỏ tuổi, trong, hay đếm thầm
+@char: Quan Tôn | quan coi nhạc của nước Tăng, 50 tuổi | áo dài quét đất, tay luôn cầm sổ thẻ | nam trung niên, nhỏ nhẹ, đáng sợ vì lịch sự
+@source: S1 | Chime-bells from the Tomb of Marquis Yi of Zeng | Bảo tàng tỉnh Hồ Bắc | https://www.hbww.org.cn/treasureofmuseum/p/11496.html | 65 quả, ba tầng tám nhóm, 3.755 chữ, mỗi quả hai âm, chuông bác của Sở Huệ vương
+@source: S2 | The Suizhou Bianzhong of Marquis Yi of Zeng | UNESCO Memory of the World | https://www.unesco.org/en/memory-world/suizhou-bianzhong-marquis-yi-zeng | tư liệu nhạc lý thế kỷ 5 TCN, một chuông hai âm
+@source: S3 | Warring States Tomb of Marquis Yi | University of Washington | https://depts.washington.edu/chinaciv/archae/tmarmain.htm | bố trí mộ, 8 và 13 cô gái trong hai gian, tuổi 13–25, chuông vua Sở năm 433 TCN
+@source: S4 | The Prehistory of Chinese Music Theory (Robert Bagley) | The British Academy | https://www.thebritishacademy.ac.uk/documents/2010/pba131p041.pdf | tên nốt khắc ngay tại hai điểm gõ
+@source: S5 | Ambition and luxury: Marquis Yi of the Zeng State | Khan Academy | https://en.khanacademy.org/humanities/art-asia/imperial-china/zhou-dynasty/a/ambition-and-luxury-marquis-yi-of-the-zeng-state | người chôn theo có thể là hầu gái, nhạc công, vũ công
+@fact: Bộ chuông có 65 quả treo ba tầng, khắc tổng cộng 3.755 chữ | S1,S2
+@fact: Mỗi quả chuông phát ra hai âm tùy gõ giữa hay gõ bên, hai chỗ gõ có khắc tên nốt | S1,S4
+@fact: Quả chuông bác giữa giàn là quà của Sở Huệ vương, khắc năm tương ứng 433 TCN | S1,S3
+@fact: Mộ có 21 cô gái trẻ, 8 người ở gian đông và 13 người ở gian tây | S3
+@fact: Tục chôn người theo khi ấy đã trở nên hiếm | S3
+@need: CHR | Thợ chỉnh chuông già lưng gù, tạp dề da
+@need: CHR | Đội nữ gõ chuông nước Tăng, váy dài, vồ gỗ
+@need: MOT | Gõ chuông hai điểm giữa và bên, thân xoay theo
+@need: MOT | Áp tay lên chuông để nghe rung
+@need: BG | Sảnh nhạc có giàn chuông ba tầng hình thước thợ
+@need: BG | Lò đúc đồng ven sông, khuôn đất xếp hàng
+@need: PRP | Giàn chuông 65 quả, tượng người đỡ xà
+@need: PRP | Quả chuông lớn lẻ bộ trên xe bò
+@need: VFX | Vòng âm thanh lan từ chuông, hai màu cho hai âm
+@need: SFX | Chuông đồng hai âm, 12 cao độ
+@need: MUS | Khúc chuông về nhà, giai điệu hai tiếng
+@need: CAM | Trượt dọc giàn chuông theo vòng thước thợ
+## HỒI 1 | Chỗ gõ | Sênh học nghe hai tiếng trong một quả chuông và hứa một điều.
+### 1 | Đất vỡ, đồng hiện | Lò đúc ven sông | bình minh | 90s | tiếng chuông đầu tiên kéo sáng khung hình
+Ý: Quả chuông cuối cùng ra khỏi khuôn, Sênh nghe thấy hai tiếng.
+Hình: Khuôn đất vỡ thành mảng. Lão Đồng áp hai bàn tay lên đồng còn ấm. Sênh gõ nhầm chỗ, vòng âm lan màu khác.
+Âm: Đất vỡ, một tiếng chuông trầm, rồi tiếng thứ hai cao hơn. Lặng.
+Shot: ECU vết nứt trên khuôn; MS hai thầy trò; VFX vòng âm hai màu
+Sênh: Thầy ơi, nó kêu hai tiếng.
+Lão Đồng: Một tiếng để người ta nghe. Một tiếng để dành.
+Sênh: Dành cho ai ạ?
+Lão Đồng: Cho đứa nào gõ lệch.
+### 2 | Đội nữ gõ chuông | Sảnh nhạc | trưa | 95s | cây vồ hạ xuống đúng nhịp cắt
+Ý: Gặp Vi và Nhạn, chỗ gõ chỉ nằm trong trí nhớ các cô.
+Hình: Giàn chuông hình thước thợ, tượng người đỡ xà. Các cô gái di chuyển như một người. Nhạn nhỏ nhất cầm cây vồ dài nhất, đứng trước quả chuông to nhất ở góc.
+Âm: Khúc chuông về nhà lần đầu, sáu câu ngắn.
+Shot: WS trượt dọc giàn chuông; MCU Nhạn mấp máy đếm; ECU vồ chạm mép chuông
+Sênh: Sao biết chỗ nào gõ ra tiếng nào?
+Vi: Quen tay.
+Nhạn: Em thì đếm hoa văn. Con rồng thứ ba, dưới râu một đốt.
+Sênh: Không ghi vào đâu cả à?
+Vi: Ghi thì cần gì đến chúng tôi nữa.
+### 3 | Người nặng tai | Gian thợ | chiều | 80s | bàn tay rời mặt đồng
+Ý: Lão Đồng đang điếc, ông giấu.
+Hình: Sênh gọi ba lần ông không quay lại. Ông chỉ quay khi bóng cậu đổ lên chuông. Trong sổ thẻ của quan Tôn có tên ông bị chấm một chấm.
+Âm: Thế giới qua tai Lão Đồng: ù, đục. Chuông chỉ còn là rung trong lòng bàn tay.
+Shot: OTS sau lưng ông; ECU bàn tay trên chuông; MCU Sênh nhận ra
+Sênh: Thầy! Thầy ơi!
+Lão Đồng: Tao nghe rồi. Tao đang nghĩ có nên trả lời không.
+Sênh: Con gọi ba lần.
+Lão Đồng: Thì tao nghĩ ba lần.
+### 4 | Quan Tôn đếm người | Sảnh nhạc | hôm sau | 85s | thẻ tre khép lại như cửa
+Ý: Quyền lực vào sảnh nhạc bằng một cuốn sổ.
+Hình: Quan Tôn đếm chuông rồi đếm người, cùng một giọng. Ông ghi các cô vào cùng thẻ với chuông và đàn.
+Âm: Bút chấm trên tre. Các cô nín thở.
+Shot: MS quan Tôn đi dọc giàn; CU thẻ ghi xen kẽ chuông và người; MCU Vi
+Quan Tôn: Sáu mươi lăm quả. Hai mươi hai người. Đủ bộ.
+Vi: Thưa quan, chúng tôi có tên.
+Quan Tôn: Có chứ. Có tên thì mới ghi được. Cô tên gì nhỉ?
+### 5 | Làng của Nhạn | Bến sông sau sảnh nhạc | chiều muộn | 90s | bè trôi khỏi khung
+Ý: Nhạn muốn về nhà, Sênh hứa.
+Hình: Nhạn ngồi chờ bè của cha hằng tháng. Hôm nay bè không ghé, chỉ có người ném lên một gói lá. Bên trong là khoai và một con chim gỗ.
+Âm: Nước vỗ, mái chèo xa. Nhạn hát hai tiếng trầm bổng của khúc về nhà.
+Shot: WS bến sông; CU con chim gỗ; MCU Sênh
+Nhạn: Người ta bảo bao giờ có người thay thì em được về.
+Sênh: Thế thì phải có người thay.
+Nhạn: Nhưng người ta không biết chỗ con rồng.
+Sênh: Vậy anh khắc lên chuông cho họ biết.
+### 6 | Xin khắc chữ | Phòng quan nhạc | đêm | 90s | dao khắc đặt lên bàn
+Ý: Sênh đề nghị khắc tên nốt, quan Tôn đồng ý quá nhanh.
+Hình: Đèn dầu, bóng quan Tôn cao gấp đôi. Sênh trình bày hăng hái, tay vẽ trong không khí. Quan Tôn mỉm cười ghi thẻ.
+Âm: Giọng Sênh nhanh dần. Một tiếng thẻ gõ là quyết định.
+Shot: WS bóng hai người trên vách; MCU Sênh; CU nụ cười quan Tôn
+Sênh: Khắc rồi thì ai cũng gõ được. Các cô ấy đỡ phải ở mãi trong này.
+Quan Tôn: Ý cậu là, chuông tự nói được, không cần đến người nhớ hộ nữa.
+Sênh: Dạ, đúng thế ạ!
+Quan Tôn: Hay lắm. Cậu có biết cậu vừa nói một câu rất hay không?
+### 7 | Chữ vàng trên đồng | Sảnh nhạc | nhiều tuần nối nhau | 110s | bụi đồng thành sao
+Ý: Tháng ngày đẹp nhất, Sênh và Vi cùng làm.
+Hình: Vi gõ, Sênh nghe, khắc, nạm. Chữ vàng hiện lên từng chuông. Cái bóng của hai người dần ngồi gần nhau. Lão Đồng đứng xa, không khen.
+Âm: Khúc về nhà dày lên từng tầng. Tiếng đục nhỏ đều.
+Shot: Chuỗi CU chữ hiện dần; MS Sênh và Vi; WS cả giàn lấp lánh
+Vi: Chữ này đọc là gì?
+Sênh: Là chỗ cô vừa gõ.
+Vi: Vậy từ nay tôi không cần nhớ nữa.
+Lão Đồng: Đẹp. Đẹp thế này thì khổ.
+### 8 | Hầu ngã bệnh | Hành lang phủ | đêm mưa | 85s | rèm buông kín
+Ý: Vị hầu hấp hối, chỉ thấy qua rèm.
+Hình: Người hầu chạy ngược xuôi, đèn lồng tắt lần lượt. Quan Tôn đứng dưới hiên, mở sổ thẻ tới trang có tên các cô. Vi nhìn thấy.
+Âm: Mưa, tiếng ho sau rèm, rồi không còn tiếng ho.
+Shot: WS hành lang đèn tắt dần; OTS Vi nhìn trộm; ECU ngón tay trên thẻ
+Quan Tôn: Ngài thích nghe chuông trước khi ngủ.
+Vi: Vâng. Đêm nay ngài muốn nghe khúc nào?
+Quan Tôn: Không phải đêm nay. Ta nói về sau này.
+## HỒI 2 | Người thừa | Chữ đã khắc xong. Những người nhớ hộ chuông hóa ra thừa.
+### 9 | Áo mới | Phòng nữ nhạc | sáng | 85s | dải lụa rơi thành đường
+Ý: Các cô được phát áo đẹp, ai cũng mừng, trừ Vi.
+Hình: Hai mươi hai bộ áo xếp hàng. Nhạn quay vòng tròn trong áo quá dài. Vi đếm áo rồi nhìn sổ, hai con số trùng nhau.
+Âm: Tiếng cười. Dưới đó là một nốt chuông rất trầm kéo dài.
+Shot: WS căn phòng đầy lụa; MS Nhạn quay; MCU Vi
+Nhạn: Áo đẹp thế này chắc để về nhà!
+Vi: Ừ. Vén lên kẻo ngã.
+Nhạn: Chị không thích à?
+Vi: Áo này không có túi.
+### 10 | Câu hỏi của Vi | Dưới giàn chuông | đêm | 105s | vòng âm lan rồi vỡ
+Ý: Sênh hiểu ra lời hay của mình nghĩa là gì.
+Hình: Vi dẫn tay Sênh sờ từng chữ vàng. Mỗi chữ sáng lên thì một bóng cô gái phía sau mờ đi. Sênh rụt tay.
+Âm: Mỗi câu của Vi cách nhau một khoảng lặng dài.
+Shot: ECU ngón tay trên chữ; VFX bóng người mờ; MCU Sênh
+Vi: Ngài mất rồi. Mai sẽ có người báo.
+Sênh: Vậy các cô về được rồi. Chuông đã có chữ.
+Vi: Ừ. Chuông có chữ rồi, thế tử có thể tuyển người mới. Người cũ thì đi theo ngài.
+Sênh: Đi theo... là đi đâu?
+Vi: Anh khắc đẹp lắm. Thật đấy.
+### 11 | Xin lại chữ | Phòng quan nhạc | rạng sáng | 95s | cửa đóng trước mặt
+Ý: Sênh cầu xin, quan Tôn trả lời bằng chính lời cậu.
+Hình: Sênh quỳ, tay còn bụi đồng. Quan Tôn thay áo tang rất gọn. Trên bàn là bộ thẻ danh sách.
+Âm: Trống tang rất xa.
+Shot: MS Sênh quỳ; MCU quan Tôn; CU danh sách
+Sênh: Con mài hết chữ đi. Con làm lại như cũ. Các cô ấy phải nhớ, không ai thay được.
+Quan Tôn: Cậu viết ra được thì đâu có cất lại được nữa.
+Sênh: Tục ấy nước khác bỏ rồi, thưa quan.
+Quan Tôn: Nước khác không có bộ chuông này.
+### 12 | Quà của vua Sở | Cổng phủ | trưa | 100s | bóng quả chuông phủ kín khung
+Ý: Chuông vua Sở đến, giàn không còn chỗ.
+Hình: Xe bò kéo quả chuông lớn, hình dáng khác hẳn. Người người cúi đầu. Quan Tôn đo giàn, thừa một quả. Thợ nhạc cãi nhau.
+Âm: Bánh xe rên. Chuông mới kêu một tiếng lạ, không ăn với bộ.
+Shot: XWS đoàn xe; LOW quả chuông mới; MS các thợ nhạc tranh cãi
+Quan Tôn: Vua Sở tặng thì phải treo chính giữa.
+ĐÁM ĐÔNG: Treo vào thì phải bỏ ra một quả. Bỏ quả nào?
+Quan Tôn: Hỏi người làm ra chúng.
+Lão Đồng: Hả? Ai bỏ ai?
+### 13 | Hai thầy trò | Gian thợ | đêm | 110s | tàn lửa rơi trên bàn tay
+Ý: Lão Đồng nghe hết sự thật bằng cách đọc môi, không nói mình sẽ làm gì.
+Hình: Sênh kể, giận mình, đập dao xuống. Lão Đồng nhìn môi cậu, rồi nhìn danh sách, đầu ngón tay dừng ở từng tên và gõ nhẹ xuống bàn thành nhịp.
+Âm: Tiếng tay ông gõ hóa ra là khúc về nhà. Sênh không nhận thấy.
+Shot: MCU Sênh; ECU ngón tay ông trên danh sách; WS hai cái bóng bên lò
+Sênh: Con giết họ bằng một con dao khắc bé tí.
+Lão Đồng: Nói to lên. Tai tao kém.
+Sênh: Con bảo con ngu!
+Lão Đồng: Cái ấy tao nghe được. Mai tao chọn chuông. Mày đừng cãi tao trước mặt người ta.
+### 14 | Chọn chuông | Sảnh nhạc | sáng | 125s | tiếng cười loang
+Ý: Lão Đồng chọn bỏ quả chuông hay nhất, bị cả sảnh cười.
+Hình: Ông đi dọc giàn, áp tay từng quả, làm như không nghe ra gì. Dừng ở góc, trước quả chuông lớn của Nhạn. Ông vỗ vào nó như vỗ con bò. Quan nhạc cười sau tay áo.
+Âm: Từng quả ngân. Quả của Nhạn ngân lâu nhất, đẹp nhất. Rồi tiếng cười.
+Shot: WS trượt theo ông; ECU tay ông trên quả chuông; MCU quan Tôn; MCU Sênh sững
+Lão Đồng: Bỏ quả này.
+ĐÁM ĐÔNG: Quả hay nhất bộ! Ông lão điếc thật rồi!
+Sênh: Thầy, quả ấy là...
+Lão Đồng: Điếc thì điếc, tao vẫn là thợ. Quả này nó át hết khách của vua Sở. Bỏ.
+Quan Tôn: Thợ cả đã nói thì theo. Ghi vào.
+### 15 | Người không có chuông | Sảnh nhạc | tiếp ngay | 95s | một chỗ trống trên giàn
+Ý: Bỏ chuông thì phải gạch luôn một dòng trong sổ, chưa ai để ý.
+Hình: Quả chuông hạ xuống xe bò. Nhạn đứng trước chỗ trống, cầm cây vồ dài không biết để đâu. Quan Tôn gạch một dòng, tay khựng, rồi gạch tiếp dòng cạnh nó.
+Âm: Dây chão nghiến. Nét gạch trên tre, một lần, rồi lần nữa.
+Shot: MS Nhạn và chỗ trống; ECU hai nét gạch; MCU Lão Đồng quay mặt đi ngáp
+Nhạn: Còn em gõ quả nào?
+Quan Tôn: Bộ chuông phải đủ và phải đúng. Chuông thừa thì người gõ nó cũng ra khỏi sổ.
+Nhạn: Em làm sai gì ạ?
+Lão Đồng: Sai chỗ đứng. Đi ra, vướng.
+### 16 | Vi hiểu | Hành lang | chiều | 100s | hai bàn tay chạm vồ gỗ
+Ý: Vi nhìn thấu nước cờ của ông lão, giữ kín cho ông.
+Hình: Vi dừng trước ông, không nói, cúi rất thấp. Ông làm như không thấy. Sênh đi qua, vẫn giận thầy, không hiểu.
+Âm: Không nhạc. Tiếng chổi quét sân.
+Shot: MS Vi cúi; MCU ông lão chớp mắt; WS Sênh đi ngang
+Vi: Quả ấy hay nhất bộ, thưa ông.
+Lão Đồng: Biết. Tao làm ra nó mà.
+Vi: Vậy ông nghe được?
+Lão Đồng: Nghe bằng tay. Cô đừng nói to, thằng học trò tôi nó hay đỏ mặt.
+### 17 | Dạy một đêm | Phòng nữ nhạc | đêm cuối | 130s | ngọn đèn truyền tay
+Ý: Các cô truyền cả bộ nhạc cho Nhạn bằng trí nhớ.
+Hình: Hai mươi mốt cô ngồi vòng quanh Nhạn. Mỗi cô gõ một câu lên lòng bàn tay em. Không ai khóc trước mặt em. Vi đưa sau cùng.
+Âm: Gõ tay trên lòng bàn tay, dần thành cả khúc nhạc không có chuông.
+Shot: TOP vòng tròn; ECU lòng bàn tay; MCU Vi; MCU Nhạn
+Nhạn: Sao các chị dạy em hết thế? Bao giờ gặp lại rồi dạy.
+Vi: Chị hay quên. Gửi em giữ hộ.
+Nhạn: Em nhớ được. Em đếm hoa văn.
+Vi: Đừng đếm hoa văn. Đếm người. Câu này của chị Hòa, câu này của chị Mẫn.
+## HỒI 3 | Quả chuông trên xe bò | Cái được giữ lại không nằm trong mộ.
+### 18 | Đoàn đưa tang | Đường ra đồi | sớm đông | 105s | cờ trắng phủ khung
+Ý: Các cô đi sau bộ chuông của mình.
+Hình: Đoàn dài màu trắng, giàn chuông tháo rời trên xe. Các cô áo mới đi thành hàng, vai thẳng. Sênh chạy dọc hàng, bị lính chặn bằng cán gỗ.
+Âm: Trống tang, chuông va nhau khe khẽ theo ổ gà.
+Shot: XWS đoàn người trên triền đồi; MS Sênh bị chặn; MCU Vi
+Sênh: Vi! Tôi khắc lại, tôi khắc lại hết!
+Vi: Anh giữ con dao ấy. Sau này khắc tên người trước, tên nốt sau.
+### 19 | Cửa gỗ | Miệng mộ | chiều | 110s | đen hẳn, chỉ còn âm thanh
+Ý: Mất mát, chỉ nghe chứ không thấy.
+Hình: Chỉ quay những người đứng ngoài: lính cúi mặt, quan Tôn khép sổ, Sênh ngồi xuống đất. Các tấm gỗ đậy lần lượt che ánh sáng.
+Âm: Từ dưới vọng lên khúc về nhà, đủ hai tiếng mỗi chuông. Từng tấm gỗ đậy, tiếng nhỏ dần. Lặng mười giây.
+Shot: MS hàng người đứng; ECU tay quan Tôn khép sổ hơi run; WS ánh sáng hẹp dần
+KHÔNG THOẠI: âm nhạc từ dưới vọng lên rồi tắt là lời duy nhất của cảnh
+### 20 | Đếm lại | Phòng quan nhạc | đêm ấy | 100s | que tính lăn
+Ý: Quan Tôn thấy sổ lệch, chọn không sửa.
+Hình: Ông đối chiếu hai bộ thẻ: một ghi hai mươi hai, một ghi hai mươi mốt. Người hầu đứng chờ lệnh. Ông nhìn dòng bị gạch rất lâu, rồi ném thẻ cũ vào lò.
+Âm: Tre nổ trong lửa.
+Shot: CU hai thẻ; MCU quan Tôn; ECU thẻ cháy cong
+ĐÁM ĐÔNG: Bẩm, thiếu một. Có cần đi tìm không ạ?
+Quan Tôn: Thiếu cái gì? Chuông đủ sáu mươi lăm.
+Quan Tôn: Ông lão ấy lẫn rồi. Ta cũng có tuổi rồi.
+### 21 | Trên xe bò | Đường ven sông | rạng sáng | 125s | mặt nước nối sang hồi tưởng ngắn
+Ý: Cú chuyển. Sênh hiểu thầy đã chọn ai.
+Hình: Xe chở quả chuông thừa. Lão Đồng đánh bò, Sênh ngồi im. Trong lòng quả chuông úp có tiếng gõ khẽ. Nhạn thò đầu ra. Hồi tưởng rất nhanh: ngón tay ông dừng ở tên Nhạn, gõ khúc về nhà.
+Âm: Tiếng gõ từ trong chuông. Rồi khúc về nhà quay lại, ấm.
+Shot: WS xe bò trong sương; ECU mép chuông hé; FLASH ngón tay trên danh sách; MCU Sênh
+Nhạn: Ông ơi, trong này kêu to lắm. Em thở thôi nó cũng kêu.
+Sênh: Thầy... thầy không điếc.
+Lão Đồng: Điếc chứ. Nhưng chuông tao thì tao biết con nào hay. Người cũng thế.
+Sênh: Sao thầy chỉ cứu một?
+Lão Đồng: Vì vua Sở chỉ tặng một quả.
+### 22 | Bến cũ | Làng của Nhạn | trưa | 95s | con chim gỗ nổi trên nước
+Ý: Nhạn về nhà, mang theo hai mươi mốt người.
+Hình: Bè cha em neo sẵn. Người cha không dám tin, đứng im với mái chèo. Quả chuông được lăn xuống bến, úp trong đám lau.
+Âm: Nước, lau xào xạc. Cha em thở dốc.
+Shot: WS bến sông; MS hai cha con; CU quả chuông trong lau
+Nhạn: Cha, con được về. Có người thay rồi.
+Sênh: Không. Không ai thay được cả.
+Lão Đồng: Ai hỏi thì bảo chuông hỏng. Chuông hỏng thì người ta không ngó.
+### 23 | Khắc tên | Bến sông | mấy năm sau | 105s | chữ mờ thành sóng
+Ý: Sênh trả món nợ bằng đúng con dao cũ.
+Hình: Sênh khắc vào mặt trong quả chuông hai mươi mốt cái tên. Nhạn lớn hơn, đọc từng tên trong lúc gõ lòng bàn tay. Chỗ Lão Đồng hay ngồi để trống, có cái tạp dề da vắt trên cọc.
+Âm: Đục trên đồng, mỗi tên một nốt.
+Shot: ECU mũi dao; MCU Nhạn đọc; WS cái cọc và tạp dề
+Nhạn: Chị Hòa. Chị Mẫn. Chị Vi khắc to hơn được không?
+Sênh: Chị ấy không thích to đâu.
+Nhạn: Vậy khắc sâu.
+### 24 | Hai tiếng | Bến sông rồi sảnh bảo tàng | chiều già, rồi ngày nay | 130s | vòng âm cuối tắt trong đen
+Ý: Khúc nhạc đi qua người, không qua mộ.
+Hình: Nhạn già, trẻ con quây quanh, em gõ lòng bàn tay từng đứa. Tan sang bóng một giàn chuông trong ánh đèn bảo tàng, người xem chỉ là bóng. Một đứa bé áp tay vào kính.
+Âm: Khúc về nhà bằng giọng trẻ con, mỗi câu hai tiếng. Chuông thật đáp lại một nốt.
+Shot: MS Nhạn già và trẻ con; DISSOLVE sang giàn chuông; CU bàn tay trên kính
+Nhạn: Quả nào cũng có hai tiếng. Một tiếng người ta nghe. Một tiếng để dành.
+KỂ: Người đời sau đếm được sáu mươi lăm quả chuông, ba nghìn bảy trăm năm mươi lăm chữ, hai mươi mốt cô gái.
+KỂ: Chữ nói rất rõ về chuông. Về các cô, không có chữ nào.

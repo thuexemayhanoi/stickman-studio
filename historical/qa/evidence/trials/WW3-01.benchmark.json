@@ -1,0 +1,41 @@
+{
+ "film": "WW3-01",
+ "machine": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "vcpu": 4,
+  "ram_gb": 15.7,
+  "python": "3.13.18",
+  "ffmpeg": "6.1.1-3ubuntu5",
+  "gpu": false
+ },
+ "jobs": 4,
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 24,
+ "seconds_film": 211.88,
+ "frames": 5085,
+ "frames_rendered_now": 5085,
+ "reused_segments": 0,
+ "wall_seconds": 716.0,
+ "stage_seconds": {
+  "nạp": 0.0,
+  "thoại và khẩu hình": 0.6,
+  "trộn âm": 17.9,
+  "dựng hình": 689.2,
+  "ghép": 8.3
+ },
+ "realtime_factor": 3.38,
+ "ms_per_frame_per_worker": 537.2,
+ "peak_ram_gb": 2.51,
+ "peak_ram_by_stage_gb": {
+  "thoại và khẩu hình": 0.04,
+  "trộn âm": 1.54,
+  "dựng hình": 2.51,
+  "ghép": 0.21
+ },
+ "mp4_bytes": 145634252,
+ "sha256": "b4e95e201a02cf62f1b65fbcc3f9ca75ad06eb488a60d55468c8c276105569db",
+ "load_before": 3.955078125
+}

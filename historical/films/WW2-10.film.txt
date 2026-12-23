@@ -1,0 +1,243 @@
+# WW2-10 | Ngày giặt lớn
+@logline: Tháng Tư 1945, một làng Đức treo cờ trắng thì bị quân mình bắn, không treo thì bị pháo bên kia bắn, nên đàn bà cả làng quyết định hôm nay là ngày giặt.
+@period: Thứ Hai 16 tháng Tư 1945, từ năm giờ sáng tới tối
+@place: Một làng nhỏ ở vùng Franken, nước Đức
+@premise: Lệnh nói nhà nào treo cờ trắng thì đàn ông trong nhà bị xử bắn. Tin từ Windsheim cho biết lệnh ấy không phải dọa. Marta, thợ giặt của làng, nghĩ ra cách: không ai cấm phơi ga giường. Phim đi theo một ngày, gần như thời gian thật.
+@conflict: Một toán lính SS còn đóng ở trường học, giữ mấy cậu thiếu niên trong làng làm quân. Viên sĩ quan nhìn những dây phơi và hiểu. Đàn bà trong làng thì vừa phơi vừa nhìn nhau: ai cũng biết trong chậu của người kia còn có thứ khác phải giặt cho sạch trước khi trời tối.
+@twist: Đến chiều, viên sĩ quan cởi quân phục, lấy một chiếc áo trên dây rồi lẫn vào dân làng. Khi lính Mỹ tới, không người lớn nào dám nói. Bé Liesl chỉ vào chiếc áo: đó là áo của anh Martin, chiếc áo cả làng biết là không bao giờ có người mặc, vì mẹ anh giặt nó mỗi thứ Hai từ ngày anh chết ở mặt trận.
+@theme: Giặt thì trắng được vải. Còn chuyện đã làm thì phải có người nói ra.
+@fiction: Có thật: lệnh đầu tháng Tư 1945 đòi bắn đàn ông trong nhà nào treo cờ trắng, cuộc tụ họp của phụ nữ ở Windsheim ngày 12 và việc một người phụ nữ bị giết hôm sau, những cuộc phản đối tương tự ở nơi khác. Hư cấu: ngôi làng, ngày giặt, mọi nhân vật và chiếc áo. Người phụ nữ có thật ở Windsheim chỉ được nhắc tới, không xuất hiện. Phim không chiếu cảnh bắn ai.
+@char: Marta | thợ giặt, 52 tuổi | tay đỏ, tạp dề ướt, ống tay xắn, vai rộng | nữ, thấp, dứt khoát, ít chữ
+@char: Liesl | cháu họ Marta, 8 tuổi | túi kẹp phơi trước ngực, hai bím ngắn, đếm mọi thứ | trẻ con, rõ ràng, thật đến phiền
+@char: Danuta | lao công cưỡng bức người Ba Lan, 27 tuổi | khăn chéo, trên ngực còn vết chỉ của miếng vải chữ P | nữ, tiếng Đức gãy, tỉnh, sắc
+@char: Ông Kolb | trưởng làng, 60 tuổi | áo gi lê chật, ve áo có lỗ huy hiệu trống | nam, vã mồ hôi, hay cười
+@char: Toni | thiếu niên bị bắt vào dân quân, 15 tuổi | áo lính rộng, giày to, tóc mới cắt | nam trẻ, vỡ giọng
+@char: Viên sĩ quan | chỉ huy toán lính, 34 tuổi | cổ áo cài kín, găng tay da, giày bóng, đứng luôn thẳng | nam, nhẹ, lễ độ đến rợn
+@char: Hạ sĩ Reed | lính Mỹ, 24 tuổi | mũ sắt lệch, bùn tới gối, sổ từ Đức Anh | nam trẻ, mệt, tử tế, tiếng Đức buồn cười
+@source: S1 | Die Freiheitsaktion Bayern, luận án Veronika Diem | Ludwig-Maximilians-Universität München | https://edoc.ub.uni-muenchen.de/25439/2/Diem_Veronika.pdf | nguyên văn lệnh bắn đàn ông trong nhà treo cờ trắng
+@source: S2 | Verbrecherische Befehle | Das Jahr 1945 | https://dasjahr1945.de/verbrecherische-befehle | ngày ra lệnh 3 tháng 4 năm 1945
+@source: S3 | Biografie Christine Schmotzer | Frauen im Widerstand 33-45 | https://www.frauen-im-widerstand-33-45.de/biografien/biografie/schmotzer-christine/p-12/m-1 | cuộc tụ họp trước tòa thị chính Windsheim ngày 12 tháng 4 năm 1945
+@source: S4 | Widerstand gegen das NS-Regime | Bayerns Frauen | http://www.bayerns-frauen.de/orte/themen/widerstand-gegen-das-ns-regime.php | khoảng 300 phụ nữ ở Windsheim, một người bị giết hôm sau
+@source: S5 | Frauen verlangten die Übergabe des Ortes | Portal Rheinische Geschichte | https://www.rheinische-geschichte.lvr.de/Projekte/Widerstandskarte/frauen-verlangten-die-%C3%9Cbergabe-des-ortes/DE-2086/lido/dc00019203 | 150 phụ nữ ở Bensberg ngày 12 tháng 4 năm 1945, cờ trắng trên tháp nhà thờ bị gỡ
+@fact: Lệnh ngày 3 tháng 4 năm 1945 đòi bắn mọi người đàn ông trong ngôi nhà có cờ trắng. | S1, S2
+@fact: Ngày 12 tháng 4 năm 1945 tới 300 phụ nữ, trẻ em và người già tụ họp ở Windsheim đòi không cố thủ thị trấn. | S3, S4
+@fact: Một phụ nữ trong số người phản đối ở Windsheim bị giết hôm sau. | S4
+@fact: Cùng ngày 12 tháng 4, 150 phụ nữ ở Bensberg đòi giao nộp thị trấn, bị từ chối. | S5
+@fact: Ở Bensberg cờ trắng treo trên tháp nhà thờ bị lính gỡ xuống. | S5
+@need: CHR | Thợ giặt tay đỏ tạp dề ướt
+@need: CHR | Bé gái túi kẹp phơi trước ngực
+@need: CHR | Sĩ quan găng da, dáng luôn thẳng
+@need: MOT | Vắt ga hai người, xoắn ngược chiều
+@need: MOT | Dáng đứng quân nhân lộ ra trong áo dân
+@need: BG | Quảng trường làng Franken chằng chịt dây phơi trắng
+@need: BG | Nhà giặt chung có hơi nước, chậu gỗ
+@need: PRP | Ga giường trắng nhiều cỡ và một áo sơ mi xanh, kẹp gỗ
+@need: PRP | Tạp dề đỏ có vệt tròn sẫm màu
+@need: CAM | Theo người đi xuyên những lớp ga phơi, chỉ thấy bóng và chân
+@need: VFX | Gió lên làm cả làng trắng phồng như buồm
+@need: SFX | Ván giặt, nước dội, pháo rất xa như ai kê bàn
+@need: MUS | Accordion chậm, nhịp chày giặt
+@need: WPN | Súng trường gỗ đạo cụ dựng thành bó, không ai cầm
+## HỒI 1 | Buổi sáng | Hôm nay là thứ Hai
+### 1 | 05 giờ 10 | Nhà giặt chung | thứ Hai 16 tháng Tư 1945 | 95s | hơi nước tan
+Ý: Marta nhóm lò, giặt riêng một chiếc áo sơ mi xanh trước khi giặt đồ cho ai khác. Liesl đếm kẹp.
+Hình: Hơi nước. Chiếc áo xanh được giặt nhẹ như tắm trẻ. Nó sạch sẵn.
+Âm: Lửa, nước. Rất xa có tiếng như ai kê bàn trên gác.
+Shot: WS nhà giặt mờ hơi; CU tay đỏ và áo xanh; MCU Liesl đếm kẹp
+Liesl: Áo anh Martin có bẩn đâu bác.
+Marta: Thứ Hai thì giặt.
+Liesl: Bốn mươi hai kẹp. Thiếu một.
+Marta: Kẹp ấy ở trên áo rồi.
+### 2 | 05 giờ 40 | Quảng trường | rạng sáng | 90s | tờ giấy dán ướt hồ
+Ý: Ông Kolb dán lệnh mới: nhà nào có cờ trắng thì đàn ông nhà ấy bị xử. Ông dán lệch, dán lại, vẫn lệch.
+Hình: Tay ông run. Ve áo ông có cái lỗ nhỏ nơi vẫn cài huy hiệu.
+Âm: Chổi hồ.
+Shot: MS ông Kolb dán giấy; ECU lỗ huy hiệu trống; MCU Marta đọc
+Marta: Thế nhà không có đàn ông thì sao?
+Ông Kolb: Thì... không áp dụng.
+Marta: Làng này còn mấy nhà áp dụng?
+### 3 | 06 giờ 05 | Giếng làng | sáng | 100s | xô kéo lên đầy
+Ý: Đàn bà bên giếng kể nhỏ chuyện Windsheim. Hơn ba trăm người đứng trước tòa thị chính. Hôm sau một bà không còn. Ai cũng nói nhỏ dần rồi thôi.
+Hình: Sáu cái xô. Mỗi câu thêm một cái xô đặt xuống.
+Âm: Ròng rọc. Pháo xa gần lại một chút.
+Shot: WS giếng; CU xô nước rung vòng tròn; MCU Marta
+ĐÁM ĐÔNG: Treo thì chết đàn ông. Không treo thì tối nay chết cả nhà.
+ĐÁM ĐÔNG: Cờ trắng nhà tôi còn đâu, chỉ còn ga giường.
+Marta: Hôm nay thứ mấy?
+ĐÁM ĐÔNG: Thứ Hai.
+Marta: Thứ Hai thì giặt.
+### 4 | 06 giờ 30 | Các ngõ làng | sáng | 90s | cửa tủ mở nối nhau
+Ý: Tin đi từ nhà này sang nhà kia mà không ai nói chữ "cờ". Ga cưới, ga ma chay, khăn trải bàn thờ, tã.
+Hình: Tủ mở, vải trắng ra. Bà cụ ôm tấm ga cưới năm 1899 chưa trải bao giờ.
+Âm: Cánh tủ, guốc.
+Shot: MONTAGE cửa tủ; CU ga cưới; MCU bà cụ
+Liesl: Bác bảo hôm nay giặt lớn.
+ĐÁM ĐÔNG: Lớn cỡ nào?
+Liesl: Cỡ nhìn từ trên đồi thấy.
+### 5 | 07 giờ 00 | Trường học | sáng | 95s | súng gỗ dựng thành bó
+Ý: Viên sĩ quan điểm danh mấy thiếu niên. Toni làm rơi mũ. Viên sĩ quan nhặt lên, phủi bụi, đội lại cho cậu rất dịu dàng. Đó là chỗ đáng sợ.
+Hình: Sân trường, năm đứa áo rộng. Súng dựng thành bó, không ai cầm.
+Âm: Điểm danh. Giọng vỡ.
+Shot: WS sân trường; CU găng da phủi mũ; MCU Toni
+Viên sĩ quan: Mẹ cậu làm gì?
+Toni: Giặt ạ.
+Viên sĩ quan: Vậy cậu biết giữ mình cho sạch.
+### 6 | 07 giờ 40 | Nhà giặt chung | sáng | 110s | nước đỏ xoáy xuống cống
+Ý: Trong chậu của mấy nhà có thứ khác: cờ đỏ đem nhuộm, áo nâu tháo cúc, huy hiệu chìm dưới đáy. Danuta bê nước, nhìn hết.
+Hình: Nước nhuộm đỏ chảy. Miếng vải đỏ đã thành tạp dề, còn vệt tròn sẫm màu hơn ở giữa.
+Âm: Ván giặt. Không ai nhìn ai.
+Shot: WS dãy chậu; ECU nước đỏ; MCU Danuta
+Danuta: Nhiều đồ bẩn quá nhỉ.
+ĐÁM ĐÔNG: Ba năm rồi chưa giặt kỹ.
+Danuta: Mười hai năm.
+### 7 | 08 giờ 20 | Quảng trường | sáng | 95s | dây phơi căng tiếng bật
+Ý: Dây căng khắp làng. Ông Kolb chạy ra can, rồi tự tay giữ thang vì sợ Marta ngã.
+Hình: Dây chạy từ tháp chuông tới lò bánh, từ trường học tới giếng. Tấm ga đầu tiên phồng lên.
+Âm: Dây bật. Vải ướt vỗ.
+Shot: WS dây phơi như mạng nhện; MS ông Kolb giữ thang; VFX tấm ga đầu tiên phồng
+Ông Kolb: Bà giết tôi mất. Tôi là đàn ông đấy.
+Marta: Ông giữ thang đi. Giữ thang có trong lệnh cấm đâu.
+### 8 | 09 giờ 00 | Quảng trường | sáng | 120s | gió ngừng, vải rũ xuống
+Ý: Viên sĩ quan bước ra. Cả làng trắng xóa. Ông đi giữa những tấm ga, không giật tấm nào. Ông hỏi chuyện giặt giũ.
+Hình: Máy theo ông qua các lớp ga, chỉ thấy chân và bóng. Đàn bà đứng yên sau vải của mình.
+Âm: Gót giày. Nước nhỏ giọt.
+Shot: CAM theo chân ông xuyên các lớp ga; WS cả quảng trường; MCU Viên sĩ quan và Marta
+Viên sĩ quan: Các bà giặt nhiều.
+Marta: Thứ Hai.
+Viên sĩ quan: Thứ Hai tuần trước tôi thấy ít hơn.
+Marta: Tuần trước trời xấu.
+Viên sĩ quan: Đến trưa cất vào. Trưa mà còn thấy vải, tôi hiểu đó là cờ.
+## HỒI 2 | Buổi trưa | Cất hay không cất
+### 9 | 09 giờ 45 | Nhà giặt chung | sáng | 105s | nắp chậu úp xuống
+Ý: Đàn bà cãi nhau. Có người muốn cất. Danuta hỏi: các bà phơi cho ai nhìn? Cho người Mỹ, hay cho chúng tôi?
+Hình: Chậu úp thành ghế ngồi. Danuta đứng, trên ngực còn viền chỉ quanh chỗ miếng vải đã tháo.
+Âm: Nước nhỏ giọt đều.
+Shot: WS cuộc cãi; ECU viền chỉ trên ngực áo; MCU Danuta
+Danuta: Em trai tôi treo một miếng vải ở cửa chuồng cho mát. Ai báo ông Kolb là ra hiệu cho máy bay?
+ĐÁM ĐÔNG: Chuyện cũ rồi.
+Danuta: Tháng Mười.
+### 10 | 10 giờ 20 | Sân nhà Marta | sáng | 100s | tay áo xanh đung đưa
+Ý: Liesl hỏi vì sao áo anh Martin phơi riêng. Marta kể một câu, rồi đi vắt ga. Danuta nắm đầu ga bên kia.
+Hình: Hai người đàn bà xoắn một tấm ga ngược chiều nhau. Nước chảy ở giữa.
+Âm: Vải nghiến.
+Shot: CU tay áo xanh; MS hai người vắt ga; MCU Marta
+Liesl: Sao bác không cho ai mặc?
+Marta: Nó còn giữ cái vai.
+Danuta: Em trai tôi không để lại cái áo nào.
+Marta: Tôi biết. Tôi giặt chăn chuồng ngựa hôm ấy. Tôi biết và tôi giặt.
+### 11 | 10 giờ 50 | Trường học | sáng | 95s | cửa sổ thành bốn ô trắng
+Ý: Toni nhìn qua cửa sổ, thấy ga trắng của mẹ. Một đứa hỏi nếu có lệnh thì mình bắn vào đâu. Không ai trả lời.
+Hình: Bốn ô cửa sổ đầy vải trắng. Năm cái mũ quá rộng.
+Âm: Phấn viết còn trên bảng: bài hát mùa xuân.
+Shot: WS lớp học; POV cửa sổ; MCU Toni
+Toni: Tấm kia của nhà tớ. Có miếng vá hình con vịt.
+ĐÁM ĐÔNG: Mẹ cậu vá à?
+Toni: Tớ vá.
+### 12 | 11 giờ 15 | Ruộng ngoài làng | gần trưa | 100s | ống nhòm lia qua lại
+Ý: Bên kia đồi, Hạ sĩ Reed nhìn qua ống nhòm. Cấp trên hỏi có cờ trắng không. Anh không biết phải trả lời sao.
+Hình: Trong vòng tròn ống nhòm: một ngôi làng phơi ba trăm tấm ga.
+Âm: Điện đài rè. Chim.
+Shot: POV ống nhòm; MCU Hạ sĩ Reed; WS làng trắng từ xa
+Hạ sĩ Reed: Không có cờ. Có... đồ giặt.
+ĐÁM ĐÔNG: Đồ giặt thì sao?
+Hạ sĩ Reed: Rất nhiều. Tôi nghĩ họ đang nói gì đó. Rất to.
+### 13 | 11 giờ 45 | Quảng trường | gần trưa | 110s | chuông chạy tới gần mười hai
+Ý: Mười lăm phút nữa là trưa. Từng nhà bước ra, tay chạm vào kẹp. Không ai muốn là người tháo đầu tiên. Không ai muốn là người cuối cùng còn vải.
+Hình: Hàng trăm bàn tay trên kẹp gỗ. Liesl đi dọc dây đếm kẹp chưa tháo.
+Âm: Đồng hồ tháp chuông.
+Shot: CU bàn tay trên kẹp; WS quảng trường nín; MCU Liesl
+Liesl: Ba trăm mười hai. Ba trăm mười hai. Vẫn ba trăm mười hai.
+Ông Kolb: Bà Marta, tôi xin bà.
+Marta: Chưa khô.
+### 14 | 12 giờ 00 | Quảng trường | trưa | 135s | chuông điểm mười hai tiếng, gió lên
+Ý: Chuông trưa. Lính ra. Gió bất ngờ nổi, mọi tấm ga phồng cùng lúc, che kín, không ai thấy ai. Khi gió lặng, chỗ lính đứng thưa đi: có những đứa đã đi qua một tấm ga và không trở ra.
+Hình: Biển trắng. Một cái mũ quá rộng lăn trên đá. Sau tấm ga có vá hình con vịt, một đôi giày to được giấu sau chậu.
+Âm: Mười hai tiếng chuông, vải vỗ như cánh chim lớn.
+Shot: VFX cả làng trắng phồng; CU mũ lăn; WS hàng lính thưa đi
+Viên sĩ quan: Còn mấy người?
+ĐÁM ĐÔNG: Thưa, bốn.
+Viên sĩ quan: Sáng nay là mười bốn.
+### 15 | 12 giờ 20 | Nhà giặt chung | trưa | 100s | nắp chậu kê lên
+Ý: Dưới những chậu úp là mấy thiếu niên. Đàn bà ngồi lên trên, vá đồ. Viên sĩ quan vào, hỏi mượn cây kim.
+Hình: Năm người đàn bà ngồi trên năm cái chậu. Một ngón chân thò ra, Danuta đặt giỏ lên trên.
+Âm: Kim xuyên vải. Có ai hắt hơi, cả năm bà cùng hắt hơi theo.
+Shot: WS nhà giặt; CU ngón chân và cái giỏ; MCU Viên sĩ quan
+Viên sĩ quan: Tôi đứt cúc cổ.
+Marta: Để tôi đính cho. Ngài đứng yên.
+Viên sĩ quan: Tay bà vững đấy.
+Marta: Tôi mới tập từ sáng.
+### 16 | 13 giờ 00 | Đường ra khỏi làng | trưa | 90s | xe tải nhỏ dần
+Ý: Bốn người lính còn lại lấy xe đi. Không ai bảo họ. Viên sĩ quan đứng trên đường, thẳng tắp, không còn ai để ra lệnh.
+Hình: Bụi. Một người, một cái bóng ngắn giữa trưa.
+Âm: Động cơ mất dần.
+Shot: LS xe tải xa; WS một mình ông giữa đường; CU găng da siết
+Viên sĩ quan: Nghiêm.
+KỂ: Không có ai ở đó để đứng nghiêm cả.
+### 17 | 14 giờ 10 | Sân nhà Marta | chiều | 110s | dây phơi đung đưa, một chỗ trống
+Ý: Máy lướt qua dây phơi như buổi sáng. Có một chỗ trống. Chiếc kẹp thứ bốn mươi hai kẹp vào không khí. Người xem thấy trước Marta.
+Hình: Chỗ trống hình cái áo giữa hai tấm ga. Sau nhà, trong hố ủ phân, một chiếc găng da nhô ra.
+Âm: Dây kêu nhẹ vì hụt trọng lượng.
+Shot: CAM lướt dọc dây; ECU kẹp không; CU găng da trong đống rơm
+Marta: Liesl. Cháu cất áo anh rồi à?
+Liesl: Cháu có dám đâu.
+## HỒI 3 | Buổi chiều | Chiếc áo
+### 18 | 15 giờ 00 | Đầu làng | chiều | 105s | bóng xe đổ dài trên ga trắng
+Ý: Người Mỹ vào, chậm, giữa hai hàng ga. Dân làng đứng trước nhà, ai cũng cười. Hạ sĩ Reed đọc từ trong sổ.
+Hình: Xe lăn qua. Ga phủ lên mũi xe, Liesl chạy ra gỡ, vì phơi rồi phải giữ sạch.
+Âm: Bánh xích chậm. Không ai reo.
+Shot: WS xe và ga trắng; CU Liesl gỡ ga khỏi xe; MCU Hạ sĩ Reed
+Hạ sĩ Reed: Chào... các bà. Có... quần lính ở đây không?
+Marta: Có tất. Quần thì khô rồi.
+Hạ sĩ Reed: Ý tôi là quân.
+### 19 | 15 giờ 40 | Quảng trường | chiều | 120s | hàng đàn ông đứng trước lò bánh
+Ý: Đàn ông trong làng phải đứng thành hàng. Mười một người, toàn già và què. Rồi có người thứ mười hai, áo xanh, tóc ướt, giới thiệu là anh họ ông Kolb.
+Hình: Hàng người còng, nghiêng, khập khiễng. Người thứ mười hai cố đứng khom, nhưng lưng cứ tự thẳng lại.
+Âm: Bút Reed gạch từng người.
+Shot: WS hàng đàn ông; CU gót chân tự chụm lại; MCU Ông Kolb vã mồ hôi
+Hạ sĩ Reed: Người này?
+Ông Kolb: Anh... anh họ tôi. Bên ngoại.
+Viên sĩ quan: Tôi làm ruộng.
+Hạ sĩ Reed: Trồng gì?
+Viên sĩ quan: Lúa... mạch.
+### 20 | 15 giờ 50 | Quảng trường | tiếp theo | 140s | cả quảng trường quay nhìn một chiếc áo
+Ý: Marta đi ra với giỏ đồ và nhìn thấy áo con trai mình đang đứng trong hàng. Trong một giây bà tưởng. Rồi bà thấy cổ áo. Không người lớn nào mở miệng. Liesl nói.
+Hình: Giỏ đồ rơi. Cái vai áo, chỗ "còn giữ vai". Cả quảng trường quay lại, từng khuôn mặt nhận ra.
+Âm: Mọi âm thanh tắt. Chỉ còn một chiếc kẹp rơi xuống đá.
+Shot: MCU Marta; ECU vai áo xanh; WS quảng trường quay lại; MCU Liesl
+Liesl: Áo ấy không có ai mặc.
+Hạ sĩ Reed: Cháu nói gì?
+Liesl: Áo anh Martin. Thứ Hai nào bác cũng giặt. Anh Martin chết rồi. Cả làng ai cũng biết là áo ấy không có ai mặc.
+### 21 | 15 giờ 55 | Quảng trường | tiếp theo | 115s | gót giày chụm đánh cộp
+Ý: Reed nhìn hết mặt người lớn, ai cũng nhìn xuống đất. Marta bước tới, không đánh, không khóc. Bà cài lại cái cúc cổ.
+Hình: Tay đỏ của bà trên cổ áo, đúng động tác buổi trưa. Ông ta đứng nghiêm theo phản xạ.
+Âm: Gót giày cộp một tiếng. Thế là đủ.
+Shot: ECU tay và cúc cổ; CU gót chụm; MCU Viên sĩ quan
+Marta: Trưa nay tôi cũng đứng sát thế này, tay cầm kim. Ngài đứng yên giỏi lắm.
+Viên sĩ quan: Bà không hiểu đâu. Tôi chỉ muốn về nhà.
+Marta: Nó cũng thế. Cởi áo ra.
+### 22 | 16 giờ 30 | Quảng trường | chiều | 110s | sổ Reed lật trang mới
+Ý: Reed hỏi còn ai nữa không. Mọi người nói không, chúng tôi ở đây ai cũng ghét họ. Danuta cười thành tiếng. Reed đưa cho cô cây bút.
+Hình: Tạp dề đỏ với vệt tròn sẫm bay phần phật trên dây sau lưng người đang nói. Danuta đi dọc dây phơi, chỉ từng món.
+Âm: Bút. Gió.
+Shot: WS dân làng cười; ECU tạp dề đỏ có vệt tròn; MCU Danuta
+ĐÁM ĐÔNG: Chúng tôi treo cờ trắng cả làng đấy chứ!
+Danuta: Đẹp lắm. Giờ tôi đọc, anh ghi. Cái chăn ngựa này, tháng Mười.
+Ông Kolb: Cô Danuta, chuyện ấy...
+Marta: Để cô ấy đọc. Tôi làm chứng.
+### 23 | 18 giờ 20 | Sân nhà Marta | hoàng hôn | 120s | ga cuối cùng gỡ xuống
+Ý: Người ta thu ga. Toni chui ra từ chậu, chân tê, hỏi mẹ có gì ăn. Marta cầm chiếc áo xanh. Lần đầu nó bẩn, có mồ hôi của người khác. Bà không biết có giặt nữa không.
+Hình: Trời hồng qua vải. Chiếc áo nhàu trong lòng bà. Danuta ngồi xuống cạnh.
+Âm: Ga gập, bốn góc gặp nhau.
+Shot: WS thu ga lúc hoàng hôn; CU áo xanh nhàu; MCU Marta và Danuta
+Danuta: Thứ Hai tuần sau.
+Marta: Không. Tối nay.
+Marta: Rồi đưa cho thằng Toni. Vai nó vừa.
+### 24 | 19 giờ 00 | Quảng trường | tối | 140s | dây phơi trống trên nền trời, một kẹp còn lại
+Ý: Dây trống. Trên dây dài nhất Danuta treo một mẩu vải nhỏ ở chỗ cửa chuồng em trai từng treo, và cả làng đi qua phải thấy. Liesl đếm kẹp lần cuối.
+Hình: Quảng trường nhá nhem. Một mảnh vải bằng bàn tay. Ông Kolb dừng lại, bỏ mũ, đứng rất lâu.
+Âm: Accordion. Lần đầu không có tiếng kê bàn trên gác.
+Shot: WS dây phơi trống; ECU mẩu vải nhỏ; MCU Liesl
+Liesl: Bốn mươi hai. Đủ rồi bác ơi.
+Marta: Đếm lại đi.
+Liesl: Bốn mươi hai thật mà.
+Marta: Còn cái kia. Cái ấy đừng cất.

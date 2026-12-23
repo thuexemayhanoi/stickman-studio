@@ -1,0 +1,239 @@
+# WW3-02 | Làng không có trên bản đồ
+@logline: Để cứu làng mình, cô vẽ bản đồ xóa nó khỏi mọi tờ bản đồ. Ngôi làng thoát được chiến tranh, và rồi không ai tìm ra nó để báo rằng hòa bình đã đến.
+@period: Tương lai giả tưởng, không ghi năm
+@place: Phòng Bản đồ ở thủ phủ xứ Đông Lĩnh và làng Mây Trong giữa núi (địa danh hư cấu)
+@premise: Hai mạch phim đan nhau: Diệp ở thành phố với tờ bản đồ đã tẩy, và làng Mây Trong sống không khói ban ngày, không đèn ban đêm.
+@conflict: Cái chấm bị xóa kéo theo tất cả: lương thực, thuốc, thư từ, danh sách. Diệp càng tìm cách đặt làng trở lại thì giấy tờ càng chứng minh làng chưa từng có.
+@twist: Hai mạch phim không diễn ra cùng lúc. Toàn bộ những ngày trốn tránh ở làng mà người xem thấy đều nằm sau khi chiến tranh đã hết. Những máy bay họ sợ là máy bay đi tìm họ.
+@theme: Giấu quá giỏi thì cũng lạc luôn điều tốt lành.
+@fiction: Toàn bộ là giả tưởng. Xứ Đông Lĩnh, làng Mây Trong, Phòng Bản đồ, cuộc chiến và mọi nhân vật đều hư cấu, không ám chỉ quốc gia hay sự kiện nào có thật.
+@char: Diệp | người vẽ bản đồ, 31 tuổi | kính tròn, bút chì cài búi tóc, vai khom về phía bàn | nữ trẻ, chính xác, giọng khô che lo
+@char: Bà Hiền | trưởng làng Mây Trong, 62 tuổi | nhỏ, lưng thẳng, chùm nút dây đếm ngày quấn cổ tay | nữ già, khẽ mà có uy
+@char: Lụm | người đưa thư của làng, 27 tuổi | cao, túi thư xẹp, đi đường nào cũng như có việc | nam trẻ, lạc quan gượng
+@char: Nếp | bé gái 7 tuổi, lớn lên trong bóng tối | tóc tơ, luôn đi nhón, huýt sáo như chim | trẻ em, thì thầm quen miệng
+@char: Khang | đồng nghiệp của Diệp, 35 tuổi | tròn, áo len vá khuỷu, cốc nước chè luôn trên tay | nam trầm, tếu
+@char: Ông Đoan | trưởng Phòng Bản đồ, 58 tuổi | cà vạt chặt, thước kẻ trong túi ngực | nam già, đúng quy cách
+@need: CHR | Người vẽ bản đồ kính tròn, bút chì cài tóc
+@need: CHR | Dân làng Mây Trong áo màu đất, đi nhón chân
+@need: MOT | Cả làng ẩn nấp trong mười nhịp, bốn mươi dáng
+@need: MOT | Tô chì lên vết hằn cho nét cũ hiện ra
+@need: BG | Phòng Bản đồ với bàn đèn hộp và tủ ngăn kéo cao
+@need: BG | Làng trong thung lũng sương, mái phủ lá ngụy trang
+@need: BG | Đường núi mất biển chỉ dẫn, cột trơ
+@need: PRP | Tờ bản đồ có vết tẩy tròn
+@need: PRP | Thùng hàng có dù rơi
+@need: PRP | Chuỗi nút dây đếm ngày
+@need: VFX | Đèn làng bật lần lượt nhìn từ núi xa
+@need: SFX | Tiếng sáo miệng giả tiếng chim, sáu câu
+@need: MUS | Hai chủ đề đan chéo, bút chì gõ và sáo lá
+@need: TPL | Mẫu cảnh cắt song song hai nơi khớp động tác
+## HỒI 1 | Cái chấm | Diệp xóa làng, làng tập biến mất.
+### 1 | Phòng Bản đồ | Thủ phủ, tòa nhà hành chính | đêm, tháng thứ ba của chiến tranh | 95s | đầu bút chì chạm giấy thành ngọn núi
+Ý: Chấm trên bản đồ nghĩa là bị nhìn tới.
+Hình: Những bàn đèn hộp xếp hàng. Người vẽ cúi như thợ kim hoàn. Ông Đoan giao danh sách chấm cần tô đậm, không ai hỏi để làm gì.
+Âm: Bút chì. Máy sưởi. Còi xa.
+Shot: WS phòng đầy bàn sáng; ECU đầu bút tô một chấm; MCU Diệp
+Ông Đoan: Chấm nào mờ thì tô lại. Trên cần nhìn cho rõ.
+Diệp: Nhìn rõ để làm gì ạ?
+Ông Đoan: Phòng ta vẽ. Phòng khác nhìn.
+Khang: Tôi vẽ cái hồ này đẹp thế, chắc chẳng ai xuống tắm.
+### 2 | Ngày thứ chín trăm lẻ hai | Làng Mây Trong | bình minh sương | 90s | nút dây thắt lại
+Ý: Làng có luật riêng để không bị thấy. Con số ngày được nói ra, như vô tình.
+Hình: Bà Hiền thắt thêm một nút vào sợi dây đã quấn mấy vòng cổ tay. Mái nhà phủ lá, dây phơi giăng dưới tán cây. Trẻ con đi nhón.
+Âm: Tiếng sáo miệng như chim, chuyền từ nhà này qua nhà kia.
+Shot: ECU nút dây; WS làng ẩn dưới lá; MCU Nếp huýt sáo
+Bà Hiền: Chín trăm lẻ hai. Không khói ban ngày, không đèn ban đêm.
+Nếp: Bà ơi, đèn trông thế nào?
+Bà Hiền: Như con đom đóm mà không biết sợ.
+### 3 | Cục tẩy | Phòng Bản đồ | khuya | 110s | vụn tẩy rơi như tuyết xuống thung lũng
+Ý: Diệp thấy làng mình trong danh sách và xóa nó.
+Hình: Ngón tay cô dò danh sách, dừng. Mây Trong, một chấm bằng đầu kim. Cô nhìn quanh. Tẩy. Xóa luôn con đường vào, con suối, cái tên. Thổi nhẹ.
+Âm: Cục tẩy trên giấy to như xẻng xúc đất. Rồi lặng.
+Shot: ECU chấm mực; MCU Diệp nín thở; TOP vùng trắng tròn trên bản đồ
+Diệp: Không có đường vào. Không có suối. Không có ai.
+Diệp: Mẹ ơi, con cho mẹ đi vắng nhé.
+### 4 | Tiếng trên trời | Làng Mây Trong | đêm | 100s | bóng cánh quét qua mái lá
+Ý: Máy bay bay qua, làng nín thở, nó lượn thêm vòng nữa rồi đi. Họ tin mình trốn giỏi.
+Hình: Bà Hiền giơ tay, cả làng biến mất trong mười nhịp. Bếp đã úp. Chỉ còn mắt trong khe. Máy bay chậm lạ, lượn hai vòng, nháy đèn.
+Âm: Động cơ đều, không gầm. Trong nhà, bốn mươi người cùng nín thở.
+Shot: WS làng tan vào tối; CU mắt Nếp trong khe; LOW bụng máy bay nháy đèn
+Nếp: Nó nháy mắt với mình kìa.
+Bà Hiền: Suỵt. Đừng nháy lại.
+Lụm: Đi rồi. Nó không thấy. Làng mình trốn giỏi nhất nước!
+### 5 | Tờ bản đồ nhẹ | Phòng Bản đồ | sáng hôm sau | 90s | tro giấy bay lên thành đàn chim
+Ý: Khang biết, và che cho cô. Bản gốc bị đốt.
+Hình: Khang soi tờ bản đồ lên đèn, thấy vùng giấy mỏng. Anh đổ nước chè lên đúng chỗ ấy, xin lỗi ầm ĩ. Diệp đốt bản can gốc trong cốc sứ.
+Âm: Cốc đổ. Lửa giấy.
+Shot: OTS Khang soi đèn; CU nước chè loang; ECU tro trong cốc
+Khang: Tờ này nhẹ hơn hôm qua. Khoảng... bốn mươi nóc nhà.
+Diệp: Anh định báo à?
+Khang: Báo gì? Tôi hậu đậu, tôi làm đổ chè. Cả phòng thấy rồi đấy.
+Ông Đoan: Anh Khang! Vẽ lại tờ khác! Cứ theo tờ này mà vẽ!
+### 6 | Cái thùng từ trên trời | Bìa rừng làng Mây Trong | sáng, ngày thứ chín trăm mười | 105s | đất lấp kín khung hình
+Ý: Một thùng hàng rơi xuống. Cả làng sợ và chôn nó.
+Hình: Thùng gỗ có dù trắng mắc trên cây mít. Mọi người đứng thành vòng rất rộng. Lụm chọc bằng sào dài nhất làng. Họ chôn cả thùng lẫn dù, giậm đất, trồng khoai lên trên.
+Âm: Sào chạm gỗ, cả làng nhảy lùi. Bên trong thùng có tiếng lạch cạch vui tai.
+Shot: LOW cái dù trắng; WS vòng người; CU đất lấp lên chữ trên thùng, khuất một nửa
+Lụm: Nó kêu lạch cạch. Đồ nguy hiểm toàn kêu lạch cạch.
+Nếp: Có chữ bà ơi. Chữ gì đấy ạ?
+Bà Hiền: Không đọc. Chữ rơi từ trên trời xuống thì không đọc. Chôn.
+### 7 | Danh sách tiếp tế | Phòng Bản đồ | tháng thứ tám của chiến tranh | 90s | cột chữ trôi, có một dòng trống
+Ý: Hậu quả đầu tiên: làng không có trong danh sách gạo và thuốc.
+Hình: Người bên Ban Tiếp tế trải danh sách lên bản đồ của Diệp để vạch đường xe. Ngón tay ông lướt qua vùng trắng. Diệp mở miệng, rồi thôi.
+Âm: Bút đỏ rít từng tuyến đường.
+Shot: TOP đường đỏ đi vòng vùng trắng; MCU Diệp; CU bàn tay cô nắm lại
+ĐÁM ĐÔNG: Chỗ này toàn núi, khỏi đi. Tiết kiệm được hai xe.
+Diệp: Có khi... có khi trong ấy có người.
+ĐÁM ĐÔNG: Theo bản đồ thì không. Cô vẽ mà.
+### 8 | Hộp thuốc rỗng | Nhà bà Nhàn, làng Mây Trong | đêm | 95s | nến che tay, một vệt sáng mảnh
+Ý: Làng cạn thuốc. Người già nhất yếu dần.
+Hình: Bà Nhàn nằm sau vách kín. Lụm lắc hộp thuốc, rỗng. Bà Hiền đắp lá. Nếp huýt sáo ru, câu sáo hay nhất làng.
+Âm: Hộp rỗng. Sáo miệng rất khẽ.
+Shot: MS quanh giường; ECU hộp thuốc rỗng; MCU Lụm nghĩ ra điều gì
+Lụm: Tháng này thế nào cũng có thư. Có thư là có thuốc.
+Bà Hiền: Chín trăm mười lăm ngày rồi, cậu nói câu ấy bao nhiêu lần?
+Lụm: Chín trăm mười bốn. Có hôm tôi ốm.
+## HỒI 2 | Bản đồ đúng, làng sai | Diệp không đặt lại được cái chấm. Làng ngày càng giỏi biến mất.
+### 9 | Con dấu | Phòng Bản đồ | tháng thứ mười của chiến tranh | 100s | con dấu nện xuống tối khung
+Ý: Diệp xin sửa bản đồ, bộ máy trả lời bằng quy trình.
+Hình: Bản đồ mới đã in, đóng dấu, chồng cao tới ngực. Ông Đoan chỉ từng con dấu như chỉ các tầng trời.
+Âm: Dấu nện đều. Diệp nói càng lúc càng nhỏ.
+Shot: WS núi bản đồ; ECU con dấu; MCU Diệp và ông Đoan
+Diệp: Thưa ông, thiếu một làng.
+Ông Đoan: Tờ này bảy con dấu. Cô tìm cho tôi con dấu thứ tám bảo là thiếu.
+Diệp: Tôi sinh ra ở đấy.
+Ông Đoan: Theo tờ này thì cô sinh ra ở lưng chừng núi, không có người. Tôi khuyên cô đừng nói to.
+### 10 | Thư tự viết | Trạm thư, làng Mây Trong | chiều sương | 105s | phong bì cũ lộn ngược mặt
+Ý: Lụm tự viết thư giả từ thành phố cho cả làng vui.
+Hình: Lụm lộn phong bì cũ, viết bằng ba kiểu chữ khác nhau. Anh đi phát từng nhà, giả vờ mệt vì đường xa. Người nhận biết nét chữ ấy, vẫn đọc to.
+Âm: Bút, sáo lá buồn cười.
+Shot: ECU ngòi bút đổi nét; MS Lụm giả thở dốc; MCU bà Hiền đọc thư
+Lụm: Thư của cô Diệp nhà bà đây! Đường xa quá, tôi mòn cả dép.
+Bà Hiền: Nó viết là, con khỏe, thành phố vẫn đẹp, con hay ăn thịt gà.
+Lụm: Đấy, sướng thế.
+Bà Hiền: Con Diệp nhà tôi không ăn thịt gà từ bé. Thôi, cậu để đấy, tôi đọc lại.
+### 11 | Trần nhà rung | Hầm lưu trữ dưới tòa nhà | đêm, tháng thứ mười hai | 110s | bụi phủ kính, trắng xóa
+Ý: Tòa nhà bị phá hỏng, tủ hồ sơ mất, Khang bị thương nặng.
+Hình: Dưới hầm, đèn đung đưa, tủ ngăn kéo đổ như domino. Bản đồ bay như chim. Sau bụi, Diệp bò tìm kính, tìm thấy cốc chè sứt của Khang trước.
+Âm: Rung trầm, gỗ đổ, rồi ù đặc. Giọng Khang xa.
+Shot: WS tủ đổ; ECU mắt kính nứt; CU cốc sứt; MCU Diệp gọi
+Diệp: Anh Khang! Anh nói gì đi, nói nhảm cũng được!
+Khang: Tôi đang nằm lên... cái hồ. Đã bảo là chẳng ai xuống tắm mà.
+Diệp: Nằm yên. Đừng cười.
+### 12 | Trò đi trốn | Làng Mây Trong | chiều, ngày thứ chín trăm hai mươi | 100s | gốc cây rỗng, tối đen
+Ý: Trẻ con làng này trốn giỏi tới mức đáng sợ.
+Hình: Lũ trẻ chơi đi trốn. Người đi tìm bỏ cuộc sau một nhịp vì biết không thể thấy. Tối đến, thiếu một đứa. Nếp ngồi trong gốc cây rỗng, nhìn cả làng đi tìm mà không ra.
+Âm: Tiếng gọi thì thầm của bốn mươi người. Không ai dám gọi to.
+Shot: WS sân trống không; MCU Nếp trong gốc cây; WS người lớn gọi thầm
+Bà Hiền: Nếp ơi. Ra đi con. Ra đi, bà không mắng.
+Nếp: Cháu chờ mãi. Không ai tìm ra cháu.
+Bà Hiền: Thì cháu giỏi quá.
+Nếp: Giỏi thế này buồn lắm bà ạ.
+### 13 | Chuông | Đường phố thủ phủ | bình minh, tháng thứ mười sáu | 110s | cờ vải bay che khung
+Ý: Chiến tranh hết ở thành phố.
+Hình: Chuông dồn, người ùa ra đường, thoạt nhìn như chạy loạn. Rồi có người ôm người lạ. Diệp đứng giữa dòng người, kính nứt một mắt, Khang chống nạng cạnh cô.
+Âm: Chuông như còi báo động, rồi thành nhạc. Khóc, cười.
+Shot: WS phố vỡ òa; MCU Diệp; CU hai bàn tay lạ nắm nhau
+ĐÁM ĐÔNG: Hết rồi! Ký rồi! Hết thật rồi!
+Khang: Cô còn đứng đấy làm gì? Về quê đi!
+Diệp: Vâng. Tôi về... Tôi về đường nào hả anh?
+### 14 | Người muốn đi | Miệng thung lũng, làng Mây Trong | chiều | 95s | sương khép lối mòn
+Ý: Lụm muốn ra ngoài hỏi tin, làng không cho.
+Hình: Lụm đứng ở lối ra, túi thư xẹp. Lối đã bị chính dân làng trồng gai, nhổ biển chỉ đường. Bà Hiền giơ sợi dây nút.
+Âm: Gió qua gai. Sáo cảnh báo.
+Shot: WS lối mòn mọc gai; MCU Lụm; ECU tấm biển tên làng bị chôn nửa
+Lụm: Bà để tôi ra hỏi. Có khi ngoài ấy đỡ rồi.
+Bà Hiền: Người ra năm kia, không về. Người ra năm ngoái, không về.
+Lụm: Có khi họ về mà không tìm thấy mình.
+Bà Hiền: ... Trời sắp tối. Vào đi, đừng nói to.
+### 15 | Người không có quê | Văn phòng Hồi hương | nhiều tháng sau hòa bình | 110s | tập hồ sơ gấp lại như cánh cửa
+Ý: Diệp gõ cửa từng bàn giấy, không ai tìm ra làng cô.
+Hình: Hàng dài người nhận vé về quê. Đến Diệp, nhân viên dò bản đồ, chính là tờ của cô. Vết ố nước chè hình tròn nằm đúng chỗ ấy. Máy bay tìm kiếm đã bay hai mươi lượt và không thấy gì.
+Âm: Dấu nện đều như cũ.
+Shot: WS hàng người hồi hương; TOP vết ố tròn; MCU Diệp
+ĐÁM ĐÔNG: Chỗ này là vết chè, chị ạ.
+Diệp: Làng tôi ở dưới vết chè.
+ĐÁM ĐÔNG: Có người kêu như chị rồi. Hai anh ở núi. Máy bay lượn hai mươi lượt, thả cả thùng quà. Không khói, không đèn, không ai ra. Làng chị chắc...
+Diệp: Đừng nói hết câu.
+### 16 | Que diêm | Nhà bà Nhàn, làng Mây Trong | đêm, ngày thứ chín trăm bốn mươi | 115s | đốm lửa bị bàn tay úp kín
+Ý: Nếp thắp một ngọn đèn cho bà Nhàn nhìn thấy mặt mình. Cả làng dập đi. Bà Nhàn mất trong đêm ấy.
+Hình: Ngọn đèn nhỏ lần đầu soi mặt hai người. Bà Nhàn cười, sờ má Nếp. Cả làng ùa vào, mười bàn tay úp xuống. Tối. Khi mắt quen lại, tay bà Nhàn đã buông.
+Âm: Diêm xèo. Bước chân dồn. Rồi câu sáo ru, một mình.
+Shot: MCU hai gương mặt trong ánh đèn; CU mười bàn tay úp; WS căn nhà tối
+Nếp: Bà Nhàn bảo bà muốn xem mặt cháu.
+Bà Hiền: Cháu có biết đèn thì trời nhìn thấy không?
+Nếp: Bà Nhàn cũng nhìn thấy. Bà bảo cháu giống mẹ.
+## HỒI 3 | Tìm một nơi trốn giỏi | Diệp về làng, và làng trốn cô.
+### 17 | Vết hằn | Phòng trọ của Diệp | đêm mưa | 110s | nét chì hiện lên như sương tan
+Ý: Tẩy xóa được mực chì, không xóa được vết hằn.
+Hình: Diệp tìm được một tờ lót dưới bàn vẽ cũ của mình, trắng tinh. Khang nghiêng đèn. Cô tô chì nhẹ lên giấy, đường mòn, con suối, chấm làng trắng hiện dần.
+Âm: Chì xoẹt đều. Hai chủ đề nhạc lần đầu chạm nhau.
+Shot: ECU chì tô trên giấy; MCU Diệp; TOP con đường trắng hiện
+Khang: Cô ấn bút mạnh tay từ hồi mới vào nghề. Ông Đoan mắng suốt.
+Diệp: Đây. Suối đây. Đường đây.
+Khang: Lần đầu tiên tôi thấy có người mừng vì viết hỏng giấy.
+### 18 | Hỏi đường | Đường núi | nhiều ngày | 100s | cột biển trơ nối nhau
+Ý: Càng gần làng càng không ai biết làng.
+Hình: Diệp đi bộ, giơ tờ chì cho người ta xem. Cột chỉ đường bị nhổ. Người thung lũng bên kể chuyện lạ: trong sương có loài chim hót theo bài.
+Âm: Gió. Bước chân. Một câu sáo xa đến mức không chắc là thật.
+Shot: XWS người nhỏ trên đèo; MS người chăn dê lắc đầu; MCU Diệp nghiêng tai
+Diệp: Bác có biết làng Mây Trong không?
+ĐÁM ĐÔNG: Không. Trong ấy chỉ có chim. Mà chim gì hót lạ, cứ ba con hót xong lại có một con trả lời.
+Diệp: Trả lời thế nào ạ?
+ĐÁM ĐÔNG: Như người lớn mắng trẻ con.
+### 19 | Làng không người | Làng Mây Trong | chiều | 130s | bếp ấm, khói bị úp
+Ý: Diệp tìm thấy làng, và cả làng trốn cô.
+Hình: Sáo báo động. Mười nhịp. Diệp bước vào một ngôi làng trống không: măng gọt dở, ghế còn ấm, một cái nôi còn đưa. Cô nhìn đâu cũng gần thấy ai đó. Người xem thấy những con mắt, cô thì không.
+Âm: Tiếng nôi kẽo kẹt chậm dần. Không một hơi thở.
+Shot: WS Diệp giữa sân trống; CU nôi đưa; OTS từ khe tối nhìn ra Diệp
+Diệp: Có ai không? Con là Diệp đây!
+Diệp: Con về rồi... Mẹ ơi?
+Lụm: Giọng giống thật bà ạ.
+Bà Hiền: Ngoài ấy họ bắt chước giỏi lắm. Im.
+### 20 | Câu sáo thiếu | Sân làng | hoàng hôn | 120s | hai đôi môi huýt cùng khung
+Ý: Diệp huýt câu sáo cũ, thiếu nốt cuối. Trẻ con không nhịn được.
+Hình: Diệp ngồi xuống bậc cửa nhà mình, mệt quá, huýt câu mẹ dạy, bỏ lửng nốt cuối. Trong tối, Nếp cắn môi, má phồng lên. Một nốt sáo bật ra. Cả làng nhắm mắt lại.
+Âm: Câu sáo, khoảng trống, rồi nốt trả lời.
+Shot: MCU Diệp; CU má Nếp phồng; WS làng tối hiện dần từng người
+Nếp: Cháu xin lỗi! Nhưng mà nó thiếu một nốt!
+Diệp: Cô để thiếu đấy.
+Bà Hiền: ... Bỏ lửng thế, chỉ có con bé nhà tôi.
+### 21 | Nói khẽ thôi | Sân làng | tiếp | 145s | mọi tiếng động ngừng, kể cả nhạc
+Ý: Cú chuyển. Chiến tranh hết từ lâu.
+Hình: Bà Hiền ôm con mà vẫn ngoái nhìn trời, tay che miệng con. Diệp nói rất khẽ theo mẹ, rồi thôi không khẽ nữa. Bà Hiền lần sợi dây nút, đếm ngược, ngón tay run dần qua hơn bốn trăm nút.
+Âm: Thì thầm. Rồi một giọng nói bình thường, nghe như tiếng nổ.
+Shot: MS hai mẹ con; ECU ngón tay lần nút; MCU bà Hiền
+Bà Hiền: Nói khẽ thôi con. Đêm nay nó hay qua.
+Diệp: Mẹ. Hết rồi.
+Bà Hiền: Hết gạo à?
+Diệp: Hết chiến tranh rồi. Hết từ mười lăm tháng trước.
+Bà Hiền: ... Thế đêm qua mẹ trốn cái gì?
+### 22 | Đào hòa bình | Gốc mít | đêm ấy | 125s | nắp thùng bật, ánh bạc
+Ý: Mở cái thùng đã chôn. Người xem hiểu những cảnh trước đều nằm sau hòa bình.
+Hình: Đào khoai, đào đất, mở thùng: hộp kẹo, bộ đèn, thuốc, một tờ thư in chữ to. Hộp nhạc trẻ con kêu lạch cạch. Cắt nhanh lại: máy bay nháy đèn, thùng rơi, hộp thuốc rỗng. Lụm cầm vỉ thuốc, ngồi bệt xuống.
+Âm: Hộp nhạc chạy nốt câu còn dở. Rồi không ai nói gì.
+Shot: TOP thùng mở; FLASH máy bay nháy đèn; ECU vỉ thuốc; MCU Lụm
+Diệp: Gửi bà con Mây Trong nếu còn ở đó. Hòa bình rồi. Đốt cho chúng tôi một đống lửa.
+Lụm: Mình chôn hòa bình dưới gốc mít.
+Nếp: Rồi trồng khoai lên trên.
+Lụm: Thuốc của bà Nhàn. Nó nằm đây từ hôm chín trăm mười.
+### 23 | Người xóa làng | Bên mộ bà Nhàn | rạng sáng | 135s | hai bóng người trước nấm đất mới
+Ý: Diệp nhận mình đã xóa. Mẹ cô không tha cũng không buộc tội dễ dàng.
+Hình: Diệp quỳ bên mộ, đặt cục tẩy mòn lên đất. Bà Hiền đứng rất lâu. Bà nhặt cục tẩy, bỏ vào túi áo con.
+Âm: Chim thật hót lần đầu, không ai trả lời.
+Shot: WS hai mẹ con và nấm đất; ECU cục tẩy; MCU bà Hiền
+Diệp: Con xóa làng mình khỏi bản đồ. Con sợ họ thấy.
+Bà Hiền: Mấy làng dưới kia thế nào?
+Diệp: ... Có làng không còn.
+Bà Hiền: Thế thì con giữ được bốn mươi người. Con cũng để lạc mất bà Nhàn. Đừng bắt mẹ trừ hai con số ấy cho nhau.
+Bà Hiền: Còn người bảo cả làng im suốt bốn trăm ngày là mẹ. Đứng dậy, hai mẹ con mình cùng nhớ.
+### 24 | Đèn | Làng Mây Trong nhìn từ núi | đêm sau | 140s | một chấm sáng giữa núi đen, giữ lâu rồi tắt phim
+Ý: Làng bật đèn lần đầu, tự đặt mình trở lại bản đồ.
+Hình: Từng nhà lưỡng lự. Nếp bật cái đèn đầu tiên, nhắm tịt mắt. Rồi nhà bên, nhà bên nữa, cả thung lũng sáng. Diệp chấm mực, không phải bút chì, lên giấy. Từ núi xa, làng là một chấm. Máy bay đi qua, nháy đèn, lần này có bốn mươi ngọn đèn nháy lại.
+Âm: Công tắc tách, tách, tách. Trẻ con hét to lần đầu trong đời, tự giật mình. Hai chủ đề nhạc hòa một.
+Shot: MCU Nếp nhắm mắt; WS đèn lan khắp làng; ECU chấm mực; XWS chấm sáng giữa núi
+Nếp: Nó sáng thế này mà không ai mắng à?
+Bà Hiền: Không ai mắng.
+Nếp: Cháu nói to được không?
+Bà Hiền: Nói đi.
+Nếp: CÓ AI Ở ĐẤY KHÔNG!

@@ -1,0 +1,96 @@
+{
+ "film": "WW3-01",
+ "mp4_sha256": "b4e95e201a02cf62f1b65fbcc3f9ca75ad06eb488a60d55468c8c276105569db",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 15,
+  "dien_xuat": 11,
+  "nhan_vat": 8,
+  "boi_canh": 13,
+  "dien_thoai": 7,
+  "loi": 7,
+  "am": 8,
+  "lich_su": 9
+ },
+ "total": 78,
+ "blockers": [],
+ "findings": [
+  {
+   "t": 125.6,
+   "level": "vừa",
+   "what": "Bà Tuyến xuất hiện bằng cắt cứng, đứng đúng chỗ ông Bạch vừa đứng, không có lối vào và không ai gọi tên; ông Bạch biến khỏi khung rồi tới 144,2 s lại ở phía phải đám đông. Người xem lần đầu phải tự đoán đây là ai. Gợi ý: thêm khoảng nửa giây bà bước ra từ đám đông, hoặc để ông Bạch/An gọi tên bà."
+  },
+  {
+   "t": 98.6,
+   "level": "vừa",
+   "what": "Nhảy thời gian hai tuần chỉ có hiệu ứng nhiễu sóng, không có chữ; tới 114,1 s mới biết qua lời An. Lần nhảy sau lại có chữ 'Hai đêm sau'. Gợi ý: thêm chữ 'Hai tuần sau' cùng kiểu."
+  },
+  {
+   "t": 174.1,
+   "level": "vừa",
+   "what": "Khôi đếm 'Ba nghìn bốn trăm hai… ba' không ai giải thích; rồi 'Giữ ca tám giờ… tay mỏi rồi' trong khi cần đang ở vị trí trên và đèn bên anh đang sáng, tới 195,5 s mới gạt xuống. Đoạn trả ơn quan trọng nhất phải tự suy luận. Gợi ý: cho thấy đồng hồ gần tám giờ, hoặc thêm một câu ngắn kiểu 'tôi đếm giây chờ tám giờ'."
+  },
+  {
+   "t": 187.2,
+   "level": "vừa",
+   "what": "Ống nghe của Khôi nhảy góc trong đúng một khung hình: đầu nói từ sát vai (khung 187,17) sang sát cằm (187,21), rồi nhảy ngược lại giữa 187,63 và 187,67. Tay vẫn nắm ống nên không phải vật lơ lửng, nhưng thấy giật. Gợi ý: nội suy góc ống nghe qua 3–5 khung khi đầu quay."
+  },
+  {
+   "t": 49.3,
+   "level": "vừa",
+   "what": "Khôi nghiêng đầu mạnh, bàn tay và đầu dưới ống nghe che một phần tới gần hết miệng đúng lúc nói 'Ga tôi... biển rơi mất rồi' (49,3–49,7 s); lặp lại quanh 60,8 và 66,4–67 s. Trên điện thoại gần như mất khẩu hình. Gợi ý: hạ ống nghe hoặc giảm góc nghiêng khi đang nói."
+  },
+  {
+   "t": 198.9,
+   "level": "vừa",
+   "what": "Câu then chốt 'Tám giờ rồi ông ơi. Đèn về.' đi sát nhạc: mức nhạc ngay trước câu khoảng -17 đến -25 dBFS, câu nói -16,3 dBFS; máy nhận dạng sai 47% ký tự. Chưa kết luận là lỗi giọng, cần tai người xác nhận. Gợi ý: hạ nhạc 4–6 dB trước câu này."
+  },
+  {
+   "t": 149.5,
+   "level": "vừa",
+   "what": "Nhiều cảnh rất tối: YAVG chỉ 53–65 trên thang 16–235 ở 149,5–152,5, 165,3–173 và 202,5–211,9 s. Có chủ ý theo chuyện, nhưng màn điện thoại ngoài sáng sẽ khó thấy mặt và tay. Gợi ý: nâng sáng mặt và viền sáng nhân vật, giữ nền tối."
+  },
+  {
+   "t": 0.0,
+   "level": "nhẹ",
+   "what": "Cảnh rộng (0–11, 22–26, 144–148, 151,6–155 s): nhân vật nhỏ, một phần ba dưới là sàn trống; ở 640 px mặt rất nhỏ. Tiêu đề 1–10,5 s đè lên chân nhân vật, dòng nhãn giả tưởng chữ mảnh."
+  },
+  {
+   "t": 118.5,
+   "level": "nhẹ",
+   "what": "Ông Bạch ngửa/nghiêng đầu khoảng 35 độ, mũ hất theo (118,5–120,3 s; cũng thấy ở 20,4–20,8 s), quá tay so với giọng tỉnh khô của câu."
+  },
+  {
+   "t": 42.0,
+   "level": "nhẹ",
+   "what": "Khôi đứng gần như một thế suốt 42–60 và 77–82 s, bàn tay còn lại khuất sau thân; mặt diễn tốt nhưng thân ít đổi."
+  },
+  {
+   "t": 131.0,
+   "level": "nhẹ",
+   "what": "Sổ đỏ của bà Tuyến đổi bên giữa hai góc máy (bên phải màn hình ở 125,6 s, bên trái ở góc ngược), tạo cảm giác đổi tay."
+  },
+  {
+   "t": 113.7,
+   "level": "nhẹ",
+   "what": "Hộp đàn che gần hết mặt người mẹ ôm con ở mép phải khung, 113,7–117 s."
+  },
+  {
+   "t": 160.7,
+   "level": "nhẹ",
+   "what": "Các câu nhỏ 'Cô ơi, chú Khôi giận mình à?', 'Vì sao?' và hai câu đếm số ở -20 đến -23 dBFS, thấp hơn mặt bằng lời (-15 đến -18) khoảng 4–6 dB; loa điện thoại có thể hụt."
+  },
+  {
+   "t": 103.9,
+   "level": "nhẹ",
+   "what": "Âm xì của ông Bạch mạnh ở 4–9 kHz tại 'xưa', 'suốt', 'sang' (104,3–105,6 s). Gợi ý: khử xì nhẹ."
+  },
+  {
+   "t": 49.9,
+   "level": "nhẹ",
+   "what": "Phụ đề ngắt dòng giữa con số 'một trăm / ba người với một con vẹt'."
+  }
+ ],
+ "method": "Kiểm sha256 trước khi chấm. Xem gói review (shots, motion, phone, audio.png, heard.json) và phụ đề. Tự rút 2.543 khung ở 12 khung/giây từ MP4, xem vài trăm khung qua các bảng ghép ở những chỗ nghi ngờ, và rút khung liền 24 khung/giây phóng to ở 49,0; 184,2; 187,0 và 187,55 s. Đo độ sáng bằng signalstats. Khẩu hình chỉ đối chiếu với mức âm ở 3 đoạn (16,6–21,9; 134,4–138,4; 183,5–188,3 s), khớp trong khoảng 1 khung 12 fps. Mục lời và âm chấm bằng ebur128 (-15,1 LUFS, LRA 8,0 LU, đỉnh thật -1,6 dBFS), astats, silencedetect, phổ và lời nhận dạng lại (CER trung bình 0,121); tôi KHÔNG nghe bằng tai người, nên giọng, thanh điệu, cảm xúc giọng và độ hay của nhạc cần người nghe xác nhận. Đây là điểm của tác nhân, không thay điểm duyệt của người."
+}

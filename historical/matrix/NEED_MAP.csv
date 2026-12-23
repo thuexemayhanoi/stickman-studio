@@ -1,0 +1,550 @@
+﻿kind,need,film,code,cách_nối
+CHR,"Viên lại coi kho nước Triệu, tay áo hẹp, dao khắc đeo hông",CQ-01,HC-CHR-016,soát
+CHR,"Góa phụ Hàm Đan khăn vấn cao, giỏ tre đeo chéo",CQ-01,HC-CHR-017,soát
+CHR,"Bộ đám đông xếp hàng nhận thóc mùa đông, 12 dáng",CQ-01,HC-CHR-045,mở rộng
+MOT,"Khắc thẻ tre, dừng dao, thổi bụi tre",CQ-01,HC-MOT-034,soát
+MOT,"Đong đấu thóc, gạt miệng đấu, giữ tay run",CQ-01,HC-MOT-049,soát
+BG,Cổng kho thóc phường Đông có mái hiên treo thẻ,CQ-01,HC-BG-010,soát
+BG,"Lòng kho rỗng nhiều cột, bụi trong tia sáng",CQ-01,HC-BG-011,soát
+PRP,Thẻ tre treo cổng kho có khía số,CQ-01,HC-PRP-013,soát
+PRP,"Đấu gỗ, thanh gạt và bao thóc xẹp",CQ-01,HC-PRP-014,soát
+SFX,Tiếng vang kho rỗng và tiếng gõ vách,CQ-01,HC-SFX-027,soát
+MUS,"Chủ đề hàng người, đàn cầm và trống da nhỏ",CQ-01,HC-MUS-021,mở rộng
+VFX,Tuyết rơi thưa và hơi thở đông người,CQ-01,HC-VFX-006,soát
+WPN,"Kích dài dựng góc chòi canh, đạo cụ bóng nền",CQ-01,HC-WPN-097,soát
+TPL,"Mẫu cảnh hàng người trước cổng, máy trượt ngang",CQ-01,HC-TPL-002,soát
+CHR,"Thợ chỉnh chuông già lưng gù, tạp dề da",CQ-02,HC-CHR-046,mở rộng
+CHR,"Đội nữ gõ chuông nước Tăng, váy dài, vồ gỗ",CQ-02,HC-CHR-047,mở rộng
+MOT,"Gõ chuông hai điểm giữa và bên, thân xoay theo",CQ-02,HC-MOT-065,mở rộng
+MOT,Áp tay lên chuông để nghe rung,CQ-02,HC-MOT-066,mở rộng
+BG,Sảnh nhạc có giàn chuông ba tầng hình thước thợ,CQ-02,HC-BG-033,mở rộng
+BG,"Lò đúc đồng ven sông, khuôn đất xếp hàng",CQ-02,HC-BG-034,mở rộng
+PRP,"Giàn chuông 65 quả, tượng người đỡ xà",CQ-02,HC-PRP-041,mở rộng
+PRP,Quả chuông lớn lẻ bộ trên xe bò,CQ-02,HC-PRP-042,mở rộng
+VFX,"Vòng âm thanh lan từ chuông, hai màu cho hai âm",CQ-02,HC-VFX-031,mở rộng
+SFX,"Chuông đồng hai âm, 12 cao độ",CQ-02,HC-SFX-064,mở rộng
+MUS,"Khúc chuông về nhà, giai điệu hai tiếng",CQ-02,HC-MUS-022,mở rộng
+CAM,Trượt dọc giàn chuông theo vòng thước thợ,CQ-02,HC-CAM-019,mở rộng
+CHR,"Người mang thư thuê, đòn gánh hai đầu",CQ-03,HC-CHR-048,mở rộng
+CHR,"Lính Tần cấp thấp áo giáp mảnh, khăn chít đầu",CQ-03,HC-CHR-049,mở rộng
+CHR,"Người đàn bà nước Sở khăn trùm thấp, tay trái cầm kim",CQ-03,HC-CHR-050,mở rộng
+MOT,"May áo bằng tay trái, cắn chỉ",CQ-03,HC-MOT-067,mở rộng
+MOT,"Đi bộ đường dài gánh hai đầu, nhiều tâm trạng",CQ-03,HC-MOT-068,mở rộng
+BG,Nhà vách đất có khung cửi và luống dâu,CQ-03,HC-BG-035,mở rộng
+BG,"Bãi trại lính ven sông Hoài, cờ và bếp khói",CQ-03,HC-BG-036,mở rộng
+BG,Đường đầm nước Vân Mộng mùa sen,CQ-03,HC-BG-037,mở rộng
+PRP,"Thư gỗ hai mặt chữ, dây buộc",CQ-03,HC-PRP-043,mở rộng
+PRP,Áo hè sáu chiếc khác nhau đường may,CQ-03,HC-PRP-044,mở rộng
+SFX,"Đầm nước, vịt trời, gió qua sen khô",CQ-03,HC-SFX-065,mở rộng
+MUS,"Khúc đi bộ bốn trăm cây số, trống tay và sáo",CQ-03,HC-MUS-023,mở rộng
+WPN,"Giá kích gác chéo trước lều, bóng nền",CQ-03,HC-WPN-105,soát
+TPL,"Mẫu cảnh đọc thư, chữ trôi trên phong cảnh",CQ-03,HC-TPL-013,mở rộng
+CHR,"Dân phu đào kênh, đủ ba lứa tuổi, chân trần",CQ-04,HC-CHR-051,mở rộng
+CHR,"Quan đo đất áo sạch, thước dài",CQ-04,HC-CHR-052,mở rộng
+MOT,"Xúc đất, hất đất, chuyền sọt theo dây người",CQ-04,HC-MOT-069,mở rộng
+MOT,"Khắc vạch lên cán gỗ, ướm vào vách đất",CQ-04,HC-MOT-070,mở rộng
+BG,"Lòng kênh đang đào nhìn dọc, hai vách đất cao",CQ-04,HC-BG-038,mở rộng
+BG,"Trại dân phu ven sông Kính, bếp chung",CQ-04,HC-BG-039,mở rộng
+PRP,"Cái mai cán gỗ có vạch, sáu trạng thái mòn",CQ-04,HC-PRP-045,mở rộng
+PRP,Thước quan dài và mẩu thước cưa thừa,CQ-04,HC-PRP-046,mở rộng
+PRP,"Bát nước làm mức, thuyền lá",CQ-04,HC-PRP-047,mở rộng
+VFX,Nước đầu tiên bò theo lòng kênh khô,CQ-04,HC-VFX-032,mở rộng
+SFX,"Công trường đào đất nghìn người, nghe xa và gần",CQ-04,HC-SFX-066,mở rộng
+MUS,"Bài hò chuyền sọt, dày dần theo từng đời người",CQ-04,HC-MUS-024,mở rộng
+CAM,"Cú lia thời gian dọc lòng kênh, mùa đổi theo bước",CQ-04,HC-CAM-020,mở rộng
+TPL,"Mẫu cảnh trao tay một vật, cắt sang người giữ mới",CQ-04,HC-TPL-014,mở rộng
+CHR,"Người chép thư thuê, bàn gỗ đeo ngực, bút cài tai",CQ-05,HC-CHR-053,mở rộng
+CHR,"Môn khách mũ cao, bộ 8 dáng cãi nhau",CQ-05,HC-CHR-054,mở rộng
+CHR,"Người chợ Hàm Dương, gánh hàng và khách mua",CQ-05,HC-CHR-055,mở rộng
+MOT,"Đọc dò từng thẻ, ngón tay lướt không chạm",CQ-05,HC-MOT-071,mở rộng
+MOT,Đám đông giả vờ không quan tâm rồi cùng ngoái lại,CQ-05,HC-MOT-072,mở rộng
+BG,Cửa chợ Hàm Dương treo mành thẻ tre cao hai tầng,CQ-05,HC-BG-040,mở rộng
+BG,"Phòng xâu thẻ trong phủ, vách ngăn giấy cỏ",CQ-05,HC-BG-041,mở rộng
+PRP,Mành thẻ tre khổng lồ có dây xâu,CQ-05,HC-PRP-048,mở rộng
+PRP,Hòm nghìn vàng có khóa đồng,CQ-05,HC-PRP-049,mở rộng
+SFX,"Mành tre va gió, nghìn thẻ lách cách",CQ-05,HC-SFX-023,soát
+MUS,"Khúc hài chợ, phách tre và sáo ngắn",CQ-05,HC-MUS-025,mở rộng
+WPN,"Kích nghi lễ của lính gác hòm, cán quấn vải",CQ-05,HC-WPN-098,soát
+CAM,Đẩy máy từ mành thẻ khổng lồ vào một chữ,CQ-05,HC-CAM-021,mở rộng
+TPL,Mẫu cảnh nhiều người cùng thì thầm một bí mật,CQ-05,HC-TPL-015,mở rộng
+CHR,"Viên lại chép án, dao thẻ và túi mực",CQ-06,HC-CHR-056,mở rộng
+CHR,"Hai người lính Tần lấm bùn, một ngang một cao",CQ-06,HC-CHR-057,mở rộng
+CHR,"Quan huyện béo chân đau, ghế kê thấp",CQ-06,HC-CHR-058,mở rộng
+MOT,"Cãi nhau chỉ tay, bước lên bước xuống nhịp đôi",CQ-06,HC-MOT-073,mở rộng
+BG,"Huyện đình ngày mưa, bậc đá và mái hiên",CQ-06,HC-BG-042,mở rộng
+BG,Buồng giam hai ngăn có khe chung,CQ-06,HC-BG-043,mở rộng
+BG,Vườn dâu và nhà góa bụa bị dán niêm,CQ-06,HC-BG-044,mở rộng
+PRP,Hộp gỗ niêm phong đất sét có dấu,CQ-06,HC-PRP-050,mở rộng
+PRP,"Dép rơm, thẻ tên và lược gỗ",CQ-06,HC-PRP-051,mở rộng
+VFX,Rối bóng cho lời khai mâu thuẫn,CQ-06,HC-VFX-033,mở rộng
+SFX,Trống thăng đường và tiếng thẻ đặt xuống,CQ-06,HC-SFX-067,mở rộng
+MUS,"Khúc điều tra, đàn trầm và gõ gỗ",CQ-06,HC-MUS-026,mở rộng
+WPN,"Giá giáo trước huyện đình, chỉ làm nền",CQ-06,HC-WPN-106,soát
+TPL,"Mẫu cảnh lời khai, người kể trước rối bóng",CQ-06,HC-TPL-016,mở rộng
+CHR,"Người gác cổng mũ lệch, bó phù gỗ",CQ-07,HC-CHR-059,mở rộng
+CHR,"Ông lão chân quấn vải, thắt lưng bằng dây rơm",CQ-07,HC-CHR-060,mở rộng
+CHR,"Đoàn thợ áo thô chân đất, 6 dáng",CQ-07,HC-CHR-061,mở rộng
+MOT,"Đi bộ xuyên ngày đêm, dáng mệt dần mà nhịp không đổi",CQ-07,HC-MOT-074,mở rộng
+MOT,Đứng gác ngủ gật rồi giật mình,CQ-07,HC-MOT-075,mở rộng
+BG,"Cổng thành đất nện có mái hiên hẹp, vọng lâu gỗ",CQ-07,HC-BG-018,nối tay
+BG,"Đường đất từ bắc xuống nam, núi, sông, đồng",CQ-07,HC-BG-045,mở rộng
+PRP,Bó phù gỗ khớp đôi và then cổng lớn,CQ-07,HC-PRP-052,mở rộng
+PRP,Đai lưng xếp thành hình thành lũy,CQ-07,HC-PRP-053,mở rộng
+VFX,Mưa lớn nhiều lớp và vũng nước loang,CQ-07,HC-VFX-034,mở rộng
+SFX,Trống chiều mười hồi và mưa trên mái cổng,CQ-07,HC-SFX-068,mở rộng
+MUS,"Khúc chờ đợi, trống da và sáo trúc nhát gừng",CQ-07,HC-MUS-027,mở rộng
+WPN,"Mộc gỗ xếp chân tường, giáo dựng hàng, không ai dùng",CQ-07,HC-WPN-099,soát
+TPL,"Mẫu cảnh đếm ngày chờ, cùng một khung hình đổi ánh sáng",CQ-07,HC-TPL-017,mở rộng
+CHR,"Thợ đá Đại Việt cởi trần đóng khố, khăn đầu rìu",MED-01,HC-CHR-062,mở rộng
+CHR,"Dân làng gánh trắng ban đêm, 8 dáng",MED-01,HC-CHR-063,mở rộng
+MOT,"Kéo khối đá trên con lăn, tốp mười người",MED-01,HC-MOT-076,mở rộng
+MOT,Gánh tiểu sành rón rén qua ruộng đêm,MED-01,HC-MOT-077,mở rộng
+BG,"Chân tường thành đá đang xây, giàn tre và đường đất đắp",MED-01,HC-BG-046,mở rộng
+BG,Cánh đồng đêm có lửa ma trơi xa,MED-01,HC-BG-047,mở rộng
+BG,Mỏ đá núi An Tôn với vách đục dở,MED-01,HC-BG-048,mở rộng
+PRP,"Khối đá vôi hai mươi tấn, con lăn gỗ và bi đá",MED-01,HC-PRP-054,mở rộng
+PRP,Tiểu sành đựng xương phủ vải điều,MED-01,HC-PRP-055,mở rộng
+VFX,Sương đất thấp và bụi tường sụp,MED-01,HC-VFX-035,mở rộng
+SFX,"Tiếng đá trườn, đá nứt và tường đổ xa",MED-01,HC-SFX-069,mở rộng
+MUS,Khúc ma đêm chuyển thành khúc chèo đưa linh,MED-01,HC-MUS-028,mở rộng
+WPN,"Giá giáo và mộc lính canh công trường, bóng nền",MED-01,HC-WPN-073,mở rộng
+CHR,"Bà chủ nhà nhuộm tay chàm, váy đụp thời Trần",MED-02,HC-CHR-064,mở rộng
+CHR,Lính trinh sát Đại Lý áo giáp mượn quá khổ,MED-02,HC-CHR-065,mở rộng
+CHR,Lính nhà Trần khăn chàm cổ tay,MED-02,HC-CHR-066,mở rộng
+MOT,"Bày mâm, úp bát, đậy lồng bàn",MED-02,HC-MOT-078,mở rộng
+MOT,"Ăn vội rồi khựng lại, ăn chậm dần",MED-02,HC-MOT-079,mở rộng
+BG,"Nhà nhuộm ở Thăng Long, sân phơi vải chàm",MED-02,HC-BG-049,mở rộng
+BG,Phố kinh thành trống trong sương đông,MED-02,HC-BG-050,mở rộng
+PRP,"Mâm gỗ năm bát, lồng bàn tre, ống đũa",MED-02,HC-PRP-056,mở rộng
+PRP,Khăn chàm có hoa văn ba con cá,MED-02,HC-PRP-057,mở rộng
+CAM,"Cú máy lùi thời gian, vật trên mâm trở lại chỗ cũ",MED-02,HC-CAM-022,mở rộng
+SFX,"Thành phố trống, gió qua khung cửi, mèo kêu",MED-02,HC-SFX-070,mở rộng
+MUS,"Khúc bữa cơm, đàn đáy một dây, chơi ngược rồi xuôi",MED-02,HC-MUS-029,mở rộng
+WPN,"Bó giáo dựa hiên phủ áo khoác, đạo cụ nền",MED-02,HC-WPN-074,mở rộng
+TPL,Mẫu cảnh mở bằng ngày tháng lùi dần,MED-02,HC-TPL-018,mở rộng
+CHR,"Người đàn tì bà mù, đàn đeo lưng",MED-03,HC-CHR-067,mở rộng
+CHR,"Người tị nạn giả ma Heike, áo nhiều lớp, tóc xõa",MED-03,HC-CHR-068,mở rộng
+CHR,"Lính bắt phu thời Nam Bắc triều, giáp chắp vá",MED-03,HC-CHR-069,mở rộng
+MOT,"Đàn tì bà, gảy mạnh, dừng, nghiêng tai",MED-03,HC-MOT-080,mở rộng
+BG,"Khu mộ Heike sau chùa, bia thấp phủ rêu",MED-03,HC-BG-051,mở rộng
+BG,Eo biển đêm với đốm lửa trên sóng,MED-03,HC-BG-052,mở rộng
+PRP,Đàn tì bà và miếng gảy lớn,MED-03,HC-PRP-058,mở rộng
+VFX,"Cảnh nhìn bằng tai, vòng âm vẽ dáng người trong tối",MED-03,HC-VFX-036,mở rộng
+VFX,Hạm đội ma hiện từ tiếng đàn,MED-03,HC-VFX-037,mở rộng
+SFX,"Hơi thở nhiều người trong tối, đếm được",MED-03,HC-SFX-071,mở rộng
+SFX,"Tì bà, sáu ngón gảy và tiếng lụa ướt",MED-03,HC-SFX-072,mở rộng
+MUS,Khúc Dan-no-ura cho tì bà và biển,MED-03,HC-MUS-030,mở rộng
+WPN,"Giáo lính dựng trước cổng chùa, bóng nền",MED-03,HC-WPN-075,mở rộng
+TPL,Mẫu cảnh một sự việc thấy bằng mắt rồi nghe bằng tai,MED-03,HC-TPL-019,mở rộng
+CHR,"Phu khuân vác Baghdad, đệm vai da",MED-04,HC-CHR-070,mở rộng
+CHR,"Học giả già băng mắt, áo dài sờn",MED-04,HC-CHR-071,mở rộng
+CHR,"Lính Mông Cổ trẻ mũ lông, ngựa nhỏ",MED-04,HC-CHR-072,mở rộng
+MOT,"Lật sách, ngửi sách, lướt ngón cái theo mép",MED-04,HC-MOT-081,mở rộng
+BG,"Kho sách Baghdad ban đêm, giá cao, tro bay",MED-04,HC-BG-053,mở rộng
+BG,"Đường núi lên Maragha, tuyết tan",MED-04,HC-BG-054,mở rộng
+BG,Thư viện đài thiên văn với bàn thấp và cửa tròn,MED-04,HC-BG-055,mở rộng
+PRP,Xe bò chở sách phủ bạt,MED-04,HC-PRP-059,mở rộng
+PRP,"Bộ sách bẩn, sáu kiểu vết ố kể chuyện",MED-04,HC-PRP-060,mở rộng
+VFX,Ghi chú bên lề hóa thành người viết nhỏ xíu,MED-04,HC-VFX-038,mở rộng
+SFX,"Giấy cũ, sách rơi, ngọn lửa xa",MED-04,HC-SFX-073,mở rộng
+MUS,"Khúc đàn oud cho xe sách, thêm bè theo từng cuốn",MED-04,HC-MUS-031,mở rộng
+TPL,Mẫu cảnh một vết ố mở ra một chuyện nhỏ,MED-04,HC-TPL-020,mở rộng
+CHR,"Người dẫn đường sa mạc khăn chàm, mắt đục",MED-05,HC-CHR-073,mở rộng
+CHR,"Người đào muối Taghaza, 12 dáng, tay nứt",MED-05,HC-CHR-074,mở rộng
+CHR,"Thương nhân áo choàng, túi giấy tờ",MED-05,HC-CHR-075,mở rộng
+MOT,"Đi trên cát lún kiệt sức, năm mức mệt",MED-05,HC-MOT-082,mở rộng
+MOT,"Chia nước bằng nắp bầu, uống từng giọt",MED-05,HC-MOT-083,mở rộng
+BG,"Làng muối Taghaza, nhà khối trắng mái da",MED-05,HC-BG-056,mở rộng
+BG,"Biển cát nhiều đụn, ban ngày và đêm sao",MED-05,HC-BG-057,mở rộng
+BG,Thành Walata bình minh sau đụn cát,MED-05,HC-BG-058,mở rộng
+PRP,"Lạc đà chở hai phiến muối, hàng dài",MED-05,HC-PRP-061,mở rộng
+PRP,Bầu da nước và bảng gỗ khế ước,MED-05,HC-PRP-062,mở rộng
+VFX,Ảo ảnh hơi nóng và bão cát nuốt khung,MED-05,HC-VFX-039,mở rộng
+SFX,"Cát hát, dây da kẽo kẹt, sa mạc im",MED-05,HC-SFX-074,mở rộng
+MUS,"Khúc đoàn lạc đà, đàn ngoni và trống bầu",MED-05,HC-MUS-032,mở rộng
+TPL,Mẫu cảnh đoàn người đi ngang đường chân trời,MED-05,HC-TPL-021,mở rộng
+CHR,"Sư coi hang áo nâu vá, tràng hạt gỗ",MED-06,HC-CHR-076,mở rộng
+CHR,"Nữ thợ trát vữa, bay và thùng",MED-06,HC-CHR-077,mở rộng
+CHR,Lái buôn mũ nhọn râu xoăn trên Con đường tơ lụa,MED-06,HC-CHR-078,mở rộng
+MOT,"Trát vữa, miết phẳng, tay trẻ in lên",MED-06,HC-MOT-084,mở rộng
+BG,"Vách đá Mạc Cao nhiều cửa hang, sông cạn",MED-06,HC-BG-059,mở rộng
+BG,Căn phòng nhỏ chất cuộn giấy tới trần,MED-06,HC-BG-060,mở rộng
+PRP,"Cuộn kinh, bó khế ước và bài tập học trò",MED-06,HC-PRP-063,mở rộng
+PRP,"Thùng vữa, bay, sàng cát",MED-06,HC-PRP-064,mở rộng
+CAM,Ba cú máy y hệt cho ba lần kể,MED-06,HC-CAM-023,mở rộng
+VFX,"Màu phim đổi theo từng giả thuyết, đỏ, nâu, xanh",MED-06,HC-VFX-040,mở rộng
+SFX,Gió qua vách hang và giấy cuộn cọ nhau,MED-06,HC-SFX-075,mở rộng
+MUS,"Một chủ đề, ba cách hòa âm",MED-06,HC-MUS-033,mở rộng
+WPN,"Cờ hiệu và giáo lính xa trên đường chân trời, chỉ trong hồi một",MED-06,HC-WPN-076,mở rộng
+TPL,Mẫu cảnh lặp cùng thoại đổi nghĩa,MED-06,HC-TPL-022,mở rộng
+CHR,"Trẻ em Novgorod áo len, ủng to",MED-07,HC-CHR-079,mở rộng
+CHR,"Bà giáo phố cổ, que xương cài tóc",MED-07,HC-CHR-080,mở rộng
+CHR,"Lái buôn da áo lông, túi thư nợ",MED-07,HC-CHR-081,mở rộng
+MOT,"Khắc chữ lên vỏ cây, ấn mạnh, thổi vụn",MED-07,HC-MOT-085,mở rộng
+MOT,"Dệt đai trên khung nhỏ, tay thoăn thoắt",MED-07,HC-MOT-086,mở rộng
+BG,Phố lát gỗ Novgorod mùa bùn,MED-07,HC-BG-061,mở rộng
+BG,Bến sông Volkhov băng đang vỡ,MED-07,HC-BG-062,mở rộng
+PRP,Sáu mảnh vỏ bạch dương ghép được thành một,MED-07,HC-PRP-065,mở rộng
+PRP,Đai dệt hoa văn chữ lộn ngược,MED-07,HC-PRP-066,mở rộng
+VFX,"Chữ khắc phát sáng, đổi thể loại phim theo từng mảnh",MED-07,HC-VFX-041,mở rộng
+SFX,"Que xương trên vỏ cây, khung cửi, băng nứt",MED-07,HC-SFX-076,mở rộng
+MUS,"Đàn gusli, một điệu bốn cách kể",MED-07,HC-MUS-034,mở rộng
+TPL,"Mẫu cảnh ghép mảnh, nghĩa cả câu thay đổi",MED-07,HC-TPL-023,mở rộng
+CHR,"Bà quản nhà tạp dề trắng, chìa khóa bên hông",MED-08,HC-CHR-082,mở rộng
+CHR,"Thầy thuốc trung cổ, cặp da, một tay găng",MED-08,HC-CHR-083,mở rộng
+CHR,"Nhóm người trốn, chín dáng khác nhau",MED-08,HC-CHR-084,mở rộng
+MOT,"Tập đi đứng giả bệnh, sai rồi sửa, không giễu",MED-08,HC-MOT-087,mở rộng
+MOT,"Kiểm tra cảm giác bằng lông chim, nhắm mắt",MED-08,HC-MOT-088,mở rộng
+BG,"Nhà Thánh Giles, vườn rau và nhà nguyện nhỏ",MED-08,HC-BG-063,mở rộng
+BG,Cổng thành ngày chợ và con đường ở giữa,MED-08,HC-BG-064,mở rộng
+PRP,Mõ gỗ ba thanh của người bệnh,MED-08,HC-PRP-067,mở rộng
+PRP,Cuộn điều lệ có dấu triện và giấy chứng nhận lành,MED-08,HC-PRP-068,mở rộng
+VFX,Mưa rửa trôi phấn hóa trang trong vườn,MED-08,HC-VFX-042,mở rộng
+SFX,"Mõ gỗ lách cách từ xa, chuông nhà nguyện",MED-08,HC-SFX-077,mở rộng
+MUS,"Đàn vielle và sáo gỗ, điệu nhảy chậm thành điệu ru",MED-08,HC-MUS-035,mở rộng
+TPL,"Mẫu cảnh khám bệnh, ghế đối mặt, ba người chứng",MED-08,HC-TPL-024,mở rộng
+CHR,"Lành áo thợ kaki, túi giấy bút và bút chì gài tai",WW1-01,HC-CHR-085,mở rộng
+CHR,"Cô Gấm nón cũ, vạt áo dính mực",WW1-01,HC-CHR-086,mở rộng
+CHR,"Bác Tư Kèn mũ len, tẩu thuốc cong",WW1-01,HC-CHR-003,soát
+MOT,"Ngồi viết thư trên đầu gối, dừng bút, nghĩ, viết tiếp",WW1-01,HC-MOT-032,soát
+MOT,Đọc thư mà cười rồi tắt cười,WW1-01,HC-MOT-053,soát
+BG,"Lán gỗ lính thợ ban đêm, hai dãy giường, một ngọn đèn dầu",WW1-01,HC-BG-001,soát
+BG,Phòng kiểm duyệt thư với tủ ngăn chồng tới trần và đèn chụp xanh,WW1-01,HC-BG-004,soát
+BG,"Quán nước đầu làng Bắc Bộ dưới gốc đa, đường đê",WW1-01,HC-BG-008,soát
+PRP,Hộp thiếc đựng thư hai ngăn,WW1-01,HC-PRP-005,soát
+PRP,"Lọ mực, bút sắt và con dấu kiểm duyệt",WW1-01,HC-PRP-004,soát
+CAM,"Cận bàn tay viết, tiêu cự chuyển sang mặt người đọc cho viết",WW1-01,HC-CAM-024,mở rộng
+VFX,Mực loang trên giấy hóa thành cảnh quê,WW1-01,HC-VFX-018,soát
+SFX,"Ngòi bút sắt cào giấy, tiếng đóng dấu, còi ca nhà máy",WW1-01,HC-SFX-004,soát
+MUS,"Kèn đám ma thổi chậm một mình, biến tấu thành bài ru",WW1-01,HC-MUS-036,mở rộng
+CHR,"Lý Khoan khăn xếp, ô đen kẹp nách",WW1-02,HC-CHR-087,mở rộng
+CHR,Phó Bền tóc búi cài bút chì đỏ,WW1-02,HC-CHR-088,mở rộng
+CHR,Trai làng áo vá cõng em,WW1-02,HC-CHR-089,mở rộng
+MOT,"Đứng thẳng lưng vào cột cho người ta đo, nhón gót rồi hạ gót",WW1-02,HC-MOT-089,mở rộng
+MOT,Đám đông rẽ ra hai bên khi có người bước vào đình,WW1-02,HC-MOT-090,mở rộng
+BG,Sân đình làng Bắc Bộ có cột gỗ lớn và mái đao,WW1-02,HC-BG-065,mở rộng
+BG,"Con mương ranh giới hai làng, cầu tre một nhịp",WW1-02,HC-BG-066,mở rộng
+BG,"Trung tâm tuyển mộ trên tỉnh, sân gạch và hàng người chờ khám",WW1-02,HC-BG-067,mở rộng
+PRP,"Cây thước gỗ lim khắc vạch, hai bản giống nhau",WW1-02,HC-PRP-069,mở rộng
+PRP,"Sổ đinh bìa nâu, triện gỗ lý trưởng",WW1-02,HC-PRP-070,mở rộng
+CAM,"Khung chính diện cố định, từng người bước vào đứng cạnh thước",WW1-02,HC-CAM-025,mở rộng
+VFX,Vạch thước phóng to thành ruộng bậc và bờ mương,WW1-02,HC-VFX-043,mở rộng
+SFX,"Mõ làng, tiếng bào gỗ, trống đình",WW1-02,HC-SFX-078,mở rộng
+MUS,"Nhị và phách nhẹ, dí dỏm, về sau chỉ còn phách",WW1-02,HC-MUS-037,mở rộng
+CHR,"Nữ phu gùi khăn đen, váy dài, băng tay đỏ có số",WW1-03,HC-CHR-090,mở rộng
+CHR,Bà già lưng cong ngậm tẩu nhỏ,WW1-03,HC-CHR-091,mở rộng
+MOT,"Leo dốc dưới gùi nặng, một tay gậy, một tay vịn dây",WW1-03,HC-MOT-091,mở rộng
+MOT,"Ngồi nghỉ mà không tháo gùi, lưng tựa vách đá",WW1-03,HC-MOT-092,mở rộng
+BG,"Đường mòn núi tuyết ban đêm, nhiều lớp sườn đen",WW1-03,HC-BG-068,mở rộng
+BG,"Chốt núi bằng đá xếp, bếp dã chiến, dây phơi len",WW1-03,HC-BG-069,mở rộng
+BG,"Kho hàng dưới thung lũng, bàn ghi sổ và đèn bão",WW1-03,HC-BG-070,mở rộng
+PRP,Gùi đan gerla có quai da,WW1-03,HC-PRP-071,mở rộng
+PRP,Kiện gỗ dài niêm phong sáp đỏ,WW1-03,HC-PRP-072,mở rộng
+PRP,"Tấm bia gỗ viết tên, chừa trống ngày",WW1-03,HC-PRP-073,mở rộng
+CAM,"Máy leo song song với đoàn người, chênh cao thấy rõ",WW1-03,HC-CAM-026,mở rộng
+VFX,"Tuyết bay ngang quầng đèn bão, hơi thở trắng",WW1-03,HC-VFX-044,mở rộng
+SFX,"Giày đinh trên băng, quai da kẽo kẹt, gió khe núi",WW1-03,HC-SFX-079,mở rộng
+MUS,"Bài hát lao động nữ hợp xướng thì thầm, không nhạc cụ",WW1-03,HC-MUS-038,mở rộng
+CHR,"Thợ Hoa mũ da vạt tai, áo bông tay dài",WW1-04,HC-CHR-092,mở rộng
+CHR,"Chủ trại Flanders mũ nồi, bản trẻ và bản già",WW1-04,HC-CHR-093,mở rộng
+CHR,Cô sinh viên 1975 tóc ngắn áo len rộng,WW1-04,HC-CHR-094,mở rộng
+MOT,"Khắc chữ lên đồng, gõ nhẹ, thổi mạt",WW1-04,HC-MOT-093,mở rộng
+MOT,Đi vòng tránh một chỗ quen như có người đang nằm,WW1-04,HC-MOT-094,mở rộng
+BG,"Trại lê Flanders, một cây già lẻ giữa sân, ba thời kỳ",WW1-04,HC-BG-071,mở rộng
+BG,"Đồng hoang sau chiến tranh, cọc cháy, hố nước phản trời",WW1-04,HC-BG-072,mở rộng
+BG,Quán ăn Tàu nhỏ ở Ypres năm 1975,WW1-04,HC-BG-073,mở rộng
+PRP,"Bình đồng làm từ vỏ đạn, bốn mặt khắc chữ",WW1-04,HC-PRP-074,mở rộng
+PRP,Bát xúp men xanh đặt dưới gốc cây,WW1-04,HC-PRP-075,mở rộng
+CAM,"Xoay quanh chiếc bình, mỗi mặt mở sang một năm",WW1-04,HC-CAM-027,mở rộng
+VFX,Chữ khắc sáng dần theo từng nét,WW1-04,HC-VFX-045,mở rộng
+SFX,"Búa nhỏ gõ đồng, quạ, gió qua cành lê",WW1-04,HC-SFX-080,mở rộng
+MUS,Phong cầm Flanders và sáo trúc cùng một giai điệu,WW1-04,HC-MUS-039,mở rộng
+CHR,"Bà chủ tiệm áo khoác trong nhà, tay quấn vải, chùm chìa khóa",WW1-05,HC-CHR-095,mở rộng
+CHR,Cậu bé giữ chỗ đeo dây thẻ số,WW1-05,HC-CHR-096,mở rộng
+CHR,Lính phục viên tay áo ghim,WW1-05,HC-CHR-097,mở rộng
+MOT,Dậm chân tại chỗ theo nhịp cả hàng người,WW1-05,HC-MOT-095,mở rộng
+MOT,"Tựa lưng vào tường, vai hạ xuống khi thấy ấm",WW1-05,HC-MOT-096,mở rộng
+BG,"Mặt tiền tiệm tạp hóa Berlin có biển chữ gỗ, vỉa hè tuyết, một phố duy nhất",WW1-05,HC-BG-074,mở rộng
+BG,"Bên trong tiệm trống trơn, dấu kệ hàng còn trên giấy dán tường",WW1-05,HC-BG-075,mở rộng
+PRP,Biển gỗ chữ rời KOLONIALWAREN VOGEL mất dần từng chữ,WW1-05,HC-PRP-076,mở rộng
+PRP,Lò gang nhỏ kê sát vách,WW1-05,HC-PRP-077,mở rộng
+PRP,Củ cải to đẩy trên xe cút kít,WW1-05,HC-PRP-078,mở rộng
+CAM,"Máy lia dọc hàng người, đi về vẫn cùng một đường",WW1-05,HC-CAM-028,mở rộng
+VFX,"Hơi ấm lung linh trên mặt gạch, tuyết tan thành vệt tối",WW1-05,HC-VFX-046,mở rộng
+SFX,"Guốc gỗ dậm tuyết, chuông cửa tiệm, tiếng gỗ gãy sau tường",WW1-05,HC-SFX-081,mở rộng
+MUS,Đàn thùng quay tay chơi thiếu nốt,WW1-05,HC-MUS-040,mở rộng
+CHR,"Người gác biển Samoa, khăn quấn và mái chèo ngang đùi",WW1-06,HC-CHR-098,mở rộng
+CHR,"Người phụ nữ khăn quấn vai, bản bóng đen trước trăng",WW1-06,HC-CHR-099,mở rộng
+CHR,Bé gái tám tuổi trong thuyền nhỏ,WW1-06,HC-CHR-100,mở rộng
+MOT,"Chèo thuyền ngồi, dừng chèo để nghe, thuyền tự quay",WW1-06,HC-MOT-097,mở rộng
+MOT,Đẩy bè dừa trôi bằng mái chèo,WW1-06,HC-MOT-098,mở rộng
+BG,"Rạn san hô ban đêm, sóng trắng thành đường, đảo đen phía sau",WW1-06,HC-BG-076,mở rộng
+BG,"Nhà fale mở vách, cột tròn, chiếu, nhìn thẳng ra biển",WW1-06,HC-BG-077,mở rộng
+PRP,"Thuyền độc mộc có phao, ba cỡ",WW1-06,HC-PRP-079,mở rộng
+PRP,Bè nhỏ thả dừa và bánh,WW1-06,HC-PRP-080,mở rộng
+CAM,"Máy sát mặt nước, đường chân trời lắc nhẹ",WW1-06,HC-CAM-029,mở rộng
+VFX,"Trăng vỡ trên nước, lân tinh theo mái chèo",WW1-06,HC-VFX-047,mở rộng
+SFX,"Sóng vỗ rạn, mái chèo nhỏ giọt, giọng hát vang qua nước",WW1-06,HC-SFX-082,mở rộng
+MUS,"Một giai điệu ru hai bè, bè hai đến trễ nửa nhịp",WW1-06,HC-MUS-041,mở rộng
+CHR,"Thợ mộc Nhật già khăn quấn trán, bút mực giắt tai",WW1-07,HC-CHR-101,mở rộng
+CHR,"Tù binh Đức cao, áo lính cũ, tạp dề mộc",WW1-07,HC-CHR-102,mở rộng
+CHR,"Dàn hợp xướng nam, có người đội khăn hát bè nữ",WW1-07,HC-CHR-103,mở rộng
+MOT,Bào gỗ hai tay kéo về phía mình kiểu Nhật,WW1-07,HC-MOT-099,mở rộng
+MOT,"Ghép mộng, gõ nhẹ, vuốt mạch gỗ bằng ngón cái",WW1-07,HC-MOT-100,mở rộng
+BG,Xưởng mộc mở vách nhìn ra ruộng lúa,WW1-07,HC-BG-078,mở rộng
+BG,"Nhà gỗ dài trong trại, sân khấu dựng dở rồi hoàn chỉnh",WW1-07,HC-BG-079,mở rộng
+BG,"Bãi biển xám, gò cát và một cọc gỗ, trong ký ức",WW1-07,HC-BG-080,mở rộng
+PRP,Tấm gỗ thông khắc vạch chiều cao một đứa trẻ,WW1-07,HC-PRP-081,mở rộng
+PRP,Túi bùa omamori vải đỏ sờn,WW1-07,HC-PRP-082,mở rộng
+PRP,Xấp giấy vụn viết chữ kana nguệch ngoạc,WW1-07,HC-PRP-083,mở rộng
+CAM,Cận bàn tay hai người trên cùng một thanh gỗ,WW1-07,HC-CAM-030,mở rộng
+SFX,"Tiếng bào dài, vồ gỗ, guốc gỗ, dây đàn lên",WW1-07,HC-SFX-083,mở rộng
+MUS,"Giai điệu Khải hoàn ca do vài nhạc cụ tự chế chơi, rồi dày dần",WW1-07,HC-MUS-042,mở rộng
+CHR,"Tù binh Himalaya khăn quấn cổ, áo lính cũ",WW1-08,HC-CHR-104,mở rộng
+CHR,"Cô thư ký năm 1916 cổ áo trắng, tay dính giấy than",WW1-08,HC-CHR-105,mở rộng
+CHR,Người giữ kho găng vải trắng,WW1-08,HC-CHR-106,mở rộng
+MOT,"Kể chuyện bằng tay trước loa sừng, đứng yên hai chân",WW1-08,HC-MOT-101,mở rộng
+MOT,"Nghe tai nghe, tay dừng giữa không trung",WW1-08,HC-MOT-102,mở rộng
+BG,"Lán ghi âm có loa sừng lớn, rèm nỉ",WW1-08,HC-BG-081,mở rộng
+BG,"Trại lán gỗ mùa đông, hàng rào, tháp canh mờ",WW1-08,HC-BG-082,mở rộng
+BG,"Kho lưu trữ hiện đại, tủ kéo và đèn bàn",WW1-08,HC-BG-083,mở rộng
+PRP,"Máy ghi đĩa sáp, loa sừng, đồng hồ bấm giây",WW1-08,HC-PRP-084,mở rộng
+PRP,Mười bốn thẻ nhãn viết tay,WW1-08,HC-PRP-085,mở rộng
+CAM,Đẩy từ rãnh đĩa vào không gian câu chuyện,WW1-08,HC-CAM-031,mở rộng
+VFX,Con vật cổ tích vẽ bằng rãnh đĩa xoáy tròn,WW1-08,HC-VFX-048,mở rộng
+SFX,"Tiếng kim, rè, nổ lách tách, hơi thở sát loa",WW1-08,HC-SFX-084,mở rộng
+MUS,"Sarangi và phím dương cầm lạc, thưa",WW1-08,HC-MUS-043,mở rộng
+CHR,"Bà chủ ghe miền Nam khăn rằn, đòn gánh",WW2-01,HC-CHR-107,mở rộng
+CHR,Phu cao su già nón mê,WW2-01,HC-CHR-108,mở rộng
+CHR,Bé gái mặc áo người lớn,WW2-01,HC-CHR-109,mở rộng
+MOT,"Vác bao gạo lên vai, đi nghiêng, đặt xuống nhẹ",WW2-01,HC-MOT-103,mở rộng
+MOT,"Bốc nắm gạo, ngửi, để chảy qua kẽ tay",WW2-01,HC-MOT-104,mở rộng
+BG,"Bến ghe Nam Bộ, dừa nước, lúa xanh",WW2-01,HC-BG-084,mở rộng
+BG,"Đường sắt gãy trên khe nước miền Trung, dãy người gồng gánh",WW2-01,HC-BG-085,mở rộng
+BG,"Cổng làng Bắc Bộ vắng, đồng nứt chờ mưa",WW2-01,HC-BG-086,mở rộng
+PRP,Mười hai bao cói đánh số vôi trắng,WW2-01,HC-PRP-086,mở rộng
+PRP,Nồi gang lớn nấu cháo,WW2-01,HC-PRP-087,mở rộng
+CAM,"Toàn cảnh rất rộng, đoàn người nhỏ xíu đi ngang khung",WW2-01,HC-CAM-032,mở rộng
+VFX,Con số trên bao mờ đi khi bao rỗng,WW2-01,HC-VFX-049,mở rộng
+SFX,"Gạo đổ vào nồi, mái dầm, đòn gánh nhún",WW2-01,HC-SFX-085,mở rộng
+MUS,Hò miền Nam đổi dần thành hát ru miền Bắc,WW2-01,HC-MUS-044,mở rộng
+CHR,"Thợ cắt tóc Hải Phòng ria tỉa, lược giắt túi áo",WW2-02,HC-CHR-110,mở rộng
+CHR,"Chủ trang trại miền nam nước Pháp khăn đỏ, mũ rơm",WW2-02,HC-CHR-111,mở rộng
+CHR,Người chăn ngựa giày đế dây,WW2-02,HC-CHR-112,mở rộng
+MOT,"Đi trong bùn rút chân không nổi, ngã ngồi",WW2-02,HC-MOT-105,mở rộng
+MOT,"Cấy lúa vụng, rồi cấy lúa đều tay thành hàng",WW2-02,HC-MOT-106,mở rộng
+BG,"Đồng nước Camargue bốn mùa, trời thấp, cò trắng",WW2-02,HC-BG-087,mở rộng
+BG,"Chuồng ngựa cải làm chỗ ngủ, rơm và mái dột",WW2-02,HC-BG-088,mở rộng
+PRP,"Bó mạ, liềm, sào đo nước có vạch",WW2-02,HC-PRP-088,mở rộng
+PRP,"Bảng đen, phấn và chứng chỉ có dấu đỏ",WW2-02,HC-PRP-089,mở rộng
+CAM,"Toàn cảnh đối xứng hài, cả đội xếp hàng đứng nghiêm trong bùn",WW2-02,HC-CAM-033,mở rộng
+VFX,"Mặt ruộng thành gương, trời lộn ngược",WW2-02,HC-VFX-050,mở rộng
+SFX,"Bùn rút chân, ếch, gió mistral",WW2-02,HC-SFX-086,mở rộng
+MUS,"Phong cầm miền nam chơi nhại quân nhạc, có đàn nguyệt đáp",WW2-02,HC-MUS-045,mở rộng
+CHR,"Người dẫn khách áo choàng dài, tay lướt tường",WW2-03,HC-CHR-113,mở rộng
+CHR,Thủy thủ trẻ mũ dải băng,WW2-03,HC-CHR-114,mở rộng
+CHR,"Thợ mộc già râu, đinh ngậm miệng",WW2-03,HC-CHR-115,mở rộng
+MOT,"Đếm bước đi dọc hành lang, dừng đúng chỗ không nhìn",WW2-03,HC-MOT-107,mở rộng
+MOT,Tay tả một bức tranh trong không khí,WW2-03,HC-MOT-108,mở rộng
+BG,"Phòng tranh lớn, khung rỗng mạ vàng, kính vỡ, tuyết trên sàn gỗ",WW2-03,HC-BG-089,mở rộng
+BG,"Hầm trú ẩn vòm gạch, giường san sát, đèn dầu",WW2-03,HC-BG-090,mở rộng
+PRP,"Khung tranh rỗng nhiều cỡ, thùng gỗ đánh dấu",WW2-03,HC-PRP-090,mở rộng
+PRP,Quả lê sáp nhỏ,WW2-03,HC-PRP-091,mở rộng
+CAM,Đẩy xuyên khung rỗng vào không gian bức tranh,WW2-03,HC-CAM-034,mở rộng
+VFX,Bức tranh hiện dần theo lời tả rồi tan,WW2-03,HC-VFX-051,mở rộng
+VFX,Viền khung hình mờ dần theo thị lực nhân vật,WW2-03,HC-VFX-052,mở rộng
+SFX,"Bước chân vang phòng lớn, băng rơi từ trần, máy đếm nhịp phát thanh",WW2-03,HC-SFX-087,mở rộng
+MUS,"Đàn dây thưa, một chủ đề ngắn lặp mỗi lần tả tranh",WW2-03,HC-MUS-046,mở rộng
+CHR,"Nữ sinh Nhật thời chiến băng trán, tay áo xắn",WW2-04,HC-CHR-116,mở rộng
+CHR,Bà lão áo len xám tay luôn đút túi,WW2-04,HC-CHR-117,mở rộng
+CHR,Cô bé trang trại đầu gối trầy,WW2-04,HC-CHR-118,mở rộng
+MOT,Đặt bàn tay lên một dấu tay không khớp,WW2-04,HC-MOT-109,mở rộng
+MOT,"Miết giấy theo hàng, cả dãy người cùng một nhịp",WW2-04,HC-MOT-110,mở rộng
+BG,"Nhà thể dục trường học thành xưởng giấy, cửa sổ bịt kín",WW2-04,HC-BG-091,mở rộng
+BG,"Đồng cỏ miền tây nước Mỹ mùa xuân, hàng rào gỗ",WW2-04,HC-BG-092,mở rộng
+BG,"Nhà gỗ Shikoku thập niên 1980, hiên và chậu cây",WW2-04,HC-BG-093,mở rộng
+PRP,Mảnh giấy washi có dấu bàn tay trái,WW2-04,HC-PRP-092,mở rộng
+PRP,Dây một nghìn hạc giấy,WW2-04,HC-PRP-093,mở rộng
+CAM,Cảnh chuyển ngược bằng vật thể trở về trạng thái cũ,WW2-04,HC-CAM-035,mở rộng
+VFX,"Giấy rách tự liền, tuyết bay lên, hoa khép lại",WW2-04,HC-VFX-053,mở rộng
+SFX,"Tay miết giấy, còi ca, sấm xa",WW2-04,HC-SFX-088,mở rộng
+MUS,"Bài hát thiếu nữ hát sai lời, đảo ngược giai điệu ở hồi đầu",WW2-04,HC-MUS-047,mở rộng
+CHR,"Thợ may Vienna áo choàng dài, về sau thay bằng áo chắp vải rèm",WW2-05,HC-CHR-119,mở rộng
+CHR,"Người kéo xe Thượng Hải nón, ống quần xắn",WW2-05,HC-CHR-120,mở rộng
+CHR,Bé gái chui dưới rèm,WW2-05,HC-CHR-121,mở rộng
+MOT,"Đạp máy khâu, tay lái vải",WW2-05,HC-MOT-111,mở rộng
+MOT,"Nghe trộm qua rèm, nín thở",WW2-05,HC-MOT-112,mở rộng
+BG,"Phòng gác hai chia đôi bằng rèm, hai nửa hai màu sáng",WW2-05,HC-BG-094,mở rộng
+BG,"Ngõ nhỏ Hồng Khẩu, dây phơi chằng chịt",WW2-05,HC-BG-095,mở rộng
+PRP,Máy khâu đạp chân đầu đen chữ vàng,WW2-05,HC-PRP-094,mở rộng
+PRP,Tấm rèm xanh sáu độ dài khác nhau,WW2-05,HC-PRP-095,mở rộng
+PRP,Xe kéo tay và tờ giấy cầm đồ,WW2-05,HC-PRP-096,mở rộng
+CAM,Khung chính diện cắt đôi bởi mép rèm,WW2-05,HC-CAM-036,mở rộng
+VFX,Bóng đổ của nhà bên lên rèm như rối bóng,WW2-05,HC-VFX-054,mở rộng
+SFX,"Máy khâu, dép lê, tiếng rao ngõ",WW2-05,HC-SFX-089,mở rộng
+MUS,Vĩ cầm quán cà phê Vienna và đàn nhị đối đáp,WW2-05,HC-MUS-048,mở rộng
+CHR,Cô bé mũ len đỏ ủng quá cỡ,WW2-06,HC-CHR-122,mở rộng
+CHR,"Thầy giáo khập khiễng, vai dính phấn",WW2-06,HC-CHR-123,mở rộng
+CHR,"Lao công coi lò, tạp dề da",WW2-06,HC-CHR-124,mở rộng
+MOT,Vác khúc củi lớn hơn người qua tuyết,WW2-06,HC-MOT-113,mở rộng
+MOT,Cả lớp quay lưng cùng một nhịp,WW2-06,HC-MOT-114,mở rộng
+BG,"Lớp học gỗ, lò sưởi gang, cửa sổ đóng băng hoa",WW2-06,HC-BG-096,mở rộng
+BG,"Cầu cảng Na Uy mùa đông, đèn vàng",WW2-06,HC-BG-097,mở rộng
+BG,Bếp nhà dân thành lớp học lén,WW2-06,HC-BG-031,nối tay
+PRP,Khúc củi bạch dương có nút gỗ giấu,WW2-06,HC-PRP-097,mở rộng
+PRP,Kẹp giấy cài ve áo,WW2-06,HC-PRP-098,mở rộng
+CAM,"Tiêu đề môn học viết phấn lên bảng, máy lùi ra thành cảnh",WW2-06,HC-CAM-037,mở rộng
+VFX,"Khói hơi thở hiện thành chữ số, bản đồ",WW2-06,HC-VFX-055,mở rộng
+SFX,"Guốc giày trên tuyết khô, lửa nổ tí tách, chuông tay",WW2-06,HC-SFX-090,mở rộng
+MUS,"Harmonium trường làng, một câu đồng ca thiếu bè",WW2-06,HC-MUS-049,mở rộng
+CHR,"Thư ký cảng áo khoác rộng, chìa khóa đeo cổ",WW2-07,HC-CHR-125,mở rộng
+CHR,Phu khuân vác vai rộng khăn quấn đầu,WW2-07,HC-CHR-126,mở rộng
+CHR,Bé gái váy may từ rèm,WW2-07,HC-CHR-127,mở rộng
+MOT,"Vác bao theo hàng, nhịp chân chung",WW2-07,HC-MOT-115,mở rộng
+MOT,"Giả vờ không hiểu, ngón tay ra hiệu vụng",WW2-07,HC-MOT-116,mở rộng
+BG,"Bến cảng Piraeus mùa đông, cần cẩu im, xác tàu nghiêng xa",WW2-07,HC-BG-098,mở rộng
+BG,"Ngôi nhà Ayvalık có cây lựu, tưởng tượng và thật",WW2-07,HC-BG-099,mở rộng
+PRP,Chìa khóa sắt cũ và ổ khóa cùng hoa văn,WW2-07,HC-PRP-099,mở rộng
+PRP,"Sổ cái có cột ""Hụt""",WW2-07,HC-PRP-100,mở rộng
+PRP,"Bao đậu, giỏ trứng, bó hành",WW2-07,HC-PRP-101,mở rộng
+CAM,Cảnh cập bến lặp năm lần cùng một góc,WW2-07,HC-CAM-038,mở rộng
+VFX,Hai phụ đề song song hai màu cho lời độc thoại lẩm bẩm,WW2-07,HC-VFX-056,mở rộng
+SFX,"Còi tàu xa, dây thừng, hành rơi lăn trên ván",WW2-07,HC-SFX-091,mở rộng
+MUS,Một điệu hát Crete dùng chung hai lời,WW2-07,HC-MUS-050,mở rộng
+CHR,"Nhân viên phơi giấy blouse xám, găng vải",WW2-08,HC-CHR-128,mở rộng
+CHR,"Cậu bé đưa giấy mũ lưỡi trai, cặp học trò",WW2-08,HC-CHR-129,mở rộng
+CHR,Thợ máy xúc quần yếm đi rón rén,WW2-08,HC-CHR-130,mở rộng
+MOT,Nhấc một tờ giấy ướt bằng hai que tre,WW2-08,HC-MOT-117,mở rộng
+MOT,"Chạy giao giấy, trượt qua khe tường",WW2-08,HC-MOT-118,mở rộng
+BG,"Phòng sấy giấy, dây phơi hàng trăm tờ, cửa sổ lớn",WW2-08,HC-BG-100,mở rộng
+BG,"Bãi gạch vụn Muranów, móng nhà mới, máy xúc",WW2-08,HC-BG-101,mở rộng
+BG,Phòng học lén dưới tầng hầm,WW2-08,HC-BG-102,mở rộng
+PRP,"Thùng sữa nhôm gỉ, nắp kẹp",WW2-08,HC-PRP-102,mở rộng
+PRP,Vỏ kẹo và tờ khai viết tay cùng một chữ r lệch,WW2-08,HC-PRP-103,mở rộng
+CAM,Đẩy sát vật nhỏ rồi mở ra ký ức bằng chính bề mặt nó,WW2-08,HC-CAM-039,mở rộng
+VFX,Chữ mực nổi lên khi giấy khô,WW2-08,HC-VFX-057,mở rộng
+SFX,"Giấy phơi lao xao, giọt nước, máy xúc xa",WW2-08,HC-SFX-092,mở rộng
+MUS,"Đàn dương cầm một ngón, mỗi món đồ một nốt",WW2-08,HC-MUS-051,mở rộng
+CHR,"Ông gác phòng không mũ sắt, xe đạp cót két",WW2-09,HC-CHR-131,mở rộng
+CHR,"Cô trông thú ủng cao su, túi đầy bánh mì",WW2-09,HC-CHR-132,mở rộng
+CHR,"Voi con đi êm, tai lớn",WW2-09,HC-CHR-133,mở rộng
+MOT,Voi đi rón rén qua phố đêm,WW2-09,HC-MOT-119,mở rộng
+MOT,"Đạp xe dừng, nhìn, ghi sổ, đi tiếp",WW2-09,HC-MOT-120,mở rộng
+BG,"Phố nhà gạch Belfast ban đêm, cửa sổ bịt đen, đồi phía sau",WW2-09,HC-BG-103,mở rộng
+BG,Sườn đồi cỏ đầy người ngủ dưới trời,WW2-09,HC-BG-104,mở rộng
+PRP,Chồng thư nặc danh phong bì xanh,WW2-09,HC-PRP-104,mở rộng
+PRP,Sổ gác phòng không buộc dây,WW2-09,HC-PRP-105,mở rộng
+PRP,Đèn pin che nửa ống kính,WW2-09,HC-PRP-106,mở rộng
+CAM,"Lướt ngang dãy nhà, mỗi ô cửa một mẩu chuyện",WW2-09,HC-CAM-040,mở rộng
+VFX,Quầng đèn pin hé từng phần của con voi,WW2-09,HC-VFX-058,mở rộng
+SFX,"Tiếng thở voi, xe đạp cót két, còi báo động",WW2-09,HC-SFX-093,mở rộng
+MUS,"Kèn tuba nhỏ và sáo thiếc, bước đi vụng",WW2-09,HC-MUS-052,mở rộng
+CHR,Thợ giặt tay đỏ tạp dề ướt,WW2-10,HC-CHR-134,mở rộng
+CHR,Bé gái túi kẹp phơi trước ngực,WW2-10,HC-CHR-135,mở rộng
+CHR,"Sĩ quan găng da, dáng luôn thẳng",WW2-10,HC-CHR-136,mở rộng
+MOT,"Vắt ga hai người, xoắn ngược chiều",WW2-10,HC-MOT-121,mở rộng
+MOT,Dáng đứng quân nhân lộ ra trong áo dân,WW2-10,HC-MOT-122,mở rộng
+BG,Quảng trường làng Franken chằng chịt dây phơi trắng,WW2-10,HC-BG-105,mở rộng
+BG,"Nhà giặt chung có hơi nước, chậu gỗ",WW2-10,HC-BG-106,mở rộng
+PRP,"Ga giường trắng nhiều cỡ và một áo sơ mi xanh, kẹp gỗ",WW2-10,HC-PRP-107,mở rộng
+PRP,Tạp dề đỏ có vệt tròn sẫm màu,WW2-10,HC-PRP-108,mở rộng
+CAM,"Theo người đi xuyên những lớp ga phơi, chỉ thấy bóng và chân",WW2-10,HC-CAM-041,mở rộng
+VFX,Gió lên làm cả làng trắng phồng như buồm,WW2-10,HC-VFX-059,mở rộng
+SFX,"Ván giặt, nước dội, pháo rất xa như ai kê bàn",WW2-10,HC-SFX-094,mở rộng
+MUS,"Accordion chậm, nhịp chày giặt",WW2-10,HC-MUS-053,mở rộng
+WPN,"Súng trường gỗ đạo cụ dựng thành bó, không ai cầm",WW2-10,HC-WPN-025,mở rộng
+CHR,"Người mẹ Liverpool ba độ tuổi, tạp dề hoa",WW2-11,HC-CHR-137,mở rộng
+CHR,"Thủy thủ người Hoa áo len xanh, dáng đứng trên boong",WW2-11,HC-CHR-138,mở rộng
+CHR,"Con gái cằm hếch, bốn độ tuổi",WW2-11,HC-CHR-139,mở rộng
+MOT,"Bày bàn ăn, đặt đũa thẳng hàng",WW2-11,HC-MOT-123,mở rộng
+MOT,Lật ngửa một cái ghế,WW2-11,HC-MOT-124,mở rộng
+BG,"Phòng ăn nhà gạch, giấy dán tường đổi theo thập niên",WW2-11,HC-BG-107,mở rộng
+BG,"Phố người Hoa Liverpool 1940, đèn quán trà trong sương",WW2-11,HC-BG-108,mở rộng
+PRP,Ghế gỗ mặt đệm khâu lại bằng chỉ xanh,WW2-11,HC-PRP-109,mở rộng
+PRP,Tấm bưu thiếp chữ Hoa,WW2-11,HC-PRP-110,mở rộng
+PRP,Giấy đăng ký ngoại kiều của mẹ,WW2-11,HC-PRP-111,mở rộng
+CAM,"Máy cố định đầu bàn, thời gian trôi quanh cái ghế",WW2-11,HC-CAM-042,mở rộng
+VFX,Giấy dán tường và ánh sáng đổi thập niên trong một cú máy,WW2-11,HC-VFX-060,mở rộng
+SFX,"Còi tàu cảng Mersey, dao dĩa, ấm nước",WW2-11,HC-SFX-095,mở rộng
+MUS,Bản nhạc phòng khiêu vũ 1940 chơi chậm dần theo năm,WW2-11,HC-MUS-054,mở rộng
+CHR,Người đọc báo cao lêu nghêu áo trắng,WW2-12,HC-CHR-140,mở rộng
+CHR,"Người lấy mủ già lưng cong, ống điếu rỗng",WW2-12,HC-CHR-141,mở rộng
+CHR,"Chủ kho kính vàng, sổ nợ khổng lồ",WW2-12,HC-CHR-142,mở rộng
+MOT,"Đọc báo như diễn trò, tay múa thành thuyền, thành máy bay",WW2-12,HC-MOT-125,mở rộng
+MOT,"Đi rừng tiếp tục dáng cúi, tay dò đường",WW2-12,HC-MOT-126,mở rộng
+BG,"Kho hàng nhà sàn bên sông, đèn dầu, võng",WW2-12,HC-BG-109,mở rộng
+BG,"Rừng cao su trước bình minh, sương và đốm đèn đội đầu",WW2-12,HC-BG-110,mở rộng
+PRP,Tờ báo ngả vàng cầm ngược,WW2-12,HC-PRP-112,mở rộng
+PRP,"Sổ nợ khổ lớn, cân tạ, quả cầu cao su đen",WW2-12,HC-PRP-113,mở rộng
+CAM,Đảo khung hình lộn ngược theo tờ báo,WW2-12,HC-CAM-043,mở rộng
+VFX,Bản tin bịa diễn bằng hình cắt giấy báo,WW2-12,HC-VFX-061,mở rộng
+SFX,"Rừng đêm, mưa trên mái lá, máy đò",WW2-12,HC-SFX-096,mở rộng
+MUS,Đàn viola và trống lục lạc vùng đông bắc Brazil,WW2-12,HC-MUS-055,mở rộng
+CHR,"An kỹ thuật viên áo phản quang, túi đồ nghề lớn",WW3-01,HC-CHR-143,mở rộng
+CHR,"Ông Bách bảo vệ ga mũ cũ, chùm chìa khóa",WW3-01,HC-CHR-032,soát
+CHR,"Nhím áo mưa vàng, hộp bút màu",WW3-01,HC-CHR-033,soát
+BG,"Sân ga ngầm số 9 thành nơi trú, lều vải và chiếu",WW3-01,HC-BG-019,soát
+BG,"Phòng kỹ thuật nhỏ đầy tủ dây, bàn điện thoại cũ",WW3-01,HC-BG-020,soát
+BG,Đường hầm dài có đèn nối nhau mất hút,WW3-01,HC-BG-021,soát
+PRP,Máy điện thoại bảo trì quay số gắn tường,WW3-01,HC-PRP-025,soát
+PRP,Bản đồ tuyến tàu vẽ thêm bằng bút màu,WW3-01,HC-PRP-027,soát
+VFX,Đèn khẩn cấp yếu dần và sáng lại theo nhịp,WW3-01,HC-VFX-013,soát
+SFX,"Giọng qua dây thoại cũ, nhiễu và khoảng ngắt",WW3-01,HC-SFX-045,soát
+SFX,Rung trầm từ mặt đất truyền xuống sân ga,WW3-01,HC-SFX-054,soát
+MOT,"Áp tai nghe điện thoại, vai rũ dần vì tin tưởng",WW3-01,HC-MOT-013,soát
+MUS,"Chủ đề hai đầu dây, đàn gỗ và tiếng chuông tàu chậm",WW3-01,HC-MUS-056,mở rộng
+TPL,Mẫu cảnh đối thoại qua điện thoại hai nửa khung,WW3-01,HC-TPL-003,soát
+CHR,"Người vẽ bản đồ kính tròn, bút chì cài tóc",WW3-02,HC-CHR-144,mở rộng
+CHR,"Dân làng Mây Trong áo màu đất, đi nhón chân",WW3-02,HC-CHR-145,mở rộng
+MOT,"Cả làng ẩn nấp trong mười nhịp, bốn mươi dáng",WW3-02,HC-MOT-127,mở rộng
+MOT,Tô chì lên vết hằn cho nét cũ hiện ra,WW3-02,HC-MOT-128,mở rộng
+BG,Phòng Bản đồ với bàn đèn hộp và tủ ngăn kéo cao,WW3-02,HC-BG-111,mở rộng
+BG,"Làng trong thung lũng sương, mái phủ lá ngụy trang",WW3-02,HC-BG-112,mở rộng
+BG,"Đường núi mất biển chỉ dẫn, cột trơ",WW3-02,HC-BG-113,mở rộng
+PRP,Tờ bản đồ có vết tẩy tròn,WW3-02,HC-PRP-114,mở rộng
+PRP,Thùng hàng có dù rơi,WW3-02,HC-PRP-115,mở rộng
+PRP,Chuỗi nút dây đếm ngày,WW3-02,HC-PRP-116,mở rộng
+VFX,Đèn làng bật lần lượt nhìn từ núi xa,WW3-02,HC-VFX-062,mở rộng
+SFX,"Tiếng sáo miệng giả tiếng chim, sáu câu",WW3-02,HC-SFX-097,mở rộng
+MUS,"Hai chủ đề đan chéo, bút chì gõ và sáo lá",WW3-02,HC-MUS-057,mở rộng
+TPL,Mẫu cảnh cắt song song hai nơi khớp động tác,WW3-02,HC-TPL-025,mở rộng
+CHR,Bà lao công khăn vuông với cây lau cao,WW3-03,HC-CHR-146,mở rộng
+CHR,Bộ ủy ban ba người sau bàn dài,WW3-03,HC-CHR-147,mở rộng
+CHR,"Ca trực đêm bốn dáng, quân phục hư cấu trơn không phù hiệu thật",WW3-03,HC-CHR-148,mở rộng
+MOT,"Trì hoãn bằng tay, năm kiểu cử chỉ nhỏ",WW3-03,HC-MOT-129,mở rộng
+BG,"Phòng trực đêm một cái bàn, một cái đèn, một đồng hồ lớn",WW3-03,HC-BG-114,mở rộng
+BG,Hành lang ghế dài trước phòng điều trần,WW3-03,HC-BG-115,mở rộng
+BG,"Phòng điều trần cao trần, một cửa sổ mưa",WW3-03,HC-BG-116,mở rộng
+PRP,Đồng hồ treo tường kim giây kêu to,WW3-03,HC-PRP-117,mở rộng
+PRP,"Bát cháo, cây lau nhà và ổ cắm số ba",WW3-03,HC-PRP-118,mở rộng
+CAM,"Máy quay tròn quanh phòng trực, mỗi lần một điểm nhìn",WW3-03,HC-CAM-044,mở rộng
+VFX,Vệt mưa trên kính chuyển thành vệt sáng trên màn,WW3-03,HC-VFX-063,mở rộng
+SFX,"Kim giây, mưa, giọng qua loa bàn",WW3-03,HC-SFX-098,mở rộng
+MUS,"Mười một phút, một nốt giữ và năm nhạc cụ vào dần",WW3-03,HC-MUS-058,mở rộng
+TPL,Mẫu cảnh lặp một khoảnh khắc từ điểm nhìn khác,WW3-03,HC-TPL-026,mở rộng
+CHR,"Bộ trẻ em trên tàu, 20 dáng áo khoác quá cỡ",WW3-04,HC-CHR-149,mở rộng
+CHR,"Người vẫy tay bên đường, 10 bộ hóa trang chắp vá",WW3-04,HC-CHR-150,mở rộng
+MOT,"Vẫy tay từ xa rồi chạy theo tàu, hụt hơi",WW3-04,HC-MOT-130,mở rộng
+BG,Khoang toa ngủ trẻ em có dây phơi và tranh dán,WW3-04,HC-BG-023,nối tay
+BG,"Cầu sắt ba nhịp qua sông, bốn mùa",WW3-04,HC-BG-117,mở rộng
+BG,"Cánh đồng, nhà ga trống, bốn đoạn đường vẫy tay",WW3-04,HC-BG-118,mở rộng
+PRP,Đoàn tàu trắng bảy toa,WW3-04,HC-PRP-119,mở rộng
+PRP,Bảng phấn đếm cầu trên vách toa,WW3-04,HC-PRP-120,mở rộng
+CAM,"Nhìn qua cửa kính chạy ngang, phản chiếu mặt trẻ em",WW3-04,HC-CAM-045,mở rộng
+VFX,Phong cảnh trôi nhiều lớp theo vận tốc tàu,WW3-04,HC-VFX-064,mở rộng
+SFX,Nhịp bánh ray ba tốc độ và tiếng cầu sắt,WW3-04,HC-SFX-099,mở rộng
+MUS,"Khúc ru theo nhịp ray, hộp nhạc và kèn nhỏ",WW3-04,HC-MUS-059,mở rộng
+TPL,"Mẫu cảnh vòng lặp, cùng khung cửa đổi mùa",WW3-04,HC-TPL-027,mở rộng
+CHR,"Dân cảng Sậy, 14 nghề nhận ra từ dáng",WW3-05,HC-CHR-151,mở rộng
+CHR,"Ông Lâm vest rộng, nón cũ, vali buộc dây",WW3-05,HC-CHR-152,mở rộng
+MOT,"Nói dối giấu tay sau lưng, ba mức ngượng",WW3-05,HC-MOT-131,mở rộng
+MOT,Trốn đêm ôm vali bị chào liên tục,WW3-05,HC-MOT-132,mở rộng
+BG,"Bến cảng Sậy có dốc, nhà xếp tầng, biển trống tàu",WW3-05,HC-BG-119,mở rộng
+BG,"Cửa trường tiểu học treo sổ, bảng đen và ghế nhỏ",WW3-05,HC-BG-120,mở rộng
+PRP,"Cuốn sổ nợ dày, trang đầu bị xé",WW3-05,HC-PRP-121,mở rộng
+PRP,Ghế danh dự đan bằng dây lưới,WW3-05,HC-PRP-122,mở rộng
+PRP,Chiếc phà nhỏ hai đầu,WW3-05,HC-PRP-123,mở rộng
+SFX,Bến cảng yên lặng khi không có tàu và khi có,WW3-05,HC-SFX-100,mở rộng
+MUS,"Khúc hài phong cầm cảng Sậy, có bản buồn",WW3-05,HC-MUS-060,mở rộng
+VFX,Chữ trong sổ hóa thành hình việc đã hứa,WW3-05,HC-VFX-065,mở rộng
+TPL,Mẫu cảnh cả phố lần lượt chào một người,WW3-05,HC-TPL-028,mở rộng

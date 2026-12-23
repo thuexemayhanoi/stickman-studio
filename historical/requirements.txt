@@ -1,0 +1,6 @@
+numpy
+scipy
+skia-python==144.1
+soundfile
+Pillow
+openpyxl

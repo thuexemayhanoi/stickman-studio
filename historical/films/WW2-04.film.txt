@@ -1,0 +1,239 @@
+# WW2-04 | Dấu tay trên giấy
+@logline: Năm 1987 một phụ nữ Mỹ gửi trả một mảnh giấy cũ có in dấu bàn tay con gái và hỏi "tay ai đây", câu chuyện đi ngược từng mùa về tới cái ngày bàn tay ấy được đặt xuống.
+@period: 1987 đi ngược về mùa thu 1944
+@place: Một thị trấn làm giấy ở Shikoku, Nhật Bản, và một trang trại ở miền tây nước Mỹ
+@premise: Chiyo, 59 tuổi, nhận qua đường bưu điện một mảnh giấy washi từ khinh khí cầu thời chiến, có dấu bàn tay trái ai đó ấn vào hồ còn ướt. Thời con gái bà từng dán loại giấy ấy trong nhà thể dục trường học mà không được biết để làm gì.
+@conflict: Người gửi chỉ muốn cảm ơn vì mảnh giấy là đồ chơi tuổi thơ của bà. Còn Chiyo từ chối nhận bàn tay ấy, từ chối cả nhóm bạn cũ đang gấp hạc gửi sang Mỹ. Phim lùi dần qua từng năm để tìm xem bà sợ cái gì.
+@twist: Bàn tay là của Fumi, bạn thân của Chiyo, người đã mất trong xưởng đầu năm 1945. Chính Chiyo đã báo thầy giám thị về tờ giấy có dấu tay, và Fumi bị phạt vì chuyện ấy. Bốn mươi hai năm bà tin tờ giấy đã bị đốt. Nó không bị đốt: có người đã cho nó bay đi.
+@theme: Không biết mình đang làm gì là một nửa nỗi oan. Nửa kia là đã có lúc biết mà vẫn báo.
+@fiction: Có thật: nữ sinh Nhật bị huy động dán giấy cho khinh khí cầu, lệnh cấm nói, số lượng thả, sáu người chết ở Oregon năm 1945, và việc năm 1987 một nhóm phụ nữ Nhật gửi một nghìn hạc giấy sang cho các gia đình. Hư cấu: Chiyo, Fumi, bà Helen, thầy Okada, dấu tay và mảnh giấy này. Phim không chỉ cách làm và không dựng lại vụ nổ có thật. Mảnh giấy trong phim rơi xuống không làm hại ai.
+@char: Chiyo | 59 tuổi năm 1987, 16 tuổi năm 1944 | già: áo len xám, lưng thẳng, luôn đút tay túi áo; trẻ: hai bím tóc, băng trán | nữ, hai độ tuổi, dứt khoát, giọng khép
+@char: Fumi | bạn cùng lớp, 16 tuổi | tóc ngắn lệch, tay áo xắn, cười hở răng khểnh | nữ trẻ, sáng, hay hát sai lời
+@char: Kenji | cháu trai Chiyo, 20 tuổi, năm 1987 | áo khoác bò, từ điển Anh Nhật bỏ túi | nam trẻ, tò mò, lễ phép vụng về
+@char: Thầy Okada | giám thị xưởng, 45 tuổi năm 1944 | gầy, kính, băng tay, đi không nhấc gót | nam, mệt, nói khẽ
+@char: Helen | chủ trang trại ở miền tây nước Mỹ, 50 tuổi năm 1987, 8 tuổi năm 1945 | già: mũ rộng vành; trẻ: đầu gối trầy, tóc rơm | nữ, thẳng thắn, ấm
+@char: Bà Sato | bạn học cũ, trưởng nhóm gấp hạc, 59 tuổi | tạp dề hoa, kính đeo dây | nữ già, hiền mà dai
+@source: S1 | Schoolgirls and the balloon project | Nippon.com | https://www.nippon.com/en/articles/-/13831 | lệnh huy động nữ sinh và phụ nữ chưa chồng từ 12 tuổi, quân cảnh cấm nói
+@source: S2 | Ký ức nữ sinh dán giấy khinh khí cầu | Fukui Shimbun | http://www.fukuishimbun.co.jp/articles/-/2475718 | khoảng 9.300 quả thả từ tháng 11 năm 1944 tới tháng 4 năm 1945, nữ sinh 16 tuổi, bí mật quân sự
+@source: S3 | Paper cranes for Bly | Los Angeles Times, 12 tháng 8 năm 1987 | https://www.latimes.com/archives/la-xpm-1987-08-12-vw-337-story.html | một nghìn hạc giấy và thư gửi các gia đình ở Bly
+@source: S4 | In 1945, a Japanese Balloon Bomb Killed Six Americans | Smithsonian Magazine | https://www.smithsonianmag.com/history/1945-japanese-balloon-bomb-killed-six-americansfive-them-children-oregon-180972259 | sáu người chết, năm là trẻ em
+@source: S5 | Chuyện kể ở bảo tàng lịch sử Ehime | Museum of Ehime History and Culture | https://www.i-rekihaku.jp/research/monogatari/article/123.html | tay nữ sinh rớm máu vì miết giấy
+@fact: Từ tháng 8 năm 1944 nữ sinh và phụ nữ chưa chồng từ 12 tuổi bị huy động vào các xưởng phục vụ chiến tranh. | S1
+@fact: Các em bị quân cảnh cấm nói về việc mình làm. | S1, S2
+@fact: Khoảng 9.300 khinh khí cầu giấy được thả từ tháng 11 năm 1944 đến tháng 4 năm 1945. | S2
+@fact: Có những nữ sinh miết giấy tới rớm máu tay. | S5
+@fact: Tháng 5 năm 1945 sáu người, trong đó năm trẻ em, chết ở Oregon vì một quả rơi xuống rừng. | S4
+@fact: Năm 1987 những phụ nữ từng làm trong xưởng gửi một nghìn hạc giấy và thư tới gia đình các nạn nhân. | S3
+@need: CHR | Nữ sinh Nhật thời chiến băng trán, tay áo xắn
+@need: CHR | Bà lão áo len xám tay luôn đút túi
+@need: CHR | Cô bé trang trại đầu gối trầy
+@need: MOT | Đặt bàn tay lên một dấu tay không khớp
+@need: MOT | Miết giấy theo hàng, cả dãy người cùng một nhịp
+@need: BG | Nhà thể dục trường học thành xưởng giấy, cửa sổ bịt kín
+@need: BG | Đồng cỏ miền tây nước Mỹ mùa xuân, hàng rào gỗ
+@need: BG | Nhà gỗ Shikoku thập niên 1980, hiên và chậu cây
+@need: PRP | Mảnh giấy washi có dấu bàn tay trái
+@need: PRP | Dây một nghìn hạc giấy
+@need: CAM | Cảnh chuyển ngược bằng vật thể trở về trạng thái cũ
+@need: VFX | Giấy rách tự liền, tuyết bay lên, hoa khép lại
+@need: SFX | Tay miết giấy, còi ca, sấm xa
+@need: MUS | Bài hát thiếu nữ hát sai lời, đảo ngược giai điệu ở hồi đầu
+## HỒI 1 | 1987 | Mảnh giấy trở về, bàn tay không khớp
+### 1 | Không khớp | Nhà Chiyo | mùa thu 1987 | 100s | cánh hạc mở ra thành tờ giấy phẳng
+Ý: Đây là cảnh cuối của câu chuyện. Chiyo đặt tay lên dấu tay, và nó không khớp.
+Hình: Bàn tay già trên dấu tay trẻ. Dấu tay nhỏ hơn, ngón út cong. Bà rút tay. Trên bàn có một con hạc giấy đang gấp dở, rồi nó tự mở ra.
+Âm: Mưa. Bài hát chạy ngược.
+Shot: ECU hai bàn tay; MCU Chiyo; VFX hạc giấy mở ngược
+Kenji: Tay ai vậy bà?
+Chiyo: Không phải tay bà.
+Kenji: Bà nói câu ấy bốn lần rồi.
+Chiyo: Lần này bà nói với nó.
+### 2 | Phong bì từ Mỹ | Hiên nhà Chiyo | bốn tuần trước đó | 90s | tem bay trở lại phong bì
+Ý: Bưu phẩm tới. Chiyo tưởng nhầm địa chỉ, rồi thấy giấy và đút hai tay vào túi.
+Hình: Kenji mở bằng dao rọc. Tấm giấy vàng sậm kẹp giữa hai bìa cứng. Bà nhận ra trước khi nó ra hết.
+Âm: Dao rọc, chim.
+Shot: CU mép giấy; MCU Chiyo; MS hai tay đút túi
+Kenji: Của một bà tên Helen. Bà ấy hỏi có ai nhận ra bàn tay này không.
+Chiyo: Giấy cũ thôi. Đem cất.
+Kenji: Sao bà không cầm thử?
+Chiyo: Tay bà ướt.
+### 3 | Bà Sato và hạc | Nhà sinh hoạt thị trấn | hai tuần sau khi nhận bưu phẩm | 95s | hạc bay ngược vào giỏ
+Ý: Nhóm bạn học cũ gấp nghìn hạc gửi sang Mỹ. Ai cũng gấp. Chiyo chỉ đếm hộ.
+Hình: Bàn dài, tay già, giấy màu. Chiyo ngồi đầu bàn với cuốn sổ, tay kia trong túi.
+Âm: Giấy gấp, chuyện vụn.
+Shot: WS bàn gấp hạc; CU tay trong túi; MCU Bà Sato
+Bà Sato: Chị gấp một con đi. Còn thiếu một.
+Chiyo: Tôi đếm được chín trăm chín mươi chín. Đẹp rồi.
+Bà Sato: Người ta cần một nghìn.
+Chiyo: Thì để người ta hỏi tôi con thứ một nghìn ở đâu.
+### 4 | Điện thoại | Nhà Chiyo | đêm | 100s | dây điện thoại xoắn lại
+Ý: Kenji gọi điện cho Helen, dịch hộ hai người. Anh dịch nhẹ đi mỗi bên một chút.
+Hình: Màn hình chia đôi: đêm ở Nhật, sáng ở Mỹ. Mảnh giấy còn một nửa ở nhà Helen, treo trên tường bếp.
+Âm: Trễ đường dây nửa giây.
+Shot: WS chia đôi; MCU Helen; MCU Chiyo
+Helen: Hỏi bà ấy, tôi có làm phiền không?
+Kenji: Bà ấy hỏi bà có khỏe không ạ.
+Chiyo: Hỏi bà ta, có ai chết vì tờ giấy ấy không.
+Helen: Không. Bảo bà ấy là không. Tôi từng làm nhà búp bê bằng nó.
+### 5 | Tay dán nhà búp bê | Trang trại miền tây nước Mỹ | 1950 | 85s | mái nhà búp bê gỡ ra
+Ý: Đi lùi: Helen mười ba tuổi, nhà búp bê có mái làm từ tờ giấy lạ. Cô ướm tay mình vào dấu tay, vừa khít.
+Hình: Dấu tay nằm trên mái nhà như một đám mây. Cô bé đặt tay lên, vừa đúng. Sang năm sẽ không vừa nữa.
+Âm: Gió qua cỏ.
+Shot: ECU tay khớp; MS nhà búp bê; MCU Helen trẻ
+Helen: Bằng tay con này mẹ.
+ĐÁM ĐÔNG: Bỏ xuống đi con. Không biết của ai.
+Helen: Của người bằng tuổi con.
+### 6 | Bức thư không gửi | Nhà Chiyo | 1957 | 90s | mực rút lại vào ngòi
+Ý: Chiyo ba mươi tuổi đọc báo về sáu người chết ở Oregon. Bà viết một bức thư, rồi chữ trên giấy tự rút về ngòi bút.
+Hình: Con trai nhỏ ngủ. Tờ báo có bản đồ. Thư chỉ có một câu, và một cái tên bị gạch.
+Âm: Đồng hồ chạy ngược.
+Shot: ECU tờ báo; VFX mực rút ngược; MCU Chiyo
+Chiyo: Chúng tôi không biết. Chúng tôi đã không được biết.
+Chiyo: Một nửa là thật.
+### 7 | Bà mẹ Fumi | Cổng nhà Fumi | 1946 | 95s | cửa mở ra thay vì đóng
+Ý: Chiyo tới định thú nhận. Mẹ Fumi mời trà, cảm ơn vì đã là bạn tốt. Chiyo không nói được.
+Hình: Bát trà, đôi guốc của Fumi còn để ở bậc thềm. Chiyo nhìn xuống hai bàn tay, rồi đút vào túi. Đó là lần đầu.
+Âm: Ve cuối mùa.
+Shot: CU đôi guốc; MCU Chiyo; ECU hai tay vào túi
+ĐÁM ĐÔNG: Con Fumi hay kể về cháu. Nó bảo cháu là người cẩn thận nhất xưởng.
+Chiyo: Vâng. Cháu cẩn thận lắm ạ.
+### 8 | Đồng cỏ | Trang trại miền tây nước Mỹ | mùa xuân 1945 | 100s | tấm giấy bay lên khỏi cỏ
+Ý: Helen tám tuổi tìm thấy tấm giấy lớn mắc trên hàng rào, chẳng có gì nguy hiểm, và một bàn tay trên đó đang vẫy.
+Hình: Giấy phồng theo gió như con vật ngủ. Bàn tay in vẫy lên vẫy xuống. Helen vẫy lại.
+Âm: Gió, bò rống xa. Người lớn gọi, chạy tới.
+Shot: WS đồng cỏ và mảng giấy; ECU bàn tay phập phồng; MCU Helen nhỏ
+Helen: Chào!
+ĐÁM ĐÔNG: Helen! Đứng yên! Đừng chạm vào!
+Helen: Nhưng nó chào trước.
+## HỒI 2 | Đầu năm 1945 | Người vắng mặt trong hàng
+### 9 | Tháng Tám im | Sân trường | tháng Tám 1945 | 85s | hàng người đứng dậy từ dưới đất
+Ý: Chiến tranh hết. Thầy Okada cho đốt sổ sách. Chiyo tìm xem trong đống lửa có một tờ giấy không.
+Hình: Đốm lửa bay ngược vào chồng giấy. Chiyo bới tro bằng que. Thầy Okada nhìn cô, định nói, thôi.
+Âm: Lửa ngược, ve.
+Shot: VFX tàn lửa trở về; MCU Chiyo; MCU Thầy Okada
+Thầy Okada: Em tìm gì?
+Chiyo: Tờ giấy em nộp hồi mùa đông.
+Thầy Okada: Không có ở đây.
+Chiyo: Vậy là đốt trước rồi ạ.
+### 10 | Chỗ trống trong hàng | Nhà thể dục | tháng Ba 1945 | 90s | hàng người giãn ra để một chỗ
+Ý: Trong dãy nữ sinh miết giấy có một khoảng trống. Không ai bước vào đó.
+Hình: Cả dãy cùng nhịp tay. Khoảng trống rộng bằng một người. Ánh sáng rọi đúng chỗ ấy.
+Âm: Miết giấy đều đều, hụt một nhịp ở chỗ trống.
+Shot: WS dãy người; CU khoảng trống; MCU Chiyo
+Bà Sato: Dịch vào đi, thầy mắng.
+Chiyo: Thầy có mắng đâu.
+### 11 | Tang lễ nhỏ | Chùa thị trấn | tháng Hai 1945 | 95s | khói nhang trở về đầu nhang
+Ý: Fumi được đưa đi. Thầy dặn cả lớp: chỉ nói là cảm lạnh. Chiyo gật đầu trước mọi người.
+Hình: Tuyết bay lên khỏi mái chùa. Hai mươi băng trán trắng. Thầy Okada đứng sau cột.
+Âm: Chuông, dư âm đi trước tiếng gõ.
+Shot: WS sân chùa tuyết bay ngược; CU băng trán; MCU Thầy Okada
+Thầy Okada: Cảm lạnh. Các em nhớ chưa? Ở đâu cũng nói thế.
+Bà Sato: Bạn ấy ho từ hôm bị phạt.
+Thầy Okada: Cảm lạnh.
+### 12 | Bệnh xá trường | Phòng y tế | ba ngày trước đó | 110s | cốc nước đầy trở lại
+Ý: Chiyo ngồi cạnh Fumi. Fumi không giận, chỉ tò mò tờ giấy của mình bay tới đâu. Chiyo để bạn nói, không nhận lỗi.
+Hình: Hai cô gái, chăn mỏng. Fumi giơ tay trái lên soi nắng qua kẽ ngón, ngón út cong.
+Âm: Lò sưởi tắt. Hơi thở Fumi khò khè rất nhẹ.
+Shot: MS hai cô gái; ECU bàn tay soi nắng; MCU Chiyo
+Fumi: Không biết đứa nào mách nhỉ.
+Chiyo: Ừ.
+Fumi: Thôi kệ. Chắc nó sợ. Tớ cũng sợ mà.
+Fumi: Cậu đừng nói cho nó biết là tớ không giận nhé. Cho nó lo chơi.
+### 13 | Người gác đêm | Kho giấy | tháng Một 1945 | 95s | khóa kho bật mở
+Ý: Thầy Okada một mình trong kho với tờ giấy có dấu tay. Lệnh là hủy. Thầy đứng rất lâu.
+Hình: Đèn dầu, dấu tay in bóng lên tường to bằng người. Thầy đưa tay mình lên, hạ xuống. Rồi thầy cuộn nó vào giữa chồng đã duyệt.
+Âm: Gió. Giọng thầy rất khẽ.
+Shot: WS bóng bàn tay trên tường; MCU Thầy Okada; ECU cuộn giấy lẫn vào chồng
+Thầy Okada: Con gái mình cũng ngón út cong.
+KỂ: Thầy Okada không bao giờ kể với ai. Người duy nhất biết là tờ giấy.
+### 14 | Phạt | Sân sau trường | tháng Một 1945 | 105s | tuyết rời khỏi vai
+Ý: Fumi bị phạt giặt khung phơi ngoài trời suốt buổi chiều. Cả lớp nhìn qua khe cửa bịt. Chiyo nhìn lâu nhất.
+Hình: Bóng nhỏ giữa sân trắng. Tuyết bay lên khỏi vai áo. Trong khe cửa, một hàng mắt.
+Âm: Nước, gió, Fumi hát sai lời để cho vui.
+Shot: WS bóng nhỏ giữa tuyết; CU hàng mắt trong khe; MCU Chiyo
+Bà Sato: Có ai xin cho bạn ấy đi.
+Chiyo: Thầy bảo một buổi thôi mà.
+Fumi: Tay tớ hết rát rồi này! Tê luôn!
+### 15 | Câu hỏi của thầy | Văn phòng xưởng | sáng hôm ấy | 100s | cửa đang đóng thì mở
+Ý: Thầy hỏi tay ai. Chiyo đã đưa tờ giấy, giờ chỉ cần nói một cái tên. Quân cảnh ngồi trong góc, không nói gì.
+Hình: Tờ giấy trên bàn. Cái mũ quân cảnh trên ghế. Mắt Chiyo nhìn cái mũ, không nhìn thầy.
+Âm: Đồng hồ. Gót giày trong góc.
+Shot: OTS tờ giấy; CU cái mũ; MCU Chiyo
+Thầy Okada: Em nhặt được. Vậy em biết tay ai.
+Chiyo: Em không...
+Thầy Okada: Nếu không biết thì cả dãy cùng chịu.
+Chiyo: Fumi ạ.
+### 16 | Nộp giấy | Hành lang trường | trước đó mười phút | 90s | bước chân lùi
+Ý: Chiyo ôm cuộn giấy đi tới văn phòng. Trên phim cô đi lùi: ta thấy cô xa dần cái cửa ấy, như ước nguyện của cả đời cô.
+Hình: Hành lang dài, cô đi lùi, cửa văn phòng nhỏ lại. Bản tin dán tường: sai sót một tờ là tội với cả nước.
+Âm: Tiếng bước chân ngược. Hơi thở.
+Shot: tracking theo Chiyo đi lùi; CU bản tin; MCU Chiyo
+Chiyo: Em chỉ sợ hỏng việc của mọi người.
+Chiyo: Em chỉ sợ.
+## HỒI 3 | Mùa đông 1944 về mùa thu | Trước khi biết sợ
+### 17 | Tờ giấy bị lật | Nhà thể dục | tháng Mười Hai 1944 | 90s | tờ giấy lật sấp trở lại
+Ý: Chiyo kiểm tra chồng giấy đã khô, lật thấy bàn tay. Cô cười trước, rồi mới sợ.
+Hình: Bàn tay hiện ra dưới đèn. Chiyo ướm tay mình lên, hơi lớn hơn. Cô cười. Có tiếng giày ngoài cửa, cô thôi cười.
+Âm: Giấy lật, giày.
+Shot: ECU bàn tay hiện ra; MCU Chiyo cười rồi thôi; CU khe cửa có bóng mũ
+Chiyo: Trời ơi, con quỷ này.
+Chiyo: Ai cũng thấy mất.
+### 18 | Tin đồn | Ký túc xá | đêm tháng Mười Hai | 85s | nến cao dần
+Ý: Các cô đoán xem giấy để làm gì: dù, lều, đèn lồng khổng lồ. Fumi đoán hay nhất.
+Hình: Dưới chăn, đèn nhỏ, bóng các cô dựng trên trần thành đủ hình.
+Âm: Cười bị bịt miệng.
+Shot: WS ký túc tối; VFX bóng đoán trên trần; MCU Fumi
+Fumi: Đèn lồng. Cho cả nước xem. Thả lên hết chiến tranh luôn.
+Bà Sato: Suỵt. Hôm nọ có người hỏi mà bị gọi lên.
+Chiyo: Đừng đoán. Đoán đúng còn sợ hơn đoán sai.
+### 19 | Bàn tay rớm máu | Nhà thể dục | tháng Mười Một 1944 | 85s | vết xước liền lại
+Ý: Tay ai cũng nứt. Fumi bày trò so tay xem tay ai xấu nhất. Chiyo thắng.
+Hình: Hai mươi bàn tay giơ lên thành hàng, nứt nẻ. Vết nứt liền dần vì thời gian đi lùi.
+Âm: Tiếng miết giấy ngưng, tiếng cười thay.
+Shot: WS hàng bàn tay giơ; ECU vết nứt liền; MCU Fumi
+Fumi: Chiyo nhất! Tay cậu như vỏ thông.
+Chiyo: Tay cậu còn đẹp thế, chắc làm biếng.
+Fumi: Tớ có bí quyết. Tớ nghĩ sang chuyện khác.
+### 20 | Ngày đầu tới xưởng | Cổng trường | tháng Mười 1944 | 90s | cửa sổ gỡ ván, sáng dần
+Ý: Lớp học thành xưởng. Thầy đọc nội quy. Các cô thề im lặng, vui vì được nghỉ học toán.
+Hình: Ván bịt cửa được gỡ ra từng tấm khi thời gian lùi, nắng tràn vào phòng thể dục.
+Âm: Nội quy đọc đều đều, nắng làm nó nhẹ đi.
+Shot: VFX ván gỡ khỏi cửa sổ; WS nữ sinh xếp hàng; MCU Thầy Okada
+Thầy Okada: Không hỏi. Không kể. Kể cả với mẹ.
+Fumi: Thế kể với giấy được không thầy?
+Thầy Okada: Được. Giấy thì được.
+### 21 | Dưới gốc hồng | Vườn nhà Fumi | tháng Mười 1944 | 85s | quả hồng rụng bay lên cành
+Ý: Hai cô chia nhau quả hồng. Fumi bảo sau này muốn đi thật xa để có người hỏi mình là ai.
+Hình: Quả hồng rụng trở lại cành. Hai cô ngồi đu chân trên tường đá, đôi guốc đặt cạnh.
+Âm: Chim chào mào, bài hát sai lời.
+Shot: MS hai cô trên tường đá; VFX quả hồng bay lên; MCU Fumi
+Fumi: Xa thật xa ấy. Tới chỗ người ta chưa nghe tên tỉnh mình.
+Chiyo: Tới đấy làm gì?
+Fumi: Để chào một cái rồi về.
+### 22 | 1987, con hạc thứ một nghìn | Nhà Chiyo | tiếp theo cảnh một | 110s | giấy phẳng gấp lại thành hạc
+Ý: Phim quay lại xuôi chiều. Chiyo kể cho Kenji cái tên, và cái tên của người mách.
+Hình: Con hạc mở ra ở cảnh một nay gấp lại, đúng chiều. Tay bà ra khỏi túi. Vết sẹo cũ như vỏ thông.
+Âm: Mưa xuôi. Bài hát xuôi, đúng cả chỗ sai lời.
+Shot: ECU tay gấp hạc; MCU Chiyo; MCU Kenji
+Chiyo: Fumi. Mười sáu tuổi. Ngón út cong.
+Kenji: Bạn bà ạ?
+Chiyo: Bà là người mách.
+Chiyo: Viết cho bà Helen đi. Viết cả câu ấy nữa. Đừng dịch nhẹ đi.
+### 23 | Thư trả lời | Bếp nhà Helen, hiên nhà Chiyo | cuối thu 1987 | 110s | hai nửa giấy ghép vào nhau
+Ý: Helen gửi nốt nửa kia. Trên nửa ấy, dưới dấu tay, có dấu vân của một ngón tay khác, đàn ông, ở mép cuộn: thầy Okada. Tờ giấy đã được ai đó cho đi.
+Hình: Hai nửa ghép khít. Chiyo cúi sát, nhận ra nét bút chì của thầy: đạt.
+Âm: Giấy chạm giấy.
+Shot: ECU hai nửa ghép; ECU chữ đạt; MCU Chiyo
+Helen: Tôi tám tuổi. Nó chào tôi trước. Nhờ bạn bà mà tôi không bao giờ tin người bên kia biển chỉ là kẻ thù.
+Chiyo: Thầy ghi đạt.
+Kenji: Đạt gì hả bà?
+Chiyo: Tới nơi rồi, cháu ạ.
+### 24 | Chào một cái | Nhà thể dục | mùa thu 1944 | 130s | trắng dần, còn dấu tay
+Ý: Khoảnh khắc đầu tiên, cảnh cuối phim. Fumi đặt bàn tay lên giấy ướt, cười, quay lại nhìn Chiyo, nhìn ta.
+Hình: Nắng xiên. Bàn tay ấn xuống, năm ngón, ngón út cong. Nhấc lên. Dấu tay ở lại.
+Âm: Không nhạc. Tiếng hồ ướt dính rồi nhả.
+Shot: ECU bàn tay ấn xuống; MCU Fumi quay lại; ECU dấu tay còn ướt
+Chiyo: Cậu làm gì đấy! Hỏng mất!
+Fumi: Có hỏng đâu. Người ta nhặt được thì biết là có người làm.
+Chiyo: Ai mà nhặt.
+Fumi: Thì cứ chào trước đi đã.

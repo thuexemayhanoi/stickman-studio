@@ -1,0 +1,246 @@
+# WW1-08 | Mười bốn chuyện cổ tích
+@logline: Trong kho lưu trữ ở Berlin có mười bốn đĩa ghi giọng tù binh Himalaya dán nhãn "truyện cổ", và một người nghe được tiếng ấy nhận ra chúng đang trả lời nhau.
+@period: 1916–1917 và 2014
+@place: Trại tù binh Trăng Khuyết ở Wünsdorf gần Berlin; kho lưu trữ âm thanh ở Berlin gần một trăm năm sau
+@premise: Năm 2014, Maya, y tá người Nepal ở Berlin, được nhờ nghe hộ mười bốn đĩa cổ. Kho ghi là truyện dân gian. Nhưng câu chuyện nào cũng bắt đầu bằng một câu trả lời, không ai biết câu hỏi nằm ở đâu.
+@conflict: Năm 1916, tù binh chỉ được kể chuyện cổ và cấm nói về trại. Hai người bạn ở hai khu lán không được gặp nhau. Cô thư ký Elsa giữ thứ tự phát đĩa, và mỗi tuần cô càng biết nhiều hơn điều cô được phép biết.
+@twist: Xếp theo thứ tự phát chứ không theo số kho, mười bốn chuyện là một cuộc trò chuyện của hai người bạn. Sâu hơn nữa, mỗi con vật trong chuyện là một tù binh đã mất, mỗi "ngày xửa ngày xưa ở làng" là quê thật của người ấy. Elsa cố ý dán nhãn "truyện cổ" để danh sách người chết không bị ai tiêu hủy.
+@theme: Muốn giữ một sự thật qua thời xấu, đôi khi phải gọi nó là chuyện cổ tích.
+@fiction: Có thật: ủy ban ghi âm giọng tù binh Đức, trại Trăng Khuyết, phiếu cá nhân, số bản ghi, việc bản ghi vùng Himalaya gần như không ai nghiên cứu suốt nhiều thập niên. Hư cấu: mọi nhân vật, mười bốn chuyện, mật mã làng và vật, việc cho tù binh nghe lại đĩa của nhau. Tên làng trong phim là tên đặt để kể, không chỉ nơi có thật.
+@char: Maya | y tá, người nghe đĩa, 34 tuổi, năm 2014 | áo khoác xanh, tai nghe to, tóc búi vội | nữ, ấm, hay dịch thầm
+@char: Weidner | người giữ kho lưu trữ, 60 tuổi, năm 2014 | găng tay vải trắng, áo len, bước rón rén | nam, cẩn trọng, hài kín
+@char: Elsa | thư ký đánh máy, 23 tuổi, năm 1916 | cổ áo trắng, tóc tết vòng, ngón tay dính mực giấy than | nữ trẻ, khẽ, quan sát
+@char: Tiến sĩ Kranz | nhà ngôn ngữ học | cao, kính kẹp mũi, luôn cầm đồng hồ bấm giây | nam, hào hứng, không thấy người trước mặt
+@char: Kharka | tù binh, người kể chuyện, 28 tuổi | vai rộng, khăn quấn cổ, tay kể nhiều hơn miệng | nam, vang, dí dỏm
+@char: Bhim | tù binh ở lán bệnh, 22 tuổi | gầy, chăn quanh vai, cười không thành tiếng | nam trẻ, nhẹ, đứt hơi
+@char: Otto | kỹ thuật viên máy ghi âm | điếc một tai, tạp dề da, lau loa bằng khăn tay | nam trung niên, cộc, tốt bụng
+@source: S1 | Das Lautarchiv, Reflexicon | MIDA, Modern India in German Archives | https://www.projekt-mida.de/en/reflexicon/lautarchiv | thời gian hoạt động 1915 đến 1918, 2.672 bản ghi, khoảng 250 tiếng, giữ bí mật, số đĩa ở trại Trăng Khuyết
+@source: S2 | Chronology of the Lautarchiv | Humboldt-Universität zu Berlin | https://www.lautarchiv.hu-berlin.de/en/introduction/chronology | số đĩa và trụ sáp của bộ sưu tập
+@source: S3 | Gurkha prisoners and recordings at Wünsdorf | European Bulletin of Himalayan Research | https://journals.openedition.org/ebhr/286 | kể chuyện trong tù, khoảng 300 tù binh Gurkha
+@source: S4 | Recordings from the First World War prison camps | South Asia: Journal of South Asian Studies | https://www.tandfonline.com/doi/full/10.1080/00856401.2020.1752974 | phiếu cá nhân của từng người, bản ghi vùng Himalaya hầu như bị bỏ quên
+@source: S5 | Digging Deep, Crossing Far | Dự án triển lãm và nghiên cứu | https://digging-deep-crossing-far.de/en/research_en-2 | 193 đĩa, 282 bản ghi giọng lính Nam Á
+@fact: Từ cuối năm 1915 đến cuối năm 1918 ủy ban ghi âm Đức làm 2.672 bản ghi trong các trại tù binh, chừng 250 tiếng nói. | S1
+@fact: Hoạt động của ủy ban khi ấy được giữ bí mật. | S1
+@fact: Mỗi người nói đều có một phiếu cá nhân ghi tên, tuổi, quê, nghề. | S4
+@fact: Trại Wünsdorf có khoảng 300 tù binh Gurkha. | S3
+@fact: Các bản ghi vùng Himalaya gần như không được nghiên cứu trong gần một thế kỷ. | S4
+@fact: Bộ sưu tập có 1.651 đĩa cùng hơn một nghìn trụ sáp. | S2
+@need: CHR | Tù binh Himalaya khăn quấn cổ, áo lính cũ
+@need: CHR | Cô thư ký năm 1916 cổ áo trắng, tay dính giấy than
+@need: CHR | Người giữ kho găng vải trắng
+@need: MOT | Kể chuyện bằng tay trước loa sừng, đứng yên hai chân
+@need: MOT | Nghe tai nghe, tay dừng giữa không trung
+@need: BG | Lán ghi âm có loa sừng lớn, rèm nỉ
+@need: BG | Trại lán gỗ mùa đông, hàng rào, tháp canh mờ
+@need: BG | Kho lưu trữ hiện đại, tủ kéo và đèn bàn
+@need: PRP | Máy ghi đĩa sáp, loa sừng, đồng hồ bấm giây
+@need: PRP | Mười bốn thẻ nhãn viết tay
+@need: CAM | Đẩy từ rãnh đĩa vào không gian câu chuyện
+@need: VFX | Con vật cổ tích vẽ bằng rãnh đĩa xoáy tròn
+@need: SFX | Tiếng kim, rè, nổ lách tách, hơi thở sát loa
+@need: MUS | Sarangi và phím dương cầm lạc, thưa
+## HỒI 1 | Thứ tự của kho | Mười bốn chuyện cổ, nghe theo số, chẳng ra đâu vào đâu
+### 1 | Kim hạ xuống | Kho lưu trữ, Berlin | sáng, 2014 | 95s | máy lặn vào rãnh đĩa
+Ý: Maya được nhờ xác nhận mười bốn chuyện dân gian, tưởng nửa buổi là xong.
+Hình: Phòng lạnh, đèn bàn. Găng trắng đặt đĩa. Kim chạm, rãnh đĩa mở ra thành đường hầm xoáy.
+Âm: Rè. Một người hắng giọng từ năm 1916.
+Shot: ECU kim hạ; MS Maya đeo tai nghe; CAM lặn vào rãnh đĩa
+Weidner: Nhãn ghi: truyện cổ, tiếng Nepal, mười bốn bản. Chị chỉ cần nghe xem có đúng tiếng không.
+Maya: Đúng tiếng. Giọng miền núi. Ông ấy vừa hắng giọng y như bố tôi.
+Kharka: Không, con cáo không chết đâu.
+### 2 | Đừng nói về trại | Lán ghi âm, Wünsdorf | mùa đông 1916 | 100s | đồng hồ bấm
+Ý: Tiến sĩ Kranz dặn luật: chỉ kể chuyện cổ, không kể chuyện mình.
+Hình: Kharka đứng trước loa sừng to như miệng cá. Dưới chân có vạch phấn. Rèm nỉ nuốt tiếng.
+Âm: Phòng câm. Đồng hồ bấm giây.
+Shot: WS người trước loa sừng; CU vạch phấn; MCU Tiến sĩ Kranz
+Tiến sĩ Kranz: Chuyện cổ. Hai phút. Không trại, không chiến tranh, không tên người.
+Kharka: Chuyện cổ thì có làng, có con vật. Được chứ?
+Tiến sĩ Kranz: Càng nhiều danh từ càng tốt.
+### 3 | Nhãn số một | Bàn đánh máy | tiếp theo | 80s | tờ giấy than lật
+Ý: Elsa đánh phiếu cho từng người nói. Cô là người duy nhất trong phòng hỏi họ tên có viết đúng không.
+Hình: Máy chữ, giấy than. Kharka cúi xem tên mình hiện ra bằng thứ chữ lạ.
+Âm: Máy chữ, chuông cuối dòng.
+Shot: ECU phím chữ; MS Kharka nghiêng đầu; MCU Elsa
+Elsa: Tên anh đọc thế này đúng không?
+Kharka: Đúng nửa đầu.
+Elsa: Còn nửa sau?
+Kharka: Để dành.
+### 4 | Câu trả lời không có câu hỏi | Kho lưu trữ | 2014 | 90s | thẻ nhãn xếp hàng
+Ý: Đĩa hai, đĩa ba. Chuyện nào cũng mở đầu như đang cãi nhau với ai.
+Hình: Maya ghi. Trên giấy mỗi chuyện một cột, dòng đầu gạch chân.
+Âm: Ba giọng mở đầu nối nhau thành chuỗi vô lý.
+Shot: ECU sổ ghi; MCU Maya; VFX cáo, quạ, dê hiện từ rãnh đĩa
+Maya: "Thế thì tại con quạ." "Đừng lo cho con dê." Ai lại mở đầu chuyện cổ thế này?
+Weidner: Có thể mất đoạn đầu.
+Maya: Mất cả mười bốn đoạn đầu à?
+### 5 | Hai khu lán | Trại Trăng Khuyết | sáng mùa đông 1916 | 95s | hàng rào cắt khung
+Ý: Bhim bị chuyển sang lán bệnh, cách một hàng rào. Hai người bạn không được gặp nữa.
+Hình: Hai bóng hai bên rào, cách nhau một dải tuyết không ai được bước lên. Kharka giơ tay kể gì đó, lính canh xua.
+Âm: Tuyết, còi, tiếng ho xa.
+Shot: WS dải tuyết giữa hai lán; MS Kharka khoa tay; MCU Bhim cười không tiếng
+Kharka: Tao đang kể đến chỗ con cáo!
+Bhim: Rồi nó sao?
+ĐÁM ĐÔNG: Đi! Không nói chuyện!
+### 6 | Người nghe thử | Lán ghi âm | tuần sau | 100s | hai ống nghe
+Ý: Kranz cần một người cùng tiếng nghe lại để kiểm. Elsa đọc danh sách, chọn một người ở lán bệnh.
+Hình: Bhim quấn chăn ngồi trước loa phát. Mắt mở to khi nghe giọng bạn mình đi ra từ cái sừng.
+Âm: Giọng Kharka qua loa, mỏng như giọng ở đáy giếng.
+Shot: MCU Bhim; CU loa sừng; MCU Elsa nhìn Bhim
+Kharka: Ngày xưa ở làng Đá Trắng có con cáo cụt đuôi. Ai cũng tưởng nó chết. Có phải nó chết không?
+Bhim: Tôi kể tiếp được không ạ?
+Tiến sĩ Kranz: Kể tiếp? Một dị bản! Đổi đĩa, mau!
+### 7 | Hộp thư bằng sáp | Lán ghi âm | vài tuần | 105s | đĩa chồng lên đĩa
+Ý: Tuần này người này kể, tuần sau người kia nghe rồi kể. Kranz sung sướng vì có quá nhiều dị bản.
+Hình: Hai vạch phấn, hai đôi giày thay phiên. Mỗi lần kết là một câu hỏi. Mỗi lần mở là một câu đáp.
+Âm: Câu hỏi và câu đáp dính vào nhau, nhịp nhanh, vui.
+Shot: CU hai đôi giày luân phiên; MCU Kharka; MCU Bhim; MS Otto nhìn đồng hồ
+Bhim: Không, con cáo không chết đâu. Nó giả chết cho khỏi phải ăn củ cải.
+Kharka: Thế thì tại con quạ. Con quạ làng Hai Suối ấy, nó có còn kêu đêm không?
+Otto: Hai cậu này hay thật. Chuyện gì mà không có hồi kết.
+### 8 | Xếp bài | Kho lưu trữ | đêm, 2014 | 95s | thẻ nhãn đảo chỗ
+Ý: Maya xếp mười bốn thẻ lên bàn, đảo thử hai thẻ. Bỗng nhiên câu nọ ăn vào câu kia.
+Hình: Thẻ nhãn trên mặt bàn như ván bài. Cô kéo thẻ số chín lên trước số một. Weidner quên uống trà.
+Âm: Thẻ trượt trên gỗ. Tiếng kim nối hai đĩa liền mạch.
+Shot: WS bàn thẻ nhìn từ trên; ECU ngón tay kéo thẻ; MCU hai người
+Maya: "Có phải nó chết không?" Đấy. Rồi đĩa số một: "Không, con cáo không chết đâu."
+Weidner: Khác người nói.
+Maya: Vâng. Họ đang nói chuyện với nhau, ông ạ.
+## HỒI 2 | Thứ tự của Elsa | Cô thư ký phát hiện, và phải quyết định mình có nghe thấy hay không
+### 9 | Chữ lặp lại | Phòng trọ của Elsa | đêm 1916 | 90s | bút chì gạch chân
+Ý: Elsa không hiểu tiếng, nhưng cô nhận ra những chùm âm lặp lại: luôn là tên làng, rồi tên con vật.
+Hình: Bản phiên âm trải trên giường. Trên tủ có ảnh em trai cô mặc quân phục, dải băng đen chưa thắt.
+Âm: Cô đọc thầm từng âm lạ.
+Shot: ECU bút chì khoanh âm; MCU Elsa; CU ảnh em trai
+Elsa: Làng Đá Trắng, con cáo. Làng Hai Suối, con quạ. Làng Cây Gạo, con dê.
+Elsa: Sao lần nào cũng khác làng?
+### 10 | Hỏi Otto | Lán máy | sáng | 80s | khăn lau loa
+Ý: Otto biết, theo cách của người chỉ nghe được một tai: anh nghe thấy họ mừng nhau.
+Hình: Otto lau loa sừng, quay tai tốt về phía Elsa.
+Âm: Khăn trên đồng.
+Shot: MS hai người và máy; MCU Otto; CU tai Otto
+Elsa: Anh có thấy họ kể chuyện lạ không?
+Otto: Tôi điếc một bên. Bên này nghe máy, bên kia nghe người. Bên nghe người bảo họ nhớ nhau.
+Elsa: Mình có phải báo không?
+Otto: Báo gì? Rằng chuyện cổ có hậu à?
+### 11 | Con dê làng Cây Gạo | Lán ghi âm | tháng Giêng 1917 | 105s | con dê vẽ bằng rãnh đĩa tan ra
+Ý: Bhim kể con dê đi ngủ và không dậy. Elsa nhìn phiếu cá nhân: một người quê làng Cây Gạo, tuần trước bị gạch tên.
+Hình: Bhim kể, trên tường hiện con dê. Tay Elsa lật hộp phiếu, dừng ở phiếu có dấu thập nhỏ bằng bút chì.
+Âm: Lời kể nhẹ. Tiếng phiếu lật dừng lại.
+Shot: MCU Bhim; ECU phiếu có dấu; MCU Elsa hiểu ra
+Bhim: Con dê làng Cây Gạo, sừng lệch bên trái, nó ngủ quên hôm tuyết to. Kể cho người làng nó biết nhé.
+Tiến sĩ Kranz: Rất nhiều danh từ! Tuyệt!
+Elsa: Vâng. Rất nhiều.
+### 12 | Đối chiếu | Phòng hồ sơ | tối | 100s | phiếu xếp thành hàng dài
+Ý: Mỗi con vật khớp với một tấm phiếu có dấu thập. Cáo, quạ, dê, trâu, chó đá. Trừ con cáo: con cáo còn sống, vì cáo là Bhim.
+Hình: Đèn nhỏ, phiếu xếp thành con đường trên sàn. Elsa đặt từng con vật vẽ tay lên phiếu.
+Âm: Nhịp thở. Máy sưởi kêu.
+Shot: WS đường phiếu trên sàn; ECU hình vẽ con vật; MCU Elsa
+Elsa: Cáo cụt đuôi. Mất một ngón chân. Phiếu số ba trăm lẻ hai. Bhim.
+Elsa: Họ không kể chuyện. Họ điểm danh.
+### 13 | Em trai cô | Phòng trọ | sáng chủ nhật | 90s | phong thư chưa mở
+Ý: Elsa nhận thư quân đội về em trai: không rõ tung tích. Không ai kể cho cô một con vật nào.
+Hình: Cô ngồi trước tờ giấy một dòng. Rồi lấy giấy ra viết: ngày xưa ở phố Lindenstraße có con sẻ.
+Âm: Chuông nhà thờ, xa.
+Shot: ECU dòng chữ in sẵn; MCU Elsa; CU cây bút viết
+Elsa: Không rõ tung tích.
+Elsa: Họ còn không cho nổi một con vật.
+### 14 | Lặp quá nhiều | Lán ghi âm | tháng Hai 1917 | 105s | đĩa giơ lên cạnh thùng rác
+Ý: Kranz chán: toàn tên làng lặp đi lặp lại, vô ích cho ngữ pháp. Ông định mài đĩa đi để ghi lại.
+Hình: Kranz giơ đĩa lên ánh đèn, tay kia chỉ thùng sáp chờ mài. Elsa đứng giữa.
+Âm: Đồng hồ bấm giây bấm hụt.
+Shot: MS Kranz và chồng đĩa; ECU nhãn trống; MCU Elsa
+Tiến sĩ Kranz: Mài hết. Tôi cần động từ bất quy tắc.
+Elsa: Thưa ông, đây là truyện cổ. Bộ sưu tập của nhà vua thiếu truyện cổ.
+Tiến sĩ Kranz: Truyện cổ thật à?
+Elsa: Cổ lắm ạ. Tôi đánh nhãn nhé.
+### 15 | Mười bốn nhãn | Bàn đánh máy | tiếp theo | 90s | mỗi phím một nhịp tim
+Ý: Elsa gõ hai chữ truyện cổ mười bốn lần. Cô đánh số theo tủ, và giấu thứ tự thật vào chỗ khác.
+Hình: Giấy than hằn chữ. Sau mỗi nhãn, bút chì đánh thêm một chấm rất nhỏ.
+Âm: Máy chữ như hành quân. Chuông.
+Shot: ECU chữ gõ; ECU chấm bút chì; MCU Elsa
+Elsa: Truyện cổ. Truyện cổ. Truyện cổ.
+Otto: Cô đánh sai rồi.
+Elsa: Tôi biết.
+### 16 | Bhim đến muộn | Lán ghi âm | cuối tháng Hai | 110s | hơi thở phủ kín đường tiếng
+Ý: Bhim không còn đủ hơi kể. Kranz đi vắng. Otto vẫn cho máy chạy.
+Hình: Bhim ngồi, chăn, tay vịn loa sừng. Hai phút, anh thở. Cuối cùng cười một tiếng.
+Âm: Chỉ hơi thở và kim sáp. Đây là bản mười bốn.
+Shot: MCU Bhim; ECU kim đi trên sáp; MS Elsa và Otto đứng im
+Elsa: Anh không cần kể cũng được.
+Bhim: Nó nghe hơi là biết.
+### 17 | Kharka nghe hơi thở | Lán ghi âm | tuần sau | 115s | tuyết tan ngoài cửa sổ
+Ý: Kharka nghe đĩa mười bốn từ đầu đến cuối, gật đầu theo, như người ta nghe một câu chuyện hay.
+Hình: Loa sừng, tai Kharka áp sát. Anh gật, cau mày, bật cười đúng chỗ. Hết đĩa anh ngồi nguyên.
+Âm: Hơi thở. Tiếng cười cuối. Kim chạy vào rãnh trống.
+Shot: MCU Kharka; ECU kim ở rãnh trống; MCU Elsa
+Elsa: Anh ấy nói gì?
+Kharka: Nó bảo hôm nay có cháo loãng, và bảo tôi kể nốt con chó đá.
+Elsa: Anh có muốn thu lời đáp không?
+Kharka: Nó nghe được nữa không?
+## HỒI 3 | Thứ tự thật | Trả mười bốn chuyện về đúng làng
+### 18 | Chấm bút chì | Kho lưu trữ | 2014 | 95s | đèn tím quét
+Ý: Weidner soi nghiêng nhãn dưới đèn, thấy chấm bút chì: một chấm, hai chấm, tới mười bốn chấm.
+Hình: Ánh đèn xiên. Các chấm hiện ra như chòm sao. Maya xếp lại thẻ theo số chấm.
+Âm: Tiếng tắc lưỡi nhỏ của Weidner.
+Shot: ECU chấm dưới đèn xiên; WS bàn thẻ; MCU Weidner tháo kính
+Weidner: Ba mươi năm tôi giữ cái tủ này. Tôi tưởng vết mọt.
+Maya: Có người biết. Có người ngồi đây và biết hết.
+### 19 | Hộp phiếu | Kho lưu trữ | tiếp theo | 100s | phiếu trượt cạnh đĩa
+Ý: Họ đối chiếu phiếu cá nhân. Con trâu, con dê, con quạ đều có tuổi, có nghề, có quê.
+Hình: Phiếu ố đặt cạnh mỗi đĩa. Trên góc phiếu có hình vẽ tay con vật, nét chì đã mờ.
+Âm: Giấy cũ.
+Shot: ECU hình con dê trên phiếu; MCU Maya; WS bàn đầy phiếu
+Weidner: Người làm phiếu vẽ bậy lên hồ sơ nhà nước.
+Maya: Không phải bậy. Con dê này hai mươi tuổi. Nghề thợ dệt.
+### 20 | Nghe theo thứ tự | Kho lưu trữ hòa vào lán 1916 | đêm | 130s | rãnh đĩa thành đường núi
+Ý: Mười hai chuyện nối nhau, lần đầu có câu hỏi trước câu đáp. Hai người bạn trêu nhau, và mỗi câu trêu giấu một cái tên.
+Hình: Rãnh đĩa duỗi thành con đường núi. Hai bóng người đi hai đầu đường, mỗi câu lại gần nhau một bước. Bên đường là các con vật ngồi nhìn.
+Âm: Hai giọng, không còn rè. Sarangi.
+Shot: VFX rãnh đĩa thành đường núi; WS hai bóng tiến lại; MCU từng con vật
+Kharka: Con trâu làng Bờ Dốc hay ngáy. Mày nhớ không?
+Bhim: Nhớ. Giờ nó ngáy bên kia rào. Yên lắm.
+Kharka: Thế ai kể cho làng nó?
+Bhim: Ai về trước. Mày về trước nhé.
+### 21 | Đĩa hỏng | Kho lưu trữ | gần sáng | 105s | sóng âm phẳng rồi gợn
+Ý: Trên nhãn, đĩa mười bốn ghi thêm: hỏng, không có lời. Maya nghe và gọi đúng tên nó.
+Hình: Màn hình sóng âm gần như phẳng. Maya bỏ tay khỏi bàn phím, đặt lên ngực mình, đếm nhịp.
+Âm: Hơi thở Bhim. Maya thở theo mà không biết.
+Shot: ECU sóng âm; MCU Maya đếm nhịp; MCU Weidner
+Weidner: Đĩa này trước giờ ghi là hỏng.
+Maya: Tôi làm ở khoa phổi. Không hỏng. Anh ấy còn chừng mười ngày.
+Weidner: Chị nghe ra được à?
+Maya: Bạn anh ấy cũng nghe ra.
+### 22 | Kharka đi về | Cổng trại | 1917 | 95s | tàu lăn bánh
+Ý: Trại chuyển tù binh đi nơi khác. Kharka phải thuộc lòng mười hai làng. Elsa muốn đưa giấy, anh từ chối.
+Hình: Hàng người lên tàu trong mưa. Kharka lẩm nhẩm, bấm đốt ngón tay. Elsa giấu tờ giấy vào tay áo.
+Âm: Hơi nước, mưa, lời lẩm nhẩm như kinh.
+Shot: WS sân ga mưa; CU ngón tay bấm đốt; MCU Elsa
+Elsa: Tôi có chép lại.
+Kharka: Giấy người ta khám. Chuyện cổ người ta không khám.
+Kharka: Nửa sau tên tôi là Bahadur. Cô đánh máy cho đủ nhé.
+### 23 | Có tới không | Hành lang bệnh viện nơi Maya làm | 2014 | 100s | màn hình điện thoại sáng
+Ý: Maya gọi về quê, hỏi khắp nơi. Một cụ già nhớ có người lính đi hết làng này sang làng khác kể chuyện con vật, chẳng ai hiểu, chỉ cho ông ăn.
+Hình: Maya đứng ở cửa sổ. Trong điện thoại, giọng cụ già lẫn gió núi. Bóng Kharka đi bộ trên kính.
+Âm: Điện thoại rè giống tiếng đĩa.
+Shot: MCU Maya; VFX bóng người đi trên kính; CU điện thoại
+ĐÁM ĐÔNG: Bà tôi kể có ông lính tới, bảo con dê nhà mày ngủ quên hôm tuyết to. Cả nhà khóc. Bọn trẻ con thì cười.
+Maya: Vậy là ông ấy có tới.
+ĐÁM ĐÔNG: Tới. Nhưng ông ấy kể mới được chín con.
+### 24 | Ba con còn lại | Một sân làng trên núi | 2015 | 120s | sương mở
+Ý: Maya mang loa nhỏ về ba làng còn thiếu. Người làng nghe chuyện con trâu, con quạ, con chó đá.
+Hình: Sân đá, trẻ con, người già. Cái loa bé đặt trên ghế đẩu. Bóng con trâu nằm xuống giữa sân, trẻ con vuốt nó.
+Âm: Đĩa cũ giữa gió. Trẻ con cười, rồi một bà cụ thôi cười.
+Shot: WS sân làng; VFX con trâu bằng rãnh đĩa; MCU bà cụ
+Maya: Chuyện cổ thôi ạ. Nhưng con trâu này có tên.
+ĐÁM ĐÔNG: Tên gì?
+Maya: Cháu đọc. Cả nhà ngồi xuống đã.
+### 25 | Nhãn mới | Kho lưu trữ | 2015 | 125s | ngăn tủ khép, tối, còn tiếng thở
+Ý: Weidner đánh nhãn mới. Ông giữ lại nhãn cũ, và làm thêm một phiếu cho người chưa bao giờ có phiếu.
+Hình: Mười bốn nhãn mới: hai cái tên. Một tấm phiếu trắng: Elsa, thư ký, không rõ tung tích. Weidner nghĩ, rồi vẽ ở góc một con sẻ.
+Âm: Bút chì. Đĩa mười bốn thở nốt.
+Shot: ECU nhãn mới; ECU con sẻ bút chì; WS kho tắt đèn
+Maya: Sao lại con sẻ?
+Weidner: Trong tập giấy bỏ đi của phòng đánh máy có một tờ. Ngày xưa ở phố Lindenstraße có con sẻ. Không ai biết là chuyện gì.
+Maya: Giờ thì ông biết rồi.
+Weidner: Tôi dán nhãn gì đây?
+Maya: Cứ để truyện cổ.

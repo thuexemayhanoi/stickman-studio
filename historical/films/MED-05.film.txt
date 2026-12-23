@@ -1,0 +1,254 @@
+# MED-05 | Một ngày đường nữa
+@logline: Đoàn buôn muối cạn nước giữa sa mạc. Người dẫn đường mắt hỏng cứ bảo còn một ngày đường nữa, còn người thương nhân tưởng mình sắp chết thì bắt đầu hứa với trời.
+@period: Khoảng năm 1352
+@place: Đường muối Taghaza đến Walata, sa mạc Sahara
+@premise: Musa nhận dẫn đoàn của Tariq chở muối xuống phía nam, cùng mười hai người đào muối bị Tariq mua đem đi bán. Bão cát làm mất giếng, mất dấu, nước chia theo nắp bầu.
+@conflict: Bako, một trong mười hai người, còn đủ sức bỏ trốn nhưng không bỏ được những người yếu. Tariq giữ nước, giữ giấy, giữ luôn cả quyền quyết định ai uống trước.
+@twist: Họ không lạc. Đêm Tariq thề trước nhân chứng sẽ trả tự do cho cả mười hai người, thành Walata nằm ngay sau đụn cát. Musa đã biết, và dân ra đón với nước ngồi im trong tối sau đụn cát ấy, nghe trọn lời thề.
+@theme: Có khi phải dẫn người ta đi lạc thì họ mới đến được chỗ tử tế.
+@fiction: Có thật theo Ibn Battuta: nhà ở Taghaza xây bằng khối muối lợp da lạc đà, nơi ấy chỉ có người nô lệ đào muối, chặng đường mười đêm không nước, có người chết khát cách nước một dặm, người đi trước mang thư báo để dân Walata ra đón với nước, người dẫn đường giỏi nhất lại hỏng mắt. Việc thả nô lệ để chuộc lỗi hoặc giữ lời thề có trong luật Hồi giáo. Hư cấu: Musa, Zina, Tariq, Bako, thầy Hamma, chuyến đi này, mẹo của Musa và mọi lời thoại. Ibn Battuta không xuất hiện.
+@char: Musa | người dẫn đường, 52 tuổi, một mắt mù, mắt kia đục | cao khô, khăn chàm quấn kín, hay bốc cát lên ngửi | nam trầm, khàn, giỡn mà như không
+@char: Zina | cháu gái Musa, 11 tuổi, đôi mắt của ông | nhỏ, chân đất, đi sát bên lạc đà đầu đàn | trẻ em, lanh, nói dối dở
+@char: Tariq | thương nhân, 45 tuổi | áo choàng đẹp, vòng dây xua chấy đeo cổ, túi giấy tờ ôm trước ngực | nam trung niên, tính toán, vỡ dần
+@char: Bako | người đào muối bị đem bán, 26 tuổi | vai rộng, tay nứt muối, luôn đứng cạnh người yếu nhất | nam trẻ, ít lời, tự trọng
+@char: Thầy Hamma | người chép khế ước, 60 tuổi | râu trắng thưa, bảng gỗ đeo hông, ngồi lạc đà rất xấu | nam già, chỉn chu, hay lẩm nhẩm luật
+@source: S1 | Travels in Asia and Africa 1325-1354, trích đoạn | Fordham University, Medieval Sourcebook | https://sourcebooks.web.fordham.edu/source/1354-ibnbattuta.asp | nhà muối, nô lệ đào muối, mười đêm không nước, người đưa thư, dẫn đường mù, dân ra đón, giá muối
+@source: S2 | Taghaza | Wikipedia | https://en.wikipedia.org/wiki/Taghaza | mỏ muối giữa sa mạc
+@source: S3 | The Salt Trade of Ancient West Africa | World History Encyclopedia | https://worldhistory.org/article/1342 | buôn muối xuyên Sahara
+@source: S4 | Journey to Mali: 1350 - 1351 | ORIAS, UC Berkeley | https://orias.berkeley.edu/node/176 | hành trình năm 1351-1353
+@source: S5 | Al-Kaffarah | Wikipedia | https://en.wikipedia.org/wiki/Al-Kaffarah | thả nô lệ là một cách chuộc lời thề và lỗi
+@fact: Ở Taghaza nhà và nhà nguyện xây bằng khối muối, mái lợp da lạc đà, nước lợ và nhiều ruồi | S1
+@fact: Người sống ở đó là nô lệ đào muối, ăn chà là, thịt lạc đà và kê chở từ nơi khác tới | S1
+@fact: Từ Taghaza đi tiếp là chặng mười đêm thường không có nước | S1
+@fact: Một người đi trước mang thư đến Walata để dân thành ra đón đoàn với nước cách bốn đêm đường | S1
+@fact: Người dẫn đoàn của Ibn Battuta mù một mắt, mắt kia có bệnh, mà thuộc đường hơn ai hết | S1
+@fact: Muối là món hàng lớn của đường buôn qua Sahara xuống Tây Phi | S2,S3
+@fact: Trong luật Hồi giáo, trả tự do cho nô lệ là một trong những cách chuộc lỗi | S5
+@need: CHR | Người dẫn đường sa mạc khăn chàm, mắt đục
+@need: CHR | Người đào muối Taghaza, 12 dáng, tay nứt
+@need: CHR | Thương nhân áo choàng, túi giấy tờ
+@need: MOT | Đi trên cát lún kiệt sức, năm mức mệt
+@need: MOT | Chia nước bằng nắp bầu, uống từng giọt
+@need: BG | Làng muối Taghaza, nhà khối trắng mái da
+@need: BG | Biển cát nhiều đụn, ban ngày và đêm sao
+@need: BG | Thành Walata bình minh sau đụn cát
+@need: PRP | Lạc đà chở hai phiến muối, hàng dài
+@need: PRP | Bầu da nước và bảng gỗ khế ước
+@need: VFX | Ảo ảnh hơi nóng và bão cát nuốt khung
+@need: SFX | Cát hát, dây da kẽo kẹt, sa mạc im
+@need: MUS | Khúc đoàn lạc đà, đàn ngoni và trống bầu
+@need: TPL | Mẫu cảnh đoàn người đi ngang đường chân trời
+## HỒI 1 | Thành phố muối | Đoàn rời Taghaza, mười đêm không nước ở phía trước.
+### 1 | Nhà bằng muối | Taghaza | trưa trắng | 95s | nắng trắng xóa thành phiến muối
+Ý: Nơi muối rẻ hơn nước, và người rẻ hơn muối.
+Hình: Tường muối lóa mắt, mái da lạc đà. Người đào xẻ phiến muối dưới hố. Bako dùng lưng che nắng cho một ông già đang nằm. Ruồi.
+Âm: Cuốc trên muối, ruồi vo ve.
+Shot: XWS làng trắng; ECU tay nứt; MS Bako che nắng
+Bako: Bác liếm tường đi. Nước hết rồi, còn muối.
+ĐÁM ĐÔNG: Khôn thế. Liếm cả nhà thì tối ngủ đâu?
+### 2 | Mua | Sân cân muối | chiều | 95s | ngón tay đếm phiến rồi đếm người
+Ý: Tariq mua muối và mua người, cùng một cuốn sổ.
+Hình: Tariq đếm phiến muối. Rồi ông đếm người, cùng giọng. Thầy Hamma viết lên bảng gỗ, ngừng bút ở cột người. Zina nhìn Bako, Bako nhìn lại.
+Âm: Bút trên gỗ. Lạc đà gầm gừ.
+Shot: MS Tariq đếm; CU bảng gỗ hai cột; MCU thầy Hamma
+Tariq: Bốn mươi phiến muối. Mười hai người.
+Thầy Hamma: Người thì ghi tên hay ghi số?
+Tariq: Ghi số cho gọn.
+Thầy Hamma: Phiến muối còn có dấu riêng của nó đấy, thưa ông.
+### 3 | Người dẫn đường mù | Rìa làng muối | hoàng hôn | 100s | nắm cát chảy qua kẽ tay
+Ý: Tariq hốt hoảng khi biết người dẫn đường hỏng mắt.
+Hình: Musa ngồi ngửi cát. Tariq vẫy tay trước mặt ông, ông tóm đúng cổ tay. Zina dắt ông đi, hai người như một.
+Âm: Cát rơi. Ngoni gảy một câu.
+Shot: MCU Musa; CU tay Tariq bị tóm; MS Zina và Musa
+Tariq: Tôi trả một trăm miếng vàng cho một người mù?
+Musa: Mắt này nhìn cát sáu mươi lần đi về, hỏng rồi. Mũi thì chưa.
+Tariq: Nhỡ ông lạc?
+Musa: Ông có mắt, ông dẫn đi. Tôi giảm cho nửa giá.
+### 4 | Nước đếm bằng nắp | Trại đêm đầu | tối | 90s | sao hiện từng cái theo từng giọt nước
+Ý: Luật nước của đoàn.
+Hình: Bầu da treo bên lạc đà của Tariq. Nước chia bằng nắp bầu. Tariq, rồi thầy Hamma, rồi Musa và Zina, cuối cùng là mười hai người. Bako nhường nắp cho ông già.
+Âm: Nước chạm nắp gỗ, nhỏ và quý.
+Shot: ECU nắp nước; WS vòng người dưới sao; MCU Zina nhìn thứ tự
+Zina: Sao người khát nhất lại uống sau cùng?
+Tariq: Vì họ quen rồi.
+Musa: Chẳng ai quen được khát. Chỉ có quen không kêu.
+### 5 | Người đưa thư đi trước | Ngã ba giếng cạn | sáng | 95s | bóng người nhỏ khuất sau đụn cát
+Ý: Theo lệ, một người đi trước mang thư báo Walata ra đón.
+Hình: Người đưa thư nhận thư và vàng, cưỡi một mình đi. Tariq dặn. Musa ghé tai anh ta nói thêm một câu riêng, ta không nghe được. Người đưa thư ngạc nhiên, rồi gật.
+Âm: Gió che mất lời Musa.
+Shot: MS người đưa thư; ECU miệng Musa bên tai; XWS chấm người đi xa
+Tariq: Bảo bạn hàng của tôi ra đón với nước, trước bốn đêm đường!
+Zina: Ông nói gì với chú ấy thế?
+Musa: Hỏi thăm vợ con.
+Zina: Chú ấy làm gì có vợ.
+### 6 | Chuyện một dặm | Trại đêm | đêm thứ ba | 110s | lửa tàn thành đường chân trời
+Ý: Musa kể vì sao ông mù và vì sao Zina không có mẹ.
+Hình: Bên lửa, Musa kể: con gái ông, mẹ Zina, đi theo một đoàn buôn khác, bị chủ bỏ lại vì yếu. Người ta tìm thấy cô dưới bụi cây, mặt hướng về phía giếng. Giếng cách một dặm.
+Âm: Lửa. Không nhạc.
+Shot: MCU Musa; CU Zina giả ngủ; MCU Bako nghe
+Musa: Một dặm. Chủ đoàn bảo, tưởng còn xa lắm nên thôi.
+Bako: Chủ đoàn ấy giờ ở đâu?
+Musa: Buôn may bán đắt. Người biết đường không cứu được ai, nếu người giữ nước không muốn đi.
+### 7 | Bão | Giữa biển cát | đêm thứ tư | 110s | cát nuốt kín khung hình
+Ý: Bão cát xóa mọi dấu.
+Hình: Trời vàng rồi nâu rồi đen. Lạc đà nằm xuống. Mọi người trùm vải thành một cái lều người. Tariq ôm túi giấy thay vì ôm bầu nước, một bầu nước bay mất.
+Âm: Gió gầm, vải quật. Tiếng gọi tên bị xé.
+Shot: XWS tường cát ập tới; MS lều người; CU bầu nước lăn mất
+Thầy Hamma: Bầu nước! Ông Tariq, bầu nước!
+Tariq: Giấy tờ! Giữ lấy giấy tờ!
+Bako: Nắm tay nhau! Ai không có tay thì nắm chân!
+### 8 | Không còn gì để ngửi | Sau bão | rạng sáng | 95s | mặt trời lên trên nền cát phẳng lì
+Ý: Musa nói đoàn đã mất dấu.
+Hình: Sa mạc mới tinh. Musa bốc cát, ngửi, im hơi lâu. Zina nhìn quanh, mở miệng. Ông bóp nhẹ tay em. Em ngậm lại.
+Âm: Im tuyệt đối. Cát hát khẽ.
+Shot: XWS cát phẳng; ECU mũi Musa và cát; ECU hai bàn tay bóp nhẹ
+Tariq: Sao rồi?
+Musa: Cát lạ.
+Tariq: Lạ là thế nào?
+Musa: Là còn xa. Uống ít thôi.
+## HỒI 2 | Còn xa | Nước cạn, Tariq bắt đầu mặc cả với trời.
+### 9 | Mắt của ông | Trên đụn cát | trưa | 90s | hơi nóng làm méo đường chân trời
+Ý: Zina nói dối lần đầu. Khán giả thoáng nghi.
+Hình: Musa bảo Zina trèo lên đụn cao nhìn. Em nhìn rất lâu, quay lại, tay vò gấu áo. Bako để ý cái gấu áo.
+Âm: Gió. Tim Zina.
+Shot: LOW Zina trên đỉnh; ECU gấu áo bị vò; MCU Bako
+Musa: Con thấy gì?
+Zina: ... Cát ạ.
+Musa: Còn gì nữa?
+Zina: Cát... ở sau cát.
+Tariq: Vô dụng!
+### 10 | Bỏ bớt | Trại trưa | ngày thứ sáu | 105s | phiến muối đổ xuống cát
+Ý: Phải bỏ bớt đồ. Tariq định bỏ người trước khi bỏ muối.
+Hình: Ông già đào muối ngã. Tariq nhìn ông, nhìn phiến muối, tính nhẩm. Bako cõng ông già lên lưng mình. Musa đến bên lạc đà, cắt dây, một phiến muối rơi.
+Âm: Dây đứt, muối vỡ. Lặng.
+Shot: MS Tariq tính nhẩm; CU dây đứt; WS Bako cõng người
+Tariq: Phiến ấy ba mươi miếng vàng!
+Musa: Lạc đà của tôi. Nó chỉ chở được một thứ, muối hoặc ông già.
+Tariq: Trừ vào công của ông!
+Musa: Trừ đi. Tôi cũng đang trừ của ông đấy.
+### 11 | Ảo ảnh | Biển cát | trưa ngày thứ bảy | 100s | mặt hồ tan thành cát
+Ý: Tariq chạy theo một cái hồ không có thật. Bako kéo ông về.
+Hình: Hồ nước, cây chà là, cả bóng cây lay. Tariq chạy, ngã, bốc cát lên miệng. Người đuổi theo là Bako. Anh có thể để ông nằm đó. Anh đứng rất lâu rồi cúi xuống.
+Âm: Tiếng nước ảo rồi hẫng.
+Shot: XWS ảo ảnh; MCU Tariq bốc cát; LOW Bako đứng che nắng
+Tariq: Nước... mát lắm... uống đi.
+Bako: Dậy. Đấy là cát.
+Tariq: Sao anh không để tôi nằm đấy?
+Bako: Tôi cũng đang tự hỏi.
+### 12 | Bako và ngôi sao | Rìa trại | đêm thứ bảy | 110s | chòm sao xoay chậm
+Ý: Bako biết Musa nói dối, và có thể đi một mình.
+Hình: Bako nhìn sao, rồi nhìn hướng gió. Anh đi tới chỗ Musa, nói khẽ. Musa không chối. Hai người nhìn mười một người đang nằm. Bako ngồi xuống.
+Âm: Cát hát. Hai giọng rất nhỏ.
+Shot: WS hai người dưới trời sao; MCU Bako; MCU Musa
+Bako: Hôm qua gió có mùi khói bếp. Chỉ tôi hướng, đêm nay tôi đi được.
+Musa: Anh đi được. Mười một người kia thì sao?
+Bako: ... Ông định làm gì?
+Musa: Đi lạc thêm một đêm.
+### 13 | Danh sách lời hứa | Trại | đêm | 105s | những lời hứa bay lên như tàn lửa
+Ý: Tariq bắt đầu mặc cả với trời. Hài đen.
+Hình: Tariq quỳ, hứa sửa giếng, rồi hứa bớt gian cân, rồi hứa một con lạc đà, nghĩ lại, một con lạc đà già. Thầy Hamma vô tình ghi lại vì quen tay.
+Âm: Bút trên gỗ. Ngoni nhấm nhẳng.
+Shot: MCU Tariq; CU bảng gỗ; MCU thầy Hamma ngước lên
+Tariq: Tôi sẽ sửa một cái giếng. Giếng nhỏ.
+Tariq: Tôi sẽ không trộn cát vào thóc nữa. Trừ năm mất mùa.
+Thầy Hamma: Thưa ông, trời nghe được cả chỗ trừ đấy ạ.
+### 14 | Nắp nước cuối | Trại | hoàng hôn ngày thứ tám | 115s | nắp gỗ úp xuống cát
+Ý: Nắp nước cuối cùng chuyền tay, không ai uống.
+Hình: Chỉ còn một nắp. Tariq cầm, tay run. Theo lệ là của ông. Ông nhìn Zina. Ông đưa Zina. Zina đưa ông già. Ông già đưa Bako. Nắp đi hết vòng, trở lại Tariq, còn nguyên. Ông khóc.
+Âm: Không ai nói. Nước lay trong nắp.
+Shot: TOP nắp nước đi quanh vòng; ECU mặt nước nguyên; MCU Tariq
+Tariq: Sao không ai uống?
+Bako: Tưởng ông biết. Thứ tự là khát nhất uống trước.
+Tariq: Thế ai khát nhất?
+Musa: Đấy. Cả đoàn đang hỏi nhau đấy.
+### 15 | Thầy Hamma đọc luật | Trại | tối | 100s | bảng gỗ dựng lên như cửa
+Ý: Thầy luật nói ra điều thương nhân không muốn nghe.
+Hình: Thầy Hamma lau bảng, giọng bỗng rõ. Ông nói về cách người ta chuộc lỗi: có tiền thì cho ăn, có người thì thả người. Tariq nhìn túi giấy.
+Âm: Giọng đọc đều. Gió lặng.
+Shot: MCU thầy Hamma; CU túi giấy; MCU Tariq
+Thầy Hamma: Ai muốn chuộc mình thì thả một cái cổ khỏi dây. Sách dạy vậy. Tôi chép câu ấy bốn mươi lần, chưa thấy ai làm một lần.
+Tariq: Mười hai người là cả vốn của tôi.
+Thầy Hamma: Vâng. Trời biết giá mà.
+### 16 | Musa đi một mình | Đụn cát lớn | gần nửa đêm | 95s | bóng người tan sau đỉnh cát
+Ý: Musa đi ra sau đụn cát, bảo là đi cầu nguyện. Ông trở về với gấu áo ướt.
+Hình: Ông khuất sau đụn, rất lâu. Zina ngồi canh, không cho ai theo. Khi ông về, gấu áo sũng nước. Ông đi ngang những người yếu nhất, vắt gấu áo lên môi từng người đang ngủ. Bako thấy hết.
+Âm: Rất xa, một tiếng như tiếng lừa, bị bịt ngay.
+Shot: XWS đụn cát lớn; ECU gấu áo ướt; MCU Bako nhếch môi
+Zina: Ông bảo không ai được theo! Ông cầu nguyện dài lắm!
+Tariq: Tiếng gì thế?
+Zina: Cát. Cát nó... kêu như lừa.
+## HỒI 3 | Lời thề | Đêm cuối, trước nhân chứng.
+### 17 | Đêm nay thì hết | Trại dưới đụn cát lớn | nửa đêm | 110s | ngọn đèn cuối cùng
+Ý: Musa tuyên bố không đi tiếp được. Mọi người tin mình sẽ chết trước sáng.
+Hình: Mười sáu người nằm sát nhau. Musa nói rất nhẹ. Tariq hỏi còn bao xa. Musa trả lời câu tên phim.
+Âm: Gió dừng. Chỉ còn hơi thở, đếm được.
+Shot: WS trại nhỏ dưới đụn cát khổng lồ; MCU Musa; MCU Tariq
+Tariq: Còn bao xa?
+Musa: Một ngày đường nữa.
+Tariq: Hôm qua ông cũng nói thế.
+Musa: Hôm qua ông cũng là người hôm qua.
+### 18 | Tariq thề | Dưới đụn cát | đêm | 145s | giấy rách bay lên sáng như bướm
+Ý: Lời thề trước nhân chứng. Hồi hộp và cảm động thật.
+Hình: Tariq mở túi, rút mười hai mảnh giấy. Ông hỏi thầy Hamma cần gì cho đúng phép. Cần nói to, cần người nghe. Ông đứng lên, lảo đảo, nói thật to vào đêm. Lần đầu ông hỏi tên từng người. Ông xé từng mảnh.
+Âm: Giọng khản. Tên từng người. Giấy xé mười hai lần.
+Shot: LOW Tariq dưới sao; Chuỗi CU gương mặt nói tên mình; ECU giấy rách
+Tariq: Anh tên gì? Không, tên thật.
+Bako: Bako.
+Tariq: Tôi, Tariq, trước trời và trước những người ở đây, trả Bako cho Bako.
+Thầy Hamma: Xin ông nói to. Lời thề phải có người nghe.
+Tariq: Ở đây có mười lăm người nghe! Còn ai nữa mà to!
+### 19 | Im lặng của Bako | Dưới đụn cát | tiếp | 105s | mảnh giấy cuối nằm trong tay anh
+Ý: Bako nhận mảnh giấy rách có số của mình. Anh biết chuyện, và chọn nói hay im.
+Hình: Bako cầm mảnh giấy, nhìn Musa, nhìn Tariq đang run rẩy nhẹ nhõm như đứa trẻ. Anh có thể nói ra đây là mẹo. Anh cởi áo mình đắp cho Tariq.
+Âm: Khóc nhỏ của ông già. Cát.
+Shot: MCU Bako; CU áo đắp lên Tariq; MCU Musa quay mặt
+Tariq: Anh... anh có tha cho tôi không?
+Bako: Chưa. Ngủ đi. Mai rồi tính.
+Tariq: Làm gì có mai.
+### 20 | Sau đụn cát | Đỉnh đụn và Walata | bình minh | 150s | nắng tràn qua đỉnh cát như nước
+Ý: Cú chuyển. Walata ở ngay đó, và cả thành đã nghe.
+Hình: Gà gáy. Tariq mở mắt, tưởng thiên đường có gà. Ông bò lên đụn cát. Dưới kia: tường đất, khói bếp, cây chà là. Và ngay sườn bên kia, ngồi thành hàng im phăng phắc với bầu nước trong lòng, là hai trăm người Walata, thức cả đêm.
+Âm: Gà. Rồi một trăm bầu nước cùng lay. Một đứa bé hắt hơi vì nhịn quá lâu.
+Shot: POV qua đỉnh cát; XWS thành Walata; WS hàng người ôm bầu nước; MCU Tariq
+Tariq: Gà. ... Gà?
+ĐÁM ĐÔNG: Chào ông Tariq. Nước đây ạ.
+Tariq: Các người... ngồi đây từ bao giờ?
+ĐÁM ĐÔNG: Từ lúc ông hỏi còn bao xa. Chúng tôi suýt trả lời.
+### 21 | Một trăm miếng vàng | Trên đụn cát | sáng | 125s | nước tràn khỏi nắp bầu
+Ý: Tariq nổi giận, muốn nuốt lời. Thầy Hamma và cả thành không cho.
+Hình: Nước được chia: người khát nhất trước. Tariq uống xong thì tính toán trở lại trong mắt. Ông đòi nhặt giấy, giấy đã bay khắp sa mạc. Ông quay sang Musa.
+Âm: Nuốt nước. Tiếng cãi đầu tiên của người đã no nước.
+Shot: MS chia nước; MCU Tariq đổi sắc mặt; MCU thầy Hamma ôm bảng
+Tariq: Đấy là lừa! Lời thề lúc sắp chết mà tôi có sắp chết đâu!
+Thầy Hamma: Ông thề thật hay thề giả, thưa ông? Thật thì giữ. Giả thì hai trăm người đây đi làm chứng ông thề gian. Ông chọn chữ nào, tôi ghi chữ ấy.
+Tariq: ... Thật. Nhưng Musa! Tiền công của ông, tôi không trả một miếng!
+Musa: Tôi biết. Tôi tính vào rồi.
+### 22 | Sao biết ông ấy sẽ hứa | Bóng tường Walata | trưa | 115s | bóng nắng lùi chậm
+Ý: Bako hỏi Musa, Musa trả lời về mẹ Zina.
+Hình: Musa rửa mắt bằng nước. Bako ngồi cạnh, lần đầu ngồi không làm gì. Zina uống no, lăn ra ngủ.
+Âm: Chợ xa. Ngoni dịu.
+Shot: MS hai người dưới bóng tường; MCU Musa; CU Zina ngủ
+Bako: Sao ông biết ông ta sẽ hứa?
+Musa: Không biết. Tôi chỉ biết con gái tôi chết cách nước một dặm vì có người không sợ. Tôi nghĩ, thử cho một người sợ đủ một dặm.
+Bako: Nếu ông ta không hứa?
+Musa: Thì sáng ra vẫn uống nước. Rồi chuyến sau tôi lại đi lạc.
+Bako: Lần sau đi lạc nhớ mang thêm nước cho chúng tôi.
+### 23 | Người lạ có tên | Cổng thành Walata | chiều | 120s | mười hai dấu chân tản ra mười hai hướng
+Ý: Mười hai người đứng trước cổng, không quen với việc tự chọn hướng.
+Hình: Không ai ra lệnh, họ vẫn đứng thành hàng. Bako bước ra khỏi hàng, rồi quay lại dắt ông già. Tariq đứng xa với đàn lạc đà muối, bán được giá, không vui. Ông đi tới, đưa Bako tấm áo hôm qua, đã giặt.
+Âm: Gió qua cổng. Trống bầu một nhịp.
+Shot: WS hàng người trước cổng; ECU bước chân lệch khỏi hàng; MCU Tariq và Bako
+Tariq: Áo của anh. Tôi... không tính tiền giặt.
+Bako: Ông Tariq. Về phía bắc còn chỗ muối ấy, còn người ở đấy.
+Tariq: Đừng có bảo tôi đi lạc lần nữa.
+Bako: Tôi không bảo. Tôi đang tìm người dẫn đường thôi.
+### 24 | Đi lạc | Đường muối Taghaza | năm sau | 145s | đoàn người bé dần, sao lên
+Ý: Một đoàn khác, một thương nhân khác, cùng một người dẫn đường. Và hai kẻ đồng lõa mới.
+Hình: Đoàn mới rời làng muối. Đi đầu là Musa và Zina đã cao hơn. Người coi lạc đà là Bako. Người thương nhân mới sốt ruột hỏi. Cuối đoàn, một ông mặc áo choàng cũ đeo vòng dây xua chấy: Tariq, vai người từng trải, thở dài thật to.
+Âm: Khúc đoàn lạc đà đủ nhạc cụ. Tiếng cười bị nén.
+Shot: XWS đoàn người trên đỉnh cát; MCU thương nhân mới lo lắng; MCU Tariq diễn; MCU Zina nhịn cười
+ĐÁM ĐÔNG: Ông dẫn đường! Còn bao xa nữa?
+Musa: Zina, con thấy gì?
+Zina: Cát ạ.
+Tariq: Trời ơi. Hồi tôi suýt chết, nó cũng bảo thế.
+Musa: Một ngày đường nữa.

@@ -1,0 +1,341 @@
+{
+ "kind": "vox",
+ "batch": 2,
+ "source": "historical/assets/vox/batch_02.py",
+ "source_sha256": "c50c27e2b3c4009d3aed5b92a3ac7c47d34bd2c8ef29c4a0a5a1a633160a3799",
+ "sample_rate": 48000,
+ "reproduce": "python -m historical.audio.qa vox 2",
+ "human_listen": "chưa duyệt",
+ "count": 8,
+ "auto_pass": 8,
+ "items": {
+  "HC-VOX-015": {
+   "name": "Cả Thìn",
+   "dur": 2.98,
+   "channels": 1,
+   "peak_dbfs": -3.25,
+   "lufs": -20.0,
+   "rms_dbfs": -20.33,
+   "dc": 3.3e-05,
+   "finite": true,
+   "edge_dbfs": [
+    -138.5,
+    -138.5
+   ],
+   "voice": "Adam bựa",
+   "f0_hz": 178.0,
+   "syl_per_s": 4.36,
+   "cer_whisper_small": 0.0,
+   "heard": "Có thư, cả lán dậy đi, có thư nhà gửi sang đây này.",
+   "lipsync": {
+    "corr_open_energy": 0.797,
+    "closed_in_silence": 1.0,
+    "m_closed": 1.0,
+    "m_count": 0,
+    "mean_offset_ms": 23.1,
+    "vs_whisper_ms": 35.0
+   },
+   "take_seed": 13857466,
+   "speaker_nearest": {
+    "id": "HC-VOX-003",
+    "cosine": 0.619
+   },
+   "speaker_nearest_same_film": {
+    "id": "HC-VOX-003",
+    "cosine": 0.619
+   },
+   "pcm_sha256": "bb612040963eefcfd7d0a94c51a830071c98bb7223b4490986e2e576f16df9ad",
+   "preview": "historical/previews/vox/HC-VOX-015.ogg",
+   "preview_sha256": "5885d2855686797e13dc89c0998d1d2dba3b5aa3ba1325af311797c7f17be741",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-VOX-016": {
+   "name": "Bà cụ mẹ Thìn",
+   "dur": 3.94,
+   "channels": 1,
+   "peak_dbfs": -5.06,
+   "lufs": -20.0,
+   "rms_dbfs": -19.69,
+   "dc": 2.1e-05,
+   "finite": true,
+   "edge_dbfs": [
+    -120.4,
+    -126.4
+   ],
+   "voice": "Ngọc Linh",
+   "f0_hz": 200.0,
+   "syl_per_s": 3.55,
+   "cer_whisper_small": 0.15,
+   "heard": "Nhà vẫn khuề con đã, con lượn nó để được 8 con rồi đấy.",
+   "lipsync": {
+    "corr_open_energy": 0.875,
+    "closed_in_silence": 1.0,
+    "m_closed": 1.0,
+    "m_count": 1,
+    "mean_offset_ms": 12.9,
+    "vs_whisper_ms": 39.3
+   },
+   "take_seed": 15727510,
+   "speaker_nearest": {
+    "id": "HC-VOX-009",
+    "cosine": 0.418
+   },
+   "speaker_nearest_same_film": {
+    "id": "HC-VOX-004",
+    "cosine": 0.364
+   },
+   "pcm_sha256": "c0cd28228bbabd776286d356c05046bd0b689ebdf254fb2cc9941c7bf744eb3a",
+   "preview": "historical/previews/vox/HC-VOX-016.ogg",
+   "preview_sha256": "3a3e879c3cc4075bf704a33933efac62f65c3777b034a04f9f8b6a971161f720",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-VOX-017": {
+   "name": "Cô Gấm",
+   "dur": 4.11,
+   "channels": 1,
+   "peak_dbfs": -4.07,
+   "lufs": -20.0,
+   "rms_dbfs": -19.61,
+   "dc": 3.1e-05,
+   "finite": true,
+   "edge_dbfs": [
+    -109.8,
+    -128.9
+   ],
+   "voice": "Mỹ Duyên",
+   "f0_hz": 222.0,
+   "syl_per_s": 3.41,
+   "cer_whisper_small": 0.0,
+   "heard": "Em đọc lại từ đầu nhé. Chỗ nào chưa đúng thì anh bảo em.",
+   "lipsync": {
+    "corr_open_energy": 0.756,
+    "closed_in_silence": 1.0,
+    "m_closed": 1.0,
+    "m_count": 5,
+    "mean_offset_ms": 12.9,
+    "vs_whisper_ms": 39.3
+   },
+   "take_seed": 3740874,
+   "speaker_nearest": {
+    "id": "HC-VOX-014",
+    "cosine": 0.367
+   },
+   "speaker_nearest_same_film": {
+    "id": "HC-VOX-004",
+    "cosine": 0.342
+   },
+   "pcm_sha256": "086e2f3bee97bf8ea9c4abe0dcd318db6b461dd3b706025692e19819c46104d7",
+   "preview": "historical/previews/vox/HC-VOX-017.ogg",
+   "preview_sha256": "d987cb63059cd0bc8bf3fe86103bcc3a5775a37f7750b7eaa7d4cb4d7c18f783",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-VOX-018": {
+   "name": "Khuyển",
+   "dur": 3.15,
+   "channels": 1,
+   "peak_dbfs": -3.61,
+   "lufs": -20.0,
+   "rms_dbfs": -19.82,
+   "dc": 1.8e-05,
+   "finite": true,
+   "edge_dbfs": [
+    -138.5,
+    -138.5
+   ],
+   "voice": "Thái Sơn",
+   "f0_hz": 138.0,
+   "syl_per_s": 3.81,
+   "cer_whisper_small": 0.205,
+   "heard": "Chết hàng đại, ai chan thề nhìn, ta nói một lần thôi.",
+   "lipsync": {
+    "corr_open_energy": 0.853,
+    "closed_in_silence": 1.0,
+    "m_closed": 1.0,
+    "m_count": 2,
+    "mean_offset_ms": 13.3,
+    "vs_whisper_ms": 36.3
+   },
+   "take_seed": 1072373,
+   "speaker_nearest": {
+    "id": "HC-VOX-020",
+    "cosine": 0.571
+   },
+   "speaker_nearest_same_film": {
+    "id": "HC-VOX-020",
+    "cosine": 0.571
+   },
+   "pcm_sha256": "e9d3d92570822acaab94c81e01a7f4d8e6b12c7fb096b5f277abeba7b9e6627a",
+   "preview": "historical/previews/vox/HC-VOX-018.ogg",
+   "preview_sha256": "c7587eae0b3a85366ae42ea79a0ecf916d8ce1ee87b162a165a50b026cb094d0",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-VOX-019": {
+   "name": "Cô Tuyến",
+   "dur": 3.87,
+   "channels": 1,
+   "peak_dbfs": -3.58,
+   "lufs": -20.0,
+   "rms_dbfs": -19.8,
+   "dc": 3.4e-05,
+   "finite": true,
+   "edge_dbfs": [
+    -180.0,
+    -180.0
+   ],
+   "voice": "Thục Đoan",
+   "f0_hz": 211.0,
+   "syl_per_s": 3.36,
+   "cer_whisper_small": 0.088,
+   "heard": "Đủ rồi, ai có piêm thì để lên bàn, cần lại đi ngủ.",
+   "lipsync": {
+    "corr_open_energy": 0.811,
+    "closed_in_silence": 1.0,
+    "m_closed": 1.0,
+    "m_count": 2,
+    "mean_offset_ms": 16.9,
+    "vs_whisper_ms": 43.5
+   },
+   "take_seed": 5554217,
+   "speaker_nearest": {
+    "id": "HC-VOX-005",
+    "cosine": 0.458
+   },
+   "speaker_nearest_same_film": {
+    "id": "HC-VOX-009",
+    "cosine": 0.361
+   },
+   "pcm_sha256": "d2499a160251a58448c4ce5965b29336fd0613d121f944f3453e1b0b8c46d9dd",
+   "preview": "historical/previews/vox/HC-VOX-019.ogg",
+   "preview_sha256": "82fe88779bf505d2cf500f89c130afaf4f88e7c9ba1330e9f5a0f33ac07d8670",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-VOX-020": {
+   "name": "Lính Đỗ",
+   "dur": 3.59,
+   "channels": 1,
+   "peak_dbfs": -3.36,
+   "lufs": -20.01,
+   "rms_dbfs": -19.58,
+   "dc": 5.3e-05,
+   "finite": true,
+   "edge_dbfs": [
+    -138.5,
+    -132.5
+   ],
+   "voice": "Minh Triết",
+   "f0_hz": 157.0,
+   "syl_per_s": 3.9,
+   "cer_whisper_small": 0.042,
+   "heard": "Dạ con chỉ giá cửa thôi, con không biết trong đó còn bao nhiêu.",
+   "lipsync": {
+    "corr_open_energy": 0.854,
+    "closed_in_silence": 1.0,
+    "m_closed": 1.0,
+    "m_count": 4,
+    "mean_offset_ms": 14.3,
+    "vs_whisper_ms": 35.0
+   },
+   "take_seed": 6663495,
+   "speaker_nearest": {
+    "id": "HC-VOX-018",
+    "cosine": 0.571
+   },
+   "speaker_nearest_same_film": {
+    "id": "HC-VOX-018",
+    "cosine": 0.571
+   },
+   "pcm_sha256": "abdcbff78e61fc3ce741fb20a5eade8b20177fc8bca2edc959629e9e3469d330",
+   "preview": "historical/previews/vox/HC-VOX-020.ogg",
+   "preview_sha256": "b731b5fdb2822dc0bda8237f620510aee399e3b45d10b69b92eafd8afbecee8c",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-VOX-021": {
+   "name": "Đám đông nam",
+   "dur": 2.94,
+   "channels": 1,
+   "peak_dbfs": -3.55,
+   "lufs": -20.0,
+   "rms_dbfs": -20.19,
+   "dc": 3e-05,
+   "finite": true,
+   "edge_dbfs": [
+    -128.9,
+    -132.5
+   ],
+   "voice": "Quang Sơn",
+   "f0_hz": 160.0,
+   "syl_per_s": 3.74,
+   "cer_whisper_small": 0.212,
+   "heard": "Hôm qua con được mục đẩu, sao hôm nay còn nưa.",
+   "lipsync": {
+    "corr_open_energy": 0.838,
+    "closed_in_silence": 1.0,
+    "m_closed": 1.0,
+    "m_count": 3,
+    "mean_offset_ms": 16.4,
+    "vs_whisper_ms": 29.5
+   },
+   "take_seed": 12461418,
+   "speaker_nearest": {
+    "id": "HC-VOX-002",
+    "cosine": 0.521
+   },
+   "speaker_nearest_same_film": {
+    "id": "HC-VOX-020",
+    "cosine": 0.424
+   },
+   "pcm_sha256": "0ed74791eaebae6c05d2d25077653263a01e45829304a332949e94553a1ca273",
+   "preview": "historical/previews/vox/HC-VOX-021.ogg",
+   "preview_sha256": "7f4a33c8700955d3e47b8e899f981489f0aa15fc444435acea3dbaff571d6a0f",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-VOX-022": {
+   "name": "Đám đông nữ",
+   "dur": 2.87,
+   "channels": 1,
+   "peak_dbfs": -6.47,
+   "lufs": -20.0,
+   "rms_dbfs": -19.83,
+   "dc": 4.5e-05,
+   "finite": true,
+   "edge_dbfs": [
+    -107.1,
+    -138.5
+   ],
+   "voice": "Ngọc Trân",
+   "f0_hz": 211.0,
+   "syl_per_s": 3.83,
+   "cer_whisper_small": 0.167,
+   "heard": "Nhà tối còn 2 đựa nhỏ, xin nhít lên một chụp.",
+   "lipsync": {
+    "corr_open_energy": 0.864,
+    "closed_in_silence": 1.0,
+    "m_closed": 1.0,
+    "m_count": 1,
+    "mean_offset_ms": 21.8,
+    "vs_whisper_ms": 31.4
+   },
+   "take_seed": 14185132,
+   "speaker_nearest": {
+    "id": "HC-VOX-004",
+    "cosine": 0.482
+   },
+   "speaker_nearest_same_film": {
+    "id": "HC-VOX-021",
+    "cosine": 0.359
+   },
+   "pcm_sha256": "5824bed7127a6b87f93ec39a878d47f818b6472a07e117f51d2e93f7f93fb0c8",
+   "preview": "historical/previews/vox/HC-VOX-022.ogg",
+   "preview_sha256": "e6d24e1699e79a980bc25ee265b3c518941e65236a2ad13770942210b48bcce3",
+   "issues": [],
+   "auto": "đạt"
+  }
+ }
+}

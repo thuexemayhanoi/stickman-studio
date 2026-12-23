@@ -1,0 +1,240 @@
+# MED-02 | Mâm cơm để lại
+@logline: Bà Nhâm trở về căn nhà ở Thăng Long sau khi giặc rút, thấy mâm cơm bà để lại đã có người ăn, và bát thì được rửa sạch, úp ngay ngắn. Phim lùi từng ngày để tìm người rửa bát.
+@period: Tháng Chạp năm Đinh Tỵ, từ trước ngày 17 đến ngày 2 tháng 2 năm 1258 rồi Tết Mậu Ngọ, kể ngược
+@place: Một căn nhà nhuộm vải ở Thăng Long, Đại Việt thời Trần
+@premise: Triều đình cho dân rời kinh thành, không để lại lương thực. Bà Nhâm cãi lệnh, bày một mâm cơm năm bát rồi mới đi.
+@conflict: Người lính trinh sát A Nhĩ, bị bắt theo quân từ Đại Lý, lọt vào căn nhà trống. Đói, lạnh, giữa đồng đội muốn chẻ bàn thờ làm củi, anh giữ căn nhà ấy như giữ nhà mình mà không ai hiểu vì sao.
+@twist: Mâm cơm là lời xin lỗi của người mẹ với đứa con ra trận khi chưa kịp ăn, sau một câu giận. A Nhĩ là người đã ở bên con bà lúc cuối. Câu tiếng lạ anh lẩm nhẩm suốt chín ngày là lời cuối của Điền: con về ăn cơm.
+@theme: Có những lời xin lỗi đến được nơi nhờ tay một người không hiểu nó nghĩa là gì.
+@fiction: Có thật: quân Mông Cổ vào Thăng Long đầu năm 1258, thành đã bỏ trống, họ ở chín ngày rồi rút, thiếu lương và không chịu được khí hậu, quân Trần phản công ở Đông Bộ Đầu. Hư cấu: bà Nhâm, Thắm, Tẹo, Điền, A Nhĩ, Lão Hắc, căn nhà, mâm cơm và mọi lời thoại. Trận đánh chỉ hiện qua khói, bóng và những người ở lại sau đó.
+@char: Bà Nhâm | chủ nhà nhuộm vải, 58 tuổi | thấp, tay nhuộm chàm tới khuỷu, đi nhanh như giận | nữ già, gắt, giấu mềm
+@char: Thắm | con dâu, 23 tuổi | thắt lưng xanh, tóc vấn vội, hay đứng ở cửa nhìn ra | nữ trẻ, nhỏ mà cứng
+@char: Tẹo | cháu trai 7 tuổi | bụng ỏng, ôm mèo Mướp như ôm bao gạo | trẻ em, hỏi thẳng
+@char: Điền | con trai bà Nhâm, 25 tuổi, lính nhà Trần | vai rộng, cười to, khăn chàm buộc cổ tay | nam trẻ, ấm, đùa dai
+@char: A Nhĩ | lính trinh sát người Đại Lý, 21 tuổi, bị bắt theo quân | gầy, áo giáp mượn quá to, luôn cúi khi qua cửa | nam trẻ, khẽ, nói tiếng Việt lơ lớ một câu duy nhất
+@char: Lão Hắc | lính già cùng toán, 50 tuổi | râu xồm, chân vòng kiềng, ho | nam khàn, chán đời, không ác
+@source: S1 | Nguyên sử, quyển 209, An Nam truyện | Wikisource tiếng Trung | https://zh.wikisource.org/wiki/元史/卷209 | vào thành trống, vua ra ngoài biển, ở chín ngày vì nóng nên rút
+@source: S2 | Thăng Long thời nhà Trần (1226-1400) | Báo Nhân Dân | https://nhandan.vn/thang-long-thoi-nha-tran-1226-1400-post505215.html | rời kinh thành theo kế thanh dã, thành trống, phường nghề
+@source: S3 | Trận Đông Bộ Đầu, chiến công hiển hách của quân dân ta thời nhà Trần | Giáo dục Việt Nam | https://giaoduc.net.vn/tran-dong-bo-dau-chien-cong-hien-hach-cua-quan-dan-ta-thoi-nha-tran-post184152.gd | Bình Lệ Nguyên 17/1/1258, Đông Bộ Đầu 29/1/1258 tức 24 tháng Chạp, giặc thiếu lương
+@source: S4 | Mongol invasions of Vietnam | Wikipedia | https://en.wikipedia.org/wiki/Mongol_invasions_of_Vietnam | bối cảnh đạo quân từ Vân Nam xuống
+@fact: Đầu năm 1258 quân Mông Cổ vào Thăng Long khi vua và dân đã rời đi | S1,S2
+@fact: Nguyên sử chép họ ở lại chín ngày rồi rút vì khí hậu nóng bức | S1
+@fact: Trận Bình Lệ Nguyên diễn ra ngày 17 tháng 1 năm 1258 | S3
+@fact: Quân Trần phản công ở Đông Bộ Đầu ngày 29 tháng 1 năm 1258, tức 24 tháng Chạp năm Đinh Tỵ, khi giặc đã cạn lương | S3
+@fact: Đạo quân này kéo xuống từ phía Vân Nam, đất nước Đại Lý cũ | S4
+@need: CHR | Bà chủ nhà nhuộm tay chàm, váy đụp thời Trần
+@need: CHR | Lính trinh sát Đại Lý áo giáp mượn quá khổ
+@need: CHR | Lính nhà Trần khăn chàm cổ tay
+@need: MOT | Bày mâm, úp bát, đậy lồng bàn
+@need: MOT | Ăn vội rồi khựng lại, ăn chậm dần
+@need: BG | Nhà nhuộm ở Thăng Long, sân phơi vải chàm
+@need: BG | Phố kinh thành trống trong sương đông
+@need: PRP | Mâm gỗ năm bát, lồng bàn tre, ống đũa
+@need: PRP | Khăn chàm có hoa văn ba con cá
+@need: CAM | Cú máy lùi thời gian, vật trên mâm trở lại chỗ cũ
+@need: SFX | Thành phố trống, gió qua khung cửi, mèo kêu
+@need: MUS | Khúc bữa cơm, đàn đáy một dây, chơi ngược rồi xuôi
+@need: WPN | Bó giáo dựa hiên phủ áo khoác, đạo cụ nền
+@need: TPL | Mẫu cảnh mở bằng ngày tháng lùi dần
+## HỒI 1 | Bát úp | Từ ngày trở về lùi lại chín ngày của người lạ trong nhà.
+### 1 | Hai mươi tám tháng Chạp | Nhà nhuộm vải | chiều | 110s | bát úp phủ kín khung, tiếng đàn tua ngược
+Ý: Trở về. Một bí ẩn dịu dàng.
+Hình: Bà Nhâm đẩy cửa, chuẩn bị tinh thần thấy tro. Nhà còn nguyên. Mâm gỗ giữa nhà, năm cái bát rửa sạch, úp ngay ngắn. Chân hương mới. Trên một cái bát có vật gì gấp nhỏ, bà chưa thấy.
+Âm: Bản lề, gió, mèo kêu. Lặng.
+Shot: OTS bà bước vào; TOP mâm năm bát úp; MCU bà Nhâm
+Tẹo: Bà ơi, giặc nó rửa bát hộ mình!
+Thắm: Đừng sờ vội. Để bà xem.
+Bà Nhâm: Ai... ai úp bát kiểu này? Úp nghiêng cho ráo nước. Nhà này chỉ có thằng Điền úp thế.
+### 2 | Bốn ngày trước, hai mươi tư tháng Chạp | Nhà nhuộm vải | đêm rút quân | 100s | nước rửa bát chảy ngược về gáo
+Ý: Người rửa bát là một lính trẻ của đoàn quân đang rút chạy.
+Hình: Ngoài phố đuốc loạn, vó ngựa. Trong nhà, A Nhĩ ngồi xổm bên lu nước, rửa từng cái bát. Lão Hắc kéo áo. Anh lắc, úp cái cuối cùng, thắp nén hương gãy.
+Âm: Trống xa phía sông, tiếng gọi giục. Nước trong gáo.
+Shot: MS A Nhĩ bên lu nước; MCU Lão Hắc ở cửa; CU nén hương gãy
+Lão Hắc: Cháy đến nơi rồi mà mày rửa bát?
+A Nhĩ: Hai cái nữa thôi.
+Lão Hắc: Mày điên. Nhà này có ai của mày?
+A Nhĩ: Không có ai. Cho nên phải rửa.
+### 3 | Hai mươi ba tháng Chạp | Nhà nhuộm vải | đêm rét | 90s | lửa lùi từ to thành nhỏ
+Ý: Đêm cuối, lính đòi chẻ bàn thờ làm củi.
+Hình: Toán lính co ro. Củi hết. Lão Hắc cầm rìu nhỏ nhìn bàn thờ. A Nhĩ ném áo khoác của mình vào lửa thay.
+Âm: Ho, củi tàn. Vải cháy phập.
+Shot: WS toán lính quanh đống lửa; MCU A Nhĩ đứng chắn; CU áo khoác cháy
+Lão Hắc: Tránh ra. Gỗ là gỗ.
+A Nhĩ: Gỗ này có người ngồi.
+Lão Hắc: Tao thấy có ai đâu.
+A Nhĩ: Ở quê tôi cũng để ghế trống như thế này.
+### 4 | Hai mươi mốt tháng Chạp | Phố trống | trưa oi | 85s | dấu chân đi giật lùi
+Ý: Đói. Thành phố không có gì ăn.
+Hình: Lính lật từng chum, chum rỗng. Có người ốm nằm dưới hiên. A Nhĩ tìm được một nắm lá, đem về nấu, chia vào bốn bát, chừa một bát không đụng tới.
+Âm: Chum rỗng kêu u u. Ruồi.
+Shot: WS phố trống; Chuỗi CU chum rỗng; TOP bốn bát canh lá và một bát trống
+Lão Hắc: Sao cái bát kia để không?
+A Nhĩ: Của người ta.
+Lão Hắc: Người ta nào? Thành này có mà của ma.
+### 5 | Mười chín tháng Chạp | Nhà nhuộm vải | chiều | 95s | mèo đi lùi qua khe cửa
+Ý: Con mèo về nhà.
+Hình: Mướp nhảy qua cửa sổ, đi thẳng tới một chỗ cạnh mâm, chỗ trước cái bát trống, nằm xuống. A Nhĩ nhường nó mẩu cá khô cuối cùng. Anh sờ chỗ chiếu mòn nơi con mèo nằm: chỗ ấy có người hay ngồi.
+Âm: Mèo rừ. Đàn đáy một nốt.
+Shot: CU Mướp nằm; ECU vết mòn trên chiếu; MCU A Nhĩ
+A Nhĩ: Mày chờ người ta à? Người ta ngồi đây phải không?
+A Nhĩ: Con... về... ăn... cơm.
+Lão Hắc: Mày lảm nhảm cái gì đấy? Tiếng gì thế?
+A Nhĩ: Tôi không biết. Tôi nhớ mỗi tiếng của nó.
+### 6 | Mười tám tháng Chạp | Nhà nhuộm vải | đêm | 100s | mảnh gỗ có chữ úp lại
+Ý: Mảnh gỗ dưới mâm được đọc lên.
+Hình: Dưới mâm có mảnh gỗ viết chữ. Một viên thư lại đi cùng toán đọc được, ngáp, dịch cho A Nhĩ. A Nhĩ bắt đọc lại lần nữa. Tay anh nắm chặt vật gì trong ngực áo.
+Âm: Giọng người đọc đều đều. Lửa.
+Shot: ECU mảnh gỗ; MS người đọc và A Nhĩ; CU bàn tay trên ngực áo
+ĐÁM ĐÔNG: Viết là, về thì ăn đã, rồi hãy đi tìm mẹ. Mẹ theo thuyền xuống hạ lưu.
+A Nhĩ: Viết cho ai?
+ĐÁM ĐÔNG: Cho con chứ cho ai. Chẳng lẽ cho anh.
+A Nhĩ: ... Trong tiếng của họ, mẹ nói thế nào?
+### 7 | Mười sáu tháng Chạp | Nhà nhuộm vải | sáng | 90s | hạt cơm trở về bát
+Ý: Sáng sau bữa ăn, A Nhĩ biết mình đã ăn của ai.
+Hình: Anh thức dậy cạnh mâm cơm đã vơi. Trên dây phơi sau nhà còn một dải vải chàm chưa kịp cất, hoa văn ba con cá. Anh rút trong ngực áo ra chiếc khăn, cũng ba con cá. Anh ngồi bệt xuống.
+Âm: Vải phất phơ. Tiếng thở dồn.
+Shot: WS sân phơi; ECU ba con cá trên vải; ECU ba con cá trên khăn; MCU A Nhĩ
+A Nhĩ: Nhà này. Đúng nhà này.
+A Nhĩ: Tôi ăn mất rồi. Tôi ăn mất cơm của anh rồi.
+### 8 | Mười lăm tháng Chạp | Nhà nhuộm vải | đêm đầu tiên | 110s | lồng bàn hạ xuống như chưa ai mở
+Ý: Đêm A Nhĩ vào nhà và ăn.
+Hình: Cửa mở, bóng áo giáp quá to cúi đầu bước vào. Anh giẫm lên bậu cửa, giật mình, lùi lại, bước qua cho phải phép. Lồng bàn. Mở ra: cơm nguội, cá kho, dưa. Anh ăn như sắp có người giật mất, rồi chậm lại, rồi khóc mà vẫn nhai. Một bát trong năm bát anh không dám động.
+Âm: Lồng bàn kẽo kẹt. Nhai. Đàn đáy chơi khúc bữa cơm, ngược.
+Shot: LOW bóng người ở cửa; ECU tay mở lồng bàn; MCU A Nhĩ ăn
+A Nhĩ: Cá kho... mặn. Giống mẹ kho.
+A Nhĩ: Con về ăn cơm.
+## HỒI 2 | Người ra đi | Lùi tới lúc mâm cơm được bày, và vì sao bà cãi lệnh.
+### 9 | Sáng mười lăm tháng Chạp | Cổng thành và phố lớn | sương sớm | 90s | đoàn quân đi giật lùi vào sương
+Ý: Đoàn quân vào một kinh thành không người.
+Hình: Ngựa thở khói. Cửa nhà nào cũng khép, không khóa. Trên một ngưỡng cửa có đôi guốc trẻ con xếp ngay ngắn. Lão Hắc nhổ nước bọt trừ tà.
+Âm: Vó ngựa vang một mình. Không chó, không gà.
+Shot: XWS đường vắng; CU đôi guốc; MCU Lão Hắc
+Lão Hắc: Tôi thà thấy người cầm gậy đứng chờ. Thế này ghê hơn.
+A Nhĩ: Họ quét sân trước khi đi, chú xem.
+Lão Hắc: Quét sân cho giặc? Dân gì lạ thế?
+### 10 | Mười bốn tháng Chạp | Bến sông | trước bình minh | 105s | thuyền lùi về bến
+Ý: Dân kinh thành xuống thuyền. Bà Nhâm là người cuối cùng.
+Hình: Đuốc trên bến, thuyền kín người, vải, trẻ con. Người phu thuyền gọi. Thắm bế Tẹo, Tẹo khóc vì mất mèo. Bà Nhâm chạy tới, tay còn mùi cá kho.
+Âm: Mái chèo, tiếng gọi tên nhau. Trống đốc thúc.
+Shot: WS bến thuyền; MCU Thắm ngoái nhìn; MS bà Nhâm chạy
+Thắm: Mẹ làm gì trong ấy mà lâu thế?
+Bà Nhâm: Đậy cái lồng bàn.
+Thắm: Lệnh trên bảo không để lại cho giặc một hạt thóc.
+Bà Nhâm: Tao có để cho giặc đâu.
+### 11 | Đêm mười ba tháng Chạp | Bếp nhà nhuộm | khuya | 120s | khói bếp chui ngược vào lửa
+Ý: Bà Nhâm nấu mâm cơm trong đêm, mẹ chồng nàng dâu cãi nhau.
+Hình: Bếp che kín, lửa nhỏ. Bà kho cá, tay chàm lấm mắm. Thắm giấu nồi, bà giằng lại. Bà bày năm bát: bà, Thắm, Tẹo, ông đã mất, Điền. Bà để bát của Điền ở chỗ chiếu mòn.
+Âm: Cá sôi. Giọng thì thào mà gay gắt.
+Shot: MS hai người bên bếp; ECU năm cái bát đặt xuống; MCU bà Nhâm
+Thắm: Mẹ. Đêm qua con soi hết đèn rồi. Người ta về hết rồi.
+Bà Nhâm: Người ta về hết thì nó về sau. Từ bé nó đã đi chậm.
+Thắm: Nhỡ...
+Bà Nhâm: Đưa tao cái vung.
+### 12 | Mười ba tháng Chạp, chiều | Phố phường | nhá nhem | 90s | dòng người đi giật lùi
+Ý: Lệnh rời thành.
+Hình: Người của phường gõ cửa từng nhà. Ai cũng gói, ai cũng quên cái gì. Tẹo giấu mèo vào thúng vải, mèo chui ra, nhảy lên mái.
+Âm: Mõ. Tiếng đóng cửa nối nhau.
+Shot: WS phố gói ghém; MCU Tẹo gọi mèo; CU mèo trên mái ngoảnh lại
+Tẹo: Mướp ơi xuống đây! Giặc nó ăn thịt mày đấy!
+Bà Nhâm: Để nó ở nhà. Nhà phải có đứa trông.
+Tẹo: Thế ai trông nó?
+### 13 | Mười hai tháng Chạp, đêm | Cửa bắc | đèn đuốc | 110s | hàng thương binh đi ngược vào đêm
+Ý: Quân từ Bình Lệ Nguyên về. Thắm soi từng gương mặt.
+Hình: Hàng người mệt mỏi về trong đêm, băng vải, dìu nhau, đầu cúi. Thắm cầm đèn soi, mỗi lần soi là một lần xin lỗi. Bà Nhâm đứng xa, không hỏi, chỉ đếm.
+Âm: Bước chân nặng, ho. Đèn lách cách trong tay run.
+Shot: WS hàng người trong đêm; MCU Thắm giơ đèn; MCU bà Nhâm đếm thầm
+Thắm: Xin lỗi anh. Anh có thấy anh Điền, khăn chàm buộc cổ tay không?
+ĐÁM ĐÔNG: Đông lắm chị ạ. Đêm nay ai cũng giống ai.
+Thắm: Khăn có ba con cá.
+ĐÁM ĐÔNG: ... Chị về nhà đi. Về chờ ở nhà.
+### 14 | Mười hai tháng Chạp, chiều | Bãi sông Bình Lệ Nguyên | sau trận | 120s | khói tan ngược về lau
+Ý: A Nhĩ và một người lính bên kia, chưa rõ là ai, trong đám lau.
+Hình: Khói, lau rạp, ngựa không người. A Nhĩ bị lạc toán, nghe tiếng thở. Một bóng người nằm nghiêng, chỉ thấy vai và bàn tay buộc khăn. A Nhĩ nhìn quanh, rồi thay vì đi, anh ngồi xuống, đưa bầu nước.
+Âm: Gió trong lau. Hai nhịp thở khác nhau.
+Shot: XWS bãi lau khói; CU bàn tay buộc khăn; MCU A Nhĩ do dự
+A Nhĩ: Tôi không có gì cả. Có nước thôi.
+A Nhĩ: Uống đi. Đừng nhìn cái áo giáp. Người ta bắt tôi mặc đấy.
+### 15 | Mười hai tháng Chạp, trước trận | Bến sông | bình minh | 95s | nồi cơm quân đầy trở lại
+Ý: Điền còn sống, trêu đùa bạn, nói về cơm mẹ.
+Hình: Lính nhà Trần chuyền nhau nắm cơm nguội. Điền kể cá kho của mẹ mặn đến mức mèo phải uống nước. Cậu vuốt khăn trên cổ tay.
+Âm: Cười. Ngựa thở. Xa có tiếng tù và.
+Shot: MS nhóm lính trẻ; MCU Điền cười; ECU khăn ba con cá
+Điền: Mẹ tôi kho cá mặn lắm. Mặn để ăn được nhiều cơm. Nhà buôn vải mà tính như nhà buôn muối.
+ĐÁM ĐÔNG: Thèm à?
+Điền: Thèm. Mà hôm đi tôi không ăn. Dại thế không biết.
+### 16 | Mùa thu, trên đường xuống phía nam | Đường núi Đại Lý | mưa | 105s | con đường núi cuộn lại
+Ý: A Nhĩ bị bắt đi khỏi nhà như thế nào, song song với Điền.
+Hình: Lính trưng người giữa làng. A Nhĩ mặc tấm áo bông vá chỉ hồng. Một người mẹ áo thổ cẩm chạy theo, dúi cho con gói cơm nóng. Lính gạt, cơm rơi xuống bùn. A Nhĩ ngoái lại mãi.
+Âm: Mưa, tiếng gọi không dịch.
+Shot: WS làng trên núi; CU gói cơm rơi; MCU A Nhĩ ngoái đầu
+A Nhĩ: Mẹ về đi! Con ăn rồi! Con ăn rồi mà!
+Lão Hắc: Đừng ngoái. Ngoái là nặng chân.
+## HỒI 3 | Về thì ăn đã | Lùi tới câu giận, rồi quay về với ba con cá.
+### 17 | Đầu tháng Chạp | Nhà nhuộm vải | sáng lên đường | 105s | sợi chỉ thêu rút ngược khỏi vải
+Ý: Thắm buộc khăn cho chồng, không ai nói lời hay.
+Hình: Thắm nhuộm chiếc khăn ba con cá: một to, một vừa, một bé. Cô buộc vào cổ tay Điền, thắt chặt quá, cậu kêu đau. Tẹo đòi cưỡi cổ.
+Âm: Chổi quét sân ngoài kia rất mạnh, bà Nhâm đang giận.
+Shot: ECU nút thắt; MS ba người; WS bà Nhâm quét sân quay lưng
+Điền: Ba con cá là nhà mình à? Con bé bụng to này là thằng Tẹo.
+Thắm: Mất khăn thì đừng về.
+Điền: Sao hôm nay ai cũng bảo tôi đừng về thế?
+### 18 | Cùng sáng ấy, sớm hơn | Mâm cơm nhà bà Nhâm | tinh mơ | 140s | cái bát lăn ngược lên mâm
+Ý: Cú chuyển thứ nhất. Mâm cơm là lời xin lỗi cho câu này.
+Hình: Mâm năm bát dọn sẵn từ canh tư. Điền xốc áo muốn đi ngay cho kịp bạn. Bà ép ăn, cậu cười, gạt tay, bát cá đổ. Bà giận run, buột miệng. Cậu khựng, cười gượng, cúi chào, đi. Bà không ra cổng.
+Âm: Bát lăn. Câu nói, rồi im lặng dài nhất phim.
+Shot: MS mâm cơm; ECU bát cá đổ; MCU bà Nhâm; OTS bóng Điền khuất ở cửa
+Bà Nhâm: Ngồi xuống ăn đã! Tao thức từ canh tư!
+Điền: Con ăn dọc đường mẹ ạ. Trễ mất.
+Bà Nhâm: Ừ, đi đi! Cơm nhà này không ăn thì đừng có về!
+Điền: ... Con đi mẹ nhé.
+### 19 | Cùng sáng ấy, sau khi cửa khép | Nhà bà Nhâm | mặt trời lên | 90s | cơm nguội, khói tắt
+Ý: Bà ngồi trước mâm, một mình, biết mình vừa nói gì.
+Hình: Bà gắp lại từng miếng cá vào bát, đặt trước chỗ chiếu mòn, đậy lồng bàn. Tẹo nhìn. Bà bảo để đấy.
+Âm: Đũa chạm bát. Xa, trống quân.
+Shot: TOP bà bên mâm; ECU lồng bàn đậy; MCU Tẹo
+Tẹo: Chú Điền có về không bà?
+Bà Nhâm: Về. Nó đói là nó về.
+### 20 | Trở lại bãi lau | Bãi sông Bình Lệ Nguyên | chiều mười hai tháng Chạp | 140s | thời gian bắt đầu chạy xuôi
+Ý: Cú chuyển thứ hai. Câu cuối của Điền, được một người không hiểu nghe trọn.
+Hình: Cảnh 14 trở lại, giờ ta thấy mặt Điền. Cậu nhìn A Nhĩ, thấy một đứa cũng đói, cũng xa nhà. Cậu tháo khăn, chỉ về phía sông, về phía thành, nói đi nói lại một câu. A Nhĩ gật, nhắc lại từng tiếng như học thuộc. Bàn tay buộc khăn nay trống.
+Âm: Gió. Bốn tiếng ngắn, một người nói, một người nhắc theo. Đàn đáy lần đầu chơi xuôi.
+Shot: MCU Điền; MCU A Nhĩ; ECU khăn trao tay; WS lau khép lại quanh hai người
+Điền: Con về ăn cơm. Bảo mẹ tôi... con về ăn cơm.
+A Nhĩ: Con... về...
+Điền: Ăn cơm.
+A Nhĩ: Ăn... cơm.
+Điền: Ừ. Đúng rồi. Giọng nghe được đấy.
+### 21 | Hai mươi tư tháng Chạp, đêm | Nhà nhuộm vải | chạy xuôi | 110s | cửa khép, bóng áo giáp khuất
+Ý: Nối lại cảnh rửa bát, giờ ta hiểu.
+Hình: A Nhĩ úp bát nghiêng, đúng kiểu cậu thấy cái bát thứ năm được úp lúc mới vào. Cậu gấp khăn ba con cá thật nhỏ, đặt lên cái bát ở chỗ chiếu mòn. Cậu cởi áo giáp quá to, bỏ lại ở hiên, rồi cởi luôn tấm áo bông vá chỉ hồng, gấp đặt bên cạnh như trả tiền cơm. Lão Hắc nhìn, không nói gì, khép cửa hộ.
+Âm: Trống sông gần. Giọng cậu đọc bốn tiếng lần cuối, gần như không còn lơ lớ.
+Shot: ECU khăn đặt lên bát; MS áo giáp và áo bông trên hiên; MCU Lão Hắc
+A Nhĩ: Con về ăn cơm.
+Lão Hắc: Đi. Hai chú cháu mình cũng tìm đường về ăn cơm đi.
+### 22 | Hai mươi tám tháng Chạp | Nhà nhuộm vải | chiều, tiếp cảnh một | 140s | khăn mở ra, ba con cá bơi
+Ý: Bà Nhâm tìm thấy chiếc khăn, hiểu cả tin dữ lẫn tin lành.
+Hình: Bà nhấc cái bát ở chỗ chiếu mòn. Khăn rơi vào lòng tay chàm. Thắm quỵ xuống cạnh cửa. Bà Nhâm mở lồng bàn: cơm hết, cá hết, vét sạch. Bà nhìn đáy nồi bóng loáng, gật gật.
+Âm: Không nhạc. Hơi thở. Mèo rừ.
+Shot: ECU khăn ba con cá; MCU Thắm; MCU bà Nhâm; TOP mâm sạch
+Bà Nhâm: Nó ăn rồi.
+Thắm: Mẹ...
+Bà Nhâm: Hết cả nồi cá. Nó ăn rồi Thắm ạ. Nó không giận mẹ.
+Tẹo: Bà ơi, ngoài hiên có cái áo giáp to lắm. Với một cái áo bông bé tí, vá chỉ hồng.
+### 23 | Ba mươi Tết | Hiên và bếp | nhá nhem | 110s | kim chỉ và khói bếp
+Ý: Bà nhìn tấm áo bông, đoán ra có một người khác.
+Hình: Bà Nhâm gạt áo giáp sang bên, lật tấm áo bông: đường vá chỉ hồng của một bà mẹ nào đó. Bà ngồi lâu. Rồi bà khâu nốt chỗ chỉ bung, bằng chỉ chàm, treo áo ra hiên chỗ dễ thấy.
+Âm: Kim qua vải. Pháo tre xa. Khúc bữa cơm xuôi trọn câu đầu tiên.
+Shot: ECU chỉ hồng và chỉ chàm; MCU bà Nhâm; WS chiếc áo trên hiên
+Thắm: Áo giặc mà mẹ vá làm gì?
+Bà Nhâm: Áo thằng rửa bát. Nó cũng có mẹ, mẹ nó khâu vụng hơn tao.
+Bà Nhâm: Lạnh thế này mà bỏ áo lại, không biết có về tới nơi không.
+### 24 | Mùng một Tết Mậu Ngọ | Nhà nhuộm vải, và một ngõ núi xa | sáng | 140s | hai mâm cơm chồng lên nhau, tối dần
+Ý: Mâm cơm sáu bát.
+Hình: Phố đông lại, tiếng mừng thắng trận xa xa. Trong nhà, sáu cái bát. Bát của Điền ở chỗ chiếu mòn, mèo nằm bên. Bát thứ sáu gần cửa. Tan sang một ngõ núi, bóng áo mỏng tập tễnh đẩy cánh cửa, một người mẹ áo thổ cẩm quay lại. Cậu nói bốn tiếng bằng thứ tiếng bà không hiểu, và bà vẫn dọn cơm.
+Âm: Chúc Tết ngoài phố. Đàn đáy chơi trọn khúc, xuôi. Dứt bằng tiếng bát đặt xuống.
+Shot: TOP mâm sáu bát; MCU bà Nhâm; DISSOLVE cửa nhà trên núi; ECU bát cơm bốc khói
+Tẹo: Bát này của ai hả bà?
+Bà Nhâm: Của người đi đường.
+Tẹo: Người ta có đến đâu?
+Bà Nhâm: Đến rồi. Rửa bát rồi mới đi.
+A Nhĩ: Con về ăn cơm.

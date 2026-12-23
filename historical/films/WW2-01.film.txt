@@ -1,0 +1,251 @@
+# WW2-01 | Mười hai bao
+@logline: Mùa hè 1945, năm người lạ chở mười hai bao gạo từ Sa Đéc ra Thái Bình, mỗi chặng đường mất một bao, và người đàn bà dẫn đoàn nhất định không cho ai mở bao cuối.
+@period: Tháng Năm đến tháng Bảy năm 1945
+@place: Từ một bến ghe ở Sa Đéc, dọc miền Trung bằng ghe, xe lửa từng đoạn và quang gánh, tới một làng ven biển Thái Bình
+@premise: Nạn đói đã quét qua miền Bắc. Hội cứu đói trong Nam gom được gạo nhưng đường sắt đứt từng khúc. Bà Sáu nhận chở mười hai bao ra tận làng của ông Hợi, một phu cao su muốn về nhà.
+@conflict: Dọc đường đâu cũng có người đói. Cho thì tới nơi không còn gì, không cho thì phải bước qua người ta mà đi. Đoàn cãi nhau ở mỗi bao, và bao thứ mười hai thành cái gai trong mắt mọi người.
+@twist: Bao cuối là thóc giống. Bà Sáu đã nhận thư làng từ trước ngày đi: đừng gửi gạo nữa, hết người ăn rồi, gửi giống. Bà giấu cả đoàn. Mười một bao gạo kia ngay từ đầu là để cho dọc đường.
+@theme: Cứu đói là nuôi người hôm nay. Cứu làng là tin rằng còn có mùa sau.
+@fiction: Có thật: nạn đói 1944 đến 1945, việc gạo Nam ra Bắc tụt hẳn vì đường đứt, các hội cứu đói ở miền Nam, ghe gạo ra tới nơi khi đỉnh đói đã qua. Hư cấu: đoàn năm người, tuyến đi cụ thể, bức thư, ngôi làng và mọi nhân vật. Số người chết là ước tính, các nguồn còn khác nhau và phim không chọn một con số.
+@char: Bà Sáu | chủ ghe Sa Đéc, 56 tuổi | nhỏ, khăn rằn, đòn gánh như gậy, ngồi đâu cũng ngồi cạnh bao gạo | nữ già giọng Nam, cộc, ấm ngầm
+@char: Tư Rớt | tay chèo của bà Sáu, 27 tuổi | cởi trần, nón lá rách vành, hay huýt sáo | nam trẻ giọng Nam, tếu, dễ mủi lòng
+@char: Thầy Nhã | sinh viên giữ sổ của hội cứu đói, 21 tuổi | áo sơ mi trắng bẩn dần theo chặng, kính, cặp da | nam trẻ, đúng mực, hay lý lẽ
+@char: Ông Hợi | phu cao su gốc Thái Bình, 48 tuổi | lưng khòm, tay chai, giữ chiếc nón mê cũ | nam giọng Bắc, ít nói, càng gần nhà càng im
+@char: Chim | bé gái nhặt được dọc đường, 9 tuổi | tóc cháy nắng, mặc áo người lớn dài quá gối | trẻ con, giọng Trung nhẹ, hỏi thẳng
+@char: Cụ Mẫn | người già còn lại của làng, 70 tuổi | gậy tre, khăn trắng, ngồi trước cổng làng | nam già giọng Bắc, chậm, sáng suốt
+@source: S1 | The Great Vietnamese Famine of 1944-45 Revisited | Sciences Po, Mass Violence and Resistance | https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/news/the-great-vietnamese-famine-of-1944-45-revisited | lượng gạo Nam ra Bắc các năm, đường sắt đứt phải khuân vác, ghe gạo tới cuối tháng 6 năm 1945
+@source: S2 | The Great Vietnamese Famine of 1944-45 Revisited | The Asia-Pacific Journal, Japan Focus | https://apjjf.org/2011/9/5/Geoffrey-Gunn/3483/article.html | các ước tính khác nhau về số người chết
+@source: S3 | Causes and consequences of the Great Vietnam Famine, 1944-5 | The Economic History Review | https://onlinelibrary.wiley.com/doi/10.1111/ehr.12741 | ước tính khoảng một triệu người chết, vai trò của bão mất mùa
+@source: S4 | Vietnamese famine of 1944-1945 | Wikipedia tiếng Anh | https://en.wikipedia.org/wiki/Vietnamese_famine_of_1944%E2%80%931945 | số hội cứu đói miền Nam và lượng gạo mua chở ra Bắc
+@source: S5 | Nguồn cơn nạn đói khiến gần 2 triệu người chết năm Ất Dậu | Báo Pháp luật Việt Nam | https://baophapluat.vn/nguon-con-nan-doi-kinh-hoang-khien-gan-2-trieu-nguoi-chet-nam-at-dau-post325700.html | đường sắt đứt và phần lớn đường sá hư hỏng
+@fact: Gạo từ Nam ra Bắc tụt từ hơn 126.000 tấn năm 1942 xuống chưa tới 7.000 tấn năm 1944. | S1
+@fact: Đường sắt bị cắt từng đoạn, hàng phải khuân vác bộ qua chỗ đứt. | S1, S5
+@fact: Tháng 5 năm 1945 có hơn hai mươi hội cứu đói ở miền Nam quyên tiền và mua gạo gửi ra Bắc. | S4
+@fact: Cuối tháng 6 năm 1945 ghe chở gạo từ Nam Kỳ ra tới nơi, khi đỉnh đói đã qua. | S1
+@fact: Số người chết còn tranh cãi, các ước tính trải từ vài trăm nghìn đến hai triệu người. | S2, S3
+@need: CHR | Bà chủ ghe miền Nam khăn rằn, đòn gánh
+@need: CHR | Phu cao su già nón mê
+@need: CHR | Bé gái mặc áo người lớn
+@need: MOT | Vác bao gạo lên vai, đi nghiêng, đặt xuống nhẹ
+@need: MOT | Bốc nắm gạo, ngửi, để chảy qua kẽ tay
+@need: BG | Bến ghe Nam Bộ, dừa nước, lúa xanh
+@need: BG | Đường sắt gãy trên khe nước miền Trung, dãy người gồng gánh
+@need: BG | Cổng làng Bắc Bộ vắng, đồng nứt chờ mưa
+@need: PRP | Mười hai bao cói đánh số vôi trắng
+@need: PRP | Nồi gang lớn nấu cháo
+@need: CAM | Toàn cảnh rất rộng, đoàn người nhỏ xíu đi ngang khung
+@need: VFX | Con số trên bao mờ đi khi bao rỗng
+@need: SFX | Gạo đổ vào nồi, mái dầm, đòn gánh nhún
+@need: MUS | Hò miền Nam đổi dần thành hát ru miền Bắc
+## HỒI 1 | Mười hai, mười một, mười | Đi bằng ghe, cho bằng lòng thương
+### 1 | Đếm bao | Bến ghe Sa Đéc | sáng, tháng Năm 1945 | 90s | mái dầm quét nước
+Ý: Mười hai bao lên ghe. Thầy Nhã đếm mười hai. Bà Sáu đếm mười một, rồi thêm một.
+Hình: Bến xanh um. Tư Rớt vác bao, số viết bằng vôi. Bà Sáu tự ôm bao số mười hai, đặt lên sạp cao, lót lá chuối.
+Âm: Nước, vịt, tiếng gạo rào trong bao.
+Shot: WS bến ghe; ECU số vôi trắng; MCU Bà Sáu ôm bao cuối
+Thầy Nhã: Mười hai bao gạo. Bà ký nhận giúp.
+Bà Sáu: Mười một bao gạo. Với một bao nữa.
+Thầy Nhã: Thế là mười hai.
+Bà Sáu: Thầy đếm sao cũng được. Đừng kê đồ lên nó.
+### 2 | Người xin quá giang | Mũi ghe | trưa | 80s | bóng nón trôi trên nước
+Ý: Ông Hợi xin về quê, trả bằng sức vác. Ông bảo nhà còn vợ, hai con, một con trâu.
+Hình: Người đàn ông đứng trên bờ, nón mê che ngực. Tay ông giơ ra: chỉ có vết chai.
+Âm: Cu gáy, mái dầm gõ mạn.
+Shot: MS ông Hợi trên bờ; CU bàn tay chai; MCU Bà Sáu nhìn lâu
+Ông Hợi: Làng tôi là làng nhận gạo này. Tôi biết đường.
+Bà Sáu: Nhà còn ai?
+Ông Hợi: Vợ, hai đứa. Con trâu thì chắc bán rồi.
+Bà Sáu: Lên đi. Ngồi xa bao số mười hai.
+### 3 | Bao số một | Cửa sông miền Trung | đêm thứ sáu | 95s | nồi cháo sôi trắng khung
+Ý: Người đói đầu tiên không xin. Chị chỉ ngồi nhìn mấy bao gạo. Tư Rớt mở bao mà không hỏi.
+Hình: Trên bãi, một dãy bóng ngồi, không ai động đậy. Tư Rớt rạch bao số một. Nồi gang, lửa.
+Âm: Gạo đổ vào nồi như mưa. Rồi tiếng thìa.
+Shot: WS dãy bóng trên bãi; CU gạo đổ; MCU Tư Rớt
+Bà Sáu: Ai cho mở?
+Tư Rớt: Dạ con lỡ tay.
+Bà Sáu: Lỡ rồi thì nấu loãng. Người ta nhịn lâu, ăn đặc là chết. Một bao thôi nghen.
+### 4 | Sổ của hội | Trên ghe | khuya | 80s | ngọn đèn chao
+Ý: Thầy Nhã phải ghi hao hụt. Không có cột nào cho chữ cho.
+Hình: Trang sổ kẻ cột: mất, ẩm, chuột, khác. Bút dừng.
+Âm: Muỗi, ghe cọt kẹt.
+Shot: ECU cột sổ; MCU Thầy Nhã; MS Bà Sáu quạt cho bao mười hai
+Thầy Nhã: Con ghi mục nào ạ? Mất hay ẩm?
+Bà Sáu: Ghi chuột.
+Thầy Nhã: Một đêm chuột ăn một bao?
+Bà Sáu: Chuột đông.
+### 5 | Bao số hai, bao số ba | Bến cá | mấy ngày sau | 90s | con số vôi phai
+Ý: Muốn đi tiếp phải đổi gạo lấy xe. Một bao cho người cho thuê xe, một bao cho lính gác bến khỏi hỏi.
+Hình: Hai con số vôi mờ dần trên bao rỗng. Bao số mười hai được bà Sáu đem phơi nắng trên tấm liếp.
+Âm: Mặc cả, gà, tiếng đóng dấu giấy đi đường.
+Shot: MS mặc cả; VFX số vôi mờ; CU bà Sáu thọc tay vào bao mười hai thử hơi
+Tư Rớt: Sao bà phơi bao này hoài?
+Bà Sáu: Nó sợ ẩm.
+Tư Rớt: Bao kia không sợ?
+Bà Sáu: Bao kia có ở với mình lâu đâu mà sợ.
+### 6 | Con bé trên đường ray | Đường sắt miền Trung | chiều | 100s | đường ray cụt
+Ý: Chim ngồi ở đầu cầu gãy canh một cái bọc. Trong bọc là cái áo của mẹ nó.
+Hình: Đường ray chĩa ra khoảng không. Con bé nhỏ xíu giữa khung rộng. Ông Hợi là người đầu tiên ngồi xuống cạnh.
+Âm: Gió qua ray, ve.
+Shot: WS cầu gãy và đứa bé; MCU Chim; MS ông Hợi ngồi xuống
+Ông Hợi: Cháu đợi ai?
+Chim: Đợi tàu.
+Ông Hợi: Tàu không qua được đâu.
+Chim: Mẹ cháu cũng nói vậy. Mẹ bảo ngồi đây đợi người biết chỗ nào có cơm.
+Bà Sáu: Đưa tay đây. Đi. Hỏi nữa là trời tối.
+### 7 | Gánh qua khe | Khe nước dưới cầu gãy | hoàng hôn | 95s | bóng đoàn người trên nước
+Ý: Hàng trăm người gồng gánh qua khúc đứt. Đoàn mất một bao số bốn vì trượt chân, và không ai trách ai.
+Hình: Dãy người đi thành sợi chỉ. Bao gạo rơi, vỡ, gạo trôi trắng nước. Người ta lội xuống vớt bằng nón, bằng áo.
+Âm: Nước ào, rồi hàng trăm bàn tay khua nước.
+Shot: WS sợi chỉ người; CU gạo trôi; MS cả đám đông vớt gạo
+Thầy Nhã: Gạo của hội! Của hội cứu đói!
+Bà Sáu: Thì nó đang cứu đấy. Đi, thầy.
+### 8 | Bà Sáu ngủ ngồi | Lán ga xép | đêm | 90s | tay đặt trên nút buộc
+Ý: Chim phát hiện bà Sáu ngủ ngồi, tay luồn vào nút bao số mười hai. Tư Rớt bắt đầu ngờ.
+Hình: Lửa tàn. Bà ngồi tựa bao, mắt nhắm mà tay không lỏng. Tư Rớt và thầy Nhã nhìn nhau qua lửa.
+Âm: Dế, ga vắng.
+Shot: MS bà Sáu ngủ ngồi; ECU nút buộc; MCU hai người đàn ông
+Tư Rớt: Tôi theo bả tám năm. Chưa thấy bả ôm cái gì vậy hết.
+Thầy Nhã: Hay trong ấy không phải gạo?
+Chim: Nó kêu khác. Con nằm cạnh con nghe. Bao kia kêu rào rào, bao này kêu xào xào.
+## HỒI 2 | Tám, năm, hai | Càng ra Bắc bao càng nhẹ, người càng nặng
+### 9 | Bao số năm | Chợ huyện vắng | sáng tháng Sáu | 95s | nắng gắt dần
+Ý: Chợ chỉ bán đồ nhà: cột, cửa, bát hương. Họ nấu cháo giữa chợ. Người ta xếp hàng rất trật tự, đó mới là điều đáng sợ.
+Hình: Dãy cánh cửa gỗ dựng bán. Hàng người im phăng phắc cầm bát, có người cầm mu rùa, cầm gáo.
+Âm: Không ai chen, không ai nói. Chỉ có muôi.
+Shot: WS chợ bán cửa; tracking hàng người; MCU Thầy Nhã múc cháo
+Thầy Nhã: Sao họ không giành nhau?
+Ông Hợi: Giành cần có sức, thầy ạ.
+### 10 | Áo trắng thầy Nhã | Giếng làng | trưa | 80s | giọt nước đục
+Ý: Thầy Nhã giặt áo rồi thôi. Anh bỏ cột "khác", bắt đầu ghi tên từng làng đã ăn.
+Hình: Chiếc áo trắng không giặt lại được. Anh xé trang kẻ cột, ghi trang mới.
+Âm: Gàu múc, bút chì.
+Shot: CU chiếc áo; ECU trang mới; MCU Thầy Nhã
+Tư Rớt: Hội mà thấy sổ này chắc đuổi thầy.
+Thầy Nhã: Tôi ghi để sau này có người hỏi gạo đi đâu.
+Tư Rớt: Có ai hỏi đâu.
+Thầy Nhã: Thì tôi hỏi.
+### 11 | Người đàn bà có hai đứa con | Đường cái quan | chiều | 110s | bụi đỏ
+Ý: Chị ta không xin cháo, chỉ xin bán một đứa cho đoàn, để đứa kia sống. Bà Sáu làm một việc rất nhanh và rất thô.
+Hình: Chị đẩy đứa lớn về phía bà Sáu. Bà vác hẳn bao số sáu, quẳng xuống chân chị, quay lưng.
+Âm: Bao rơi. Trẻ con không khóc.
+Shot: MS hai đứa trẻ; WS bao gạo rơi trong bụi; MCU Bà Sáu quay đi
+ĐÁM ĐÔNG: Nó biết chăn trâu. Nó ăn ít lắm.
+Bà Sáu: Tôi không có trâu. Cầm lấy bao này. Đừng đi theo đoàn tôi, đoàn tôi đi chậm.
+Bà Sáu: Đứng đó làm gì, vác vô bụi giấu đi, đồ khờ!
+### 12 | Nếu cứ thế này | Dưới gốc cây bên đường | đêm | 100s | sáu cái bao dựng thành hàng
+Ý: Cãi nhau lớn: ông Hợi xin dừng việc cho, làng ông đang chờ. Ai cũng đúng.
+Hình: Năm người quanh sáu bao còn lại. Ông Hợi đặt nón mê lên một bao, xí phần cho con mình.
+Âm: Mưa xa không tới.
+Shot: WS vòng người quanh bao; MCU Ông Hợi; MCU Tư Rớt
+Ông Hợi: Các người cho bằng gạo của con tôi.
+Tư Rớt: Con người ta cũng ngồi trước mặt đó, chú Hợi.
+Ông Hợi: Tôi biết. Tôi đi qua mà tôi có dám nhìn đâu.
+Bà Sáu: Mai đi sớm. Bao nào mở thì mở, trừ bao cuối.
+### 13 | Mẻ cháo có người giúp | Đình làng ven sông | hôm sau | 95s | khói nhập khói
+Ý: Trong làng này còn hội trai làng góp củi góp nước. Bao số bảy nấu được gấp đôi, vì có người thêm rau má.
+Hình: Khói bếp thứ hai, thứ ba bốc lên ở các nhà quanh đình. Lần đầu trong phim có nhiều khói bếp.
+Âm: Trống đình đánh ba tiếng gọi ăn. Trẻ con chạy được.
+Shot: WS khói bếp; MS người góp củi; MCU Chim ăn
+Chim: Ở đây còn người cười, bà ơi.
+Bà Sáu: Ăn đi. Cười thì ăn sau.
+### 14 | Bao số tám đi lạc | Bến đò | đêm | 90s | đò trôi vào sương
+Ý: Kẻ trộm lấy một bao. Tư Rớt đuổi kịp, thấy tên trộm mười bốn tuổi, cõng bao mà đi không nổi. Anh vác giúp nó về tận nhà.
+Hình: Hai bóng trong sương, một lớn một bé, chung một cái bao.
+Âm: Thở. Sương.
+Shot: WS hai bóng trong sương; MCU Tư Rớt; CU vai gầy dưới bao
+Tư Rớt: Nhà mày xa không?
+ĐÁM ĐÔNG: Dạ gần. Anh đánh em xong rồi hẵng lấy lại.
+Tư Rớt: Đánh cái gì. Mày vác vậy trật xương sống. Đưa đây.
+### 15 | Bao mười hai | Chòi canh dưa bỏ hoang | trưa hè | 115s | dao cắm xuống đất
+Ý: Đứa bé trong chòi lả đi. Các bao khác để xa ngoài đường. Tư Rớt cầm dao tới bao mười hai. Bà Sáu nằm đè lên nó.
+Hình: Bà già ôm bao như ôm người. Con dao dừng trên đầu ngón tay bà. Thầy Nhã đứng giữa.
+Âm: Ve gào rồi tắt.
+Shot: WS chòi giữa nắng; CU dao và ngón tay; MCU Bà Sáu
+Tư Rớt: Bà để dành cho ai? Bà tính bán hả?
+Bà Sáu: Mày rạch bao này thì mày rạch cả làng người ta.
+Tư Rớt: Làng nào? Con nít nằm kia kìa!
+Bà Sáu: Chạy ra đường vác bao số chín. Tao ngồi đây quạt nó. Chạy!
+### 16 | Chạy | Đường nắng | tiếp theo | 85s | bóng người dài ngắn theo bước
+Ý: Tư Rớt chạy đi vác bao số chín. Đứa bé uống được ngụm nước cháo. Anh và bà Sáu không nói với nhau suốt hai ngày.
+Hình: Khung rất rộng, một chấm chạy. Trong chòi, bà Sáu quạt, một tay vẫn giữ nút bao.
+Âm: Bước chân, tim. Rồi một tiếng nuốt.
+Shot: WS chấm người chạy; CU môi đứa bé; MCU Bà Sáu quay mặt
+Bà Sáu: Nuốt. Giỏi. Nuốt nữa.
+Chim: Bà khóc hả?
+Bà Sáu: Mồ hôi. Trời này mà.
+### 17 | Lá thư | Miếu bên sông | đêm | 120s | giấy cháy một góc
+Ý: Thầy Nhã tìm thấy bức thư trong túi áo bà Sáu lúc bà ngủ. Anh đọc, rồi gấp lại, rồi trở thành người thứ hai giữ kín.
+Hình: Đốm lửa, tờ thư viết tháng Tư. Kính anh loáng. Phía kia, ông Hợi đang gọt cho con một con trâu gỗ.
+Âm: Dao gọt gỗ. Giọng cụ Mẫn đọc thư.
+Shot: ECU nét chữ; MCU Thầy Nhã; MS ông Hợi gọt trâu gỗ
+Cụ Mẫn: Thưa hội. Đừng gửi gạo cho làng tôi nữa. Người còn thì ít, đã sang nhờ làng bên. Nếu thương, xin gửi cho ít thóc giống. Còn đất, còn vài đứa trẻ, là còn làng.
+Bà Sáu: Đọc xong chưa, thầy?
+Thầy Nhã: Bà biết từ Sa Đéc.
+Bà Sáu: Nói ra rồi ai gánh? Chú Hợi có gánh nổi không?
+## HỒI 3 | Một | Tới nơi
+### 18 | Hai người giữ một bí mật | Đường đê | sáng | 90s | nón che mặt
+Ý: Thầy Nhã, người ghi mọi thứ, lần đầu không ghi. Anh hiểu vì sao bà chưa lần nào cản hẳn việc mở bao.
+Hình: Hai người đi cuối đoàn. Phía trước ông Hợi bước nhanh dần.
+Âm: Đòn gánh nhún.
+Shot: MS hai người đi sau; ECU trang sổ trắng; WS ông Hợi đi trước xa dần
+Thầy Nhã: Bà cằn nhằn mười một lần, mà lần nào cũng cho.
+Bà Sáu: Gạo đó của người dọc đường. Tôi tính sẵn hết. Có điều tính thiếu.
+### 19 | Bao số mười | Phà sông lớn | chiều | 90s | nước đỏ phù sa
+Ý: Ở bến phà, bà Sáu tự tay mở bao số mười, trước khi ai kịp xin. Tư Rớt nhìn bà bằng con mắt khác nhưng chưa hiểu.
+Hình: Sông đỏ. Người đợi phà ngồi chật bờ. Bà Sáu cầm muôi.
+Âm: Còi phà, gạo đổ.
+Shot: WS bến phà; MS Bà Sáu múc cháo; MCU Tư Rớt
+Tư Rớt: Còn có hai bao mà bà mở?
+Bà Sáu: Tới nơi rồi thì để dành làm gì.
+Ông Hợi: Bà nói thế nghĩa là sao?
+### 20 | Con trâu gỗ | Quán nước hoang | tối | 95s | trâu gỗ lật nghiêng
+Ý: Ông Hợi hỏi thẳng. Bà Sáu không trả lời được. Ông gói con trâu gỗ lại, hai lớp lá.
+Hình: Ông Hợi đặt hai con trâu gỗ nhỏ lên bàn, một cho mỗi đứa. Chim đẩy một con về phía mình rồi lại đẩy trả.
+Âm: Mọt kêu trong cột.
+Shot: CU hai con trâu gỗ; MCU Ông Hợi; MCU Bà Sáu cúi mặt
+Ông Hợi: Tôi hỏi bà một câu thôi. Mai tới, tôi nên đi nhanh hay đi chậm?
+Bà Sáu: Đi cho đều, chú ạ.
+Ông Hợi: Vâng. Tôi hiểu rồi.
+### 21 | Cổng làng | Làng ven biển Thái Bình | sáng, cuối tháng Sáu | 120s | gió qua cổng
+Ý: Cổng làng còn, tre còn, người thì gần như không. Cụ Mẫn ngồi đợi cùng bảy đứa trẻ.
+Hình: Toàn cảnh rất rộng: con đường, cái cổng, tám cái bóng nhỏ. Đồng nứt chân chim, chờ mưa.
+Âm: Không chó, không gà. Gió qua lũy tre.
+Shot: WS cổng làng; MCU Cụ Mẫn; WS đồng nứt
+Cụ Mẫn: Hợi đấy à?
+Ông Hợi: Cháu đây. Nhà cháu...
+Cụ Mẫn: Nhà anh còn cái giếng. Con bé lớn sang làng bên với cô nó, còn. Hai mẹ con kia thì không.
+Ông Hợi: Còn một đứa ạ?
+Cụ Mẫn: Còn một. Anh ngồi xuống đã.
+### 22 | Mở bao | Sân đình | trưa | 130s | hạt vàng chảy qua kẽ tay
+Ý: Bà Sáu mở bao mười hai. Hạt vàng, còn vỏ. Tư Rớt bốc một nắm, không nói nổi.
+Hình: Thóc giống đổ ra nia, vàng rực giữa khung xám. Cụ Mẫn đưa từng hạt lên cắn, gật. Lũ trẻ đói nhìn thóc mà không đòi: chúng biết đó không phải để ăn.
+Âm: Xào xào, đúng tiếng Chim nghe.
+Shot: ECU thóc vàng; MCU Tư Rớt; WS bảy đứa trẻ quanh cái nia
+Tư Rớt: Trời đất. Con cầm dao.
+Bà Sáu: Ừ. Mà mày chạy đi vác bao kia. Tao nhớ cái đó.
+Cụ Mẫn: Thóc này phơi khéo quá. Ai phơi?
+Chim: Bà cháu ngủ ngồi mà phơi đấy ạ.
+### 23 | Bao số mười một | Bếp đình | chiều | 95s | tám cái bát
+Ý: Bao gạo cuối cùng nấu cho người ở lại đủ sức tới mùa. Bà Sáu chia thành phần từng ngày.
+Hình: Bao mười một xếp thành bốn mươi túi lá nhỏ, thẳng hàng. Thầy Nhã ghi sổ: cột mới, cột ăn để cấy.
+Âm: Lá gói, tiếng trẻ đếm.
+Shot: WS bốn mươi túi lá; ECU cột sổ mới; MCU Chim đếm
+Chim: Bốn mươi. Hết bốn mươi thì sao bà?
+Bà Sáu: Thì có rau. Hết rau thì có lúa. Đừng có đếm tới nữa.
+### 24 | Người gieo mạ | Đồng làng | bình minh, tháng Bảy, mưa đầu mùa | 125s | mưa kín khung
+Ý: Mưa. Người miền Nam và người miền Bắc cùng gieo, cãi nhau vì cách gieo khác nhau. Con gái ông Hợi về.
+Hình: Bảy đứa trẻ, một cụ già, bốn người lạ dưới mưa, tay vung thành vòng cung. Trên bờ có một cô bé đứng ôm con trâu gỗ.
+Âm: Mưa rào, tiếng cãi nhau, hò Nam chen ru Bắc.
+Shot: WS cánh đồng mưa; MS Tư Rớt và Cụ Mẫn cãi nhau; MCU Ông Hợi thấy con
+Tư Rớt: Trong con người ta quăng vầy nè!
+Cụ Mẫn: Anh quăng thế thì vịt ăn. Mà làm gì còn vịt. Thôi, quăng đi.
+Ông Hợi: Bố đây. Con trâu ấy của con đấy.
+### 25 | Sổ sách | Bến ghe, rồi cánh đồng | mùa thu 1945 | 140s | lúa trổ kín chân trời
+Ý: Thầy Nhã nộp sổ. Mười hai bao, mười hai dòng, không dòng nào ghi mất. Dòng cuối là một câu hỏi bà Sáu bảo anh viết.
+Hình: Trang sổ, từng dòng tên làng mở thành một mảng khói bếp. Dòng cuối mở ra đồng lúa con gái. Chim đứng giữa ruộng, áo vẫn dài quá gối, bà Sáu đã xuống ghe về Nam.
+Âm: Hò xa dần. Gió qua lúa kêu xào xào.
+Shot: ECU từng dòng sổ; WS khói bếp các làng; WS đồng lúa và Chim
+Thầy Nhã: Bao một: bãi cát, chuột đông. Bao bốn: dưới suối, ai cũng có phần. Bao sáu: một người mẹ.
+Thầy Nhã: Bao mười hai: chưa hết.
+Chim: Bà ơi, nó cao tới bụng con rồi!
+Bà Sáu: Thì đứng tránh ra cho nó lên.

@@ -1,0 +1,242 @@
+# WW2-06 | Khúc củi của Solveig
+@logline: Mùa đông 1942, trường học Na Uy bị đóng cửa vì "hết chất đốt", bọn trẻ vác củi tới trường để cãi lại, và khúc củi duy nhất chúng vứt đi là khúc củi đáng ra phải mở.
+@period: Tháng Hai đến tháng Mười Một 1942
+@place: Trường làng ở một thị trấn ven biển Na Uy
+@premise: Phim chia theo thời khóa biểu, mỗi cảnh là một tiết học. Chính quyền buộc giáo viên vào tổ chức mới, giáo viên từ chối, trường bị đóng một tháng vì thiếu chất đốt. Lớp thầy Aas góp củi để mở lại lớp. Solveig, con gái một viên thư ký theo phe chính quyền, cũng mang tới một khúc.
+@conflict: Cả lớp không ai nói chuyện với Solveig. Kari, lớp trưởng, vứt khúc củi của cô ra sau nhà kho. Solveig không giải thích, vì giải thích thì cha cô bị lộ.
+@twist: Khúc củi bị khoét rỗng, bên trong là danh sách giáo viên sắp bị bắt. Lớp chỉ tìm ra sau khi thầy đã bị đưa đi. Đến mùa thu thầy về, chúng mới biết chuyện thứ hai: đêm ấy Solveig đã một mình đi báo miệng cho thầy, và thầy chọn ở lại vì nếu trốn thì người khác bị điền vào chỗ trống. Thầy đã dặn cô đừng nói. Cô giữ lời suốt tám tháng bị cả lớp xa lánh.
+@theme: Phe của một người không nằm ở cái cửa nhà họ bước ra.
+@fiction: Có thật: luật lập tổ chức giáo viên đầu tháng 2 năm 1942, tháng nghỉ học vì chất đốt, hàng trăm nghìn thư phụ huynh, việc dạy lén ở nhà, cuộc bắt giữ hơn một nghìn thầy giáo ngày 20 tháng 3 và chuyến đi Kirkenes, kẹp giấy làm dấu đoàn kết. Hư cấu: thị trấn, mọi nhân vật, khúc củi, việc học trò vác củi tới trường và bản danh sách chép tay.
+@char: Solveig | học trò, 12 tuổi | mũ len đỏ kéo thấp, đi một mình, ủng quá cỡ | trẻ con, trầm, ít lời
+@char: Kari | lớp trưởng, 12 tuổi | bím tóc cứng, sổ điểm danh ôm ngực | trẻ con, to, chắc như đinh
+@char: Odd | học trò, 10 tuổi | nhỏ thó, mũi lúc nào cũng đỏ, hay hỏi | trẻ con, liến thoắng
+@char: Thầy Aas | thầy giáo, 46 tuổi | áo len cổ lọ, phấn trên vai, đi khập khiễng nhẹ | nam, chậm, hài tỉnh bơ
+@char: Thầy Lien | thầy giáo trẻ, 26 tuổi, vừa có con | tóc bù xù, bình sữa trong túi áo | nam trẻ, hay cuống
+@char: Ông Tollef | lao công coi lò sưởi, 67 tuổi | tạp dề da, que cời lò | nam già, cằn nhằn, tinh mắt
+@char: Ông Dahl | cha Solveig, thư ký văn phòng, 41 tuổi | áo khoác phẳng phiu, huy hiệu trên ve, tránh nhìn thẳng | nam, nhỏ tiếng, căng
+@source: S1 | lærerstriden | Store norske leksikon | https://snl.no/l%C3%A6rerstriden | luật ngày 5 tháng 2 năm 1942, tháng nghỉ học, số bị bắt và số đi Kirkenes
+@source: S2 | Læreraksjonen i 1942 | Norsk digitalt fangearkiv, Fanger.no | https://fanger.no/histories/laereraksjonen?historyId=46 | cuộc bắt giữ ngày 20 tháng 3 năm 1942 và tổng số giáo viên
+@source: S3 | Lærernes kamp mot naziskolen | Adresseavisen | https://www.adressa.no/debatt/i/y72a8R/slik-var-laerernes-kamp-mot-naziskolen | thông báo ngày 26 tháng 2, lệnh lập danh sách giáo viên tệ nhất
+@source: S4 | Norwegian teachers prevent Nazi takeover of education, 1942 | Global Nonviolent Action Database, Swarthmore College | https://nvdatabase.swarthmore.edu/content/norwegian-teachers-prevent-nazi-takeover-education-1942 | thư phụ huynh, dạy học tại nhà
+@source: S5 | Norwegian Civil Resistance of the Nazi Occupation | University of Wisconsin-Madison | https://gns.wisc.edu/2019/11/11/norwegian-civil-resistance-of-the-nazi-occupation-1940-1945 | kẹp giấy cài áo
+@source: S6 | Tyranny Could Not Quell Them | International Center on Nonviolent Conflict | https://www.nonviolent-conflict.org/wp-content/uploads/2016/08/Tyranny-Could-Not-Quell-Them1.pdf | lý do thiếu chất đốt bị xem là dối, xứ sở đầy gỗ
+@fact: Luật lập tổ chức giáo viên mới có từ ngày 5 tháng 2 năm 1942 và buộc mọi giáo viên gia nhập. | S1
+@fact: Ngày 26 tháng 2 năm 1942 nhà chức trách thông báo cho nghỉ học một tháng vì chất đốt, bắt đầu từ ngày 27. | S3
+@fact: Người đương thời thấy lý do ấy vô lý, vì gỗ là chất đốt thường dùng và rừng chạy gần suốt chiều dài đất nước. | S6
+@fact: Khoảng 200.000 phụ huynh viết thư phản đối, và nhiều giáo viên vẫn dạy ở nhà riêng. | S4
+@fact: Ngày 20 tháng 3 năm 1942 khoảng 1.100 thầy giáo bị bắt; chừng 650 người bị đưa tới Kirkenes lao động. | S1, S2
+@fact: Các địa phương từng được yêu cầu lập danh sách những giáo viên bị coi là tệ nhất. | S3
+@fact: Học sinh cài kẹp giấy lên áo để tỏ ý gắn bó với nhau. | S5
+@need: CHR | Cô bé mũ len đỏ ủng quá cỡ
+@need: CHR | Thầy giáo khập khiễng, vai dính phấn
+@need: CHR | Lao công coi lò, tạp dề da
+@need: MOT | Vác khúc củi lớn hơn người qua tuyết
+@need: MOT | Cả lớp quay lưng cùng một nhịp
+@need: BG | Lớp học gỗ, lò sưởi gang, cửa sổ đóng băng hoa
+@need: BG | Cầu cảng Na Uy mùa đông, đèn vàng
+@need: BG | Bếp nhà dân thành lớp học lén
+@need: PRP | Khúc củi bạch dương có nút gỗ giấu
+@need: PRP | Kẹp giấy cài ve áo
+@need: CAM | Tiêu đề môn học viết phấn lên bảng, máy lùi ra thành cảnh
+@need: VFX | Khói hơi thở hiện thành chữ số, bản đồ
+@need: SFX | Guốc giày trên tuyết khô, lửa nổ tí tách, chuông tay
+@need: MUS | Harmonium trường làng, một câu đồng ca thiếu bè
+## HỒI 1 | Buổi sáng | Hết chất đốt ở xứ sở toàn gỗ
+### 1 | Tập đọc | Lớp học | tháng Hai 1942 | 95s | phấn viết tên môn trên bảng
+Ý: Có tờ thông báo mới bắt thầy ký. Thầy Aas cho lớp tập đọc chính tờ thông báo ấy, dừng ở từng dấu phẩy.
+Hình: Thầy đứng cạnh lò, tờ giấy giơ xa như ngửi mùi. Solveig ngồi bàn cuối, quanh cô trống ba ghế.
+Âm: Phấn. Lửa.
+Shot: CU chữ Tập đọc trên bảng; MS thầy và tờ giấy; WS lớp với khoảng trống quanh Solveig
+Thầy Aas: Odd, câu này có mấy động từ?
+Odd: Một ạ. "Buộc phải".
+Thầy Aas: Không phải động từ. Nhưng em hiểu bài.
+### 2 | Tập viết | Phòng giáo viên | tối cùng ngày | 90s | mực loang
+Ý: Các thầy chép thư từ chối gửi đi. Thầy Lien chép ba lần đều run. Thầy Aas thổi mực giúp.
+Hình: Bốn người quanh một ngọn đèn, mỗi người một lá thư giống hệt nhau. Bình sữa của con thầy Lien đặt giữa bàn.
+Âm: Ngòi bút, đồng hồ.
+Shot: OTS bốn lá thư; MCU Thầy Lien; ECU chữ run
+Thầy Lien: Ký rồi thì sao hả anh?
+Thầy Aas: Thì hết mực.
+Thầy Lien: Tôi có con mười một tuần.
+Thầy Aas: Vậy chữ ký đẹp vào. Mai mốt nó còn học theo.
+### 3 | Tập vẽ | Nhà Solveig | cùng tối | 90s | nét chì thành khung cửa
+Ý: Ông Dahl đánh máy ở nhà. Solveig vẽ dưới chân bàn. Hai cha con nói chuyện mà không ai nhìn ai.
+Hình: Máy chữ trên bàn, huy hiệu cài ve áo treo trên ghế. Solveig vẽ một ngôi nhà không có cửa.
+Âm: Máy chữ dừng mỗi khi cô bé nhấc bút.
+Shot: MS hai cha con; CU bức vẽ; MCU Ông Dahl
+Ông Dahl: Nhà gì mà không có cửa?
+Solveig: Nhà mình.
+Ông Dahl: Vẽ thêm đi.
+Solveig: Con không biết vẽ mở ra phía nào.
+### 4 | Tính nhẩm | Lớp học | 26 tháng Hai 1942 | 95s | tuyết rơi thành con số
+Ý: Trường đóng một tháng vì thiếu chất đốt. Ngoài cửa sổ là rừng thông đến tận chân trời. Thầy ra đề toán.
+Hình: Tờ thông báo đóng lên cửa. Bọn trẻ quay đầu nhìn rừng cùng một lúc.
+Âm: Búa đóng đinh. Im. Có đứa cười.
+Shot: CU tờ thông báo; WS cửa sổ và rừng; MCU Thầy Aas
+Thầy Aas: Một lò sưởi, một tháng, cần bao nhiêu củi?
+Kari: Ba mươi khúc ạ.
+Thầy Aas: Ngoài kia có bao nhiêu cây?
+Odd: Em chưa đếm hết ạ. Mới đến một nghìn thì bị gọi về ăn cơm.
+### 5 | Thể dục | Đường làng | sáng 27 tháng Hai | 100s | dấu chân thành hàng
+Ý: Bọn trẻ vác củi tới trường. Đứa kéo xe trượt, đứa ôm, đứa đội. Người lớn đứng ở cửa sổ, không ai bảo ai mà bỏ mũ.
+Hình: Hàng trẻ con như đàn kiến. Củi lớn hơn người. Lá cờ giấy trên chiếc xe trượt.
+Âm: Giày trên tuyết khô, thở, một đứa hát lạc điệu.
+Shot: WS hàng trẻ trên tuyết; CU củi và tay găng; MS người lớn bên cửa sổ
+Kari: Mỗi đứa một khúc. Không ai thiếu. Đứng thẳng lên.
+Odd: Khúc của tớ nặng bằng cả gia đình.
+Kari: Tớ ghi sổ đây. Lars một. Odd một.
+### 6 | Thủ công | Kho nhà Solveig | rạng sáng cùng ngày | 95s | dăm gỗ xoáy
+Ý: Trước đó vài giờ, Solveig một mình trong kho, đục một khúc bạch dương rồi gọt nút bịt lại. Ta chưa biết để làm gì.
+Hình: Đèn bão, dăm gỗ. Cô thổi bụi, vỗ nút khít, lấy bùn bôi lên. Người xem tưởng cô làm khúc củi cho đẹp.
+Âm: Đục rất khẽ. Trên gác ván kêu. Cô nín thở.
+Shot: CU tay và dăm gỗ; MCU Solveig nghe ngóng; ECU nút gỗ bôi bùn
+Ông Dahl: Solveig? Con ở dưới ấy à?
+Solveig: Con lấy củi thôi ạ.
+### 7 | Điểm danh | Sân trường | sáng 27 tháng Hai | 110s | sổ gập lại
+Ý: Solveig tới sau cùng với khúc củi. Hàng người đóng lại. Kari ghi vào sổ mọi cái tên trừ một.
+Hình: Đống củi cao. Solveig giơ khúc củi ra, tay run vì nặng. Kari cầm lấy, ném ra sau nhà kho. Cả lớp quay lưng.
+Âm: Khúc củi rơi vào tuyết, tiếng đục như có gì rỗng bên trong. Không ai để ý.
+Shot: MS Solveig giơ củi; CU tay Kari ném; WS cả lớp quay lưng
+Solveig: Khúc này phải đốt trước.
+Kari: Củi nhà cậu để nhà cậu đốt.
+Solveig: Kari. Đốt trước. Nhé.
+Kari: Ai cho cậu gọi tên tớ?
+### 8 | Trực nhật | Lớp học | trưa | 90s | khói lên ống khói
+Ý: Ông Tollef nhóm lò. Lớp học mở lại được đúng một buổi trước khi có người tới khóa cửa.
+Hình: Cả lớp áp tay vào lò. Ngoài cửa sổ Solveig đứng một mình trong sân, nhìn ống khói như đếm khói.
+Âm: Lửa. Khóa sắt.
+Shot: WS lớp quanh lò; POV qua cửa sổ về Solveig; CU khóa cửa
+Ông Tollef: Còn một khúc ngoài kho.
+Kari: Khúc đó không cháy đâu ạ.
+Ông Tollef: Củi nào chả cháy. Có người mới không.
+## HỒI 2 | Buổi chiều | Học lén, và một khoảng trống trên bục giảng
+### 9 | Nữ công gia chánh | Bếp nhà Kari | tháng Ba 1942 | 95s | nồi mở nắp
+Ý: Lớp học chuyển vào các gian bếp. Có người gõ cửa thì sách biến xuống dưới nồi, cả lớp thành lớp nấu ăn.
+Hình: Mười hai đứa quanh bàn. Tiếng gõ. Trong ba giây, sách biến mất, ai cũng cầm khoai.
+Âm: Gõ cửa. Dao gọt khoai đồng loạt.
+Shot: WS bếp chật; MS sách biến xuống dưới nồi; MCU Thầy Aas gọt khoai
+Odd: Thầy gọt dở quá.
+Thầy Aas: Thầy dạy địa lý. Vỏ khoai này là đường bờ biển.
+Kari: Là hàng xóm thôi ạ. Bà ấy xin muối.
+### 10 | Văn viết thư | Bưu điện | tháng Ba | 90s | dấu bưu điện thành nhịp
+Ý: Phụ huynh gửi thư phản đối. Bao tải thư chật bưu điện. Mẹ Odd không biết viết, bà vẽ.
+Hình: Thư đổ như tuyết. Trong đó có một lá vẽ đứa bé ngồi trước cái bàn trống.
+Âm: Con dấu, con dấu, con dấu.
+Shot: WS bao tải thư; CU lá thư vẽ; MS hàng người chờ gửi
+ĐÁM ĐÔNG: Thư gì mà nhiều thế?
+ĐÁM ĐÔNG: Thư giống nhau cả. Tem khác thôi.
+### 11 | Địa lý | Cửa bếp nhà Odd | tháng Ba | 90s | hơi thở vẽ bản đồ
+Ý: Solveig đứng ngoài cửa sổ lớp lén. Thầy Aas thấy, hé cửa sổ một gang và giảng to lên. Kari đóng lại.
+Hình: Hơi thở cô phủ lên kính, thầy vẽ bản đồ Na Uy lên phía trong lớp sương ấy.
+Âm: Giọng thầy qua kính, đục rồi rõ rồi đục.
+Shot: ECU bản đồ trên kính mờ; MCU Solveig; MS Kari đóng cửa
+Thầy Aas: Nước ta dài và hẹp. Nên ai đứng ngoài cũng gần cửa.
+Kari: Lạnh lắm thầy.
+Thầy Aas: Ừ. Ngoài ấy lạnh thật.
+### 12 | Câu đố | Sau nhà kho trường | mười chín tháng Ba | 100s | tuyết lấp một nửa khúc củi
+Ý: Solveig tới tìm khúc củi, thấy nó vẫn nguyên dưới tuyết. Cô hiểu là chưa ai đọc. Trời sắp tối.
+Hình: Cô phủi tuyết khỏi khúc củi, ngồi xuống cạnh nó như cạnh bạn. Đèn văn phòng cha cô sáng bên kia phố, bóng ông đi qua đi lại.
+Âm: Gió. Chuông nhà thờ sáu tiếng.
+Shot: WS sân trường xanh lạnh; CU khúc củi; MCU Solveig nhìn đèn
+Solveig: Mình đã bảo đốt trước mà.
+Solveig: Sáng mai rồi.
+### 13 | Đêm trước | Bếp nhà Thầy Aas | đêm mười chín tháng Ba | 95s | đèn tắt, cửa sổ còn sáng
+Ý: Từ xa, qua cửa sổ, ta thấy Thầy Aas một mình xếp vali nhỏ rồi lại dỡ ra. Có cái bóng thấp rời khỏi cửa sau. Ta tưởng là mèo.
+Hình: Thầy cầm hai đôi tất, chọn đôi dày. Rồi ngồi xuống chấm nốt bài.
+Âm: Bút đỏ. Ván hiên kêu một tiếng.
+Shot: LS cửa sổ sáng; CU tay chọn tất; MS cái bóng thấp ngoài hiên
+Thầy Aas: Odd, Odd. "Buộc phải" không phải động từ.
+Thầy Aas: Đi cẩn thận nhé, mèo.
+### 14 | Tập hợp | Đường làng | rạng sáng hai mươi tháng Ba | 100s | đèn xe quét tường
+Ý: Xe tới lúc trời chưa sáng. Không thấy cảnh bắt, chỉ thấy các cửa sổ sáng dần theo từng nhà có thầy giáo.
+Hình: Phố tối. Đèn xe quét. Một ô cửa sáng, một bóng khập khiễng bước ra với vali nhỏ, quay lại khóa cửa cẩn thận.
+Âm: Động cơ. Khóa cửa hai vòng.
+Shot: WS phố và ánh đèn quét; LS bóng Thầy Aas; CU chìa khóa đặt dưới chậu cây
+Ông Tollef: Thầy quên mũ.
+Thầy Aas: Ông giữ hộ. Có cớ mà về.
+### 15 | Vắng mặt | Bếp nhà Kari | sáng hai mươi tháng Ba | 90s | ghế trống
+Ý: Cả lớp ngồi chờ. Kari gọi điểm danh, gọi cả tên thầy. Rồi có người nói: hỏi nhà Solveig ấy, nhà ấy biết hết.
+Hình: Ghế thầy có viên phấn. Khoai chưa gọt.
+Âm: Đồng hồ. Không ai gọt khoai.
+Shot: WS bếp; CU viên phấn trên ghế; MCU Kari
+Kari: Thầy Aas.
+Odd: Vắng.
+Kari: Có phép không?
+Odd: Tại con bé ấy. Bố nó đánh máy cái danh sách.
+### 16 | Đạo đức | Sân nhà thờ | chủ nhật | 100s | cả hàng ghế quay lưng
+Ý: Solveig bước vào nhà thờ, cả hàng ghế dồn sang một bên. Trên ve áo ai cũng có kẹp giấy. Có đứa giật cái kẹp giấy khỏi áo cô.
+Hình: Một hàng ghế dài chỉ có cô và cha. Ông Dahl tháo huy hiệu, bỏ vào túi, rồi lại đeo lên.
+Âm: Harmonium, câu đồng ca thiếu một bè.
+Shot: WS hàng ghế lệch; ECU kẹp giấy bị giật; MCU Ông Dahl
+Kari: Cái này không phải để cho đẹp.
+Solveig: Tớ biết để làm gì.
+Kari: Cậu biết nhiều thật đấy.
+### 17 | Khoa học thường thức | Sau nhà kho trường | cuối tháng Ba | 135s | lửa soi chữ
+Ý: Rét muộn. Hết củi. Ông Tollef sai đi lấy khúc cuối cùng. Nó nhẹ quá. Odd bật nút gỗ. Trong có cuộn giấy, bảy cái tên và một dòng chữ trẻ con.
+Hình: Bọn trẻ quanh cửa lò mở. Giấy cuộn nở ra. Bóng chữ trên mặt chúng.
+Âm: Tiếng nút gỗ bật. Rồi không ai thở.
+Shot: ECU nút gỗ bật; ECU cuộn giấy; MCU từng đứa trẻ; MCU Kari
+Odd: Thầy Aas. Thầy Lien. Thầy Berg bên trường dưới...
+Odd: "Họ sắp tới bắt. Bảo các thầy đừng ngủ ở nhà."
+Ông Tollef: Đề ngày hai mươi bảy tháng Hai. Ba tuần.
+Kari: Nó bảo tớ đốt trước.
+Ông Tollef: Đốt thì phải cầm lên. Cầm lên thì thấy nhẹ. Nó tính cả rồi.
+### 18 | Bài tập về nhà | Ngõ nhà Solveig | tiếp theo | 95s | tay giơ lên định gõ cửa
+Ý: Cả lớp đứng trước nhà Solveig mà không biết gõ thế nào. Ông Dahl mở cửa. Nói ra lời cảm ơn ở đây thì hại cô.
+Hình: Mười hai đứa trên bậc thềm. Ông Dahl nhìn khúc củi rỗng trong tay Kari. Ông hiểu. Ông không gọi ai.
+Âm: Trong nhà máy chữ ngừng.
+Shot: MS bọn trẻ trên thềm; ECU khúc củi rỗng; MCU Ông Dahl
+Kari: Chúng cháu... trả củi ạ.
+Ông Dahl: Củi gì? Nhà tôi không có củi nào như thế.
+Ông Dahl: Đốt đi. Đừng để ai thấy nó rỗng.
+## HỒI 3 | Tan học | Người được gọi tên sau cùng
+### 19 | Lịch sử | Cầu cảng | tháng Tư 1942 | 105s | bong bóng nước xóa tàu
+Ý: Các thầy bị đưa lên tàu đi rất xa về phía bắc. Người đứng trên bờ hát. Kari tìm Solveig trong đám đông, thấy cô đứng đơn độc sau một chồng thùng.
+Hình: Tàu tối. Trên bờ lốm đốm kẹp giấy lóe theo đèn. Kari định bước tới, Solveig khẽ lắc đầu, liếc về phía cha.
+Âm: Đồng ca đủ bè dần. Còi.
+Shot: WS cầu cảng; CU kẹp giấy lóe sáng; MCU Solveig lắc đầu
+Thầy Aas: Đứa nào hát lạc ở hàng ba đấy?
+Odd: Em ạ!
+Thầy Aas: Cứ thế nhé. Để thầy còn biết đường.
+### 20 | Tự học | Bếp, rồi lớp học | mùa hè 1942 | 95s | bảng đen đầy chữ trẻ con
+Ý: Trường mở lại, thiếu thầy. Bọn trẻ dạy nhau. Mỗi sáng trên bàn Solveig có một khúc củi nhỏ gọt nhẵn, không ai nhận là của mình.
+Hình: Mùa hè, củi vô dụng, mà bàn cô xếp thành hàng. Cô vẫn ngồi một mình, vì chúng phải giả vờ.
+Âm: Harmonium đánh bằng một ngón.
+Shot: CU hàng củi nhỏ trên bàn; WS lớp; MCU Solveig
+Odd: Nóng thế này mà ai cho củi nhỉ?
+Kari: Im.
+Solveig: Cất cho mùa đông.
+### 21 | Chính tả | Nhà Solveig | mùa thu 1942 | 100s | trang giấy trắng trong máy chữ
+Ý: Ông Dahl hỏi con gái một câu: con lấy ở đâu? Cô đáp: ở chỗ bố để. Ông im. Ông vốn không bao giờ để giấy tờ trên bàn qua đêm.
+Hình: Hai cha con vẫn không nhìn nhau. Trên bàn, tờ giấy cũ in lõm nét chữ. Bức vẽ ngôi nhà nay có cửa.
+Âm: Máy chữ gõ một chữ rồi thôi.
+Shot: MS hai cha con; ECU bức vẽ có cửa; MCU Ông Dahl
+Ông Dahl: Hôm ấy bố quên cất.
+Solveig: Bố có bao giờ quên đâu.
+Ông Dahl: Ừ. Thế nên đừng kể.
+### 22 | Tập đếm | Cầu cảng | đầu tháng Mười Một 1942 | 105s | bóng người khập khiễng trên cầu tàu
+Ý: Các thầy về. Gầy, râu, nhưng đếm được. Ông Tollef mang mũ ra trả. Thầy Lien không nhận ra con mình vì nó đã biết đứng.
+Hình: Từng bóng đi qua ngọn đèn cầu cảng. Bọn trẻ đếm. Có những chỗ người đón cứ đứng mãi.
+Âm: Bước chân lệch nhịp của thầy Aas, ta nhận ra trước khi thấy.
+Shot: WS cầu cảng sương; CU mũ được trả; MCU Thầy Lien và đứa bé
+Ông Tollef: Mũ thầy đây. Tôi đội thử rồi. Rộng.
+Thầy Aas: Đầu tôi dạy địa lý, phải chứa.
+Thầy Lien: Nó đứng kìa! Ai dạy nó đứng?
+### 23 | Trả bài | Lớp học | tháng Mười Một 1942 | 150s | tiếng phấn dừng
+Ý: Kari đứng lên thú nhận chuyện khúc củi. Thầy Aas nghe, rồi kể nốt nửa kia: đêm mười chín có một học trò gõ cửa sau nhà thầy.
+Hình: Hồi tưởng chèn ngắn: cái bóng thấp ngoài hiên quay lại, là Solveig, mũ len đỏ. Trong lớp, tất cả quay xuống bàn cuối.
+Âm: Lửa lò. Rồi tiếng gõ cửa đêm ấy, rất nhỏ.
+Shot: MCU Kari; MCU Thầy Aas; INSERT Solveig ở cửa sau đêm mười chín; WS cả lớp quay xuống
+Kari: Tại em. Nếu em mở ra thì thầy đã trốn được.
+Thầy Aas: Tôi được báo rồi. Đêm hôm trước, tận nhà. Ủng quá cỡ, đi ba cây số. Nhưng danh sách cần bảy người. Tôi đi thì họ điền thầy Berg con vào. Tôi dặn em ấy đừng nói với ai. Các em có hỏi không?
+Odd: Chúng em có hỏi đâu ạ.
+Thầy Aas: Thế thì em ấy không nói dối. Các em chỉ không hỏi.
+### 24 | Điểm danh | Lớp học, sân trường | tiếp theo | 150s | chữ phấn cuối cùng trên bảng
+Ý: Kari mở sổ. Cô đọc lại buổi điểm danh ngày hai mươi bảy tháng Hai, lần này đọc cả cái tên bị bỏ. Solveig trả lời.
+Hình: Ba ghế trống quanh Solveig lần lượt có người ngồi vào, không ai nói gì. Ngoài cửa, ông Tollef xếp vào lò những khúc củi nhỏ đã gọt.
+Âm: Từng tiếng "có". Harmonium đủ bè, vẫn lạc một giọng.
+Shot: ECU trang sổ tháng Hai; WS ba ghế trống được lấp; MCU Solveig
+Kari: Ngày hai mươi bảy tháng Hai. Củi. Lars một. Odd một. Solveig Dahl.
+Solveig: Có. Đốt trước nhé.
+Odd: Lần này để tớ cầm. Nặng không?
+Solveig: Lần này đặc.

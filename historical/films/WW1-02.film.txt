@@ -1,0 +1,256 @@
+# WW1-02 | Cây thước làng Vạc
+@logline: Một lý trưởng Bắc Kỳ đẽo gian cây thước đo người để trai làng mình thấp đi, khỏi phải sang Tây, rồi phát hiện mỗi phân ông bớt cho làng mình lại mọc lên trên đầu người khác.
+@period: 1916, vĩ thanh 1920
+@place: Làng Vạc và làng Hạ, hai làng hư cấu cách nhau một con mương ở đồng bằng Bắc Kỳ; trung tâm tuyển mộ trên tỉnh
+@premise: Đầu năm 1916 lệnh tuyển lính và thợ sang Pháp về tới làng. Ai cao từ một mét rưỡi thì đủ tiêu chuẩn. Lý Khoan nhờ phó mộc Bền làm một cây thước dài hơn thước thật, để ai đứng vào cũng hóa thấp.
+@conflict: Lý Khoan muốn giữ trai làng nhưng trên tỉnh cần đủ suất. Ông càng khéo thì sổ càng thiếu, mà sổ thiếu không bao giờ tự biến mất.
+@twist: Số suất làng Vạc thiếu được dồn sang làng Hạ bên kia mương, nơi con gái và con rể ông ở. Khi ông thú thật giữa đình, chính mấy anh bị đo thấp lại lên tiếng rằng họ từng muốn đi, vì món tiền thưởng cứu được cả nhà, mà không ai hỏi họ.
+@theme: Che chở mà không hỏi thì cũng là một kiểu bắt lính.
+@fiction: Có thật: tiêu chuẩn cao tối thiểu một mét rưỡi, tiền thưởng, việc hào lý phải nộp người, cảnh người dân kéo ra đình, chuyện thuê người khỏe đi khám hộ, và việc phần đông người đi là tự nguyện vì kinh tế. Hư cấu: hai làng, cây thước, mọi nhân vật, việc đo sơ tuyển bằng thước của làng.
+@char: Lý Khoan | lý trưởng làng Vạc, 52 tuổi | cao, gầy, khăn xếp, ô đen kẹp nách, đi trước bóng mình | nam trung niên, từ tốn, hay ngắt câu bằng tiếng tặc lưỡi
+@char: Phó Bền | thợ mộc, người đẽo thước, 40 tuổi | lùn, vai rộng, bút chì đỏ cài mái tóc búi | nam, chậm, nói ít, câu nào cũng như bào
+@char: Duyên | con gái Lý Khoan, lấy chồng làng Hạ, 20 tuổi | khăn vuông, quang gánh, bước nhanh | nữ trẻ, sắc, thương cha mà không nể
+@char: Tạo | chồng Duyên, cao nhất làng Hạ | dáng sào, lúc nào cũng cúi đầu vì sợ đụng xà | nam trẻ, hiền, hay cười trừ
+@char: Nhỡ | trai nghèo làng Vạc, 23 tuổi | áo vá vai, đi chân đất, cõng em gái trên lưng | nam trẻ, thẳng, tức mà không to tiếng
+@char: Bác sĩ Rémy | thầy thuốc ở trung tâm tuyển mộ | béo, mồ hôi, áo choàng trắng, mũ cối để trên ghế | nam Pháp, mệt, nói tiếng Việt cụt
+@char: Cụ Từ | người giữ đình | râu bạc, gậy trúc, tai nghễnh ngãng theo ý thích | nam già, run, rất tỉnh
+@source: S1 | Between Acceptance and Refusal: Soldiers' Attitudes Towards War (Indochina) | 1914-1918-online, International Encyclopedia of the First World War | https://encyclopedia.1914-1918-online.net/article/between-acceptance-and-refusal-soldiers-attitudes-towards-war-indochina | chiều cao tối thiểu, tiền thưởng, phần đông tự nguyện, thuê người khám hộ, dân cầm gậy ra đình
+@source: S2 | Social Conflict and Control, Protest and Repression (Indochina) | 1914-1918-online, International Encyclopedia of the First World War | https://encyclopedia.1914-1918-online.net/article/social-conflict-and-control-protest-and-repression-indochina/ | ép buộc và hối lộ trong tuyển mộ, nhà giàu cho người đi thay
+@source: S3 | Compte rendu: Des Vietnamiens dans la Grande Guerre (Mireille Le Van Ho) | Mémoires d'Indochine | https://indomemoires.hypotheses.org/21629 | vai trò hội đồng kỳ mục và lý trưởng, số người Bắc Kỳ nộp tháng 3 năm 1916
+@source: S4 | Décret du 12 décembre 1915 sur le recrutement des indigènes | Journal officiel, bản lưu Djibouti | https://www.journalofficiel.dj/texte-juridique/decret-n-02-230-1916-12-12-1915 | tuổi từ mười tám, khám sức khỏe, tiền thưởng 200 franc
+@fact: Người tình nguyện phải qua khám sức khỏe và cao ít nhất một mét rưỡi. | S1
+@fact: Mỗi người được tuyển nhận tiền thưởng 200 franc, có lương tháng, gia đình có trợ cấp. | S1, S4
+@fact: Hội đồng kỳ mục và lý trưởng phải đưa người của làng tới trung tâm tuyển mộ; riêng tháng 3 năm 1916 Bắc Kỳ nộp hơn 22.500 người. | S3
+@fact: Có người bị loại đã thuê người khỏe đi khám hộ rồi đổi chỗ để được sang Pháp. | S1
+@fact: Khi hào lý gom người trái ý, thân nhân từng cầm gậy và liềm kéo tới đình phản đối. | S1
+@fact: Tuyển mộ đi kèm ép buộc, hối lộ và việc nhà giàu cho người khác đi thay. | S2
+@need: CHR | Lý Khoan khăn xếp, ô đen kẹp nách
+@need: CHR | Phó Bền tóc búi cài bút chì đỏ
+@need: CHR | Trai làng áo vá cõng em
+@need: MOT | Đứng thẳng lưng vào cột cho người ta đo, nhón gót rồi hạ gót
+@need: MOT | Đám đông rẽ ra hai bên khi có người bước vào đình
+@need: BG | Sân đình làng Bắc Bộ có cột gỗ lớn và mái đao
+@need: BG | Con mương ranh giới hai làng, cầu tre một nhịp
+@need: BG | Trung tâm tuyển mộ trên tỉnh, sân gạch và hàng người chờ khám
+@need: PRP | Cây thước gỗ lim khắc vạch, hai bản giống nhau
+@need: PRP | Sổ đinh bìa nâu, triện gỗ lý trưởng
+@need: CAM | Khung chính diện cố định, từng người bước vào đứng cạnh thước
+@need: VFX | Vạch thước phóng to thành ruộng bậc và bờ mương
+@need: SFX | Mõ làng, tiếng bào gỗ, trống đình
+@need: MUS | Nhị và phách nhẹ, dí dỏm, về sau chỉ còn phách
+## HỒI 1 | Một mét rưỡi | Cây thước giả ra đời và làng Vạc bỗng thấp đi
+### 1 | Mõ rao | Đường làng Vạc | chập tối, đầu năm 1916 | 85s | tiếng mõ nối sang tiếng đục
+Ý: Lệnh về làng, người ta nghe con số trước khi nghe chữ.
+Hình: Anh mõ đi giữa hai hàng rào tre, bóng dài. Các cánh cổng khép dần từng cánh khi mõ đi qua. Trẻ con ra so đầu với nhau.
+Âm: Mõ, chó sủa, then cửa cài.
+Shot: WS đường làng tím; MS trẻ con so đầu; CU then cửa cài
+ĐÁM ĐÔNG: Cao một mét rưỡi trở lên! Từ mười tám tuổi! Thưởng hai trăm quan tiền tây!
+Cụ Từ: Mét là cái gì?
+Lý Khoan: Là cái để người ta lấy con mình đi, cụ ạ.
+### 2 | Tấm yết thị | Cột đình | sáng | 80s | cắt
+Ý: Ai cũng xem yết thị theo một cách khác: người đọc chữ đi, người đọc chữ thưởng.
+Hình: Tờ giấy dán trên cột. Đám người đứng xem, Nhỡ cõng em đứng cuối, mắt dừng lâu ở dòng tiền. Lý Khoan thấy ánh mắt ấy mà hiểu sang chuyện khác.
+Âm: Rì rầm, một người đánh vần từng tiếng.
+Shot: WS đám đông quanh cột; CU dòng tiền thưởng; MCU Nhỡ nhìn lên
+Nhỡ: Hai trăm quan thì được mấy con trâu hả cụ?
+Cụ Từ: Tai tôi hôm nay nghễnh ngãng.
+Lý Khoan: Về đi. Đừng đứng đó cho cao.
+### 3 | Đi qua cầu tre | Con mương giữa hai làng | trưa | 80s | tan theo mặt nước
+Ý: Duyên về thăm cha, xin một gói thuốc; hai làng gần nhau đến mức ngửi được mùi cơm.
+Hình: Cầu tre một nhịp. Tạo cao lêu đêu đi sau vợ, cúi đầu dù trên đầu chỉ có trời.
+Âm: Cầu kẽo kẹt, vịt lội.
+Shot: WS cầu tre soi bóng; MS Tạo khom lưng; MCU Lý Khoan cười
+Lý Khoan: Trên này làm gì có xà nhà mà cúi?
+Tạo: Con cúi quen rồi, thầy. Ngẩng lên thấy trống.
+Duyên: Anh ấy chào kiến đấy.
+### 4 | Thử lòng gỗ | Xưởng mộc nhà Phó Bền | đêm | 100s | mùn cưa bay phủ khung
+Ý: Lý Khoan nhờ một việc mà không dám nói thẳng tên việc.
+Hình: Ngọn đèn treo thấp. Thước mẫu của huyện nằm trên bàn. Phó Bền đặt cạnh nó một thanh lim dài hơn hai đốt ngón tay.
+Âm: Tiếng bào đi một đường dài.
+Shot: MS hai người hai bên bàn; ECU hai đầu thước lệch nhau; MCU Phó Bền
+Lý Khoan: Thước huyện nó hay cong vênh. Chú làm hộ làng cái khác cho chắc.
+Phó Bền: Chắc là dài hơn hay ngắn hơn?
+Lý Khoan: Thước dài thì người ngắn.
+Phó Bền: Thế thì chắc.
+### 5 | Hai cây giống nhau | Xưởng mộc | gần sáng | 75s | cắt theo nhát đục
+Ý: Phó Bền làm xong thì tự đo mình: ông lùn sẵn, cây thước chẳng đổi gì đời ông.
+Hình: Hai cây thước dựng cạnh nhau như hai anh em. Phó Bền đứng vào từng cây, cười không ra tiếng.
+Âm: Gà gáy, tiếng khắc vạch lách tách.
+Shot: CU mũi đục; WS hai cây thước dựng vách; MS Phó Bền đứng đo mình
+Phó Bền: Tôi thì thước nào cũng trượt.
+Lý Khoan: Giấu cây thật đi. Gầm giường ấy.
+Phó Bền: Gầm giường tôi giấu nhiều thứ thật lắm rồi.
+### 6 | Buổi đo | Sân đình làng Vạc | sáng hội | 110s | nhịp phách dựng thành chuỗi cắt nhanh
+Ý: Từng người đứng vào cây thước, cả làng cùng thấp đi một cách vui vẻ.
+Hình: Khung chính diện cố định. Người bước vào, chỉnh khăn, bước ra. Cọc gạt hạ xuống. Con số ghi trên bảng luôn dưới một mét rưỡi. Có anh nhón gót, Lý Khoan lấy ô ấn vai xuống.
+Âm: Phách đánh theo nhịp đo, tiếng cười tăng dần.
+Shot: MS khung cố định trước thước; CU gót chân nhón; CU mũi ô ấn vai
+Lý Khoan: Một mét bốn sáu. Trượt.
+Lý Khoan: Một mét bốn tám. Trượt. Khổ thân, ăn gì mà lùn thế.
+ĐÁM ĐÔNG: Tôi trượt rồi! U ơi con lùn rồi!
+Nhỡ: Đo lại cho tôi được không?
+Lý Khoan: Lùn thì đo mấy lần cũng thế.
+### 7 | Giấy nộp thiếu | Nhà Lý Khoan | tối | 75s | triện đóng thành vết mực
+Ý: Ông ghi vào sổ con số thiếu và ngủ ngon lần đầu trong tháng.
+Hình: Sổ đinh, nét bút, cái triện hạ xuống. Bóng ông trên vách to hơn mọi hôm.
+Âm: Dế, tiếng triện.
+Shot: ECU cột số; CU triện gỗ; MCU Lý Khoan thổi đèn
+Lý Khoan: Suất của làng: mười hai. Đủ tiêu chuẩn: không.
+Lý Khoan: Tổ tiên ơi, nhà con chưa bao giờ mừng vì làng mình lùn.
+### 8 | Cỗ mừng lùn | Sân đình | đêm | 85s | đèn lồng tắt dần
+Ý: Cả làng ăn mừng, riêng Nhỡ ngồi ngoài rìa đút cơm cho em.
+Hình: Mâm cỗ nhỏ, đèn giấy. Lý Khoan được mời ngồi cao nhất. Ở tối, bóng Nhỡ và đứa em chụm lại.
+Âm: Hát đối, bát đĩa, xa hơn là tiếng trẻ ho.
+Shot: WS sân đình đầy đèn; MS mâm trên; MCU Nhỡ ngoài rìa
+Cụ Từ: Làng mình từ nay thấp mà yên.
+Lý Khoan: Nhỡ, vào đây uống chén rượu.
+Nhỡ: Thôi ạ. Người lùn uống mau say.
+## HỒI 2 | Phần thiếu đi đâu | Con số tìm đường sang bên kia mương
+### 9 | Ông tây cười | Trung tâm tuyển mộ trên tỉnh | sáng nóng | 105s | cắt theo quạt trần
+Ý: Bác sĩ đọc sổ làng Vạc và nhận ra một làng toàn người thấp.
+Hình: Sân gạch chói nắng, hàng dài người chờ. Bác sĩ Rémy lau mồ hôi, đặt sổ làng Vạc cạnh sổ làng Hạ. Rồi nhìn Lý Khoan từ khăn xuống guốc.
+Âm: Quạt trần cọt kẹt, tiếng Pháp lẫn tiếng Việt.
+Shot: WS sân gạch; ECU hai cột số; MCU Bác sĩ Rémy nheo mắt
+Bác sĩ Rémy: Làng ông, không ai cao.
+Lý Khoan: Bẩm, đất chua.
+Bác sĩ Rémy: Làng bên kia mương, cùng nước, cùng gạo. Cao.
+Lý Khoan: Bẩm, họ ăn vụng.
+Bác sĩ Rémy: Còn ông thì sao? Ông đứng gần mưa hơn tôi.
+### 10 | Người không hỏi nữa | Phòng khám | tiếp theo | 85s | bút gạch một nét
+Ý: Bác sĩ biết mà không vạch trần, chỉ nói một câu mà Lý Khoan không kịp hiểu.
+Hình: Bác sĩ Rémy khép sổ, ký, thổi mực. Tay ông kéo một mũi tên nhỏ từ trang này sang trang kia, máy chỉ kịp thấy đuôi mũi tên.
+Âm: Bút sắt kéo một đường dài.
+Shot: MCU Bác sĩ Rémy; ECU mũi tên mực; MS Lý Khoan cúi chào
+Bác sĩ Rémy: Tôi đo người. Tôi không đo thước.
+Bác sĩ Rémy: Nhưng tỉnh cần con số. Số thì không lùn được.
+Lý Khoan: Dạ, đa tạ quan lớn.
+### 11 | Quà trên đường về | Chợ tỉnh | trưa | 70s | bước chân nối bước chân
+Ý: Ông mua quà cho con gái, đi nhẹ như trẻ.
+Hình: Chợ đông, Lý Khoan chọn một dải lụa đào. Người đàn bà bán lụa khóc mà vẫn đo lụa.
+Âm: Tiếng chợ, thước đo lụa gõ nhẹ.
+Shot: WS chợ; CU tay đo lụa; MCU Lý Khoan ngừng cười
+Lý Khoan: Bà sao thế?
+ĐÁM ĐÔNG: Con bà ấy trúng suất. Cả chợ này nhà nào chẳng có.
+Lý Khoan: Cắt cho tôi dài thêm một gang.
+### 12 | Mõ bên kia mương | Cầu tre | chập tối | 95s | mặt nước rung
+Ý: Mõ làng Hạ rao số suất tăng gấp đôi. Lý Khoan đứng giữa cầu và nghe.
+Hình: Hai làng hai màu tối. Ông đứng đúng giữa cầu với dải lụa. Dưới nước, bóng ông bị cắt làm hai.
+Âm: Mõ bên kia, giọng rao xa, nước chảy.
+Shot: WS người giữa cầu; CU dải lụa tuột khỏi tay; MCU Lý Khoan nghe
+ĐÁM ĐÔNG: Làng Hạ! Suất cũ mười hai! Nay thêm mười hai!
+Lý Khoan: Mười hai nào?
+ĐÁM ĐÔNG: Suất làng Vạc bù sang! Vì bên ấy người lùn!
+### 13 | Tạo không cúi nữa | Nhà Duyên ở làng Hạ | đêm | 100s | ngọn đèn lay
+Ý: Tạo đã bị ghi tên. Duyên chưa biết phần thiếu từ đâu ra.
+Hình: Nhà thấp, Tạo ngồi gập người dưới xà. Trên cột có vạch đo của thước huyện, thước thật: anh vượt cả gang.
+Âm: Mưa trên mái rạ, tiếng vạch móng tay lên cột.
+Shot: MS ba người quanh đèn; ECU vạch trên cột; MCU Duyên
+Duyên: Bên Vạc trượt sạch. Thầy thấy lạ không?
+Lý Khoan: Đất bên ấy chua.
+Duyên: Con uống nước đất ấy mười tám năm. Con lấy chồng còn phải may dài thêm gấu váy.
+Tạo: Thôi mình. Thầy đang ướt.
+### 14 | Hai vạch than | Xưởng mộc | khuya | 90s | lưỡi bào dừng giữa đường
+Ý: Lý Khoan muốn sửa sai bằng cách cho làng Hạ mượn cây thước. Phó Bền chỉ ra cái vòng.
+Hình: Phó Bền vẽ than lên ván: làng Vạc, mũi tên, làng Hạ, mũi tên, làng Trung, làng Thượng, rồi vòng về.
+Âm: Than cào ván, mưa.
+Shot: CU tay vẽ than; WS vòng mũi tên; MCU hai người nhìn nhau
+Lý Khoan: Đưa cây ấy sang Hạ. Bên ấy lùn nốt là xong.
+Phó Bền: Rồi mai tôi đẽo cho cả huyện?
+Phó Bền: Con số nó như nước. Ông be bờ nhà ông thì nó sang nhà khác.
+Lý Khoan: Thế chú bảo tôi phải làm gì?
+Phó Bền: Tôi thợ mộc. Tôi chỉ biết thước.
+### 15 | Người đi khám hộ | Bãi tre sau làng | đêm | 90s | cắt
+Ý: Lý Khoan định thuê người khám thay cho con rể, và gặp đúng Nhỡ đến xin làm việc ấy.
+Hình: Bãi tre, đèn bão. Người môi giới đi trước, phía sau bóng một người cõng em. Nhỡ bước vào quầng sáng.
+Âm: Tre cọ, trẻ con ho.
+Shot: WS đèn bão trong tre; MS Nhỡ hiện ra; CU tay Lý Khoan rụt túi tiền
+Lý Khoan: Anh? Anh trượt rồi cơ mà.
+Nhỡ: Trượt ở đình. Lên tỉnh đo thì tôi một mét năm lăm.
+Nhỡ: Ông lý có biết vì sao không?
+Lý Khoan: Về cho em nó ngủ.
+### 16 | Vạch của trẻ con | Cột đình làng Vạc | sáng sớm | 85s | máy đứng im
+Ý: Đứa bé lấy cây thước đo nhau và phát hiện ra cả làng thấp đi trong một đêm.
+Hình: Trên cột đình có vạch cũ đo bằng gang tay, vạch mới đo bằng thước giả. Lũ trẻ so và cãi nhau. Lý Khoan đứng sau cột.
+Âm: Trẻ con cãi, chim sẻ.
+Shot: MS lũ trẻ quanh cột; ECU hai vạch lệch; MCU Lý Khoan sau cột
+ĐÁM ĐÔNG: Tết tao cao đến đây, sao giờ còn có đây?
+ĐÁM ĐÔNG: Chắc tại mày đói. Đói thì co lại.
+Cụ Từ: Cây lim ấy già rồi, nó không biết nói dối. Chỉ có cây kia còn non.
+### 17 | Dải lụa đào | Nhà Duyên | trưa | 95s | cửa khép
+Ý: Lý Khoan vẫn đem cây thước giả sang định cho làng Hạ mượn. Duyên lấy nó đo dải lụa, và hiểu ra tất cả.
+Hình: Duyên trải lụa dọc cây thước cha vừa dựng ở góc nhà. Lụa chợ tỉnh cắt đủ hai mét mà mép lụa dừng trước vạch hai mét cả gang tay. Cô ngẩng nhìn cha.
+Âm: Không nhạc, tiếng lụa trượt trên gỗ.
+Shot: ECU mép lụa và vạch; MCU Duyên; CU tay Lý Khoan nắm chuôi ô
+Duyên: Lụa chợ tỉnh cắt hai mét. Lụa ngắn, hay thước của thầy dài?
+Lý Khoan: Thầy làm thế để giữ người.
+Duyên: Thầy giữ người của thầy. Người bên này thì của ai?
+### 18 | Gậy và liềm | Sân đình làng Hạ | chiều | 100s | bóng người dạt qua vách
+Ý: Dân làng Hạ kéo ra đình, giận, và cha con Lý Khoan đứng ở hai phía.
+Hình: Chỉ thấy bóng gậy tre in lên tường đình. Không ai đánh ai. Một chiếc guốc rơi lăn xuống bậc. Duyên đứng trong đám đông, ông lý đứng ngoài.
+Âm: Trống đình thúc, tiếng người ào rồi lặng khi một bà cụ khóc.
+Shot: WS bóng người trên tường; CU chiếc guốc lăn; MCU Duyên quay lại nhìn cha
+ĐÁM ĐÔNG: Trả con tôi đây! Suất làng Vạc sao bắt làng này đi?
+Duyên: Ai hỏi thì con biết trả lời thế nào, hả thầy?
+Lý Khoan: Để thầy trả lời.
+## HỒI 3 | Đo lại | Lý Khoan đứng vào cây thước thật
+### 19 | Gầm giường | Xưởng mộc | đêm | 80s | cắt vào ánh ban mai
+Ý: Lý Khoan xin lại cây thước thật, Phó Bền đòi đi cùng.
+Hình: Cây thước thật kéo ra từ gầm giường, phủ mạng nhện. Hai người đàn ông bụi bặm ngồi bệt.
+Âm: Mèo kêu, gỗ kéo trên đất.
+Shot: CU mạng nhện trên thước; MS hai người ngồi bệt; MCU Phó Bền
+Phó Bền: Ông định nhận một mình à?
+Lý Khoan: Chú đẽo theo lời tôi.
+Phó Bền: Nhưng vạch là tôi khắc. Đường nào tôi khắc thì tôi nhớ.
+### 20 | Trống hai làng | Sân đình làng Vạc | sáng | 110s | tiếng trống dứt
+Ý: Ông mời cả hai làng đến, dựng hai cây thước cạnh nhau và tự đứng vào.
+Hình: Người làng Hạ đứng một bên, làng Vạc một bên. Lý Khoan bỏ khăn xếp, bỏ guốc, đứng vào thước giả rồi thước thật. Hai con số.
+Âm: Trống dứt. Tiếng chân đất đặt lên gạch.
+Shot: WS sân đình chia đôi; MS Lý Khoan bỏ khăn; ECU hai con số trên bảng
+Lý Khoan: Cây này tôi một mét sáu. Cây này tôi một mét bảy.
+Lý Khoan: Tôi không lùn đi. Tôi làm cho các ông lùn đi.
+ĐÁM ĐÔNG: Ông lý nói gì thế?
+### 21 | Ai hỏi tôi đâu | Sân đình làng Vạc | tiếp theo | 120s | gió lật tờ yết thị
+Ý: Chờ bị chửi vì đã gian, ông bị trách vì chuyện khác hẳn: mấy anh nghèo đã muốn đi.
+Hình: Nhỡ bước ra khỏi hàng làng Vạc, đặt em xuống. Rồi hai người nữa. Lý Khoan lùi một bước như bị đẩy.
+Âm: Gió. Tiếng em bé ho. Không nhạc.
+Shot: WS ba người bước ra; MCU Nhỡ; MCU Lý Khoan; CU bàn tay đứa em nắm vạt áo
+Nhỡ: Tôi muốn đi từ hôm dán giấy.
+Lý Khoan: Đi thì chết đấy, con ạ.
+Nhỡ: Ở nhà em tôi ho đã ba tháng. Hai trăm quan là thuốc, là thóc. Ông đo tôi thấp mà ông có hỏi tôi câu nào đâu?
+Lý Khoan: Tôi tưởng tôi cứu anh.
+Nhỡ: Ông cứu được cái sổ thôi.
+### 22 | Hỏi từng người | Trong đình | chiều | 100s | bóng nắng dịch trên nền gạch
+Ý: Lần đầu ông lý hỏi thay vì đo, và danh sách mới hiện ra: có người đi, có người không, không ai bị đẩy.
+Hình: Ông ngồi ngang chiếu với từng người. Cuốn sổ để trắng. Có người gật, có người lắc, có người khóc rồi lắc. Nắng bò qua nền.
+Âm: Giọng rì rầm chồng lên nhau, phách trở lại rất nhẹ.
+Shot: WS chiếu đình; MS từng cặp mặt; ECU trang sổ trắng có vài tên
+Lý Khoan: Anh có muốn đi không?
+ĐÁM ĐÔNG: Không ạ.
+Lý Khoan: Ừ. Vậy tôi viết là không.
+Tạo: Con cũng không, thầy ạ. Con nói thế có được không?
+### 23 | Đo trên tỉnh | Trung tâm tuyển mộ | vài hôm sau | 110s | tiếng quạt
+Ý: Ông nộp cây thước giả cùng cái triện. Bác sĩ chỉ hỏi cây thước còn dùng được không.
+Hình: Trên bàn: thước, triện, danh sách bảy tên tự ký hoặc điểm chỉ. Bác sĩ Rémy nhấc thước lên ngắm như ngắm gậy đánh bóng. Ông xé trang có mũi tên.
+Âm: Quạt trần, giấy xé.
+Shot: ECU ba vật trên bàn; MCU Bác sĩ Rémy; WS Lý Khoan đầu trần giữa sân
+Bác sĩ Rémy: Bảy. Tôi cần hai mươi bốn.
+Lý Khoan: Bẩm, bảy người này tự đi. Mười bảy người kia, xin quan cứ ghi tên tôi.
+Bác sĩ Rémy: Một người không thành mười bảy.
+Lý Khoan: Thì quan đo cái tội xem được mấy mét.
+### 24 | Chia hai bên mương | Cầu tre | sáng tiễn | 100s | sương tan
+Ý: Nhỡ đi, gửi em cho nhà Lý Khoan. Ông lý mất triện, còn cái ô. Ở huyện, số còn thiếu vẫn rơi vào ai đó mà ông không biết tên.
+Hình: Bảy người qua cầu, tay nải nhỏ. Lý Khoan cõng em bé trên vai, thành người cao nhất hai làng. Xa xa một đoàn người khác đi trên đê, không ai nhận ra ai.
+Âm: Cầu kẽo kẹt bảy lần, rồi im.
+Shot: WS cầu và đoàn người; MCU Nhỡ dặn dò; WS đoàn người lạ trên đê xa
+Nhỡ: Nó sợ tối. Ông để đèn cho nó.
+Lý Khoan: Ừ. Còn đoàn trên đê là làng nào?
+Phó Bền: Làng nào chưa kịp đẽo thước.
+### 25 | Trẻ làng Vạc | Sân đình | 1920 | 115s | máy nâng lên khỏi mái đình
+Ý: Bốn năm sau, cây thước giả thành đồ chơi đo trẻ, cây thật treo trong đình. Nhỡ về, đứng vào cột.
+Hình: Lũ trẻ xếp hàng đo bằng thước giả, đứa nào cũng kêu thấp. Người đàn ông áo tây cũ bước qua cầu tre, đi tập tễnh. Đứa em nay cao tới vai Lý Khoan.
+Âm: Phách và nhị trở lại, chậm hơn. Dừng khi em bé nhận ra anh.
+Shot: WS sân đình; MS Nhỡ dưới cổng; ECU vạch mới khắc cạnh vạch cũ
+Lý Khoan: Bảy người đi, anh là người thứ năm về.
+Nhỡ: Hai anh kia nhờ tôi hỏi ông một câu.
+Lý Khoan: Hỏi đi. Giờ tôi nghe được rồi.
+Nhỡ: Họ hỏi nhà họ có còn cao không.

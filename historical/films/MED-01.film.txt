@@ -1,0 +1,234 @@
+# MED-01 | Bức tường phía đông
+@logline: Thành đá Tây Đô phải xong trong ba tháng, nhưng đoạn tường phía đông cứ gần xong lại sụp trong đêm. Người thợ đo đá đi bắt ma, và bắt được cả một làng.
+@period: Đầu năm 1397, cuối thời Trần
+@place: Công trường thành Tây Đô ở An Tôn, Thanh Hóa, Đại Việt
+@premise: Khoan được giao tìm ra vì sao tường phía đông sụp. Đêm đêm trên công trường có ánh lửa xanh, tiếng khóc và những bóng trắng gánh đi thứ gì đó.
+@conflict: Khoan biết sự thật thì phải báo. Báo thì cả làng mang tội. Im thì tường còn sụp, và người coi đoạn tường ấy sẽ phải chịu.
+@twist: Không có ma. Dân làng ban đêm đào móng để dời mộ tổ tiên nằm dưới chân thành. Khoan bịa thêm chuyện ma cho họ kịp dời, và ba đêm mua được bằng lời bịa ấy phải trả bằng mạng một người vô tội.
+@theme: Cứu được người chết của mình đôi khi là đẩy một người sống xuống hố.
+@fiction: Có thật: thành đá xây rất gấp năm 1397, đá lấy ở núi gần đó, dùng con lăn và bi đá, gạch khắc tên hơn trăm làng xã. Là truyền thuyết: đoạn tường phía đông cứ xây lại sụp, viên quan nhỏ coi đoạn ấy bị nghi rồi bị vùi trong tường, người vợ khóc bên phiến đá lõm. Hư cấu: Khoan, bà Ngải, Vừng, cai Bưởng, cụ Sần, nguyên nhân sụp tường, việc dời mộ và mọi lời thoại. Viên quan và người vợ trong truyền thuyết chỉ hiện từ xa, không nói.
+@char: Khoan | thợ đo đá, 27 tuổi | cao, dây dọi quấn cổ, luôn đi giật lùi khi ngắm tường | nam trẻ, chậm, thành thật
+@char: Bà Ngải | người giữ mộ của làng, 59 tuổi | nhỏ, khăn mỏ quạ, vai gánh lệch một bên | nữ già, sắc, giọng xứ Thanh nhẹ
+@char: Vừng | bé chăn trâu, 10 tuổi | trọc đầu chừa chỏm, đi chân sáo, sáo diều giắt lưng | trẻ em, láu, hay lỡ mồm
+@char: Cai Bưởng | người đốc công | bụng phệ, roi mây không bao giờ dùng, đeo bảy cái bùa | nam trung niên, quát to, sợ ma
+@char: Cụ Sần | thợ đá già nhất, 70 tuổi | tay như đá, mù một mắt vì mạt đá, ngồi xổm cả ngày | nam già, thủng thẳng
+@source: S1 | Về thành Nhà Hồ nghe đá kể chuyện nàng Bình Khương | Báo Đại Đoàn Kết | https://daidoanket.vn/ve-thanh-nha-ho-nghe-da-ke-chuyen-nang-binh-khuong.html | truyền thuyết đoạn tường phía đông sụp, người coi bị vùi, phiến đá lõm và đền thờ
+@source: S2 | Phát hiện mỏ đá xây thành nhà Hồ | VnExpress | https://vnexpress.net/phat-hien-mo-da-xay-thanh-nha-ho-2202083.html | mỏ đá ở núi An Tôn cách thành khoảng 2 km
+@source: S3 | Ho Citadel, Vietnam's unique rock work | VietNamNet | https://vietnamnet.vn/en/ho-citadel-vietnams-unique-rock-work-E9710.html | con lăn, bi đá, xếp đá không vữa
+@source: S4 | Citadel of the Ho Dynasty | UNESCO World Heritage Centre | https://whc.unesco.org/en/list/1358/ | xây năm 1397, tường đá vôi khối lớn
+@source: S5 | Gạch khắc tên làng xã ở thành nhà Hồ | DTiNews, Dân trí | https://dtinews.dantri.com.vn/print/20130426170508477.htm | hơn một trăm địa danh khắc trên gạch
+@fact: Thành được xây năm 1397, tường bằng những khối đá vôi rất lớn | S4
+@fact: Mỏ đá tìm thấy ở núi An Tôn, cách thành chừng hai cây số | S2
+@fact: Đá được chuyển bằng con lăn và bi đá, xếp chồng không dùng vữa | S3
+@fact: Truyền thuyết kể đoạn tường phía đông gần xong lại sụp mà không ai rõ vì sao, người coi đoạn ấy bị nghi và bị vùi | S1
+@fact: Trên gạch xây thành có khắc tên hơn một trăm làng xã góp gạch | S5
+@need: CHR | Thợ đá Đại Việt cởi trần đóng khố, khăn đầu rìu
+@need: CHR | Dân làng gánh trắng ban đêm, 8 dáng
+@need: MOT | Kéo khối đá trên con lăn, tốp mười người
+@need: MOT | Gánh tiểu sành rón rén qua ruộng đêm
+@need: BG | Chân tường thành đá đang xây, giàn tre và đường đất đắp
+@need: BG | Cánh đồng đêm có lửa ma trơi xa
+@need: BG | Mỏ đá núi An Tôn với vách đục dở
+@need: PRP | Khối đá vôi hai mươi tấn, con lăn gỗ và bi đá
+@need: PRP | Tiểu sành đựng xương phủ vải điều
+@need: VFX | Sương đất thấp và bụi tường sụp
+@need: SFX | Tiếng đá trườn, đá nứt và tường đổ xa
+@need: MUS | Khúc ma đêm chuyển thành khúc chèo đưa linh
+@need: WPN | Giá giáo và mộc lính canh công trường, bóng nền
+## HỒI 1 | Ma ở chân thành | Tường sụp không ai hiểu vì sao, Khoan được giao bắt ma.
+### 1 | Đá trườn | Đường từ mỏ về thành | chiều đông | 95s | khối đá lấp kín khung
+Ý: Công trình khổng lồ, thời hạn điên rồ.
+Hình: Một khối đá to như căn nhà nhích trên bi đá, trăm người kéo. Tường thành phía nam đã cao quá ngọn tre. Khoan đi giật lùi ngắm dây dọi, vấp phải con trâu của Vừng.
+Âm: Đá nghiến, hò kéo, trâu thở.
+Shot: XWS dòng người kéo đá; LOW khối đá trườn qua; MS Khoan ngã vào trâu
+Cai Bưởng: Tháng nữa phải xong! Xong hay chết đều phải đúng hạn!
+Vừng: Bác ơi, trâu cháu đứng yên từ sáng, bác đi vào nó đấy.
+Khoan: Xin lỗi trâu.
+### 2 | Tiếng đổ | Tường phía đông | đêm | 100s | bụi nuốt hết ánh đuốc
+Ý: Tường phía đông sụp lần thứ hai.
+Hình: Lều thợ, mọi người ngủ như đá. Một tiếng ầm dài. Đuốc chạy tới: đoạn tường mới xây chiều nay nằm rạp, bụi trắng. Trên ruộng xa có đốm lửa xanh lững thững.
+Âm: Gầm trầm rồi rào rào. Chó tru.
+Shot: WS lều đêm; XWS bụi tường và đốm lửa xa; MCU cai Bưởng níu bùa
+Cai Bưởng: Lại... lại phía đông! Chiều nay tôi còn vỗ nó!
+Cụ Sần: Ông vỗ mạnh quá chăng.
+Khoan: Đá không tự ngã. Đá lười lắm.
+### 3 | Người được chọn | Lều cai | sáng | 85s | bùa thứ tám đeo vào cổ
+Ý: Khoan nhận việc tìm nguyên nhân, vì chẳng ai dám.
+Hình: Cai Bưởng hỏi ai không sợ ma. Cả trăm người nhìn trời. Khoan đang mải đo cái cột lều nghiêng, giơ tay lên để ngắm.
+Âm: Im lặng hài. Roi mây gõ vào chính chân người cầm.
+Shot: WS trăm người nhìn trời; MS Khoan giơ tay ngắm cột; MCU cai Bưởng mừng rỡ
+Cai Bưởng: Giỏi! Có chí khí!
+Khoan: Tôi giơ tay ngắm cái cột.
+Cai Bưởng: Giơ là giơ! Ba hôm nữa trên về xem. Cậu tìm cho ra con ma nào đẩy tường của tôi!
+### 4 | Quan coi tường | Chân tường phía đông | trưa | 90s | tà áo xanh khuất sau đá
+Ý: Người chịu trách nhiệm đoạn tường này, một người hiền, chỉ thấy từ xa.
+Hình: Một viên quan trẻ áo xanh cũ tự khuân gạch với thợ. Vợ ông mang cơm đến, đứng chờ dưới gốc gạo. Hai người chia nhau một bát, không nói gì to.
+Âm: Gió, xa xa hò kéo đá.
+Shot: XWS viên quan khuân gạch; WS hai vợ chồng dưới gốc gạo; MCU Khoan nhìn
+Cụ Sần: Quan ấy tử tế. Tử tế nên người ta giao cho đoạn tường khó.
+Khoan: Nếu tường không xong thì sao cụ?
+Cụ Sần: Thì người ta sẽ nhớ ra là ông ấy họ Trần.
+### 5 | Đêm rình thứ nhất | Bờ ruộng cạnh chân tường | khuya | 110s | lửa xanh tắt phụt
+Ý: Khoan thấy ma thật.
+Hình: Sương ngang gối. Lửa xanh lập lòe, rồi một hàng bóng trắng gánh vật gì nặng, đi không tiếng động. Khoan nấp sau trâu đá. Một bóng quay lại, không có mặt, chỉ có khăn trắng.
+Âm: Tiếng khóc hời rất nhỏ. Đòn gánh kẽo kẹt.
+Shot: XWS hàng bóng trắng; MCU Khoan; CU khăn trắng không mặt
+Khoan: Nam mô... nam mô...
+Khoan: Ma mà cũng phải gánh.
+### 6 | Cái lỗ | Móng tường | rạng sáng | 90s | dây dọi thả vào bóng tối
+Ý: Dưới móng có hố đào, vuông vắn.
+Hình: Khoan thả dây dọi vào khe móng, dây xuống mãi. Anh thò tay lấy lên một nắm đất mới và một mảnh sành cong. Trên đất có vết chân trẻ con, chân sáo.
+Âm: Dây trượt, quả dọi chạm đáy.
+Shot: ECU dây dọi trôi xuống; CU mảnh sành; ECU vết chân sáo
+Khoan: Ma gì đào vuông thế này.
+Khoan: Ma thợ mộc à?
+### 7 | Vừng lỡ mồm | Bãi thả trâu | trưa | 90s | diều rơi giữa hai người
+Ý: Thằng bé suýt lộ hết.
+Hình: Khoan ngồi cạnh Vừng, khen diều. Anh hỏi chuyện ma, Vừng kể say sưa, chi tiết quá. Rồi nó nhìn chân mình còn dính đất sét móng.
+Âm: Sáo diều.
+Shot: MS hai người dưới diều; CU chân dính đất sét; MCU Vừng tái mặt
+Vừng: Ma nó trắng từ đầu tới chân! Nó khóc hu hu! Mà bà Ngải khóc giống nhất!
+Khoan: Bà Ngải nào?
+Vừng: Con ma... tên là Ngải ạ.
+Khoan: Ma có tên thì gọi dễ nhỉ.
+### 8 | Đêm rình thứ hai | Dưới móng tường | khuya | 125s | khăn trắng kéo xuống
+Ý: Lật lần một. Ma là cả làng An Tôn.
+Hình: Khoan chui sẵn dưới hố. Những bàn tay thò xuống, nâng lên một cái tiểu sành phủ vải điều, nhẹ như nâng trẻ ngủ. Khoan bật đèn. Mười mấy gương mặt già trẻ sững lại. Bà Ngải kéo khăn trắng xuống.
+Âm: Tiếng khóc hời dừng. Mọi người cùng thở.
+Shot: LOW từ hố nhìn lên; ECU vải điều; MCU bà Ngải; WS vòng người quanh hố
+Bà Ngải: Anh thổi đèn đi. Các cụ chói mắt.
+Khoan: Các... cụ nào ạ?
+Bà Ngải: Dưới chân anh là ông nội tôi. Anh nhích sang bên trái một tí, đấy là bà.
+## HỒI 2 | Ba đêm | Khoan bịa thêm ma cho dân làng kịp dời mộ.
+### 9 | Ba mươi sáu ngôi | Nhà bà Ngải | trước sáng | 110s | hạt đậu xếp thành sơ đồ mộ
+Ý: Vì sao làng phải làm ma.
+Hình: Trên nong, bà Ngải xếp đậu: mỗi hạt một ngôi mộ, nằm thẳng dưới vệt tường đông. Lệnh xây xuống quá nhanh, không ai cho dời. Đã dời hai mươi mốt, còn mười lăm.
+Âm: Đậu lăn. Gà sắp gáy.
+Shot: TOP nong đậu; MCU bà Ngải; MCU Khoan
+Khoan: Sao không xin quan?
+Bà Ngải: Xin rồi. Trên bảo ba tháng phải xong cái thành, không có ngày nào cho người chết.
+Khoan: Bà đào dưới móng thì tường nó sụp.
+Bà Ngải: Tôi già, tôi chỉ biết đào. Anh biết đo, anh bảo tôi đào sao cho nó đừng sụp.
+### 10 | Khoan không báo | Lều cai | sáng | 95s | miệng há, câu nói đổi hướng
+Ý: Khoan định nói thật, và nghe mình nói dối.
+Hình: Cai Bưởng chờ. Khoan mở miệng. Qua vai cai, anh thấy Vừng đứng giữa hai con trâu, mắt mở to. Câu nói bẻ lái.
+Âm: Roi gõ chân. Khoảng lặng.
+Shot: MCU Khoan; OTS thấy Vừng xa; MCU cai Bưởng run
+Cai Bưởng: Thế nào? Người hay ma?
+Khoan: ... Ma.
+Cai Bưởng: Mấy con?
+Khoan: Đông. Họ đòi ba đêm. Ba đêm không ai lai vãng thì họ đi.
+Cai Bưởng: Ba đêm! Được! Cả trăm đêm tôi cũng không ra!
+### 11 | Xưởng làm ma | Bãi sau làng | chiều | 95s | vải trắng căng thành buồm
+Ý: Khoan giúp làng làm ma cho ra ma, hài hước ấm.
+Hình: Khoan đo khoảng cách bước chân ma. Cụ Sần, người được kéo vào chuyện, dạy đẽo guốc đá để tạo tiếng. Vừng buộc sáo diều cho nó khóc. Bà Ngải tập khóc, chê con dâu khóc như cười.
+Âm: Sáo diều rên. Cười khúc khích.
+Shot: Chuỗi MS tập làm ma; MCU cụ Sần nghiêm túc; CU sáo diều
+Bà Ngải: Khóc phải từ bụng khóc lên! Mày khóc như người ta giẫm vào chân!
+Cụ Sần: Ma thời tôi còn trẻ khóc hay hơn.
+Khoan: Hàng cách nhau ba bước. Ma cũng phải thẳng hàng.
+### 12 | Đêm thứ nhất | Chân tường đông | khuya | 100s | hàng tiểu sành đi vào sương
+Ý: Dời năm ngôi, Khoan chống móng bằng khúc gỗ, tường chưa sụp.
+Hình: Không khí trang nghiêm trong trò giả. Mỗi tiểu được gọi tên trước khi nhấc. Khoan kê con lăn vào hố, tính từng gang. Tường rên rồi yên.
+Âm: Gọi tên các cụ, thì thầm. Đá cọ.
+Shot: MS bà Ngải gọi tên; ECU con lăn kê dưới đá; WS hàng gánh trong sương
+Bà Ngải: Ông Cả Đỗ ơi, dậy, con đưa ông sang gò. Bên ấy cao, mát lắm.
+Vừng: Cụ này nhẹ thế bà?
+Bà Ngải: Cụ mất năm đói. Đi khẽ.
+### 13 | Tin đồn | Khắp công trường | ban ngày | 85s | lời đồn thành bóng khổng lồ trên vách đá
+Ý: Chuyện ma lớn quá tay, bắt đầu tìm người chịu tội.
+Hình: Thợ kể cho nhau, ma thành trăm con, thành oan hồn báo thù. Có người nói ma ghét người coi tường. Mắt nhìn về phía viên quan áo xanh.
+Âm: Thì thào chồng lớp, sáo diều lạc lõng.
+Shot: Chuỗi MS truyền tin; WS viên quan làm việc giữa khoảng trống người; MCU Khoan nghe thấy
+ĐÁM ĐÔNG: Sao chỉ sụp phía đông? Phía ấy ai coi?
+ĐÁM ĐÔNG: Quan ấy họ Trần. Ma nó giúp quan ấy phá đấy.
+Khoan: Không, ma nó có giúp ai đâu!
+ĐÁM ĐÔNG: Sao anh biết?
+### 14 | Phiến đá lót cơm | Gốc gạo | trưa | 95s | hoa gạo rơi trên bát
+Ý: Khoan gặp người vợ, không dám nói.
+Hình: Người vợ đặt rổ cơm lên một phiến đá, sửa lại áo cho chồng từ xa. Bà mời Khoan một nắm cơm bằng cử chỉ. Anh cầm mà không ăn nổi. Ta không nghe bà nói câu nào.
+Âm: Hoa gạo rơi bịch. Gió.
+Shot: WS gốc gạo; CU nắm cơm trong tay Khoan; MCU Khoan
+Khoan: Dạ... quan nhà ta tốt lắm ạ.
+Khoan: Tường... tường sắp yên rồi ạ.
+### 15 | Đêm thứ hai | Chân tường đông | khuya | 110s | mưa xối trôi dấu chân
+Ý: Mưa phá kế hoạch, một đoạn móng lở, suýt mất Vừng.
+Hình: Mưa làm đất nhão. Vừng chui xuống lấy cái tiểu bé nhất, đất ụp. Khoan và cụ Sần dùng đòn gánh nâng phiến đá một gang. Thằng bé chui ra, ôm chặt cái tiểu.
+Âm: Mưa, đá rên, tiếng gọi thật không còn là giọng ma.
+Shot: LOW đất lở; ECU đòn gánh cong; MCU Vừng bùn đầy mặt
+Khoan: Bỏ cái tiểu ra, chui lên!
+Vừng: Không! Em cháu trong này! Nó sợ tối!
+Cụ Sần: Nâng! Tao già rồi, không chờ được đâu, nâng!
+### 16 | Tường sụp lần ba | Tường phía đông | trước sáng | 100s | bụi và mưa hòa làm một
+Ý: Móng yếu vì mưa. Tường đổ. Hậu quả không còn là trò đùa.
+Hình: Đã yên trong hai đêm, đoạn tường nghiêng chậm rồi nằm xuống. Dân làng đã lên gò. Khoan đứng một mình trong bụi ướt. Trống lệnh nổi.
+Âm: Tiếng đổ dài. Trống lệnh gắt.
+Shot: XWS tường nghiêng; MCU Khoan; WS đuốc lính đổ về
+Cai Bưởng: Sáng nay trên về! Sáng nay trên về mà nó nằm thế này!
+Khoan: Còn một đêm. Tôi xin một đêm nữa.
+Cai Bưởng: Không còn đêm nào nữa. Người ta đến lấy người rồi.
+## HỒI 3 | Người thế chỗ ma | Lời bịa cứu được mộ, không cứu được người.
+### 17 | Bắt người coi tường | Chân tường đông | sáng | 105s | tà áo xanh giữa hàng giáo
+Ý: Viên quan bị giải đi, tội phá tường.
+Hình: Từ xa: hàng giáo dựng đứng, tà áo xanh ở giữa. Người vợ đứng yên, rổ cơm rơi. Không ai nghe rõ lời buộc tội. Thợ thuyền cúi đầu.
+Âm: Gió đập cờ. Rổ rơi.
+Shot: XWS nhìn từ gò; CU rổ cơm đổ; MCU Khoan bước tới một bước
+ĐÁM ĐÔNG: Bảo là cố ý. Bảo là chần chừ. Bảo là ma nó nghe lời quan ấy.
+Khoan: Ma là do tôi. Cụ ơi, ma là do tôi nói ra.
+Cụ Sần: Mày nói bây giờ thì chết thêm một làng.
+### 18 | Mười lăm trừ mười bốn | Nhà bà Ngải | trưa | 110s | một hạt đậu cuối trên nong
+Ý: Tranh cãi đạo đức. Bà Ngải sẵn sàng ra thú.
+Hình: Trên nong chỉ còn một hạt đậu. Khoan muốn khai, cả nhà im. Bà Ngải buộc khăn, xỏ dép, chuẩn bị đi. Vừng ôm chân bà.
+Âm: Không nhạc. Tiếng dép.
+Shot: ECU hạt đậu; MCU bà Ngải; MS cả nhà
+Bà Ngải: Còn ai dưới ấy?
+Vừng: Còn cụ tổ. Cụ nằm sâu nhất.
+Bà Ngải: Cụ nằm một mình mấy trăm năm quen rồi. Còn quan kia có vợ đang đứng chờ. Đi, tôi với anh đi khai.
+### 19 | Chạy | Đường đất lên thành | chiều | 105s | hai cái bóng dài đuổi theo mặt trời
+Ý: Hai người chạy tới để nhận tội.
+Hình: Bà già và anh thợ chạy ngược dòng đá đang kéo lên. Người, trâu, bi đá chắn hết lối. Cai Bưởng nhìn thấy, lần đầu bỏ roi, giơ tay chặn cả đoàn kéo cho họ qua.
+Âm: Thở, đá nghiến, rồi đột ngột im khi đoàn kéo dừng.
+Shot: LOW chân chạy giữa bi đá; WS đoàn kéo dừng; MCU cai Bưởng
+Cai Bưởng: Dừng! Dừng hết lại! Cho người ta qua!
+ĐÁM ĐÔNG: Dừng thì chậm hạn, ông cai!
+Cai Bưởng: Chậm thì tôi chịu. Mà... tôi có bao giờ chịu cái gì đâu, để tôi thử một lần.
+### 20 | Đã khép | Tường phía đông | hoàng hôn | 120s | phiến đá cuối cùng khớp vào, tối
+Ý: Đến nơi thì đã muộn. Chỉ thấy tường liền.
+Hình: Họ tới thì đoạn tường đã xây liền, đá mới ướt nước. Không ai nói. Hàng lính quay lưng. Ở chân tường có cái mũ vải xanh. Khoan đặt tay lên đá, đá còn ấm nắng.
+Âm: Tiếng đá cuối cùng khớp vào nhau, trầm và gọn. Sau đó không còn gì.
+Shot: XWS tường liền; CU mũ vải xanh; ECU bàn tay Khoan trên đá
+Bà Ngải: Mở ra. Các ông mở ra! Người đào là tôi!
+ĐÁM ĐÔNG: Bà cụ về đi. Tường đứng rồi. Trên không cần biết vì sao nữa.
+### 21 | Phiến đá dưới gốc gạo | Chân tường | đêm ấy và nhiều đêm | 120s | mưa đọng trong lòng đá lõm
+Ý: Người vợ và phiến đá. Truyền thuyết sinh ra từ nỗi đau thật.
+Hình: Chỉ thấy bóng lưng người vợ bên phiến đá, hai bàn tay đặt lên đá, đêm nối đêm. Hoa gạo rơi rồi hết. Một sáng bóng bà không còn. Trên đá có những vết lõm, đọng nước, soi trời.
+Âm: Khúc ma đêm trở lại, lần này là tiếng khóc thật, rất nhỏ, rồi gió.
+Shot: XWS bóng lưng bên tường; TIMELAPSE hoa gạo rơi; ECU nước trong lòng đá lõm
+Vừng: Bà ơi, đêm nay ai khóc đấy? Mình có ra đâu.
+Bà Ngải: Lần này không phải mình.
+### 22 | Con ma thật thà | Lều thợ | mấy hôm sau | 110s | ngọn đèn hạ xuống
+Ý: Khoan nói sự thật với thợ, họ chọn nghe câu chuyện khác.
+Hình: Khoan đứng giữa lều kể hết. Người ta nghe, gật, rồi một người thêm vào chi tiết ma. Câu chuyện đã không còn là của anh.
+Âm: Đèn, mưa. Lời kể bị kéo đi như bè.
+Shot: MS Khoan giữa vòng thợ; Chuỗi CU gương mặt; MCU cụ Sần
+Khoan: Không có ma. Là dân làng dời mộ. Tôi bịa ra ma.
+ĐÁM ĐÔNG: Ừ. Con ma nó cũng dặn anh nói thế chứ gì.
+Khoan: Tôi nói thật mà!
+Cụ Sần: Thật thì ai chịu nổi. Người ta thích ma hơn. Ma thì không ai phải nhận.
+### 23 | Tên trên gạch | Lò gạch bên sông | cuối xuân | 105s | dấu ấn chìm vào đất ướt
+Ý: Gạch các làng khắc tên làng. Khoan tìm chỗ cho một cái tên không được phép khắc.
+Hình: Gạch từ hơn trăm làng xếp hàng, làng nào khắc tên làng nấy. Khoan ấn vào viên gạch của An Tôn một dấu nhỏ hình cái mũ. Bà Ngải nhìn, gật. Bà đặt lên trên gò mới một hòn đá không tên, cạnh các cụ nhà mình.
+Âm: Con dấu ấn đất. Khúc chèo đưa linh.
+Shot: Chuỗi ECU tên làng trên gạch; CU dấu mũ; WS gò mộ mới, có một chỗ thêm
+Bà Ngải: Ông ấy không phải người làng. Cứ nằm với các cụ nhà tôi, các cụ thương người lạ.
+Khoan: Dưới này có ai đâu bà.
+Bà Ngải: Có tên là có người.
+### 24 | Tường còn đứng | Tường phía đông | nhiều đời sau, chiều | 135s | trẻ con áp tai vào đá, tối dần
+Ý: Tường đứng sáu trăm năm. Câu chuyện người ta kể khác, nhưng tay vẫn đặt lên phiến đá.
+Hình: Lúa xanh trong lòng thành. Phiến đá lõm trong ngôi đền nhỏ, khói hương. Khoan già dắt cháu, rồi hình cháu tan thành trẻ con đời khác, áp tai vào tường. Dưới móng, sâu nhất, một ngôi mộ còn lại không ai biết.
+Âm: Gió, sáo diều. Trong đá có một tiếng ngân rất trầm.
+Shot: WS tường và lúa; ECU phiến đá lõm; MCU trẻ áp tai; XWS thành giữa đồng
+Vừng: Hồi bé tôi có quen mấy con ma ở đây.
+ĐÁM ĐÔNG: Ma thật hả ông?
+Vừng: Ma làng. Hiền. Chỉ tội nhát, không dám nói thật cho kịp.
+KỂ: Người ta vẫn kể rằng tường đổ vì oan, đá lõm vì khóc. Vế sau thì tôi tin.

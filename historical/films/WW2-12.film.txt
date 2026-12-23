@@ -1,0 +1,242 @@
+# WW2-12 | Người đọc báo ở rừng cao su
+@logline: Giữa rừng Amazon, mỗi tháng một lần những người lính cao su đi bộ cả ngày để nghe Raimundo đọc báo về cuộc chiến họ đang nuôi, và người phụ nữ mới tới là người đầu tiên thấy anh cầm tờ báo ngược.
+@period: Năm 1943 đến tháng Chín 1946, vĩ thanh năm 1989
+@place: Một kho hàng bên sông trong rừng Amazon, Brazil
+@premise: Hàng chục nghìn người nghèo vùng đông bắc Brazil được tuyển vào rừng lấy mủ cao su cho chiến tranh. Họ gọi mình là lính, ở trong rừng nhiều năm, nợ kho hàng, sống nhờ một buổi đọc báo mỗi tháng. Raimundo đọc hay tới mức có người đi hai ngày đường tới nghe.
+@conflict: Iracema, vợ một người lấy mủ đã mất tích, tới tìm chồng và ở lại vì không trả nổi tiền đò. Cô biết chữ. Cô thấy tờ báo cầm ngược. Nói ra thì mọi người mất thứ duy nhất giữ họ đứng dậy buổi sáng. Không nói thì cô thành người thứ hai nói dối.
+@twist: Raimundo không biết chữ, mọi tin tức ba năm nay do anh bịa. Tờ báo thật trong tay anh nói chiến tranh đã hết từ hơn một năm trước. Đau hơn nữa, ông chủ kho biết chữ, biết cả hai chuyện, và vẫn đưa báo cho anh đọc mỗi tháng, vì còn chiến tranh thì còn người lấy mủ.
+@theme: Một lời bịa để người ta sống được, rơi vào tay người khác thì thành cái cũi.
+@fiction: Có thật: cuộc tuyển mộ lính cao su từ năm 1943, cảnh nợ kho hàng không trả nổi, việc nhiều người bị bỏ mặc và không hay tin chiến tranh đã hết, khoản trợ cấp năm 1989. Hư cấu: kho hàng Boa Hora, Raimundo, Iracema, Gaspar, mọi buổi đọc báo và mọi bản tin. Số người được tuyển và số người chết chênh nhau nhiều giữa các nguồn nên phim không đọc số.
+@char: Raimundo | lính cao su kiêm người đọc báo, 30 tuổi | cao lêu nghêu, áo sơ mi trắng duy nhất chỉ mặc hôm đọc báo, tay múa khi nói | nam, giọng vang, biết ngắt đúng chỗ
+@char: Iracema | người mới tới, 28 tuổi | váy đi đường, giày nam quá rộng, vali buộc dây | nữ, điềm tĩnh, sắc
+@char: Tião | người lấy mủ già nhất, 59 tuổi | lưng cong, mũ lá, ống điếu không thuốc | nam già, hóm, ho
+@char: Nonato | lính cao su trẻ nhất, 17 tuổi | tai vểnh, đầu gối sẹo, cười dễ | nam trẻ, tin mọi thứ
+@char: Ông Gaspar | chủ kho hàng, 50 tuổi | kính gọng vàng, sổ nợ to như cánh cửa, quạt lá | nam, ngọt, không vội
+@char: Người lái đò | chở hàng trên sông, 45 tuổi | vai cháy nắng, thuyền máy cũ, huýt sáo | nam, thờ ơ
+@source: S1 | Os soldados da borracha | Que República é Essa, Arquivo Nacional | http://querepublicaeessa.an.gov.br/index.php/que-republica-e-essa/assuntos/temas/78-secoes-anteriores/67-surpresa/349-os-soldados-da-borracha | cuộc tuyển mộ 1943 đến 1945, khoảng 60 nghìn người
+@source: S2 | Selecionar, cuidar e encaminhar: os médicos na Batalha da Borracha | Boletim do Museu Paraense Emílio Goeldi, SciELO | https://www.scielo.br/j/bgoeldi/a/s7FFvyd59mcTHMLpx5bZ6MB/?lang=pt | bị bỏ mặc khi chiến tranh gần hết, nợ kho hàng không trả nổi
+@source: S3 | Trabalhadores da Borracha (1943-1945) | Universidade Federal do Paraná | https://acervodigital.ufpr.br/xmlui/bitstream/handle/1884/85552/R%20-%20E%20-%20JOAO%20BOTELHO%20LEAO%20PARDAUIL.pdf?isAllowed=y&sequence=1 | người lính cao su không hay tin chiến tranh kết thúc, vòng nợ
+@source: S4 | AGU confirma impossibilidade de indenização a descendentes de soldados da borracha | Advocacia-Geral da União | https://www.gov.br/agu/pt-br/comunicacao/noticias/agu-confirma-impossibilidade-de-indenizacao-a-descendentes-de-soldados-da-borracha-falecidos-antes-da-criacao-do-beneficio | trợ cấp năm 1989, khoản bồi thường năm 2014
+@source: S5 | The Amazon's Greatest Generation? A Forgotten History of World War II | Americas Quarterly | https://www.americasquarterly.org/fulltextarticle/the-amazons-greatest-generation-a-forgotten-history-of-world-war-ii | con số tuyển mộ khác, khoảng 34 nghìn người
+@source: S6 | Os Soldados da Borracha: a migração de trabalhadores cearenses para a Amazônia | Universidade Católica de Pernambuco | https://periodicos.unicap.br/historia/article/download/1410/1339 | số người chết không chắc chắn
+@fact: Từ năm 1943 tới 1945 Brazil tuyển hàng chục nghìn người vào rừng Amazon lấy mủ cao su; các nguồn nêu từ khoảng 34 nghìn tới khoảng 60 nghìn. | S1, S5
+@fact: Khi chiến tranh sắp hết, họ bị bỏ mặc, nhiều người mắc kẹt vì món nợ với kho hàng. | S2
+@fact: Có những người lính cao su không được biết chiến tranh đã kết thúc, chỉ nghe tin truyền miệng mơ hồ. | S3
+@fact: Số người chết trong rừng cho tới nay vẫn không có con số chắc chắn. | S6
+@fact: Mãi năm 1989 nhà nước Brazil mới có khoản trợ cấp trọn đời cho họ, và năm 2014 thêm một khoản bồi thường một lần. | S4
+@need: CHR | Người đọc báo cao lêu nghêu áo trắng
+@need: CHR | Người lấy mủ già lưng cong, ống điếu rỗng
+@need: CHR | Chủ kho kính vàng, sổ nợ khổng lồ
+@need: MOT | Đọc báo như diễn trò, tay múa thành thuyền, thành máy bay
+@need: MOT | Đi rừng tiếp tục dáng cúi, tay dò đường
+@need: BG | Kho hàng nhà sàn bên sông, đèn dầu, võng
+@need: BG | Rừng cao su trước bình minh, sương và đốm đèn đội đầu
+@need: PRP | Tờ báo ngả vàng cầm ngược
+@need: PRP | Sổ nợ khổ lớn, cân tạ, quả cầu cao su đen
+@need: CAM | Đảo khung hình lộn ngược theo tờ báo
+@need: VFX | Bản tin bịa diễn bằng hình cắt giấy báo
+@need: SFX | Rừng đêm, mưa trên mái lá, máy đò
+@need: MUS | Đàn viola và trống lục lạc vùng đông bắc Brazil
+## HỒI 1 | Tin tháng này | Người đọc báo giỏi nhất con sông
+### 1 | Đi nghe báo | Rừng cao su | năm 1943, trước bình minh | 95s | đốm đèn nối thành sông
+Ý: Trong tối, từng đốm đèn đội đầu đi về một phía. Ta tưởng ra trận. Họ đi nghe báo.
+Hình: Rừng xanh đen, đèn đi thành hàng, võng cuộn trên vai, mỗi người một quả cầu cao su đen.
+Âm: Bước chân, côn trùng, ai đó hát nho nhỏ.
+Shot: WS đốm đèn trong rừng; CU quả cầu cao su; MCU Nonato
+Nonato: Tháng này mình thắng chưa bác?
+Tião: Đi nhanh lên thì còn kịp thắng.
+### 2 | Áo trắng | Kho hàng Boa Hora | trưa Chủ nhật | 110s | tờ báo mở tung
+Ý: Raimundo mặc áo trắng, leo lên thùng, mở báo. Cả kho nín. Anh đọc như hát. Bản tin hiện ra thành hình cắt giấy.
+Hình: Những hình nhân giấy báo nhảy ra khỏi trang: một chiếc máy bay lăn bánh bằng mủ của Tião.
+Âm: Viola. Giấy sột soạt thành cánh quạt.
+Shot: LOW ANGLE Raimundo trên thùng; VFX hình cắt giấy; WS khán giả há miệng
+Raimundo: "Tin từ biển lớn. Một chiếc máy bay hỏng bánh. Phi công gọi về: cho tôi xin cái bánh nào của Tião làm ấy!"
+Tião: Bánh nào của tôi?
+Raimundo: "Cái có mùi thuốc lá."
+Tião: Đúng là của tôi rồi.
+### 3 | Đi làm lính | Ga tàu vùng đông bắc | hồi tưởng, đầu năm 1943 | 95s | áp phích dán lên mặt khung
+Ý: Raimundo và những người khác đăng ký. Áp phích hứa hẹn. Người ta bảo ký, anh vẽ một con chim. Không ai để ý.
+Hình: Hạn hán, đất nứt. Áp phích rừng xanh tươi. Dòng ký tên có một con chim nhỏ.
+Âm: Loa phóng thanh. Bút.
+Shot: WS ga và đất nứt; CU áp phích; ECU con chim trên dòng ký
+ĐÁM ĐÔNG: Anh ký gì thế này?
+Raimundo: Tên tôi viết kiểu cổ.
+### 4 | Sổ nợ | Kho hàng Boa Hora | 1943 | 95s | trang sổ lật như cánh cửa
+Ý: Ông Gaspar cân mủ, trừ tiền dao, tiền võng, tiền gạo, tiền thuyền chở tới đây. Làm xong một năm, còn nợ nhiều hơn lúc tới.
+Hình: Cuốn sổ to như cánh cửa. Người ký bằng ngón cái. Ông Gaspar thổi mực rất dịu dàng.
+Âm: Cân kêu. Lật trang.
+Shot: CU quả cân; ECU dấu ngón cái; MCU Ông Gaspar
+Nonato: Cháu còn nợ bao nhiêu ạ?
+Ông Gaspar: Ít thôi. Hết chiến tranh là hết nợ.
+Nonato: Thế bao giờ hết?
+Ông Gaspar: Hỏi người đọc báo ấy.
+### 5 | Tin riêng | Mái kho | đêm | 95s | mưa kéo màn
+Ý: Sau buổi đọc, từng người xin Raimundo tìm trong báo tin cho riêng mình. Anh tìm được cho tất cả. Với Tião anh đọc: vùng quê bác đã có mưa.
+Hình: Hàng người đợi như đợi xưng tội. Tờ báo mỗi lúc một rách.
+Âm: Mưa trên mái lá. Giọng rất nhỏ.
+Shot: WS hàng người; MS Raimundo và Tião; CU ngón tay dò theo dòng chữ
+Tião: Mưa to không?
+Raimundo: "Mưa vừa đủ. Bà vợ ông Tião đã trồng đậu."
+Tião: Báo mà cũng biết bà ấy à.
+Raimundo: Báo to mà bác.
+### 6 | Bí mật dưới võng | Lán của Raimundo | đêm | 85s | trang báo úp lên mặt
+Ý: Một mình, Raimundo tập trước. Anh nhìn các bức ảnh trong báo rồi đoán. Ta thấy anh giỏi tới đâu và chưa hiểu hết vì sao anh sợ.
+Hình: Trên báo ảnh một ông đội mũ cười. Anh bắt chước nụ cười, thử ba giọng cho nó.
+Âm: Rừng đêm. Ba giọng một người.
+Shot: ECU ảnh ông đội mũ; MS Raimundo thử giọng; CU ánh mắt mệt
+Raimundo: Ông này... thắng rồi.
+Raimundo: Không. Ông này buồn vì nhớ mẹ.
+### 7 | Hai năm sau | Kho hàng Boa Hora | 1945 | 90s | nhiều chiếc mũ hơn trên móc, không có người lấy
+Ý: Buổi đọc báo vẫn đều. Chỗ ngồi thưa đi. Mũ của những người không tới nữa vẫn treo trên móc. Raimundo đọc cả tin cho những chiếc mũ.
+Hình: Dãy móc treo mũ dài hơn dãy người.
+Âm: Lục lạc trống khẽ mỗi tên người.
+Shot: WS dãy mũ; MCU Raimundo; CU một chiếc mũ khẽ lay
+Raimundo: "Anh Chico rẽ sang nhánh sông khác, đất tốt hơn. Anh nhắn: giữ hộ cái mũ."
+Nonato: Tháng này nhiều người rẽ thế anh.
+### 8 | Người xuống đò | Bến kho | tháng Sáu 1946 | 105s | vali buộc dây đặt lên ván
+Ý: Iracema xuống đò với đôi giày của chồng. Cô hỏi Chico. Cả kho nhìn lên cái móc mũ. Người lái đò quay thuyền đi, tiền khứ hồi đã hết.
+Hình: Giày nam quá rộng, đi tới bên cái mũ, vừa một bộ.
+Âm: Máy đò xa dần.
+Shot: WS bến sông; CU đôi giày và cái mũ; MCU Iracema
+Iracema: Chồng tôi viết thư là làm ở đây. Chico, cao, hay sai chính tả.
+Nonato: Báo bảo anh ấy sang nhánh sông khác ạ.
+Iracema: Báo nào?
+## HỒI 2 | Tờ báo ngược | Người thứ hai biết
+### 9 | Buổi đọc thứ ba mươi mấy | Kho hàng Boa Hora | Chủ nhật tháng Bảy 1946 | 120s | khung hình lật ngược
+Ý: Raimundo lên thùng, mở báo. Từ dưới, Iracema thấy hàng chữ lộn đầu xuống đất. Không ai khác thấy lạ.
+Hình: Máy chậm rãi xoay ngược theo tờ báo. Hình nhân giấy vẫn nhảy, nhưng mất trọng lực. Tựa đề báo có ngày tháng: 8 tháng Năm 1945.
+Âm: Giọng Raimundo vang. Rồi như chìm dưới nước.
+Shot: POV Iracema; CAM đảo khung theo tờ báo; ECU dòng ngày tháng
+Raimundo: "Trận lớn sắp mở. Tướng quân nói: chỉ thiếu cao su."
+Tião: Lại thiếu!
+Iracema: Anh ấy cầm...
+Nonato: Suỵt chị. Tới đoạn hay.
+### 10 | Tựa đề | Bến kho | đêm | 105s | trang báo xuôi lại dưới trăng
+Ý: Iracema mượn tờ báo để gói đồ. Cô đọc xuôi dưới trăng. Chiến tranh ở châu Âu kết thúc. Tờ báo cũ hơn một năm. Ngoài kia người ta vẫn dậy từ hai giờ sáng để cứu máy bay.
+Hình: Chữ to, đám đông trên ảnh đang ôm nhau cười. Đốm đèn trong rừng bắt đầu một ngày làm việc.
+Âm: Sông. Dao cạo vỏ cây từ xa.
+Shot: ECU tựa đề báo; MCU Iracema; WS đốm đèn trong rừng
+Iracema: "Hòa bình."
+Iracema: Trời ơi. Hòa bình từ năm ngoái.
+### 11 | Hỏi riêng | Lán của Raimundo | sáng | 125s | tờ báo xoay giữa hai bàn tay
+Ý: Cô không tố anh. Cô đưa tờ báo, nhờ anh đọc cho nghe đúng dòng tựa đề. Raimundo đọc rất hay, và sai từng chữ. Rồi anh thấy mắt cô.
+Hình: Tay cô nhẹ nhàng xoay tờ báo lại một trăm tám mươi độ. Anh nhìn tờ báo xuôi và lần đầu thấy mình xấu hổ.
+Âm: Giấy xoay. Rừng im hẳn.
+Shot: MS hai người; ECU tờ báo xoay; MCU Raimundo
+Raimundo: "Tướng quân cảm ơn..."
+Iracema: Xoay lại đi anh.
+Raimundo: Chị biết từ bao giờ?
+Iracema: Từ lúc ông tướng của anh lộn đầu.
+### 12 | Vì sao | Lán của Raimundo | tiếp theo | 115s | mũ lá đặt giữa hai người
+Ý: Raimundo kể. Tháng đầu có người nằm xuống không chịu dậy. Anh nhặt tờ báo gói cá, bịa một tin, người ấy dậy. Rồi tháng sau người ta tới hai người, tháng sau mười.
+Hình: Hồi tưởng: người nằm võng mở mắt ra vì một hình nhân giấy.
+Âm: Viola một dây.
+Shot: INSERT người nằm võng; MCU Raimundo; MCU Iracema
+Raimundo: Tôi đâu có định nói dối. Tôi định cho anh ấy ăn cháo.
+Iracema: Còn Chico?
+Raimundo: Anh ấy sốt. Mười một hôm. Mũ thì tôi treo lên.
+Iracema: Sang nhánh sông khác.
+Raimundo: Đất tốt hơn. Tôi nghĩ thế thật.
+### 13 | Nói cho anh nghe | Bên gốc cao su | tiếp theo | 110s | mủ trắng rơi từng giọt
+Ý: Đến lượt cô phải nói: hết chiến tranh rồi. Raimundo ngồi xuống đất. Anh đếm bằng ngón tay những người mất sau tháng Năm 1945. Anh vẫn đọc cho họ nghe tới tháng cuối.
+Hình: Ngón tay giơ, hết một bàn, sang bàn kia.
+Âm: Mủ rơi vào cốc thiếc.
+Shot: ECU cốc mủ; CU ngón tay đếm; MCU Raimundo
+Raimundo: Hết... là hết hẳn?
+Iracema: Hơn một năm.
+Raimundo: Tháng trước tôi vừa mở một trận lớn.
+### 14 | Tháng im lặng | Rừng cao su | tháng Bảy 1946 | 100s | bình minh lặp lại nhiều lần
+Ý: Cả hai đều không nói. Raimundo sợ họ gục. Iracema giận mình vì hiểu nỗi sợ đó. Cô dạy anh chữ cái đầu tiên bằng vết dao trên vỏ cây.
+Hình: Mỗi thân cây một chữ. Mủ trắng chảy theo nét, chữ tự sáng lên.
+Âm: Dao rất nhẹ. Tên chữ cái.
+Shot: CU mủ chảy thành chữ; MS hai người đi rừng; MCU Iracema
+Iracema: Chữ này đứng một chân.
+Raimundo: Như con cò.
+Iracema: Hôm nào phải nói với họ.
+Raimundo: Hôm nào tôi đọc được thật đã.
+### 15 | Kính gọng vàng | Kho hàng Boa Hora | tháng Tám 1946 | 125s | hai tròng kính phản chiếu chữ xuôi
+Ý: Iracema vào kho mua muối. Ông Gaspar đang đọc báo. Báo mới, tháng trước. Ông gấp lại, lấy một tờ cũ từ ngăn kéo đầy báo cũ, dặn đem cho người đọc báo.
+Hình: Ngăn kéo: ba năm báo xếp theo thứ tự. Ông luôn đưa tờ cũ, có ảnh lính. Kính ông phản chiếu dòng chữ xuôi.
+Âm: Quạt lá. Khóa ngăn kéo.
+Shot: ECU báo phản chiếu trên kính; CU ngăn kéo; MCU Ông Gaspar
+Ông Gaspar: Cô biết chữ à? Quý quá. Ở đây ít người cần.
+Iracema: Ông biết anh ấy cầm ngược.
+Ông Gaspar: Từ tháng đầu. Giọng hay thế, xoay lại làm gì.
+Ông Gaspar: Tôi có nói dối ai đâu. Tôi chỉ bán muối.
+### 16 | Người sốt | Lán của Nonato | đêm | 115s | bàn tay buông khỏi mép võng, rồi nắm lại
+Ý: Nonato lên cơn sốt, xin nghe tin. Raimundo tới với tờ báo. Iracema đứng ở cửa. Anh mở miệng định bịa, nhìn cô, rồi bịa. Cô không ngăn.
+Hình: Hình nhân giấy cuối cùng, nhỏ và run, nhảy trên ngực áo Nonato.
+Âm: Hơi thở nóng. Viola rất nhỏ.
+Shot: ECU hình nhân giấy trên ngực; MCU Raimundo; MCU Iracema ở cửa
+Nonato: Tháng này... thắng chưa anh?
+Raimundo: "Tin mới nhất. Đang chờ một người tên Nonato. Chưa có anh ấy thì chưa ai được về."
+Nonato: Thế thì... để mai cháu dậy.
+### 17 | Tião hỏi | Mái kho | đêm trước buổi đọc | 110s | ống điếu rỗng gõ xuống ván
+Ý: Tião gọi hai người ra. Ông bảo ông không ngốc: quê ông hạn, làm gì có tháng nào mưa cả ba mươi tháng liền. Ông muốn hỏi một câu và muốn nghe thật.
+Hình: Ba người, một ngọn đèn. Ống điếu không thuốc chuyền tay.
+Âm: Ếch. Mưa sắp tới.
+Shot: WS ba người bên sông; CU ống điếu; MCU Tião
+Tião: Tôi biết cậu bịa chuyện bà nhà tôi. Tôi trả công cậu bằng cách tin.
+Tião: Giờ tôi hỏi. Có gì ngoài kia mà tôi nên biết không?
+Raimundo: Mai cháu đọc. Mai cháu đọc thật.
+## HỒI 3 | Bản tin thật | Xoay tờ báo lại
+### 18 | Buổi đọc cuối | Kho hàng Boa Hora | Chủ nhật tháng Tám 1946 | 150s | tờ báo xoay một trăm tám mươi độ
+Ý: Raimundo lên thùng, mặc áo trắng. Anh mở báo ngược, dừng, rồi xoay lại trước mặt mọi người. Anh đánh vần được đúng một chữ. Rồi anh kể hết.
+Hình: Không hình nhân giấy nào nhảy ra. Chỉ có tờ báo và một người gầy.
+Âm: Không nhạc. Anh đánh vần như trẻ con.
+Shot: MCU Raimundo; ECU tờ báo xoay; WS khán giả; ECU chữ Hòa bình
+Raimundo: H... o... a... Hòa. Bình.
+Raimundo: Tờ này của tháng Năm năm ngoái. Tôi không biết đọc. Tôi chưa bao giờ biết đọc.
+Raimundo: Chiến tranh hết rồi. Bác Tião, cái máy bay của bác, không có đâu.
+Nonato: Thế còn... cái bánh xe?
+### 19 | Im | Kho hàng Boa Hora | tiếp theo | 130s | dãy mũ trên móc lay theo gió
+Ý: Không ai đánh anh. Có người đi ra sông. Có người ngồi cười. Một người hỏi nhỏ: em tôi mất tháng Mười, vậy là mất cho cái gì. Raimundo không có câu nào để đọc.
+Hình: Dãy mũ. Người ấy lấy một chiếc xuống, đội lên đầu mình.
+Âm: Sông. Ván kêu dưới từng người bỏ đi.
+Shot: WS kho vơi người; CU mũ được lấy xuống; MCU Raimundo
+ĐÁM ĐÔNG: Em tôi mất tháng Mười.
+ĐÁM ĐÔNG: Cậu đọc hôm ấy, nó nằm nghe, nó cười.
+Raimundo: Tôi biết. Tôi nhớ tin hôm ấy.
+### 20 | Đọc sổ | Kho hàng Boa Hora | tối | 135s | sổ nợ mở như cánh cửa
+Ý: Ông Gaspar bảo hết chiến tranh nhưng nợ còn. Iracema bước tới, xoay cuốn sổ về phía mình, đọc to. Cái võng bị tính bốn lần. Tiền đò của những chiếc mũ vẫn chạy.
+Hình: Ngón tay cô đi dọc cột số, xuôi chiều. Từng người đứng dậy khi nghe tên mình.
+Âm: Giọng Iracema đều, không diễn. Khán giả nín như xưa.
+Shot: ECU cột số; WS người đứng dậy từng người; MCU Ông Gaspar tháo kính
+Iracema: "Tião. Dao, một. Dao, một. Dao, một." Bác có mấy con dao?
+Tião: Một. Nó cùn từ năm ngoái.
+Iracema: "Chico. Gạo tháng Bảy." Anh ấy ăn gạo tháng Bảy ở đâu, ông Gaspar?
+Ông Gaspar: Cô đọc nhanh quá.
+Raimundo: Đọc hay hơn tôi.
+### 21 | Trả bằng gì | Bến kho | rạng sáng | 110s | những quả cầu cao su lăn xuống ván
+Ý: Họ không đánh, không đốt. Họ xếp những quả cầu cao su trước cửa kho, đủ phần mỗi người tự cân, rồi xuống thuyền. Người lái đò hỏi ai trả tiền. Raimundo cởi áo trắng.
+Hình: Cầu cao su đen xếp thành hàng rào trước cửa. Ông Gaspar ở trong, quạt lá, không ra.
+Âm: Cao su lăn trên ván. Máy đò nổ.
+Shot: WS hàng cầu cao su; CU áo trắng trao tay; MCU Người lái đò
+Người lái đò: Chở về đâu?
+Tião: Về chỗ mưa vừa đủ.
+### 22 | Trên sông | Lòng sông Amazon | tháng Chín 1946 | 120s | bờ rừng lùi thành vệt mực
+Ý: Mười chín ngày trên sông. Tối nào cũng có người sốt, có người im. Rồi Nonato hỏi: anh Raimundo, có tin gì không. Không ai cười. Tião gật đầu: bịa đi, lần này ai cũng biết rồi.
+Hình: Raimundo giơ tay không, không có báo. Hình nhân nhảy ra từ ánh lửa.
+Âm: Máy đò. Viola và lục lạc trở lại.
+Shot: WS thuyền trong đêm; VFX hình nhân từ lửa; MCU Iracema cười
+Raimundo: "Tin sông. Có một chiếc thuyền chở toàn lính. Không ai bắn ai bao giờ."
+Nonato: Thắng không?
+Raimundo: "Đang về."
+### 23 | Đọc biển | Bến thành phố | tháng Chín 1946 | 105s | chữ trên các biển hiệu hiện từng con
+Ý: Thuyền cập phố. Không ai đón. Người ta không biết họ là lính gì. Raimundo đứng giữa đường, đánh vần từng biển hiệu to như hát, người đi đường né.
+Hình: Biển hiệu, áp phích tuyển quân cũ rách một nửa. Iracema đi giày của Chico, đội mũ của Chico.
+Âm: Phố. Từng âm tiết.
+Shot: MS Raimundo đọc biển; ECU áp phích rách; MCU Iracema
+Raimundo: Bánh... mì. Giày... dép. Cấm... câu cá.
+Iracema: Đọc đúng rồi đấy.
+Raimundo: Thật mà nhạt nhỉ.
+### 24 | Áo trắng mới | Văn phòng trợ cấp | 1989 | 150s | tờ báo xoay lần cuối, đúng chiều
+Ý: Bốn mươi ba năm sau. Người già xếp hàng xin trợ cấp, phải chứng minh mình từng là lính cao su. Phần đông không biết chữ. Một ông lão cao lêu nghêu áo trắng ngồi ở đầu hàng, đọc giấy tờ hộ từng người, và chỉ đọc đúng những gì có ghi.
+Hình: Hàng người giống hệt hàng người dưới mái kho ngày xưa. Có người chìa tờ đơn ngược. Ông nhẹ nhàng xoay lại.
+Âm: Quạt trần. Viola.
+Shot: WS hàng người già; ECU tờ đơn xoay xuôi; MCU Raimundo già
+ĐÁM ĐÔNG: Nó ghi gì hả ông?
+Raimundo: Ghi là bác phải có hai người làm chứng.
+ĐÁM ĐÔNG: Chết hết rồi còn đâu.
+Raimundo: Còn tôi. Nhưng tôi nghe bảo ông đọc báo bên nhánh ấy đọc sai hết.
+ĐÁM ĐÔNG: Ừ. Mà tôi dậy được là nhờ ông ấy.

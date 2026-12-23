@@ -1,0 +1,257 @@
+# CQ-05 | Nghìn vàng một chữ
+@logline: Tướng quốc treo sách ở cửa chợ, ai sửa được một chữ thì thưởng nghìn vàng. Cậu chép thư thuê thấy đúng một chữ sai, và là người duy nhất không muốn ai sửa nó.
+@period: Khoảng 239 TCN
+@place: Cửa chợ Hàm Dương, kinh đô nước Tần
+@premise: Cả kinh thành kéo đến soi sách. Nông dân, nhạc công, người bán thịt ai cũng thấy có chỗ sai, và ai cũng khuyên nhau đừng nói.
+@conflict: Tích chỉ cần đưa ngón tay lên là đổi đời. Nhưng chỉ ra chữ sai thì người chép chữ ấy mất chỗ đứng, có khi mất cả tự do.
+@twist: Chữ ấy sai có chủ ý. Nó là chữ thay để tránh tên cha mà chỉ một nhà dùng. Người chị thất lạc đã mượn cuốn sách được cả nước đọc để viết thư cho đúng một người.
+@theme: Có những chữ chỉ sai với cả thiên hạ, còn đúng với một nhà.
+@fiction: Có thật: Lã Bất Vi có ba nghìn khách, cho soạn bộ sách hơn hai mươi vạn chữ, bày ở cửa chợ Hàm Dương, treo nghìn vàng cho ai thêm bớt được một chữ, và tục tránh chữ trong tên người trên. Hư cấu: Tích, Miên, thầy Quách, lính Ngưu, bà Dần, Đốm, câu văn có chữ yên và mọi lời thoại. Tục tránh tên cha trong một nhà thường dân thời này là phỏng đoán của phim. Lã Bất Vi không xuất hiện.
+@char: Tích | người chép thư thuê ở cửa chợ, 19 tuổi | gầy nhom, bút cài sau tai, bàn gỗ đeo trước ngực, hay nheo mắt | nam trẻ, lém, giấu buồn
+@char: Miên | người xâu thẻ và chép chữ trong phủ, 24 tuổi, chị của Tích | tay quấn vải vì dây cứa, lưng thẳng, đi sát tường | nữ trẻ, nhỏ, chắc
+@char: Thầy Quách | môn khách coi việc treo sách, 48 tuổi | mũ cao hơn người khác nửa gang, tay áo lùng thùng, sợ gió | nam trung niên, văn hoa, hay hụt hơi
+@char: Lính Ngưu | lính gác hòm vàng, không biết chữ | to như cánh cổng, ngủ đứng được, ôm kích như ôm gối | nam trầm, ngây, tốt bụng
+@char: Bà Dần | bán bánh kê cạnh quầy Tích | tròn, khăn đỏ, đòn gánh luôn trên vai kể cả lúc ngồi | nữ lớn tuổi, nhanh miệng
+@char: Đốm | bé gái chạy vặt ở chợ, 9 tuổi | nhỏ, tàn nhang vẽ ba chấm, chạy bằng mũi chân | trẻ em, tinh ranh
+@source: S1 | Sử ký, quyển 85, Lã Bất Vi liệt truyện | Wikisource tiếng Trung | https://zh.wikisource.org/wiki/史記/卷085 | ba nghìn khách, hơn hai mươi vạn chữ, bày ở cửa chợ Hàm Dương, nghìn vàng cho ai thêm bớt một chữ
+@source: S2 | Lushi Chunqiu | Wikipedia | https://www.wikipedia.com/wiki/Lushi_Chunqiu | niên đại khoảng 239 TCN, thành ngữ một chữ nghìn vàng
+@source: S3 | Lushi Chunqiu | New World Encyclopedia | https://www.newworldencyclopedia.org/entry/Lushi_Chunqiu | nội dung và chuyện treo thưởng ở cổng thành
+@source: S4 | Tài liệu số 2962888, phần bàn về tránh chữ thời Tần (mới xem qua trích đoạn tìm kiếm) | Kho học liệu Đại học Leiden | https://scholarlypublications.universiteitleiden.nl/access/item%3A2962888/view | tránh chữ trong tên vua, tổ tiên, cha, thay bằng chữ khác
+@fact: Lã Bất Vi nuôi tới ba nghìn khách ăn trong nhà | S1
+@fact: Bộ sách hơn hai mươi vạn chữ, bày ở cửa chợ Hàm Dương, treo nghìn vàng bên trên | S1,S3
+@fact: Ai thêm hay bớt được một chữ thì được thưởng số vàng ấy | S1,S2
+@fact: Sách thường được định năm khoảng 239 TCN, từ chuyện này có thành ngữ một chữ nghìn vàng | S2
+@fact: Người xưa tránh viết chữ trong tên vua và cha ông bằng cách thay chữ khác | S4
+@need: CHR | Người chép thư thuê, bàn gỗ đeo ngực, bút cài tai
+@need: CHR | Môn khách mũ cao, bộ 8 dáng cãi nhau
+@need: CHR | Người chợ Hàm Dương, gánh hàng và khách mua
+@need: MOT | Đọc dò từng thẻ, ngón tay lướt không chạm
+@need: MOT | Đám đông giả vờ không quan tâm rồi cùng ngoái lại
+@need: BG | Cửa chợ Hàm Dương treo mành thẻ tre cao hai tầng
+@need: BG | Phòng xâu thẻ trong phủ, vách ngăn giấy cỏ
+@need: PRP | Mành thẻ tre khổng lồ có dây xâu
+@need: PRP | Hòm nghìn vàng có khóa đồng
+@need: SFX | Mành tre va gió, nghìn thẻ lách cách
+@need: MUS | Khúc hài chợ, phách tre và sáo ngắn
+@need: WPN | Kích nghi lễ của lính gác hòm, cán quấn vải
+@need: CAM | Đẩy máy từ mành thẻ khổng lồ vào một chữ
+@need: TPL | Mẫu cảnh nhiều người cùng thì thầm một bí mật
+## HỒI 1 | Cả chợ biết đọc | Sách treo lên, ai cũng thấy lỗi, không ai thấy gì.
+### 1 | Treo sách | Cửa chợ Hàm Dương | sáng sớm | 100s | mành thẻ buông như màn sân khấu
+Ý: Luật chơi được công bố, cả chợ nín thở.
+Hình: Mành thẻ tre khổng lồ thả xuống từ cổng chợ. Hòm vàng treo cao. Lính Ngưu đứng dưới, ngủ mở mắt. Bụi vàng trong nắng.
+Âm: Nghìn thẻ tre lách cách rồi im. Phách tre đánh một tiếng.
+Shot: XWS cổng chợ; LOW hòm vàng; MCU thầy Quách mở giọng
+Thầy Quách: Hai mươi vạn chữ! Trời đất, người, vật, xưa, nay, đủ cả!
+Thầy Quách: Ai thêm được một chữ, bớt được một chữ, hòm vàng này là của người ấy!
+Bà Dần: Thế ai không biết chữ thì được xem không?
+Thầy Quách: ... Được xem.
+### 2 | Bình yên | Quầy chép thư của Tích | cùng sáng | 85s | bút chấm mực, giọt rơi
+Ý: Gặp Tích qua một tật nhỏ khi viết.
+Hình: Tích viết thư thuê cho một bà mẹ. Bà bảo viết chữ an, cậu viết chữ khác. Bà Dần xen vào, quen lắm rồi.
+Âm: Bút trên gỗ, chợ ồn.
+Shot: ECU ngòi bút dừng rồi viết; MS Tích và khách; MCU bà Dần nhai bánh
+ĐÁM ĐÔNG: Cậu viết cho tôi, ở nhà vẫn bình an.
+Tích: Vẫn bình yên. Rồi.
+ĐÁM ĐÔNG: Tôi bảo chữ an cơ mà?
+Bà Dần: Kệ nó. Mười năm nay nó viết thế. Mỗi bận viết đúng là nó hắt hơi.
+### 3 | Ba nghìn thầy | Sân phủ tướng quốc | trưa | 85s | thẻ tre bay loạn rồi xếp hàng
+Ý: Phía sau cuốn sách là những người cãi nhau, và một người im lặng xâu thẻ.
+Hình: Môn khách mũ cao tranh công từng chương. Sau vách ngăn, đôi tay quấn vải của Miên luồn dây không ngừng.
+Âm: Cãi nhau như chim sẻ. Dây kéo sột soạt đều.
+Shot: WS sân đầy mũ cao; CU đôi tay Miên; MS thầy Quách bịt tai
+ĐÁM ĐÔNG: Chương nuôi tằm là của tôi! Chương ấy tôi chỉ mượn ông cái bút!
+Thầy Quách: Các thầy! Ngoài kia người ta tưởng sách do trời viết đấy, nhỏ tiếng thôi!
+Miên: Thưa thầy, hết dây.
+### 4 | Ai cũng thấy | Cửa chợ | mấy ngày liền | 105s | lời thì thầm chuyền thành vòng tròn
+Ý: Trò hài về nỗi sợ, ai cũng thấy lỗi trong phần mình rành.
+Hình: Người đọc hộ, người nghe. Lần lượt nông dân, nhạc công, người bán thịt giật mình, nhìn lính, rồi quay đi huýt sáo.
+Âm: Mỗi người một tiếng huýt sáo khác nhau, dần thành hòa tấu.
+Shot: Chuỗi MCU từng người giật mình; WS cả hàng người ngó lơ; CU mắt Đốm
+ĐÁM ĐÔNG: Gieo kê tháng ấy thì thối giống. ... Mà thôi, chữ đẹp nhỉ.
+Đốm: Bác ơi, sai à?
+ĐÁM ĐÔNG: Sai đâu. Bác nói cái giày của bác.
+Bà Dần: Cả chợ này ai cũng có đôi giày sai.
+### 5 | Tích ngẩng lên | Cửa chợ | chiều | 95s | mọi thẻ mờ đi, còn một thẻ
+Ý: Tích thấy chữ của mình trên tường thiên hạ.
+Hình: Tích đi qua, liếc vì tò mò. Bước chân chậm, dừng. Mành thẻ mờ hết, chỉ một thẻ rõ. Ta chỉ thấy mặt cậu, không thấy chữ.
+Âm: Chợ tắt dần, còn mỗi thẻ ấy gõ vào thẻ bên.
+Shot: Đẩy máy dài từ XWS vào MCU Tích; ECU đồng tử; WS người chợ bắt đầu để ý
+Đốm: Anh Tích. Anh Tích ơi, bánh rơi kìa.
+Tích: Ừ.
+Đốm: Rơi thật đấy. Em ăn nhé?
+Tích: Chữ này... sai rồi.
+### 6 | Bánh rơi thành tin | Khắp chợ | chiều tối | 80s | lời truyền theo dây đèn
+Ý: Câu lỡ miệng lan như lửa, thành cuộc cá.
+Hình: Đốm kể bà Dần, bà Dần kể người bán vịt. Đến cuối chợ câu chuyện đã thành Tích biết hai mươi chữ sai và biết bay.
+Âm: Phách tre nhanh dần.
+Shot: Chuỗi MS truyền miệng; CU que cá cược cắm vào khay cát; MCU Tích ngơ ngác
+Bà Dần: Tôi cá bánh cả tháng, thằng bé dám nói.
+ĐÁM ĐÔNG: Tôi cá con vịt, nó không dám. Vịt đang đẻ đấy nhé.
+Tích: Mọi người cá gì thế?
+Bà Dần: Không có gì. Cậu ngủ sớm đi, ngày kia dậy cho khỏe.
+### 7 | Mười lạng im lặng | Quầy của Tích | tối | 100s | túi vàng đặt lên bàn nhỏ
+Ý: Thầy Quách đến mua sự im lặng.
+Hình: Thầy Quách trùm khăn giả làm người thường nhưng quên bỏ mũ cao, khăn phồng như cái nấm. Ông đặt túi nhỏ xuống.
+Âm: Vàng chạm gỗ. Dế.
+Shot: MS cái khăn hình nấm; CU túi vàng; MCU hai người
+Thầy Quách: Ta là một người... qua đường.
+Tích: Dạ, chào thầy Quách.
+Thầy Quách: Chữ nào? Không, đừng nói! Ta không muốn biết. Cầm cái này, đi thăm bà con xa.
+Tích: Con không có bà con xa. Con cũng chẳng có bà con gần.
+### 8 | Người gác không biết chữ | Dưới mành thẻ | đêm | 95s | bóng thẻ tre rọi lên hai người như lồng
+Ý: Tích đến đêm để đứng gần chữ ấy, kết bạn với Ngưu.
+Hình: Ngưu ôm kích. Tích ngồi dưới đúng thẻ ấy, ngửa cổ. Ngưu xin cậu đọc cho nghe, Tích đọc đoạn khác, giấu đoạn của mình.
+Âm: Gió, thẻ lách cách như mưa.
+Shot: WS hai bóng nhỏ dưới mành lớn; MCU Ngưu lim dim; OTS Tích nhìn lên
+Lính Ngưu: Tôi gác nó hai tháng mà chẳng biết nó nói gì. Như gác vợ người ta.
+Tích: Đoạn này nói về nấu canh.
+Lính Ngưu: Sách của tướng quốc mà cũng có canh à?
+Tích: Có cả canh. Hèn gì ai cũng thấy đói.
+## HỒI 2 | Một nhà kiêng một chữ | Biết vì sao chữ ấy sai, và ai đã viết.
+### 9 | Lời khuyên miễn phí | Quầy bà Dần | sáng | 80s | bánh kê xếp thành cột
+Ý: Cả chợ can Tích, mỗi người một lẽ.
+Hình: Người xếp hàng không phải để mua bánh mà để khuyên Tích. Ai khuyên xong cũng liếc khay cá cược.
+Âm: Nhiều giọng chồng nhau.
+Shot: WS hàng người khuyên; MCU Tích giữa hai bà; CU khay cát đầy que
+ĐÁM ĐÔNG: Vàng ấy treo để người ta nhìn, không phải để người ta lấy.
+Bà Dần: Chỉ ra ông lớn sai, mai cậu có nghìn vàng. Ngày kia cậu có gì?
+Tích: Con không định lấy vàng.
+Bà Dần: Thế thì khổ thật rồi. Người không cần vàng là người khó khuyên nhất.
+### 10 | Chữ của cha | Căn nhà cũ | hồi tưởng, mười năm trước | 120s | nét bút trẻ con đè lên nét lớn
+Ý: Lật nửa đầu bí mật: vì sao Tích viết yên.
+Hình: Người cha chép thuê dạy hai chị em. Tên cha viết lên cát, rồi xóa. Miên 14 tuổi viết chữ thay, chêm một nét vui ở đuôi. Tích bắt chước cái đuôi ấy.
+Âm: Bút trên cát. Tiếng cha chỉ là tiếng ho và tiếng cười.
+Shot: TOP khay cát; CU hai bàn tay trẻ con; ECU cái đuôi chữ cong
+Miên: Tên cha là An. Con cái thì không viết tên cha ra.
+Tích: Thế gặp chữ an thì viết thế nào?
+Miên: Viết chữ yên. Cả thiên hạ viết an, nhà mình viết yên. Đuôi phải cong, thế này.
+Tích: Người ta bảo sai thì sao?
+Miên: Thì mình biết ngay đấy không phải người nhà.
+### 11 | Đuôi cong | Dưới mành thẻ | đêm, hiện tại | 90s | cái đuôi chữ sáng lên
+Ý: Khán giả thấy chữ. Chữ yên, đuôi cong.
+Hình: Tích trèo lên vai Ngưu, chạm ngón tay vào chữ. Cái đuôi cong đúng như trên cát.
+Âm: Tim. Rồi tiếng cha cười rất xa.
+Shot: MS Tích trên vai Ngưu; ECU chữ yên đuôi cong; MCU Tích, mặt trẻ lại mười tuổi
+Lính Ngưu: Chữ gì mà cậu sờ như sờ mặt người thế?
+Tích: Chữ của chị tôi.
+Lính Ngưu: Chị cậu ở trong phủ à?
+Tích: Tôi không biết. Mười năm rồi tôi không biết chị tôi ở đâu.
+### 12 | Hai cái tên trên hai thẻ | Sân quan | hồi tưởng | 95s | hai chiếc xe đi hai hướng
+Ý: Vì sao nhà tan: cha liên lụy vụ của hàng xóm, con cái bị ghi vào hai sổ.
+Hình: Viên lại gọi tên, chẻ hàng người làm đôi. Miên bị đẩy sang phía xưởng quan. Cô viết vội lên tay em một chữ bằng than, chữ nhòe vì mồ hôi.
+Âm: Bánh xe. Tiếng gọi tên át tiếng khóc.
+Shot: WS hàng người bị chẻ; ECU chữ than trên lòng bàn tay; XWS hai chiếc xe
+Tích: Chị Miên! Người ta đưa chị đi đâu?
+Miên: Nhìn tay em kìa! Có cong đuôi không?
+Tích: Có!
+Miên: Thế thì không lạc được đâu!
+### 13 | Ai chép thẻ này | Cổng sau phủ | trưa | 90s | cánh cổng hé rồi khép
+Ý: Tích xin vào phủ làm chân mài mực để tìm người viết.
+Hình: Tích tự nhận mài mực giỏi nhất chợ. Đốm giả làm khách khen. Thầy Quách kéo cậu vào, vì giữ kẻ biết lỗi trong nhà vẫn hơn ở ngoài.
+Âm: Khúc hài ngắn.
+Shot: MS Đốm diễn quá lố; MCU thầy Quách tính toán; WS cổng phủ nuốt Tích
+Đốm: Ôi mực của anh này! Đen ơi là đen! Tôi mua cho cả họ!
+Thầy Quách: Vào đi. Vào trong này thì cậu nói gì cũng là người nhà nói.
+Tích: Ở đây ai chép phần cuối sách ạ?
+Thầy Quách: Sách hay thì cả ba nghìn người chép. Sách sai thì chẳng ai chép.
+### 14 | Vách ngăn | Phòng xâu thẻ | chiều | 105s | bóng hai người trên hai mặt vách
+Ý: Hai chị em cách nhau một tấm vách mà không biết.
+Hình: Tích mài mực bên này, Miên xâu thẻ bên kia. Bóng họ in lên cùng một tấm vách, gần chạm. Dây của Miên đứt, Tích nhặt cuộn lăn sang, đẩy trả qua khe. Hai bàn tay không gặp mắt.
+Âm: Mực mài tròn đều. Dây luồn. Hai nhịp khớp nhau dần.
+Shot: WS cắt đôi vách ngăn; ECU cuộn dây qua khe; MCU Miên khựng lại
+Miên: Cảm ơn. Anh mới à?
+Tích: Vâng. Chị làm ở đây lâu chưa?
+Miên: Đủ lâu để không hỏi câu ấy.
+### 15 | Soi từng thẻ | Thư phòng của Quách | đêm | 95s | ngọn nến di trên chữ
+Ý: Thầy Quách tự tìm lỗi vì sợ, và tìm ra.
+Hình: Quách bò dưới sàn giữa đống bản nháp. Ngón tay dừng. Ông lau trán, nhìn quanh, đánh dấu một chấm son.
+Âm: Giấy cỏ, nến. Ông tự nói với mình.
+Shot: TOP Quách giữa biển thẻ; ECU chấm son; MCU Quách tái mặt
+Thầy Quách: An mà viết yên. Trời ơi, một chữ. Nghìn vàng, và cái đầu của ta.
+Thầy Quách: Thay thẻ. Đêm mai thay. Rồi tìm đứa chép, cho nó đi thật xa.
+### 16 | Bê hòm một tay | Dưới mành thẻ | khuya | 85s | trăng khuất sau mây
+Ý: Ngưu báo tin cho Tích, lộ thêm một chuyện buồn cười.
+Hình: Ngưu hạ hòm vàng xuống lau bụi, bê bằng một tay. Cả hai nhìn cái tay ấy. Rồi anh kể lệnh thay thẻ.
+Âm: Hòm đặt xuống kêu rỗng.
+Shot: MS Ngưu bê hòm nhẹ tênh; CU Tích nhìn hòm; MCU Ngưu
+Lính Ngưu: Đừng nhìn. Tôi khỏe. Vàng nó nhẹ thế đấy.
+Tích: Anh gác hai tháng, có mở ra chưa?
+Lính Ngưu: Tôi không biết chữ, chứ không phải không biết sợ. À, mai có thẻ mới. Đêm mai họ gỡ cái thẻ cậu hay sờ.
+Tích: Gỡ rồi... người chép thì sao?
+Lính Ngưu: Nghe nói cho đi đắp thành trên phía bắc.
+### 17 | Câu hỏi qua vách | Phòng xâu thẻ | rạng sáng | 110s | hơi thở làm mờ vách giấy
+Ý: Tích thử tìm chị, chị sợ là cái bẫy.
+Hình: Tích gõ vách, hỏi vòng. Miên nắm chặt cuộn dây. Bên cô có người giám việc đứng. Cô trả lời sai để bảo vệ người viết là mình.
+Âm: Bước chân người giám việc. Vách rung nhẹ.
+Shot: SPLIT hai mặt vách; ECU tay Miên siết dây; MCU Tích thất vọng
+Tích: Chị có biết ai trong này viết chữ có đuôi cong không?
+Miên: ... Không.
+Tích: Tôi tìm người ấy.
+Miên: Ai cũng tìm người ấy. Anh về đi, đừng tìm nữa.
+## HỒI 3 | Đọc to lên | Tích ra trước cả chợ, và chỉ xin đọc một câu.
+### 18 | Cả chợ dậy sớm | Cửa chợ | sáng | 95s | hàng nghìn cái đầu quay về một phía
+Ý: Tích bước ra nhận thử thách trước khi thẻ kịp bị gỡ.
+Hình: Người bắc thang gỡ thẻ đã leo nửa chừng. Tích giơ tay. Cả chợ vỡ ra rồi ép lại. Con vịt cá cược cũng quay đầu.
+Âm: Phách tre dừng. Vịt kêu một tiếng.
+Shot: LOW người trên thang; MS Tích giơ tay; WS biển người
+Tích: Tôi xin chỉ một chữ!
+ĐÁM ĐÔNG: Nó nói kìa! Nó dám nói!
+Bà Dần: Bánh cả tháng của tôi!
+Thầy Quách: Xuống, xuống thang! Đang có... khách.
+### 19 | Bẫy chữ | Dưới mành thẻ | tiếp | 145s | im lặng trắng cả khung
+Ý: Đảo thế. Quan tự nói ra chữ sai, rồi phải nuốt lại.
+Hình: Tích đọc cả câu thật to, đến chữ ấy thì dừng, đọc rõ là yên. Cả chợ cười ồ. Thầy Quách buột miệng sửa. Rồi ông nhận ra mình vừa nói gì trước mặt nghìn người và một hòm vàng.
+Âm: Tiếng cười, rồi tắt như bị cắt dây.
+Shot: MCU Tích đọc; MCU Quách buột miệng; WS cả chợ há miệng; ECU mồ hôi Quách
+Tích: Trị nước như giữ nhà, người trên có lành thì người dưới mới yên.
+ĐÁM ĐÔNG: Đọc sai rồi! Là an chứ!
+Thầy Quách: Phải là chữ an! Ai lại đọc là...
+Tích: Thưa thầy, trên thẻ viết chữ yên. Thầy vừa bảo chữ này sai ạ?
+Thầy Quách: ... Ta... không. Không! Ai bảo sai? Yên là yên. Từ xưa vẫn yên!
+### 20 | Không thêm không bớt | Dưới mành thẻ | tiếp | 100s | que cá cược đổ
+Ý: Tích từ chối nghìn vàng trước mặt mọi người.
+Hình: Tích ngước nhìn hòm vàng, nhìn chữ. Rồi cậu cúi chào mành thẻ. Người cá cược hai phe không biết ai thắng.
+Âm: Gió qua thẻ. Một tiếng thở dài tập thể.
+Shot: LOW hòm vàng đung đưa; MCU Tích; MS bà Dần và chủ vịt nhìn nhau
+Thầy Quách: Sách này không sai một chữ nào! Các người nghe rõ chưa?
+Tích: Con nghe rõ. Chữ ấy đúng lắm. Con không thêm, cũng không bớt.
+ĐÁM ĐÔNG: Thế vịt của tôi thì sao?
+Bà Dần: Nó dám nói, mà nó nói là không sai. Thôi, vịt đẻ trứng thì chia đôi.
+### 21 | Sau cánh cổng | Cổng phủ thông ra chợ | cùng lúc | 95s | cuộn dây lăn ra ánh sáng
+Ý: Miên nghe thấy giọng lạ đọc đúng chữ nhà mình.
+Hình: Miên ôm dây đứng sau cổng, nghe Tích đọc. Khi chữ yên vang lên, cuộn dây rơi, lăn qua khe cổng ra nắng, lăn mãi tới chân Tích.
+Âm: Giọng Tích lọt qua gỗ. Dây lăn. Khúc cha cười.
+Shot: OTS Miên sau cổng; ECU cuộn dây lăn; MCU Miên bịt miệng
+Tích: ... người trên có lành thì người dưới mới yên.
+Miên: Đọc lại đi. Đọc lại một lần nữa thôi.
+### 22 | Đuôi phải cong | Chân mành thẻ | hoàng hôn | 145s | hai cái bóng chập làm một
+Ý: Cú chuyển trọn vẹn. Cả cuốn sách là bức thư của Miên.
+Hình: Chợ vãn. Miên ra nhặt cuộn dây. Tích ngồi đó, viết một chữ lên lòng bàn tay, giơ ra. Cô nhìn cái đuôi chữ. Cô kéo tay cậu, sửa lại cho cong hơn.
+Âm: Gần như không có gì, chỉ thẻ tre rất nhẹ.
+Shot: WS sân chợ vắng; ECU lòng bàn tay; MCU Miên; MCU Tích
+Miên: Đuôi chưa cong.
+Tích: Mười năm không ai chấm cho em.
+Miên: Người ta treo sách cho cả thiên hạ soi. Chị nghĩ, thiên hạ đông thế, thế nào chẳng có em.
+Tích: Lỡ có người khác chỉ ra trước thì sao?
+Miên: Thì chị đi đắp thành. Nhưng cả chợ sợ, cho nên chữ của chị nằm đấy được bốn mươi ngày. Chị đếm.
+### 23 | Lỗi thành luật | Sân phủ | mấy hôm sau | 90s | ba nghìn cây bút cùng cong đuôi
+Ý: Thầy Quách phải biến cái sai thành chuẩn.
+Hình: Quách đã nói trước nghìn người rằng chữ ấy đúng, nên bắt cả phủ sửa theo. Môn khách cãi nhau xem đuôi cong bên nào. Chỉ một người biết cong thế nào cho đúng: Miên được mời ngồi ghế thầy.
+Âm: Bút sột soạt đồng loạt. Phách hài.
+Shot: WS sân đầy người tập chữ; MS Miên cầm thước; MCU Quách khổ sở
+Thầy Quách: Từ nay chỗ ấy chép là yên! Có... có ý sâu lắm!
+ĐÁM ĐÔNG: Sâu thế nào ạ?
+Thầy Quách: Sâu đến mức hỏi là ta giận!
+Miên: Cong sang phải. Không, thầy ơi, cong nhẹ thôi. Tên cha tôi, thầy viết cho tử tế.
+Thầy Quách: Tên... tên ai?
+### 24 | Quầy hai bàn | Cửa chợ | năm sau | 110s | bút chấm mực, hết phim trên một nét cong
+Ý: Hai chị em ngồi cạnh nhau, thói quen cũ có người cùng làm.
+Hình: Quầy giờ có hai bàn. Mành thẻ đã gỡ, trên cổng còn vết đinh. Ngưu gánh nước cho bà Dần, hòm vàng cũ thành ghế ngồi. Một bà mẹ đến nhờ viết thư.
+Âm: Chợ sớm, phách tre nhẹ. Hai cây bút cùng nhịp.
+Shot: MS quầy hai bàn; CU vết đinh trên cổng; ECU hai chữ cùng cong đuôi
+Đốm: Nghìn vàng mà anh không lấy, anh có tiếc không?
+Lính Ngưu: Đừng tiếc. Tôi đang ngồi lên nó đây, nó kêu cọt kẹt.
+ĐÁM ĐÔNG: Viết hộ tôi, ở nhà vẫn bình an.
+Tích: Bình yên.
+Miên: Bình yên. Đuôi cong.

@@ -1,0 +1,248 @@
+# WW2-11 | Cái ghế hỏng
+@logline: Suốt năm mươi năm, bữa trưa Chủ nhật nào ở nhà bà Kath tại Liverpool cũng có một chỗ bày sẵn cho người chồng đã bỏ đi, và không ai được ngồi vào cái ghế ấy vì bà bảo nó hỏng.
+@period: 1942 đến 2022
+@place: Một căn nhà gạch và khu phố người Hoa ở Liverpool, nước Anh
+@premise: Cha của Lily là thủy thủ người Hoa, năm 1946 đi mua trà rồi không về. Mẹ luôn nói một câu: ông ấy bỏ mẹ con mình. Phim chỉ kể vào các ngày Chủ nhật, quanh cùng một bàn ăn, qua tám mươi năm.
+@conflict: Lily lớn lên bằng nỗi giận cha. Bà đổi họ, không cho con mình hỏi. Cô cháu gái Jo thì muốn biết. Càng hỏi, bà Kath càng im, càng bày thêm đũa.
+@twist: Cái ghế không hỏng. Dưới mặt ghế là toàn bộ giấy tờ bà Kath giấu: bà biết chồng bị dồn lên tàu, và biết chính mình cũng đã thành người nước ngoài trên phố mình sinh ra. Bà chọn để con giận cha còn hơn để con sợ mỗi tiếng gõ cửa. Trong đó có một tấm bưu thiếp chữ Hoa bà chưa từng dám nhờ ai đọc. Nó viết: Chủ nhật tôi về ăn cơm.
+@theme: Nói dối để con được giận thì dễ hơn nói thật để con phải sợ.
+@fiction: Có thật: hàng nghìn thủy thủ người Hoa phục vụ từ cảng Liverpool, cuộc đình công năm 1942, cuộc họp kín tháng 10 năm 1945 và hồ sơ hồi hương cưỡng bức, luật tước quốc tịch của phụ nữ Anh lấy chồng ngoại, báo cáo của Bộ Nội vụ năm 2022. Hư cấu: gia đình Kath, cái ghế, tấm bưu thiếp, mọi bữa ăn và lời thoại. Các nguồn chưa thống nhất về việc cưới vợ Anh có cho quyền ở lại hay không trước tháng 7 năm 1946, nên phim không khẳng định, chỉ kể rằng không ai nói cho gia đình này biết.
+@char: Kath | mẹ, từ 22 tới 78 tuổi | trẻ: tóc cuộn, tay áo xắn; già: lưng còng, tạp dề hoa, vẫn bước nhanh | nữ, giọng Liverpool, gắt mà ấm
+@char: Lily | con gái, từ 9 tới 79 tuổi | tóc đen thẳng, cằm hếch giống cha, luôn ngồi đối diện ghế trống | nữ, nhiều độ tuổi, thẳng, châm chọc
+@char: A Sanh | cha, thủy thủ, 29 tuổi năm 1942, 33 tuổi năm 1946 | gầy, áo len xanh lính thủy, đứng hơi dang chân như trên boong | nam, hiền, tiếng Anh ngắn, hài
+@char: Frank | em trai Lily, từ 8 tới 77 tuổi | to con, hiền, luôn ăn hai suất | nam, xuề xòa
+@char: Chú Vương | chủ quán trà phố Pitt, từ 40 tới 90 tuổi | tạp dề trắng, khăn vắt vai, nhìn lảng | nam, dè chừng
+@char: Jo | con gái Lily, từ 12 tới 47 tuổi | ba lô, máy tính, móng tay cắn cụt | nữ trẻ, tò mò, kiên trì
+@char: Viên chức | người của phòng ngoại kiều, 50 tuổi | mũ quả dưa, cặp mỏng, giày kêu | nam, đều đều
+@source: S1 | Repatriation of Chinese seamen, report | Home Office, UK Parliament Deposited Papers | https://data.parliament.uk/DepositedPapers/Files/DEP2022-0717/Chinese_Seamen_Repatriation_Report.pdf | quyền cư trú, việc mất quốc tịch khi lấy chồng ngoại, số đám cưới, thỏa thuận lương tháng 4 năm 1942
+@source: S2 | Forced Repatriation of Chinese Seamen from Liverpool after World War Two | Hansard, House of Commons, 21 tháng 7 năm 2021 | https://hansard.parliament.uk/Commons/2021-07-21/debates/A72FC416-BDED-4060-9CDF-60061F12B1C6/ForcedRepatriationOfChineseSeamenFromLiverpoolAfterWorldWarTwo | cuộc họp kín tháng 10 năm 1945 và tên hồ sơ
+@source: S3 | The secret deportations: how Britain betrayed the Chinese men who served the country in the war | The Guardian, 25 tháng 5 năm 2021 | https://www.theguardian.com/news/2021/may/25/chinese-merchant-seamen-liverpool-deportations | đình công năm 1942 và mức tăng lương
+@source: S4 | Chinese seafarers were coerced into leaving UK after war, Home Office admits | The Guardian, 2 tháng 8 năm 2022 | https://www.theguardian.com/world/2022/aug/02/chinese-seafarers-were-coerced-into-leaving-uk-after-war-home-office-admits | thừa nhận năm 2022
+@source: S5 | Liverpool's Lost Fathers | History Matters, University of Sheffield | http://historymatters.sites.sheffield.ac.uk/blog-archive/2023/liverpools-lost-fathers | con số 1.362 người, việc giấu thông tin với gia đình
+@source: S6 | Marriage Law Anomalies | Hansard, House of Lords, 26 tháng 6 năm 1946 | https://api.parliament.uk/historic-hansard/lords/1946/jun/26/marriage-law-anomalies | phụ nữ Anh lấy chồng ngoại mất quốc tịch
+@fact: Tháng 4 năm 1942 sau đình công, thủy thủ người Hoa được tăng lương cơ bản thêm 2 bảng một tháng và hưởng phụ cấp chiến tranh. | S1, S3
+@fact: Tháng 10 năm 1945 có một cuộc họp kín ở Whitehall, mở ra hồ sơ mang tên hồi hương cưỡng bức những thủy thủ người Hoa không mong muốn. | S2
+@fact: Phụ nữ Anh lấy chồng nước ngoài khi ấy mất quốc tịch Anh dù chưa từng rời nước. | S1, S6
+@fact: Một nghiên cứu nêu con số 1.362 người Hoa bị đưa đi, nhiều người không muốn về. | S5
+@fact: Năm 2022 Bộ Nội vụ Anh thừa nhận có những người có vợ con ở Anh đã bị ép lên tàu. | S4
+@fact: Báo cáo tìm được 197 đám cưới giữa thủy thủ người Hoa và phụ nữ Anh trong sổ Liverpool từ tháng 9 năm 1939 tới tháng 12 năm 1946. | S1
+@need: CHR | Người mẹ Liverpool ba độ tuổi, tạp dề hoa
+@need: CHR | Thủy thủ người Hoa áo len xanh, dáng đứng trên boong
+@need: CHR | Con gái cằm hếch, bốn độ tuổi
+@need: MOT | Bày bàn ăn, đặt đũa thẳng hàng
+@need: MOT | Lật ngửa một cái ghế
+@need: BG | Phòng ăn nhà gạch, giấy dán tường đổi theo thập niên
+@need: BG | Phố người Hoa Liverpool 1940, đèn quán trà trong sương
+@need: PRP | Ghế gỗ mặt đệm khâu lại bằng chỉ xanh
+@need: PRP | Tấm bưu thiếp chữ Hoa
+@need: PRP | Giấy đăng ký ngoại kiều của mẹ
+@need: CAM | Máy cố định đầu bàn, thời gian trôi quanh cái ghế
+@need: VFX | Giấy dán tường và ánh sáng đổi thập niên trong một cú máy
+@need: SFX | Còi tàu cảng Mersey, dao dĩa, ấm nước
+@need: MUS | Bản nhạc phòng khiêu vũ 1940 chơi chậm dần theo năm
+## HỒI 1 | Ông ấy bỏ đi | Những Chủ nhật có một chỗ trống
+### 1 | Chủ nhật bày bàn | Phòng ăn nhà Kath | 1953 | 95s | khăn trải bàn phủ xuống
+Ý: Bà Kath bày bốn chỗ cho ba người. Chỗ thứ tư có đũa. Lily chín tuổi rưỡi hỏi câu Chủ nhật nào cũng hỏi.
+Hình: Máy cố định đầu bàn. Ghế trống ngay chính giữa khung, mặt đệm khâu chỉ xanh.
+Âm: Ấm nước, dao dĩa. Còi tàu ngoài sông.
+Shot: STATIC đầu bàn; ECU đũa thẳng hàng; MCU Lily
+Lily: Bày cho ai đấy mẹ?
+Kath: Cho cái người bỏ đi.
+Lily: Bỏ đi rồi thì bày làm gì?
+Kath: Để nhớ là ông ấy bỏ đi.
+Frank: Con ăn suất của ông ấy được không?
+### 2 | Ghế hỏng | Phòng ăn nhà Kath | cùng bữa | 85s | ghế bị kéo ra rồi đẩy vào
+Ý: Khách hàng xóm định ngồi. Bà Kath kêu lên to quá mức một cái ghế hỏng đáng được kêu.
+Hình: Tay bà giữ lưng ghế. Ghế đứng rất vững. Lily nhận ra.
+Âm: Ghế kéo trên sàn, không kẽo kẹt.
+Shot: CU tay giữ lưng ghế; MCU Kath; MCU Lily nhìn chân ghế
+Kath: Đừng! Hỏng đấy.
+ĐÁM ĐÔNG: Trông chắc mà.
+Kath: Nó hỏng ở bên trong.
+### 3 | Sân trường | Ngõ sau nhà | 1954 | 90s | tờ giấy vẽ cha xé đôi
+Ý: Lily bị trêu vì cằm và mắt. Về nhà cô hỏi thẳng: ông ấy có thương mình không. Kath chọn câu trả lời dễ sống nhất.
+Hình: Bức vẽ gia đình thiếu đầu người cha. Hai mẹ con trên bậc thềm sau, lưng quay về máy.
+Âm: Trẻ con hát trêu ở ngõ xa.
+Shot: CU bức vẽ; WS hai cái lưng trên bậc thềm; MCU Kath
+Lily: Họ bảo bố con bị đuổi về.
+Kath: Ai bảo?
+Lily: Ở trường.
+Kath: Không ai đuổi cả. Ông ấy tự đi. Con cứ giận đi. Giận cho khỏe.
+### 4 | Tiếng gõ cửa | Phòng ăn nhà Kath | 1955 | 85s | ngọn đèn tắt vội
+Ý: Có người gõ cửa đang bữa. Kath tắt đèn, đưa tay ra hiệu im. Chỉ là người bán báo. Lily tưởng mẹ nợ tiền.
+Hình: Ba người ngồi trong tối. Bóng một cái mũ trên kính cửa.
+Âm: Gõ ba tiếng. Không ai thở.
+Shot: WS phòng tối; CU bóng mũ trên kính; MCU Kath
+Frank: Mẹ nợ ai à?
+Kath: Suỵt.
+Lily: Mẹ sợ cả ông bán báo.
+### 5 | Đổi họ | Phòng ăn nhà Kath | 1963 | 95s | giấy dán tường đổi hoa
+Ý: Lily hai mươi tuổi báo sẽ lấy họ mẹ. Bà Kath không cãi. Bà chỉ gắp thức ăn vào cái bát không ai ăn.
+Hình: Giấy dán tường mới. Lily đứng, tờ đơn trong tay. Ghế trống nằm giữa hai người.
+Âm: Nhạc khiêu vũ phát trên đài, bà Kath tắt đi.
+Shot: VFX giấy dán tường đổi thập niên; MCU Lily; CU đũa gắp vào bát trống
+Lily: Con không giữ họ của người bỏ con.
+Kath: Con giữ cái cằm rồi. Đổi được thì đổi.
+Frank: Con giữ họ. Họ này viết nhanh.
+### 6 | Phố Pitt | Quán trà chú Vương | 1964 | 95s | hơi trà che mặt người
+Ý: Lily đến quán trà, hỏi về một thủy thủ tên A Sanh. Cả quán đang ồn thì im. Chú Vương hỏi lại: mẹ cháu có biết cháu tới đây không.
+Hình: Tường đầy ảnh thủy thủ, có mấy khung bị quay mặt vào tường.
+Âm: Mạt chược ngừng.
+Shot: WS quán im bặt; CU khung ảnh quay lưng; MCU Chú Vương
+Chú Vương: Lâu rồi. Nhiều người tên thế.
+Lily: Sao ảnh quay mặt vào tường?
+Chú Vương: Nắng. Sợ phai.
+Lily: Quán này làm gì có nắng.
+### 7 | Bát thứ tư | Phòng ăn nhà Kath | 1965 đến 1987 | 100s | hai mươi năm trong một cú máy
+Ý: Một cú máy cố định. Tivi lớn rồi nhỏ, tóc dài rồi ngắn, Frank to dần, có thêm con cháu. Chỗ thứ tư không đổi.
+Hình: Bàn ăn xoay quanh cái ghế như thời gian xoay quanh cây cột.
+Âm: Bản nhạc 1940 mỗi thập niên lại chậm đi một chút.
+Shot: STATIC đầu bàn; VFX mọi thứ đổi trừ cái ghế; CU chỉ xanh trên đệm
+Kath: Đừng ngồi! Hỏng!
+Lily: Ai cũng biết rồi mẹ.
+### 8 | Jo ngồi vào | Phòng ăn nhà Kath | 1987 | 110s | mặt đệm kêu sột soạt
+Ý: Jo mười hai tuổi ngồi phắt vào ghế. Cả bàn đứng hình. Ghế không gãy. Dưới mặt đệm có tiếng sột soạt của giấy.
+Hình: Con bé nhún thử. Bà Kath trắng bệch. Lily thì nhìn mẹ, lần đầu thấy mẹ sợ mà không có tiếng gõ cửa.
+Âm: Giấy sột soạt dưới đệm.
+Shot: WS bàn đứng hình; ECU mặt đệm lún; MCU Kath
+Jo: Có hỏng đâu bà. Mà có gì kêu này.
+Kath: Đứng lên. Đứng lên ngay, Jo.
+Lily: Mẹ, cái gì kêu?
+Kath: Lò xo.
+Frank: Ghế này làm gì có lò xo.
+## HỒI 2 | Ông ấy bị đưa đi | Những Chủ nhật ngày xưa
+### 9 | Phòng khiêu vũ | Phòng khiêu vũ Liverpool | mùa hè 1942 | 100s | đèn cầu thành bóng nước
+Ý: Quay lại đầu. Kath hai mươi hai tuổi, A Sanh hỏi mua một điệu nhảy bằng hai bảng tiền lương mới tăng. Cô bảo không bán, cho mượn.
+Hình: Anh đứng dang chân như trên boong, sàn thì phẳng mà anh vẫn nghiêng theo sóng.
+Âm: Bản nhạc đúng tốc độ, lần đầu tiên.
+Shot: WS phòng khiêu vũ; CU đôi giày đứng dang; MCU Kath
+A Sanh: Tháng này tôi giàu. Thêm hai bảng.
+Kath: Ở đâu ra?
+A Sanh: Cả đám chúng tôi đòi. Suýt gãy răng, được hai bảng.
+Kath: Anh nhảy như đang bão.
+A Sanh: Hôm nay mà không bão à?
+### 10 | Đăng ký kết hôn | Phòng ngoại kiều | 1942 | 105s | con dấu úp lên tên
+Ý: Họ cưới. Viên chức đưa Kath một cuốn sổ nhỏ: từ hôm nay bà là người nước ngoài, xin đăng ký chỗ ở. Kath sinh cách đó ba phố.
+Hình: Bên trái ảnh cưới, bên phải ảnh hộ chiếu của kẻ xa lạ, cùng một khuôn mặt.
+Âm: Con dấu.
+Shot: ECU sổ đăng ký ngoại kiều; MCU Kath; MCU Viên chức
+Kath: Tôi đẻ ở phố Upper Stanhope.
+Viên chức: Vâng. Bà nên báo nếu bà đi quá xa phố ấy.
+A Sanh: Giờ em cũng là người nước ngoài. Đừng lo, tôi quen rồi, tôi chỉ cho.
+### 11 | Ghế của bố | Phòng ăn nhà Kath | Chủ nhật, 1944 | 90s | chỉ xanh luồn qua vải
+Ý: A Sanh về bờ, đóng cái ghế từ gỗ thùng trà, tự khâu đệm bằng chỉ xanh áo len. Đi tàu bảy tuần, về một bữa.
+Hình: Lily bé ngồi lòng cha tập cầm đũa. Trên đũa cô kẹp được một hạt đậu, rồi cả nhà vỗ tay.
+Âm: Búa gỗ. Tiếng cười nhỏ.
+Shot: CU kim và chỉ xanh; MS cả nhà vỗ tay; MCU A Sanh
+A Sanh: Ở tàu tôi đứng, về nhà tôi ngồi. Cái ghế này là đất liền.
+Kath: Bảy tuần nữa anh về hôm nào?
+A Sanh: Chủ nhật. Lúc nào tôi cũng về Chủ nhật.
+### 12 | Người ta họp | Phòng họp Whitehall | tháng Mười 1945 | 90s | cặp giấy khép
+Ý: Một phòng họp không có mặt người. Chỉ thấy tay, tách trà, một cặp hồ sơ được đặt tên.
+Hình: Ánh đèn bàn. Tay cầm bút viết tên hồ sơ, gạch một từ, thay từ khác nhẹ hơn, rồi viết lại từ cũ.
+Âm: Thìa khuấy trà. Rất lịch sự.
+Shot: CU tay và tách trà; ECU nhãn hồ sơ; WS lưng ghế da
+ĐÁM ĐÔNG: Có người có vợ con ở đây.
+ĐÁM ĐÔNG: Vậy tốt hơn đừng để báo chí biết là có.
+### 13 | Đi mua trà | Phòng ăn nhà Kath | Chủ nhật, mùa hè 1946 | 125s | cửa khép hờ
+Ý: Trước bữa trưa hết trà. A Sanh mặc áo len xanh xuống phố mua, dặn đừng để cơm nguội. Kath để cửa hé.
+Hình: Bàn bày bốn chỗ. Lily bé ngồi trên ghế của bố giữ chỗ. Bóng nắng trên khăn đi từ đầu bàn tới cuối bàn.
+Âm: Bước chân xuống phố. Chuông nhà thờ. Rồi rất lâu.
+Shot: MCU A Sanh ở cửa; TIMELAPSE bóng nắng trên khăn; CU khe cửa hé
+A Sanh: Đừng ăn hết trứng đấy.
+Kath: Anh đi mười phút chứ mấy.
+A Sanh: Mười phút thì ăn hết được trứng.
+### 14 | Mười phút | Phố Pitt | cùng lúc | 110s | sương nuốt áo len xanh
+Ý: Ta thấy từ xa, qua cửa kính quán trà: hai người đàn ông chặn A Sanh, nói lịch sự, chỉ về phía một chiếc xe. Gói trà để lại trên quầy. Chú Vương đứng trong quán, thấy hết, không ra.
+Hình: Kính mờ hơi nước. A Sanh chỉ về phía nhà, giơ mười ngón tay: mười phút.
+Âm: Không nghe được lời, chỉ có ấm nước reo.
+Shot: POV qua kính quán trà; ECU gói trà trên quầy; MCU Chú Vương
+Chú Vương: Mình phải ra.
+KỂ: Hôm ấy ở phố Pitt có mười một người nhìn thấy. Không ai ra.
+### 15 | Kath đi hỏi | Phòng ngoại kiều | thứ Hai hôm sau | 120s | cuốn sổ đẩy trả lại
+Ý: Kath bế Frank, dắt Lily, đi hỏi. Viên chức không nói chồng bà ở đâu, chỉ mở cuốn sổ của chính bà ra: bà cũng là người nước ngoài, hai đứa trẻ thì còn phải xem.
+Hình: Cuốn sổ nhỏ trên bàn lớn. Tay Kath kéo Lily sát vào váy.
+Âm: Giày kêu. Đồng hồ.
+Shot: ECU sổ của Kath; MCU Viên chức; MCU Kath
+Viên chức: Bà hỏi nhiều, người ta sẽ phải xem kỹ. Xem kỹ thì xem cả nhà.
+Kath: Con tôi sinh ở đây.
+Viên chức: Bà cũng sinh ở đây đấy thôi.
+### 16 | Câu nói dối | Cầu cảng, phòng ăn | đêm hôm ấy | 120s | cái ghế úp xuống sàn
+Ý: Tàu đã đi. Trước cửa nhà có ai để lại gói trà rồi chạy mất. Kath lật ghế, rạch đệm, nhét giấy tờ và gói trà vào, khâu lại bằng chỉ xanh còn thừa. Rồi tập nói một câu trước gương cho trơn.
+Hình: Một mình bà, một ngọn nến. Miệng bà tập đi tập lại. Lần thứ tư thì không run nữa.
+Âm: Còi tàu xa. Kim xuyên vải.
+Shot: LS cầu cảng trống; CU gói trà trên bậc cửa; CU chỉ xanh; MCU Kath trước gương
+Kath: Ông ấy bỏ đi rồi.
+Kath: Ông ấy bỏ mẹ con mình đi rồi.
+Kath: Ông ấy bỏ đi. Ăn đi con.
+### 17 | Bưu thiếp | Phòng ăn nhà Kath | 1947 | 100s | bưu thiếp trượt vào khe đệm
+Ý: Một tấm bưu thiếp chữ Hoa, dấu Hồng Kông. Kath không đọc được. Bà mang tới tận cửa quán trà, tay giơ lên, rồi thấy chiếc mũ quả dưa ngồi trong quán. Bà quay về.
+Hình: Bưu thiếp úp trong lòng tay. Bà lần từng nét chữ như lần tóc người ta.
+Âm: Mưa phố Pitt. Chuông cửa quán của người khác.
+Shot: ECU nét chữ Hoa; POV mũ quả dưa qua kính; MCU Kath quay lưng
+Kath: Anh hỏi thăm hay là chửi em cũng được.
+Kath: Em cất đã nhé.
+## HỒI 3 | Lật ghế | Đọc thư sau năm mươi năm
+### 18 | Bà cụ và chỗ trống | Phòng ăn nhà Kath | 1998 | 110s | hai bàn tay già gấp khăn
+Ý: Bữa cuối của bà Kath. Bà đã lẫn, gọi Lily bằng tên mình hồi trẻ, dặn: giữ cửa hé. Lily tưởng bà mơ.
+Hình: Bà bày bàn, sai mọi thứ trừ đôi đũa.
+Âm: Đồng hồ. Bản nhạc chậm gần như đứng.
+Shot: STATIC đầu bàn; CU đôi đũa thẳng; MCU Kath
+Kath: Đừng để cơm nguội.
+Lily: Mẹ còn chờ ông ấy? Ông ấy bỏ mẹ cơ mà.
+Kath: Ừ. Mẹ nói thế à? Nói giỏi nhỉ.
+### 19 | Chỉ xanh | Phòng ăn nhà Kath | tuần sau tang lễ | 145s | lưỡi kéo dừng trước đường chỉ
+Ý: Dọn nhà. Frank định vứt cái ghế hỏng. Jo hỏi hỏng chỗ nào. Lily lật ghế. Kéo cắt đường chỉ xanh.
+Hình: Giấy trào ra như bông. Cuốn sổ ngoại kiều có ảnh mẹ. Vé, ảnh cưới, gói trà chưa mở. Lily ngồi bệt giữa đống giấy.
+Âm: Vải rách khẽ. Giấy sột soạt, đúng tiếng năm 1987.
+Shot: ECU kéo cắt chỉ xanh; WS giấy trào ra sàn; ECU ảnh Kath trong sổ ngoại kiều
+Frank: Mẹ là người nước ngoài?
+Jo: Bà sinh cách đây ba phố.
+Lily: "Bà không nên hỏi thêm." Chữ ai đây?
+Lily: Mẹ biết. Mẹ biết từ thứ Hai.
+### 20 | Giận ai | Bậc thềm sau | cùng ngày | 110s | hai cái lưng trên bậc thềm
+Ý: Lily ngồi đúng bậc thềm năm 1954. Năm mươi năm giận sai người, giờ quay sang giận mẹ, rồi không giận nổi. Jo ngồi cạnh.
+Hình: Cùng cỡ cảnh với cảnh ba. Trẻ con ngõ sau vẫn chơi, đứa tóc đen đứa tóc đỏ.
+Âm: Còi tàu, giờ là phà du lịch.
+Shot: WS hai cái lưng; MCU Lily; CU cuốn sổ trên gối
+Jo: Sao bà không nói cho mẹ?
+Lily: Mẹ mà biết thì mẹ đã đi gõ cửa từng phòng giấy.
+Jo: Thì đúng.
+Lily: Thì người ta xem kỹ cả nhà. Bà cho mẹ giận, để mẹ được to mồm mà lớn.
+### 21 | Quán chú Vương | Quán trà cũ | 1998 | 135s | bưu thiếp đặt cạnh gói trà
+Ý: Chú Vương chín mươi, vẫn ngồi quán. Lily đặt bưu thiếp và gói trà lên bàn. Ông nhận ra gói trà trước. Ông đọc, dừng lại, xin đọc lại từ đầu.
+Hình: Kính lão. Ngón tay run dưới từng chữ. Những khung ảnh vẫn quay mặt vào tường.
+Âm: Ấm nước reo như hôm ấy.
+Shot: ECU gói trà; ECU nét chữ Hoa; MCU Chú Vương
+Chú Vương: "Tàu nào cũng bảo tuần sau. Con Lily cầm đũa được chưa. Chỗ của tôi còn không."
+Chú Vương: "Chủ nhật tôi về ăn cơm."
+Lily: Không đề Chủ nhật nào ạ?
+Chú Vương: Không. Hôm ấy tôi đứng trong này. Tôi thấy ông ấy giơ mười ngón tay.
+Chú Vương: Gói trà là tôi để trước cửa. Tôi không dám gõ.
+### 22 | Ảnh quay ra | Quán trà cũ | tiếp theo | 95s | từng khung ảnh lật ra
+Ý: Chú Vương đứng lên, lật từng khung ảnh trên tường. Những người đàn ông trẻ, áo len xanh. Người trong quán đọc tên.
+Hình: Tường sáng dần những khuôn mặt. A Sanh ở hàng ba, đứng dang chân.
+Âm: Từng cái đinh, từng cái tên.
+Shot: CU tay lật khung; WS bức tường ảnh; ECU ảnh A Sanh
+Chú Vương: Năm mươi năm tôi bảo là sợ phai.
+Jo: Cằm mẹ kìa.
+Lily: Ừ. Đổi được đâu.
+### 23 | Tên hồ sơ | Phòng ăn nhà Lily | tháng Tám 2022 | 115s | màn hình sáng lên bàn ăn
+Ý: Lily bảy mươi chín tuổi. Jo đọc bản báo cáo mới: người ta thừa nhận đã ép. Lily nghe hết, hỏi có tên bố không. Không có. Bà bảo đọc lại từ "ép".
+Hình: Máy tính giữa bát đũa. Cái ghế đứng ở đầu bàn, đệm khâu lại bằng chỉ xanh mới.
+Âm: Ấm nước. Còi tàu.
+Shot: MS Jo đọc; MCU Lily; CU chỉ xanh mới trên đệm
+Jo: Họ ghi là "ép buộc", mẹ ạ. Dài lắm.
+Lily: Có ghi mười phút không?
+Jo: Không.
+Lily: Thế thì mình ghi.
+### 24 | Chủ nhật | Phòng ăn nhà Lily | Chủ nhật hôm sau | 150s | cửa hé, nắng đi dọc khăn bàn
+Ý: Bàn bày chật người. Chỗ của ông vẫn có đũa. Đứa bé nhất nhà, con của Jo, hỏi ngồi được không. Lily kéo ghế ra: ngồi đi, có hỏng đâu. Gói trà năm 1946 được mở.
+Hình: Máy cố định đầu bàn. Bóng nắng đi từ đầu bàn tới cuối bàn như hôm ấy. Ở khe cửa hé, một bóng người dang chân đứng trong giây lát, có thể là cây cọc áo.
+Âm: Nước sôi rót vào trà. Bản nhạc trở lại đúng tốc độ.
+Shot: STATIC đầu bàn; ECU trà nở trong nước; MCU Lily; CU khe cửa hé
+ĐÁM ĐÔNG: Bà ơi ghế này của ai?
+Lily: Của người đi mua trà.
+Frank: Trà bảy mươi sáu năm, uống được không đấy?
+Lily: Nhạt. Đúng rồi, bố bảo mười phút mà.
+Lily: Đừng ăn hết trứng.

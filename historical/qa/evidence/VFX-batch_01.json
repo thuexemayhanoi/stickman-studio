@@ -1,0 +1,728 @@
+{
+ "batch": "VFX-01",
+ "count": 30,
+ "assets": [
+  {
+   "id": "HC-VFX-001",
+   "name": "Bụi lơ lửng trong tia sáng",
+   "era": "ALL",
+   "basis": "bụi trong luồng nắng xiên, quan sát chung",
+   "tags": [
+    "khong_khi"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "b70966f0330962fb",
+   "preview": "historical/previews/vfx/HC-VFX-001.webp",
+   "preview_sha256": "9b966bc4f1196600f55bc914503c97ccf4944c1c73b14be790ff39dae96b35f6",
+   "contrast": 23.1,
+   "change": 0.68,
+   "effect_delta": 2.97,
+   "notes": [],
+   "seconds": 2.2,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-002",
+   "name": "Sương thấp trôi ngang",
+   "era": "ALL",
+   "basis": "sương mặt đất sáng sớm",
+   "tags": [
+    "khong_khi"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "6033cbea630bf294",
+   "preview": "historical/previews/vfx/HC-VFX-002.webp",
+   "preview_sha256": "0586ca65e81ee9cc13fc46f0afbdf29f8c6ef798f263625d450a0b6110a07be5",
+   "contrast": 21.0,
+   "change": 1.67,
+   "effect_delta": 10.23,
+   "notes": [],
+   "seconds": 1.48,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-003",
+   "name": "Tuyết rơi thưa có chiều sâu",
+   "era": "ALL",
+   "basis": "tuyết rơi nhẹ, ba lớp gần xa",
+   "tags": [
+    "khong_khi"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "b33f207a1cd2cc6b",
+   "preview": "historical/previews/vfx/HC-VFX-003.webp",
+   "preview_sha256": "1fbd9471c9040a32e443fac6915a0e57884e04b99b2d67d4581037f0b0cda662",
+   "contrast": 25.9,
+   "change": 0.39,
+   "effect_delta": 0.1,
+   "notes": [],
+   "seconds": 0.85,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-004",
+   "name": "Mưa xiên và vệt nước",
+   "era": "ALL",
+   "basis": "mưa rào nhẹ hắt xiên, nước bắn trên nền",
+   "tags": [
+    "khong_khi"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "b872754db627f53a",
+   "preview": "historical/previews/vfx/HC-VFX-004.webp",
+   "preview_sha256": "ef7fa1caee52de0f15eb2420827deae59f2c5c6b3fce67e341ad814ff1b13192",
+   "contrast": 20.2,
+   "change": 1.11,
+   "effect_delta": 0.64,
+   "notes": [],
+   "seconds": 1.17,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-005",
+   "name": "Khói ống khói bốc xa",
+   "era": "ALL",
+   "basis": "khói than ống khói nhà máy, đầu thế kỷ XX",
+   "tags": [
+    "khong_khi"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "0e525ea0c2f3ccbd",
+   "preview": "historical/previews/vfx/HC-VFX-005.webp",
+   "preview_sha256": "bfb401397b0aaea58aabc41356cd58bb826a30745fc81086f07dc64ef53916e3",
+   "contrast": 25.6,
+   "change": 0.57,
+   "effect_delta": 0.94,
+   "notes": [],
+   "seconds": 1.13,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-006",
+   "name": "Hơi thở lạnh",
+   "era": "ALL",
+   "basis": "hơi thở ngưng thành sương khi trời rét",
+   "tags": [
+    "khong_khi"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "9bcd4e6943a3f7dd",
+   "preview": "historical/previews/vfx/HC-VFX-006.webp",
+   "preview_sha256": "0011858508ea53284d63f8e3ef7aa842cc620cb523e7b70189da7ca2d5560d87",
+   "contrast": 13.2,
+   "change": 0.17,
+   "effect_delta": 0.12,
+   "notes": [],
+   "seconds": 1.02,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-007",
+   "name": "Tàn lửa bay lên từ lò",
+   "era": "ALL",
+   "basis": "tàn than hồng bay theo khí nóng",
+   "tags": [
+    "lua"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "25af516517f1370d",
+   "preview": "historical/previews/vfx/HC-VFX-007.webp",
+   "preview_sha256": "9e9c421d96740a0fedc0e78fbc5ce89847c66bafcf212cebc2e9d1800a57521b",
+   "contrast": 19.4,
+   "change": 0.65,
+   "effect_delta": 0.71,
+   "notes": [],
+   "seconds": 1.68,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-008",
+   "name": "Lá khô cuốn theo gió",
+   "era": "ALL",
+   "basis": "lá rụng cuối thu",
+   "tags": [
+    "khong_khi"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "51dd5e5f3fbdc74c",
+   "preview": "historical/previews/vfx/HC-VFX-008.webp",
+   "preview_sha256": "4be997aa32da10660f123968b6a29dcf6a179be64f03ccd8b56a3017496296ef",
+   "contrast": 30.1,
+   "change": 0.77,
+   "effect_delta": 0.23,
+   "notes": [],
+   "seconds": 1.37,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-009",
+   "name": "Mạt tre rơi khỏi lưỡi khắc",
+   "era": "ALL",
+   "basis": "khắc chữ trên thẻ tre, vụn gọt cuộn lại",
+   "tags": [
+    "ban_tay"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "6e332c8ae6e79485",
+   "preview": "historical/previews/vfx/HC-VFX-009.webp",
+   "preview_sha256": "66ebea792655e7d558aba7b9f0a02b18f44c7a1b0351d17132e1c1b5986895d8",
+   "contrast": 19.8,
+   "change": 0.65,
+   "effect_delta": 0.17,
+   "notes": [],
+   "seconds": 1.52,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-010",
+   "name": "Tro mỏng bay ngang chân trời",
+   "era": "ALL",
+   "basis": "tro nhẹ bay sau đám cháy xa, không cảnh cháy",
+   "tags": [
+    "khong_khi"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "b60cd702cc59f534",
+   "preview": "historical/previews/vfx/HC-VFX-010.webp",
+   "preview_sha256": "e40ee82a0625982b0c6999610e3a6d443d1d70bcc855377eca451e5b4c1c9a93",
+   "contrast": 25.2,
+   "change": 1.64,
+   "effect_delta": 3.08,
+   "notes": [],
+   "seconds": 1.14,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-011",
+   "name": "Hơi nước từ nồi, bát",
+   "era": "ALL",
+   "basis": "hơi nước nóng bốc từ bát cháo",
+   "tags": [
+    "ban_tay"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "6a23bded8be0e200",
+   "preview": "historical/previews/vfx/HC-VFX-011.webp",
+   "preview_sha256": "97fc2ba4d3d622274ad050890709988d1207997f8fc2d71be92fcc7de040b859",
+   "contrast": 20.6,
+   "change": 0.53,
+   "effect_delta": 0.27,
+   "notes": [],
+   "seconds": 2.14,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-012",
+   "name": "Quầng sáng xa nhấp nháy sau đường chân trời",
+   "era": "ALL",
+   "basis": "ánh chớp xa phản lên mây, chỉ thấy quầng",
+   "tags": [
+    "anh_sang"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "6fad671b30eec273",
+   "preview": "historical/previews/vfx/HC-VFX-012.webp",
+   "preview_sha256": "6d274b3a9eae8f6753afc3916ab6927f8a3fdf92004bee62f55148b56a8c6d73",
+   "contrast": 13.3,
+   "change": 1.5,
+   "effect_delta": 2.22,
+   "notes": [],
+   "seconds": 1.44,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-013",
+   "name": "Đèn khẩn cấp yếu dần rồi sáng lại",
+   "era": "ALL",
+   "basis": "đèn khẩn cấp hầm ga, hư cấu",
+   "tags": [
+    "anh_sang"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "71b706701015c910",
+   "preview": "historical/previews/vfx/HC-VFX-013.webp",
+   "preview_sha256": "9cd4ae63209c2e1325a8ed76d650988666730ceb2073bf3eb9b70dedf75c0091",
+   "contrast": 18.5,
+   "change": 32.04,
+   "effect_delta": 39.15,
+   "notes": [],
+   "seconds": 1.45,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-014",
+   "name": "Ánh đèn dầu chập chờn phủ cảnh",
+   "era": "ALL",
+   "basis": "đèn dầu, đèn mỡ một ngọn",
+   "tags": [
+    "anh_sang"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "8db5abdc73dd1546",
+   "preview": "historical/previews/vfx/HC-VFX-014.webp",
+   "preview_sha256": "a334cfdedd30c233bfef61222a12f3aae0751df170b3134d9a7d9b87d0248872",
+   "contrast": 36.7,
+   "change": 1.69,
+   "effect_delta": 40.4,
+   "notes": [],
+   "seconds": 1.47,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-015",
+   "name": "Tia sáng xiên qua khe ván",
+   "era": "ALL",
+   "basis": "nắng lọt khe vách gỗ kho, lán",
+   "tags": [
+    "anh_sang"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "8e8ca17eebff49ad",
+   "preview": "historical/previews/vfx/HC-VFX-015.webp",
+   "preview_sha256": "5df3132328dc7e07eaf7d845c987faee19c72aa7d071f5cb1c68f90f087ed336",
+   "contrast": 30.1,
+   "change": 0.41,
+   "effect_delta": 0.81,
+   "notes": [],
+   "seconds": 1.47,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-016",
+   "name": "Bụi rơi từ trần khi mặt đất rung",
+   "era": "ALL",
+   "basis": "vữa, bụi trần rơi khi có chấn động xa",
+   "tags": [
+    "khong_khi"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "94ef191318ea7b7e",
+   "preview": "historical/previews/vfx/HC-VFX-016.webp",
+   "preview_sha256": "034840060dd2ff153aa683c2fd0bcde0d3514ad136784b2713df02fd40a8611e",
+   "contrast": 29.4,
+   "change": 3.45,
+   "effect_delta": 3.57,
+   "notes": [],
+   "seconds": 0.89,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-017",
+   "name": "Sóng nhiễu dây thoại chạy ngang khung",
+   "era": "ALL",
+   "basis": "tiếng nhiễu đường dây vẽ thành sóng, cách điệu",
+   "tags": [
+    "do_hoa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "d2c8ed82f8a2acab",
+   "preview": "historical/previews/vfx/HC-VFX-017.webp",
+   "preview_sha256": "e55be4aa6e55cd6ccf60d9201ffcf2dbad257494a018ed22bca4e36221784abc",
+   "contrast": 23.6,
+   "change": 3.47,
+   "effect_delta": 2.58,
+   "notes": [],
+   "seconds": 1.53,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-018",
+   "name": "Mực loang trên giấy",
+   "era": "ALL",
+   "basis": "mực nước thấm giấy thô",
+   "tags": [
+    "muc"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "0946223e130ae502",
+   "preview": "historical/previews/vfx/HC-VFX-018.webp",
+   "preview_sha256": "ad92bdae05843a004c5c5433af24904b7b96a390ebd2e2c4b01eb81a335ea686",
+   "contrast": 46.4,
+   "change": 9.17,
+   "effect_delta": 20.9,
+   "notes": [],
+   "seconds": 1.35,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-019",
+   "name": "Dòng chữ viết tay hiện dần theo nét",
+   "era": "ALL",
+   "basis": "chữ quốc ngữ viết bút sắt, phông EB Garamond nghiêng",
+   "tags": [
+    "muc",
+    "chu"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "8d63900d3497aeea",
+   "preview": "historical/previews/vfx/HC-VFX-019.webp",
+   "preview_sha256": "ce187dfb576ac5eeb8f84f3a117d9ac2fa976fbc0a2a21c6b3371f8cb2dcdd95",
+   "contrast": 20.1,
+   "change": 0.82,
+   "effect_delta": 1.35,
+   "notes": [],
+   "seconds": 0.97,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-020",
+   "name": "Nét bút màu trẻ con bò trên tường",
+   "era": "ALL",
+   "basis": "tranh sáp màu trẻ em, hư cấu",
+   "tags": [
+    "chu",
+    "do_hoa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "c68640187a68dcd9",
+   "preview": "historical/previews/vfx/HC-VFX-020.webp",
+   "preview_sha256": "f984cfa799382107eca5b5a9466f6bde540ad9ff99fe01163f0f7d9ffc378c9c",
+   "contrast": 29.4,
+   "change": 0.74,
+   "effect_delta": 1.32,
+   "notes": [],
+   "seconds": 1.2,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-021",
+   "name": "Chuyển: mực loang nuốt cảnh cũ, mở cảnh mới",
+   "era": "ALL",
+   "basis": "mực nước loang trên giấy",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "ffa90499fa74aa6d",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-021.webp",
+   "preview_sha256": "f3b2141e4d345d4f7839719e40e43b85fd50f7e81c1ff30b16a02f4252a4c92e",
+   "contrast": 37.8,
+   "change": 43.48,
+   "notes": [],
+   "seconds": 2.77,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-022",
+   "name": "Chuyển: hai cánh cửa kho khép rồi mở",
+   "era": "ALL",
+   "basis": "cửa kho gỗ ghép ván, đinh tán, thời xưa nói chung",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "394abd6704a2a525",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-022.webp",
+   "preview_sha256": "a1951a3fbadcc3495f0b1cae6c4697c995b28d09a03553739ecc7bd2e8e25521",
+   "contrast": 36.4,
+   "change": 40.76,
+   "notes": [],
+   "seconds": 1.39,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-023",
+   "name": "Chuyển: mảnh tre rơi lấp kín khung",
+   "era": "CQ",
+   "basis": "thẻ tre ghi chép thời Chiến Quốc",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "e8095fae9605bb58",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-023.webp",
+   "preview_sha256": "230d334ee2044f75c44e8e8436ccfb9b32507108af15fbc5347a1ba57528d26c",
+   "contrast": 26.4,
+   "change": 29.45,
+   "notes": [],
+   "seconds": 2.02,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-024",
+   "name": "Chuyển: nhiễu dây thoại thành sóng nước",
+   "era": "WW3",
+   "basis": "hư cấu: đường nhiễu dịu thành mặt nước",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "d8e15581fb5433eb",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-024.webp",
+   "preview_sha256": "c863f731aed7f3b03c775cbb17a8d856c65e9ad9a79790bfd8d8bca3a8781ff3",
+   "contrast": 30.5,
+   "change": 39.8,
+   "notes": [],
+   "seconds": 1.92,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-025",
+   "name": "Chuyển: đèn tắt từng dãy, bật ở nơi khác",
+   "era": "ALL",
+   "basis": "dãy đèn trần tắt lần lượt",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "0e1844ec884eed90",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-025.webp",
+   "preview_sha256": "ce91b1cdd00b04d53ff9ec0cd38dfad2a2976a8d6c2715330ea4037abf4b01b1",
+   "contrast": 36.9,
+   "change": 56.68,
+   "notes": [],
+   "seconds": 1.54,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-026",
+   "name": "Chuyển: khung hình gấp như lá thư",
+   "era": "ALL",
+   "basis": "thư gấp ba bằng tay",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "0abdde3e6080abaa",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-026.webp",
+   "preview_sha256": "8ce4b8258293f278ba22d3894723c19cc84d060e111e2745180948e4b12a3673",
+   "contrast": 59.6,
+   "change": 17.06,
+   "notes": [],
+   "seconds": 2.1,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-027",
+   "name": "Chuyển: dấu mực đen đóng tràn khung",
+   "era": "ALL",
+   "basis": "dấu kiểm duyệt bôi đen, không chữ không huy hiệu",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "ce51fc7d121ff691",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-027.webp",
+   "preview_sha256": "4d02b01e7caa9add7d47171916b9ac04e1d4129d747714aebfe67664b24f939e",
+   "contrast": 32.8,
+   "change": 69.9,
+   "notes": [],
+   "seconds": 2.63,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-028",
+   "name": "Chuyển: tan qua quầng đèn",
+   "era": "ALL",
+   "basis": "quầng sáng ngọn đèn lan rồi rút",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "ee07e246fc7d0f08",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-028.webp",
+   "preview_sha256": "4eb3575e954091eb53c58a9e7016a8b2aabe693e7afb9afaaa72618e843753d9",
+   "contrast": 27.7,
+   "change": 77.83,
+   "notes": [],
+   "seconds": 2.01,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-029",
+   "name": "Chuyển: tuyết trắng dày kín khung",
+   "era": "ALL",
+   "basis": "bão tuyết che mắt",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "6afba9739f9d0b43",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-029.webp",
+   "preview_sha256": "2a39a8d0487d9998dd536dabfc32112cc566d97e608b5b2f54f6a82f6ad0e391",
+   "contrast": 16.9,
+   "change": 45.11,
+   "notes": [],
+   "seconds": 2.28,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-030",
+   "name": "Chuyển: sương lau ngang khung",
+   "era": "ALL",
+   "basis": "băng sương trôi qua ống kính",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_01.py",
+   "code": "d265c20d7a8b9c1f",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-030.webp",
+   "preview_sha256": "da9d3baeb8025f06ce92696f6028f44fa6d2a0cd44e5ee1279cc46e34c3a039b",
+   "contrast": 33.2,
+   "change": 40.69,
+   "notes": [],
+   "seconds": 1.82,
+   "technical": "PASS",
+   "human_visual_score": null
+  }
+ ]
+}

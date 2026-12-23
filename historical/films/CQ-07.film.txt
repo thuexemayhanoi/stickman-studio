@@ -1,0 +1,247 @@
+# CQ-07 | Người gác cổng ngày mưa
+@logline: Cả thành nước Tống thức trắng chờ một trận đánh không bao giờ đến. Người gác cổng giữ luật nghiêm đến mức đuổi một ông lão chân đất trú mưa, mà không biết ông vừa cứu cả thành.
+@period: Thế kỷ 5 TCN
+@place: Một thành của nước Tống
+@premise: Tin truyền rằng nước Sở đóng xong thang công thành và sắp kéo sang. Bồng, người gác cổng nhút nhát, được giao một luật duy nhất: không có phù thì không mở.
+@conflict: Mỗi ngày chờ đợi bào mòn mọi người. Bồng từng mở cổng vì mềm lòng và suýt mất mạng, nên lần này ông quyết không mở cho bất cứ ai.
+@twist: Ông lão bị từ chối giữa mưa chính là người đã đi bộ mười ngày đêm can vua Sở. Trận đánh không đến là vì ông. Và cái luật nhốt ông ngoài cổng do chính ông viết.
+@theme: Người ngăn được tai họa thì chẳng ai thấy tai họa để mà cảm ơn.
+@fiction: Có thật theo sách Mặc tử: chuyện Mặc tử đi mười ngày mười đêm sang Sở, cởi đai làm thành để so tài với Công Thâu, ba trăm học trò đã giữ sẵn thành Tống, vua Sở thôi đánh, lượt về qua Tống gặp mưa bị người gác cổng không cho trú, và các lệ phù hiệu nghiêm ngặt khi giữ thành. Đây là truyện trong sách triết học, không chắc là sự kiện lịch sử. Hư cấu: Bồng, Sẻ, Mạ, bà Dưa, thầy Cầu và mọi lời thoại. Ông lão không nói câu nào và không được gọi tên cho đến phút cuối.
+@char: Bồng | người gác cổng, 44 tuổi | tròn vai, chân ngắn, mũ lệch, ôm bó phù như ôm con | nam trung niên, lắp bắp khi sợ, hiền
+@char: Sẻ | con gái Bồng, 9 tuổi | tóc hai chỏm, túi đầy sỏi, hay ngồi vắt vẻo trên then cổng | trẻ em, hỏi không ngừng
+@char: Mạ | lính gác trẻ cùng ca | cao, vụng, giáp mặc ngược | nam trẻ, hay thở dài
+@char: Bà Dưa | bán dưa muối bên cổng, 60 tuổi | khăn trùm, vại dưa to hơn người, cầm đũa dài như cầm roi | nữ già, chua, tỉnh
+@char: Thầy Cầu | người của đoàn thợ đến giúp giữ thành, 35 tuổi | áo vải thô, chân đất, tay đầy chai, luôn mang thước | nam, ngắn gọn, mệt mà cười
+@char: Ông lão | người đi đường, gần 60 tuổi | gầy đen, chân quấn vải rách, đi không nhanh không chậm | không có thoại, chỉ có hơi thở
+@source: S1 | Mặc tử, thiên Công Thâu | Wikisource tiếng Trung | https://zh.wikisource.org/wiki/墨子/公輸 | mười ngày đêm, cởi đai làm thành, ba trăm học trò, vua Sở thôi đánh, gặp mưa bị người gác không cho vào, câu kết
+@source: S2 | Mặc tử, thiên Hiệu lệnh | Wikisource tiếng Trung | https://zh.wikisource.org/wiki/墨子/號令 | trống chiều đóng cổng, phù hiệu, người gác thả sai bị tội
+@source: S3 | Mohism, Texts and Authorship | Stanford Encyclopedia of Philosophy | https://plato.stanford.edu/entries/mohism/texts.html | nhóm thiên về giữ thành và tính chất văn bản
+@source: S4 | Mozi (Mo-tzu) | Internet Encyclopedia of Philosophy | https://iep.utm.edu/page/mozi | phái Mặc chống đánh lấn, giúp nước nhỏ phòng thủ
+@fact: Sách Mặc tử kể ông đi mười ngày mười đêm từ Tề đến kinh đô Sở để can việc đánh Tống | S1
+@fact: Trong truyện, ông cởi đai lưng xếp làm thành và thắng cuộc so tài với Công Thâu | S1
+@fact: Truyện nói ba trăm học trò của ông đã cầm khí cụ giữ thành Tống chờ quân Sở | S1
+@fact: Lượt về qua Tống gặp mưa, ông xin trú ở cổng, người gác không cho vào | S1
+@fact: Lệ giữ thành trong sách Mặc tử buộc phải có phù mới được qua cổng, người gác sai phạm bị tội | S2
+@fact: Phái Mặc chủ trương không đánh lấn và giúp nước nhỏ phòng thủ | S3,S4
+@need: CHR | Người gác cổng mũ lệch, bó phù gỗ
+@need: CHR | Ông lão chân quấn vải, thắt lưng bằng dây rơm
+@need: CHR | Đoàn thợ áo thô chân đất, 6 dáng
+@need: MOT | Đi bộ xuyên ngày đêm, dáng mệt dần mà nhịp không đổi
+@need: MOT | Đứng gác ngủ gật rồi giật mình
+@need: BG | Cổng thành đất nện có mái hiên hẹp, vọng lâu gỗ
+@need: BG | Đường đất từ bắc xuống nam, núi, sông, đồng
+@need: PRP | Bó phù gỗ khớp đôi và then cổng lớn
+@need: PRP | Đai lưng xếp thành hình thành lũy
+@need: VFX | Mưa lớn nhiều lớp và vũng nước loang
+@need: SFX | Trống chiều mười hồi và mưa trên mái cổng
+@need: MUS | Khúc chờ đợi, trống da và sáo trúc nhát gừng
+@need: WPN | Mộc gỗ xếp chân tường, giáo dựng hàng, không ai dùng
+@need: TPL | Mẫu cảnh đếm ngày chờ, cùng một khung hình đổi ánh sáng
+## HỒI 1 | Không có phù thì không mở | Tin dữ đến, Bồng học thuộc một luật.
+### 1 | Tin chạy trước người | Cổng thành | sáng | 90s | cổng khép từ từ, vệt nắng hẹp lại
+Ý: Tin Sở sắp đánh làm cả thành nhốn nháo.
+Hình: Một người chạy vào, hét, chạy tiếp ra cổng kia. Tin lớn dần theo miệng. Bồng còn đang tìm cái mũ.
+Âm: Chó sủa, chum vại đổ. Trống da rời rạc.
+Shot: WS cổng và dòng người ngược xuôi; MS Bồng tìm mũ trên đầu mình; CU then cổng
+ĐÁM ĐÔNG: Nước Sở có thang cao đến mây!
+Bà Dưa: Cao đến mây thì leo lên mây, việc gì phải qua đây.
+Mạ: Bác Bồng, đóng cổng không?
+Bồng: Đóng... đóng chứ. Khoan, bà Dưa còn ở ngoài.
+### 2 | Đoàn người chân đất | Trong cổng | chiều | 95s | ba trăm đôi chân lướt qua khung
+Ý: Một đoàn thợ lạ tới giữ thành giúp, không lấy tiền.
+Hình: Ba trăm người áo thô, chân đất, vai vác gỗ, đi rất im. Thầy Cầu nhìn cổng, gõ vào then, lắc đầu, lấy thước.
+Âm: Bước chân đất đều. Tiếng gõ gỗ.
+Shot: LOW hàng trăm đôi chân; MS thầy Cầu gõ then; MCU Bồng ngờ vực
+Bồng: Các ông... người nước nào?
+Thầy Cầu: Nhiều nước. Then này mọt rồi.
+Bồng: Các ông lấy bao nhiêu?
+Thầy Cầu: Cho ít cơm. Nhạt cũng được.
+Bà Dưa: Nhạt là chê dưa tôi đấy à?
+### 3 | Một luật | Vọng lâu | tối | 85s | miếng phù gỗ tách đôi rồi khớp lại
+Ý: Bồng nhận luật, và ta biết vì sao ông sợ.
+Hình: Thầy Cầu khớp hai mảnh phù trước mặt Bồng. Bồng có vết sẹo lòng: năm ngoái mở cổng cho một người khóc lóc, kẻ ấy dẫn trộm vào, ông bị phạt suýt chết.
+Âm: Hai mảnh gỗ khớp cạch.
+Shot: ECU hai mảnh phù; MCU Bồng lẩm nhẩm; MS Sẻ nghe lỏm trên then cổng
+Thầy Cầu: Không có phù thì không mở. Kể cả tôi.
+Bồng: Kể cả... trời mưa?
+Thầy Cầu: Mưa không có phù.
+Bồng: Năm ngoái tôi thương người, mở một lần. Từ ấy lưng tôi cứ trở trời là nhớ.
+### 4 | Người đi đường | Đường đất phương bắc | bình minh | 80s | bàn chân cắt sang đồng hồ nắng
+Ý: Một người đi bộ ở nơi rất xa, chưa biết là ai.
+Hình: Bóng người nhỏ xíu giữa đồng. Cận bàn chân: dép đứt, buộc lại, đi tiếp. Ngày lật thành đêm mà nhịp bước không đổi.
+Âm: Bước chân, hơi thở. Sáo một câu.
+Shot: XWS đồng trống; ECU dép đứt; WS trời sao, người vẫn đi
+KHÔNG THOẠI: chỉ có bước chân đều đặn suốt cảnh
+### 5 | Mua muối | Phố sau cổng | ngày thứ hai chờ giặc | 85s | hũ muối lăn
+Ý: Thành phố tích trữ, bản tính người lộ ra vui vẻ.
+Hình: Người ta khuân mọi thứ về nhà. Có người mua ba cái cối. Bà Dưa bán dưa theo nửa cọng. Mạ mặc giáp ngược, ai cũng khen.
+Âm: Trả giá, cãi cọ, sáo nhát gừng.
+Shot: WS phố chật ních; CU nửa cọng dưa; MS Mạ và cái giáp ngược
+ĐÁM ĐÔNG: Hôm qua một vại, hôm nay nửa cọng? Bà bán hay bà ban?
+Bà Dưa: Hôm qua chưa có giặc.
+Mạ: Bà ơi, cháu có ăn đâu mà bà cũng nhìn cháu.
+Bà Dưa: Tôi nhìn cái giáp. Cậu định đánh giặc bằng lưng à?
+### 6 | Giặc trông thế nào | Trên then cổng | chiều | 85s | sỏi xếp thành thành lũy nhỏ
+Ý: Sẻ hỏi điều người lớn không dám hỏi.
+Hình: Sẻ xếp sỏi thành thành lũy trên bậc cổng, cho mỗi viên một cái tên. Có một viên cô để riêng ra ngoài.
+Âm: Sỏi lách cách. Trống chiều đếm mười hồi, cổng khép.
+Shot: TOP thành lũy sỏi; MCU Sẻ; MS Bồng đếm trống
+Sẻ: Cha ơi, giặc trông thế nào?
+Bồng: Thì... dữ.
+Sẻ: Nó có con không?
+Bồng: Con hỏi thế thì cha gác làm sao được.
+Sẻ: Viên này ở ngoài. Trời tối rồi, có cho nó vào không cha?
+### 7 | Bồng lại mềm lòng | Cổng thành | đêm thứ ba | 110s | then cổng rơi nặng
+Ý: Ông mở cổng cho một người quen, bị bắt quả tang. Luật thành lời thề.
+Hình: Ông em họ say rượu gọi cổng ba lần. Bồng hé một khe. Thầy Cầu đứng ngay sau, không quát, chỉ tự mình khép cổng lại và ngồi xuống cạnh ông.
+Âm: Tiếng gọi lè nhè. Then cổng rơi. Lặng.
+Shot: MS khe cổng hé; MCU thầy Cầu trong bóng tối; CU tay Bồng run
+Bồng: Nó là em họ tôi. Tôi nhận ra giọng.
+Thầy Cầu: Ừ. Đêm nay là giọng thật.
+Bồng: Ông phạt tôi đi.
+Thầy Cầu: Trong này có bảy nghìn người ngủ được, vì nghĩ ở đây có người không ngủ.
+Bồng: ... Từ nay ai tôi cũng không mở. Cha tôi sống lại tôi cũng không mở.
+### 8 | Báo động con bò | Trên tường thành | đêm thứ tư | 95s | đuốc nối nhau sáng rồi tắt
+Ý: Báo động giả, nỗi sợ thành trò cười, rồi cười xong lại sợ.
+Hình: Bóng đen to có sừng tiến đến cổng. Trống dồn, đuốc rực, bảy nghìn người thức. Đến gần: con bò lạc của bà Dưa.
+Âm: Trống dồn, im, một tiếng bò rống.
+Shot: LOW bóng có sừng; WS tường thành sáng đuốc; MCU con bò
+Mạ: Nó... nó có sừng!
+Bồng: Phù đâu? Có phù không?
+Bà Dưa: Con Vàng nhà tôi đấy! Nó đi hai hôm nay rồi!
+Bồng: Không... không có phù thì không mở.
+## HỒI 2 | Chờ | Ngày nối ngày không có gì xảy ra, và chờ đợi thành một thứ giặc.
+### 9 | Ngày thứ sáu | Cùng khung hình cổng thành | nhiều giờ trong ngày | 90s | ánh sáng quét ngang cổng
+Ý: Thời gian phình ra. Cùng một góc máy, người đổi, việc không đổi.
+Hình: Khung hình cố định. Sáng, trưa, chiều, đêm lướt qua. Mạ ngủ đứng, bà Dưa đổi vại, con bò bên ngoài nhìn vào. Bồng không rời chỗ.
+Âm: Mỗi lần sáng tối là một tiếng trống.
+Shot: WS cố định, tua thời gian; CU mắt Bồng thâm dần; MS con bò kiên nhẫn
+Mạ: Bác ơi, hôm nay là hôm nào?
+Bồng: Hôm qua cộng một.
+Mạ: Thế bao giờ thì đánh?
+Bà Dưa: Bao giờ dưa chua.
+### 10 | Qua sông | Bến sông lớn | ngày thứ bảy của người đi bộ | 90s | nước phủ khung hình
+Ý: Người đi bộ kiệt sức, không dừng.
+Hình: Ông lão xé vạt áo quấn chân. Vạt áo ngắn dần qua từng bến sông. Người lái đò không lấy tiền, chỉ nhìn chân ông.
+Âm: Nước, vải xé. Hơi thở nặng.
+Shot: ECU vải quấn chân; MS trên đò; XWS bờ bên kia
+KHÔNG THOẠI: tiếng vải xé và mái chèo thay cho lời
+### 11 | Nói cho kịp | Khắp thành | đêm thứ tám | 110s | những ô cửa sáng đèn
+Ý: Tưởng sắp chết nên ai cũng nói thật.
+Hình: Từng ô cửa một chuyện: người trả nợ, kẻ xin lỗi, Mạ đứng trước cửa một cô gái mười lần giơ tay gõ. Bồng nghe lỏm cả thành từ chân tường.
+Âm: Nhiều giọng nhỏ. Sáo trúc mềm.
+Shot: Chuỗi WS ô cửa sáng; MS Mạ và cánh cửa; MCU Bồng mỉm cười
+ĐÁM ĐÔNG: Ông Tư này, cái cuốc ông mất năm kia, tôi lấy đấy.
+Mạ: Tôi... nhỡ mai tôi chết thì... cô cho tôi hỏi cái này.
+Bà Dưa: Ba mươi năm tôi bán dưa cho ông, tôi pha thêm nước. Thôi, nói rồi, tôi đi ngủ.
+Sẻ: Cha ơi, sao giặc sắp đến mà ai cũng tử tế thế?
+### 12 | Người thầy đi một mình | Vọng lâu | đêm thứ chín | 105s | đốm lửa nhỏ giữa trời đen
+Ý: Thầy Cầu cũng sợ. Hé lộ có người đã đi can.
+Hình: Thầy Cầu vót gỗ, vót hỏng ba lần. Anh kể thầy mình đi sang Sở, đi một mình. Bồng nghe mà tưởng chuyện hoang.
+Âm: Dao vót. Gió trên vọng lâu.
+Shot: MS hai người quanh đốm lửa; CU thanh gỗ vót hỏng; MCU thầy Cầu
+Thầy Cầu: Thầy tôi đi sang bên ấy rồi. Xin họ đừng đánh.
+Bồng: Đi với bao nhiêu quân? Đi ngựa à?
+Thầy Cầu: Một mình. Đi bộ. Thầy tôi tiết kiệm lắm.
+Bồng: Thế thì... chúng ta cứ giữ cổng cho chắc ông ạ.
+### 13 | Ngày ấy | Trên tường thành | bình minh ngày thứ mười | 115s | mặt trời lên, không có gì
+Ý: Ngày được đoán là ngày đánh. Tất cả đứng chờ. Không ai đến.
+Hình: Bảy nghìn người nín thở. Sương tan dần trên đồng, lộ ra... đồng. Một con chim hạ xuống mũi giáo của Mạ.
+Âm: Lặng tuyệt đối, chim hót một câu.
+Shot: XWS tường thành đầy người; POV đồng trống trong sương; CU chim trên mũi giáo
+Mạ: Chưa đến.
+Bồng: Suỵt. Chắc... chắc họ dậy muộn.
+Sẻ: Hay họ lạc đường? Cha ra chỉ đường cho họ đi!
+### 14 | Cái đai trên sàn | Cung nước Sở, chỉ thấy bóng | cùng ngày | 120s | vòng đai khép lại thành cổng
+Ý: Trận đánh thật diễn ra trên sàn nhà, bằng đai lưng và mẩu gỗ.
+Hình: Sàn gỗ bóng. Đôi tay chai cởi đai lưng, xếp thành vòng. Những mẩu gỗ nhỏ tiến lại chín lần, chín lần lùi. Không thấy mặt ai, chỉ thấy bóng trên rèm. Vòng đai còn nguyên.
+Âm: Gỗ chạm sàn. Mỗi lần lùi là một nhịp sáo. Cuối cùng một tiếng thở dài.
+Shot: TOP vòng đai trên sàn; ECU tay chai đẩy nhẹ; WS bóng người trên rèm
+KHÔNG THOẠI: chín lần gỗ chạm sàn, chín lần gỗ lùi
+### 15 | Giận vì không có giặc | Quảng trường | ngày thứ mười lăm | 95s | đám đông tản như nước rút
+Ý: Hết sợ thì quay ra giận, nợ cũ khui lại.
+Hình: Người ta cãi nhau vì những lời thú nhận đêm nọ. Người mất cuốc đòi cuốc. Khách đòi bà Dưa ba mươi năm nước lã. Có người mắng đoàn thợ dọa dân.
+Âm: Ồn ào chồng lớp. Trống da mỉa mai.
+Shot: WS quảng trường cãi nhau; MCU thầy Cầu im lặng chịu; MS Mạ và cô gái không nhìn nhau
+ĐÁM ĐÔNG: Giặc đâu? Tôi mua ba cái cối!
+ĐÁM ĐÔNG: Đêm ấy tôi tưởng chết tôi mới nói! Trả cuốc thì được, đừng kể vợ tôi!
+Thầy Cầu: Không có giặc thì bà con giận tôi. Cũng được.
+Bà Dưa: Đã bảo rồi. Tử tế thì để được mấy hôm, dưa còn để được lâu hơn.
+### 16 | Người gác cổng giỏi nhất | Cổng thành | ngày thứ mười tám | 85s | phù khớp cạch
+Ý: Bồng thành người nghiêm nhất thành, được khen, và bắt đầu tự hào.
+Hình: Bồng chặn cả người của thầy Cầu quên phù. Anh ta cười, vái, đi vòng lấy phù. Cả phố vỗ tay. Bồng đứng thẳng, mũ lần đầu ngay ngắn.
+Âm: Vỗ tay. Sáo vui hơi vênh váo.
+Shot: MS Bồng giơ tay chặn; CU mũ được chỉnh ngay; MCU Sẻ nhìn cha lạ lẫm
+Bồng: Không có phù thì không mở!
+ĐÁM ĐÔNG: Cổng nhà mình có bác Bồng thì ruồi cũng phải có phù!
+Sẻ: Cha nói câu ấy giống người khác quá.
+### 17 | Mây kéo về | Đường đất từ phương nam | chiều | 85s | giọt mưa đầu rơi trên bụi
+Ý: Người đi bộ đang trên đường về, lần này đi ngang thành này.
+Hình: Ông lão đi chậm hơn. Áo không còn vạt, giữ bằng dây rơm. Trước mặt là tường thành Tống dưới mây đen. Ông mỉm cười, lần đầu ta thấy mặt ông.
+Âm: Sấm xa. Bước chân trên bụi, rồi trên bùn.
+Shot: XWS người nhỏ và thành lớn; CU dây rơm thắt lưng; MCU ông lão
+KHÔNG THOẠI: sấm và mưa trả lời bước chân
+## HỒI 3 | Mưa không có phù | Người cứu thành gõ cổng thành.
+### 18 | Xin trú | Trước cổng thành | chiều tối, mưa lớn | 135s | mưa kẻ sọc giữa hai người
+Ý: Ông lão xin trú, Bồng từ chối đúng luật.
+Hình: Ông lão chỉ vào mái cổng, chỉ lên trời, cười. Bồng chìa mảnh phù. Ông lão xòe hai bàn tay không, đầy chai. Bồng nuốt nước bọt, chỉ ra xa. Ông lão nhìn mảnh phù rất lâu, rồi gật, gần như vui.
+Âm: Mưa trút. Giọng Bồng phải gào. Ông lão không nói.
+Shot: OTS Bồng qua ô cửa nhỏ; ECU hai lòng bàn tay chai; MCU ông lão gật; WS mái hiên hẹp
+Bồng: Phù! Phù đâu ông?
+Bồng: Không có thì... thì không vào được! Kể cả đứng dưới mái, mái cũng là của cổng!
+Bồng: Ông đừng cười. Luật đấy ông ạ. Tôi mà mở là bảy nghìn người mất ngủ.
+Mạ: Bác ơi, ông ấy già quá.
+Bồng: Năm ngoái cái người khóc cũng già.
+### 19 | Khe cửa | Hai bên cánh cổng | đêm mưa | 120s | nước chảy qua khe thành dòng sáng
+Ý: Sẻ lén cho ông nửa cái bánh, ông trả lại bằng một việc nhỏ.
+Hình: Sẻ đẩy nửa bánh qua khe dưới cổng. Bàn tay chai nhận, rồi đẩy lại một nửa của nửa ấy. Ông lão ướt sũng, đi vòng xem then, xem mái, lấy mảnh ngói rơi kê lại chỗ dột phía trong đúng trên đầu Bồng.
+Âm: Mưa. Chỗ dột ngừng nhỏ, Bồng ngẩng lên không hiểu.
+Shot: ECU nửa bánh qua khe; MS ông lão kê ngói; MCU Bồng nhìn chỗ dột đã khô
+Sẻ: Ông ơi, bánh cứng đấy, ông ngâm mưa mà ăn.
+Sẻ: Ông không có đai à? Sao ông buộc rơm?
+Sẻ: Cha ơi, ông ấy cười chứ không nói. Đai ông ấy mất rồi.
+Bồng: Vào nhà. Đừng... đừng làm cha khó.
+### 20 | Luật không biết mưa | Trong vòm cổng | khuya | 105s | đèn lồng chao, bóng then cổng vắt ngang mặt
+Ý: Bồng dằn vặt, cầm then trong tay mà không nhấc.
+Hình: Bồng đặt tay lên then, nhấc nửa gang, lại hạ. Ba lần. Ông cởi áo tơi của mình, nhét qua khe cổng. Áo tơi nằm ngoài mưa. Sáng ra nó được gấp gọn, đặt trên bậc khô nhất.
+Âm: Then kêu cót két ba lần. Mưa ngớt dần.
+Shot: CU tay trên then; ECU áo tơi luồn qua khe; WS bình minh, bậc cổng trống, áo gấp gọn
+Bồng: Ông cầm cái này. Áo thì không cần phù.
+Bồng: Ông còn đấy không? ... Ông ơi?
+Sẻ: Cha mở đi mà.
+Bồng: Cha biết. Cha biết là nên mở. Khổ nỗi năm ngoái cha cũng biết thế.
+### 21 | Tin muộn | Cổng thành | sáng | 115s | tiếng reo lan như sáng cột đèn
+Ý: Tin không có chiến tranh đến, kèm chuyện kể, chi tiết cái đai.
+Hình: Người đưa tin có phù hẳn hoi phi ngựa vào. Đám đông vây. Anh kể bằng tay: một ông già, một cái đai, một vòng tròn trên sàn. Sẻ đang xếp sỏi thì ngừng tay.
+Âm: Reo hò, mũ tung. Giọng người đưa tin lọt qua. Rồi giọng Sẻ, và mọi tiếng tắt.
+Shot: WS cổng rộ lên; MS người đưa tin tả vòng tròn; ECU viên sỏi rơi; MCU Bồng
+ĐÁM ĐÔNG: Vua Sở thôi đánh rồi! Có một ông già đi bộ mười ngày đến can!
+ĐÁM ĐÔNG: Ông ấy cởi đai lưng xếp làm cái thành, đánh chín lần không đổ! Xong ông về, quên cả đai!
+Sẻ: Cha ơi. Ông hôm qua không có đai.
+### 22 | Phá luật | Con đường sau mưa | tiếp ngay | 125s | dấu chân đầy nước phản chiếu trời
+Ý: Bồng bỏ cổng chạy theo, lần đầu tự phá luật, và trễ.
+Hình: Bồng mở toang cổng, chạy ra không phù, mũ rơi. Đường bùn có hai hàng dấu chân quấn vải, đầy nước mưa, soi trời. Ông chạy theo đến ngã ba, dấu chân nhòe vào đồng. Con bò bà Dưa đứng đó nhai cỏ.
+Âm: Chân lội, thở dốc. Rồi chỉ còn ếch nhái.
+Shot: MS Bồng lao qua cổng; ECU dấu chân đầy nước; XWS người nhỏ giữa ngã ba
+Bồng: Ông ơi! Vào được rồi! Vào được rồi ông ơi!
+Bồng: ... Tôi mở rồi mà.
+### 23 | Ai viết cái luật ấy | Vọng lâu | chiều | 125s | hai nửa phù đặt cạnh nhau
+Ý: Cú chuyển thứ hai. Cái luật là của chính ông.
+Hình: Bồng dập đầu xin chịu tội. Thầy Cầu nghe kể, cười đến chảy nước mắt, rồi khóc thật. Anh lật mặt sau tấm luật treo cổng: nét chữ già, xấu, chắc.
+Âm: Cười lẫn khóc. Sáo trúc dịu.
+Shot: MS Bồng quỳ; MCU thầy Cầu; ECU nét chữ trên tấm luật
+Bồng: Tôi đuổi ông ấy. Tôi bắt ông ấy đứng mưa cả đêm.
+Thầy Cầu: Bác có biết ai viết câu ấy không? Không có phù thì không mở.
+Bồng: ... Không.
+Thầy Cầu: Thầy tôi. Bác mà mở, có khi thầy tôi mới giận.
+Bồng: Thảo nào ông ấy gật. Tôi cứ tưởng ông ấy lẫn.
+### 24 | Mái hiên thứ hai | Ngoài cổng thành | mùa mưa sau | 135s | mưa phủ, mái hiên nhỏ sáng một ngọn đèn
+Ý: Bồng tìm cách giữ cả luật lẫn người.
+Hình: Cuộc sống về như cũ, người ta tiếc tiền mua cối. Bồng dựng ngoài cổng một mái hiên, không cần phù, có ghế, có vại dưa. Mưa lại đến, một người lạ chạy vào trú. Trên cột treo một cái đai lưng mới. Xa trên đường, bóng ai đó đi bộ, chưa biết là ai.
+Âm: Mưa hiền. Khúc chờ đợi thành khúc trú mưa.
+Shot: MS Bồng đóng cái cọc cuối; WS mái hiên trong mưa; CU cái đai mới; XWS bóng người trên đường
+Bà Dưa: Mái này ngoài cổng, luật nào quản?
+Bồng: Không luật nào. Cho nên tôi mới dựng ở đây.
+Sẻ: Ông ấy có quay lại không cha?
+Bồng: Không biết. Con để phần dưa.
+KỂ: Chuyện này chép trong sách Mặc tử. Sách kết rằng, ai lo việc từ lúc chưa thành thì đám đông chẳng biết công, ai tranh việc giữa thanh thiên thì đám đông biết cả.

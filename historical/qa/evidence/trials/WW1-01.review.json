@@ -1,0 +1,91 @@
+{
+ "film": "WW1-01",
+ "mp4_sha256": "d7017e3b782bf004070ca60cec7d62d2147d7a3fcf4bb3839797c3b2433e7995",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 17,
+  "dien_xuat": 10,
+  "nhan_vat": 8,
+  "boi_canh": 12,
+  "dien_thoai": 8,
+  "loi": 7,
+  "am": 7,
+  "lich_su": 8
+ },
+ "total": 77,
+ "blockers": [],
+ "findings": [
+  {
+   "t": 58.417,
+   "level": "vừa",
+   "what": "Khoác áo: từ 58,375 sang 58,417 chiếc áo Thìn đang cầm bị thay trong một khung bằng hình áo khác, sáng hơn, đã nằm trên lưng Lành; hai khung 58,417 và 58,458 thấy cả hai chiếc áo cùng lúc, bàn tay Thìn khuất hẳn, rồi mới cắt ở 58,5. Sửa: ẩn áo cũ đúng khung áo mới hiện, thêm 3–4 khung áo được nhấc lên theo tay, hoặc đổi áo đúng khung cắt cảnh."
+  },
+  {
+   "t": 59.0,
+   "level": "vừa",
+   "what": "Lành há miệng giữ nguyên một hình từ khoảng 59,0 đến 63,2 (hơn 4 giây) trong khi người nói là Thìn (59,75–62,41). Trên điện thoại dễ tưởng Lành đang nói, và làm cứng đúng nhịp tình cảm. Sửa: ngạc nhiên 0,4–0,6 giây rồi khép miệng, chuyển mắt và mày."
+  },
+  {
+   "t": 63.125,
+   "level": "vừa",
+   "what": "Mặt Thìn đang sáng cam ở 62,9–63,0, sang cỡ cảnh 63,13–65,54 tối thành nâu sẫm, tới 65,54 sáng lại; nguồn đèn trong cảnh không đổi. Sửa: dùng cùng mức sáng nhân vật cho ba cỡ cảnh."
+  },
+  {
+   "t": 189.167,
+   "level": "vừa",
+   "what": "Cắt từ trung cận sang trung cảnh: bút và tấm kê giấy trên tay cô Gấm (còn ở 189,125) biến mất ở 189,167; khung đầu tay vẫn ở dáng cầm bút nhưng rỗng, khung sau 189,208 nhảy sang dáng đặt tay lên đùi. Sửa: giữ bút và tấm kê trong cảnh sau, hoặc cho cô đặt xuống trước khi cắt."
+  },
+  {
+   "t": 192.708,
+   "level": "vừa",
+   "what": "Khung đầu tiên sau cắt cảnh còn giữ dáng cũ rồi nhảy sang dáng mới ở khung kế: 18,25; 52,08; 189,17; 192,71; 202,38; 205,71. Rõ nhất ở 192,708 sang 192,75: đầu và nón cô Gấm xoay mạnh trong một khung. Sửa: tính dáng của cảnh mới ngay từ khung đầu, không nội suy từ cảnh trước."
+  },
+  {
+   "t": 200.083,
+   "level": "vừa",
+   "what": "Cất thư vào hòm: từ 200,042 sang 200,083 lá thư nhảy khoảng 100 điểm ảnh sang phải và chui vào sau mép hòm trong một khung, bàn tay đứng yên. Sửa: cho thư trượt theo tay 4–6 khung rồi mới buông."
+  },
+  {
+   "t": 13.5,
+   "level": "vừa",
+   "what": "Hàng thợ chờ viết thư (0–22 giây, rõ nhất 12–18): áo thắt eo, vạt xòe xếp nếp, nhìn ra váy nữ; ba mẫu người lặp lại chỉ đổi màu. Làm mờ ý 'lính thợ nam' ngay cảnh mở đầu. Sửa: vạt áo thẳng, bỏ nếp xếp, thêm khác biệt vóc dáng."
+  },
+  {
+   "t": 186.8,
+   "level": "vừa",
+   "what": "Câu cú lật 'Trước cả lá thư đầu tiên' bị máy nhận dạng sai nặng trên bản trộn (CER 0,474), dù lời cao hơn nền 15,2 dB nên nhiều khả năng do phát âm chứ không do nhạc che. Cũng yếu: 107,2 (0,429) và 190,0 (0,318). Đây là số đo máy, cần người nghe xác nhận. Sửa nếu đúng: thu lại ba câu, đọc chậm hơn."
+  },
+  {
+   "t": 66.5,
+   "level": "nhẹ",
+   "what": "Không có nhạc liên tục khoảng 66,5–162 giây (chừng 44% phim). Có thể là chủ ý từ lúc Thìn đi đến khi thư hồi âm về, nhưng các quãng không lời như 80–84 và 148–152 chỉ còn khoảng -34 đến -42 dBFS, loa điện thoại gần như câm. Cần người nghe quyết định."
+  },
+  {
+   "t": 80.2,
+   "level": "nhẹ",
+   "what": "Đôi giày há mõm dưới giường màu nâu nhạt có dây, còn giày Thìn đi ra cửa ở 70–71,7 là giày sẫm trơn. Nên cho cùng mẫu."
+  },
+  {
+   "t": 84.5,
+   "level": "nhẹ",
+   "what": "Lành quay nghiêng mạnh: khóe miệng và viền sáng lòi ra ngoài đường cằm, giữ khoảng 7 giây (83,8–91,5). Khóe miệng bác Kèn cũng ló ngoài ria ở khoảng 120,2–120,4."
+  },
+  {
+   "t": 83.8,
+   "level": "nhẹ",
+   "what": "Hai cảnh đôi dài ít đổi dáng: 83,8–91,5 và 123,6–135,2; chủ yếu chỉ đầu và miệng cử động."
+  },
+  {
+   "t": 142.33,
+   "level": "nhẹ",
+   "what": "Giấy báo tử và dấu của cơ quan Pháp viết bằng tiếng Việt (142–163). Là quy ước cho người xem dễ hiểu, nhưng nên có một dòng tiếng Pháp nhỏ hoặc ghi chú."
+  },
+  {
+   "t": 40.7,
+   "level": "nhẹ",
+   "what": "Thư gửi tháng Giêng, thư trả lời tới nơi trong tháng Ba: khá gấp cho đường biển hai chiều Pháp – Bắc Kỳ năm 1917."
+  }
+ ],
+ "method": "Tách khung từ đúng tệp MP4 có mã băm trên. Xem toàn phim ở 1 và 4 khung/giây; xem 6–24 khung/giây ở các chỗ khoác áo, đi vòng bàn, hạ thư, mở và đóng cửa, đặt tay lên vai, trao thư, cất thư, đóng dấu, chuyển cảnh đen; so khung liền kề toàn phim bằng máy để tìm chỗ nhảy hình rồi xem lại bằng mắt các chỗ nghi. Xem cỡ 640 điểm ảnh cho điện thoại. Âm thanh chỉ đo, không nghe được: độ to, lời so với nền theo từng câu, thời điểm va chạm, quãng không nhạc, heard.json. Vì vậy điểm lời và âm là tạm, cần người nghe. QA kỹ thuật của máy ghi riêng, không cộng vào điểm. Chờ người duyệt."
+}

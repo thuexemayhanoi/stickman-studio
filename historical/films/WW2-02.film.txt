@@ -1,0 +1,247 @@
+# WW2-02 | Chuyên gia lúa nước
+@logline: Sáu lính thợ Việt ở miền nam nước Pháp nhận bừa là biết cấy lúa để khỏi về trại, trong khi cả đội chỉ có thợ cắt tóc, thợ may và dân chài, còn ruộng thì đêm nào cũng có ai đó sửa hộ.
+@period: Mùa thu 1941 đến mùa hè 1945, vĩ thanh 1952
+@place: Một trang trại hư cấu tên mas Saint-Aubin ở vùng Camargue, miền nam nước Pháp
+@premise: Nước Pháp thiếu ăn, chủ đất Camargue muốn trồng lúa. Người ta tin chắc rằng dân An Nam đương nhiên biết cấy. Cả đội của Tạo giơ tay nhận việc, vì ra ruộng còn hơn nằm trại đói. Không ai trong số họ từng cấy lúa.
+@conflict: Vụ này hỏng thì cả đội bị trả về trại, chủ mất vốn, và hàng xóm có cớ đuổi họ đi. Họ phải diễn vai chuyên gia trước chủ, trước quan chức, trước báo chí, và tệ nhất là trước cây lúa.
+@twist: Người sửa ruộng ban đêm là Vicente, anh chăn ngựa ai cũng tưởng câm. Anh là dân trồng lúa vùng Valencia tị nạn, giấu nghề vì sợ bị đưa vào đội lao động ngoại kiều. Năm 1945 có lệnh giao cho đội của Tạo dạy nghề lúa cho người Tây Ban Nha, và học viên đầu tiên bước vào lớp là Vicente.
+@theme: Người ta gán cho mình một cái nghề theo màu da, còn tình bạn thì học bằng tay.
+@fiction: Có thật: lính thợ Đông Dương đưa sang Pháp, việc đưa họ ra trồng lúa ở Camargue, tiền chủ trả mà thợ hầu như không nhận, đời sống thiếu thốn, lệnh năm 1945 bảo họ truyền nghề cho thợ Tây Ban Nha, chuyện hồi hương kéo dài tới 1952. Hư cấu: trang trại, cả đội, Vicente và chuyện người Valencia chỉ cách trồng. Sản lượng vụ đầu giữa các nguồn chênh nhau nên phim không nêu con số.
+@char: Tạo | đội trưởng, thợ cắt tóc Hải Phòng, 31 tuổi | ria tỉa kỹ, lược giắt túi áo, đứng dáng thầy | nam giọng Bắc, trơn, ứng biến nhanh
+@char: Phúc | thợ may, 24 tuổi | gầy, thước dây quàng cổ, sợ đỉa | nam giọng Bắc, than thở có duyên
+@char: Bảy Chài | dân chài miền Nam, 35 tuổi | vai rộng, cởi trần, nhìn nước là vui | nam giọng Nam, ồm, thật thà
+@char: Lân | thông ngôn, con nhà tổng, 22 tuổi | kính, sách bỏ túi, giày luôn khô | nam trẻ, văn vẻ, hay dịch sai có chủ ý
+@char: Ông Roumestan | chủ trang trại, 60 tuổi | bụng to, mũ rơm, khăn đỏ, nói bằng cả hai tay | nam Pháp miền nam, ồn, cả tin
+@char: Bà Odile | vợ ông chủ | tạp dề xanh, chùm chìa khóa, mắt nhìn thấu người | nữ, khô, tốt ngầm
+@char: Vicente | người chăn ngựa bị cho là câm, 40 tuổi | mũ nồi, giày đế dây, đi không tiếng động | nam, trầm, chỉ nói từ nửa sau phim
+@source: S1 | Riziculture en Camargue | Wikipédia | https://fr.wikipedia.org/wiki/Riziculture_en_Camargue | số lính thợ, nhóm đầu tiên ra Camargue năm 1941, vụ 1942, tăng số người năm 1943
+@source: S2 | Les travailleurs indochinois en France pendant la Seconde Guerre mondiale | Musée de l'histoire de l'immigration | https://www.histoire-immigration.fr/les-etrangers-dans-les-guerres-en-france/les-travailleurs-indochinois-en-france-pendant-la-seconde-guerre-mondiale | bối cảnh tuyển mộ và quản lý lính thợ
+@source: S3 | Le terrible destin de ces Vietnamiens exilés de force dans les rizières de Camargue | Midi Libre | https://www.midilibre.fr/2024/01/21/week-end-histoire-le-terrible-destin-de-ces-vietnamiens-exiles-de-force-dans-les-rizieres-de-camargue-11708793.php | vụ gặt tháng 9 năm 1942, tiền công, lệnh truyền nghề năm 1945
+@source: S4 | Des poudreries aux rizières | Académie d'Aix-Marseille | https://www.pedagogie.ac-aix-marseille.fr/upload/docs/application/pdf/2021-06/des_poudreries_aux_rizieres_v1.pdf | tiền chủ trả cho cơ quan quản lý và phần thợ nhận, chỗ ngủ, giày dép
+@source: S5 | Création des groupements de travailleurs étrangers | Prisons militaires du Cherche-Midi et de Mauzac | https://prisons-cherche-midi-mauzac.com/varia/creation-des-compagnies-et-des-groupements-de-travailleurs-etrangers%C2%A0en-surnombre-dans-leconomie-nationale-7680 | luật 27 tháng 9 năm 1940 về đội lao động ngoại kiều, phần đông là người Tây Ban Nha
+@fact: Từ tháng 10 năm 1939 tới tháng 5 năm 1940 khoảng 20.000 lính thợ Đông Dương được đưa sang Pháp. | S1
+@fact: Mùa thu 1941 nhóm đầu tiên được đưa ra Camargue thử trồng lúa, vụ đầu gặt năm 1942. | S1, S3
+@fact: Chủ trang trại trả cơ quan quản lý chừng 50 franc một ngày cho mỗi người, còn thợ chỉ nhận một phần nhỏ. | S4
+@fact: Thợ ngủ trên rơm, thiếu giày, thiếu ấm. | S4
+@fact: Luật tháng 9 năm 1940 cho phép gom người ngoại quốc từ 18 đến 55 tuổi vào các đội lao động, phần đông là người Tây Ban Nha tị nạn. | S5
+@fact: Năm 1945 có lệnh cho lính thợ Việt truyền nghề trồng lúa cho thợ Tây Ban Nha. | S3
+@need: CHR | Thợ cắt tóc Hải Phòng ria tỉa, lược giắt túi áo
+@need: CHR | Chủ trang trại miền nam nước Pháp khăn đỏ, mũ rơm
+@need: CHR | Người chăn ngựa giày đế dây
+@need: MOT | Đi trong bùn rút chân không nổi, ngã ngồi
+@need: MOT | Cấy lúa vụng, rồi cấy lúa đều tay thành hàng
+@need: BG | Đồng nước Camargue bốn mùa, trời thấp, cò trắng
+@need: BG | Chuồng ngựa cải làm chỗ ngủ, rơm và mái dột
+@need: PRP | Bó mạ, liềm, sào đo nước có vạch
+@need: PRP | Bảng đen, phấn và chứng chỉ có dấu đỏ
+@need: CAM | Toàn cảnh đối xứng hài, cả đội xếp hàng đứng nghiêm trong bùn
+@need: VFX | Mặt ruộng thành gương, trời lộn ngược
+@need: SFX | Bùn rút chân, ếch, gió mistral
+@need: MUS | Phong cầm miền nam chơi nhại quân nhạc, có đàn nguyệt đáp
+## HỒI 1 | Gieo | Nói dối cho khỏi về trại
+### 1 | Ai biết cấy | Sân trại lính thợ gần Marseille | mùa thu 1941 | 95s | cánh tay giơ che hết khung
+Ý: Một câu hỏi, sáu cánh tay giơ, không ai nói thật.
+Hình: Hàng người gầy co ro. Viên quản lý đọc giấy. Tạo giơ tay trước, năm người kia giơ theo như vẽ.
+Âm: Gió mistral, bụng sôi thành nhịp.
+Shot: WS sân trại; MCU Tạo giơ tay; CU năm cánh tay lần lượt
+ĐÁM ĐÔNG: Ai biết trồng lúa nước? Có ăn, có rơm ngủ!
+Tạo: Tôi! Ba đời cấy lúa!
+Phúc: Anh là thợ cắt tóc mà.
+Tạo: Tóc với lúa khác gì nhau. Dài thì cắt.
+### 2 | Khai nghề | Bàn giấy | tiếp theo | 80s | con dấu đóng
+Ý: Lân dịch nghề của từng người, và dưới ngòi bút của anh ai cũng thành nông dân.
+Hình: Từng người bước tới bàn. Lân đẩy kính, nói tiếng Pháp trôi chảy, mặt không đổi.
+Âm: Dấu đóng từng nhịp.
+Shot: MS bàn giấy; MCU Lân; CU ô nghề nghiệp
+Phúc: Tôi may com lê.
+Lân: Anh ấy chuyên khâu bờ ruộng.
+Bảy Chài: Tui đánh cá.
+Lân: Ông này phụ trách nước.
+### 3 | Ba mươi héc ta và một ông chủ | Trang trại Saint-Aubin | trưa | 95s | cò trắng bay lên
+Ý: Ông Roumestan đón họ như đón giáo sư. Ông có đất mặn, có sách, có niềm tin.
+Hình: Đồng phẳng tới chân trời. Ông chủ dang tay. Bà Odile đứng sau, đọc tập hồ sơ, ngước nhìn từng người, gấp hồ sơ lại.
+Âm: Phong cầm nhại quân nhạc.
+Shot: WS đồng nước; MS ông chủ; MCU Bà Odile gấp hồ sơ
+Ông Roumestan: Các ông An Nam! Lúa trong máu các ông!
+Phúc: Máu tôi có mỗi cháo.
+Lân: Anh ấy nói rất vinh dự.
+Bà Odile: Ông nào phụ trách khâu bờ ruộng? Áo chồng tôi rách nách.
+### 4 | Chuồng ngựa năm sao | Chỗ ngủ | tối | 80s | rơm bay
+Ý: Chỗ ngủ là chuồng ngựa cải lại. Người chăn ngựa dọn sang góc, gật đầu, không nói gì.
+Hình: Rơm, mái dột, một con ngựa trắng nhìn họ như nhìn khách trọ. Vicente mắc đèn lên cao, để lại tấm bạt rồi đi, không tiếng bước chân.
+Âm: Ngựa thở, mưa dột vào xô.
+Shot: WS chuồng ngựa; MCU con ngựa; CU đôi giày đế dây
+Bảy Chài: Chú ấy bị câm à?
+Lân: Bà chủ bảo thế.
+Phúc: Câm mà sướng. Khỏi phải khai nghề.
+### 5 | Nhớ lại xem | Chuồng ngựa | đêm | 90s | tranh vẽ bằng rơm
+Ý: Sáu người góp lại những gì họ biết về lúa, được đúng bốn câu ca dao.
+Hình: Họ lấy rơm bày thành ruộng. Tạo lấy lược chải rơm làm hàng.
+Âm: Đàn nguyệt nhỏ.
+Shot: WS vòng người quanh ruộng rơm; CU cái lược; MCU từng người
+Tạo: Nhất nước, nhì phân, tam cần, tứ giống. Ai nhớ tiếp?
+Phúc: Hết rồi. Hết bốn cái là hết.
+Bảy Chài: Vậy đủ. Nước để tui.
+Lân: Tôi có đọc một cuốn sách về ruộng. Tiểu thuyết.
+### 6 | Gieo thử | Ruộng số một | mùa xuân 1942 | 100s | bùn kéo giày
+Ý: Buổi gieo đầu tiên có cả ông chủ và ông phóng viên báo tỉnh. Họ gieo rất đẹp, và sai hết.
+Hình: Đội hình sáu người bước đều như duyệt binh. Bùn giữ giày. Phúc ngã ngồi, đứng dậy, chào.
+Âm: Bùn mút chân, máy ảnh.
+Shot: WS đội hình trong bùn; MS Phúc ngã; CU ống kính phóng viên
+ĐÁM ĐÔNG: Anh ấy vừa làm động tác gì thế?
+Lân: Thử độ dẻo của đất. Bằng mông thì chính xác hơn.
+Ông Roumestan: Ghi đi! Ghi đi!
+### 7 | Sáng ra thấy lạ | Ruộng số một | hôm sau | 85s | mặt nước phẳng như gương
+Ý: Ruộng đã được san lại, nước đúng một gang. Ai làm?
+Hình: Mặt ruộng như gương, trời lộn ngược. Cả đội đứng trên bờ, nhìn nhau.
+Âm: Ếch.
+Shot: WS ruộng gương; MCU Tạo; MS sáu cái bóng ngược
+Tạo: Đêm qua ai dậy?
+Bảy Chài: Tui dậy đi tiểu.
+Tạo: Tiểu mà san được ruộng à?
+Phúc: Hay là các cụ nhà mình sang.
+## HỒI 2 | Cấy | Ma ruộng, chuyên gia và mùa gặt đầu tiên
+### 8 | Dấu giày của ma | Bờ ruộng | sáng | 85s | dấu chân đầy nước
+Ý: Trên bờ có dấu chân vân dây thừng. Phúc đo bằng thước may.
+Hình: Phúc quỳ đo từng dấu. Con ngựa trắng đứng nhai, nhìn về phía chuồng.
+Âm: Thước dây kéo.
+Shot: ECU vân dây thừng; MCU Phúc; MS ngựa ngoái đầu
+Phúc: Cỡ bốn mươi mốt. Ma này đi tất.
+Tạo: Ma tây mới đi tất.
+Bảy Chài: Ma biết canh nước. Hơn khối người.
+### 9 | Đỉa và cỏ | Ruộng mạ | tháng Năm 1942 | 90s | cỏ mọc nhanh như phim tua
+Ý: Lúa lên, cỏ cũng lên. Không ai trong đội biết cây nào là cây nào.
+Hình: Tạo nhổ một bó rất tự tin. Sau lưng anh, Vicente đi dắt ngựa ngang, lắc đầu nhè nhẹ. Tạo thấy, cắm trả lại.
+Âm: Nhổ bật gốc, cò kêu.
+Shot: CU hai cây giống hệt; MCU Vicente lắc đầu; MCU Tạo cắm lại
+Phúc: Anh ơi, cây này là lúa hay cỏ?
+Tạo: Cứ nhìn mặt chú câm. Chú nhăn là lúa.
+### 10 | Phái đoàn | Bờ ruộng | tháng Sáu 1942 | 110s | hàng mũ phớt
+Ý: Quan chức tới học hỏi. Tạo diễn thuyết mười phút về nghề cắt tóc, Lân dịch thành nghề lúa.
+Hình: Một bên mũ phớt, một bên sáu người lấm bùn đứng nghiêm. Tạo múa lược.
+Âm: Vỗ tay. Phong cầm trang trọng quá mức.
+Shot: WS hai hàng đối nhau; MCU Tạo; MCU Lân mồ hôi
+Tạo: Phải nhìn dáng đầu trước. Chỗ dày thì tỉa, chỗ mỏng thì để.
+Lân: Ông ấy nói về mật độ cây.
+Tạo: Và đừng bao giờ cắt lúc khách đang ngủ gật.
+Lân: Không tháo nước ban đêm.
+ĐÁM ĐÔNG: Thâm thúy quá!
+### 11 | Phục kích con ma | Ruộng số một | đêm | 105s | đèn bão bật
+Ý: Cả đội phục trong bụi sậy. Người hiện ra là Vicente, và anh ta nói.
+Hình: Trăng. Bóng người lom khom sửa bờ, tay làm rất nhanh. Đèn bật. Sáu người đứng dậy, sậy cài đầy đầu. Vicente không chạy.
+Âm: Im. Rồi một câu tiếng Tây Ban Nha rất nhỏ.
+Shot: WS bóng người dưới trăng; MS sáu cái đầu sậy; MCU Vicente
+Vicente: Các anh nói to quá. Lúa mất ngủ.
+Phúc: Ma nói được!
+Vicente: Các anh có ai từng trồng lúa không?
+Tạo: Có tôi.
+Vicente: Trừ anh.
+### 12 | Nghề của người câm | Chuồng ngựa | đêm | 110s | ngọn đèn vặn nhỏ
+Ý: Vicente kể bằng rất ít chữ: ruộng nhà anh ở bên hồ lớn gần Valencia. Có giấy là bị gom đi đội lao động. Câm thì người ta quên.
+Hình: Bảy người quanh một ngọn đèn. Vicente vẽ cái hồ trên nền rơm, cạnh cái ruộng rơm hôm trước của họ.
+Âm: Ngựa cựa mình. Giọng anh khàn vì lâu không dùng.
+Shot: MS vòng người; ECU ngón tay vẽ hồ; MCU Vicente
+Vicente: Ba năm rồi tôi mới nói nhiều thế này. Mỏi hàm.
+Lân: Sao anh giúp chúng tôi?
+Vicente: Tôi không giúp các anh. Tôi giúp lúa. Nó có tội gì.
+### 13 | Lớp học ban đêm | Ruộng | mùa hè 1942 | 100s | bóng người cấy thành hàng
+Ý: Đêm Vicente dạy, ngày cả đội dạy lại cho ông Roumestan. Họ dần dần thật sự biết.
+Hình: Chuỗi cắt đêm và ngày, cùng động tác, đêm bảy bóng, ngày sáu bóng. Hàng mạ thẳng dần.
+Âm: Đàn nguyệt và phong cầm lần đầu chơi cùng nhau.
+Shot: WS đêm; WS ngày cùng góc máy; CU tay Phúc đều dần
+Vicente: Lưng thấp. Tay nhẹ. Anh thợ may làm tốt nhất.
+Phúc: Đường khâu thôi mà. Bùn là vải.
+Bảy Chài: Còn tui?
+Vicente: Anh đứng yên cho nước đứng yên theo.
+### 14 | Phong bì mỏng | Bàn ăn nhà chủ | cuối tháng | 95s | đồng xu xoay
+Ý: Ông Roumestan khoe trả năm mươi franc một ngày cho mỗi người. Họ nhìn phần mình cầm trong tay.
+Hình: Tạo xòe mấy đồng lẻ trên bàn. Ông Roumestan thôi cười, đếm lại, nhìn vợ.
+Âm: Đồng xu xoay rất lâu mới nằm xuống.
+Shot: CU đồng xu; MCU Ông Roumestan; MCU Tạo
+Ông Roumestan: Năm mươi! Tôi ký giấy mà!
+Tạo: Vâng. Giấy no lắm ạ.
+Bà Odile: Từ mai họ ăn ở bàn này. Cái đó không cần ký.
+### 15 | Mùa gặt đầu | Ruộng số một | tháng Chín 1942 | 110s | lúa đổ thành sóng
+Ý: Lúa chín thật. Cả đội đứng nhìn, không ai dám cắt trước.
+Hình: Sóng vàng trên nền trời thấp. Tạo rút kéo cắt tóc ra, cắt bông đầu tiên.
+Âm: Kéo nhấp hai tiếng như ở tiệm. Rồi liềm.
+Shot: WS sóng lúa; ECU cái kéo và bông lúa; MCU Vicente đứng xa bỏ mũ
+Tạo: Quý khách muốn cắt cao hay thấp ạ?
+Phúc: Tôi khóc vì bụi đấy nhé.
+Bảy Chài: Bữa nay có cơm trắng. Trời ơi, cơm.
+### 16 | Bát cơm | Bếp nhà chủ | tối | 100s | hơi cơm phủ kín khung
+Ý: Bát cơm đầu tiên sau ba năm. Người miền Bắc, miền Nam và Vicente ăn ba kiểu khác nhau. Không ai đùa.
+Hình: Bảy bát. Vicente cho thêm tỏi. Ông Roumestan cầm nĩa, rồi bỏ nĩa cầm đũa.
+Âm: Chỉ có đũa. Rồi ai đó hít mũi.
+Shot: MS bàn bảy người; ECU hơi cơm; MCU từng người
+Phúc: Có mùi nhà tôi.
+Vicente: Mùi nhà tôi.
+Bà Odile: Thì ngồi xuống. Nhà nào cũng được.
+### 17 | Người kiểm tra | Cổng trang trại | mùa đông 1942 | 110s | mũ lính ngoài cổng
+Ý: Đoàn kiểm tra giấy tờ tới tìm người ngoại quốc. Cả đội giấu Vicente ở nơi dễ thấy nhất.
+Hình: Tạo đè Vicente xuống ghế, trùm khăn, xịt xà phòng kín mặt, cạo. Người kiểm tra đi qua, Tạo cứ cạo.
+Âm: Dao cạo trên da ghế, giày bốt.
+Shot: WS sân có ghế cắt tóc; CU bọt kín mặt; MCU Người kiểm tra qua vai Tạo
+ĐÁM ĐÔNG: Ai kia?
+Tạo: Khách.
+ĐÁM ĐÔNG: Ở đây có người Tây Ban Nha không?
+Lân: Có một con ngựa. Nó bướng lắm.
+### 18 | Cái giá | Chuồng ngựa | đêm ấy | 90s | rơm trống một chỗ
+Ý: Không ai bị bắt, nhưng Lân bị đưa về trại vì cãi giấy. Đội còn năm, và không còn ai dịch sai hộ nữa.
+Hình: Chỗ rơm trống, đôi giày khô của Lân để lại, giờ bám bùn: anh đã xuống ruộng hôm trước đó.
+Âm: Mưa vào xô.
+Shot: WS chuồng; CU đôi giày bùn; MCU Vicente
+Phúc: Nó bảo phải có người đi thì họ mới thôi hỏi.
+Vicente: Đáng lẽ là tôi.
+Tạo: Anh câm mà. Câm thì cãi giấy sao được.
+## HỒI 3 | Gặt | Chuyên gia thật, chứng chỉ giả
+### 19 | Lúa lên khắp nơi | Bản đồ và những cánh đồng | 1943–1944 | 85s | mảng xanh loang trên bản đồ
+Ý: Nhiều trang trại bắt chước, thêm nhiều thợ. Tạo được mời đi dạy và lần đầu nói đúng.
+Hình: Bản đồ Camargue loang dần màu mạ. Tạo đứng bờ ruộng, không múa lược nữa, cúi xuống bốc đất ngửi.
+Âm: Tiếng nước, tiếng nhiều giọng Việt gọi nhau.
+Shot: VFX bản đồ loang xanh; MS Tạo ngửi đất; WS nhiều đội cấy
+Tạo: Đất này mặn. Tháo nước hai lần rồi hẵng cấy.
+ĐÁM ĐÔNG: Ba đời nhà ông làm lúa à?
+Tạo: Không. Hai năm.
+### 20 | Hết chiến tranh, chưa hết giấy | Bưu điện làng | tháng Năm 1945 | 90s | phong bì trả lại
+Ý: Chuông mừng khắp nơi. Đội hỏi tàu về nước. Người ta bảo điền mẫu và chờ.
+Hình: Cờ hoa, nhảy múa. Năm người đứng xếp hàng trước cửa sổ bưu điện, cửa sập.
+Âm: Chuông, kèn, tiếng cửa sập.
+Shot: WS phố hội; MS năm người ngược dòng; CU cửa sập
+Bảy Chài: Bao giờ có tàu?
+ĐÁM ĐÔNG: Các ông điền tờ này. Tờ kia thì hết.
+Phúc: Tôi may lại cờ cho họ cả tuần, họ không may cho tôi được cái vé.
+### 21 | Lệnh truyền nghề | Phòng khách nhà chủ | mùa hè 1945 | 100s | con dấu đỏ to như mặt trăng
+Ý: Có lệnh: chuyên gia An Nam phải dạy nghề lúa cho người Tây Ban Nha. Ông Roumestan đọc rất trịnh trọng.
+Hình: Tờ lệnh, dấu đỏ. Cả đội nhìn nhau, rồi cùng quay sang cửa bếp, nơi Vicente đang ăn bánh.
+Âm: Một nhịp im dài, rồi tiếng cắn bánh.
+Shot: ECU dấu đỏ; MS cả đội quay đầu; MCU Vicente nhai
+Ông Roumestan: Dạy cho họ cách của phương Đông!
+Vicente: Tôi có phải mang vở không?
+### 22 | Lớp học | Kho thóc | tuần sau | 120s | phấn rơi
+Ý: Học viên số một là Vicente. Tạo hỏi thi, Vicente trả lời sai đúng bằng những câu sai của Tạo năm xưa.
+Hình: Bảng đen. Mười hai người Tây Ban Nha nghiêm túc ghi. Vicente ngồi bàn đầu, giơ tay.
+Âm: Phấn. Cả lớp cười mà không hiểu vì sao hai thầy trò cười.
+Shot: WS lớp trong kho thóc; MCU Vicente giơ tay; MCU Tạo nhịn cười
+Tạo: Trò Vicente. Thử độ dẻo của đất bằng gì?
+Vicente: Thưa thầy, bằng mông.
+Tạo: Giỏi. Đỗ.
+### 23 | Bà Odile mở ngăn kéo | Bếp | tối cuối lớp | 110s | ngăn kéo đóng
+Ý: Bà đưa Tạo tập hồ sơ năm 1941: nghề nghiệp thật của cả đội. Bà biết từ ngày đầu.
+Hình: Hồ sơ gốc: thợ cắt tóc, thợ may, dân chài. Bên cạnh là hồ sơ nộp lên, chữ bà Odile: nông dân, nông dân, nông dân.
+Âm: Đồng hồ bếp.
+Shot: ECU hai tập hồ sơ; MCU Bà Odile; MCU Tạo
+Tạo: Bà biết sao bà còn nhận?
+Bà Odile: Chồng tôi cần chuyên gia. Tôi thì cần người chịu học.
+Tạo: Còn Vicente?
+Bà Odile: Tôi khai anh ấy câm. Cũng là một nghề.
+### 24 | Tàu về | Cảng Marseille | 1952 | 130s | nước rẽ đôi
+Ý: Mãi bảy năm sau mới có chuyến cuối. Tạo về. Phúc ở lại mở tiệm may. Vicente đứng trên bến, cầm một bó mạ và một cái kéo.
+Hình: Con tàu, bến. Lân đã có mặt trên tàu, đôi giày cũ vẫn dính bùn khô. Dưới bến, hai người giơ một bó mạ như giơ cờ.
+Âm: Còi tàu. Phong cầm và đàn nguyệt chia tay nhau, mỗi bên một nửa câu.
+Shot: WS tàu rời bến; MCU Lân và Tạo; WS bến nhỏ dần có bó mạ
+Lân: Về nhà anh định làm gì?
+Tạo: Mở tiệm cắt tóc. Khách hỏi học nghề ở đâu thì bảo ở ruộng.
+Lân: Họ sẽ bảo anh nói dối.
+Tạo: Ừ. Lần này thì không.
+Vicente: Tháo nước ban ngày thôi nhé! Lúa còn ngủ!

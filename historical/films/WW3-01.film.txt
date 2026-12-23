@@ -1,0 +1,252 @@
+# WW3-01 | Ga số 9
+@logline: Dưới ga tàu điện ngầm của một thành phố mất điện, cô kỹ thuật viên trẻ nối được đường dây thoại cũ và mỗi đêm nói chuyện với một giọng đàn ông cô tưởng ở ga bên cạnh.
+@period: Tương lai giả tưởng, không ghi năm
+@place: Ga ngầm số 9, thành phố Vĩnh Hà, xứ Lam Thượng (địa danh hư cấu)
+@premise: Mạng và điện mất cùng một đêm. Hơn trăm người trú dưới Ga 9 với một dãy đèn khẩn cấp yếu dần. An nối được đường dây thoại bảo trì cũ và có người nhấc máy ở đầu kia.
+@conflict: Đèn của ga sống nhờ một tuyến cáp cũ mà không ai biết ai đang giữ đầu bên kia. Giữ liên lạc thì có người, nhưng cũng có thể đang chỉ đường cho kẻ địch.
+@twist: Giọng nói tên Khôi không ở ga bên cạnh mà ở ga ngầm của thành phố bên kia chiến tuyến. Hai bên dân thường đã thay phiên giữ đèn cho nhau suốt mùa đông.
+@theme: Người ta chỉ sợ được một nơi, không sợ nổi một người đã kể cho mình nghe chuyện nấu canh hỏng.
+@fiction: Toàn bộ là giả tưởng. Thời gian, xứ Lam Thượng, xứ Đông Lĩnh, thành phố Vĩnh Hà, Tân Khê, cuộc chiến và mọi tổ chức đều hư cấu, không ám chỉ quốc gia hay sự kiện nào có thật. Đường dây và mạng điện chỉ là chi tiết kể chuyện, không mô tả cách làm kỹ thuật.
+@char: An | kỹ thuật viên đường dây, 24 tuổi | người nhỏ, túi đồ nghề to hơn lưng, tóc cặp lệch, hay ngồi xổm | nữ trẻ, nhanh, khô, dịu khi về đêm
+@char: Ông Bách | bảo vệ ga già, 68 tuổi | cao gầy, mũ ga cũ, chùm chìa khóa ngang hông, đi chậm mà thẳng | nam già, trầm, hay trêu
+@char: Nhím | bé gái 7 tuổi, tóc dựng | nhỏ, áo mưa vàng quá khổ, luôn ôm hộp bút màu | trẻ em, líu lo, thật
+@char: Khôi | giọng nói ở đầu dây, gần 30 tuổi | cả phim chỉ thấy bóng và tay cho đến hồi ba | nam trẻ, ấm, nói chậm, qua lọc điện thoại
+@char: Cô Tuyến | trưởng nhóm tự quản ga | dáng vuông, sổ kẹp nách, băng tay vải | nữ trung niên, dứt khoát
+@char: Loa | giọng thông báo ghi sẵn của ga | không có hình, chỉ có đèn loa nhấp nháy | nữ máy, đều, lịch sự
+@need: CHR | An kỹ thuật viên áo phản quang, túi đồ nghề lớn
+@need: CHR | Ông Bách bảo vệ ga mũ cũ, chùm chìa khóa
+@need: CHR | Nhím áo mưa vàng, hộp bút màu
+@need: BG | Sân ga ngầm số 9 thành nơi trú, lều vải và chiếu
+@need: BG | Phòng kỹ thuật nhỏ đầy tủ dây, bàn điện thoại cũ
+@need: BG | Đường hầm dài có đèn nối nhau mất hút
+@need: PRP | Máy điện thoại bảo trì quay số gắn tường
+@need: PRP | Bản đồ tuyến tàu vẽ thêm bằng bút màu
+@need: VFX | Đèn khẩn cấp yếu dần và sáng lại theo nhịp
+@need: SFX | Giọng qua dây thoại cũ, nhiễu và khoảng ngắt
+@need: SFX | Rung trầm từ mặt đất truyền xuống sân ga
+@need: MOT | Áp tai nghe điện thoại, vai rũ dần vì tin tưởng
+@need: MUS | Chủ đề hai đầu dây, đàn gỗ và tiếng chuông tàu chậm
+@need: TPL | Mẫu cảnh đối thoại qua điện thoại hai nửa khung
+## HỒI 1 | Có người nhấc máy | Ga 9 tối dần, An nối được một giọng nói.
+### 1 | Chuyến tàu cuối | Sân ga số 9 | đêm mất điện đầu tiên | 95s | đèn tắt từng dãy, còn một dãy
+Ý: Thành phố tắt, cả đám người xa lạ thành hàng xóm.
+Hình: Sân ga đông người vừa chạy xuống. Đèn tắt lần lượt từ xa tới gần, chỉ còn một dãy khẩn cấp màu hổ phách. Con tàu đứng im với cửa mở.
+Âm: Rung trầm từ trên. Loa ga lịch sự lạc điệu. Rồi chỉ còn tiếng thở của trăm người.
+Shot: XWS sân ga tối dần; MS An ôm túi đồ nghề; CU đèn hổ phách
+Loa: Chuyến tàu tiếp theo sẽ đến sau hai phút. Cảm ơn quý khách đã kiên nhẫn.
+Nhím: Hai phút là bao lâu hả ông?
+Ông Bách: Hôm nay thì hơi lâu.
+### 2 | Nội quy Ga 9 | Sân ga số 9 | sáng thứ ba | 85s | phấn viết thành đường ray
+Ý: Cuộc sống dưới hầm có trật tự, có hài.
+Hình: Cô Tuyến viết nội quy lên bảng giờ tàu bằng phấn. Mỗi toa tàu thành một việc: toa ngủ, toa bếp, toa cãi nhau. Ông Bách vẫn đi soát vé.
+Âm: Nồi niêu, trẻ con chạy, phấn rít.
+Shot: MS bảng giờ tàu; WS các toa tàu thành phòng; MCU ông Bách nghiêm mặt
+Cô Tuyến: Toa bốn để cãi nhau. Ai muốn to tiếng thì vào đấy, đóng cửa lại.
+Ông Bách: Cháu bé, vé đâu?
+Nhím: Cháu vẽ một cái rồi. Có hình con mèo.
+Ông Bách: Mèo thì đi được cả tuyến.
+### 3 | Đèn thở | Phòng kỹ thuật | đêm thứ năm | 90s | sợi dây dẫn mắt vào tường
+Ý: Đèn đang yếu, An tìm thấy máy thoại cũ.
+Hình: An theo sợi cáp bụi bặm vào phòng nhỏ. Đèn sáng rồi mờ như người thở. Trên tường có máy thoại bảo trì gắn chết, dây đi vào vách.
+Âm: Tiếng u trầm lên xuống theo đèn. Bụi rơi trên kim loại.
+Shot: WS phòng tủ dây; ECU đèn mờ sáng; MCU An
+Ông Bách: Cái máy ấy từ hồi ông mới vào nghề. Gọi cho nhau hỏi ăn cơm chưa.
+An: Dây này còn nóng. Có điện từ đâu đó tới.
+Ông Bách: Từ đâu?
+An: Cháu mà biết thì cháu đã đi cảm ơn.
+### 4 | A lô | Phòng kỹ thuật | cùng đêm, khuya | 110s | tiếng nhiễu thành sóng nước
+Ý: Có người trả lời.
+Hình: An gõ, nối, áp tai. Nhiễu. Cô định gác máy thì có tiếng người. Nửa khung bên kia chỉ có bóng một người đàn ông dưới một bóng đèn cùng màu hổ phách.
+Âm: Nhiễu dài, tiếng chuông quay tay. Khoảng ngắt trước chữ đầu tiên.
+Shot: ECU tay An trên máy; MCU An nín thở; SPLIT nửa khung bóng Khôi
+Khôi: A lô? Ai đấy? Nói đi, tôi tưởng máy này để trang trí.
+An: Tôi ở Ga 9. Anh ở ga nào?
+Khôi: Ga tôi... biển rơi mất rồi. Chỗ tôi có một trăm ba người với một con vẹt.
+An: Chỗ tôi trăm hai mươi. Không có vẹt.
+Khôi: Thế thì bên cô hơn rồi.
+### 5 | Lịch canh đèn | Phòng kỹ thuật | đêm thứ sáu | 95s | hai bóng đèn sáng so le
+Ý: Hai người lập giao ước giữ đèn.
+Hình: An kéo cần cũ, đèn ga cô mờ xuống. Khôi đọc nhịp, đèn sáng lên. Hai nửa khung sáng tối so le như hai người chuyền một cái đèn.
+Âm: Tiếng u đổi cao độ, hai giọng đếm cùng nhau.
+Shot: SPLIT hai phòng; ECU kim đồng hồ run; MCU An cười lần đầu
+Khôi: Bên cô tắt bớt đèn thì bên tôi sáng. Còn tôi tắt bớt thì bên cô sáng. Cái dây này nó công bằng.
+An: Vậy chia ca. Chỗ tôi có trẻ con, tối sợ từ tám giờ đến mười giờ.
+Khôi: Chỗ tôi có bà cụ mổ mắt, cần đèn lúc năm giờ sáng.
+An: Tám đến mười của tôi. Năm giờ của anh. Đừng quên đấy.
+### 6 | Bản đồ của Nhím | Sân ga số 9 | ban ngày | 80s | nét bút màu chạy vào đường hầm
+Ý: Nhím vẽ nơi giọng nói ở, sai một cách đáng yêu.
+Hình: Nhím vẽ thêm lên bản đồ tuyến tàu một ga nhỏ có con vẹt, nối bằng nét đỏ. Theo bản đồ thật, chỗ ấy không có đường.
+Âm: Bút sáp trên giấy. Người lớn rì rầm phía sau.
+Shot: CU bút màu; MS Nhím và An ngồi bệt; ECU nét đỏ vượt mép bản đồ
+Nhím: Chú Khôi ở đây. Ga Con Vẹt.
+An: Bên trái Ga 9 chỉ có Ga 8 thôi Nhím.
+Nhím: Ga 8 bảo không có vẹt. Cháu gõ ống hỏi rồi.
+An: Vậy chắc chú ấy nói đùa.
+### 7 | Canh hỏng | Hai đầu dây | đêm thứ mười | 100s | hơi nước hai nồi hòa nhau
+Ý: Tình thân hình thành từ chuyện vặt.
+Hình: An ăn mì khô, Khôi khuấy một nồi gì đó. Hai nửa khung dần mất vạch ngăn. Rung trầm làm cả hai cùng ngẩng lên, cùng lúc.
+Âm: Muỗng, tiếng cười nhỏ. Rung trầm tới cả hai đầu dây một lượt.
+Shot: SPLIT mờ vạch; MCU An; CU tay Khôi rắc quá nhiều muối
+Khôi: Mẹ tôi dặn, canh mặn thì thả củ khoai vào. Tôi thả rồi. Giờ có canh mặn với khoai mặn.
+An: Mẹ tôi thì bảo, mặn quá thì gọi là kho.
+Khôi: Cô vừa cứu bữa tối của một trăm ba người.
+An: Anh có nghe thấy rung không?
+Khôi: Có. Vừa xong. Ở đâu nghe cũng như trên đầu mình.
+### 8 | Bà cụ năm giờ sáng | Sân ga và phòng kỹ thuật | rạng sáng | 85s | tối hẳn rồi một đốm sáng
+Ý: An giữ lời hứa, lần đầu phải trả giá trước đám đông.
+Hình: Năm giờ sáng, An hạ đèn Ga 9. Có tiếng la hét trong bóng tối. Cô vẫn giữ tay trên cần, đếm.
+Âm: Tiếng trẻ khóc, tiếng đổ vỡ nhỏ. An đếm thầm.
+Shot: WS sân ga tối đen có mắt người; ECU tay An trên cần; MCU cô Tuyến soi nến
+Cô Tuyến: Ai tắt đèn? Có người ngã rồi kìa!
+An: Mười phút thôi cô. Tôi... tôi cho người ta mượn.
+Cô Tuyến: Mượn? Đèn mà cũng cho mượn?
+An: Tám giờ tối họ trả.
+## HỒI 2 | Ga không có trên bản đồ | Nghi ngờ lớn dần, giọng nói lộ ra ở phía bên kia.
+### 9 | Đồ cho Ga 8 | Đường hầm | ngày thứ mười bốn | 100s | ánh đèn pin thành mắt đường
+Ý: An đi tìm Khôi và không thấy ai.
+Hình: An, ông Bách đi bộ trong hầm mang một hộp thuốc nhỏ mắt cho bà cụ. Đến Ga 8: người khác, không vẹt, không bà cụ, không máy thoại.
+Âm: Tiếng chân trên đá dăm, nước nhỏ. Lặng khi An hiểu ra.
+Shot: XWS hai đốm đèn pin trong hầm; MS người Ga 8 lắc đầu; MCU An nhìn hộp thuốc
+Ông Bách: Ga 8 có hai mươi mốt người. Không ai tên Khôi.
+An: Có thể anh ấy ở Ga 10.
+Ông Bách: Ga 10 ngập từ năm ngoái rồi cháu.
+### 10 | Hỏi thẳng | Hai đầu dây | đêm ấy | 105s | đèn chớp một nhịp
+Ý: An dò, Khôi né, cả hai cùng sợ câu trả lời.
+Hình: An ngồi quay lưng về máy. Nửa khung Khôi tối hơn. Trên tường phòng Khôi lộ một mảng gạch màu lạ.
+Âm: Nhiễu dày hơn. Con vẹt nói một câu giọng khác vùng.
+Shot: MCU An; CU mảng gạch lạ; ECU dây thoại xoắn
+An: Chỗ anh, ra khỏi ga thì thấy cái gì đầu tiên?
+Khôi: Một hàng cây phượng. Giờ chắc còn gốc.
+An: Vĩnh Hà không trồng phượng.
+Khôi: ... Ừ. Con vẹt đói rồi, tôi đi cho nó ăn nhé.
+### 11 | Con vẹt nói gì | Sân ga số 9 | sáng | 85s | tai nghe chuyền tay
+Ý: Ông Bách nhận ra giọng xứ bên kia.
+Hình: Nhím bắt chước câu con vẹt cho mọi người nghe, ai cũng cười. Ông Bách không cười, chùm chìa khóa ngừng kêu.
+Âm: Tiếng cười tắt dần ở phía ông Bách. Chìa khóa im.
+Shot: MS Nhím diễn vẹt; MCU ông Bách; CU chùm chìa khóa bị nắm chặt
+Nhím: Nó bảo, dậy đi chợ mơi, dậy đi chợ mơi!
+Ông Bách: Chợ mơi. Chỉ có một xứ gọi chợ sáng là chợ mơi.
+Nhím: Xứ nào hả ông?
+Ông Bách: Xứ... xa. Cháu đi rửa tay đi.
+### 12 | Người gác cửa hầm | Phòng gác cũ | chiều | 110s | ảnh cũ phai vào tường
+Ý: Ông Bách kể: hai thành phố từng chung một tuyến tàu.
+Hình: Ông mở tủ, lấy tấm biển tuyến cũ, dài gấp đôi bản đồ bây giờ. Đường ray chạy qua sông sang Tân Khê. Ngón tay ông dừng ở chỗ nét đỏ của Nhím.
+Âm: Giấy cũ giòn. Chuông tàu nhớ lại, rất xa.
+Shot: TOP biển tuyến cũ; OTS An nhìn; MCU ông Bách
+Ông Bách: Ngày xưa tàu chạy suốt sang Tân Khê. Bốn mươi phút. Ông có bà bạn gái bên ấy, bán chè.
+An: Tân Khê là bên... bên kia.
+Ông Bách: Hồi ấy thì gọi là ga cuối.
+An: Vậy là cháu nói chuyện với bên kia hai tuần nay.
+Ông Bách: Cháu nói chuyện với một thằng nấu canh mặn. Còn lại là ông vừa nói thêm.
+### 13 | Cuộc họp ở toa bốn | Toa bốn | tối | 115s | cửa toa đóng sập
+Ý: Bí mật lộ ra, cộng đồng chia đôi.
+Hình: Toa tàu chật người. Cô Tuyến giơ sổ, mặt ai cũng nửa sáng nửa tối. An đứng giữa hai hàng ghế, sau lưng là bản đồ của Nhím.
+Âm: Nhiều giọng chồng nhau, rồi tắt khi cô Tuyến gõ sổ.
+Shot: WS toa chật; MCU cô Tuyến; MCU An; CU nét đỏ trên bản đồ
+Cô Tuyến: Hai tuần cô nói cho họ nghe mình có bao nhiêu người, mấy giờ tối đèn?
+An: Họ cũng nói cho cháu nghe đúng chừng ấy.
+Cô Tuyến: Thằng Lâm nhà tôi ở trên kia. Cô bảo tôi nghĩ sao?
+An: Cháu không biết. Cháu chỉ biết tám giờ tối nào họ cũng trả đèn.
+ĐÁM ĐÔNG: Cắt đi! Cắt dây đi!
+### 14 | Tám giờ không đèn | Sân ga số 9 | đêm hôm sau | 95s | tối, một que diêm
+Ý: Ga 9 cắt dây và tự làm mình tối.
+Hình: Dây đã rút. Tám giờ, đèn khẩn cấp hạ dần rồi tắt. Trẻ con không khóc, chỉ im. Que diêm cháy soi mặt An.
+Âm: Tiếng u biến mất, lộ ra sự im lặng chưa từng nghe. Diêm xèo.
+Shot: WS sân ga tắt hẳn; ECU que diêm; MCU Nhím
+Nhím: Chú Khôi giận mình à cô?
+An: Không. Mình giận chú ấy.
+Nhím: Vì sao?
+An: Vì chú ấy ở xa quá.
+### 15 | Người bệnh đêm | Toa ngủ | khuya | 105s | đèn pin lắc lư
+Ý: Bóng tối đe dọa một sinh mạng, đèn thành chuyện sống còn.
+Hình: Con dâu của một người trong nhóm phản đối chuyển dạ sớm. Đèn pin yếu dần. Bác y tá già cần ánh sáng. Cô Tuyến nhìn đường dây bị rút.
+Âm: Hơi thở gấp, tiếng gọi khẽ. Không nhạc.
+Shot: WS toa ngủ, nhiều đèn pin yếu; MCU cô Tuyến; CU ổ dây trống
+Cô Tuyến: Còn mấy cục pin?
+An: Hai. Được nửa tiếng.
+Cô Tuyến: Đẻ con so thì nửa tiếng chưa xong câu chào.
+Cô Tuyến: ... Cô nối lại được không?
+### 16 | Họ vẫn trả đèn | Phòng kỹ thuật | tiếp ngay | 115s | ánh hổ phách tràn vào
+Ý: Nối lại thì biết đầu kia vẫn giữ lời.
+Hình: An cắm dây. Đèn không sáng dần mà sáng ngay, như đã chờ sẵn. Giọng Khôi khản đặc, đang đọc số như đọc kinh.
+Âm: Tiếng u trở lại. Khôi đang đếm. Khoảng lặng của An.
+Shot: ECU phích dây; WS ánh sáng tràn sân ga; MCU An; SPLIT bóng Khôi ngồi bệt
+Khôi: Ba nghìn bốn trăm hai, ba nghìn bốn trăm ba. A lô? Cô An đấy à?
+An: Anh đang làm gì đấy?
+Khôi: Giữ ca tám giờ. Cô đi đâu thì đi, đèn trẻ con thì tôi vẫn phải giữ chứ.
+An: Hai đêm rồi mà.
+Khôi: Ừ. Tay của tôi mỏi rồi.
+### 17 | Tiếng khóc qua dây | Hai đầu dây | gần sáng | 100s | hai tiếng vỗ tay hòa một
+Ý: Hai ga cùng đón một đứa trẻ.
+Hình: Tiếng trẻ khóc trong toa ngủ. Cô Tuyến ôm khăn, tựa vào khung cửa phòng kỹ thuật. Nửa khung bên kia, nhiều cái bóng áp quanh ống nghe.
+Âm: Trẻ khóc. Ở đầu dây có tiếng vỗ tay nhỏ của rất nhiều người. Con vẹt chen vào.
+Shot: MS cô Tuyến và khăn; SPLIT đám bóng bên kia; MCU An
+Khôi: Trai hay gái? Bà cụ tôi hỏi. Bà bảo bà nhìn được rồi, chỉ thiếu cái để nhìn.
+Cô Tuyến: Gái. Hai cân sáu.
+Khôi: Ai vừa nói đấy?
+Cô Tuyến: Người đòi cắt dây anh.
+Khôi: Dạ... cháu chào cô.
+## HỒI 3 | Chung một dãy đèn | Người thật đi về phía nhau trong đường hầm bị bịt.
+### 18 | Nói thật | Hai đầu dây | đêm sau | 120s | hai nửa khung lần đầu cùng sáng
+Ý: Cú chuyển được gọi tên từ cả hai phía.
+Hình: Hai người ngồi tựa máy, lưng gần như chạm nhau qua vạch giữa. Mặt Khôi vẫn trong tối. Trên tường anh có biển ga chữ Tân Khê.
+Âm: Nhiễu gần như hết. Chủ đề hai đầu dây chơi rất chậm.
+Shot: SPLIT lưng tựa lưng; ECU biển Tân Khê; MCU An
+An: Anh biết từ bao giờ?
+Khôi: Từ câu đầu. Cô nói Ga 9. Bên tôi không đánh số, bên tôi đặt tên.
+An: Sao anh không nói?
+Khôi: Tôi định nói. Rồi cô hỏi có vẹt không. Lâu lắm rồi không ai hỏi tôi câu nào mà không cần tôi trả lời đúng.
+An: Tôi cũng định hỏi anh ở bên nào. Mà sợ anh trả lời.
+### 19 | Đường dây sắp chết | Phòng kỹ thuật | ngày thứ ba mươi | 95s | tia lửa nhỏ, khói mảnh
+Ý: Tuyến cáp chung hỏng ở giữa, nơi không thuộc về ai.
+Hình: Kim đồng hồ giật rồi tụt. Hai bên cùng nhận ra chỗ hỏng nằm trong đoạn hầm dưới sông, sau bức tường bịt.
+Âm: Tiếng u đứt quãng như người ho.
+Shot: ECU kim đồng hồ; MCU An và ông Bách; TOP biển tuyến cũ
+An: Hỏng ở quãng giữa. Dưới lòng sông.
+Ông Bách: Quãng ấy người ta xây tường bịt lâu rồi. Tường bên mình, tường bên họ.
+Khôi: Bên tôi có một người từng gác hầm. Bà ấy bảo tường có cửa nhỏ cho thợ.
+Ông Bách: Bà ấy... có bán chè không?
+### 20 | Người đi cùng | Miệng đường hầm phía sông | đêm | 100s | đèn đầu người thành sao
+Ý: An tưởng đi một mình, cả ga theo.
+Hình: An, ông Bách bước xuống ray. Phía sau, cô Tuyến buộc lại băng tay rồi bước theo, rồi từng người. Nhím bị giữ lại, đưa bản đồ có nét đỏ.
+Âm: Chân trên đá dăm nhân lên dần. Không ai nói.
+Shot: WS miệng hầm đen; MS cô Tuyến bước xuống ray; CU bản đồ trao tay
+Cô Tuyến: Đừng nhìn tôi. Tôi đi coi cô có báo mấy giờ tắt đèn nữa không thôi.
+Nhím: Cô An cầm cái này. Đi theo nét đỏ là tới Con Vẹt.
+An: Nhím vẽ đúng từ đầu mà.
+### 21 | Hai bức tường | Hầm dưới sông | đêm | 130s | bụi tường rơi thành ánh sáng
+Ý: Hai bên gặp nhau qua cửa thợ, nỗi sợ cuối cùng.
+Hình: Hầm ẩm, tường bịt có cửa sắt thấp. Bên kia có tiếng gõ. Ông Bách chọn chìa, tay run. Cửa mở, hai dãy đèn đầu chiếu vào nhau, không ai thấy mặt ai. Từng người tự lấy tay che bớt đèn của mình.
+Âm: Nước nhỏ, chìa khóa, bản lề rít. Lặng dài khi hai bên nhìn nhau.
+Shot: CU chìa vào ổ; WS hai dãy đèn chói; MS những bàn tay che đèn; MCU An
+Ông Bách: Chìa này ông giữ ba mươi năm. Người ta bảo nộp, ông bảo mất rồi.
+Khôi: Cô thấp hơn tôi tưởng.
+An: Anh thì... đúng là người nấu mặn.
+### 22 | Mười người một mối nối | Hầm dưới sông | tiếp | 105s | dây sáng lên từng đoạn
+Ý: Cùng làm việc, không ai hỏi ai bên nào.
+Hình: Bóng hai nhóm lẫn vào nhau trên vách hầm. Người giữ đèn, người giữ dây, người giữ ô che nước. Ông Bách và một bà cụ đứng hai bên ngưỡng cửa, không biết nói gì.
+Âm: Lời ngắn, dụng cụ, nước. Chuông tàu trong nhạc. Rung trầm từ trên, tất cả cùng cúi xuống che dây.
+Shot: WS bóng hai nhóm trên vách; CU nhiều bàn tay giữ dây; MS ông Bách và bà cụ
+KỂ: Ở quãng giữa, mưa trên đầu là cùng một con sông.
+Ông Bách: Chè hồi ấy bà bán, hơi ngọt.
+Cô Tuyến: Này, anh Khôi. Con bé hôm nọ, mẹ nó đặt tên là Đèn.
+Khôi: Tên lạ nhỉ.
+Cô Tuyến: Tôi phản đối. Chẳng ai nghe.
+### 23 | Trước khi có người đến | Hầm dưới sông | gần sáng | 110s | cửa khép còn một khe sáng
+Ý: Chưa phải hòa bình, họ phải quay về hai phía.
+Hình: Đèn cả hai ga sáng lên cùng lúc ở hai đầu hầm. Mọi người đứng dậy, phủi bụi, lùi về phía mình. Ông Bách không khóa cửa, ông tháo chìa đưa cho bà cụ.
+Âm: Tiếng u đều, khỏe. Xa trên mặt đất, rung thêm một lần rồi thôi.
+Shot: XWS hai đầu hầm cùng sáng; CU chìa trao tay; MCU An và Khôi
+An: Lên trên kia, mình có gặp nhau thì đừng chào nhé. Người ta hỏi.
+Khôi: Ừ. Tôi sẽ hỏi cô ăn cơm chưa.
+An: Câu ấy ai cũng hỏi được.
+Khôi: Thì thế.
+### 24 | Chuyến tàu sau hai phút | Sân ga số 9 | nhiều tháng sau, ngày điện trở lại | 135s | đèn trắng bừng, giữ một dãy hổ phách
+Ý: Thành phố có điện, Ga 9 chọn giữ lại một dãy đèn.
+Hình: Đèn trắng bừng sáng, ai cũng che mắt. Người ta gấp chiếu, xóa nội quy. An đứng trước dãy đèn hổ phách. Tám giờ tối, dãy đèn vẫn sáng dù không còn ai cần. Con tàu đóng cửa, chuyển bánh, trên bảng tuyến có nét đỏ của Nhím.
+Âm: Loa ga lần này nói đúng. Chuông tàu. Điện thoại cũ đổ một hồi, chủ đề hai đầu dây khép lại.
+Shot: WS đèn trắng bừng; MS An trước dãy hổ phách; CU máy thoại rung chuông; XWS tàu vào hầm
+Loa: Chuyến tàu tiếp theo sẽ đến sau hai phút.
+Nhím: Lần này là hai phút thật hả ông?
+Ông Bách: Thật. Vé đâu?
+Khôi: A lô, Ga 9 à? Ăn cơm chưa?

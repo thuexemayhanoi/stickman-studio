@@ -1,0 +1,111 @@
+{
+ "film": "CQ-01",
+ "mp4_sha256": "b8a12f128e07e38516dc86b005822a93c22500333d447788665b690ab6154939",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 17,
+  "dien_xuat": 11,
+  "nhan_vat": 7,
+  "boi_canh": 12,
+  "dien_thoai": 8,
+  "loi": 7,
+  "am": 8,
+  "lich_su": 8
+ },
+ "total": 78,
+ "blockers": [],
+ "findings": [
+  {
+   "t": 205.21,
+   "level": "nặng",
+   "what": "Hạt thóc hiện ra giữa không trung cạnh cằm Táo trong khi tay em đã rơi xuống mép giỏ (khung 205.208, 205.250, 205.291); tay giật xuống rồi bật lên trong khoảng 5 khung. Đến khoảng 205.7 nguồn hạt vẫn nằm cao hơn bàn tay. Không xếp lỗi chặn vì tay hở khỏi hạt chỉ 3 khung (~0,13 giây), cụm hạt nhỏ, xem tốc độ thường thành hạt đang rơi; nhưng đây là hành động chốt phim nên phải sửa. Gợi ý: giữ tay ở tư thế với đến hết 205.8, gắn nguồn hạt vào lòng bàn tay."
+  },
+  {
+   "t": 88.5,
+   "level": "nặng",
+   "what": "Dáng ngồi của Bà Lưu vỡ váy suốt cảnh ăn tối 88.5-109.1, kể cả cận 93.96-98.2: váy dài co thành mảnh vụn, lộ hai ống chân, một dải gấu váy nằm rời ngang đùi, hông cao hơn đế giày mà không thấy chỗ ngồi. Trang phục lệch với chính bà lúc ngồi ở 163.6-180. Không xếp lỗi chặn: không có vật rời bay, tay và mặt đủ, vùng này tối. Gợi ý: vẽ riêng thân váy tư thế ngồi, hạ hông xuống chiếu."
+  },
+  {
+   "t": 129.25,
+   "level": "vừa",
+   "what": "Nhảy hình trong cùng một cú máy (129.208 sang 129.250): cỡ cảnh giữ nguyên, khung dịch ngang khoảng 27% bề rộng và Khuyến lật gương trong một khung. Gợi ý: lia nhanh 6-8 khung hoặc cắt sang cỡ cảnh khác."
+  },
+  {
+   "t": 10.33,
+   "level": "vừa",
+   "what": "Nhân vật quay người bằng lật gương đúng một khung: người mẹ địu con 10.29-10.33, chú vác thừng 74.25-74.29 (cuộn thừng nhảy sang vai kia). Gợi ý: thêm 2-4 khung quay, đầu quay trước, giữ cuộn thừng đúng vai."
+  },
+  {
+   "t": 190.75,
+   "level": "vừa",
+   "what": "Đống thóc vẽ sai lớp ở cận giỏ 190.7-193.3: ngọn thóc nhô lên phía sau vành giỏ sau, vành cắt đôi đống thóc nên trông như có đống thứ hai sau giỏ; hạt rơi ở 191.8 đáp lên vành. Gợi ý: cho phần ngọn đè lên vành sau."
+  },
+  {
+   "t": 74.83,
+   "level": "vừa",
+   "what": "Tay chú vác thừng đặt lên râu và ngực ông cụ khoảng 2,2 giây (74.83-77.0), đọc ra là nắm râu; mặt đang mừng chuyển rầu ở 75.5 ngay sau tin vui. Gợi ý: dời tay lên vai, giữ mặt vui tới hết nhịp."
+  },
+  {
+   "t": 47.0,
+   "level": "vừa",
+   "what": "Hứa đứng gần như yên và nhắm mắt nhiều đoạn khi đang nói (41.5-42.5, 47-48.5, 50-51); đám đông ở nền cũng ít động. Gợi ý: mở mắt nhìn Mạc ở chữ chốt, thêm một cử động tay hoặc đầu."
+  },
+  {
+   "t": 64.75,
+   "level": "nhẹ",
+   "what": "Thẻ nằm trên đùi Mạc ở cảnh rộng (51.7-60) nhưng nằm phẳng trên mặt gỗ ở cận khắc (64.75-66.9)."
+  },
+  {
+   "t": 73.25,
+   "level": "nhẹ",
+   "what": "Ngón tay người mẹ chọc vào cổ, vai Bà Lưu (73.25-74.3), chưa ra cái vỗ vai."
+  },
+  {
+   "t": 53.5,
+   "level": "nhẹ",
+   "what": "Vòng chuôi dao chạm cằm Mạc khi khắc; chỉ là nét chồng 2D."
+  },
+  {
+   "t": 105.5,
+   "level": "nhẹ",
+   "what": "Đầu Bà Lưu ngả quá đà khi cười (105.4-105.7), khăn xô lệch; không rời đầu."
+  },
+  {
+   "t": 163.42,
+   "level": "nhẹ",
+   "what": "Bà Lưu từ đứng xuống ngồi trong khoảng 0,25 giây (163.33-163.58), mất sức nặng tuổi già ngay trước câu quan trọng. Nên kéo ra 0,6-0,8 giây."
+  },
+  {
+   "t": 183.5,
+   "level": "nhẹ",
+   "what": "Vệt cong tối mờ ở góc phải dưới (183.5-187.2) không rõ là vật gì, dễ tưởng lỗi hình."
+  },
+  {
+   "t": 195.3,
+   "level": "nhẹ",
+   "what": "Gậy của Táo vung ngang, đầu gậy cụt không có nét viền; ở 202-212 em không còn gậy."
+  },
+  {
+   "t": 110.03,
+   "level": "nhẹ",
+   "what": "Phụ đề ngắt dòng giữa cụm từ: \"Hôm / nay\" (110.03), \"dậy / sớm\" (138.05), \"thằng bé / coi kho\" (177.13); câu 29 (117.06) chỉ hiện 0,92 giây."
+  },
+  {
+   "t": 94.71,
+   "level": "nhẹ",
+   "what": "Người xem lần đầu có thể không hiểu \"đi Trường Bình\" là đi trận; ngoài Thạch, không nhân vật nào được gọi tên trong lời."
+  },
+  {
+   "t": 77.72,
+   "level": "nhẹ",
+   "what": "Máy nghe lại sai nhiều hơn ở 77.72, 89.89, 127.12, 131.81, 146.68 (CER 0,24-0,30). Phần lớn là thanh điệu, chưa kết luận là lỗi giọng; cần người nghe lại."
+  },
+  {
+   "t": 187.3,
+   "level": "nhẹ",
+   "what": "Tiếng đổ thóc 187.3-193.3 (RMS -21,5 dB) gần bằng câu Táo ngay sau (-20,4 dB). Không đè lời, nhưng nên hạ 2-3 dB."
+  }
+ ],
+ "method": "Kiểm sha256 khớp trước khi chấm. Xem bộ ảnh rút sẵn, rồi tự rút hơn 60 khung từ chính MP4 bằng ffmpeg (dải 2-24 khung/giây và ảnh phóng to có tăng sáng) ở chỗ chạm, cầm, khắc, đi, chỉ tay, chuyển cảnh; xem 12 khung ở bề ngang 640. Đọc phụ đề như người xem lần đầu. Khớp miệng: lấy mẫu 6 đoạn thoại ở 12 khung/giây đối chiếu mức âm. Âm thanh đo bằng máy: ebur128 -15,1 LUFS, LRA 9,7 LU, đỉnh thật -1,6 dBFS; astats; silencedetect ở -45 dB (lặng 135.5-137.3 và 159.3-160.2); mức RMS từng câu; cao độ F0 từng giọng; phổ và heard.json (CER trung bình 0,123, đủ mọi câu). Tôi KHÔNG nghe bằng tai người và không xem phim chạy liên tục, chỉ xem khung và dải khung; điểm lời và âm vì thế dựa trên số đo, thanh điệu và cảm xúc giọng cần người nghe. Whisper-small hay sai thanh điệu nên không coi mỗi lỗi của nó là lỗi giọng. Đây là điểm của tác nhân, không thay điểm của người."
+}

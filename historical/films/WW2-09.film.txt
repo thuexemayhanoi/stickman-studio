@@ -1,0 +1,238 @@
+# WW2-09 | Tiến động lạ
+@logline: Belfast 1941, một ông gác phòng không nhận hết lá thư nặc danh này tới lá thư khác tố "tiến động lạ" ở phố Larch, và mỗi lần tới nơi ông đều phải ghi vào sổ là không có con voi nào.
+@period: Tháng Ba 1941 đến tháng Năm 1945
+@place: Một con phố nhỏ dưới chân đồi vườn thú, bắc Belfast
+@premise: Nora, người trông thú, tối nào cũng dắt con voi non Duchess về ngủ trong nhà xe vì sợ bom. Ai trong phố cũng biết, không ai nói. Chỉ có một người giấu tên cứ gửi thư tố cáo, lần nào cũng sai cùng một lỗi chính tả.
+@conflict: Ông McIlroy phải xác minh từng lá thư. Ghi đúng thì con voi bị thu, ghi sai thì ông mất việc. Rồi có lệnh xử lý những con vật nguy hiểm trong vườn thú, và người ta đòi nộp toàn bộ số thư làm bằng chứng.
+@twist: Người viết thư là Tommy, chín tuổi, nhà ngay cạnh. Cha đi biển không tin tức, mẹ làm ca đêm, đêm nào em cũng ở nhà một mình. Em viết thư tố cáo vì đó là cách duy nhất để tối nào cũng có một người lớn cầm đèn đi ngang cửa. Đêm bom lớn nhất, chính lá thư thứ chín đưa ông McIlroy tới đúng phố ấy kịp lúc.
+@theme: Có những lời tố cáo thật ra là lời gọi cửa.
+@fiction: Có thật: các đợt bom Belfast tháng Tư và tháng Năm 1941, lệnh giết 33 con thú của vườn thú vì sợ sổng chuồng, một nữ nhân viên từng đưa voi non về nhà ngủ trong nhà xe, người dân bỏ ra đồng ngủ gọi là ditcher. Hư cấu: phố Larch, Nora, Duchess, ông McIlroy, Tommy, các lá thư và mọi lời thoại. Người phụ nữ và con voi có thật chỉ là cảm hứng, không xuất hiện trong phim.
+@char: Ông McIlroy | gác phòng không, 58 tuổi | mũ sắt chữ W, xe đạp kêu cót két, bụng tròn, sổ gác buộc dây | nam, trịnh trọng, hài khô, giọng Belfast già
+@char: Nora | người trông thú, 26 tuổi | ủng cao su, áo khoác đầy vụn bánh mì, đi nhanh | nữ, tháo vát, nói dối dở
+@char: Tommy | cậu bé nhà bên, 9 tuổi | quần đùi giữa trời rét, kính dán băng, hay ngồi bậc cửa | trẻ con, nghiêm nghị quá mức, giọng mũi
+@char: Bà Boyd | mẹ Tommy, thợ nhà máy vải lanh ca đêm, 34 tuổi | tạp dề, sợi lanh dính tóc, luôn vừa đi vừa ăn | nữ, mệt, thương con bằng cách vội
+@char: Bà Agnew | hàng xóm đối diện, 70 tuổi | khăn trùm, đứng sau rèm, biết hết | nữ già, chua, ngắn
+@char: Ông Pike | thanh tra của bộ, 45 tuổi | cặp da, ô đen, giày không dính bùn | nam, rành mạch, sợ thú
+@char: Duchess | voi con | tai to, đi rất êm, không có thoại chỉ có tiếng thở và tiếng ủi vòi | tiếng động vật
+@source: S1 | Our elephant angel at Belfast Zoo | Belfast City Council | https://www.belfastcity.gov.uk/zoo/conservation-and-history/history-of-the-zoo/our-elephant-angel | lệnh giết 33 con thú, voi non ngủ nhà xe, bánh mì cũ, hàng rào bị đổ
+@source: S2 | WW2: How did an elephant beat the Belfast Blitz? | BBC Teach | https://www.bbc.co.uk/teach/articles/z6s9y9q | bom bắt đầu tháng 4 năm 1941, các loài thú bị giết
+@source: S3 | Belfast Blitz: Remembering the ordinary people who lost their lives | BBC News | https://www.bbc.co.uk/news/uk-northern-ireland-56738901 | ít nhất 987 người chết trong các đợt bom, đêm thứ Ba sau Phục Sinh
+@source: S4 | Belfast Blitz: Sheila the Elephant | WartimeNI | https://archives.wartimeni.com/article/belfast-blitz-sheila-the-elephant | ngày 19 tháng 4 năm 1941 thi hành lệnh ở vườn thú
+@source: S5 | The Belfast Blitz: the city in the war years | History Ireland | https://historyireland.com/belfast-blitz-city-war-years/ | người mất nhà, những người ra đồng ngủ
+@fact: Bộ An ninh Công cộng ra lệnh giết 33 con thú của vườn thú Belfast vì sợ chúng sổng ra khi có bom. | S1, S4
+@fact: Việc ấy diễn ra ngày 19 tháng 4 năm 1941. | S4
+@fact: Một nữ nhân viên vườn thú từng dắt voi non về nhà buổi tối, cho ngủ trong nhà xe và ghé tiệm lấy bánh mì cũ. | S1
+@fact: Chuyện bị lộ khi con voi đuổi theo chó và làm đổ hàng rào nhà hàng xóm. | S1
+@fact: Nghiên cứu gần đây đếm được ít nhất 987 người chết trong tất cả các đợt bom. | S3
+@fact: Hàng chục nghìn người bỏ thành phố hoặc đêm đêm ra đồng ngủ, được gọi là ditcher. | S5
+@need: CHR | Ông gác phòng không mũ sắt, xe đạp cót két
+@need: CHR | Cô trông thú ủng cao su, túi đầy bánh mì
+@need: CHR | Voi con đi êm, tai lớn
+@need: MOT | Voi đi rón rén qua phố đêm
+@need: MOT | Đạp xe dừng, nhìn, ghi sổ, đi tiếp
+@need: BG | Phố nhà gạch Belfast ban đêm, cửa sổ bịt đen, đồi phía sau
+@need: BG | Sườn đồi cỏ đầy người ngủ dưới trời
+@need: PRP | Chồng thư nặc danh phong bì xanh
+@need: PRP | Sổ gác phòng không buộc dây
+@need: PRP | Đèn pin che nửa ống kính
+@need: CAM | Lướt ngang dãy nhà, mỗi ô cửa một mẩu chuyện
+@need: VFX | Quầng đèn pin hé từng phần của con voi
+@need: SFX | Tiếng thở voi, xe đạp cót két, còi báo động
+@need: MUS | Kèn tuba nhỏ và sáo thiếc, bước đi vụng
+## HỒI 1 | Không có con voi nào | Những lá thư đầu
+### 1 | Sổ gác | Phố Larch | tháng Ba 1941, đêm | 100s | trang sổ lật
+Ý: Ông McIlroy đọc sổ gác bằng giọng trịnh trọng. Hình ảnh cãi lại từng câu.
+Hình: Phố tối đen. Đèn pin quét: gạch, cửa, một cái đuôi, cửa, gạch. Ông đứng lại. Lùi ba bước. Không còn đuôi.
+Âm: Xe đạp cót két. Tiếng thở rất to của ai đó không phải ông.
+Shot: WS phố đen; VFX quầng đèn pin và cái đuôi; MCU Ông McIlroy
+Ông McIlroy: Sổ gác. Hai mươi hai giờ. Phố Larch yên tĩnh.
+Ông McIlroy: Yên tĩnh, trừ tiếng thở. Đã xác minh là gió.
+### 2 | Lá thư thứ nhất | Trạm gác | hôm sau | 85s | phong bì xanh trượt lên bàn
+Ý: Một lá thư không ký tên. "Có tiến động lạ ở số mười bốn phố Larch. Xin ông tới ngay buổi tối."
+Hình: Phong bì xanh, chữ nắn nót, viết trên giấy kẻ. Ông soi lên đèn như soi mật mã.
+Âm: Ấm nước sôi.
+Shot: ECU chữ "tiến động"; MCU Ông McIlroy; CU dấu tem dán lệch
+Ông McIlroy: Tiến động. Có thể là tiếng động đang tiến lên.
+Ông McIlroy: Càng phải đi.
+### 3 | Số mười bốn | Nhà Nora | tối | 100s | cửa nhà xe hé
+Ý: Nora ra mở cửa, vụn bánh mì trên áo, nói dối rất dở. Nhà xe hắt hơi.
+Hình: Nora chắn cửa. Sau vai cô, một cái tai lớn ló ra, rồi được đẩy vào.
+Âm: Hắt hơi trầm. Xô nước đổ.
+Shot: MS Nora ở cửa; VFX cái tai trong bóng tối; MCU Ông McIlroy
+Nora: Tôi bị cảm.
+Ông McIlroy: Cô hắt hơi trong nhà xe à?
+Nora: Bệnh truyền nhiễm ạ. Tôi cách ly nó.
+Ông McIlroy: Nó là ai?
+Nora: Cái mũi.
+### 4 | Cả phố đều biết | Phố Larch | sáng | 90s | rèm đồng loạt khép
+Ý: Ông hỏi từng nhà. Ai cũng không thấy gì, và ai cũng hỏi thêm voi thì ăn gì.
+Hình: Lướt ngang dãy nhà, mỗi cửa một người lắc đầu. Hàng rào nhà bà Agnew đổ, ở giữa có lỗ to hình tròn.
+Âm: Cửa mở, cửa đóng.
+Shot: CAM lướt ngang dãy nhà; CU hàng rào đổ; MCU Bà Agnew
+Bà Agnew: Gió đấy.
+Ông McIlroy: Gió có chân à?
+Bà Agnew: Bốn chân. Tôi có thấy gì đâu.
+### 5 | Bậc cửa số mười hai | Phố Larch | chạng vạng | 90s | ngọn đèn phía cuối phố tắt
+Ý: Tommy ngồi bậc cửa một mình, hỏi ông rất nhiều câu để ông đứng thêm một lúc.
+Hình: Kính dán băng. Hai bàn chân không chạm bậc. Mẹ em chạy ra, dúi mẩu bánh, chạy đi làm.
+Âm: Còi nhà máy. Bước chân vội xa dần.
+Shot: MS Tommy và ông gác; MCU Bà Boyd vừa chạy vừa ăn; CU chìa khóa đeo cổ Tommy
+Bà Boyd: Khóa cửa, tắt đèn, đừng mở cho ai!
+Tommy: Bác gác có tính là ai không mẹ?
+Bà Boyd: Có!
+Tommy: Bác đi phố này mấy giờ ạ?
+Ông McIlroy: Khi có việc.
+### 6 | Lá thư thứ hai, ba, bốn | Trạm gác | tháng Ba | 90s | phong bì xanh xếp thành cầu thang
+Ý: Thư tới đều. Tố giác ngày càng chi tiết: giờ nào có tiến động, đứng chỗ nào nghe rõ nhất, và nên mang theo bánh.
+Hình: Mỗi lá thư một chuyến đạp xe, cùng góc máy, trời ngày một ấm. Lần nào Tommy cũng ở bậc cửa.
+Âm: Cót két, cót két, cót két.
+Shot: CU từng phong bì; WS ông đạp xe lặp ba lần; MCU Ông McIlroy
+Ông McIlroy: "Tiến động to nhất lúc chín rưỡi. Ông nên đứng gần số mười hai cho dễ nghe."
+Ông McIlroy: Người này có óc tổ chức.
+### 7 | Bánh mì cũ | Tiệm bánh góc phố | sáng sớm | 85s | giấy gói bánh phồng ra
+Ý: Nora dắt voi về lại vườn thú lúc mờ sáng, ghé lấy bánh mì cũ. Ông McIlroy đang xếp hàng. Con voi xếp ngay sau ông.
+Hình: Vòi luồn vào túi áo ông, lấy ra mẩu bánh ông ăn dở. Ông nhìn thẳng phía trước.
+Âm: Chuông tiệm. Nhai.
+Shot: MS hàng người và con voi; ECU vòi vào túi áo; MCU Ông McIlroy nhìn thẳng
+Ông McIlroy: Sổ gác. Năm giờ bốn mươi. Mất một mẩu bánh. Không rõ thủ phạm.
+Nora: Bác muốn quay lại nhìn không?
+Ông McIlroy: Nhìn thì phải ghi.
+### 8 | Bom đầu tiên | Phố Larch | đêm đầu tháng Tư 1941 | 105s | trời đỏ phía bến tàu
+Ý: Đợt bom đầu tiên. Phố chỉ thấy trời đỏ rất xa. Voi áp trán vào cửa nhà xe. Đèn nhà Tommy sáng lên, sai quy định.
+Hình: Ông chạy tới gõ cửa. Đèn tắt ngay. Em đã chờ sẵn sau cửa.
+Âm: Tiếng trầm rất xa. Tiếng voi rung thấp đến mức chén tự kêu.
+Shot: LS trời đỏ; CU chén rung; MCU Tommy qua khe thư
+Ông McIlroy: Tắt đèn! Ai trong đó?
+Tommy: Không có ai ạ.
+Ông McIlroy: Không có ai thì ngồi xuống sàn, xa cửa sổ. Bác đứng đây tới lúc hết còi.
+## HỒI 2 | Lệnh trên bộ | Lá thư thứ chín
+### 9 | Lá thư thứ bảy, thứ tám | Trạm gác | giữa tháng Tư | 90s | lịch xé tới thứ Ba
+Ý: Thư gấp hơn. "Tiến động lạ giờ to hơn. Ông nên tới sớm hơn và về muộn hơn." Cấp trên hỏi sao ông cứ đi phố Larch.
+Hình: Bản đồ khu vực có đường xe đạp vẽ đậm thành rãnh ở một chỗ.
+Âm: Điện thoại quay số.
+Shot: ECU thư; CU bản đồ có rãnh; MCU Ông McIlroy
+Ông McIlroy: Báo cáo sếp, phố ấy phức tạp.
+ĐÁM ĐÔNG: Phức tạp thế nào?
+Ông McIlroy: Đang xác minh.
+### 10 | Lá thư thứ chín | Trạm gác | chiều thứ Ba sau Phục Sinh | 90s | phong bì xanh ướt mưa
+Ý: Lá thứ chín chỉ có một câu: "Tối nay xin ông tới, kể cả không có tiến động gì." Ông đang được phân sang khu khác. Ông đổi ca.
+Hình: Ông nhìn lá thư, nhìn bảng phân ca, tháo tên mình ra và cắm sang ô phố Larch.
+Âm: Mưa. Đinh ghim cắm vào gỗ.
+Shot: ECU câu thư; CU bảng phân ca; MCU Ông McIlroy
+Ông McIlroy: Người này lạ. Tố cáo mà lại xin.
+ĐÁM ĐÔNG: Ông đổi ca à? Đêm nay phố ấy có gì đâu.
+### 11 | Hai mươi hai giờ bốn mươi | Phố Larch | đêm thứ Ba | 120s | còi báo động dâng
+Ý: Còi. Ông ở ngay đầu phố. Ông gõ số mười hai trước tiên, bế Tommy ra. Nora đứng giữa đường, không lùa nổi con voi vào đâu.
+Hình: Phố chạy. Mẹ Tommy đang ở nhà máy bên kia thành phố. Không hầm nào vừa một con voi.
+Âm: Còi, chân chạy. Voi không kêu, chỉ thở.
+Shot: WS phố chạy trong tối; MS ông bế Tommy; MCU Nora và cái vòi quấn cổ tay cô
+Nora: Nó không vào hầm! Nó không vừa!
+Ông McIlroy: Cái gì không vừa?
+Nora: Bác McIlroy!
+Ông McIlroy: Thôi được. Tôi nhìn thấy rồi. Lên đồi!
+### 12 | Đi theo cái đuôi | Đường lên đồi | tiếp theo | 125s | hàng người thành một sợi trong tối
+Ý: Trong tối không ai thấy đường, nhưng ai cũng thấy con voi. Cả phố nắm đuôi nhau đi theo nó lên sườn đồi. Người phố khác nhập vào mà không hỏi.
+Hình: Bóng voi trên nền trời đỏ. Một tay Tommy nắm đuôi voi, tay kia nắm tay bà Agnew, bà nắm tay người lạ.
+Âm: Bước chân voi êm và đều, cả đoàn người bước theo nhịp đó.
+Shot: WS bóng voi và hàng người trên nền trời; CU chuỗi bàn tay nắm; MCU Bà Agnew
+Bà Agnew: Tôi vẫn không thấy con voi nào đâu nhé.
+Tommy: Bà đang nắm tay người nắm đuôi nó.
+Bà Agnew: Thế thì đừng buông.
+### 13 | Sườn đồi | Đồng cỏ trên đồi | nửa đêm | 110s | thành phố sáng dưới chân
+Ý: Hàng trăm người ngồi dưới trời. Không ai nhìn xuống lâu. Voi đứng chắn gió. Trẻ con ngủ dựa vào nó. Tommy không ngủ, em nhìn về phía nhà máy.
+Hình: Cỏ, chăn, lưng voi như bức tường. Phía dưới chỉ là một quầng sáng, máy không ghé vào.
+Âm: Rất xa. Gần thì chỉ có hơi thở.
+Shot: WS sườn đồi đầy người; MS trẻ con dựa voi; MCU Tommy
+Tommy: Nhà máy ở chỗ sáng hay chỗ tối ạ?
+Ông McIlroy: Chỗ tối.
+Tommy: Bác có chắc không?
+Ông McIlroy: Tối mai bác xác minh.
+### 14 | Buổi sáng | Phố Larch | bình minh | 115s | bụi lắng xuống thành phố xám
+Ý: Phố còn một nửa. Số mười hai không còn mái. Số mười bốn còn cái nhà xe. Bà Boyd chạy từ đầu phố, bụi trắng, gọi tên con vào một cái lỗ.
+Hình: Từ phía đồi, một con voi đi xuống, trên cổ nó có một cậu bé đeo kính.
+Âm: Im. Tiếng gọi. Rồi tiếng trả lời từ trên cao.
+Shot: WS phố mất một nửa; MCU Bà Boyd; LOW ANGLE voi và Tommy đi xuống
+Bà Boyd: Tommy!
+Tommy: Con đây! Con có mở cửa cho người lạ ạ. Con xin lỗi.
+### 15 | Ghi sổ | Trạm gác tạm | hôm sau | 90s | bút dừng trên dòng kẻ
+Ý: Ông phải ghi vì sao phố Larch gần như không mất ai, trong khi quanh đó thì có. Ông viết rồi xóa.
+Hình: Trang sổ đầy vết tẩy. Quanh ông người ta dán danh sách tên lên tường, dài mãi.
+Âm: Bút. Giấy dán tường phần phật.
+Shot: ECU trang sổ tẩy xóa; WS bức tường tên; MCU Ông McIlroy
+Ông McIlroy: Lý do: có người gọi.
+Ông McIlroy: Ai gọi? Chưa rõ.
+### 16 | Ba mươi ba con | Vườn thú | 19 tháng Tư 1941 | 105s | cổng vườn thú khép
+Ý: Lệnh tới: những con thú nguy hiểm phải bị xử lý. Ta chỉ thấy Nora đi dọc các chuồng, gọi tên từng con, rồi tối đến các chuồng im.
+Hình: Bát nước còn nguyên trước những cái chuồng trống. Voi đứng rất lâu trước chuồng gấu.
+Âm: Buổi sáng đầy tiếng. Buổi tối không còn tiếng nào.
+Shot: MS Nora đi dọc chuồng; WS dãy chuồng trống; MCU Nora
+Ông Pike: Danh sách ba mươi ba con. Không có voi, nhưng tôi nghe nói có voi ra ngoài ban đêm.
+Nora: Voi nào ạ?
+Ông Pike: Tôi nghe nói có thư.
+### 17 | Bằng chứng | Trạm gác | tiếp theo | 100s | chồng phong bì xanh đặt lên bàn
+Ý: Ông Pike đòi chồng thư nặc danh. Có người đã báo chín lần. Mai ông sẽ tới phố Larch, xem tận nơi.
+Hình: Chín phong bì xanh. Ông McIlroy đặt mũ sắt lên trên chúng.
+Âm: Ô gõ sàn.
+Shot: CU mũ sắt úp lên thư; MCU Ông Pike; MCU Ông McIlroy
+Ông Pike: Chín lá thư tố cáo và chín lần ông ghi không có gì?
+Ông McIlroy: Tôi ghi là gió.
+Ông Pike: Gió nặng bao nhiêu?
+Ông McIlroy: Tôi chưa cân.
+### 18 | Lỗi chính tả | Nhà bà Agnew | đêm | 130s | hai tờ giấy chồng lên nhau dưới đèn
+Ý: Nhà Boyd ở nhờ nhà bà Agnew. Ông mang thư tới nhờ bà nhận chữ. Trên bàn có bài tập của Tommy: "Con tàu của bố con tiến động rất to." Ông đọc hai lần. Ông nhìn cậu bé đang ngủ mà vẫn đeo kính.
+Hình: Giấy kẻ giống nhau. Tem dán lệch giống nhau. Hồi tưởng chớp: chín tối, chín lần Tommy ở bậc cửa, chỗ em luôn quét sẵn cho hai người ngồi.
+Âm: Còi nhà máy xa. Rồi tiếng cót két của xe đạp, nghe từ phía trong nhà, như em vẫn nghe.
+Shot: ECU hai tờ giấy chồng nhau; INSERT chín tối ở bậc cửa; MCU Ông McIlroy
+Bà Agnew: Ông mất chín lá thư mới biết à?
+Ông McIlroy: Bà biết?
+Bà Agnew: Tôi bán tem cho nó. Nó mua bằng tiền ăn trưa.
+## HỒI 3 | Xác minh | Không ai tố ai
+### 19 | Thanh tra tới phố | Phố Larch | hôm sau | 125s | cửa nhà xe mở toang
+Ý: Ông Pike mở nhà xe. Bên trong là cả phố đang uống trà quanh một tấm vải rất lớn phủ lên một vật rất lớn. Mọi người nói đó là cây đàn dương cầm.
+Hình: Tấm vải thở. Bà Agnew ngồi tựa vào nó đan len. Cái vòi lén lấy bánh trên đĩa ông Pike.
+Âm: Thìa trong cốc. "Cây đàn" thở phì một tiếng.
+Shot: WS nhà xe chật người; CU tấm vải phập phồng; MCU Ông Pike
+Ông Pike: Đàn này còn chơi được không?
+Nora: Lạc giọng rồi ạ.
+Bà Agnew: Ẩm quá. Đàn nào chả thế.
+Ông Pike: Tôi vừa mất cái bánh.
+Ông McIlroy: Gió đấy.
+### 20 | Người viết thư | Phố Larch | tiếp theo | 125s | phong bì xanh giơ lên
+Ý: Ông Pike giơ thư: ai viết những lá này, bước ra nhận là xong chuyện. Tommy tái mặt. Bà Agnew đứng lên: tôi. Rồi ông bán bánh: tôi. Rồi cả phố.
+Hình: Từng người đứng lên trong nhà xe thấp. Tommy ngồi, nhìn những cái lưng che cho mình.
+Âm: Ghế kéo, từng cái một.
+Shot: WS cả phố đứng dậy; POV Tommy nhìn các cái lưng; MCU Ông Pike
+Bà Agnew: Tôi viết. Tôi già, tôi nghe lung tung.
+Bà Boyd: Tôi viết. Tôi làm đêm, tôi thiếu ngủ.
+Ông Pike: Tất cả đều viết sai chữ tiếng à?
+Ông McIlroy: Trường phố này dạy thế.
+### 21 | Biên bản | Trạm gác | tối | 90s | con dấu
+Ý: Ông Pike ngồi viết biên bản. Ông biết. Ông cũng vừa mất nhà đêm thứ Ba, chưa nói với ai. Ông ghi: một cây đàn.
+Hình: Giày ông lần đầu có bùn. Bút dừng. Ông viết chậm.
+Âm: Mưa. Bút.
+Shot: CU giày lấm bùn; MCU Ông Pike; ECU chữ "một cây đàn"
+Ông Pike: Đàn thì phải có người trông. Ban đêm. Ghi tên ai?
+Ông McIlroy: Ghi cả phố.
+### 22 | Thư trả lời | Bậc cửa nhà bà Agnew | tháng Năm 1941 | 110s | phong bì xanh trên bậc cửa
+Ý: Tommy nhận được thư nặc danh. "Kính gửi ông Boyd. Về tiến động lạ, chúng tôi thấy cần xác minh mỗi tối. Người xác minh sẽ mang bánh." Em nhìn chữ, biết chữ ai, không nói.
+Hình: Em đọc, sửa lại cặp kính. Cuối phố có tiếng cót két. Em quét chỗ ngồi thứ hai trên bậc cửa.
+Âm: Cót két lại gần.
+Shot: ECU bức thư; MCU Tommy; WS hai người trên bậc cửa
+Tommy: Bác ơi, chữ tiếng viết có g ạ.
+Ông McIlroy: Thế à? Tôi học trường phố này.
+### 23 | Mùa đông trên đồi | Phố Larch và đồi | 1941 đến 1944 | 95s | bốn mùa đi qua một bậc cửa
+Ý: Mỗi tối một chuyến xe đạp. Voi lớn dần, nhà xe phải nới. Ca đêm của bà Boyd hết. Ông vẫn tới. Có thư của cha từ biển.
+Hình: Cùng một góc máy bậc cửa. Chân Tommy từ chỗ lửng lơ tới chỗ chạm bậc.
+Âm: Tuba và sáo thiếc.
+Shot: TIMELAPSE bậc cửa; CU bàn chân chạm bậc; WS voi chui không lọt nhà xe
+Bà Boyd: Giờ tôi ở nhà rồi, bác không phải ghé nữa đâu.
+Ông McIlroy: Chưa có kết luận, bà ạ.
+### 24 | Kết luận | Phố Larch | tháng Năm 1945 | 135s | đèn phố bật sáng
+Ý: Đèn đường được bật lại lần đầu sau nhiều năm. Lá thư thứ mười tới trạm, đúng chính tả: "Không còn tiếng động lạ. Nhưng xin bác cứ ghé." Ông ghi trang sổ cuối, và lần đầu ghi thật.
+Hình: Cả phố sáng, ai cũng thấy con voi đứng giữa đường, to như cái nhà. Không ai ngạc nhiên. Ông Pike đi ngang, cất ô, cúi chào cây đàn.
+Âm: Một tiếng voi thật to, đầu tiên trong cả phim.
+Shot: WS đèn phố bật; WS con voi giữa phố; ECU trang sổ cuối
+Ông McIlroy: Sổ gác. Hai mươi mốt giờ. Phố Larch. Có một con voi.
+Ông McIlroy: Có một thằng bé. Có tiếng động.
+Tommy: Bác viết thiếu rồi. Có một bác gác.
+Ông McIlroy: Cái đó chưa xác minh.

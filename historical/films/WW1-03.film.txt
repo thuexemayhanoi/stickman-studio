@@ -1,0 +1,258 @@
+# WW1-03 | Gùi thứ mười ba
+@logline: Một đêm mười ba người đàn bà vùng Carnia gùi hàng lên chốt núi, có một kiện niêm phong nặng khác thường mà không ai được hỏi bên trong là gì.
+@period: Một đêm cuối tháng Hai năm 1917
+@place: Thung lũng Bút và sườn núi phía trên Timau, vùng Carnia, nước Ý
+@premise: Các nữ phu gùi làng núi vẫn cõng bánh, len và thư lên cho lính. Đêm nay đội mười hai người phải thêm người thứ mười ba, vì có một kiện gỗ niêm phong đòi hai vai thay nhau.
+@conflict: Bốn tiếng leo trong gió, kiện hàng làm cả đội chậm lại. Người thì đoán là vàng, người đoán là rượu của quan. Ai cũng muốn biết, nhưng mở niêm phong là mất việc, mất một lire rưỡi mỗi chuyến.
+@twist: Trong kiện là những tấm bia gỗ đã viết sẵn tên, chừa trống ngày. Tên của những người lính còn sống mà họ mang bánh lên mỗi tuần, chuẩn bị cho trận sắp tới. Người viết những cái tên ấy là em gái của người đang cõng.
+@theme: Có những thứ chuẩn bị chu đáo quá thì thành ra đẩy người ta đi.
+@fiction: Có thật: phụ nữ Carnia gùi hàng 30 đến 40 cân lên chốt, băng tay đỏ có số, tiền công một lire rưỡi, đi thành nhóm bốn năm tiếng, khiêng thương binh xuống, tự đào nghĩa trang ở Timau. Hư cấu: kiện bia viết sẵn, mọi nhân vật, mọi lời thoại. Không dựng nhân vật dựa theo nữ phu gùi có thật nào.
+@char: Marta | đội trưởng gùi, 34 tuổi | cao, khăn đen, gậy sắt, bước đều như đếm | nữ, trầm, khô, ra lệnh như nói chuyện bếp
+@char: Pina | người thứ mười ba, 16 tuổi, lần đầu đi | nhỏ, gùi to che cả lưng, giày của anh trai | nữ trẻ, tò mò, thở gấp
+@char: Nonna Rosa | người già nhất đội, 59 tuổi | lưng cong sẵn theo gùi, tẩu nhỏ | nữ già, tếu, hay hát nhại
+@char: Lucia | em gái Marta, thư ký kho hàng, 25 tuổi | tóc búi gọn, tay áo dính sơn đen | nữ trẻ, nhỏ nhẹ, trả lời chậm một nhịp
+@char: Hạ sĩ Beppe | lính dẫn đường | mũ có lông, một chân đi khập khiễng | nam trẻ, vui, hát lạc giọng
+@char: Tonin | lính nấu bếp trên chốt | béo tròn trong áo khoác, muôi treo cổ | nam, ấm, lắm lời
+@char: Đại úy | sĩ quan trên chốt | dáng thẳng, găng tay da, nói không nhìn người | nam, lạnh, mệt mỏi
+@source: S1 | Le Portatrici | Museo della Grande Guerra di Timau | https://museograndeguerratimau.com/le_portatrici.html | băng tay đỏ có số đơn vị, trọng lượng gùi, tuổi, bị gọi bất cứ giờ nào
+@source: S2 | Portatrici Carniche | Polo del '900, Archivi | https://archivi.polodel900.it/entita/Portatrici%20Carniche | thời gian hoạt động từ tháng 8 năm 1915 đến tháng 10 năm 1917, tiền công một lire rưỡi mỗi chuyến
+@source: S3 | Le portatrici carniche | Museo Alessandro Roccavilla | https://www.museoalessandroroccavilla.it/2018/11/11/le-portatrici-carniche | sổ lao động ghi chuyến, số người khoảng một nghìn
+@source: S4 | Lina e le sue sorelle portatrici | il manifesto, lưu trữ 2005 | https://ilmanifesto.it/archivio-2005-11-13-lina-e-le-sue-sorelle-portatrici-u4g62 | đi bốn năm giờ, nhóm mười đến mười lăm người có lính đi kèm, chênh cao hàng trăm mét
+@source: S5 | Fiore di roccia, romanzo sulle portatrici carniche | iO Donna | https://www.iodonna.it/spettacoli/libri/2020/06/18/ilaria-tutti-fiore-di-roccia-romanzo-portatrici-carniche | khiêng thương binh và tử sĩ xuống núi, tự đào nghĩa trang Timau
+@fact: Mỗi chuyến các nữ phu cõng từ 30 đến 40 cân, có khi hơn; tuổi từ 15 đến 60. | S1
+@fact: Họ đeo băng tay đỏ ghi số đơn vị và có thể bị gọi vào bất cứ giờ nào. | S1
+@fact: Tiền công là một lire rưỡi cho mỗi chuyến, trả theo tháng. | S2
+@fact: Công việc kéo dài từ tháng 8 năm 1915 đến tháng 10 năm 1917. | S2
+@fact: Họ đi theo nhóm mười đến mười lăm người, bốn đến năm giờ leo, có một người lính đi kèm. | S4
+@fact: Khi trở xuống, họ khiêng cả thương binh và người đã mất, và tự tay đào nghĩa trang ở Timau. | S5
+@need: CHR | Nữ phu gùi khăn đen, váy dài, băng tay đỏ có số
+@need: CHR | Bà già lưng cong ngậm tẩu nhỏ
+@need: MOT | Leo dốc dưới gùi nặng, một tay gậy, một tay vịn dây
+@need: MOT | Ngồi nghỉ mà không tháo gùi, lưng tựa vách đá
+@need: BG | Đường mòn núi tuyết ban đêm, nhiều lớp sườn đen
+@need: BG | Chốt núi bằng đá xếp, bếp dã chiến, dây phơi len
+@need: BG | Kho hàng dưới thung lũng, bàn ghi sổ và đèn bão
+@need: PRP | Gùi đan gerla có quai da
+@need: PRP | Kiện gỗ dài niêm phong sáp đỏ
+@need: PRP | Tấm bia gỗ viết tên, chừa trống ngày
+@need: CAM | Máy leo song song với đoàn người, chênh cao thấy rõ
+@need: VFX | Tuyết bay ngang quầng đèn bão, hơi thở trắng
+@need: SFX | Giày đinh trên băng, quai da kẽo kẹt, gió khe núi
+@need: MUS | Bài hát lao động nữ hợp xướng thì thầm, không nhạc cụ
+## HỒI 1 | Mười hai người và một | Đội gùi nhận kiện hàng không tên
+### 1 | Gõ cửa không gọi tên | Làng dưới chân núi | 21 giờ | 80s | cửa mở nối cửa mở
+Ý: Tiếng gõ đi dọc làng, nhà nào sáng đèn là có một người đàn bà bước ra.
+Hình: Con đường tuyết. Từng ô cửa sáng lên rồi tối. Bóng những cái gùi nối thành hàng, trông như đàn rùa đứng thẳng.
+Âm: Gõ cửa ba tiếng, tiếng trẻ con hỏi, tiếng then.
+Shot: WS làng tuyết và các ô cửa; CU tay buộc băng đỏ; MS hàng gùi
+Nonna Rosa: Đang mơ thấy lò sưởi. Mơ gần tới chỗ được ngồi thì gõ cửa.
+Marta: Mang giấc mơ theo. Đừng để quá cân.
+### 2 | Kho hàng | Kho dưới thung lũng | 21 giờ 20 | 100s | con dấu sáp in kín khung
+Ý: Lucia ghi sổ từng gùi, đến kiện cuối thì không đọc tên hàng.
+Hình: Bánh, len, thư, thuốc. Mười hai gùi xong. Còn một kiện gỗ dài, sáp đỏ. Lucia nhìn xuống sổ chứ không nhìn chị.
+Âm: Bút, cân đòn kêu, đèn bão rít.
+Shot: WS kho và hàng gùi; ECU sáp đỏ; MCU Lucia tránh mắt
+Marta: Kiện này là gì? Gỗ à? Trên kia thiếu gì gỗ.
+Lucia: Sổ ghi là gỗ. Em chỉ giữ sổ.
+Marta: Tay áo em dính gì thế kia?
+Lucia: Sơn. Em sơn lại cái ghế.
+### 3 | Đứa thứ mười ba | Cửa kho | 21 giờ 40 | 85s | cắt theo bước chân đầu tiên
+Ý: Cần người thứ mười ba, và chỉ có Pina giơ tay.
+Hình: Pina đi đôi giày rộng của anh trai, nhét giẻ. Marta kéo thử quai gùi, cả người con bé ngả ra sau.
+Âm: Tiếng cười của các bà, gió lùa vào kho.
+Shot: MS Pina giơ tay; CU đôi giày rộng; MCU Marta siết quai
+Pina: Cháu mười bảy.
+Marta: Bao giờ?
+Pina: Sang năm.
+Nonna Rosa: Cho nó đi. Mười ba là số xui của người giàu. Nghèo thì thêm một người là bớt một phần nặng.
+### 4 | Luật đi đêm | Bìa rừng | 22 giờ | 80s | đèn tắt từng chiếc
+Ý: Marta đọc luật cho người mới, và người mới hỏi đúng câu không được hỏi.
+Hình: Đoàn người dừng ở bìa rừng, chỉ để một ngọn đèn. Kiện gỗ treo vào đòn, hai người khiêng đầu tiên.
+Âm: Im. Cành thông trút tuyết.
+Shot: WS mười ba bóng và một đèn; MCU Marta; CU quai da siết vai
+Marta: Không hát to. Không đứng một mình. Không hỏi trong gùi có gì.
+Pina: Thế nếu cháu đoán?
+Hạ sĩ Beppe: Đoán thì được. Tôi đoán là rượu của ông đại úy. Đoán thế nó nhẹ đi.
+### 5 | Trò đoán gùi | Đường mòn dốc thứ nhất | 22 giờ 40 | 95s | sườn núi trượt qua tiền cảnh
+Ý: Cả đội chơi đoán, mỗi người đoán ra điều mình thiếu.
+Hình: Máy leo song song, đoàn người như một câu viết nghiêng trên sườn. Mỗi câu đoán hiện một bóng hình trên tuyết: nồi xúp, đôi giày, cái giường.
+Âm: Bước chân đều thành nhịp, giọng thì thầm chuyền dọc hàng.
+Shot: WS đoàn người trên sườn; MS từng cặp; VFX bóng đoán hiện trên tuyết
+Nonna Rosa: Pho mát. Nguyên bánh. To như mặt cha xứ.
+Pina: Giày. Đúng cỡ.
+Marta: Bên trong là bốn mươi cân. Thế thôi.
+Hạ sĩ Beppe: Chị Marta đoán kiểu ấy thì ai chơi.
+### 6 | Chỗ nghỉ thứ nhất | Vách đá khuất gió | 23 giờ 20 | 90s | lửa tẩu tắt
+Ý: Họ tựa vách nghỉ mà không tháo gùi; Pina khoe thư mình viết hộ một anh lính.
+Hình: Mười ba người tựa lưng vào đá, gùi kê lên gờ. Nonna Rosa chia hạt dẻ. Pina rút ra một mảnh thư nhỏ.
+Âm: Răng cắn hạt dẻ, hơi thở.
+Shot: WS dãy người tựa vách; CU hạt dẻ chuyền tay; MCU Pina
+Pina: Anh Tonin trên bếp ấy, bảo cháu chữ đẹp. Anh nhờ cháu viết cho vợ anh.
+Nonna Rosa: Viết gì?
+Pina: Viết là trên này đồ ăn ngon. Ký tên: thằng nấu.
+Marta: Bảo Tonin nợ tôi ba cái bao len.
+### 7 | Tên trên bao len | Đường mòn dốc thứ hai | 23 giờ 50 | 85s | nối bằng nhịp gậy
+Ý: Mỗi người kể tên một người lính mà họ quen qua miếng bánh. Họ biết tên hết.
+Hình: Đoàn người đi hàng một. Trước mặt mỗi bà hiện bóng một anh lính cười nhận bánh: Tonin béo, Nane đếm tem, Gigi sợ bóng tối.
+Âm: Các cái tên được đọc như kinh, chồng lên bước chân.
+Shot: MS mặt từng người theo hàng; VFX bóng lính nhận bánh; WS đoàn đi vào mây
+Nonna Rosa: Gigi sợ tối. Hai mươi tuổi mà ngủ phải nghe người ta ngáy.
+Pina: Nane đếm từng con tem. Bảo đủ một trăm thì hết chiến tranh.
+Hạ sĩ Beppe: Đến chín mươi mốt rồi đấy.
+### 8 | Trượt | Đoạn băng qua khe | 0 giờ 20 | 100s | trắng xóa rồi đen
+Ý: Kiện gỗ trượt khỏi đòn, sáp nứt. Từ khe nứt rơi ra một mẩu gỗ có mùi sơn mới.
+Hình: Đòn khiêng gãy. Kiện trượt, Marta chặn bằng cả người. Không ai ngã xuống vực. Sáp đỏ vỡ thành vệt trên tuyết.
+Âm: Băng rạn, một tiếng kêu ngắn, rồi gió.
+Shot: WS kiện trượt trên băng; MCU Marta ghì lại; ECU sáp vỡ
+Marta: Đếm người!
+ĐÁM ĐÔNG: Một. Hai. Ba. Bốn.
+Pina: Mười ba. Cháu đây. Nó còn đây.
+Nonna Rosa: Pho mát gì mà mùi sơn?
+## HỒI 2 | Mùi sơn | Kiện hàng mở ra và đường xuống trở nên xa hơn đường lên
+### 9 | Mùi sơn | Lều canh bỏ hoang | 0 giờ 45 | 90s | bàn tay che khung hình
+Ý: Marta nhớ tay áo dính sơn của em gái. Chị không cho ai mở.
+Hình: Lều gỗ dột, kiện đặt giữa. Ai cũng nhìn khe nứt. Marta lấy khăn đen của mình bịt lại.
+Âm: Gió huýt qua vách. Có người nuốt nước bọt.
+Shot: WS vòng người quanh kiện; CU khăn đen bịt khe; MCU Marta
+Hạ sĩ Beppe: Niêm phong vỡ rồi. Trên kia họ hỏi là hỏi tôi.
+Marta: Thì trả lời là băng nó hỏi trước.
+Pina: Chị biết là gì rồi đúng không?
+Marta: Chị biết là phải tới nơi trước ba giờ.
+### 10 | Thay vai | Dốc thứ ba | 1 giờ 10 | 85s | bước chân nặng dần
+Ý: Marta nhận khiêng một mình phía trước, không nhường ai.
+Hình: Chị cúi thấp, dây hằn vai áo. Máy ở sau lưng chị, kiện che hết trời.
+Âm: Chỉ có hơi thở của Marta, mọi tiếng khác lùi xa.
+Shot: MS sau lưng Marta; CU dây hằn vai; WS bóng chị nhỏ dưới kiện
+Nonna Rosa: Đổi vai đi, con gái. Tham nặng không ai trả thêm đâu.
+Marta: Cháu quen vai này rồi.
+Nonna Rosa: Quen là lúc nó gãy đấy.
+### 11 | Người đi xuống | Khúc quanh hẹp | 1 giờ 30 | 95s | hai đoàn lách qua nhau
+Ý: Đoàn khác đi xuống khiêng một chiếc cáng phủ chăn. Hai đoàn lách qua nhau trên lối chỉ đủ một người.
+Hình: Các bà áp lưng vào vách cho cáng qua. Chỉ thấy một bàn tay thõng, trong tay nắm một con tem.
+Âm: Chân người đi xuống nặng khác người đi lên. Không ai nói to.
+Shot: WS hai hàng người ngược chiều; CU bàn tay và con tem; MCU Pina
+Pina: Nane.
+ĐÁM ĐÔNG: Trúng gió núi thôi. Còn thở. Tránh ra cho nhanh.
+Hạ sĩ Beppe: Con tem thứ chín mươi hai.
+### 12 | Mở | Hốc đá trên đường | 1 giờ 50 | 120s | que diêm cháy hết
+Ý: Pina lẻn mở khe, đọc bằng que diêm. Trong kiện là tên của Gigi, của Tonin, của Nane.
+Hình: Que diêm soi từng tấm gỗ sơn trắng chữ đen. Mỗi tấm một cái tên, dưới tên chừa một khoảng trống. Tấm cuối: TONIN. Diêm tắt. Diêm nữa.
+Âm: Diêm xoẹt, tim đập, không nhạc.
+Shot: ECU que diêm; ECU từng cái tên; MCU Pina đưa tay bịt miệng
+Pina: Tonin. Tonin còn nợ chị ba cái bao len.
+Marta: Bỏ tay ra khỏi đó.
+Pina: Chưa có ngày. Chị ơi, họ chưa viết ngày.
+### 13 | Ai cũng im | Hốc đá | tiếp theo | 100s | tuyết phủ dần kín bia
+Ý: Cả đội đứng quanh những cái tên. Không ai đòi biết nữa, nhưng giờ ai cũng biết.
+Hình: Các bà đưa tay sờ tên như sờ mặt. Nonna Rosa lấy vạt áo lau tuyết trên chữ Gigi. Lưng áo băng đỏ thành một vòng.
+Âm: Lời thầm như kinh, rồi đứt.
+Shot: WS vòng áo đen quanh bia; CU tay lau chữ; MCU Nonna Rosa
+Nonna Rosa: Đặt trước cả bia. Thế mà đặt giày thì ba tháng chưa có.
+Hạ sĩ Beppe: Có trận. Người ta tính trước. Tính thì tính cả cái này.
+Nonna Rosa: Có tên cậu không?
+Hạ sĩ Beppe: Tôi chưa dám nhìn.
+### 14 | Nét chữ | Hốc đá | tiếp theo | 95s | ngọn đèn bão đảo
+Ý: Marta nhận ra nét chữ của em gái mình. Tấm nào cũng đẹp, nắn nót như thiệp cưới.
+Hình: Hồi tưởng nhanh: Lucia dưới đèn, sơn từng chữ. Quay lại hốc đá: Marta đặt tay che chữ L.
+Âm: Bút lông trên gỗ, gió.
+Shot: ECU nét chữ có móc; MCU Lucia trong hồi tưởng; MCU Marta
+Marta: Cái móc chữ G. Em tôi viết đấy.
+Pina: Cô ấy biết à?
+Marta: Nó khóc đỏ mắt cả tuần. Nó bảo tại mùi sơn.
+### 15 | Bốn cách | Hốc đá | 2 giờ 10 | 110s | đồng hồ quả quýt đóng nắp
+Ý: Cãi nhau: ném xuống vực, chôn đi, mang lên, hay quay về. Cách nào cũng có người trả giá.
+Hình: Bốn góc nhìn, bốn khuôn mặt. Đồng hồ của Beppe mở nắp trên lòng bàn tay.
+Âm: Giọng chồng nhau nhưng ai cũng nói thầm.
+Shot: MCU từng người theo vòng; CU đồng hồ; WS nhóm người giữa núi đen
+Pina: Ném đi! Không có bia thì họ không chết được.
+Nonna Rosa: Không có bia thì người ta chết không tên thôi, con ạ. Tôi đào ở Timau rồi, tôi biết.
+Hạ sĩ Beppe: Không nộp thì cả đội mất việc, tôi ra tòa.
+Marta: Mang lên. Nhưng mang theo cách của mình.
+### 16 | Đoạn cuối | Dốc thứ tư, trong mây | 2 giờ 30 | 90s | mây mở ra ánh bếp
+Ý: Kiện được chia ra, mỗi người cõng một tấm tên trong gùi mình.
+Hình: Mười ba cái gùi, mỗi gùi thò lên một đầu gỗ trắng. Đi trong mây, giống một nghĩa trang đang bước.
+Âm: Bài hát lao động cất lên rất nhỏ, không ai bắt đầu trước.
+Shot: WS nghĩa trang đang bước trong mây; CU tên GIGI trên lưng Nonna Rosa; MCU Marta
+Nonna Rosa: Tôi lấy Gigi. Nó sợ tối.
+Pina: Cháu lấy Tonin.
+Marta: Beppe. Tôi cõng cậu.
+Hạ sĩ Beppe: Thế là có thật.
+### 17 | Bánh còn ấm | Chốt núi | 3 giờ | 95s | hơi bếp mờ khung
+Ý: Họ tới nơi. Những người có tên trong gùi chạy ra đón, mừng vì bánh.
+Hình: Tonin đeo muôi chạy tới, Gigi cầm đèn. Các bà đứng im không tháo gùi, quay lưng vào vách để giấu.
+Âm: Tiếng cười của lính, nồi sôi, gót giày các bà lạo xạo lùi.
+Shot: WS sân chốt sáng bếp; MCU Tonin hớn hở; CU đầu bia lấp trong gùi
+Tonin: Mười ba! Hôm nay thêm một cô! Vào đây, xúp còn nóng.
+Marta: Trả tôi ba cái bao len đã.
+Tonin: Chị đi bốn tiếng để đòi ba cái bao?
+Marta: Ừ. Đêm nay tôi muốn đòi nợ.
+## HỒI 3 | Gỗ thì để đốt | Trên chốt, trước khi trời sáng
+### 18 | Trong lều đại úy | Lều chỉ huy | 3 giờ 15 | 110s | ngón tay gõ bàn dừng lại
+Ý: Marta nộp kiện rỗng. Đại úy hỏi hàng đâu, chị hỏi ngày đâu.
+Hình: Bàn đầy giấy, một ngọn nến. Đại úy không nhìn lên. Trên giấy có cùng danh sách tên. Ngoài lều là tiếng lính ăn xúp.
+Âm: Bút, nến lách tách, tiếng cười xa.
+Shot: MS hai người qua ngọn nến; ECU danh sách; MCU Đại úy ngẩng lên lần đầu
+Đại úy: Kiện rỗng.
+Marta: Trên giấy của ông có tên, không có ngày. Ngày nào thì ông điền?
+Đại úy: Tôi không được biết ngày.
+Marta: Thế mà biết tên.
+Đại úy: Lần trước không có bia. Tôi phải viết thư cho ba mươi bà mẹ là không biết chỗ nào.
+### 19 | Bệnh xá đá | Hầm quân y sau chốt | 3 giờ 30 | 100s | hơi thở trắng tan
+Ý: Trong hầm người ốm nằm rét vì hết củi. Có chỗ cho gỗ.
+Hình: Hầm thấp, chín người dưới chăn, bếp lạnh. Y tá gõ vào lò trống. Nonna Rosa nhìn đầu tấm bia thò lên khỏi vai mình.
+Âm: Răng va lập cập, một người mê sảng gọi mẹ.
+Shot: WS hầm lạnh; CU cửa lò trống; MCU Nonna Rosa quay đầu nhìn vai mình
+ĐÁM ĐÔNG: Củi hết từ hôm kia, bà ạ.
+Nonna Rosa: Có chứ. Củi khô, xẻ sẵn, sơn đẹp. Mỗi tội có chữ.
+### 20 | Tên đầu tiên | Hầm quân y | 3 giờ 40 | 115s | lửa bắt vào chữ
+Ý: Marta đốt tấm của Beppe trước, vì nó là của chị cõng. Lửa ăn dần cái tên.
+Hình: Tấm gỗ vào lò. Chữ B, chữ E cong lên rồi sáng. Hơi ấm lan qua các khuôn mặt như bình minh giả.
+Âm: Lửa nổ lách tách. Beppe cười rồi nấc.
+Shot: ECU lửa trên chữ; MCU Beppe; WS hầm sáng dần
+Hạ sĩ Beppe: Trông nó cháy khỏe đấy chứ.
+Marta: Cậu ẩm quá, cháy hơi khói.
+Pina: Đến Tonin. Nhưng Tonin béo, chắc cháy lâu.
+### 21 | Đại úy ở cửa hầm | Hầm quân y | 3 giờ 55 | 105s | bóng ông đổ dài lên lửa
+Ý: Ông thấy bia cháy. Ông có quyền bắt tất cả. Ông cởi găng tay ra hơ lửa.
+Hình: Bóng Đại úy ngoài cửa. Mọi người đứng dậy. Ông nhìn tấm GIGI cháy dở, rồi ngồi xuống cái thùng, tháo găng, tay run.
+Âm: Lửa. Rất lâu không ai nói.
+Shot: WS bóng ông nơi cửa; MCU Đại úy; CU hai bàn tay hơ lửa
+Đại úy: Trong báo cáo tôi sẽ ghi kiện rơi xuống khe.
+Marta: Khe nào ạ?
+Đại úy: Cái khe ấm nhất.
+### 22 | Tấm không cháy | Bếp chốt | 4 giờ 20 | 100s | sương sớm
+Ý: Còn một tấm gỗ sót lại: tấm trống, không tên, Lucia làm dư. Pina muốn giữ.
+Hình: Tấm trắng tinh, chỉ có hai dòng kẻ bút chì. Tonin lấy nó làm thớt.
+Âm: Dao thái hành trên gỗ mới. Trời hửng.
+Shot: ECU dòng kẻ trống; MS Tonin thái hành trên bia; MCU Pina cười mếu
+Tonin: Gỗ tốt thế này mà để không. Cho tôi nhé?
+Pina: Anh không hỏi nó để làm gì à?
+Tonin: Để thái hành. Em khóc vì hành đúng không?
+Pina: Vâng. Hành.
+### 23 | Đường xuống | Dốc núi | rạng sáng | 95s | nắng chạm đỉnh trước
+Ý: Gùi rỗng, họ đi xuống. Gùi rỗng không ai quen. Beppe tiễn tới ranh.
+Hình: Nắng hồng trên đỉnh, thung lũng còn đêm. Mười ba người, gùi không, bước không đều vì thiếu sức nặng.
+Âm: Bài hát to hơn, có người cười. Ở xa, một tiếng ì ầm rất nhỏ, có thể là tuyết lở.
+Shot: WS đoàn người giữa sáng và tối; MCU Nonna Rosa ngoái lại; CU gùi trống lắc
+Nonna Rosa: Có trận thì vẫn có trận thôi, phải không?
+Marta: Vâng.
+Nonna Rosa: Thế mình vừa làm gì?
+Marta: Mình cho họ ấm một đêm. Phần kia không phải việc của mình.
+### 24 | Hai chị em | Kho dưới thung lũng | 8 giờ sáng | 130s | trang sổ lật
+Ý: Marta hỏi Lucia. Lucia kể vì sao cô viết đẹp: để nếu phải cắm xuống thì còn có người đã nắn nót.
+Hình: Lucia ngồi trước sổ, lọ sơn đen giấu sau chồng bao. Marta đặt tay lên bàn, dính nhọ than. Tay sơn và tay than nắm nhau.
+Âm: Sông Bút dưới xa. Không nhạc.
+Shot: MS hai chị em qua bàn; ECU bàn tay sơn và bàn tay than; MCU Lucia
+Marta: Cái ghế sơn xong chưa?
+Lucia: Chị biết rồi à.
+Marta: Sao em không nói?
+Lucia: Nói thì chị vẫn phải cõng. Mà cõng nặng hơn. Tháng sau họ bảo viết nữa, em viết sai chính tả. Bắt họ gửi trả.
+### 25 | Sổ công | Kho hàng | nhiều tháng sau, thu 1917 | 125s | máy lùi qua cửa kho, tuyết đầu mùa
+Ý: Sổ công ngừng, mọi người phải rời thung lũng. Trong sổ, chuyến đêm ấy Lucia ghi hàng: gỗ, đã dùng. Có tin rơi rớt về từng người, không đủ.
+Hình: Kho trống. Pina, giày đã vừa chân, lật trang. Cột nhận hàng có chữ ký Tonin vẽ thêm củ hành. Thớt gỗ trắng treo trên tường, có người gửi về, đầy vết dao.
+Âm: Gió qua kho. Bài hát thì thầm một câu rồi thôi.
+Shot: WS kho trống; ECU dòng sổ; CU tấm thớt trắng đầy vết dao; MCU Pina
+KỂ: Chuyến thứ một trăm mười bốn. Mười ba người. Hàng: gỗ. Tình trạng: đã dùng.
+Pina: Thớt này ai gửi về?
+Lucia: Không ghi tên. Chỉ ghi là trả nợ ba cái bao len.
+Nonna Rosa: Thế là còn sống. Thằng chết ai lại nhớ nợ.

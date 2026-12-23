@@ -1,0 +1,251 @@
+# MED-04 | Cuốn sách nào bẩn nhất
+@logline: Baghdad thất thủ, một học giả chỉ xin được mang đi một xe sách. Ông mù lòa vì khói, đành nhờ người phu khuân vác không biết chữ chọn hộ. Người phu chọn những cuốn bẩn nhất.
+@period: Năm 1258 và những năm sau
+@place: Baghdad và đường lên đài thiên văn Maragha
+@premise: Kho sách phải dọn trong một đêm. Yusuf cả đời vác sách mà không đọc được chữ nào. Anh có một cách chọn của riêng mình.
+@conflict: Thầy Idris muốn sách bìa ngọc, sách của các bậc danh tiếng. Mở xe ra ông thấy toàn sách rách, dính mỡ, dính mực, dính nến. Ông coi đó là thảm họa thứ hai của Baghdad.
+@twist: Sách bẩn là sách được dùng nhiều nhất, lề kín ghi chú của mấy đời người. Và cuốn bẩn nhất, cuốn Yusuf ôm ngủ suốt đường, là cuốn vở học trò của chính thầy Idris, có dấu tay mỡ của người phu từng vác nó hai mươi năm trước.
+@theme: Sách sống ở lề, không sống ở bìa.
+@fiction: Có thật: Baghdad bị quân Mông Cổ chiếm đầu năm 1258, đài thiên văn Maragha dựng từ năm 1259 có thư viện gom sách từ nhiều nơi trong đó có Baghdad, ghi chú bên lề là nguồn sử liệu quý, và ở Baghdad thế kỷ 13 có sách dạy nấu ăn. Chuyện sách nhuộm đen sông và con số bốn trăm nghìn cuốn bị các nhà nghiên cứu coi là phóng đại, phim không kể như sự thật. Hư cấu: Yusuf, thầy Idris, Maryam, Zayn, Batu, chuyến xe, các cuốn sách cụ thể và mọi lời thoại.
+@char: Yusuf | phu khuân vác, 38 tuổi, không biết chữ | lưng rộng, đệm vai da, ngón cái to dính mỡ đèn | nam trầm, chậm, thật
+@char: Thầy Idris | học giả già, 66 tuổi, mắt hỏng vì khói | cao gầy, băng vải ngang mắt, tay luôn sờ tìm | nam già, sắc, mỉa mai
+@char: Maryam | con gái Yusuf, 11 tuổi | hai bím tóc, túi đầy mẩu giấy, đọc lén | trẻ em, nhanh, tò mò
+@char: Zayn | học trò của Idris, 20 tuổi | áo học trò sạch bong giữa tro, kính cẩn quá mức | nam trẻ, dễ hoảng
+@char: Batu | lính Mông Cổ áp xe, 24 tuổi | mũ lông, ngồi ngựa cả khi ăn, hay ngân nga | nam trẻ, ít nói, tò mò
+@source: S1 | The Mongols Destroy Baghdad | HistoryofInformation | https://www.historyofinformation.com/detail.php?id=249 | thành thất thủ và cướp phá đầu năm 1258
+@source: S2 | Libraries, Books, and Transmission of Knowledge in Ilkhanid Baghdad (Michal Biran) | Đại học Hebrew Jerusalem | https://cris.huji.ac.il/en/publications/libraries-books-and-transmission-of-knowledge-in-ilkhanid-baghdad/ | sách và thư viện Baghdad tiếp tục sau 1258, phản bác chuyện bị diệt sạch
+@source: S3 | Maragha Observatory | Iran Gazetteer, UCLA | https://irangazetteer.ucla.edu/catalogue/maragha-observatory/ | thư viện đài thiên văn, con số bốn trăm nghìn là phóng đại
+@source: S4 | Maragheh observatory | Wikipedia | https://en.wikipedia.org/wiki/Maragheh_observatory | dựng năm 1259
+@source: S5 | Bài về ghi chú bên lề bản thảo Ả Rập | EurekAlert | https://www.eurekalert.org/news-releases/1150236 | ghi chú và dấu vết người đọc là sử liệu
+@source: S6 | Muhammad bin Hasan al-Baghdadi | Wikipedia | https://en.wikipedia.org/wiki/Muhammad_bin_Hasan_al-Baghdadi | sách nấu ăn chép ở Baghdad năm 1226
+@fact: Baghdad thất thủ và bị cướp phá đầu năm 1258 | S1
+@fact: Nghiên cứu gần đây cho thấy sách và thư viện Baghdad không mất sạch, việc học tiếp tục sau đó | S2
+@fact: Đài thiên văn Maragha dựng từ năm 1259, thư viện gom sách từ nhiều vùng | S3,S4
+@fact: Con số bốn trăm nghìn cuốn ở Maragha bị coi là phóng đại | S3
+@fact: Ghi chú bên lề bản thảo Ả Rập là nguồn quý để biết người ta đã đọc và dùng sách ra sao | S5
+@fact: Năm 1226 ở Baghdad đã có người chép một cuốn sách nấu ăn | S6
+@need: CHR | Phu khuân vác Baghdad, đệm vai da
+@need: CHR | Học giả già băng mắt, áo dài sờn
+@need: CHR | Lính Mông Cổ trẻ mũ lông, ngựa nhỏ
+@need: MOT | Lật sách, ngửi sách, lướt ngón cái theo mép
+@need: BG | Kho sách Baghdad ban đêm, giá cao, tro bay
+@need: BG | Đường núi lên Maragha, tuyết tan
+@need: BG | Thư viện đài thiên văn với bàn thấp và cửa tròn
+@need: PRP | Xe bò chở sách phủ bạt
+@need: PRP | Bộ sách bẩn, sáu kiểu vết ố kể chuyện
+@need: VFX | Ghi chú bên lề hóa thành người viết nhỏ xíu
+@need: SFX | Giấy cũ, sách rơi, ngọn lửa xa
+@need: MUS | Khúc đàn oud cho xe sách, thêm bè theo từng cuốn
+@need: TPL | Mẫu cảnh một vết ố mở ra một chuyện nhỏ
+## HỒI 1 | Một xe sách | Chọn trong một đêm, bằng ngón tay cái.
+### 1 | Tro rơi | Phố sách Baghdad | hoàng hôn, đầu xuân 1258 | 95s | tro bay thành đốm chữ
+Ý: Thành đã mất. Người ta cứu thứ mình mang được.
+Hình: Tro như tuyết xám. Phố sách vắng. Yusuf cõng Maryam, đi ngược dòng người, tới kho anh vẫn vác hàng. Không cảnh giết chóc, chỉ cửa mở toang và giày rơi.
+Âm: Lửa xa, bước chân vội. Không nhạc.
+Shot: XWS phố tro; CU giày rơi; MS Yusuf đi ngược dòng
+Maryam: Cha ơi, tuyết này ấm.
+Yusuf: Đừng há miệng.
+Maryam: Mình đi đâu?
+Yusuf: Đi xem kho còn không. Người ta còn nợ cha tiền công tháng trước.
+### 2 | Tấm lệnh một xe | Cửa kho sách | tối | 90s | con dấu đỏ trên giấy rung
+Ý: Thầy Idris có giấy phép mang đi một xe, một đêm.
+Hình: Idris mắt băng vải, vẫn đứng thẳng như trên bục giảng. Zayn đọc giấy phép run run. Batu ngồi trên ngựa trước cửa, ăn táo.
+Âm: Ngựa thở, táo giòn.
+Shot: MCU Idris; CU giấy phép; MS Batu trên ngựa
+Zayn: Một xe. Trời sáng phải đi. Thầy ơi, trong này có mấy vạn cuốn.
+Thầy Idris: Vậy thì chọn cho đúng. Trò đọc tên, ta quyết.
+Batu: Sáng. Đi.
+Thầy Idris: Anh ta nói được hai chữ mà dọa được cả thành.
+### 3 | Zayn ngất | Lòng kho | khuya | 90s | ngọn đèn đổ, tối
+Ý: Kế hoạch hỏng: người biết chữ gục vì khói.
+Hình: Giá sách cao như vách núi. Zayn đọc được bảy tên sách thì ho, ngã. Idris gọi, chỉ có tiếng Yusuf đáp.
+Âm: Sách rơi. Ho.
+Shot: WS giá sách cao; MCU Zayn lảo đảo; MCU Idris nghiêng tai
+Thầy Idris: Zayn? Đọc tiếp đi. Zayn!
+Yusuf: Cậu ấy ngủ rồi ạ. Ngủ hơi mạnh.
+Thầy Idris: Ai đấy?
+Yusuf: Yusuf vác hàng. Mười chín năm tôi vác cho kho này.
+### 4 | Không biết chữ | Lòng kho | tiếp | 105s | bàn tay to đặt lên gáy sách
+Ý: Idris buộc phải giao việc cho người không đọc được.
+Hình: Idris hỏi, càng hỏi càng tuyệt vọng. Yusuf nhìn giá sách như nhìn người quen. Maryam định nói mình biết đọc, thấy cha lắc đầu, thôi.
+Âm: Lửa xa nổ lách tách. Thở dài.
+Shot: MS hai người dưới giá sách; MCU Idris; CU Maryam cắn môi
+Thầy Idris: Anh đọc được chữ nào không?
+Yusuf: Tôi đọc được chữ dễ vỡ. Người ta hay sơn lên thùng.
+Thầy Idris: Trời ơi. Thôi được. Bìa nạm, chữ vàng, da dê đỏ. Cứ cuốn nào đẹp nhất thì lấy.
+Yusuf: Đẹp nhất. Vâng.
+### 5 | Ngón cái | Lòng kho | gần sáng | 110s | gáy sách trôi như phím đàn
+Ý: Yusuf nhìn sách đẹp, đặt lại, bắt đầu chọn cách khác.
+Hình: Anh mở cuốn bìa ngọc, trang trắng tinh, chưa ai lật, dính nhau. Anh đặt lại. Anh lướt ngón cái theo mép những cuốn khác: cuốn nào sờn, thâm, dính mỡ thì anh gật. Từng chồng bẩn cao dần.
+Âm: Ngón cái miết giấy, mỗi cuốn một âm. Oud vào.
+Shot: ECU trang dính nhau; ECU mép sách thâm; WS Yusuf giữa kho
+Yusuf: Cuốn này đẹp mà lạnh. Mười chín năm tôi phủi bụi cho nó.
+Maryam: Cha, cuốn này ghê quá, có con ruồi chết.
+Yusuf: Ruồi mà cũng thích thì lấy.
+### 6 | Vé vào xe | Cửa kho | rạng sáng | 95s | bạt phủ xuống như đêm
+Ý: Xe đầy. Yusuf được đi theo làm phu, Maryam trốn trong xe.
+Hình: Yusuf buộc bạt. Batu đếm cuốn bằng cách gõ roi. Anh lật bạt, thấy hai bím tóc giữa đống sách. Hai đứa trẻ, một lính một bé, nhìn nhau. Batu buông bạt xuống.
+Âm: Roi gõ. Ngựa sốt ruột.
+Shot: MS Batu gõ đếm; CU hai bím tóc; MCU Batu
+Batu: ... Sách. Nhiều.
+Yusuf: Vâng. Nhiều sách.
+Batu: Sách có tóc.
+Yusuf: Sách... hiếm ạ.
+### 7 | Mở bạt | Quán bỏ hoang trên đường | trưa hôm sau | 115s | bụi sách bay trong nắng
+Ý: Zayn mô tả từng cuốn cho Idris. Thảm họa.
+Hình: Zayn tỉnh, mở bạt, mặt biến sắc. Mỗi cuốn một vết: dầu, nến, mực, nước sốt, móng mèo. Idris sờ, ngửi, tay run lên vì giận.
+Âm: Oud ngừng phắt.
+Shot: TOP xe sách rách; Chuỗi ECU vết ố; MCU Idris
+Zayn: Thầy ơi... cuốn này có... hình như là thịt cừu.
+Thầy Idris: Còn cuốn bìa ngọc đâu? Cuốn chữ vàng đâu?
+Yusuf: Thưa, mấy cuốn ấy còn mới lắm. Chẳng ai dùng.
+Thầy Idris: Quân ngoài kia đốt Baghdad một lần. Anh vừa đốt nó lần thứ hai.
+### 8 | Người phu im lặng | Quán bỏ hoang | đêm | 95s | lửa trại nhỏ lại
+Ý: Yusuf không cãi, chỉ hỏi một câu.
+Hình: Lửa trại, Yusuf ngồi xa. Anh kê một cuốn dày bẩn nhất dưới đầu Maryam làm gối. Idris không ngủ.
+Âm: Lửa, sói xa. Batu ngân nga.
+Shot: WS trại nhỏ giữa đồng; MCU Yusuf; CU cuốn sách làm gối
+Yusuf: Thưa thầy, cái áo thầy mặc nhiều nhất là cái nào?
+Thầy Idris: Cái này.
+Yusuf: Nó rách khuỷu rồi. Sao thầy không mặc cái đẹp?
+Thầy Idris: ... Áo khác. Sách khác. Ngủ đi.
+## HỒI 2 | Mỗi vết một người | Trên đường, những vết bẩn lần lượt cứu cả đoàn.
+### 9 | Vết dầu | Làng ven sông | ngày thứ năm | 120s | giọt dầu loang thành nồi bếp
+Ý: Cuốn thứ nhất: sách nấu ăn, lề đầy ghi chú của nhiều bà bếp.
+Hình: Đoàn hết lương, chỉ còn đậu cũ. Zayn đọc lề cuốn dính mỡ: mẹo nấu đậu của ba người lạ, cãi nhau qua ba đời. Người viết hiện ra nhỏ xíu trên lề, chống nạnh.
+Âm: Nồi sôi. Ba giọng đàn bà chí chóe.
+Shot: ECU lề sách; VFX ba bà bếp tí hon; MS cả đoàn ăn đậu
+Zayn: Bên lề viết, cho quế vào. Bên dưới có người viết, đừng nghe nó. Dưới nữa, tôi thử rồi, nghe nó đi.
+Maryam: Bà thứ ba thắng.
+Thầy Idris: Đậu này... được đấy.
+Batu: Nữa.
+### 10 | Maryam biết đọc | Bờ sông | chiều | 100s | mẩu giấy vụn bay khỏi túi
+Ý: Zayn phát hiện cô bé đọc được, nhờ nhặt giấy vụn.
+Hình: Túi Maryam rách, giấy vụn bay ra: mẩu sổ, mẩu thơ, nhãn lọ thuốc. Em đuổi theo, đọc to từng mẩu. Yusuf đứng nghe con đọc, lần đầu biết.
+Âm: Nước, giấy. Giọng đọc lanh lảnh.
+Shot: WS giấy bay trên sông; MS Maryam đọc; MCU Yusuf sững
+Yusuf: Con... con đọc được à?
+Maryam: Cha vác về cho con còn gì. Giấy gói hàng cha hay bảo bỏ đi.
+Yusuf: Sao không nói với cha?
+Maryam: Sợ cha buồn. Vì cha không đọc được.
+### 11 | Vết nến | Quán trọ đèo gió | đêm, ngày thứ chín | 125s | giọt nến chảy thành ngôi sao
+Ý: Cuốn thứ hai: sách của các bà đỡ. Một ca sinh trên đường.
+Hình: Vợ chủ quán chuyển dạ khó, không có bà đỡ. Maryam đọc cuốn lấm nến, lề có những dòng viết vội giữa đêm, nhiều nét chữ. Idris mù nghe, dịch chữ khó. Zayn đun nước, làm vỡ hai bình. Một tiếng khóc trẻ.
+Âm: Gió đèo, giọng Maryam đọc chậm, rồi tiếng khóc.
+Shot: MS Maryam đọc sau rèm; CU nến trên trang; MCU Idris nắm mép bàn
+Maryam: Ở đây viết, bình tĩnh, lần đầu tôi cũng run.
+Thầy Idris: Dòng ấy không phải của tác giả.
+Maryam: Của người cầm nến ạ.
+Thầy Idris: ... Đọc tiếp những dòng của người cầm nến.
+### 12 | Vết bùn | Con kênh vỡ | ngày thứ mười ba | 110s | nét bùn thành sơ đồ nước
+Ý: Cuốn thứ ba: sổ của người coi kênh. Đoàn cứu một làng khỏi khát, và Batu nói nhiều hơn hai chữ.
+Hình: Làng có con kênh tắc. Cuốn lấm bùn vẽ cửa nước, lề có người ghi mùa nào mở cửa nào. Batu xuống ngựa lần đầu, đào cùng. Anh hỏi tên con kênh.
+Âm: Xẻng, nước về, trẻ con reo.
+Shot: WS người đào; ECU trang bùn; MCU Batu dưới đất, thấp hơn hẳn
+Batu: Quê tôi, sông tự đi. Không có sổ.
+Yusuf: Thế khi nó đi mất thì sao?
+Batu: Thì chúng tôi đi theo.
+Yusuf: Ở đây sông mà đi thì người ta viết thư gọi nó về.
+### 13 | Thầy Idris hỏi | Xe sách trên đường | mùa thu, sau nhiều tháng dạt qua các làng | 105s | bàn tay già lần theo lề giấy
+Ý: Idris bắt đầu đọc bằng ngón tay, và hỏi Yusuf chọn thế nào.
+Hình: Idris ngồi trên xe, sờ mép từng cuốn như Yusuf. Ông nhận ra chỗ nào sờn là chỗ nào hay. Ông hỏi, không mỉa nữa.
+Âm: Bánh xe. Oud thêm bè.
+Shot: ECU ngón tay già trên mép sách; MCU Idris; MCU Yusuf kéo xe
+Thầy Idris: Anh chọn thế nào? Đừng nói là vì ruồi.
+Yusuf: Tôi vác sách, tôi thấy. Cuốn nào người ta mượn đi thì về nó nặng hơn.
+Thầy Idris: Sách làm sao nặng hơn được?
+Yusuf: Mồ hôi, dầu, bánh vụn. Người ta để lại chút gì ở trong. Thế thì tôi nghĩ nó đáng mang.
+### 14 | Vết rượu | Trại bên đường | đêm cuối thu | 90s | vệt đỏ thành trăng
+Ý: Cuốn thứ tư: thơ, và Zayn yêu.
+Hình: Cuốn thơ loang rượu, lề toàn lời cãi lại thi sĩ. Zayn cười phá lần đầu, rồi thấy một dòng con gái viết, rất hay, không ký tên. Cậu ngồi đọc đi đọc lại.
+Âm: Lửa. Oud lả lơi.
+Shot: MCU Zayn cười; ECU dòng chữ; MS Maryam trêu
+Zayn: Thi sĩ viết, xa nàng ta chết. Bên lề ghi, anh ấy sống thêm bốn mươi năm.
+Maryam: Chữ ai thế?
+Zayn: Không biết. Trăm năm trước rồi. Sao cô ấy không sinh muộn hơn một chút.
+### 15 | Lính trạm | Trạm kiểm soát chân núi | sáng mùa đông | 120s | bạt bị xé ngang
+Ý: Trạm gác đòi giữ xe sách làm củi. Sách bẩn cứu chính mình.
+Hình: Viên coi trạm lật sách, thấy toàn đồ bẩn, khinh. Hắn định đốt sưởi. Idris nghẹn. Yusuf bước lên, lặp lại lời chê của thầy hôm nọ, hùng hồn. Viên coi trạm phẩy tay cho đi: rác thì đem đi cho khuất.
+Âm: Gió tuyết. Giọng Yusuf to một cách buồn cười.
+Shot: MS viên coi trạm bịt mũi; MCU Yusuf diễn; MCU Idris hiểu ra, cố nhịn
+Yusuf: Dạ toàn rác ạ! Có cuốn dính thịt cừu! Thầy tôi khóc suốt đường!
+ĐÁM ĐÔNG: Bẩn thế này đốt lên khói thối chết. Mang đi!
+Thầy Idris: ... Nếu là bìa ngọc thì sao?
+Yusuf: Thì mình đi tay không rồi thầy ạ.
+### 16 | Cuốn làm gối | Lều trên đèo tuyết | đêm bão | 115s | tuyết ép căng vải lều
+Ý: Lạnh cực độ, phải đốt một cuốn để sống. Idris bảo đốt cuốn bẩn nhất.
+Hình: Bão tuyết. Hết củi. Maryam sốt. Idris nói: cuốn dày làm gối ấy, không đọc được chữ nào nữa, đốt đi. Yusuf cầm nó trên lửa rất lâu. Rồi anh tháo hai càng xe gỗ, bẻ, đốt càng xe thay.
+Âm: Bão, gỗ gãy. Hơi thở Maryam.
+Shot: ECU cuốn sách trên lửa; MCU Yusuf; WS xe mất càng trong tuyết
+Thầy Idris: Đốt đi. Con anh quan trọng hơn.
+Yusuf: Vâng. Nhưng cuốn này tôi vác một lần rồi. Hồi tôi còn trẻ.
+Thầy Idris: Thế thì sao?
+Yusuf: Hôm ấy người chủ nó khóc. Tôi nhớ. Tôi đốt càng xe, tôi vác bằng lưng.
+## HỒI 3 | Lề | Ở Maragha, cuốn bẩn nhất tìm thấy chủ.
+### 17 | Vác | Sườn núi tuyết tan | nhiều ngày | 100s | bóng người còng dưới sách
+Ý: Không còn xe, mỗi người vác một chồng.
+Hình: Cả đoàn thành phu khuân vác. Idris mù bám dây, lưng đeo sách. Zayn áo không còn sạch. Batu cho sách ngồi ngựa, mình đi bộ.
+Âm: Thở, đá lăn. Oud chắc khỏe.
+Shot: XWS hàng người trên triền núi; MCU Idris vác; MS con ngựa chở sách
+Thầy Idris: Sách nặng thế này à?
+Yusuf: Vâng. Bốn mươi năm thầy đọc, tôi vẫn định nói với thầy.
+### 18 | Đài thiên văn | Đồi Maragha | hoàng hôn, xuân 1259 | 105s | mái vòm dở dang hứng sao
+Ý: Tới nơi, gặp sự khinh rẻ của người biết chữ.
+Hình: Đồi lộng gió, tường tròn đang xây, người đo sao từ nhiều xứ nói nhiều thứ tiếng. Người coi thư viện nhìn đống sách bẩn, chỉ về phía kho củi. Idris bước lên.
+Âm: Đục đá, nhiều thứ tiếng. Gió.
+Shot: XWS đồi và tường vòng; MS người coi thư viện bịt mũi; MCU Idris
+ĐÁM ĐÔNG: Cái này để kho củi. Giá sách chỉ để sách tử tế.
+Thầy Idris: Năm ngoái tôi cũng nói đúng câu ấy. Anh mở cuốn trên cùng ra. Đọc cái lề.
+### 19 | Đêm đọc lề | Thư viện chưa có mái | đêm sao | 125s | trăm người tí hon đứng trên trang sách
+Ý: Những người học sao mải mê đọc lời của bà bếp, bà đỡ, người coi kênh.
+Hình: Đèn đặt giữa sân, người các xứ chụm đầu. Lề sách sáng lên, những người viết tí hon bước ra, cãi nhau, chỉ trỏ. Một nhà thiên văn bật cười, chép thêm một dòng của mình vào lề.
+Âm: Nhiều thứ tiếng cùng cười. Oud đủ bè.
+Shot: TOP vòng đèn và sách; VFX người lề tí hon; MCU Yusuf đứng ngoài nhìn
+ĐÁM ĐÔNG: Chỗ này có người tính sai, người sau sửa, người sau nữa sửa lại cho người sửa!
+Zayn: Tính từ trên xuống là bốn đời.
+Batu: Họ chết hết rồi mà vẫn cãi nhau à?
+Maryam: Cho nên mới gọi là sách.
+### 20 | Cuốn cuối cùng | Thư viện | cùng đêm | 135s | mép sách bong ra lộ chữ non nớt
+Ý: Cú chuyển. Cuốn bẩn nhất là vở của Idris.
+Hình: Maryam mở cuốn làm gối, bóc lớp bìa dính, đọc trang đầu: chữ học trò, nguệch ngoạc, đầy câu chửi thầy dạy. Idris đứng sững. Đó là vở của ông thời mười sáu tuổi, bị cha bán đi trả nợ. Ông đã khóc giữa phố sách, trước một thằng phu trẻ.
+Âm: Giọng Maryam đọc, giọng ông đọc theo, thuộc lòng.
+Shot: ECU trang đầu; MCU Idris; MCU Yusuf; FLASH chàng phu trẻ và cậu học trò khóc
+Maryam: Hôm nay thầy giảng như con lạc đà nhai lại. Ký tên, Idris, người sẽ giỏi hơn thầy.
+Thầy Idris: ... Người sẽ giỏi hơn thầy, nếu bớt ngủ gật.
+Yusuf: Dòng ấy cháu nó chưa đọc tới mà.
+Thầy Idris: Anh là thằng bé vác sách hôm ấy.
+Yusuf: Thầy bảo tôi, vác cẩn thận, trong đó có tôi. Tôi vác cẩn thận.
+### 21 | Dấu ngón cái | Thư viện | trước sáng | 120s | những dấu tay nối thành chuỗi
+Ý: Chi tiết thứ hai: trên góc cuốn nào cũng có một dấu ngón cái dính mỡ đèn.
+Hình: Zayn xếp các cuốn cạnh nhau, soi đèn: góc dưới bìa sau của tất cả, một dấu ngón cái to, đậm nhạt theo năm tháng. Mọi người nhìn tay Yusuf. Anh giấu tay ra sau.
+Âm: Sách đặt xuống nhịp đều. Lặng.
+Shot: TOP hàng sách và dấu tay; ECU ngón cái Yusuf; MCU Yusuf ngượng
+Zayn: Cuốn nào cũng có một người ghi chú không biết chữ.
+Yusuf: Tôi xin lỗi. Tay phu nó bẩn. Tôi lau rồi mà không đi.
+Thầy Idris: Đừng lau. Tôi viết sách bốn mươi năm, chưa ở được trong nhiều cuốn như anh.
+### 22 | Chữ đầu tiên | Bậc cửa đài thiên văn | sáng | 110s | que vạch trên tuyết còn sót
+Ý: Yusuf học viết, thầy dạy là con gái.
+Hình: Maryam dạy cha viết trên tuyết. Idris ngồi nghe tiếng que mà sửa. Chữ đầu tiên Yusuf muốn học là chữ dễ vỡ, để xem người ta sơn có đúng không.
+Âm: Que trên tuyết, chim núi.
+Shot: MS ba người trên bậc cửa; ECU nét chữ vụng; MCU Yusuf
+Yusuf: Chữ này là gì?
+Maryam: Tên cha.
+Yusuf: Có mấy nét mà cha vác cả đời không biết.
+Thầy Idris: Nét thứ ba run. Nghe là biết. Viết lại.
+### 23 | Batu về | Chân đồi | hè | 95s | ngựa thành chấm trên thảo nguyên
+Ý: Batu xin một cuốn, không phải để đọc.
+Hình: Batu sắp đi theo quân. Anh xin một cuốn trắng Zayn vừa đóng. Anh vẽ vào đó con sông quê mình, lần nào sông đổi dòng anh sẽ vẽ thêm. Anh ấn ngón cái lên góc bìa, bắt chước Yusuf.
+Âm: Ngựa, gió cỏ. Batu ngân nga khúc oud.
+Shot: MS Batu và cuốn trắng; ECU ngón cái ấn; XWS người ngựa đi
+Batu: Sông tôi. Cho nó có sổ.
+Yusuf: Dùng nhiều vào. Cho bẩn.
+Batu: Bẩn. Tốt.
+### 24 | Người đọc sau | Thư viện Maragha, rồi một phòng đọc xa | nhiều đời | 145s | trang sách lật, dấu tay ở lại
+Ý: Sách đi tiếp qua tay người.
+Hình: Mái đã lợp, rồi mái sập, sách theo người đi. Mỗi lần cắt là một bàn tay khác lật cùng một trang, thêm một dòng. Cuối cùng là đôi găng tay trắng dưới đèn. Người ấy soi góc bìa, thấy một dấu ngón cái, dừng lại, tháo găng, đặt ngón cái mình lên cạnh đó, không chạm.
+Âm: Lật giấy qua nhiều thế kỷ, oud đơn độc trở lại.
+Shot: Chuỗi ECU bàn tay lật trang; CU găng trắng; ECU hai ngón cái cạnh nhau
+Thầy Idris: Ghi vào lề đi Yusuf. Ghi gì cũng được.
+Yusuf: Tôi mới biết có mấy chữ.
+Thầy Idris: Thế thì ghi mấy chữ.
+Yusuf: Đã vác cuốn này. Nặng. Đáng.

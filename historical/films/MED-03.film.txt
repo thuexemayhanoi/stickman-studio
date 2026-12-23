@@ -1,0 +1,249 @@
+# MED-03 | Những hồn ma biết ho
+@logline: Đêm nào người đàn tì bà mù cũng được hồn ma nhà Heike mời ra nghĩa địa đàn. Cả chùa khiếp sợ cho ông, còn ông thì biết từ đêm đầu rằng những hồn ma ấy đang đói.
+@period: Khoảng thập niên 1350–1370, thời Nam Bắc triều
+@place: Chùa Amida ở Akamagaseki, eo biển Dan-no-ura, Nhật Bản
+@premise: Ichi, người đàn tì bà mù trú ở chùa, đêm đêm theo một giọng đàn bà ra khu mộ Heike, đàn chuyện trận biển năm xưa cho những người không ai nhìn thấy mặt.
+@conflict: Sư chùa muốn cứu ông khỏi ma. Đội trưởng Gonza đi bắt dân trốn thuế và trốn lính muốn lục nghĩa địa. Ichi phải giữ cho một lời đồn sống, vì có người sống nhờ nó.
+@twist: Hồn ma là hai mươi ba người tị nạn, giả làm ma Heike để không ai dám đến gần. Họ đi rồi, Ichi vẫn đàn, vì đêm nào ông cũng đếm được hai mươi bốn người nghe, mà chỉ có hai mươi ba người thở.
+@theme: Kẻ sáng mắt thấy ma, người mù nghe ra người.
+@fiction: Có thật: trận Dan-no-ura năm 1185, chùa Amida thờ thiếu đế và người nhà Heike, khu mộ Heike, những người đàn tì bà mù kể chuyện Heike để an ủi vong linh, bản Kakuichi năm 1371, chiến tranh kéo dài thời Nam Bắc triều. Truyện người đàn mù bị ma gọi là truyện dân gian về sau, phim lật ngược lại. Hư cấu: Ichi, Haru, Kichi, Taro, Gonza, sư trụ trì, đoàn tị nạn và mọi lời thoại.
+@char: Ichi | người đàn tì bà mù, 42 tuổi | gầy, đầu cạo, đàn đeo lưng như mai rùa, luôn nghiêng tai trái | nam trầm, chậm, đùa khô
+@char: Haru | người đàn bà giả làm thị nữ của ma, 31 tuổi | tóc xõa dài, áo cũ nhiều lớp, đi không tiếng | nữ, trang trọng khi giả, mộc khi thật
+@char: Kichi | chú tiểu, 12 tuổi | tròn, chổi dài hơn người, chạy là vấp | trẻ em, nhát, trung thành
+@char: Taro | đứa trẻ tị nạn, 6 tuổi | nhỏ xíu, mũ rơm, hay ho | trẻ em, thì thào không nổi
+@char: Sư trụ trì | người coi chùa, 60 tuổi | lông mày bạc rậm, tràng hạt to | nam già, ấm, nghiêm
+@char: Gonza | đội trưởng đi bắt phu và thu thuế, 38 tuổi | vai vuông, giáp lệch dây, đi cà nhắc | nam khàn, dữ vì sợ
+@source: S1 | Akama Shrine | Wikipedia | https://en.wikipedia.org/wiki/Akama_Shrine | chùa Amida, thiếu đế Antoku, khu mộ người Heike, truyện Hoichi
+@source: S2 | Tài liệu giới thiệu Akama Jingu | Bộ Đất đai, Hạ tầng, Giao thông và Du lịch Nhật Bản | https://www.mlit.go.jp/tagengo-db/common/001782409.pdf | lịch sử nơi thờ và khu mộ
+@source: S3 | Biwa hoshi | Wikipedia | https://en.wikipedia.org/wiki/Biwa_h%C5%8Dshi | người mù đàn tì bà kể chuyện Heike
+@source: S4 | Akashi Kakuichi | Wikipedia | https://en.wikipedia.org/wiki/Akashi_Kakuichi | bản Kakuichi năm 1371 và phường hội
+@source: S5 | Trang về chiến tranh thế kỷ 14 của Thomas Conlan | Princeton University | https://tconlan.scholar.princeton.edu/document/43 | chiến tranh triền miên thời Nam Bắc triều
+@source: S6 | Biwa hoshi | Samurai Archives | https://samurai-archives.com/wiki/Biwa_hoshi | vai trò an ủi vong linh
+@fact: Trận biển Dan-no-ura năm 1185 kết thúc nhà Heike, thiếu đế Antoku mất ở đó | S1
+@fact: Chùa Amida ở Akamagaseki, nay là Akama Jingu, thờ thiếu đế và có khu mộ người Heike | S1,S2
+@fact: Người đàn tì bà mù kể chuyện Heike, một phần là để an ủi người chết | S3,S6
+@fact: Bản kể chuẩn của Kakuichi được chép lại năm 1371 | S4
+@fact: Thế kỷ 14 ở Nhật là thời chiến tranh kéo dài giữa hai triều | S5
+@need: CHR | Người đàn tì bà mù, đàn đeo lưng
+@need: CHR | Người tị nạn giả ma Heike, áo nhiều lớp, tóc xõa
+@need: CHR | Lính bắt phu thời Nam Bắc triều, giáp chắp vá
+@need: MOT | Đàn tì bà, gảy mạnh, dừng, nghiêng tai
+@need: BG | Khu mộ Heike sau chùa, bia thấp phủ rêu
+@need: BG | Eo biển đêm với đốm lửa trên sóng
+@need: PRP | Đàn tì bà và miếng gảy lớn
+@need: VFX | Cảnh nhìn bằng tai, vòng âm vẽ dáng người trong tối
+@need: VFX | Hạm đội ma hiện từ tiếng đàn
+@need: SFX | Hơi thở nhiều người trong tối, đếm được
+@need: SFX | Tì bà, sáu ngón gảy và tiếng lụa ướt
+@need: MUS | Khúc Dan-no-ura cho tì bà và biển
+@need: WPN | Giáo lính dựng trước cổng chùa, bóng nền
+@need: TPL | Mẫu cảnh một sự việc thấy bằng mắt rồi nghe bằng tai
+## HỒI 1 | Mắt thấy ma | Nhìn theo mắt chú tiểu: ma đến gọi người đàn mù.
+### 1 | Eo biển | Bờ biển Akamagaseki | hoàng hôn | 90s | sóng rút lộ những con cua lưng nhăn
+Ý: Vùng đất của người chết, ai cũng tin có ma.
+Hình: Biển đỏ, sóng xoáy. Người đánh cá vái trước khi thả lưới. Kichi quét lá, kể chuyện ma cho Ichi, tự làm mình sợ.
+Âm: Sóng, chuông chùa. Một tiếng tì bà thử dây.
+Shot: XWS eo biển; MS Kichi quét và ngoái; MCU Ichi lên dây
+Kichi: Dưới kia có cả một triều đình chết đuối đấy thầy ạ.
+Ichi: Đông thế thì chắc vui.
+Kichi: Thầy đừng đùa! Họ nghe thấy đấy!
+Ichi: Nghe thấy thì tốt. Dạo này ít người nghe.
+### 2 | Giọng gọi | Hiên chùa | nửa đêm | 100s | cánh cửa trượt, trăng đổ vào
+Ý: Người đàn bà đến mời.
+Hình: Bóng đàn bà tóc dài hiện ngoài hiên, không có tiếng chân. Bà nắm tay áo Ichi dắt đi. Kichi thấy qua khe, cắn chổi.
+Âm: Không bước chân. Giọng lạnh, trang trọng.
+Shot: WS hiên trăng; OTS Kichi qua khe; CU bàn tay trắng trên tay áo
+Haru: Chủ nhân ta muốn nghe chuyện trận biển. Ngươi theo ta.
+Ichi: Chủ nhân ở có xa không?
+Haru: ... Rất xa. Mà rất gần.
+Ichi: Tay bà lạnh. Bà mặc thêm áo vào.
+### 3 | Nhà hát của người chết | Khu mộ Heike | khuya | 125s | đốm lửa quây tròn
+Ý: Ichi đàn cho những bóng trắng.
+Hình: Theo mắt Kichi: bia mộ, đốm lửa bay, hàng bóng người ngồi thẳng lưng áo cổ. Ichi quỳ giữa, đàn như bão. Khi chuyện đến đoạn thiếu đế, những bóng trắng gục đầu.
+Âm: Tì bà dữ dội, sóng, tiếng nấc.
+Shot: XWS vòng lửa và bóng; LOW Ichi đàn; MCU Kichi trợn mắt
+Ichi: Chuyện kể rằng, sóng bạc đầu, thuyền như lá mùa thu.
+Ichi: Người bà ôm cháu lên mũi thuyền. Cháu hỏi, mình đi đâu. Bà đáp, dưới sóng cũng có kinh thành.
+ĐÁM ĐÔNG: ...
+### 4 | Cháo loãng | Bếp chùa | sáng | 85s | khói bếp hình bàn tay
+Ý: Ichi xin đồ cúng lạ lùng. Hài, gieo manh mối.
+Hình: Ichi ăn nửa bát, đậy lại nửa bát. Ông xin nhà bếp nấu cháo đặc để cúng ma, không lấy hương. Sư trụ trì nhướn mày.
+Âm: Nồi sôi. Mõ.
+Shot: MS bếp chùa; CU nửa bát cháo đậy lại; MCU sư trụ trì
+Ichi: Đêm nay cúng cháo, thầy ạ. Đặc một chút. Hai chục bát.
+Sư trụ trì: Vong linh hưởng hương hoa chứ đâu ăn cháo.
+Ichi: Vong linh vùng này lạ lắm. Họ thích có hành.
+### 5 | Kichi theo dõi | Khu mộ | đêm thứ ba | 95s | cái chổi rơi giữa hai bia
+Ý: Kichi thấy ma ăn cháo, ngất.
+Hình: Bóng trắng truyền nhau bát, uống sùm sụp rồi giật mình, ngồi lại uy nghiêm. Một bóng nhỏ liếm đáy bát. Bóng nhỏ ho. Cả vòng ma cứng đờ. Ichi gảy một tiếng thật to đè lên.
+Âm: Húp cháo, ho, một hợp âm lớn.
+Shot: POV Kichi sau bia; ECU bát bị liếm; MCU Ichi gảy đè
+Haru: Hoàng thân quốc thích... đang dùng bữa.
+Taro: Khụ.
+Ichi: Đoạn này phải gảy to! Đoạn này là gió to!
+### 6 | Cứu người | Phòng sư | sáng | 90s | bút lông chấm mực
+Ý: Sư trụ trì quyết cứu Ichi bằng kinh.
+Hình: Kichi kể, tay múa loạn. Sư nhìn đồ cúng hết sạch, gầy đi vì lo. Ông mài mực, mang bộ kinh, định viết kín người Ichi để ma không thấy.
+Âm: Mực mài. Giọng Kichi lắp bắp.
+Shot: MCU Kichi; CU nghiên mực; MCU sư trụ trì quyết tâm
+Kichi: Nó liếm bát thầy ạ! Con ma con nó liếm cả đáy bát!
+Sư trụ trì: Ma đói. Tội nghiệp. Mà ma đói thì càng nguy.
+Sư trụ trì: Đêm nay ta viết kinh lên người ông ấy. Viết đủ từ đầu đến chân.
+### 7 | Đội trưởng Gonza | Cổng chùa | trưa | 100s | bóng giáo đổ trên bậc đá
+Ý: Mối nguy thật: lính bắt phu.
+Hình: Gonza cùng tám lính áo giáp chắp vá, dây thừng cuộn. Hắn đọc danh sách một làng bỏ trốn. Hắn nhìn khu mộ, tránh nhìn lâu.
+Âm: Thừng quật nhẹ vào chân. Quạ.
+Shot: LOW Gonza trên bậc đá; CU danh sách; MCU sư trụ trì
+Gonza: Một làng, hai mươi ba khẩu, không nộp thóc, không nộp người. Biến mất.
+Sư trụ trì: Chùa chỉ có ba miệng ăn.
+Gonza: Dân ở đây bảo nghĩa địa có ma. Mùa trước không có. Mùa này có.
+Ichi: Ma cũng theo mùa, đội trưởng ạ. Như cá.
+### 8 | Kinh trên da | Phòng tắm chùa | chiều tối | 105s | chữ phủ kín, chỉ chừa đôi tai
+Ý: Sư viết kinh lên khắp người Ichi. Ichi để yên, chỉ xin chừa đôi tai.
+Hình: Bút lông chạy trên lưng, trên tay, trên mi mắt mù. Kichi viết hộ sau gáy, viết sai một chữ. Ichi nhột, cố không cười.
+Âm: Bút lông trên da. Mưa nhẹ.
+Shot: ECU chữ trên da; MS ba người dưới đèn; CU đôi tai sạch
+Sư trụ trì: Ma đến gọi thì con đừng thưa. Nó sẽ không thấy con.
+Ichi: Thầy viết cả tai à?
+Sư trụ trì: Phải viết chứ.
+Ichi: Xin thầy chừa lại. Con sống bằng nó.
+## HỒI 2 | Tai nghe người | Kể lại từ đầu bằng tai của Ichi.
+### 9 | Đêm đầu tiên, nghe lại | Hiên chùa | hồi tưởng, trong tối | 130s | vòng âm vẽ ra gương mặt
+Ý: Cú chuyển thứ nhất. Ông biết ngay là người.
+Hình: Màn hình tối. Âm thanh vẽ hình bằng vòng sáng: bụng sôi, gấu áo rách chạm cỏ, hơi thở nén. Haru hiện dần, không phải ma: một người đàn bà nứt gót, nín thở để giấu run.
+Âm: Bụng sôi. Tim đập nhanh. Giọng cố tình lạnh.
+Shot: VFX vòng âm trên nền đen; ECU gót chân nứt; MCU Ichi mỉm cười trong tối
+Ichi: Ma đi không có tiếng chân. Bà này đi đất cho khỏi có tiếng.
+Ichi: Ma thì không run. Bà này run như bắt được cái gì ăn trộm.
+KỂ: Người sáng mắt nhìn thấy áo trắng. Ông chỉ nghe thấy hai mươi ba cái bụng rỗng.
+### 10 | Đếm hơi thở | Khu mộ | cùng đêm | 110s | từng đốm thở sáng lên trong tối
+Ý: Ichi đếm khán giả. Con số lệch một.
+Hình: Trong tối, mỗi hơi thở là một đốm sáng nhỏ quanh ông. Ông đếm. Ngoài rìa có một chỗ không có đốm, chỉ có tiếng lụa ướt sột soạt.
+Âm: Hơi thở già, trẻ, ngạt mũi. Tiếng lụa ướt, một lần.
+Shot: TOP vòng đốm sáng; ECU ngón tay Ichi đếm trên cần đàn; MCU Ichi quay nhẹ về chỗ tối
+Ichi: Đêm nay hai mươi bốn người nghe. Đông quá.
+Haru: Chủ nhân ta và... tùy tùng. Hai mươi ba.
+Ichi: Thế à. Vậy chắc tôi đếm nhầm.
+### 11 | Mặt nạ rơi | Sau khu mộ | trước sáng | 110s | tóc giả ướt sương vắt trên bia
+Ý: Haru thú nhận, vì Ichi để lại cái áo bông.
+Hình: Haru tháo tóc giả, ngồi bệt. Phía sau, một cái hang sau dãy bia, chiếu rơm, người già, trẻ con. Ichi bẻ bánh chia, tay tìm đúng từng bàn tay.
+Âm: Biển xa. Taro ho.
+Shot: MCU Haru; WS cái hang sau bia; ECU bàn tay Ichi chia bánh
+Haru: Ông biết từ bao giờ?
+Ichi: Từ câu ma có hẹn mà lại thở dốc.
+Haru: Sao ông vẫn đến?
+Ichi: Cả đời tôi đàn ở chợ, người ta vừa nghe vừa cãi nhau giá cá. Các vị khóc đúng chỗ.
+### 12 | Làng hai mươi ba khẩu | Hang sau mộ | sáng | 105s | bóng tay kể chuyện trên vách hang
+Ý: Vì sao họ trốn.
+Hình: Bóng tay trên vách: hai phe cờ khác màu thay nhau vào làng. Phe này lấy thóc, phe kia lấy người, phe nào cũng bảo mình là chính thống. Haru gỡ bóng tay xuống, còn một ruộng trống.
+Âm: Giọng Haru mộc. Trống trận bằng tay vỗ đùi.
+Shot: WS bóng tay; MCU Haru; CU Taro ngủ gối lên đàn
+Haru: Mùa xuân ông vua này lấy thóc. Mùa thu ông vua kia lấy người.
+Ichi: Đến ông thứ ba thì lấy gì?
+Haru: Chúng tôi không chờ. Chúng tôi chết trước. Người chết không phải nộp thuế.
+### 13 | Bài học làm ma | Khu mộ | chiều | 95s | vải trắng phất như cánh cò
+Ý: Ichi dạy họ làm ma cho giống. Hài.
+Hình: Ichi ngồi nghe, chê từng người. Ông cụ bước quá nặng. Bà cụ hay nói chuyện trong lúc hiện hồn. Taro được giao vai thiếu đế, đội mũ rơm bọc giấy.
+Âm: Bước chân thử, tiếng cười nén.
+Shot: MS hàng ma tập đi; MCU Ichi lắc đầu; CU Taro mũ giấy
+Ichi: Ông cụ ơi, ma nào đi mà xương kêu to thế.
+ĐÁM ĐÔNG: Xương nó già chứ tôi có bảo nó kêu đâu.
+Haru: Taro, khi buồn ho thì sao?
+Taro: Thì... thì úp mặt vào bà.
+### 14 | Hai nỗi sợ | Phòng Ichi | đêm viết kinh | 95s | chữ kinh nhòe trên tay ướt
+Ý: Trở lại đêm viết kinh. Ichi hiểu sư thương mình, không nỡ nói.
+Hình: Ichi ngồi một mình, người đầy chữ. Ngoài hiên Haru gọi khẽ, báo lính sắp lục mộ. Ông không được thưa, vì Kichi đang canh ngoài cửa, mắt nhắm tịt.
+Âm: Haru gọi hai lần. Kichi tụng kinh lạc giọng.
+Shot: MCU Ichi đầy chữ; OTS Haru ngoài hiên; CU Kichi ngồi canh
+Haru: Ông Ichi. Đêm mai họ vào. Ông Ichi?
+Kichi: Nam mô... thầy đừng thưa... nam mô...
+Ichi: Kichi. Con ra lấy cho thầy bát nước.
+Kichi: Con không đi! Nó đứng ngoài ấy!
+Ichi: Ừ. Con mời nó vào luôn. Nó cũng khát.
+### 15 | Kichi mở mắt | Hiên chùa | tiếp ngay | 105s | chổi hạ xuống
+Ý: Chú tiểu nhìn thẳng vào ma lần đầu.
+Hình: Kichi giơ chổi, mở một mắt. Haru đứng đó, Taro ngủ trên lưng. Thằng bé ho trong lúc ngủ. Kichi nhìn đôi chân đất chảy máu vì sỏi, rồi cởi dép mình ra.
+Âm: Ho. Chổi rơi nhẹ.
+Shot: MCU Kichi mở mắt; ECU đôi chân Haru; CU đôi dép đặt xuống
+Kichi: Ma mà... ma mà cũng phải cõng con à?
+Haru: Nặng lắm chú ạ.
+Kichi: Con liếm bát là nó đấy hả? Để... để tôi vét nồi cho.
+### 16 | Sư nói một câu | Chính điện | gần sáng | 100s | ngọn đèn trước tượng rung
+Ý: Sư trụ trì đứng giữa giới luật và lòng thương.
+Hình: Cả bốn người quỳ trước sư. Ông im lâu, lần tràng hạt. Ông cầm bút, đến bên Taro, viết lên trán nó một chữ. Kichi đọc ra, sững.
+Âm: Tràng hạt. Mưa tạnh.
+Shot: MS sư và Taro; ECU nét chữ trên trán; MCU sư trụ trì
+Sư trụ trì: Người xuất gia không nói dối.
+Haru: Vâng. Sáng ra chúng tôi đi.
+Sư trụ trì: Đội trưởng hỏi ta có thấy người trốn không. Ta già, mắt kém. Ta chỉ thấy có người khổ.
+Kichi: Thầy viết chữ gì cho nó thế ạ?
+Sư trụ trì: Chữ chùa. Nó là người của chùa. Ai bắt thì hỏi ta.
+## HỒI 3 | Trận biển đêm cuối | Tiếng đàn phải làm người sáng mắt nhìn thấy điều không có.
+### 17 | Lính vào | Khu mộ Heike | đêm trăng mờ | 105s | đuốc lần qua các bia
+Ý: Gonza dẫn lính lục nghĩa địa.
+Hình: Đuốc lập lòe giữa bia. Lính đi sát nhau quá mức cần thiết. Ichi ngồi sẵn ở giữa, đầy chữ kinh, như một pho tượng. Đuốc soi tới, một tên lính rú lên.
+Âm: Bước chân dè dặt. Gió qua bia đá.
+Shot: WS đuốc giữa bia; ECU chữ kinh hiện trong lửa; MCU Gonza nuốt nước bọt
+Gonza: Đứng... đứng lại! Người hay ma?
+Ichi: Đội trưởng đến đúng giờ. Sắp bắt đầu rồi. Mời ngồi.
+Gonza: Bắt đầu cái gì?
+Ichi: Trận biển. Đêm nào họ cũng đánh lại. Ngồi thấp xuống kẻo chắn tầm người đằng sau.
+### 18 | Tiếng đàn gọi biển | Khu mộ thành biển | tiếp | 150s | bia mộ nhô lên thành mũi thuyền
+Ý: Màn đàn làm nghĩa địa hóa biển. Cao trào.
+Hình: Tì bà đập như sóng. Bia mộ thành mũi thuyền, cỏ thành nước, sương thành buồm. Bóng trắng của làng hiện ở rìa trong lửa, đúng nhịp như đã tập. Lính nhìn nhau không còn nhận ra đâu là đâu. Gonza buông giáo, chân đứng trong nước không có thật.
+Âm: Tì bà, sóng, gió. Ichi hát khàn. Không một tiếng va vũ khí, chỉ có người gọi người.
+Shot: LOW Ichi gảy; VFX hạm đội ma; WS lính co cụm; MCU Gonza
+Ichi: Thuyền quay ngang giữa dòng, cờ đỏ trôi như lá phong.
+Ichi: Trên thuyền không ai hỏi mình thuộc phe nào. Chỉ hỏi, nước có lạnh không.
+Gonza: Dừng... dừng lại. Dưới chân tôi có nước.
+### 19 | Tiếng ho | Khu mộ | giữa khúc đàn | 120s | im lặng rơi xuống như lưới
+Ý: Taro ho đúng lúc im nhất. Mọi thứ treo trên một tiếng ho.
+Hình: Ichi dừng đàn ở chỗ người bà ôm cháu. Trong im lặng, một tiếng ho trẻ con. Gonza ngẩng phắt. Hắn nhìn thẳng vào Taro, mũ giấy lệch. Trên trán thằng bé là một chữ. Tay hắn đưa xuống dây thừng.
+Âm: Lặng. Ho. Rồi tiếng lụa ướt rất gần, mà chỉ Ichi và Gonza quay đầu.
+Shot: MCU Taro bịt miệng; MCU Gonza; ECU tay trên dây thừng; MCU Ichi quay về chỗ tối
+Taro: Khụ.
+Gonza: ... Ma mà biết ho à?
+Ichi: Nước biển lạnh, đội trưởng. Chết gần hai trăm năm cũng còn lạnh.
+Gonza: Chết đuối thì con tôi... cũng ho như thế.
+### 20 | Gonza khóc | Khu mộ | tiếp | 120s | dây thừng tuột xuống cỏ
+Ý: Hắn khóc thật, vì chuyện của mình. Hắn chọn gọi đó là ma.
+Hình: Gonza quỳ, không phải trước ma mà trước đứa trẻ. Con hắn mất ở biển mùa đánh trận trước, trên chiếc thuyền hắn trưng dụng. Hắn cởi cái bọc cơm bên hông, đặt lên bia. Lính tưởng chủ tướng bị ma nhập, kéo hắn đi, hắn không cưỡng.
+Âm: Khóc của đàn ông không quen khóc. Tì bà một dây.
+Shot: MCU Gonza; ECU bọc cơm trên bia đá; WS lính dìu nhau rút
+Gonza: Về báo là ở đây chỉ có ma.
+ĐÁM ĐÔNG: Đội trưởng, danh sách...
+Gonza: Hai mươi ba khẩu, gạch hết. Chết cả rồi. Tôi vừa ngồi nghe họ xong.
+### 21 | Đò đêm | Bến đá sau chùa | rạng sáng | 110s | đốm lửa tắt từng cái trên mặt biển
+Ý: Làng sang bờ bên kia, nơi chưa ai trưng thu.
+Hình: Kichi chèo chuyến đầu, vụng. Haru cúi chào Ichi, đưa ông bộ tóc giả. Taro để lại mũ giấy trên đầu một bia mộ nhỏ nhất.
+Âm: Mái chèo, sóng hiền.
+Shot: WS thuyền trong sương; CU mũ giấy trên bia; MCU Haru và Ichi
+Haru: Ông đi với chúng tôi.
+Ichi: Ai đàn cho họ nghe?
+Haru: Họ nào? Chúng tôi đi cả rồi mà.
+Ichi: Ừ nhỉ. Đi cẩn thận. Bảo ông cụ khẽ chân.
+### 22 | Nghĩa địa yên | Chùa Amida | nhiều đêm sau | 95s | lá rơi đúng nhịp đàn dừng
+Ý: Không còn ai, Ichi vẫn ra đàn.
+Hình: Kichi mang cháo ra theo thói quen, rồi sực nhớ. Ichi vẫn ngồi giữa vòng bia, lên dây. Kichi ngồi xuống cạnh ông.
+Âm: Biển. Dây đàn.
+Shot: MS Kichi với nồi cháo thừa; WS Ichi giữa bia; MCU Kichi
+Kichi: Thầy ơi, họ đi hết rồi. Thầy đàn cho ai?
+Ichi: Con ngồi đi. Hôm nay con đếm hộ thầy.
+Kichi: Đếm gì ạ? Có mỗi con với thầy.
+### 23 | Hai mươi ba người thở | Khu mộ | cùng đêm | 130s | đốm thở của Kichi, và một chỗ tối
+Ý: Cú chuyển cuối. Có một người nghe chưa từng thở.
+Hình: Trong tối, hai đốm thở: Kichi và Ichi. Đàn đến đoạn người bà ôm cháu. Ở rìa vòng bia, nơi đêm nào cũng trống, tiếng lụa ướt sột soạt, rồi yên, như có ai vừa ngồi xuống. Cái mũ giấy trên bia nhỏ nhất khẽ quay về phía đàn. Kichi nắm áo thầy.
+Âm: Tì bà rất khẽ. Lụa ướt. Không hơi thở.
+Shot: TOP hai đốm sáng và chỗ tối; ECU mũ giấy; MCU Kichi; MCU Ichi
+Ichi: Con nghe thấy mấy người thở?
+Kichi: Hai... hai ạ.
+Ichi: Còn mấy người nghe?
+Kichi: ... Thầy ơi. Thầy biết từ bao giờ?
+Ichi: Từ đêm đầu. Hai mươi ba người thở, hai mươi bốn người nghe. Thầy không nói, sợ ma nhà mình sợ.
+### 24 | Dưới sóng cũng có kinh thành | Khu mộ và eo biển | trước bình minh | 135s | biển sáng dần, tiếng đàn chìm vào sóng
+Ý: Kết. Không giải thích thêm.
+Hình: Máy lùi khỏi hai thầy trò, qua vòng bia, qua chùa, ra eo biển phẳng lặng. Ở bờ bên kia có một đốm lửa bếp, rồi hai, rồi cả làng. Trên cát có vệt nước kéo từ khu mộ xuống sóng, nhỏ như chân trẻ con.
+Âm: Câu hát cuối, giọng Kichi tập theo, sai nhịp. Sóng xóa tất cả.
+Shot: XWS eo biển; WS đốm lửa bờ kia; ECU vệt nước nhỏ trên cát
+Kichi: Cháu hỏi, mình đi đâu. Bà đáp...
+Ichi: Chậm thôi. Chỗ ấy phải chậm. Có người đang nghe.

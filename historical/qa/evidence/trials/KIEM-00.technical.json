@@ -1,0 +1,108 @@
+{
+ "film": "KIEM-00",
+ "mp4_sha256": "e50a966c2201324e4cdd4fc19d88c191fe9b5637d161f1ebc04dfb13bd769dbe",
+ "passed": 14,
+ "total": 14,
+ "ok": true,
+ "checks": {
+  "1920×1080, 24 fps, H.264, yuv420p": true,
+  "đủ số khung theo bảng thời gian": true,
+  "tiếng và hình dài bằng nhau": true,
+  "không khung đen ngoài ý": true,
+  "không đứng hình quá 2,5 giây": true,
+  "giải mã sạch": true,
+  "âm lượng −15 ±0,7 LUFS, đỉnh ≤ −1 dBTP": true,
+  "ba stem cộng lại đúng bản trộn": true,
+  "bản trộn đạt mốc tự kiểm": true,
+  "SRT UTF-8 đúng khuôn": true,
+  "máy nhận dạng lại lời: CER trung bình dưới 0,15": true,
+  "khẩu hình khớp tiếng trong ±2 khung ở ít nhất 90% câu": true,
+  "khung trong MP4 trùng bảng thời gian": true,
+  "mọi mã tài sản có biên nhận kiểm": true
+ },
+ "info": {
+  "duration": 7.375,
+  "planned": 7.375,
+  "frames": 177,
+  "planned_frames": 177,
+  "bitrate_mbps": 4.4,
+  "bytes": 4060196,
+  "video": "h264 1920x1080 24/1 yuv420p bt709",
+  "audio": "aac 48000 2ch",
+  "black": [],
+  "freeze": [],
+  "lufs": -15.0,
+  "true_peak": -2.9,
+  "mix": {
+   "lufs": -15.0,
+   "true_peak_dbtp": -2.9,
+   "voice_over_music_db": null,
+   "stem_sum_error_db": -180.0,
+   "quiet": [],
+   "warnings": []
+  },
+  "srt_issues": [],
+  "srt_cues": 2,
+  "dialogue": {
+   "lines": 2,
+   "cer_mean": 0.028,
+   "doubtful": []
+  },
+  "lipsync": {
+   "lines": 2,
+   "within_2_frames": 2,
+   "median_r": 0.72,
+   "worst": [
+    {
+     "line": "K1.00.0",
+     "r_at_zero": 0.71,
+     "best_lag_frames": 1,
+     "r_best": 0.82
+    },
+    {
+     "line": "K1.01.0",
+     "r_at_zero": 0.73,
+     "best_lag_frames": 1,
+     "r_best": 0.8
+    }
+   ]
+  },
+  "picture_sync": [
+   {
+    "line": "K1.00.0",
+    "t": 1.208,
+    "psnr": {
+     "-3": 29.6,
+     "0": 33.9,
+     "3": 31.9
+    },
+    "ok": true
+   },
+   {
+    "line": "K1.01.0",
+    "t": 3.75,
+    "psnr": {
+     "-3": 27.4,
+     "0": 34.3,
+     "3": 32.2
+    },
+    "ok": true
+   }
+  ],
+  "assets": [
+   "HC-BG-901",
+   "HC-CAM-901",
+   "HC-CHR-901",
+   "HC-CHR-902",
+   "HC-MOT-901",
+   "HC-MOT-903",
+   "HC-VFX-901",
+   "HC-VFX-902",
+   "HC-VOX-002",
+   "HC-VOX-006"
+  ],
+  "assets_without_receipt": []
+ },
+ "visual_audio_score": null,
+ "human_review": "CHỜ NGƯỜI DUYỆT"
+}

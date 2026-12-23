@@ -1,0 +1,255 @@
+# CQ-01 | Thẻ tre thành Hàm Đan
+@logline: Trong thành Hàm Đan bị vây, viên lại trẻ coi kho khắc số thóc giả lên thẻ tre để dân còn hy vọng, không biết rằng cả hàng người đang giữ hy vọng cho chính cậu.
+@period: 259–257 TCN, sau trận Trường Bình
+@place: Kinh thành Hàm Đan, nước Triệu
+@premise: Kho thóc phường Đông gần cạn. Mỗi sáng Mặc treo một thẻ tre ghi số thóc còn lại trước cổng kho. Số trên thẻ là số bịa.
+@conflict: Mặc phải giữ lời nói dối mỗi ngày một khó, giữa một bên là lệnh giữ yên lòng dân, một bên là những người nhìn thẳng vào mắt cậu mà nhận nửa đấu thóc.
+@twist: Cả hàng người đã biết từ lâu. Họ vẫn đến xếp hàng, và đêm đêm trả lại kho từng nắm thóc, để viên lại trẻ không gục ngã.
+@theme: Có lời nói dối cả hai bên cùng gánh, và có khi người được cứu lại là người tưởng mình đang đi cứu.
+@fiction: Có thật: trận Trường Bình, cuộc vây Hàm Đan, cảnh đói trong thành, việc nhà quyền quý chia của và chia việc, viện quân Sở và Ngụy đến giải vây. Hư cấu: Mặc, bà Lựu, bé Tảo, quan kho Hứa, gã Khuyển, chú lính Đỗ, kho phường Đông, tấm thẻ treo cổng và mọi lời thoại. Cách khắc khía để ghi số là lối cách điệu cho dễ nhìn.
+@char: Mặc | viên lại coi kho, 22 tuổi | gầy, vai lệch vì đeo dao khắc, tay áo dính bụi tre, đi nhanh mà đầu cúi | nam trẻ, giọng mỏng, hay ngừng giữa câu
+@char: Bà Lựu | góa phụ xếp hàng đầu tiên mỗi sáng, có con trai không về từ Trường Bình | lưng còng nhẹ, khăn vấn cao, giỏ tre đeo chéo | nữ lớn tuổi, ấm, khô, chậm
+@char: Bé Tảo | trẻ mồ côi, 8 tuổi, bám bà Lựu | đầu to, áo người lớn quét đất, luôn cầm que gõ | trẻ em, tò mò, nói thẳng
+@char: Quan Hứa | quan coi kho phường Đông, 55 tuổi | cao, áo rộng dần vì gầy đi, tay chắp sau lưng | nam trung niên, trầm, mệt
+@char: Khuyển | người bán thịt hết hàng, nóng tính | vai rộng, một ống tay áo xắn, dáng chúi về trước | nam khàn, to
+@char: Lính Đỗ | lính giữ thành, bạn đồng ngũ cũ của con bà Lựu | đi khập khiễng, mũ da lệch | nam trẻ, thật thà
+@source: S1 | Sử ký, quyển 76, Bình Nguyên quân Ngu Khanh liệt truyện | Wikisource tiếng Trung | https://zh.wikisource.org/wiki/史記/卷076 | Hàm Đan nguy cấp, dân đói, Lý Đồng khuyên chia của và chia việc, 3.000 người, Sở và Ngụy cứu viện
+@source: S2 | Sử ký, quyển 73, Bạch Khởi Vương Tiễn liệt truyện | Wikisource tiếng Trung | https://zh.wikisource.org/wiki/史記/卷073 | số quân Triệu mất ở Trường Bình, 46 ngày đứt lương, 240 người nhỏ tuổi được thả về, diễn biến vây Hàm Đan
+@source: S3 | Battle of Handan | Wikipedia | https://en.wikipedia.org/wiki/Battle_of_Handan | niên biểu cuộc vây 259–257 TCN và viện quân
+@source: S4 | Pragmatics of Standardization: Document Standards in Qin Administration (Staack, 2023) | Cambridge University Press | https://www.cambridge.org/core/product/16C2D2DFC1CEF3FE3311B8EAF1DCB08E/core-reader | công sở thời này lập thẻ đối chiếu khi xuất thóc kho
+@fact: Quân Tần vây Hàm Đan từ năm 259 đến cuối năm 257 TCN | S3
+@fact: Sử ký ghi quân Triệu ở Trường Bình đứt lương 46 ngày, tổn thất ghi là 45 vạn, chỉ 240 người nhỏ tuổi được thả về | S2
+@fact: Trong vòng vây, Sử ký tả dân Hàm Đan đói cùng cực, phải chẻ gỗ làm khí giới | S1
+@fact: Bình Nguyên quân nghe lời Lý Đồng, cho người nhà vào hàng ngũ chia việc và đem của nhà ra nuôi quân | S1
+@fact: Viện quân Sở và Ngụy đến, quân Tần lui, Hàm Đan còn | S1,S3
+@fact: Văn thư hành chính Tần có loại thẻ đối chiếu lập khi xuất thóc | S4
+@need: CHR | Viên lại coi kho nước Triệu, tay áo hẹp, dao khắc đeo hông
+@need: CHR | Góa phụ Hàm Đan khăn vấn cao, giỏ tre đeo chéo
+@need: CHR | Bộ đám đông xếp hàng nhận thóc mùa đông, 12 dáng
+@need: MOT | Khắc thẻ tre, dừng dao, thổi bụi tre
+@need: MOT | Đong đấu thóc, gạt miệng đấu, giữ tay run
+@need: BG | Cổng kho thóc phường Đông có mái hiên treo thẻ
+@need: BG | Lòng kho rỗng nhiều cột, bụi trong tia sáng
+@need: PRP | Thẻ tre treo cổng kho có khía số
+@need: PRP | Đấu gỗ, thanh gạt và bao thóc xẹp
+@need: SFX | Tiếng vang kho rỗng và tiếng gõ vách
+@need: MUS | Chủ đề hàng người, đàn cầm và trống da nhỏ
+@need: VFX | Tuyết rơi thưa và hơi thở đông người
+@need: WPN | Kích dài dựng góc chòi canh, đạo cụ bóng nền
+@need: TPL | Mẫu cảnh hàng người trước cổng, máy trượt ngang
+## HỒI 1 | Số trên thẻ | Mặc khắc con số giả đầu tiên và thấy nó làm cả phố thẳng lưng dậy.
+### 1 | Hàng người trước kho | Cổng kho phường Đông | tờ mờ sáng, đầu đông | 95s | cắt theo tiếng cổng kho mở
+Ý: Hàng người đang vỡ vì sợ, chỉ một con số giữ họ lại.
+Hình: Sương thấp, hàng người đen kéo từ cổng kho ra quá mép phố. Bà Lựu đứng đầu, bé Tảo gõ que xuống đất. Thẻ tre hôm qua xoay trong gió.
+Âm: Gió qua mái hiên, que gõ đều, xa xa trống canh. Nhạc chưa vào.
+Shot: WS trượt ngang hết hàng người; MS bà Lựu và bé Tảo; ECU thẻ tre xoay
+ĐÁM ĐÔNG: Sao hôm nay mở cửa muộn thế? Hết thóc rồi à?
+Bé Tảo: Bà ơi, người ta bảo số trên thẻ là số thóc. Thế số nào là số người?
+Bà Lựu: Số người thì khỏi ghi. Cứ ngoái lại mà đếm.
+Mặc: Xin... xin bà con lùi một bước. Kho mở ngay đây.
+### 2 | Tiếng vang | Lòng kho | ngay sau đó | 90s | tối dần theo cửa kho khép
+Ý: Mặc và khán giả biết kho gần rỗng.
+Hình: Cột kho cao, bao thóc chỉ còn một góc. Mặc bước vào, bụi bay trong tia sáng. Quan Hứa ngồi trên bậc, bóng dài hơn người.
+Âm: Tiếng chân vang gấp đôi. Giọt nước rơi. Khoảng lặng dài trước khi Hứa nói.
+Shot: WS lòng kho, người nhỏ; OTS qua vai Hứa nhìn Mặc; MCU Mặc
+Quan Hứa: Cậu nghe thấy gì?
+Mặc: Dạ, tiếng chân con.
+Quan Hứa: Ta nghe thấy ba trăm thạch. Tháng trước, đi ở đây không có tiếng vang.
+Mặc: Vậy thẻ hôm nay ghi bao nhiêu, thưa quan?
+### 3 | Nhát dao thừa | Gian khắc thẻ sau kho | đêm | 100s | mảnh vụn tre rơi thành tuyết
+Ý: Mặc chọn nói dối, và chọn một mình.
+Hình: Đèn mỡ, bóng dao phóng lên vách. Mặc khắc ba khía đều tay, dừng, rồi khắc thêm khía thứ tư. Dao trượt, khía ấy sâu và rộng gấp đôi, thớ tre nứt ra trắng. Cậu nhìn tấm thẻ, biết mình lỡ tay.
+Âm: Dao rít trên tre, tắt hẳn nhạc. Sau khía cuối chỉ còn hơi thở.
+Shot: ECU lưỡi dao và tre; MCU mặt Mặc nửa sáng; WS gian phòng nhỏ dưới mái kho
+Quan Hứa: Lệnh trên là giữ yên lòng dân. Không ai dạy ta giữ bằng cách nào.
+Mặc: Ba trăm với ba nghìn chỉ hơn nhau một khía thôi quan ạ.
+Quan Hứa: Một khía ấy, sau này cậu trả bằng gì?
+### 4 | Ba nghìn | Cổng kho phường Đông | sáng hôm sau | 85s | cắt trên tiếng cười đầu tiên
+Ý: Con số giả làm người ta thẳng lưng, Mặc vừa mừng vừa sợ.
+Hình: Thẻ mới treo lên: ba khía nhỏ, một khía cuối toác sáng. Tin truyền dọc hàng như gợn nước, từng cái lưng thẳng dậy. Bà Lựu nhìn thẻ lâu hơn mọi người một nhịp.
+Âm: Tiếng thì thầm chuyền từ trái sang phải. Đàn cầm vào ba nốt.
+Shot: CU thẻ; WS hàng người thẳng dậy lần lượt; MCU bà Lựu nheo mắt
+ĐÁM ĐÔNG: Ba nghìn! Còn những ba nghìn!
+Bé Tảo: Ba nghìn là bao nhiêu hả chú?
+Mặc: Là... đếm tới mùa xuân cũng chưa hết.
+Bà Lựu: Khắc đẹp đấy. Khía cuối hơi sâu tay.
+### 5 | Hai cái bát | Nhà bà Lựu | chiều tối | 85s | tan vào đường chân trời Trường Bình
+Ý: Biết vì sao bà Lựu vẫn chờ.
+Hình: Gian nhà một cửa sổ. Bà bày ba bát, một bát úp. Tảo nhìn cái bát úp. Ngoài song có vệt khói xa.
+Âm: Củi nổ nhỏ, muôi chạm nồi. Không nhạc.
+Shot: MS mâm cơm; ECU bát úp; MCU Tảo
+Bé Tảo: Bát này của ai mà úp thế bà?
+Bà Lựu: Của thằng Thạch. Nó đi Trường Bình.
+Bé Tảo: Bao giờ anh ấy về?
+Bà Lựu: Về muộn thì bát úp cho khỏi bụi. Cháu ăn đi, đừng nói chuyện với bát.
+### 6 | Hai trăm bốn mươi người | Phố chợ vắng | hôm sau | 90s | cắt theo bước chân khập khiễng
+Ý: Nỗi mất của cả thành có khuôn mặt cụ thể.
+Hình: Một cậu bé trong số những người được thả về ngồi dưới hiên, không nói. Người đi qua đặt trước mặt cậu những câu hỏi rồi bỏ đi. Lính Đỗ đứng canh cậu.
+Âm: Phố chợ không hàng, chỉ có bảng gỗ kẽo kẹt. Khoảng lặng sau câu hỏi của bà Lựu.
+Shot: WS phố vắng; MS bà Lựu ngồi xuống ngang tầm cậu bé; CU nắm tay cậu bé siết chặt, không ai thấy bên trong có gì
+Lính Đỗ: Bà đừng hỏi nữa. Hai trăm bốn mươi đứa về, đứa nào cũng thế.
+Bà Lựu: Tôi có hỏi gì đâu. Tôi mang cho nó miếng bánh thôi.
+Lính Đỗ: Nó cầm cái gì trong tay ấy, cứ khư khư, chẳng cho ai xem. Tay đâu mà cầm bánh.
+Bà Lựu: Thế thì mai tôi lại mang. Bánh có đi đâu mà vội.
+### 7 | Vun miệng đấu | Sân đong thóc | sáng | 80s | gạt ngang theo thanh gỗ
+Ý: Mặc học cách làm ít trông như nhiều, và gặp ánh mắt biết chuyện.
+Hình: Mặc đong thóc, thanh gạt lướt nhẹ hơn mọi khi để miệng đấu vun lên. Trấu lẫn trong thóc. Bà Lựu đưa giỏ, không nhìn giỏ mà nhìn tay cậu.
+Âm: Thóc đổ như mưa ngắn, dứt quá sớm.
+Shot: ECU miệng đấu; OTS qua vai Mặc; MCU bà Lựu
+Bà Lựu: Thóc năm nay thơm nhỉ.
+Mặc: Dạ, thóc... thóc cũ thôi bà.
+Bà Lựu: Cũ mới gì cũng tại người đong. Tay cậu nhẹ, thóc nó nở ra.
+### 8 | Lớp kê phía trên | Lòng kho | trưa, có khách | 105s | sập cửa cắt đen
+Ý: Lời nói dối lần đầu bị soi, Hứa bước hẳn vào làm đồng phạm.
+Hình: Lính Đỗ dẫn hai người giữ thành đến xem kho. Hai dãy bao cát đứng ngay ngắn, trên mỗi bao rắc một lớp kê. Mặc đứng chắn bao bị thủng, cát chảy xuống sau gót chân.
+Âm: Cát rơi rất nhỏ, to dần trong tai Mặc. Trống tim thay nhạc.
+Shot: WS hai dãy bao; ECU cát chảy sau gót; MCU Mặc cười cứng
+Lính Đỗ: Trên thành người ta bảo kho rỗng. Cho anh em ngó một cái là yên bụng.
+Quan Hứa: Ngó thì ngó. Đừng xúc, xúc là phải ghi thẻ, ghi thẻ là mất cả buổi.
+Lính Đỗ: Chà. Tôi mà có chừng này, tôi ngủ luôn ở đây.
+Mặc: Ở đây... nhiều chuột lắm anh.
+## HỒI 2 | Cái kho kêu | Số giả phải giảm dần cho giống thật, còn số thật lại giảm chậm một cách kỳ lạ.
+### 9 | Nói dối phải biết chia | Gian khắc thẻ | đêm giữa đông | 90s | khía nối khía thành hàng rào
+Ý: Mặc phát hiện thóc vơi chậm hơn phép tính.
+Hình: Thẻ cũ xếp thành dãy. Mặc khắc hai hàng, một hàng số treo cổng, một hàng số thật giấu trong ống tre. Hai hàng không khớp nhau, và hàng thật cũng không khớp với chính nó.
+Âm: Que tính lách cách. Một nét hài nhẹ của sáo trầm.
+Shot: ECU hai hàng khía; MCU Mặc cau mày; TOP que tính rải
+Mặc: Nói dối cũng phải biết chia. Hôm nay bớt bốn mươi, mai bớt ba mươi tám.
+Quan Hứa: Vậy còn con số thật?
+Mặc: Số thật mới lạ. Đáng lẽ hết từ mười hôm trước rồi quan ạ.
+Quan Hứa: Có khi, chuột nó mang thóc đến cho ta.
+### 10 | Trò gõ vách | Vách sau kho | chiều | 85s | nhịp gõ nối sang trống canh
+Ý: Tảo tìm ra tiếng rỗng, Mặc hoảng.
+Hình: Tảo áp tai vào vách, gõ que, nghe, gõ tiếp như chơi trống. Mặc chạy vòng ra, giữ que lại. Dưới chân vách có một khe nhỏ, gió lùa mấy sợi rơm.
+Âm: Tiếng gõ đặc chuyển dần sang rỗng. Tiếng gió huýt qua khe.
+Shot: MS Tảo áp tai; CU khe vách; MCU hai người ngang tầm mắt
+Bé Tảo: Cái kho này kêu hay hơn trống chú ạ.
+Mặc: Đừng gõ. Gõ là... thóc nó giật mình.
+Bé Tảo: Thóc mà cũng biết giật mình. Thế nó ở chỗ nào, cháu xin lỗi nó?
+Mặc: Nó ngủ. Cháu nói nhỏ thôi.
+### 11 | Đêm bên kia tường | Gầm cổng thành phường Đông | đêm | 100s | tia lửa xa tắt lịm
+Ý: Nỗi sợ gom mọi người lại, bà Lựu giữ nhịp cho cả đám.
+Hình: Người dân co cụm dưới vòm cổng. Trên tường chỉ thấy bóng người chạy và ánh lửa hắt. Bụi rơi từ trần vòm. Bà Lựu đập giỏ theo nhịp, từng người đập theo.
+Âm: Tiếng va nặng xa ngoài thành, bụi rơi. Nhịp giỏ tre át dần tiếng động. Sau đó lặng.
+Shot: WS vòm cổng tối, lửa hắt; CU tay bà đập giỏ; MS cả đám cùng nhịp
+Bé Tảo: Bà ơi, bao giờ thì nó thôi?
+Bà Lựu: Đếm nhịp cho bà. Đếm đến trăm mà chưa thôi thì đếm lại từ đầu.
+Bé Tảo: Nếu vẫn chưa thôi?
+Bà Lựu: Thì cháu giỏi đếm.
+### 12 | Đoàn xe không đến | Lòng kho | gần sáng | 105s | mờ sang đường xe rỗng
+Ý: Hứa lộ món nợ của mình với Trường Bình.
+Hình: Hứa mở gói nhỏ, trút phần gạo nhà mình vào đấu. Bóng ông trên vách biến thành hình đoàn xe thồ dài, xe nào cũng rỗng.
+Âm: Bánh xe gỗ vọng từ xa, tắt giữa chừng. Giọng Hứa rất thấp.
+Shot: MCU Hứa; WS bóng đoàn xe trên vách; ECU nhúm gạo rơi vào đấu
+Mặc: Quan còn đưa phần nhà mình vào đây?
+Quan Hứa: Năm kia ta ký thẻ cho một đoàn xe lương đi Trường Bình. Thẻ ghi đủ. Xe thì không tới.
+Mặc: Không phải lỗi quan.
+Quan Hứa: Bốn mươi sáu ngày. Người ta không ăn được cái thẻ ta ký.
+### 13 | Bát cháo của viên lại | Bậc cửa kho | sáng sớm | 100s | hơi cháo tan vào sương
+Ý: Bà Lựu nuôi người đang tưởng mình nuôi bà.
+Hình: Mặc lả bên cửa. Bà Lựu đặt bát cháo loãng vào tay cậu, rồi chỉ vào thẻ tre bên hông cậu. Cậu ăn, quay mặt đi.
+Âm: Muỗng gỗ chạm bát. Đàn cầm một dây.
+Shot: MS hai người trên bậc; ECU ngón tay bà trên khía khắc; MCU Mặc quay đi
+Mặc: Con không ăn phần của dân được.
+Bà Lựu: Viên lại không phải dân thì là gì? Là cái cột à?
+Mặc: Bà ăn rồi chứ?
+Bà Lựu: Ăn rồi. À, cái khía này cậu khắc ngược. Ông nhà tôi ngày xưa buôn gỗ, khắc ngược là người ta cười.
+### 14 | Cổng nhà quyền quý mở | Phố lớn trước phủ | ngày rét | 90s | cánh cổng mở thành khung vải
+Ý: Khoảng cách giàu nghèo nứt ra, có người từ trong bước xuống hàng.
+Hình: Cổng phủ cao mở. Người trong phủ, áo vẫn đẹp, ôm vải và nồi đi ra, lúng túng đứng vào giữa hàng người. Khuyển nhìn, nhổ cọng rơm khỏi miệng.
+Âm: Sáo tiệc sau tường tắt giữa câu. Bản lề nặng.
+Shot: WS cổng phủ và dòng người; MS người áo đẹp ôm nồi; MCU Khuyển
+Khuyển: Hôm qua trong ấy còn thổi sáo đấy.
+Bà Lựu: Hôm nay họ ra vá áo. Cậu muốn nghe sáo hay muốn mặc áo?
+Khuyển: Tôi muốn biết ai bảo họ ra.
+Lính Đỗ: Một anh con nhà coi quán trọ, vào mắng thẳng mặt ông lớn. Thế mà ông lớn nghe.
+### 15 | Kho rỗng! | Cổng kho phường Đông | sáng, tuyết lất phất | 115s | cắt trên tiếng cười cả phố
+Ý: Lời nói dối bị gọi tên giữa phố, bà Lựu dập đi bằng một câu cười.
+Hình: Khuyển giật thẻ xuống, giơ cao. Cả hàng đứng im như tranh. Mặc trắng bệch. Bà Lựu bước ra, nhặt thẻ, phủi tuyết, treo lại hơi lệch.
+Âm: Tắt mọi tiếng, kể cả gió. Rồi một tiếng cười khẽ, rồi nhiều.
+Shot: CU thẻ bị giật; WS cả hàng im; MCU bà Lựu; MCU Mặc
+Khuyển: Cái kho này rỗng rồi! Tôi ngủ sát vách, tôi nghe nó kêu. Thằng này nó bịp cả phố!
+ĐÁM ĐÔNG: ...
+Bà Lựu: Rỗng thì sáng nào cậu cũng dậy sớm đứng đây làm gì? Ngắm nó à?
+Khuyển: Tôi... tôi đứng cho ấm.
+Bà Lựu: Ừ. Thế thì xích vào, chừa chỗ cho người khác ấm với.
+### 16 | Nắm cuối | Lòng kho | đêm | 100s | đèn cháy hết bấc
+Ý: Hết thật rồi. Hứa cho Mặc đường lui.
+Hình: Chổi quét đáy kho gom được một nắm. Hứa đặt vào tay Mặc tấm thẻ thông hành. Mặc nhìn nắm thóc ở tay này, tấm thẻ ở tay kia.
+Âm: Chổi quét trên nền đá. Bấc đèn xèo.
+Shot: TOP vòng chổi quét; ECU hai bàn tay; MCU Hứa
+Quan Hứa: Sáng mai, hoặc nói thật, hoặc đi. Thẻ này qua được cổng tây.
+Mặc: Quan đi đâu?
+Quan Hứa: Ta già rồi, ta ở lại cho họ mắng.
+Mặc: Họ mắng thì phải mắng đúng người chứ quan.
+### 17 | Cái thẻ không khắc được | Gian khắc thẻ | cùng đêm | 95s | khói đèn thành sương sớm
+Ý: Mặc bỏ lời nói dối trước khi biết mình sẽ được tha.
+Hình: Mặc cầm dao trên thẻ trắng. Cậu khắc một khía, cạo đi. Lại khắc, lại cạo, thẻ mỏng dần đến nhìn thấy lửa bên kia. Cuối cùng cậu viết một chữ rồi giấu vào tay áo.
+Âm: Tiếng cạo tre lặp, mỗi lần nhẹ hơn. Không nhạc.
+Shot: ECU thẻ mỏng thấu lửa; MCU Mặc; WS căn phòng đầy vụn tre
+Mặc: Không. Chỉ có một chữ mà nặng thế này.
+Mặc: Bà Lựu bảo mình khắc ngược. Hay là bà ấy... Thôi. Sáng rồi biết.
+## HỒI 3 | Hàng người | Mặc nói thật, và nghe được sự thật của những người xếp hàng.
+### 18 | Hàng dài nhất | Cổng kho phường Đông | bình minh, tuyết dày | 110s | giữ im trên khung toàn
+Ý: Mặc quỳ xuống nói thật.
+Hình: Tuyết trắng, hàng người dài hơn mọi ngày, ai cũng ôm một gói nhỏ trong ngực áo. Mặc bước ra, quỳ, giơ thẻ bằng hai tay. Không ai động đậy.
+Âm: Tuyết rơi, chân giẫm lún. Lặng ít nhất tám giây sau câu nói.
+Shot: WS tuyết và hàng người; CU tấm thẻ; MCU Mặc cúi đầu
+Mặc: Hết rồi. Kho hết thóc rồi. Những số con treo... con bịa ra cả.
+Mặc: Ba nghìn là con bịa. Từ hôm đầu tiên.
+Mặc: Bà con mắng con đi. Đừng mắng quan Hứa.
+### 19 | Biết từ hôm nào | Cổng kho phường Đông | tiếp ngay | 130s | từng gương mặt nối nhau
+Ý: Cú chuyển. Người được giữ hy vọng hóa ra là Mặc.
+Hình: Bà Lựu cúi xuống phủi tuyết trên vai cậu. Từng người trong hàng nói ngày mình biết, máy đi dọc hàng ngược với cảnh một. Khuyển nói sau cùng, nhìn đi chỗ khác.
+Âm: Giọng người thật gần, không nhạc. Đến câu của bà Lựu mới vào một nốt đàn.
+Shot: MCU bà Lựu ngang tầm Mặc; CU từng người; MS Khuyển gãi đầu; ECU mắt Mặc
+Bà Lựu: Cả phường biết rồi. Biết từ hôm cậu khắc cái khía sâu tay.
+ĐÁM ĐÔNG: Tôi biết từ hôm thóc lẫn trấu. Tôi biết từ hôm thằng bé gõ vách.
+Mặc: Vậy... sao sáng nào bà con cũng đến?
+Bà Lựu: Sáng nào mở mắt ra cũng nghĩ, phải dậy, không thì thằng bé coi kho nó đứng một mình.
+Khuyển: Tôi thì biết sau cùng. Cho nên mới ầm lên. Xong bà ấy cấu tôi một cái, tôi hiểu.
+### 20 | Chuột đem thóc đến | Vách sau kho | hồi tưởng nhiều đêm | 110s | bàn tay nối bàn tay
+Ý: Giải bài toán thóc vơi chậm.
+Hình: Đêm xanh. Bên khe vách Tảo tìm ra, từng bàn tay luồn nắm thóc trả lại. Bàn tay nhăn, bàn tay đeo vòng, bàn tay to của Khuyển phải bóp nhỏ mới lọt. Bên trong, thúng thóc đầy dần, Mặc ngủ gục cạnh que tính. Bé Tảo rón rén vào thả một nắm, đưa ngón tay lên môi rồi nhìn cậu ngủ.
+Âm: Dứt lời kể mới tới tiếng thóc rơi, từng nắm một, nghe rõ. Chủ đề hàng người đầy đủ lần đầu.
+Shot: CU khe vách và những bàn tay; MS hàng người trong bóng tối; MCU Mặc ngủ
+KỂ: Mỗi sáng họ nhận nửa đấu. Mỗi đêm, ai còn cầm được, đem trả lại một nắm.
+Bé Tảo: Bà ơi, cho rồi lại lấy, lấy rồi lại cho, thế thì để làm gì?
+Bà Lựu: Để có cái mà đi lấy.
+### 21 | Quan kho cúi đầu | Cổng kho phường Đông | sáng, trở lại hiện tại | 95s | những gói nhỏ mở ra
+Ý: Người ta mở gói trong ngực áo, Hứa trả được một phần món nợ.
+Hình: Từng người mở gói: vỏ cây, nắm đậu, mẩu bánh trấu, một con cá khô như que củi. Đổ chung vào nồi lớn của người trong phủ. Hứa bước ra, cúi rạp trước hàng người.
+Âm: Nồi đồng sôi, tiếng cười mệt. Đàn cầm và trống da nhỏ.
+Shot: TOP nồi lớn; MS Hứa cúi; MCU Khuyển thả con cá
+Khuyển: Con cá này tôi giấu từ mùa thu. Đừng ai hỏi giấu ở đâu.
+Quan Hứa: Lão ký nhiều thẻ, chưa cái nào nặng bằng cái bát này.
+Bé Tảo: Hôm nay thẻ ghi số mấy hả chú?
+Mặc: Hôm nay... để chú đếm nồi đã.
+### 22 | Tiếng tù và lạ | Trên phố và chân tường thành | chiều tối | 105s | cờ lạ thành nắng
+Ý: Vòng vây vỡ, chỉ thấy qua tai và mặt người trong thành.
+Hình: Người dân ngẩng lên. Trên tường, bóng lính quay cả về một phía. Lính Đỗ ngồi thụp xuống, cười không ra tiếng. Khói trôi ngược hướng mọi ngày.
+Âm: Tù và lạ từ xa, một hồi rồi nhiều hồi. Tiếng ồn ngoài thành lùi dần. Lặng rồi chó sủa.
+Shot: WS mặt người ngẩng; MS Lính Đỗ; XWS thành nhỏ, khói đổi hướng
+Khuyển: Tù và ai đấy? Không phải tù và nhà mình.
+Lính Đỗ: Người nước Ngụy. Cả người nước Sở. Họ đến thật.
+Bà Lựu: Vậy sáng mai mấy giờ mở kho?
+Lính Đỗ: Bà ơi, hết vây rồi!
+Bà Lựu: Thì hết vây. Tôi hỏi kho.
+### 23 | Cái thìa gỗ | Hiên phố chợ | mùa xuân | 120s | bát úp được lật lên
+Ý: Cậu bé trở về từ Trường Bình nói câu đầu tiên, bà Lựu nhận được tin con.
+Hình: Tuyết tan. Bà Lựu lại mang bánh tới. Cậu bé mở nắm tay: một cái thìa gỗ nhỏ, trên cán có khía khắc ngược. Bà nhận ra tay dao của chồng mình. Bà không khóc, chỉ lau cái thìa rất lâu.
+Âm: Nước nhỏ từ mái hiên. Khoảng lặng dài. Giọng cậu bé do bé Tảo nhắc lại vì quá nhỏ.
+Shot: ECU cán thìa có khía ngược; MCU bà Lựu; WS hiên phố, nắng chếch
+Bé Tảo: Anh ấy nói gì bà ạ. Bé quá. Anh ấy bảo, thìa này của anh Thạch.
+Bé Tảo: Anh Thạch bảo, mày bé, mày khom lưng xuống cho bé nữa. Rồi đưa cái thìa, bảo về trước đi.
+Bà Lựu: Ừ. Thằng này từ nhỏ đã hay nhường.
+Bà Lựu: Cháu giữ lấy mà ăn. Khía ngược thì cầm mới không tuột.
+### 24 | Thẻ mới | Cổng kho phường Đông | sáng xuân | 120s | thẻ xoay trong nắng, tối dần
+Ý: Mặc khắc con số thật đầu tiên, là số người.
+Hình: Kho vẫn trống nhưng cổng mở. Mặc treo thẻ mới, thẳng tắp. Bà Lựu đứng đầu hàng như thói quen. Cái bát trong nhà bà đã lật ngửa, cạnh đó là cậu bé ngồi ăn bằng cái thìa gỗ. Máy lùi, hàng người thành những nét khắc trên thẻ tre.
+Âm: Gió nhẹ, thẻ gõ lách cách. Đàn cầm khép chủ đề bằng nốt đầu tiên của phim.
+Shot: CU thẻ mới; MS hàng người trong nắng; XWS hàng người hóa thành khía khắc
+Bé Tảo: Hai trăm mười bốn. Hai trăm mười bốn gì hả chú?
+Mặc: Người. Hôm nay phường mình còn hai trăm mười bốn người.
+Bà Lựu: Khía cuối vẫn sâu tay.
+KỂ: Hàm Đan qua được lần ấy. Sử chép tên những người đi cầu viện. Không chép tên những người đứng xếp hàng.
