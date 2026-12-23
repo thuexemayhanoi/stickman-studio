@@ -45,12 +45,14 @@ Những điều người dựng cảnh cần biết mà tên mã không nói h�
 - HC-CHR-146 khóa tay gần, không diễn được HC-MOT-164. HC-CHR-117 luôn đút tay túi.
 - HC-CHR-157: quỳ hoặc ngồi xổm thì ô nằm ngang trước mặt. HC-CHR-087: ngồi ghế thì ô dính ngực. Dùng hai người này ở cảnh đứng, đi.
 - HC-CHR-100: ngồi thì chăn và váy chồng nhau. HC-CHR-139: nhìn thẳng mặt thì mảng tóc xa hơi phình.
+- HC-CHR-100 và HC-CHR-160 thấp hoặc còng: gánh bằng HC-MOT-068 thì đòn che miệng, đè râu cằm. Giao việc gánh cho người khác.
 
-## Bốn phép quét nên chạy khi thêm hoặc sửa mã
+## Năm phép quét nên chạy khi thêm hoặc sửa mã
 
 ```bash
 python -m historical.qa.che 33 76      # tiền cảnh che người ở từng mark
 python -m historical.qa.ho 1 120       # nền hở khi máy lùi, nhìn cao, nhìn thấp
 python -m historical.qa.khuyu 65 240   # khuỷu tay lật chiều
-python -m historical.qa.chop VFX 31 120
+python -m historical.qa.chop VFX 31 120 # chớp sáng quá nhanh; với phim: qa.chop WW1-01
+python -m historical.qa.twins MOT 65 240 # mã trùng nhau; cũng chạy với CAM, BG, VFX
 ```
