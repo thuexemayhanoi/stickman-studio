@@ -48,3 +48,7 @@ Do not record voices, do not render, do not commit: the main session does that. 
 ## What to check in the pictures
 
 Nobody hidden behind furniture or cut by the frame edge, nobody floating or sunk in the floor, people look at each other, props the right size and in the hand, no two people overlapping, text not on a face, no Vietnamese writing visible, the place fits the story. Fix, then look again.
+
+## Handing over a film
+
+When `check` says PASS and every scene has been looked at after its last change: `mkdir -p out/english/ready && touch out/english/ready/WW2-10`. The render queue (`python3 -m historical.english.queue`) picks it up. After that, do not edit the module any more; report a problem instead.

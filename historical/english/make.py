@@ -78,7 +78,7 @@ def pack(name):
     m, vid = module(name), 'EN-' + name
     film, folder = F.load(vid), OUT / vid
     tl = F.Timeline(film, json.loads((folder / 'audio.json').read_text()))
-    slug = re.sub(r'[^a-z0-9]+', '-', film.title.lower()).strip('-')
+    slug = re.sub(r'[^a-z0-9]+', '-', f'{name} {film.title}'.lower()).strip('-')
     out = PACK / name
     out.mkdir(parents=True, exist_ok=True)
     video, sub, pic = out / f'{slug}.mp4', out / f'{slug}.srt', out / f'{slug}.jpg'

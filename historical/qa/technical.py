@@ -21,7 +21,7 @@ from ..pipeline import film as F
 from ..pipeline.build import OUT
 from . import chop
 
-EVID = registry.ROOT / 'qa/evidence/trials'
+TRIALS, ENGLISH = registry.ROOT / 'qa/evidence/trials', registry.ROOT / 'qa/evidence/english'
 
 
 def sh(cmd):
@@ -122,7 +122,9 @@ def check(film_id):
                 bytes=mp4.stat().st_size, video=f"{v['codec_name']} {v['width']}x{v['height']} {v['r_frame_rate']} {v['pix_fmt']} {v.get('color_space')}", audio=f"{a['codec_name']} {a['sample_rate']} {a['channels']}ch")
     checks['1920×1080, 24 fps, H.264, yuv420p'] = (v['width'], v['height'], v['r_frame_rate'], v['codec_name'], v['pix_fmt']) == (W, HGT, '24/1', 'h264', 'yuv420p')
     checks['đủ số khung theo bảng thời gian'] = info['frames'] == tl.frames
-    if not film_id.startswith('KIEM'):      # phim kiểm vài giây: không áp mục này, cũng không tính là đạt
+    if film_id.startswith('EN-'):
+        checks['thời lượng 12–15 phút'] = 720 <= info['duration'] <= 900
+    elif not film_id.startswith('KIEM'):      # phim kiểm vài giây: không áp mục này, cũng không tính là đạt
         checks['thời lượng 3–5 phút'] = 180 <= info['duration'] <= 300
     checks['tiếng và hình dài bằng nhau'] = abs(float(a['duration']) - float(v['duration'])) < .1
     _, err = sh(['ffmpeg', '-hide_banner', '-nostats', '-i', str(mp4), '-vf', 'scale=480:-2,blackdetect=d=0.6:pix_th=0.06,freezedetect=n=0.0004:d=2.5', '-af', 'ebur128=peak=true', '-f', 'null', '-'])
@@ -162,6 +164,7 @@ def check(film_id):
     receipts = passed_receipts()
     info['assets_without_receipt'] = [i for i in used if i not in receipts and int(i[-3:]) < 900]
     checks['mọi mã tài sản có biên nhận kiểm'] = not info['assets_without_receipt']
+    EVID = ENGLISH if film_id.startswith('EN-') else TRIALS
     EVID.mkdir(parents=True, exist_ok=True)
     n = 30
     step = info['duration'] / n

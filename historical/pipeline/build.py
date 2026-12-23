@@ -220,7 +220,14 @@ def mix_stage(tl, wavs, folder):
     from ..audio import mix, srt
     cues = tl.cues(wavs)
     (folder / 'cues.json').write_text(json.dumps(cues, ensure_ascii=False, indent=1))
-    result = mix.build(cues, folder / 'stems')
+    sheet, note = json.dumps(cues, ensure_ascii=False, sort_keys=True), folder / 'stems/mixed.json'
+    sig = hashlib.sha256((sheet + ''.join(q['sha'] for _, q in sorted(wavs.items())) + ''.join(registry.file_hash(str(f)) for f in sorted(Path(mix.__file__).parent.glob('*.py')))).encode()).hexdigest()
+    old = json.loads(note.read_text()) if note.exists() else {}
+    if old.get('sig') == sig and Path(old['result']['mix']).exists():
+        result = old['result']                              # hàng đợi đã trộn trước trong lúc dựng phim kế trên
+    else:
+        result = mix.build(cues, folder / 'stems')
+        note.write_text(json.dumps(dict(sig=sig, result=result), ensure_ascii=False))
     srt.write(cues, folder / f'{tl.film.id}.srt')
     return cues, result
 
