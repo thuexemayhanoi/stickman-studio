@@ -1,0 +1,753 @@
+{
+ "batch": "VFX-04",
+ "count": 30,
+ "assets": [
+  {
+   "id": "HC-VFX-091",
+   "name": "Bóng ký ức đứng trong sáng rồi tan",
+   "era": "ALL",
+   "basis": "người đã vắng hiện lại trong trí nhớ: hình chỉ có ánh sáng, tan từ dưới lên",
+   "tags": [
+    "anh_sang"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "8061ea7fd71fbef5",
+   "preview": "historical/previews/vfx/HC-VFX-091.webp",
+   "preview_sha256": "13ecae7bee08a4a5c6aadb2e9074f2909396d419dc85846292719ae0505e5737",
+   "contrast": 35.8,
+   "change": 7.87,
+   "effect_delta": 13.51,
+   "notes": [],
+   "seconds": 0.91,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-092",
+   "name": "Chữ thư rời trang bay lên thành cảnh",
+   "era": "ALL",
+   "basis": "người đọc thư thấy cảnh hiện ra từ chữ; lời thư là hư cấu của phim",
+   "tags": [
+    "chu",
+    "muc"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "af9cc027d2e038db",
+   "preview": "historical/previews/vfx/HC-VFX-092.webp",
+   "preview_sha256": "8a5a546b157201d9d374abe993a75c64ed688406f8ca8e2f9ad3ecdaaa45db9c",
+   "contrast": 42.3,
+   "change": 5.41,
+   "effect_delta": 9.63,
+   "notes": [],
+   "seconds": 1.11,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-093",
+   "name": "Bản đồ tay vẽ hiện dần đường đi",
+   "era": "ALL",
+   "basis": "bản đồ người dân tự vẽ bằng trí nhớ; địa danh và hình thế hư cấu",
+   "tags": [
+    "do_hoa",
+    "muc"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "b7827f05d442bdb0",
+   "preview": "historical/previews/vfx/HC-VFX-093.webp",
+   "preview_sha256": "11cd7384d3d99f4efeac7a7a283c1fd9cfaaf63301ce32899d712f42d94909a3",
+   "contrast": 32.3,
+   "change": 0.57,
+   "effect_delta": 15.82,
+   "notes": [],
+   "seconds": 1.06,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-094",
+   "name": "Ảnh cũ phai mất người",
+   "era": "ALL",
+   "basis": "ảnh gia đình để lâu; người đi rồi thì chỗ trong ảnh trắng dần, ẩn dụ của phim",
+   "tags": [
+    "do_hoa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "520dae85b092a41e",
+   "preview": "historical/previews/vfx/HC-VFX-094.webp",
+   "preview_sha256": "3a35294c6377289cd1d78e24cf787377ec2a0cf219c27dcea9e3e8be74ae5471",
+   "contrast": 43.1,
+   "change": 1.82,
+   "effect_delta": 14.88,
+   "notes": [],
+   "seconds": 0.9,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-095",
+   "name": "Bốn mùa đổi ngoài khung cửa",
+   "era": "ALL",
+   "basis": "người ngồi yên một chỗ nhìn cây trước nhà qua bốn mùa",
+   "tags": [
+    "khong_khi"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "a6c5149fc00cd468",
+   "preview": "historical/previews/vfx/HC-VFX-095.webp",
+   "preview_sha256": "8df960ed9afcb85f13fc7ff1fd6482eb87eb431deb2f43015f06d4a1b012fee5",
+   "contrast": 41.0,
+   "change": 8.62,
+   "effect_delta": 17.03,
+   "notes": [],
+   "seconds": 0.62,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-096",
+   "name": "Tờ lịch rơi",
+   "era": "ALL",
+   "basis": "lịch bóc từng tờ, in sẵn số ngày; năm tháng để trống cho phim điền",
+   "tags": [
+    "do_hoa",
+    "chu"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "24b9650ae058210e",
+   "preview": "historical/previews/vfx/HC-VFX-096.webp",
+   "preview_sha256": "b08bbd7d9285898c7ae0b5fafbf66d5a5f8bd03641dc182f624a84afe8a2c687",
+   "contrast": 54.9,
+   "change": 15.78,
+   "effect_delta": 20.07,
+   "notes": [],
+   "seconds": 0.63,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-097",
+   "name": "Lời thì thầm chuyền từ người sang người",
+   "era": "ALL",
+   "basis": "tin đồn đi qua hàng người, mỗi lần chuyền lại đổi một chút; đồ họa kể chuyện",
+   "tags": [
+    "do_hoa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "5467fcaaee5bd811",
+   "preview": "historical/previews/vfx/HC-VFX-097.webp",
+   "preview_sha256": "7a459b3f6be16efd39e825b5f8a03cd8f859106ba15ec28c85a6d4150f96dd36",
+   "contrast": 20.6,
+   "change": 2.92,
+   "effect_delta": 3.8,
+   "notes": [],
+   "seconds": 0.82,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-098",
+   "name": "Vạch đếm ngày hiện trên vách",
+   "era": "ALL",
+   "basis": "người chờ hoặc bị giữ lâu khắc vạch đếm ngày, năm vạch một bó",
+   "tags": [
+    "do_hoa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "d9385e183f86fcf4",
+   "preview": "historical/previews/vfx/HC-VFX-098.webp",
+   "preview_sha256": "ef1499fddbbff67b040f45af36bdf4a776366e9218b172c9b8e4e7231104197b",
+   "contrast": 22.7,
+   "change": 2.52,
+   "effect_delta": 2.08,
+   "notes": [],
+   "seconds": 0.7,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-099",
+   "name": "Tro giấy thành đàn chim",
+   "era": "ALL",
+   "basis": "đốt thư gửi người đã khuất, giấy tiễn; tro bay lên hóa thành chim là hình tượng của phim",
+   "tags": [
+    "khong_khi",
+    "lua"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "191b682bf834f8c1",
+   "preview": "historical/previews/vfx/HC-VFX-099.webp",
+   "preview_sha256": "be8aafdeec37a1a73f3f34ffa0beeb2505a0a7d0f0692626b5adaf57e3033bed",
+   "contrast": 31.6,
+   "change": 4.22,
+   "effect_delta": 6.1,
+   "notes": [],
+   "seconds": 0.63,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-100",
+   "name": "Phim câm thập niên 1910 xước, nháy",
+   "era": "WW1",
+   "basis": "phim nitrat quay tay trước 1918: đơn sắc ngả nâu, nháy sáng không đều, xước dọc, bốn góc tối tròn",
+   "tags": [
+    "do_hoa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "8cc5d385aafbd942",
+   "preview": "historical/previews/vfx/HC-VFX-100.webp",
+   "preview_sha256": "85b79cf3291795f7f0c2e217b42b2e855ff40d06b89211da169216c3a93b3796",
+   "contrast": 61.4,
+   "change": 7.77,
+   "effect_delta": 34.19,
+   "notes": [],
+   "seconds": 0.78,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-101",
+   "name": "Phim gia đình thập niên 1950 rò sáng, lỗ kim",
+   "era": "WW2",
+   "basis": "phim 8 li gia đình sau chiến tranh: màu ngả vàng đỏ, sáng lọt mép cuộn, thấy lỗ kéo phim bên trái",
+   "tags": [
+    "do_hoa",
+    "anh_sang"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "54474e83b5b85da0",
+   "preview": "historical/previews/vfx/HC-VFX-101.webp",
+   "preview_sha256": "86f5b789fbae99b858123dde4193959178ae860178c9f48a798d50010a45d875",
+   "contrast": 45.4,
+   "change": 6.38,
+   "effect_delta": 21.15,
+   "notes": [],
+   "seconds": 0.79,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-102",
+   "name": "Màn hình, băng từ nhiễu quét",
+   "era": "ALL",
+   "basis": "băng từ và màn hình ống tia: dòng quét, dải lệch chạy dọc, màu nhòe ngang; giao diện hư cấu",
+   "tags": [
+    "do_hoa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "bab3b4ed0a4ef5d2",
+   "preview": "historical/previews/vfx/HC-VFX-102.webp",
+   "preview_sha256": "84b5a4b389876f79224360543efcc4f6cffcd6ad75163d184b9182303056877d",
+   "contrast": 27.3,
+   "change": 7.88,
+   "effect_delta": 13.5,
+   "notes": [],
+   "seconds": 0.93,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-103",
+   "name": "Khung tranh lụa, giấy cổ ố viền",
+   "era": "ALL",
+   "basis": "tranh cuộn bồi lụa Đông Á nói chung: viền gấm, lụa dệt thưa, mép ố; hoa văn hình học tự vẽ",
+   "tags": [
+    "do_hoa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "40d37cabc3a7d68c",
+   "preview": "historical/previews/vfx/HC-VFX-103.webp",
+   "preview_sha256": "0ecc31009f8f07aa674ed33a36dbf5c7bfca6bfeceb7bb6050d77ea23f02ae7c",
+   "contrast": 40.6,
+   "change": 8.32,
+   "effect_delta": 24.7,
+   "notes": [],
+   "seconds": 0.92,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-104",
+   "name": "Nhìn qua mắt ngấn lệ",
+   "era": "ALL",
+   "basis": "góc nhìn của người đang cố không khóc: nước dâng ở mi dưới làm cảnh nhòe và cong, chớp mắt thì trong lại",
+   "tags": [
+    "khong_khi"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "a56e89d0a295af8b",
+   "preview": "historical/previews/vfx/HC-VFX-104.webp",
+   "preview_sha256": "7d8e3fad5a852f8f618eaeec3654b7eaf84084a2ad8772c913d4eda1a786829d",
+   "contrast": 36.0,
+   "change": 14.2,
+   "effect_delta": 22.36,
+   "notes": [],
+   "seconds": 0.76,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-105",
+   "name": "Chuyển: trang sổ lật",
+   "era": "ALL",
+   "basis": "cảnh cũ nằm trên trang sổ, máy lùi ra thấy quyển sổ, trang lật qua gáy trái, cảnh mới ở trang sau",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "d716fa7f25ff186a",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-105.webp",
+   "preview_sha256": "b2acfa3c6089ba86444f345a00c906057c8c8e5cb78fdd0f913da5e5a3b40cd1",
+   "contrast": 55.4,
+   "change": 30.62,
+   "notes": [],
+   "seconds": 0.86,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-106",
+   "name": "Chuyển: rèm kéo ngang khung",
+   "era": "ALL",
+   "basis": "rèm vải trong nhà, che rồi mở: phía sau đã là chỗ khác",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "72e83c2d1cc459d8",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-106.webp",
+   "preview_sha256": "79f2fd97158fb6e17a3a92f193321161caa17bbd05c155e0d885ed84cad54243",
+   "contrast": 39.7,
+   "change": 52.42,
+   "notes": [],
+   "seconds": 1.0,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-107",
+   "name": "Chuyển: que diêm tắt, tối, rồi một đốm sáng mở",
+   "era": "ALL",
+   "basis": "diêm quẹt có từ thế kỷ 19; với phim cổ hơn thì dùng tham số để thành mồi lửa",
+   "tags": [
+    "transition",
+    "lua"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "d7ca638580a1015c",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-107.webp",
+   "preview_sha256": "c7a1948a6ba1e0c6fbdabcb95c3193db2364095bcee6e383d35b4688d84a6420",
+   "contrast": 32.7,
+   "change": 69.59,
+   "notes": [],
+   "seconds": 0.9,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-108",
+   "name": "Chuyển: sóng biển tràn rồi rút",
+   "era": "ALL",
+   "basis": "sóng lên bãi, rút xuống để lại cảnh khác",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "2169c0d2e5ac24aa",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-108.webp",
+   "preview_sha256": "8c3fb43cc8573ea26be56800d34b239d0c3c7aec50e1e4f0109fdb9f196cfd68",
+   "contrast": 33.0,
+   "change": 47.29,
+   "notes": [],
+   "seconds": 0.85,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-109",
+   "name": "Chuyển: cát nuốt khung",
+   "era": "ALL",
+   "basis": "cát sa mạc đổ xuống lấp kín, rồi gió thổi bay đi lộ cảnh mới",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "b95a6dd2dbc9e5f9",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-109.webp",
+   "preview_sha256": "a80a845bb8a5d151375220876d1702bf6aaa6786fe9e057f8c3d76562b780dd1",
+   "contrast": 35.0,
+   "change": 24.41,
+   "notes": [],
+   "seconds": 0.92,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-110",
+   "name": "Chuyển: lúa phủ kín khung",
+   "era": "ALL",
+   "basis": "đi giữa ruộng lúa chín: bông lúa khép trước mặt rồi rẽ ra",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "cac5ef559e010da1",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-110.webp",
+   "preview_sha256": "f48549ec5018461d00a83145ef209623501710a573579595fa8bb9c1b2e16491",
+   "contrast": 39.8,
+   "change": 43.51,
+   "notes": [],
+   "seconds": 1.3,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-111",
+   "name": "Chuyển: kính mờ hơi thở, ngón tay lau",
+   "era": "ALL",
+   "basis": "hà hơi lên kính lạnh rồi lấy tay lau: bên kia đã là nơi khác",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "dac748d0f8c5238c",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-111.webp",
+   "preview_sha256": "cc60ca3a46c334bcba8bc13d214f141f31d8a17c5ddd59a588aa97edb1df7aa0",
+   "contrast": 44.6,
+   "change": 12.31,
+   "notes": [],
+   "seconds": 0.95,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-112",
+   "name": "Chuyển: toa tàu lướt qua tiền cảnh",
+   "era": "ALL",
+   "basis": "tàu khách thời nửa đầu thế kỷ 20, cách điệu; tàu đi qua thì cảnh đã đổi",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "e5942b87271bb557",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-112.webp",
+   "preview_sha256": "4c1c8e9b19e61813c37a9721bb275c17d00dd135d7d27e15449c20e675cc972e",
+   "contrast": 47.8,
+   "change": 37.66,
+   "notes": [],
+   "seconds": 0.94,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-113",
+   "name": "Chuyển: cảnh tan thành phác phấn rồi lên màu",
+   "era": "ALL",
+   "basis": "người trong phim vẽ lại điều nhớ được: cảnh thành phác phấn, phác thành cảnh khác",
+   "tags": [
+    "transition",
+    "do_hoa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "dba12abdbfffaa60",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-113.webp",
+   "preview_sha256": "761add6e602d38a62314d0e46f3ca4ac807b0b643e5999a5360de9bcd9cd73fd",
+   "contrast": 28.9,
+   "change": 40.63,
+   "notes": [],
+   "seconds": 1.08,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-114",
+   "name": "Chuyển: vải chàm phất che khung",
+   "era": "ALL",
+   "basis": "vải nhuộm chàm phơi sân, gió phất qua ống kính; đổi c, bong thành trắng, điều cho cảnh khác",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "f3aefc6161a8e6cc",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-114.webp",
+   "preview_sha256": "9a4d617c00b4b95f34f5c453febb096a043197cf47ad652ff3cb71da5c4cd153",
+   "contrast": 28.0,
+   "change": 42.77,
+   "notes": [],
+   "seconds": 0.87,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-115",
+   "name": "Chuyển: đất lấp kín rồi mở",
+   "era": "ALL",
+   "basis": "chôn giấu rồi đào lên: hũ thư, hạt giống, đồ kỷ niệm; góc nhìn từ dưới lòng đất",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "9f3e00c5021f07c8",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-115.webp",
+   "preview_sha256": "3485a8ca9cbe612a70bc6b56f42e37575a3c0b3b915260898fde488e1de485b8",
+   "contrast": 29.3,
+   "change": 44.64,
+   "notes": [],
+   "seconds": 0.85,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-116",
+   "name": "Chuyển: tờ giấy xé đôi",
+   "era": "ALL",
+   "basis": "xé thư, xé giao kèo: cảnh cũ là tờ giấy bị xé làm hai",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "26c400d6b7df62b3",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-116.webp",
+   "preview_sha256": "7aa8841588d7ca39267592beda135cf1f42cc68956753e537b46cce4279b1934",
+   "contrast": 33.5,
+   "change": 34.03,
+   "notes": [],
+   "seconds": 1.0,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-117",
+   "name": "Chuyển: khe cửa hẹp còn vệt sáng rồi mở",
+   "era": "ALL",
+   "basis": "cửa khép gần kín, chỉ còn một khe sáng hắt xuống sàn, rồi mở ra nơi khác",
+   "tags": [
+    "transition",
+    "anh_sang"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "e7b4915a5b7c5897",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-117.webp",
+   "preview_sha256": "38b3e72c3dfbcd15d329d7ce2e48f9e56cbe317affda1601eaccc5bd743d5aad",
+   "contrast": 61.1,
+   "change": 36.15,
+   "notes": [],
+   "seconds": 0.81,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-118",
+   "name": "Chuyển: gợn nước vòng đồng tâm mở cảnh mới",
+   "era": "ALL",
+   "basis": "giọt rơi xuống mặt nước: vòng nào lan qua thì cảnh đổi tới đó",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "6502f0fb1e9dd6d5",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-118.webp",
+   "preview_sha256": "6dd2a16a696da1012b9014eca08ec85a98a6cbb59df9195b8c31fb853a946557",
+   "contrast": 31.5,
+   "change": 39.4,
+   "notes": [],
+   "seconds": 0.94,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-119",
+   "name": "Chuyển: đàn cò trắng bay che khung",
+   "era": "ALL",
+   "basis": "cò ruộng bay lên cả đàn khi có người đi qua; loài cò trắng quen ở đồng lúa",
+   "tags": [
+    "transition"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "4fc7a676c19e74bf",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-119.webp",
+   "preview_sha256": "f6e203c6fcf439f122c1d547b5b91214069220f541082625b84ddff0380837d2",
+   "contrast": 58.3,
+   "change": 81.23,
+   "notes": [],
+   "seconds": 1.2,
+   "technical": "PASS",
+   "human_visual_score": null
+  },
+  {
+   "id": "HC-VFX-120",
+   "name": "Chuyển: tua ngược",
+   "era": "ALL",
+   "basis": "cuộn phim kéo ngược qua cổng máy chiếu: quay về quá khứ",
+   "tags": [
+    "transition",
+    "do_hoa"
+   ],
+   "deps": [],
+   "license": "LicenseRef-StudioOriginal",
+   "source": "Tự dựng bằng mã trong repo",
+   "source_file": "historical/assets/vfx/batch_04.py",
+   "code": "84b6b90c05f96726",
+   "transition_end_error": [
+    0.0,
+    0.0
+   ],
+   "preview": "historical/previews/vfx/HC-VFX-120.webp",
+   "preview_sha256": "77abe568ea32efdeff9a688c7372d6dab10d676fc9dab1a1444744eaab291bbc",
+   "contrast": 58.0,
+   "change": 35.41,
+   "notes": [],
+   "seconds": 0.86,
+   "technical": "PASS",
+   "human_visual_score": null
+  }
+ ]
+}
