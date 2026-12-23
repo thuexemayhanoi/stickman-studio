@@ -1,0 +1,95 @@
+{
+ "kind": "vox",
+ "batch": 3,
+ "source": "historical/assets/vox/batch_03.py",
+ "source_sha256": "adfe70577a00314a18c01bd4cc37d96e431eba6e575fbf47adb385b4867c92c9",
+ "sample_rate": 48000,
+ "reproduce": "python -m historical.audio.qa vox 3",
+ "human_listen": "chưa duyệt",
+ "count": 2,
+ "auto_pass": 2,
+ "items": {
+  "HC-VOX-023": {
+   "name": "Nữ trầm ấm, rõ chữ",
+   "dur": 3.53,
+   "channels": 1,
+   "peak_dbfs": -5.9,
+   "lufs": -20.0,
+   "rms_dbfs": -19.61,
+   "dc": 5.7e-05,
+   "finite": true,
+   "edge_dbfs": [
+    -138.5,
+    -138.5
+   ],
+   "voice": "Ngọc Huyền",
+   "f0_hz": 211.0,
+   "syl_per_s": 4.25,
+   "cer_whisper_small": 0.04,
+   "heard": "Chỗ này từng tra một khung cửa sổ, mời các anh nhìn theo tay tôi.",
+   "lipsync": {
+    "corr_open_energy": 0.849,
+    "closed_in_silence": 1.0,
+    "m_closed": 1.0,
+    "m_count": 3,
+    "mean_offset_ms": 14.7,
+    "vs_whisper_ms": 30.3
+   },
+   "take_seed": 15656164,
+   "speaker_nearest": {
+    "id": "HC-VOX-009",
+    "cosine": 0.477
+   },
+   "speaker_nearest_same_film": {
+    "id": "HC-VOX-009",
+    "cosine": 0.477
+   },
+   "pcm_sha256": "40b59e08942993867a234f48525577bd340c2a55ea08a35375ce592086ef029d",
+   "preview": "historical/previews/vox/HC-VOX-023.ogg",
+   "preview_sha256": "131640474ec0d34f77b72ff99392c97f8aeef4cd51dddebc5103916ac78d2b4b",
+   "issues": [],
+   "auto": "đạt"
+  },
+  "HC-VOX-024": {
+   "name": "Nam trầm miền Nam",
+   "dur": 3.36,
+   "channels": 1,
+   "peak_dbfs": -3.48,
+   "lufs": -20.0,
+   "rms_dbfs": -19.42,
+   "dc": 6e-06,
+   "finite": true,
+   "edge_dbfs": [
+    -138.5,
+    -138.5
+   ],
+   "voice": "Adam",
+   "f0_hz": 99.0,
+   "syl_per_s": 4.17,
+   "cer_whisper_small": 0.061,
+   "heard": "Rồn nhà tôi rộng lắm, đứng đầu này gọi, chiều đầu kia mới thưa.",
+   "lipsync": {
+    "corr_open_energy": 0.786,
+    "closed_in_silence": 1.0,
+    "m_closed": 1.0,
+    "m_count": 4,
+    "mean_offset_ms": 17.1,
+    "vs_whisper_ms": 33.9
+   },
+   "take_seed": 10760700,
+   "speaker_nearest": {
+    "id": "HC-VOX-012",
+    "cosine": 0.493
+   },
+   "speaker_nearest_same_film": {
+    "id": "HC-VOX-012",
+    "cosine": 0.493
+   },
+   "pcm_sha256": "014fcac5db00ce3f547e7f7ae4501e0094693f7fade8622bb812d7cc3a58a86c",
+   "preview": "historical/previews/vox/HC-VOX-024.ogg",
+   "preview_sha256": "924bc1c4ca544cb0b0039c656f7a57a926bbb3a2cc832f9c3988af56e6a6e000",
+   "issues": [],
+   "auto": "đạt"
+  }
+ }
+}
