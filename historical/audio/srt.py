@@ -3,15 +3,15 @@
     write(cue_sheet, 'film.srt') -> danh sách vấn đề (rỗng là đạt)
     check(srt_text, duration=None) -> danh sách vấn đề
 
-Tối đa 2 dòng, 42 ký tự mỗi dòng, cố giữ 20 ký tự/giây, không chồng, cách nhau ít nhất 2 khung.
-Người nói ngoài hình đặt `"off": true` trong cue thoại; nhãn chỉ hiện khi đổi người.
+Tối đa 2 dòng, mỗi dòng dưới 42 ký tự, cố giữ 20 ký tự/giây, không chồng, cách nhau ít nhất 2 khung.
+Chỉ ghi lời, không ghi tên người nói, kể cả khi người nói ở ngoài hình.
 """
 import json
 import re
 import unicodedata
 from pathlib import Path
 
-WIDTH, LINES, CPS, SHORTEST, GAP = 42, 2, 20., 1., 2 / 24
+WIDTH, LINES, CPS, SHORTEST, GAP = 41, 2, 20., 1., 2 / 24
 WEAK = set('và của là mà thì với cho ở để những một các cái như trong khi nếu vì nhưng hay hoặc rồi không chưa đã'
            ' sẽ đang rất'.split())
 
@@ -37,9 +37,9 @@ def wrap(text):
     return best[1] if best else text
 
 
-def pieces(text, room):
+def pieces(text):
     """Chia lời thành các mẩu vừa một khung phụ đề, cắt ở dấu câu trước, rồi tới liên từ."""
-    limit = WIDTH * LINES - 4 - room
+    limit = WIDTH * LINES - 4
     out = []
     for sent in re.findall(r'[^.!?…]+[.!?…]+["”’]?|[^.!?…]+$', text):
         sent = sent.strip()
@@ -89,15 +89,12 @@ def _times(cue, parts, base):
 
 def entries(cue_sheet, base=Path('.')):
     """[(t0, t1, chữ)] đã giãn cho đủ đọc mà không chồng."""
-    rows, last = [], None
+    rows = []
     for cue in sorted(cue_sheet['dialogue'], key=lambda c: c['t']):
-        text, who = clean(cue['text']), cue.get('speaker')
-        label = f'{who.upper()}: ' if cue.get('off') and who and who != last else ''
-        last = who
-        parts = pieces(text, len(label))
+        parts = pieces(clean(cue['text']))
         marks = _times(cue, parts, base)
         for i, p in enumerate(parts):
-            rows.append([marks[i], marks[i + 1], (label if i == 0 else '') + p])
+            rows.append([marks[i], marks[i + 1], p])
     end = float(cue_sheet['duration'])
     out = []
     for i, (a, b, text) in enumerate(rows):

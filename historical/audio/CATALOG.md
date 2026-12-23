@@ -5,6 +5,8 @@ Số mã và nghĩa ở đây đã chốt. Trong cue sheet, `gain` = 0 là mức
 
 ## Tiếng động
 
+Lõi là HC-SFX-001 đến 054. HC-SFX-055 đến 063 là phần mở rộng, dùng được như nhau.
+
 | Mã | Tên | Dài | Lặp | Dùng khi nào |
 |---|---|---|---|---|
 | HC-SFX-001 | Mưa trên mái tôn | nền | có | lán thợ đêm mưa, nghe từ trong nhà |

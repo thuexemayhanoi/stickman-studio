@@ -20,15 +20,12 @@ from . import dsp
 SR = dsp.SR
 CACHE = Path(os.environ.get('HC_CACHE', registry.ROOT.parent / 'out/hc_cache')) / 'sfx'
 LONG = 90.
-TOOLS = ('sfx.py', 'foley.py', 'dsp.py', 'babble.py')
+TOOLS = b''.join(hashlib.sha256(Path(__file__).with_name(t).read_bytes()).digest() for t in ('foley.py', 'dsp.py', 'babble.py'))
 
 
 @lru_cache(maxsize=None)
 def _code(id):
-    h = hashlib.sha256(Path(registry.get(id).file).read_bytes())
-    for t in TOOLS:
-        h.update(Path(__file__).with_name(t).read_bytes())
-    return h.hexdigest()[:16]
+    return hashlib.sha256(Path(registry.get(id).file).read_bytes() + TOOLS).hexdigest()[:16]
 
 
 def render(id, sr=SR, seed=0, dur=None):
