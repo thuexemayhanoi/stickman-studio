@@ -119,10 +119,11 @@ def scene_for(a):
             s.d['cast']['a']['x'] = 700
             s.shot('AT', at=(960, 720, 2.1), dur=3., do=[(.2, 'a', 'move', 1300, dict(gait=a.id))])
             return s, [.6, 1., 1.4, 1.8]
+        s.d['cast']['a']['x'] -= sum(q[2] for q in a.meta.get('kem', ()) if q[1] == 'move') * 165      # đi kèm lệnh move: canh cho quãng đi nằm giữa khung
         d = clip.get('dur', 1.)
         frame = 'MCU' if clip['kind'] == 'face' else 'AT'
         cue = [] if clip['kind'] == 'base' else [(.0, 'a', 'emo' if clip['kind'] == 'face' else 'gesture', a.id)]
-        cue += [(t, 'a', *lenh) for t, *lenh in a.meta.get('kem', ())]      # lệnh đạo diễn luôn đi kèm mã này: kem=((giây, 'face', -1),)
+        cue += [(t, 'a', lenh[0], 960 + lenh[1] * 165, *lenh[2:]) if lenh[0] == 'move' else (t, 'a', *lenh) for t, *lenh in a.meta.get('kem', ())]      # lệnh đạo diễn luôn đi kèm mã này: kem=((giây, 'face', -1),); quãng 'move' ghi theo H
         for v, dx, dy, t0, t1 in a.meta.get('vfx', ()):      # hiệu ứng luôn đi kèm: (mã, lệch x, lệch y so với gót chân, từ giây, tới giây)
             s.vfx(v, 960 + dx, 880 + dy, t0=t0, t1=t1)
         s.shot(frame, on='a', at=(960, 720, 2.3), dur=max(1.2, d) + .4, do=cue)

@@ -11,7 +11,7 @@ Kênh tay:   n1 n2 tay gần, f1 f2 tay xa: n1 góc bắp tay từ phương thõ
 Kênh chân:  lnx lny lfx lfy vị trí bàn chân gần/xa; tnp tfp độ nhón (độ)
 Kênh mặt:   brow (−1 cau … +1 nhướn), wry (lệch hai mày: + mày gần nhướn, mày xa cau; miệng nhếch theo), sad (đầu mày trong nhấc lên 0..1), lid (0 nhắm, 1 thường, 1.3 trợn),
             smile (−1..1), mouth (hé 0..1), lookx looky (−1..1), tear (0..1)
-Kênh rời:   hn, hf: dáng bàn tay 'relax' 'open' 'fist' 'point' 'hold' 'flat'; v: khẩu hình khi nói
+Kênh rời:   hn, hf: dáng bàn tay 'relax' 'open' 'fist' 'point' 'hold' 'flat', 'so0'…'so5' giơ số ngón đếm được; v: khẩu hình khi nói
 
 build['tilt']: vai gần thấp hơn vai xa (vì đeo nặng), theo H.
 Nhân vật (spec) là dict: build, skin, sleeve, trouser, shoe, wear=[(lớp, hàm, tham số)], hair, gait, tics.
@@ -180,6 +180,8 @@ def draw_hand(g, S, ha, el, skin, form, far=False):
     ang = math.atan2(ha[1] - el[1], ha[0] - el[0])
     out = g.width * (.8 if not far else .7)
     with g.at(*ha, rot=math.degrees(ang), sy=S.f, scale=1.):
+        if form[:2] == 'so':
+            return draw_count(g, s, skin, int(form[2:]), out)
         if g.detail < .8 or form in ('fist', 'hold'):
             g.ellipse(s * .35, 0, s * .98, s * .86, skin, width=out)
             if g.detail >= .8:
@@ -197,6 +199,25 @@ def draw_hand(g, S, ha, el, skin, form, far=False):
             g.limb([(s * .1, -s * .45), (s * .55, -s * .95), (s * .95, -s * 1.0)], s * .42, s * .32, skin, shade_k=0)
             g.ellipse(s * .3, 0, s * .78, s * .74, skin, width=out)
             g.ellipse(s * .5, 0, s * .52, s * .58, skin, outline=False, shade_k=0)
+
+
+def draw_count(g, s, skin, n, out):
+    """Bàn tay giơ số 'so0'…'so5': n ngón duỗi dài và xòe để đếm được từ cỡ trung, ngón còn lại gập thành khớp trên lòng bàn tay. Gập lần lượt từ ngón cái về ngón út."""
+    len_, day = (2.35, 2.65, 2.45, 1.95), s * (.62 if g.detail >= .8 else .78)
+    for i, a in enumerate((-24, -8, 9, 27)):
+        dem = i < n if n < 5 else True
+        x0, y0, a = s * .8, s * (-.66 + .44 * i), math.radians(a)
+        if dem:
+            g.limb([(x0, y0), (x0 + s * len_[i] * .5 * math.cos(a), y0 + s * len_[i] * .5 * math.sin(a)), (x0 + s * len_[i] * math.cos(a), y0 + s * len_[i] * math.sin(a))], day, day * .84, skin, shade_k=0)
+    g.ellipse(s * .45, 0, s * 1.02, s * .98, skin, width=out)
+    if n == 5:
+        g.limb([(s * .2, -s * .5), (s * .7, -s * 1.35), (s * 1.35, -s * 1.95)], day * 1.05, day * .85, skin, shade_k=0)
+        g.ellipse(s * .5, 0, s * .8, s * .78, skin, outline=False, shade_k=0)
+    elif g.detail >= .8:                                  # ngón gập: vạch khớp, ngón cái chặn ngang
+        for i in range(n, 4):
+            y0 = s * (-.60 + .40 * i)
+            g.line([(s * .75, y0), (s * 1.36, y0)], out * .6, shade(skin, -.45))
+        g.limb([(s * .1, -s * .55), (s * .7, -s * .35), (s * .95, s * .15)], day * .8, day * .7, skin, shade_k=0)
 
 
 def draw_leg(g, S, spec, side):
