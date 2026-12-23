@@ -440,6 +440,10 @@ def lit_group(g, box, h, chest, paint_fn):
 
 def ground_shadow(g, S, strength=.34):
     lo, hi = sorted((S.pts['an_n'][0], S.pts['an_f'][0]))
+    for q in ('pelvis', 'kn_n', 'kn_f'):            # ngồi đất, quỳ: hông và gối chạm sàn cũng đổ bóng
+        x, y = S.pts[q]
+        k = clamp(1.25 - (S.y - y) / (S.h * .16))
+        lo, hi = lerp(lo, min(lo, x), k), lerp(hi, max(hi, x), k)
     lift = clamp((S.y - max(S.pts['to_n'][1], S.pts['to_f'][1])) / (S.h * .3))
     g.c.save()
     g.c.translate((lo + hi) / 2 - g.light.dx * S.h * .05, S.y + S.h * .012)

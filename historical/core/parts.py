@@ -132,6 +132,14 @@ def patch(g, S, c='#8a7a5c', u=.4, v=.02, s=.018):
     if g.detail < .3:
         return
     x, y = S.trunk(u, v)
+    if u < 0:       # vá trên tà áo: đi theo đùi, ngồi hay quỳ vẫn nằm trong vạt
+        hip, kn = S.pts['pelvis'], max(S.pts['kn_n'], S.pts['kn_f'], key=lambda q: q[0] * S.f)
+        down = math.dist((x, y), hip)
+        dx, dy = kn[0] - hip[0], kn[1] - hip[1]
+        reach = math.hypot(dx, dy) or 1.
+        bent = clamp(1.6 - 2. * dy / reach)         # đứng: giữ đúng chỗ cũ; đùi càng ngang càng bám theo đùi
+        k = min(down, reach * .7) / reach
+        x, y = lerp(x, hip[0] + dx * k, bent), lerp(y, hip[1] + dy * k, bent)
     d = s * S.h
     g.rect(x - d, y - d, 2 * d, 2 * d, c, outline=shade(c, -.55), r=1.5, width=g.width * .5, shade_k=0)
 

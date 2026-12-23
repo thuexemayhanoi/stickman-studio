@@ -403,7 +403,7 @@ class Actor:
         if wait is None:
             return None
         lock = 1. if t0 < 0 else ease((t - t0 - wait) / .4)
-        ear, rot = S.face(-72., 3.)[0], S.roll - 103. * S.f
+        ear, rot = S.face(-84., 2.)[0], S.roll - 103. * S.f
         u = S.f * math.cos(math.radians(rot)), S.f * math.sin(math.radians(rot))        # từ ống nói lên loa tai
         return (ear[0] - 36 * u[0], ear[1] - 36 * u[1]), rot, lock
 

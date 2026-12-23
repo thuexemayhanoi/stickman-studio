@@ -126,11 +126,11 @@ def ngoi_ngu():
                hands=dict(hn='relax', hf='relax'))
 
 
-@asset('HC-MOT-013', 'Đứng áp ống nghe vào tai', era='ALL', basis='dáng nghe điện thoại dây')
+@asset('HC-MOT-013', 'Đứng áp ống nghe vào tai', era='ALL', basis='dáng nghe điện thoại dây lâu: tay kia ôm khuỷu tay cầm máy')
 def dung_nghe():
-    return nen(7.6, dict(lean=5, bend=8, neck=6, head=8, roll=-.2, nw=1., nk=.36, nx=.022, ny=.800, f1=-8, f2=92, lnx=-.050, lfx=.040, rx=.006, looky=-.15),
-               (2., dict(bend=-2.2, shrug=.12)), (2.9, dict(head=3, ny=-.004)), (3.8, dict(rx=.010, f2=8)), (4.6, dict(bend=1.4)),
-               (5.5, dict(head=-2, f1=-4, f2=-6)), (6.4, dict(rx=0., roll=.08)), hands=dict(hn='hold', hf='relax'))
+    return nen(7.6, dict(lean=5, bend=8, neck=6, head=8, roll=-.2, nw=1., nk=.36, nx=.022, ny=.800, fw=1., fx=.074, fy=.590, lnx=-.050, lfx=.040, rx=.006, looky=-.15),
+               (2., dict(bend=-2.2, shrug=.12)), (2.9, dict(head=3, ny=-.004)), (3.8, dict(rx=.010, fy=.008)), (4.6, dict(bend=1.4)),
+               (5.5, dict(head=-2, fx=-.006, fy=-.004)), (6.4, dict(rx=0., roll=.08)), hands=dict(hn='hold', hf='flat'))
 
 
 @asset('HC-MOT-014', 'Đứng tựa vai vào cột, chân bắt chéo', era='ALL', basis='dáng đứng tựa nghỉ')

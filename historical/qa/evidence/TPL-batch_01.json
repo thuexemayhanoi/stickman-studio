@@ -27,7 +27,7 @@
    "contrast": 25.4,
    "change": 14.6,
    "notes": [],
-   "seconds": 8.72,
+   "seconds": 5.91,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -60,7 +60,7 @@
    "contrast": 46.6,
    "change": 25.34,
    "notes": [],
-   "seconds": 5.03,
+   "seconds": 4.12,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -87,11 +87,11 @@
     "HC-PRP-026"
    ],
    "preview": "historical/previews/tpl/HC-TPL-003.webp",
-   "preview_sha256": "c86a855d49dd677abe71640d08736dbc030e260564df7c8b003d6822137bdb00",
+   "preview_sha256": "28abf29787f623caf0d035f81a1d6896fe61f935ea6da44079861165725ac21f",
    "contrast": 20.9,
-   "change": 4.81,
+   "change": 4.78,
    "notes": [],
-   "seconds": 3.47,
+   "seconds": 2.53,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -130,7 +130,7 @@
    "contrast": 25.3,
    "change": 17.95,
    "notes": [],
-   "seconds": 4.77,
+   "seconds": 3.97,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -156,7 +156,7 @@
    "contrast": 21.2,
    "change": 0.94,
    "notes": [],
-   "seconds": 1.89,
+   "seconds": 1.63,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -195,7 +195,7 @@
    "contrast": 31.8,
    "change": 23.61,
    "notes": [],
-   "seconds": 4.02,
+   "seconds": 3.09,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -219,7 +219,7 @@
    "contrast": 41.9,
    "change": 16.98,
    "notes": [],
-   "seconds": 2.1,
+   "seconds": 1.19,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -249,7 +249,7 @@
    "contrast": 28.3,
    "change": 10.35,
    "notes": [],
-   "seconds": 4.12,
+   "seconds": 3.96,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -281,7 +281,7 @@
    "contrast": 27.1,
    "change": 14.78,
    "notes": [],
-   "seconds": 3.96,
+   "seconds": 3.39,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -321,11 +321,11 @@
     "HC-VFX-016"
    ],
    "preview": "historical/previews/tpl/HC-TPL-010.webp",
-   "preview_sha256": "53f613ce4620386088bb10d050c7aa949b17923f85c70941ad865b83c596df2a",
+   "preview_sha256": "b8d25acfdd9da84a3e14128d9344b1a6b070d245b05b4432cf8635bbad93931c",
    "contrast": 23.9,
-   "change": 10.38,
+   "change": 10.37,
    "notes": [],
-   "seconds": 2.6,
+   "seconds": 2.57,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -350,11 +350,11 @@
     "HC-MOT-005"
    ],
    "preview": "historical/previews/tpl/HC-TPL-011.webp",
-   "preview_sha256": "0b6ff5c4178944c0dd602bec35f238507434017077a34d44f8e4edf63e069ae8",
+   "preview_sha256": "8a5e531a973590310af37e8fa1e292d9c8afdf44601ea00de3ed3b2a6e901dcb",
    "contrast": 36.7,
-   "change": 19.64,
+   "change": 19.63,
    "notes": [],
-   "seconds": 5.63,
+   "seconds": 5.29,
    "technical": "PASS",
    "human_visual_score": null
   },
@@ -381,7 +381,7 @@
    "contrast": 38.3,
    "change": 15.43,
    "notes": [],
-   "seconds": 4.05,
+   "seconds": 3.87,
    "technical": "PASS",
    "human_visual_score": null
   }
