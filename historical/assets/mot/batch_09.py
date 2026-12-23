@@ -178,7 +178,7 @@ def phay_tay():
 @asset('HC-MOT-206', 'Vỗ túi tìm chìa khóa', era='ALL', who='HC-CHR-034', base='HC-MOT-010', vo=(.55, 1.05, 1.55, 2.10), thay=3.55,
        basis='mất chìa khóa: vỗ ngực, vỗ hai hông, vỗ túi sau, càng lúc càng nhanh, đứng lặng, rồi nhận ra nó vẫn trên tay từ đầu')
 def vo_tui():
-    return cu(5.4, k(0, DUNG, Nv(-.010, -.240, 0, 'relax'), Fv(.110, -.190, 0, 'fist'), nb=-1), k(.42, N(.180, .655, h='flat'), looky=-.4, lookx=.2), k(.55, N(.100, .628), head=6), k(.68, N(.160, .640)), k(.80, N(.098, .622), breath=.6),
+    return cu(5.4, k(0, DUNG, Nv(-.010, -.240, 0, 'relax', -1), Fv(.110, -.190, 0, 'fist'), nb=-1), k(.42, N(.180, .655, h='flat'), looky=-.4, lookx=.2), k(.55, N(.100, .628), head=6), k(.68, N(.160, .640)), k(.80, N(.098, .622), breath=.6),
               k(1.05, N(.030, .478, h='flat'), F(.130, .480, h='fist'), brow=.3, bend=8), k(1.18, N(.060, .490), F(.165, .495)), k(1.30, N(.030, .476), F(.130, .478)), k(1.55, N(-.090, .462, h='flat'), yaw=-.10, lookx=-.5, looky=-.6, roll=.2, lean=0, lid=1.2), k(1.68, N(-.125, .470)), k(1.80, N(-.088, .458)),
               k(1.98, N(.110, .635), yaw=.35, lookx=.2, roll=0), k(2.10, N(.030, .480)), k(2.22, N(-.088, .460)), k(2.34, N(.105, .630), brow=.7, shrug=.5), k(2.50, N(.050, .520, h='open'), F(.165, .520), lean=-3, head=-5, looky=.4, breath=1.4), k(2.95, lookx=.6),
               k(3.25, F(.270, .640, h='fist'), lookx=.5, looky=-.1, head=3), k(3.55, lid=1.4, brow=1., head=0, mouth=.1), k(3.75, F(.275, .655)), k(3.88, F(.270, .630)), k(4.00, F(.275, .655)), k(4.25, lid=.15, breath=-1.3, shrug=-.3, mouth=0, brow=.2, head=9), k(4.8, smile=.45, lid=.7, wry=.3), fade=.25, tre=.55)
