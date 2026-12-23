@@ -948,7 +948,7 @@ def film():
 
 THUMB = dict(scene='S1', at=14., text='I MADE|HIM UP', side='left', zoom=1.2, dx=300, dy=0)
 SEO = dict(
-    title='She Invented a Kind Stranger. Then He Got Off the Ferry | WW3',
+    title='She Invented a Kind Stranger. Then He Got Off the Ferry | WW3 Fiction',
     alt_titles=["Mr. Penny's Book | A Fictional World War 3 Story", 'The Town That Lived on a Man Who Never Existed | Animated Film'],
     description="""A fictional World War 3 story: a small harbour town is cut off by a war, the money has stopped working, and everybody is hiding food from everybody else. So the schoolteacher hangs up an old book on the school door and tells a lie.
 
