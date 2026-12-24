@@ -1,10 +1,12 @@
 """Costumes redrawn for one English film, so the shared library characters keep their code and their receipts."""
+import math
+
 from ..assets.chr import batch_04 as B
 from ..core import registry
 from ..core.draw import shade
 from ..core.registry import asset
 
-MERCHANT, SHEET, CLOAK = 'HC-CHR-906', 'HC-PRP-909', 'HC-PRP-910'
+MERCHANT, SHEET, CLOAK, SCARF_END = 'HC-CHR-906', 'HC-PRP-909', 'HC-PRP-910', 'HC-PRP-922'
 
 
 def _case(g, S, c='#8a5a36', u=.40, v=.050):
@@ -49,3 +51,15 @@ def sheet(g, half=0):
 @asset(CLOAK, 'Cloth lying over the shoulders of someone seated', era='ALL', basis='HC-PRP-012, the coat alone', w=110, h=160)
 def cloak(g):
     registry.get('HC-PRP-012').fn(g, ao='khoac')
+
+
+@asset(SCARF_END, 'End of a neck scarf pulled forward and twisted in the hand', era='MED', basis='generic cotton scarf, drawn for the film One More Day', w=60, h=110)
+def scarf_end(g, c='#b98a55', k=1.):
+    """Held in the hand: the cloth runs up towards the neck and its loose end turns below the fist."""
+    g.c.scale(k, k)
+    q = 7 * math.sin(g.t * 5.2)
+    g.limb([(0, 0), (-10, -22), (-24, -40)], 13, 18, c)
+    for i in range(3):
+        g.line([(-4 - 7 * i, -10 - 13 * i), (-14 - 7 * i, -14 - 13 * i)], 2.4, shade(c, -.4))
+    g.limb([(0, 2), (q * .5, 20), (q, 38)], 14, 24, c)
+    g.line([(q - 9, 46), (q + 9, 46)], 3, shade(c, .3))

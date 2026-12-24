@@ -1,0 +1,108 @@
+{
+ "film": "EN-MED-05",
+ "mp4_sha256": "4d635b18df7a3717f595376f088288a56a4f177709821da315f7a5e749510960",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 15,
+  "dien_xuat": 9,
+  "nhan_vat": 8,
+  "boi_canh": 11,
+  "dien_thoai": 7,
+  "loi": 9,
+  "am": 8,
+  "lich_su": 8
+ },
+ "total": 75,
+ "blockers": [
+  "653–685 s (cận cảnh 668,3–671,3 s và 674,2–678,7 s): vật xuyên người thấy rõ, hai bàn chân người múc nước nằm bên trong túi nước uống"
+ ],
+ "findings": [
+  {
+   "t": 653.0,
+   "level": "nặng",
+   "what": "LỖI CHẶN. Người múc nước ở hàng đầu có hai bàn chân nằm bên trong túi nước, ngang miệng túi; đáy túi còn thấp hơn chân mọi người xung quanh. Thấy ở toàn cảnh 653–685 s và rất rõ ở cận cảnh 668,3–671,3 s và 674,2–678,7 s, đúng lúc cô mời \"Good morning, sir. Water?\". Người xem thấy cô đứng trong nước uống."
+  },
+  {
+   "t": 116.0,
+   "level": "nặng",
+   "what": "Musa ngồi ngay trong bếp lửa: bàn chân, vạt áo và gậy đè lên đá bếp và than, lửa sát người (116–144 s, lặp lại ở 183–219 s). Bako ở 186,5 s cũng gác chân lên đá bếp. Lớp vẽ chồng chứ không cắt xuyên nên không ghi là lỗi chặn, nhưng nhìn ra ngay."
+  },
+  {
+   "t": 292.8,
+   "level": "nặng",
+   "what": "Lời kể nói Zina xoắn đầu khăn và Bako để ý chiếc khăn, là manh mối chính của cú lật. Hình 283–298 s không có động tác này: tay cô buông, sau đó máy quay Bako còn Zina bị cắt mất đầu ở góc trên phải."
+  },
+  {
+   "t": 436.0,
+   "level": "vừa",
+   "what": "Bát nước cuối cùng treo trước mặt Zina rồi ông già (436–441 s), che miệng và một mắt; bàn tay nắm chỉ chạm mép đáy, không đỡ. Trông gần như lơ lửng. Lời gọi là nắp bầu nhưng hình là chậu gỗ to."
+  },
+  {
+   "t": 426.4,
+   "level": "vừa",
+   "what": "Lời nói nước đi hết một vòng tròn, hình chỉ có năm người ngồi một hàng thẳng; thiếu Omar và phần lớn mười hai người."
+  },
+  {
+   "t": 1.0,
+   "level": "vừa",
+   "what": "24 giây mở đầu là một toàn cảnh gần như đứng yên. Lời giới thiệu người dẫn đường mù nhưng không cho thấy ông; tới 81 s ông mới xuất hiện. Móc mở phim yếu về hình."
+  },
+  {
+   "t": 812.4,
+   "level": "vừa",
+   "what": "Lời nói đoàn mới đi và Tariq đi cuối đoàn, nhưng cả người lẫn lạc đà đứng tại chỗ (812–847 s). Trong các khung đã xem không có cảnh đoàn lạc đà đang đi qua sa mạc, nên mười đêm đường ít cảm giác di chuyển."
+  },
+  {
+   "t": 338.5,
+   "level": "vừa",
+   "what": "Lời nói thấy hồ nước, hình là dãy nhà và cây cọ xám răng cưa treo trước cồn cát; dải ảo ảnh phủ lên mặt Tariq (khoảng 337–342 s). Khó hiểu là hồ."
+  },
+  {
+   "t": 504.5,
+   "level": "vừa",
+   "what": "Mở cảnh đêm thứ chín, Musa đứng đúng chỗ đống lửa, lửa đè lên vạt áo và giày tới khoảng 506,5 s. Chữ \"The ninth night\" nằm trên đám người ngủ, khó đọc trên điện thoại."
+  },
+  {
+   "t": 541.0,
+   "level": "vừa",
+   "what": "Lúc cả đoàn kiệt sức, một người vẫn ngồi đội rổ đầy khối trắng trên đầu (538–545 s), trái với tình cảnh; những người nằm ngủ ở 356 s và 505–536 s chồng thành đống, khó tách tay chân từng người."
+  },
+  {
+   "t": 136.5,
+   "level": "vừa",
+   "what": "Tariq bị cắt ngang đầu trong khung hai người khi đang đối đáp (khoảng 135–140 s); Bako bị cắt mắt ở 49–53 s. Ở 133–139 s bát nước còn vẽ dính vào ví giấy trên cùng một bàn tay."
+  },
+  {
+   "t": 60.0,
+   "level": "vừa",
+   "what": "Diễn xuất lặp: Tariq kẹp ví giấy trước ngực ở hầu hết các cảnh, kể cả khi sắp chết khát, khi mời mọi người uống nước (344 s) và sau khi đã xé giấy (601 s). Nhiều câu thoại chỉ có đầu và miệng cử động."
+  },
+  {
+   "t": 679.6,
+   "level": "nhẹ",
+   "what": "Lời nói cậu bé hắt hơi nhưng khung vẫn là đám đông rộng, không thấy ai hắt hơi. Con gà trống ở 641 s cũng chỉ có trong lời."
+  },
+  {
+   "t": 576.0,
+   "level": "nhẹ",
+   "what": "Tấm vải của Bako xuất hiện đột ngột ở cảnh này, trước đó anh để trần vai; vẽ như một ống tay áo cứng, chưa giống khăn choàng."
+  },
+  {
+   "t": 815.0,
+   "level": "nhẹ",
+   "what": "Người lái buôn mới mặc áo chẽn xanh và mũ chóp đỏ vành rộng, không hợp thương nhân Sahara thế kỷ 14. Lời khen áo rất tốt của Tariq nhưng ông vẫn mặc bộ cũ."
+  },
+  {
+   "t": 26.5,
+   "level": "nhẹ",
+   "what": "Chú thích địa điểm và ngày cỡ nhỏ, tương phản thấp trên cát (26–30 s, 299–303 s, 328–332 s); dòng cuối phim ở 841–847 s đè lên chân nhân vật. Chính tả đúng."
+  },
+  {
+   "t": 0.0,
+   "level": "nhẹ",
+   "what": "Ảnh thumbnail: chữ đọc rõ, nhưng tay áo Musa thành một mảng nhọn khó hiểu trước ngực và chữ O chạm mép khăn."
+  }
+ ],
+ "method": "Tự tính sha256 của MP4. Đọc trọn SRT, xem 170 khung cách nhau 5 giây (rộng 640 px), rồi trích thêm khung dày và khung lớn quanh các chỗ nghi vấn; xem thumbnail và tệp mô tả. Không xem phim chạy liên tục nên chuyển động được suy từ các khung liền nhau. Không nghe được: mục âm chấm theo số đo máy (−15,0 LUFS, đỉnh −1,7 dBTP, lời cao hơn nhạc trung vị 17,5 dB, thấp nhất 13,9 dB) và SRT; mục lời theo CER trung bình 0,006 và khẩu hình 129/132 câu trong ±2 khung. Độ khớp của từng tiếng động với hành động và độ phân biệt giọng chưa được kiểm bằng tai. Mục lịch sử chấm theo hiểu biết chung và nguồn ghi trong mô tả, không tra lại nguồn. Không đọc kịch bản, mã, hồ sơ bàn giao hay phiếu chấm khác."
+}
