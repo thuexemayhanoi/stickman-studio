@@ -31,3 +31,4 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 25 | CQ-05 | 1,000 Pieces of Gold for One Mistake. Nobody Said a Word | 13:05 | 17/17 | `7ea345f7287bdf8d…` | 2026-12-24 | 2026-12-24 |
 | 26 | WW1-07 | The Prisoner Wrote Him 117 Letters. He Said He Couldn't Read. | 13:21 | 17/17 | `4e89802eb41e5f6f…` | 2026-12-24 | 2026-12-24 |
 | 27 | WW2-06 | She Told the Class to Burn Her Log First. Nobody Did. Norway, 1942 | 13:39 | 17/17 | `3158cf773bc03070…` | 2026-12-24 | 2026-12-24 |
+| 28 | MED-06 | Why Did They Seal 50,000 Papers in a Cave? Three Answers | 13:26 | 17/17 | `f0a0086fd964488e…` | 2026-12-24 | 2026-12-24 |

@@ -51,7 +51,7 @@ def s1():
     s.shot('WS', at=(1190, 660, 1.5), lines=[('FINDER', 'It is hollow. There is a room back there.', dict(wait=.3, space='store'))], sfx=[('L0e+.2', ROCKS, 0)], post=.5)
     s.shot('WS', at=(960, 560, 1.), cam=PULL, lines=[('KE', 'In 1900, a man who looked after some old caves in the Chinese desert found this. Fifty thousand pieces of paper, walled in for nine hundred years.', dict(wait=.4)),
                                                     ('KE', 'And on the inside of the wall, a small handprint.', dict(wait=.5))], post=.5)
-    s.shot('WS', at=(1190, 700, 1.7), lines=[('KE', 'Who closes up a room like that? And why? There are three answers. You are going to get all three.', dict(wait=.3))], post=4.2)
+    s.shot('WS', at=(1190, 700, 1.7), cam=PUSH, lines=[('KE', 'Who closes up a room like that? And why? There are three answers. You are going to get all three.', dict(wait=.3))], post=4.2)
     s.card('THE HAND IN THE WALL', 'Dunhuang, on the Silk Road, about the year 1006', 'E-4.2', 'E')
     s.music(THREE, -4, t0='S2', fade_in=1.5)
     return s.cut('sand')
@@ -456,7 +456,7 @@ def film():
                 chapters=[('A hollow wall', 'S1'), ('The first answer', 'S2'), ('A book for a cow', 'S5'), ('What came out of the dust', 'S8'), ('The second answer', 'S10'), ('Who died?', 'S13'), ('The third answer', 'S18'), ('Too much paper', 'S21'), ('Which one is true?', 'S25')])
 
 
-THUMB = dict(scene='S7', at=10., text='WHO SEALED|THIS?', side='right', zoom=1.15, dx=-140, dy=0)
+THUMB = dict(scene='S7', at=10., text='WHO SEALED|THIS?', side='right', zoom=1.15, dx=-190, dy=0)
 
 SEO = dict(
     title='Why Did They Seal 50,000 Papers in a Cave? Three Answers',
