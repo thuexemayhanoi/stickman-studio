@@ -485,7 +485,7 @@ def film():
                 chapters=[('Warm snow', 'S1'), ('Choosing by thumb', 'S5'), ('A book that smells of mutton', 'S7'), ('Three cooks in a margin', 'S9'), ('What the candle says', 'S11'), ('Why books get heavier', 'S13'), ('The guard post', 'S15'), ('One book left to burn', 'S16'), ('A library with no roof', 'S18'), ('The last cover', 'S20')])
 
 
-THUMB = dict(scene='S5', at=34., text='HE CAN’T|READ IT', side='right', zoom=1.08, dx=-70, dy=-20)
+THUMB = dict(scene='S5', at=34., text='HE CAN’T|READ IT', side='right', zoom=1.08, dx=-260, dy=-20)
 
 SEO = dict(
     title='He Could Not Read. He Had One Night to Save the Books of Baghdad',

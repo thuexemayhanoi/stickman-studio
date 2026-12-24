@@ -304,7 +304,7 @@ def build(film_id, jobs=4, stage='all', only=None, draft=False, asr=True):
     master = folder / f'{film_id}.mp4'
     tongue, credit = ('eng', 'AI-generated voices (Kokoro TTS).') if film.lang == 'en' else ('vie', 'Giọng đọc do máy tạo (VieNeu-TTS v3 Turbo).')
     run(['ffmpeg', '-v', 'error', '-y', '-i', str(silent), '-i', str(mixed['mix']), '-i', str(folder / f'{film_id}.srt'), '-map', '0:v', '-map', '1:a', '-map', '2:s',
-         '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-c:s', 'mov_text', '-metadata:s:s:0', f'language={tongue}', '-metadata:s:a:0', f'language={tongue}', '-disposition:s:0', '0',
+         '-c:v', 'copy', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-c:s', 'mov_text', '-metadata:s:s:0', f'language={tongue}', '-metadata:s:a:0', f'language={tongue}', '-disposition:s:0', '0',
          '-metadata', f'title={film.title}', '-metadata', 'comment=' + ' '.join(q for q in (credit, film.notice) if q), '-movflags', '+faststart', str(master)])
     silent.unlink()
     lap('xong')
