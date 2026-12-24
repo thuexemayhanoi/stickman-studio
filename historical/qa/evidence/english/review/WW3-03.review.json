@@ -1,0 +1,126 @@
+{
+  "film": "WW3-03",
+  "mp4_sha256": "a84a244c8717032ca5c0dc86f85e9a043e346a4cf4c610e609b9e0df113c5d0f",
+  "reviewer": "tác nhân QA độc lập",
+  "reviewer_kind": "agent",
+  "scores": {
+    "ke_chuyen": 16,
+    "dien_xuat": 8,
+    "nhan_vat": 8,
+    "boi_canh": 11,
+    "dien_thoai": 7,
+    "loi": 8,
+    "am": 8,
+    "lich_su": 8
+  },
+  "total": 74,
+  "blockers": [],
+  "findings": [
+    {
+      "t": 8,
+      "level": "vừa",
+      "what": "Dãy ba ổ cắm đánh số là manh mối nhưng chỉ có ở một số cảnh của cùng căn phòng (132–157, 629–675); ở 0–35 và 510–512 chỉ có một ổ nhỏ sát sàn."
+    },
+    {
+      "t": 71,
+      "level": "vừa",
+      "what": "Trang nhật ký đã hiện sẵn dòng '02:15 Correction. False alarm.' trước khi lời kể nói sổ không ghi dòng nào, làm lộ và yếu nhịp hé lộ (71–78)."
+    },
+    {
+      "t": 125.7,
+      "level": "nặng",
+      "what": "Lời kể nói dưới ghế của bà Bly một chiếc giày đang cọ sàn, nhưng hình cho bà đứng cầm cây lau, không có ghế. Khoảng 130 cây lau vung ngang mặt bà."
+    },
+    {
+      "t": 164.5,
+      "level": "vừa",
+      "what": "Lời thoại nói về máy đánh bóng sàn nhưng hình chỉ có cây lau, và cây lau luôn được cầm ngược, đầu lau lên trên."
+    },
+    {
+      "t": 184,
+      "level": "nặng",
+      "what": "Lời kể nói bà Thorne rót cho bà Bly cốc nước: không có cốc, không có động tác rót. Bà Thorne ngồi yên, còn ông Sterne ở mép khung há miệng bất động khoảng 6 giây (183–189)."
+    },
+    {
+      "t": 209,
+      "level": "vừa",
+      "what": "Diễn xuất lặp tư thế: Finch giữ hai nắm tay đưa ra trước ở hầu hết các cảnh (191–220, 510–519, 570–627, 641–675, 829–870); Sterne luôn khoanh tay cầm bút."
+    },
+    {
+      "t": 237.5,
+      "level": "vừa",
+      "what": "Cú đổ cháo, hành động then chốt, bị cắt bỏ: khay và bát biến mất giữa hai khung, tay Finch trống. Lần dựng lại ở 640.4–640.8 cũng nhảy qua khoảnh khắc đổ."
+    },
+    {
+      "t": 284.5,
+      "level": "nặng",
+      "what": "Cận cảnh đồng hồ (284.5–293, lặp lại 706–712 và 732–737): cẳng tay kết thúc bằng một đầu tròn, không có ngón hay ngón cái, trông như một ngón tay khổng lồ; hai mẩu dây da không ôm cổ tay. Sát ranh giới lỗi chặn 'tay biến mất'; tôi không xếp là chặn vì đây là bàn tay vẽ sai, bị cắt một phần ở mép khung, không phải tay đang có rồi mất. Người chấm nên tự xem lại chỗ này."
+    },
+    {
+      "t": 313,
+      "level": "nhẹ",
+      "what": "Ngón tay ở cận cảnh vẽ như que xương viền đen, trông như bộ xương (tay cầm bút của Sterne 313–319; cũng ở 84–88, 528–549)."
+    },
+    {
+      "t": 332,
+      "level": "vừa",
+      "what": "Nora nghe giọng nói mà tai nghe vẫn ở cổ, không thấy máy thu; khoảng 15 giây cận mặt gần như tĩnh (332–347)."
+    },
+    {
+      "t": 368,
+      "level": "vừa",
+      "what": "Bánh quy nhảy từ tay này sang tay kia (368–373), không ai bẻ; đoạn đại úy ăn từng mẩu vụn 'như mệnh lệnh' (377–388) không có vụn, tay trống."
+    },
+    {
+      "t": 412,
+      "level": "vừa",
+      "what": "Nhịp gõ ngón tay của Owen (412–422) là manh mối mật mã nhưng gần như không thấy ở cỡ trung, không có cận cảnh tay."
+    },
+    {
+      "t": 456,
+      "level": "nhẹ",
+      "what": "Chùm chìa đã nằm trên bàn trước khi lời kể nói đại úy đặt xuống; hình chìa như một khối vàng chảy."
+    },
+    {
+      "t": 489,
+      "level": "vừa",
+      "what": "Chữ định cảnh 'The washroom of Station Six' đè lên chùm chìa (489–491), 'The capital, the same night' đè lên váy Thorne (722–724)."
+    },
+    {
+      "t": 493,
+      "level": "vừa",
+      "what": "Đại úy soi gương nhưng gương trống, không có hình phản chiếu (493–502)."
+    },
+    {
+      "t": 503,
+      "level": "vừa",
+      "what": "Chìa khóa thiếu nhất quán: đại úy cất một chìa rất to trong khi chùm chìa vẫn ở thắt lưng (503–508), chùm mất ở 510–512, rồi có lại trong cùng đêm ở 631–692. Làm rối manh mối chìa khóa. Ở 490 chìa to dính ở hông, không rõ là đang cầm."
+    },
+    {
+      "t": 567,
+      "level": "nặng",
+      "what": "Năm ghế đỏ mà các nhân chứng đang ngồi (550–570) biến mất qua cú cắt; từ khoảng 570.5 mọi người đứng và phòng không còn ghế đó đến 759."
+    },
+    {
+      "t": 629,
+      "level": "vừa",
+      "what": "Khoảng 38 giây một cảnh toàn, nhân vật nhỏ, đúng lúc giải thích lời giải (629–667): khó đọc trên điện thoại. Cảnh mở 16–35 cũng gần như tĩnh khoảng 20 giây."
+    },
+    {
+      "t": 698,
+      "level": "nặng",
+      "what": "Lời kể nói ông Sterne đi ra và bà Thorne với tay tắt băng: Sterne đã vắng sẵn, Thorne không cử động tay, không thấy băng tắt. Đây là bước ngoặt của cảnh. Người thợ sửa (598–628) cũng biến mất mà không có cảnh rời đi."
+    },
+    {
+      "t": 829,
+      "level": "vừa",
+      "what": "'One year later' (829–831) và dòng 'Entirely fictional. AI-generated voices.' (865.5–870) là chữ mảnh, nhạt trên sàn ca rô sáng, khó đọc ở bề ngang điện thoại. Từ 'fictional' chỉ hiện ở cuối phim; đầu phim (16–20) nhãn là 'A place that does not exist. A war that did not start.'"
+    },
+    {
+      "t": 829,
+      "level": "nhẹ",
+      "what": "Bàn cháo cuối phim: phần lớn nhân vật như đứng sau bàn trong khi thoại nói đang ngồi; Finch đứng ngoài bàn suốt cảnh (829–870)."
+    }
+  ],
+  "method": "Tự tính sha256 của MP4. Đọc toàn bộ SRT (259 dòng). Xem toàn phim bằng khung trích mỗi khoảng 5 giây, phần lớn thời lượng xem thêm ở 0.5–4 khung/giây, và ảnh lớn ở các chỗ nghi vấn; không xem phát liên tục nên lỗi chỉ kéo dài vài khung có thể bị sót. Xem thumbnail. Không đọc kịch bản, mã nguồn, lịch sử git hay bài chấm trước. Tôi KHÔNG nghe được: mục 'am' và phần giọng của 'loi' chấm từ số đo kỹ thuật và SRT, chưa ai xác nhận bằng tai trong bài chấm này: -15.0 LUFS, đỉnh thật -1.6 dBTP, lời trên nhạc trung vị 18.2 dB (thấp nhất 14.0), CER trung bình 0.013 trên 180 câu, khớp môi 123/124 câu trong ±2 khung (ngoại lệ S27.06.0 lệch 5 khung). Điểm này là điểm tác nhân, không phải điểm người xem. Không thấy lỗi chặn: không máu me, không hướng dẫn vũ khí, không lỗi chính tả trên hình, có nhãn giả tưởng ở đầu và cuối phim."
+}

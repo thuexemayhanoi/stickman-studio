@@ -1,10 +1,11 @@
 """One More Day. English film from historical/films/MED-05.film.txt. A blind guide who has never lost anybody gets a salt caravan lost, and the dune behind the camp never changes."""
+from ..costumes import CLOAK, MERCHANT, SHEET
 from ..kit import CRANE_UP, PULL, PUSH, SLIDE, Sc, film as make
 from .med_01 import dress
 
-MUSA, MINER, TARIQ, OMAR, BUYER = 'HC-CHR-073', 'HC-CHR-074', 'HC-CHR-075', 'HC-CHR-160', 'HC-CHR-078'
+MUSA, MINER, TARIQ, OMAR, BUYER = 'HC-CHR-073', 'HC-CHR-074', MERCHANT, 'HC-CHR-160', 'HC-CHR-078'
 V = dict(MUSA='EN-13', ZINA='EN-30', TARIQ='EN-05', BAKO='EN-02', OMAR='EN-15', OLD='EN-14', MAN='EN-09', WOMAN='EN-21', BUYER='EN-03')
-KIEU = dict(ZINA='3', BAKO='7', OLD='2', RIDER='5', MAN='9', WOMAN='11', M1='4', M2='8', M3='0', M4='10')
+KIEU = dict(ZINA='3', BAKO='7', BAKO2='7', OLD='2', RIDER='5', MAN='9', WOMAN='11', M1='4', M2='8', M3='0', M4='10')
 FLIES, PICK, CAMEL, GRASS, FIRE, SAND, ROCK, HIT, HEART, BREATH = (f'HC-SFX-{n:03d}' for n in (113, 66, 117, 118, 131, 74, 39, 63, 60, 61))
 SIP, CLOTH, PAPER, ROOST, CROWD, GULP, MARKET, WIND, LAUGH, WRITE, PANT, COUGH = (f'HC-SFX-{n:03d}' for n in (130, 40, 73, 101, 71, 130, 158, 28, 154, 76, 155, 8))
 NGONI, TENSE, SOFT, COMIC, QUIET, LOSS, HEARTH, NAMES = (f'HC-MUS-{n:03d}' for n in (32, 62, 20, 63, 19, 75, 61, 64))
@@ -363,6 +364,7 @@ def s19():
     s = dunes('S19', 'With witnesses', 'cq_dem_vay', 'dem')
     men(s, 6, 230, 560, (SIT, KNEEL), seed=19, faces=1)
     s.who('BAKO', MINER, 740, 1, SIT, V['BAKO'])
+    s.prop(CLOAK, 737, 806, z=1, scale=.74)
     s.who('OLD', MINER, 600, 1, SIT, V['OLD'], z=2)
     s.who('TARIQ', TARIQ, 1060, -1, 'stand', V['TARIQ'], hold={'f': 'HC-PRP-002'})
     s.who('OMAR', OMAR, 1340, -1, SIT, V['OMAR'])
@@ -371,7 +373,9 @@ def s19():
     s.talk(('TARIQ', 'You. What is your name? Your real one.', dict(emo='worried', to='BAKO', do=[(0, 'TARIQ', 'face', -1)])),
            ('BAKO', 'Bako.', dict(emo='firm', to='TARIQ', post=1.)),
            ('TARIQ', 'I, Tariq, before God, and before everyone here, give Bako back to Bako.', dict(emo='firm', to='BAKO', sfx=[('L0e+.4', PAPER, 4)], post=1.8)), wide=None, every=9)
-    s.shot('MCU', on='OLD', lines=[('KE', 'Twelve times he asked for a name. Twelve times he tore up a piece of paper.', dict(wait=.5)), ('KE', 'The old man had to think about his. It was a long time since anybody had wanted to know.', dict(wait=.4))], do=[(0, 'OLD', 'emo', 'HC-MOT-055'), (3., 'OLD', 'gesture', 'HC-MOT-045')], sfx=[(2., PAPER, 0), (3.4, PAPER, -1), (4.8, PAPER, -2)], post=.6)
+    s.shot('MS', on='TARIQ', lines=[('KE', 'Twelve times he asked for a name. Twelve times he tore up a piece of paper.', dict(wait=.5))],
+           do=[(0, 'TARIQ', 'drop'), (0, 'TARIQ', 'hold', {'f': (SHEET, {})}), (.5, 'TARIQ', 'gesture', 'HC-MOT-220'), (2.3, 'TARIQ', 'hold', {'f': (SHEET, dict(half=1)), 'n': (SHEET, dict(half=-1))})], sfx=[(2., PAPER, 0), (3.4, PAPER, -1), (4.8, PAPER, -2)], post=.3)
+    s.shot('MCU', on='OLD', lines=[('KE', 'The old man had to think about his. It was a long time since anybody had wanted to know.', dict(wait=.4))], do=[(0, 'TARIQ', 'drop'), (0, 'OLD', 'emo', 'HC-MOT-055'), (1.2, 'OLD', 'gesture', 'HC-MOT-045')], post=.6)
     s.talk(('OMAR', 'Louder, sir. The witnesses have to hear it.', dict(emo='calm', to='TARIQ', do=[(0, 'TARIQ', 'face', 1)])),
            ('TARIQ', 'There are fifteen people here! Who else is going to hear me?', dict(emo='angry', tone='shout', to='OMAR', post=1.8)), wide=None, every=9)
     s.shot('WS', at=(1000, 520, 1.), dur=3.4, sfx=[(1.4, 'HC-SFX-157', -10)])
@@ -385,13 +389,17 @@ def s20():
     s.who('TARIQ', TARIQ, 1010, -1, SIT, V['TARIQ'])
     s.who('BAKO', MINER, 760, 1, SIT, V['BAKO'])
     s.who('MUSA', MUSA, 1330, -1, SIT, V['MUSA'])
-    s.prop('HC-PRP-012', 1012, 796, z=1, scale=.80, flip=-1, ao='phu', t0='S5+4.4')
+    s.prop(CLOAK, 757, 806, z=1, scale=.74, t1='S6')
+    s.who('BAKO2', MINER, 905, 1, 'HC-MOT-016', hidden=True, hold={'n': ('HC-PRP-012', dict(ao='cam'))})
+    s.prop('HC-PRP-012', 1008, 796, z=1, scale=.80, ao='phu', t0='S6+3.55')
     s.shot('WS', at=(980, 700, 1.3), dur=2.8, cam=PUSH)
     s.talk(('TARIQ', 'Do you forgive me?', dict(emo='tears', tone='quiet', to='BAKO', post=1.4)),
            ('BAKO', 'No.', dict(emo='firm', tone='quiet', to='TARIQ', post=1.2)),
            ('BAKO', 'Go to sleep. We will talk about it tomorrow.', dict(emo='calm', tone='quiet', to='TARIQ', post=.6)),
            ('TARIQ', 'There isn’t going to be a tomorrow.', dict(emo='sad', tone='quiet', to='BAKO', post=1.)), wide=None, every=9)
-    s.shot('MS', on=['BAKO', 'TARIQ'], lines=[('KE', 'Bako looked at the guide. He could have said it then. Instead he took the cloth off his own shoulders, and put it over the merchant.', dict(wait=.6))], do=[(0, 'BAKO', 'look', 'MUSA'), (3., 'BAKO', 'look', 'TARIQ'), (3.6, 'BAKO', 'gesture', 'HC-MOT-183'), (6.4, 'TARIQ', 'set', dict(lid=0., head=16, neck=12))], sfx=[(4.4, CLOTH, 0)], post=1.8)
+    s.shot('MCU', on='BAKO', lines=[('KE', 'Bako looked at the guide. He could have said it then.', dict(wait=.6))], do=[(0, 'BAKO', 'look', 'MUSA')], post=.5)
+    s.shot('MS', on=['BAKO2', 'TARIQ'], lines=[('KE', 'Instead he took the cloth off his own shoulders, and put it over the merchant.', dict(wait=.4))],
+           do=[(0, 'BAKO', 'hide'), (0, 'BAKO2', 'show'), (0, 'TARIQ', 'face', 1), (1.6, 'BAKO2', 'gesture', 'HC-MOT-183'), (3.55, 'BAKO2', 'drop'), (4.8, 'TARIQ', 'set', dict(lid=0., head=16, neck=12))], sfx=[(3.5, CLOTH, 0)], post=2.2)
     s.amb(SAND, -6)
     s.music(LOSS, -7, fade_in=2.)
     return s
@@ -402,15 +410,18 @@ def s21():
     men(s, 5, 260, 620, (DOWN,), seed=21)
     s.who('TARIQ', TARIQ, 900, 1, DOWN, V['TARIQ'])
     s.shot('WS', at=(960, 620, 1.1), dur=3.4, sfx=[(1.2, ROOST, 2)])
+    s.prop(CLOAK, 905, 846, z=1, scale=.80, rot=84, t1='S1')
+    s.prop(CLOAK, 898, 800, z=1, scale=.80, t0='S1', t1='S2')
     s.shot('MCU', on='TARIQ', lines=[('TARIQ', 'A rooster.', dict(tone='quiet', wait=.8)), ('TARIQ', 'A rooster?', dict(wait=1.4))], do=[(0, 'TARIQ', 'base', SIT), (0, 'TARIQ', 'emo', 'HC-MOT-060'), ('L1', 'TARIQ', 'emo', 'HC-MOT-059')], sfx=[('L0e+.4', ROOST, 0)], post=.8)
-    s.shot('WS', at=(1100, 560, 1.1), lines=[('KE', 'He was surprised to be awake at all. And he had not expected to find poultry in heaven.', dict(wait=.4))], do=[(0, 'TARIQ', 'base', 'HC-MOT-001'), (.1, 'TARIQ', 'move', 1340, dict(gait='HC-MOT-082'))], sfx=[(.4, PANT, 0)])
+    s.shot('WS', at=(1100, 560, 1.1), lines=[('KE', 'He was surprised to be awake at all. And he had not expected to find poultry in heaven.', dict(wait=.4))], do=[(0, 'TARIQ', 'base', 'HC-MOT-001'), (0, 'TARIQ', 'hold', {'f': ('HC-PRP-012', dict(ao='cam'))}), (.1, 'TARIQ', 'move', 1340, dict(gait='HC-MOT-082'))], sfx=[(.4, PANT, 0)])
     s.amb(SAND, -6)
     return s
 
 
 def s22():
     s = walata('S22', 'Two hundred witnesses', 'ww1_binh_minh', 'rang')
-    s.crowd([MINER, 'HC-CHR-073', 'HC-CHR-075'], 12, 690, 1760, 896, 960, [SIT, KNEEL], faces=-1, seed=22, s0=.9, s1=1.1, dim=.06, gap=(860, 1060))
+    s.crowd([MINER, 'HC-CHR-070'], 26, 700, 1880, 850, 884, [SIT, KNEEL], faces=-1, seed=41, s0=.74, s1=.84, dim=.22)
+    s.crowd([MINER, 'HC-CHR-070'], 13, 690, 1880, 896, 960, [SIT, KNEEL], faces=-1, seed=22, s0=.9, s1=1.1, dim=.06, gap=(860, 1060))
     s.who('TARIQ', TARIQ, 540, 1, 'stand', V['TARIQ'], y=905)
     s.who('MAN', MINER, 860, -1, SIT, V['MAN'], y=905, hold={'n': ('HC-PRP-062', dict(chi='bau', day_=1.))})
     s.who('WOMAN', MINER, 1050, -1, KNEEL, V['WOMAN'], y=912)

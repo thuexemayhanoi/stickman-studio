@@ -1,0 +1,121 @@
+{
+ "film": "CQ-01",
+ "mp4_sha256": "da6b642f70ee21fc90ede75c4bcc7ea48a1c100e6d52f8e80524138325ae69a0",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 17,
+  "dien_xuat": 10,
+  "nhan_vat": 8,
+  "boi_canh": 12,
+  "dien_thoai": 7,
+  "loi": 8,
+  "am": 8,
+  "lich_su": 8
+ },
+ "total": 78,
+ "blockers": [],
+ "findings": [
+  {
+   "t": 231.0,
+   "level": "vừa",
+   "what": "Cậu bé câm được giới thiệu là đang nắm chặt một vật (243.4), nhưng hai nắm tay nhỏ không lòi ra gì; đến 791.5 vật đó là chiếc thìa gỗ dài gần bằng cẳng tay. Không thể giấu trong nắm tay, làm yếu cú mở tay."
+  },
+  {
+   "t": 235.0,
+   "level": "nhẹ",
+   "what": "Giỏ lớn của bà Liu (235-255, 477-518, 784-831): bàn tay xòe thẳng xuống trước quai, không nắm; giỏ nặng như dính vào cổ tay."
+  },
+  {
+   "t": 280.0,
+   "level": "nhẹ",
+   "what": "Toàn cảnh kho và tường thành (280-289, 556-564, 752-759): người chỉ cao khoảng một phần ba khung, ở bề rộng 640 px mặt còn khoảng 20-25 px, không đọc được nét diễn."
+  },
+  {
+   "t": 350.0,
+   "level": "vừa",
+   "what": "Cảnh sau kho 350-379: cô bé đứng rồi ngồi đúng trước cột đuốc nên cột như mọc từ đỉnh đầu, còn đế đuốc viền đen lộ hai bên gấu váy nhìn như đôi giày khổng lồ. Bố cục trùng khối, dễ tưởng lỗi hình (đối chiếu khung 694 mới biết là đế đuốc)."
+  },
+  {
+   "t": 382.0,
+   "level": "vừa",
+   "what": "Cảnh trú dưới mái 381-411, tư thế ngồi bị hỏng: dải thắt lưng của người đội mũ xám đâm thẳng xuống dưới mặt đất như cây gậy, người đội nón rơm ngồi hẫng không có gì đỡ, cô bé không thấy bàn chân, váy thành một miếng nêm nghiêng (rõ ở cỡ trung 392-411). Người nền nhỏ và bị che một phần nên không tính là lỗi chặn, nhưng sát ngưỡng."
+  },
+  {
+   "t": 474.5,
+   "level": "nhẹ",
+   "what": "Chuyển cảnh màn nhung đỏ sân khấu (khoảng 474-475) và đàn cò trắng vẽ phẳng (khoảng 782) lạc tông với bối cảnh cổ đại."
+  },
+  {
+   "t": 477.0,
+   "level": "nhẹ",
+   "what": "Xe cút kít một bánh ở nền sân bếp 477-515: chứng cứ xe loại này thường xếp vào thời Hán, muộn hơn năm 258 TCN. Vật nền, ít người để ý."
+  },
+  {
+   "t": 497.0,
+   "level": "nhẹ",
+   "what": "Các cỡ qua vai (237, 297-305, 492-507, 760-764) dùng khối đầu gần đen chiếm khoảng một phần ba khung, có con mắt xanh mờ; nặng khung và xấu khi xem trên điện thoại."
+  },
+  {
+   "t": 610.6,
+   "level": "vừa",
+   "what": "\"The queue was longer than it had ever been\" và hai trăm người: hình chỉ có khoảng chục người, nhiều người là bản sao cùng mẫu đổi màu (ông râu trắng khăn trắng, bà trùm đầu, người đội nón) đứng cạnh nhau."
+  },
+  {
+   "t": 613.9,
+   "level": "vừa",
+   "what": "Lời kể nói ai cũng giấu một thứ trong áo, nhưng hình chỉ có người đứng xếp hàng tay buông; không thấy ai ôm hay giấu gì (trừ một, hai người khoanh tay). Manh mối cho cú chuyển lớn nhất chỉ có bằng lời."
+  },
+  {
+   "t": 622.0,
+   "level": "vừa",
+   "what": "Ông lão thứ hai trong hàng có mảng xanh lá cây ở miệng (lỗi đổi màu người nền), thấy rõ ở cỡ trung 618-626 và còn trong toàn cảnh tới 644, ngay cảnh thú nhận."
+  },
+  {
+   "t": 638.3,
+   "level": "nhẹ",
+   "what": "Dáng quỳ của Mo 620-680: cẳng chân mảnh đưa chếch ra trước dưới thẻ, bàn chân ở sau hông; thân như không tựa lên gì khi vào cỡ trung."
+  },
+  {
+   "t": 638.3,
+   "level": "nhẹ",
+   "what": "Khoảng lặng 6,5 giây trước \"We know, child\" là im tuyệt đối (−99 LUFS), không có tiếng gió hay tuyết nền; đúng chỗ kịch tính nhưng người xem có thể tưởng mất tiếng."
+  },
+  {
+   "t": 656.0,
+   "level": "vừa",
+   "what": "Thứ tự hàng người nhảy trong cùng một cảnh: toàn cảnh 638-644 sau cô bé là ông lão chống gậy; 656 là người mẹ địu con và anh quấn dây; 662-667 lại là Quan đứng một mình, hai người kia biến mất."
+  },
+  {
+   "t": 720.6,
+   "level": "vừa",
+   "what": "\"Then they opened their coats. Bark. Dry beans. Half a bun... It all went into one pot\": không có hình mở áo, vỏ cây, đậu, bánh; nồi đã sôi sẵn, hàng người đứng yên. Con cá của Quan (729.1) cũng không hề xuất hiện. Cao trào của phim thành cảnh kể suông."
+  },
+  {
+   "t": 727.0,
+   "level": "nhẹ",
+   "what": "Quan áp bàn tay trần lên thành nồi đang sôi suốt cảnh 720-745, không phản ứng."
+  },
+  {
+   "t": 752.7,
+   "level": "nhẹ",
+   "what": "Dáng tay lặp: bà Liu, Quan, người lính và hàng người dùng chung thế hai tay buông chếch, ngón xòe ở hầu hết cảnh; đoạn kể 212-231 hai cậu bé gần như đứng yên khoảng 20 giây."
+  },
+  {
+   "t": 785.0,
+   "level": "nhẹ",
+   "what": "Cô bé luôn có gậy, nhưng 388-411 và cả cảnh 784-831 gậy biến mất, tới 832 lại có."
+  },
+  {
+   "t": 833.1,
+   "level": "vừa",
+   "what": "Mo đọc số 214 người, nhưng thẻ treo trên cổng vẫn là thẻ bốn khấc \"ba nghìn\" cũ; theo quy tắc khấc phim tự dạy ở 121-127 thì thẻ không thể là 214. Câu chốt \"last notch is still too deep\" vì vậy khó hiểu."
+  },
+  {
+   "t": 862.0,
+   "level": "nhẹ",
+   "what": "Chữ THE END đè lên chân cô bé, Mo và thềm cổng; dòng ghi hư cấu và giọng AI đúng chính tả, đọc được nhưng nhỏ ở 640 px."
+  }
+ ],
+ "method": "Đọc trọn SRT trước, rồi xem khung lấy mẫu suốt phim: một bộ mỗi 5 giây (640 px mỗi khung) và một bộ lệch 2,5 giây (480 px), thêm các khung đầu của những lần đổi cảnh lớn (ngưỡng 0,25), khung 960 px và khung cắt sát quanh các chỗ nghi ngờ. Đã xem ảnh bìa và phần mô tả. Tác nhân KHÔNG nghe được: mục âm và phần tiếng của mục lời chấm từ SRT và EN-CQ-01.technical.json (−15,0 LUFS, đỉnh −1,6 dBTP, lời cao hơn nhạc trung vị 16,3 dB, thấp nhất 14,0; CER trung bình 0,011; khẩu hình trong ±2 khung 122/123 câu, r trung vị 0,71). Độ phân biệt giọng và chất giọng chưa được nghe, cần người duyệt nghe. Chuyển động giữa các khung mẫu không được xem liên tục. Lịch sử đối chiếu bằng hiểu biết chung, không tra nguồn mới. Không đọc kịch bản, mã, hồ sơ giao phim hay phiếu chấm cũ. Lỗi chặn đã rà: không thấy lỗi chính tả trên hình, máu me, hướng dẫn vũ khí, mất mặt hoặc tay, mất tiếng lời; giỏ có quai chạm tay nên không tính là vật lơ lửng, người nền ngồi hẫng ở 381-391 nhỏ và bị che nên chỉ tính lỗi vừa, cột đuốc là trùng khối phía sau nên không tính là xuyên người."
+}
