@@ -62,7 +62,18 @@ def review(film_id):
     return json.loads(path.read_text()) if path.exists() else None
 
 
+def english():
+    """Phim tiếng Anh đã giao, đọc từ sổ giao hàng."""
+    out = {}
+    for line in (registry.ROOT / 'docs/ENGLISH_DELIVERY.md').read_text().splitlines():
+        c = [x.strip() for x in line.strip('|').split('|')]
+        if c[0].isdigit():
+            out[c[1]] = f'ĐÃ GIAO {c[6]}, {c[3]}, máy kiểm {c[4]}, chờ người duyệt. {c[2]}'
+    return out
+
+
 def main():
+    done = english()
     films = {f['id']: f for f in filmfmt.load_all()}
     assets = registry_csv.rows()
     where = {a['id']: a for a in assets}
@@ -85,10 +96,10 @@ def main():
                      join(f"Hồi {a['n']}. {a['title']}: {a['summary']}" for a in f['acts']) if f else '',
                      join(f"{s['id']}. {s['title']} ({s['publisher']}) {s['url']}" for s in f['sources']) if f and f['sources'] else ('Hư cấu hoàn toàn' if f else ''),
                      f'=COUNTIF(Cảnh!$A:$A,A{k})', f'=SUMIF(Cảnh!$A:$A,A{k},Cảnh!$G:$G)/60', f"=COUNTIFS('Nhu cầu'!$A:$A,A{k},'Nhu cầu'!$F:$F,\"ĐÃ KIỂM\")",
-                     f"=COUNTIF('Nhu cầu'!$A:$A,A{k})-Q{k}", join(ready, ' '), join(short, ' '), state, f'../films/storyboard/{i}.webp' if (registry.ROOT / f'films/storyboard/{i}.webp').exists() else ''])
+                     f"=COUNTIF('Nhu cầu'!$A:$A,A{k})-Q{k}", join(ready, ' '), join(short, ' '), state, f'../films/storyboard/{i}.webp' if (registry.ROOT / f'films/storyboard/{i}.webp').exists() else '', done.get(i, 'CHƯA GIAO')])
     ws = sheet(wb, '40 phim', [('Mã', 9), ('Thời kỳ', 15), ('Tên phim', 24), ('Tóm một câu', 42), ('Tiền đề', 42), ('Thời gian', 18), ('Địa điểm', 22), ('Nhân vật', 52), ('Xung đột', 42), ('Cú chuyển', 42), ('Chủ đề', 32), ('Thật và hư cấu', 46),
-                               ('Ba hồi', 46), ('Nguồn', 52), ('Số cảnh', 9), ('Thời lượng dự kiến (phút)', 12), ('Nhu cầu đã đủ mã', 11), ('Nhu cầu còn thiếu', 11), ('Mã đã đủ', 34), ('Mã còn thiếu', 40), ('Trạng thái', 26), ('Storyboard phác', 34)],
-               rows, wrap=('Tên phim', 'Tóm một câu', 'Tiền đề', 'Thời gian', 'Địa điểm', 'Nhân vật', 'Xung đột', 'Cú chuyển', 'Chủ đề', 'Thật và hư cấu', 'Ba hồi', 'Nguồn', 'Mã đã đủ', 'Mã còn thiếu', 'Trạng thái'), links=('Storyboard phác',), freeze='D2', height=190)
+                               ('Ba hồi', 46), ('Nguồn', 52), ('Số cảnh', 9), ('Thời lượng dự kiến (phút)', 12), ('Nhu cầu đã đủ mã', 11), ('Nhu cầu còn thiếu', 11), ('Mã đã đủ', 34), ('Mã còn thiếu', 40), ('Trạng thái', 26), ('Storyboard phác', 34), ('Bản tiếng Anh', 44)],
+               rows, wrap=('Tên phim', 'Tóm một câu', 'Tiền đề', 'Thời gian', 'Địa điểm', 'Nhân vật', 'Xung đột', 'Cú chuyển', 'Chủ đề', 'Thật và hư cấu', 'Ba hồi', 'Nguồn', 'Mã đã đủ', 'Mã còn thiếu', 'Trạng thái', 'Bản tiếng Anh'), links=('Storyboard phác',), freeze='D2', height=190)
     for r in range(2, ws.max_row + 1):
         ws.cell(r, 16).number_format = '0.0'
         ws.cell(r, 1).fill = ws.cell(r, 2).fill = PatternFill('solid', fgColor=ERA_FILL[ws.cell(r, 1).value.split('-')[0]])

@@ -10,11 +10,13 @@ Cập nhật khi khép mỗi phiên. Số liệu sống nằm ở `HISTORICAL_40
 4. Không tự đăng lên kênh nào.
 5. Chủ dự án dặn ngày 23/12/2026: **không cần tạo video mẫu**. Không dựng lại hay dựng thêm đoạn thử nếu chưa có yêu cầu mới; các lỗi ghi dưới đây để dành cho lúc làm phim thật.
 
-## 40 phim tiếng Anh (đang chạy)
+## 40 phim tiếng Anh (đã giao đủ 40/40 ngày 24/12/2026)
 
 - Kịch bản: đủ 40/40 ở `english/films/`, tất cả qua `english.check`. Cách viết, cách dựng: `docs/ENGLISH.md`.
 - Phim đã giao, mã sha256 và ngày: `docs/ENGLISH_DELIVERY.md`. Bằng chứng kiểm máy: `qa/evidence/english/`. **Chưa phim nào có phiếu người duyệt.**
-- Chạy tiếp: `HC_AUDIO_THREADS=1 python3 -m historical.english.queue --jobs 3 --voices 2`. Hàng đợi là các tệp rỗng `out/english/ready/<ID>`; phim xong nằm ở `done`, phim lỗi ở `failed`. Máy mới thì cài Kokoro như trong `docs/ENGLISH.md` rồi tạo lại tệp đánh dấu cho phim chưa giao.
+- MP4 không nằm trong git và máy phiên này là tạm: bản giữ lâu là bản chủ dự án tải từ phiên làm việc. Muốn dựng lại một phim: cài Kokoro như trong `docs/ENGLISH.md`, rồi `python3 -m historical.english.make <ID> --jobs 4` và `python3 -m historical.qa.technical EN-<ID>`.
+- Dựng cả loạt: tạo tệp rỗng `out/english/ready/<ID>` rồi chạy `HC_AUDIO_THREADS=1 python3 -m historical.english.queue --jobs 4 --voices 1`; phim xong nằm ở `done`, phim lỗi ở `failed`.
+- Việc còn lại: người duyệt xem và nghe từng phim; đăng YouTube là việc của chủ dự án.
 - Khi hàng đợi đang chạy thì đừng sửa `core/`: phim đang dựng phải dựng lại từ đầu.
 
 ## Kho tài sản sau đợt mở rộng
