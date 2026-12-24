@@ -259,21 +259,28 @@ def track(wav, text, fps=24):
     side = _sidecar(wav)
     if side and side.get('norm') and side.get('text') == text:
         text = side['norm']                                     # lời đọc thật: số đã thành chữ, tên đã phiên âm
+    if side and side.get('lang') == 'en':
+        spans, F = side['spans'], features(x, sr)
+        return paint([list(q) for q in side['shapes']], spans, F, int(np.ceil(len(x) / sr * fps)), fps)
     ws = words(text)
     spans, F = align(x, sr, text, _anchors(side, ws))
-    count = int(np.ceil(len(x) / sr * fps))
-    # độ mở theo năng lượng: vào nhanh, ra chậm
-    lev = np.clip((F['level'] - (F['top'] - 30)) / 30, 0, 1) ** 1.25
-    env, cur = np.empty_like(lev), 0.
-    for i, v in enumerate(lev):
-        cur += (v - cur) * (.55 if v > cur else .28)
-        env[i] = cur
     segs = []                                                   # (t0, t1, khẩu hình)
     for t0, t1, w in spans:
         t = t0
         for s, r in shapes(w):
             segs.append([t, t + r * (t1 - t0), s])
             t += r * (t1 - t0)
+    return paint(segs, spans, F, int(np.ceil(len(x) / sr * fps)), fps)
+
+
+def paint(segs, spans, F, count, fps):
+    """Chuỗi khẩu hình theo giây -> khung hình miệng, độ mở theo năng lượng tiếng."""
+    # độ mở theo năng lượng: vào nhanh, ra chậm
+    lev = np.clip((F['level'] - (F['top'] - 30)) / 30, 0, 1) ** 1.25
+    env, cur = np.empty_like(lev), 0.
+    for i, v in enumerate(lev):
+        cur += (v - cur) * (.55 if v > cur else .28)
+        env[i] = cur
     # mỗi bước 10 ms một khẩu hình; hở trên 80 ms thì ngậm miệng
     T = len(env)
     lab = np.full(T, 'X')

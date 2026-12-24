@@ -62,8 +62,14 @@ def do(X, fps=FPS):
 def phim(path, dai=500):
     """Đo thẳng trên file MP4. Trả dict của `do`, thêm danh sách giây vượt ngưỡng."""
     w, h = LUOI
-    raw = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', str(path), '-vf', f'scale={w * 10}:{h * 10}:flags=area', '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-'], capture_output=True, check=True).stdout, np.uint8).reshape(-1, h * 10, w * 10, 3)
-    X = np.concatenate([(TUYEN[raw[k:k + dai]] @ np.array([.2126, .7152, .0722], np.float32)).reshape(-1, h, 10, w, 10).mean((2, 4)) for k in range(0, len(raw), dai)])
+    size, X = w * h * 300, []
+    with subprocess.Popen(['ffmpeg', '-v', 'error', '-i', str(path), '-vf', f'scale={w * 10}:{h * 10}:flags=area', '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-'], stdout=subprocess.PIPE) as p:
+        while buf := p.stdout.read(size * dai):             # đọc từng khúc: phim 15 phút không phải nằm trọn trong RAM
+            raw = np.frombuffer(buf, np.uint8).reshape(-1, h * 10, w * 10, 3)
+            X.append((TUYEN[raw] @ np.array([.2126, .7152, .0722], np.float32)).reshape(-1, h, 10, w, 10).mean((2, 4)))
+    if p.returncode:
+        raise RuntimeError(f'ffmpeg hỏng khi đọc {path}')
+    X = np.concatenate(X)
     r = {k: float(v) for k, v in do(X).items()}
     r['vuot'] = [round(i / FPS, 1) for i in range(0, len(X), FPS) if do(X[max(0, i - FPS):i + 2 * FPS])['o10'] >= .25]
     return r

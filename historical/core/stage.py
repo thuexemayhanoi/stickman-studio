@@ -230,10 +230,12 @@ class Compiled:
         """Mốc -> giây trong cảnh. 'S3+.5' = đầu cỡ máy số 3 (đếm từ 0) cộng .5."""
         if isinstance(at, (int, float)):
             return at + (shot['t0'] if shot else 0.)
-        m = re.fullmatch(r'(S\d+|L\d+e?|E)([+-][\d.]+)?', at.replace(' ', ''))
+        m = re.fullmatch(r'(S\d+e?|L\d+e?|E)([+-][\d.]+)?', at.replace(' ', ''))
         if not m:
             raise ValueError(f'mốc sai: {at}')
         base, off = m[1], float(m[2] or 0)
+        if re.fullmatch(r'S\d+e', base):                    # hết cỡ máy ấy
+            return self.shots[int(base[1:-1])]['t1'] + off
         if base[0] == 'S':
             return self.shots[int(base[1:])]['t0'] + off
         if base == 'E':
@@ -617,6 +619,104 @@ class Renderer:
         self.cache[key] = surf.makeImageSnapshot(), box, res
         return self.cache[key]
 
+    def still(self, shot):
+        """Máy đứng yên suốt cỡ này: nền gộp dán đúng điểm ảnh, người diễn 12 hình/giây (mỗi hình giữ hai khung)."""
+        key = ('yen', shot['t0'])
+        if key not in self.cache:
+            cams = [self.camera(shot, lerp(shot['t0'], shot['t1'] - 1e-3, i / 6)) for i in range(7)]
+            self.cache[key] = not any(self.orbit(shot, shot['t0'])) and all(abs(a - b) < 1e-4 for q in cams for a, b in zip(q, cams[0]))
+        return self.cache[key]
+
+    def flatten(self, items, shot, slack=14.):
+        """Gộp các lớp tĩnh nằm liền nhau thành một ảnh cho cả cỡ máy. Lớp chỉ được vào chung ảnh khi suốt cỡ máy nó lệch khỏi lớp chuẩn dưới `slack` điểm ảnh, nên cú máy dài vẫn giữ thị sai."""
+        key = ('gop', shot['t0'])
+        if key not in self.cache:
+            times = [lerp(shot['t0'], shot['t1'] - 1e-3, i / 6) for i in range(7)]
+            views = [(self.camera(shot, t), self.orbit(shot, t)[1]) for t in times]
+            pts = [skia.Point(x, y) for x in (0, W) for y in (0, HGT)]
+
+            def mats(depth):
+                return [self.layer_matrix(cam, depth, tr)[0] for cam, tr in views]
+
+            def drift(a, b):
+                ia, ib, worst = skia.Matrix(), skia.Matrix(), 0.
+                a[3].invert(ia), b[3].invert(ib)
+                for p, q in zip(a, b):
+                    for u, v in zip(p.mapPoints(ia.mapPoints(pts)), q.mapPoints(ib.mapPoints(pts))):
+                        worst = max(worst, abs(u.x() - v.x()), abs(u.y() - v.y()))
+                return worst
+            groups, now = [], None
+            for q in items:
+                if q[2] == 'lot' or (q[2] == 'layer' and not q[4].live):
+                    m = mats(q[0])
+                    if now and drift(now['m'], m) < (.4 if q[0] == 1. or now['depth'] == 1. else slack):       # mặt phẳng diễn phải khớp tuyệt đối với chân người
+                        now['q'].append(q)
+                    else:
+                        now = dict(m=m, q=[q], depth=q[0])
+                        groups.append((q[2], q[3], now))
+                else:
+                    now = None
+            self.cache[key] = {(k, i): self.bake(g, shot) for k, i, g in groups}, {(q[2], q[3]) for *_, g in groups for q in g['q']}
+        baked, gone = self.cache[key]
+        out = []
+        for q in items:
+            if (q[2], q[3]) in baked:
+                out.append((q[0], q[1], 'gop', q[3], baked[q[2], q[3]]))
+            elif (q[2], q[3]) not in gone:
+                out.append(q)
+        return out
+
+    def bake(self, g, shot):
+        """(ảnh, khung phủ hoặc None nếu dán thẳng lên màn hình, độ sâu)."""
+        yen = self.still(shot)
+        if yen:
+            ref, res = skia.Matrix(), self.k
+            box = skia.Rect.MakeWH(W, HGT)
+        else:
+            box, res = None, 0.
+            for m in g['m']:
+                inv = skia.Matrix()
+                m.invert(inv)
+                r = inv.mapRect(skia.Rect.MakeWH(W, HGT))
+                box = r if box is None else skia.Rect.MakeLTRB(min(box.left(), r.left()), min(box.top(), r.top()), max(box.right(), r.right()), max(box.bottom(), r.bottom()))
+                res = max(res, math.hypot(m.getScaleX(), m.getSkewY()) * self.k)
+            box.outset(8, 8)
+            ref = skia.Matrix()
+            g['m'][3].invert(ref)
+        w, h = (self.size if yen else (math.ceil(box.width() * res), math.ceil(box.height() * res)))
+        if w * h > 9e6:
+            f = math.sqrt(9e6 / (w * h))
+            w, h, res = int(w * f), int(h * f), res * f
+        surf = skia.Surface(w, h)
+        c = surf.getCanvas()
+        c.scale(res, res)
+        c.translate(-box.left(), -box.top())
+        c.concat(ref)
+        t = lerp(shot['t0'], shot['t1'] - 1e-3, .5)
+        cam, truot = self.camera(shot, t), self.orbit(shot, t)[1]
+        for depth, _, kind, i, q in g['q']:
+            c.save()
+            c.concat(self.layer_matrix(cam, depth, truot)[0])
+            if kind == 'lot':
+                c.drawImageRect(q[1], q[2], skia.SamplingOptions(skia.FilterMode.kLinear), skia.Paint(ColorFilter=self.air(depth)))
+            else:
+                img, at, _ = self.static_layer(i, q, shot)
+                c.drawImageRect(img, at, skia.SamplingOptions(skia.FilterMode.kLinear), skia.Paint())
+                self.cache.pop((i, shot['t0']), None)
+            c.restore()
+        return surf.makeImageSnapshot(), None if yen else box, g['depth']
+
+    def draw_flat(self, c, q, cam, truot):
+        img, box, depth = q
+        c.save()
+        if box is None:
+            c.resetMatrix()
+            c.drawImage(img, 0, 0)
+        else:
+            c.concat(self.layer_matrix(cam, depth, truot)[0])
+            c.drawImageRect(img, box, skia.SamplingOptions(skia.FilterMode.kLinear), skia.Paint())
+        c.restore()
+
     def air(self, depth):
         a0, a1, a2, h0, h1, h2 = self.air_tint(depth)
         return skia.ColorFilters.Matrix([a0, 0, 0, h0 / 255, 0, 0, a1, 0, h1 / 255, 0, 0, 0, a2, h2 / 255, 0, 0, 0, 0, 1, 0])
@@ -756,12 +856,31 @@ class Renderer:
         items += [(q['depth'], 1 + (q['z'] + 500) / 1000, 'vfx', i, q) for i, q in enumerate(d['vfx']) if not q['screen']]
         lamps = [(*q, f'l{i}') for i, q in enumerate(s.bg.lights)] + [(*q, 1., f'k{i}') for i, q in enumerate(L.keys)]
         items += [(q[6], .2, 'lamp', i, (q, .8)) for i, q in enumerate(lamps)]     # quầng sáng nằm sau người, chỉ một phần nhỏ phủ lên trước
-        items += [(q[6], 9., 'lamp', i, (q, .22)) for i, q in enumerate(lamps)]
+        if d.get('luat') != 3:
+            items += [(q[6], 9., 'lamp', i, (q, .22)) for i, q in enumerate(lamps)]
         items.sort(key=lambda q: (q[0], q[1]))
         z = cam[2]
         light = L.light()
         hide = s.actors[shot['over']] if shot['over'] else None     # người nghe đã thành bóng vai tiền cảnh
+        if d.get('luat') == 3:
+            items = self.flatten(items, shot)
+        baked = d.get('luat') == 3 and self.still(shot)
         for depth, _, kind, i, q in items:
+            if baked and kind == 'lamp':                    # máy đứng yên: quầng sáng là ảnh làm sẵn đúng cỡ khung, chỉ đổi độ sáng theo nhịp lập lòe
+                (x, y, r, col, al, fl, _d, seed), k = q
+                key = ('quang', shot['t0'], depth, i, k)
+                if key not in self.cache:
+                    self.cache[key] = self.bake_glow(x, y, r, col, al * k, cam, depth, truot)
+                img, x0, y0 = self.cache[key]
+                if img:
+                    c.save()
+                    c.resetMatrix()
+                    c.drawImage(img, x0, y0, skia.SamplingOptions(), skia.Paint(BlendMode=skia.BlendMode.kScreen, Alphaf=clamp(self.flicker(seed, t, fl))))
+                    c.restore()
+                continue
+            if kind == 'gop':
+                self.draw_flat(c, q, cam, truot)
+                continue
             m, scale = self.layer_matrix(cam, depth, truot)
             c.save()
             c.concat(m)
@@ -800,6 +919,21 @@ class Renderer:
             self.draw_over(c, shot, t, cam)
         self.finish(c, t, cam)
         return surf.makeImageSnapshot()
+
+    def bake_glow(self, x, y, r, col, a, cam, depth, truot):
+        m, _ = self.layer_matrix(cam, depth, truot)
+        full = skia.Matrix.Scale(self.k, self.k)
+        full.preConcat(m)
+        box = full.mapRect(skia.Rect.MakeLTRB(x - r, y - r, x + r, y + r))
+        x0, y0, x1, y1 = max(0, math.floor(box.left())), max(0, math.floor(box.top())), min(self.size[0], math.ceil(box.right())), min(self.size[1], math.ceil(box.bottom()))
+        if x1 - x0 < 1 or y1 - y0 < 1:
+            return None, 0, 0
+        surf = skia.Surface(x1 - x0, y1 - y0)
+        c = surf.getCanvas()
+        c.translate(-x0, -y0)
+        c.concat(full)
+        Pen(c, 0., self.s.look.light()).glow(x, y, r, col, a, mode='SrcOver')
+        return surf.makeImageSnapshot(), x0, y0
 
     @staticmethod
     def flicker(seed, t, k):

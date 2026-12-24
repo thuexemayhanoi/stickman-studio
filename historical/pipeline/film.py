@@ -18,19 +18,23 @@ class Film:
     notice: str = ''            # dòng ghi hư cấu
     names: dict = field(default_factory=dict)       # {'KE': 'Người kể'} tên hiện trong phụ đề
     score: list = field(default_factory=list)       # nhạc chạy xuyên nhiều cảnh: [dict(id=, t0='S4', t1='S9e-2', gain=0., fade_in=, fade_out=)]
-    luat: int = 2               # 1 = cách nhìn, cách đặt miệng của bản lõi trước; chỉ dùng cho phim đã dựng và đã chấm, để mã vẫn dựng lại đúng MP4 ấy
+    marks: list = field(default_factory=list)       # [('Tên chương cho người xem', 'S1'), ...] ghi vào mô tả YouTube
+    lang: str = 'vi'            # 'en': thoại, khẩu hình và phụ đề tiếng Anh
+    luat: int = 2               # 3 = dựng nhanh cho phim dài (nền gộp lớp, máy đứng yên thì diễn 12 hình/giây); 1 = cách nhìn, cách đặt miệng của bản lõi trước; chỉ dùng cho phim đã dựng và đã chấm, để mã vẫn dựng lại đúng MP4 ấy
 
 
 def load(name):
     """'WW1-01' -> historical/trials/ww1_01.py: film()"""
+    if name.startswith('EN-'):                  # 'EN-WW1-01' -> historical/english/films/ww1_01.py: phim tiếng Anh 12–15 phút
+        return breathe(importlib.import_module('historical.english.films.' + name[3:].lower().replace('-', '_')).film())
     return breathe(importlib.import_module('historical.trials.' + name.lower().replace('-', '_')).film())
 
 
 def breathe(film):
     """Chừa chỗ cho chuyển cảnh: câu đầu chờ hình cũ tan hết, câu cuối dứt trước khi hình mới vào."""
     for i, sc in enumerate(film.scenes):
-        if film.luat == 1:
-            sc.d['luat'] = 1
+        if film.luat in (1, 3):
+            sc.d['luat'] = film.luat
         head = film.scenes[i - 1].d['into'] if i else None
         first, last = sc.d['shots'][0], sc.d['shots'][-1]
         if head and first['lines']:
@@ -109,7 +113,7 @@ class Timeline:
 
     def cues(self, wavs):
         """Bảng âm toàn phim cho historical.audio.mix.build."""
-        q = dict(id=self.film.id, title=self.film.title, fps=24, duration=round(self.dur, 4), dialogue=[], music=[], sfx=[], quiet=[])
+        q = dict(id=self.film.id, lang=self.film.lang, title=self.film.title, fps=24, duration=round(self.dur, 4), dialogue=[], music=[], sfx=[], quiet=[])
         for i, (c, at) in enumerate(zip(self.comps, self.starts)):
             d, end = c.d, c.dur
             for ln in c.lines:
@@ -143,7 +147,7 @@ class Timeline:
 
     def assets(self):
         from ..core.stage import asset_ids
-        ids = set().union(*(asset_ids(c.d) for c in self.comps)) | set(self.film.voices.values())
+        ids = set().union(*(asset_ids(c.d) for c in self.comps)) | {v for v in self.film.voices.values() if v.startswith('HC-')}
         for i in list(ids):
             if i.split('-')[1] == 'CHR' and registry.get(i)().get('gait'):
                 ids.add(registry.get(i)()['gait'])

@@ -121,6 +121,11 @@ def cough_wall(rng):
     return dsp.space(dsp.lp(dsp.lp(x, 620), 900) + .5 * dsp.bp(x, 180, 380), 'hut', -11)
 
 
+def fit(x, n):
+    """Đúng n mẫu: tiếng dài thì cắt, ngắn thì thêm khoảng lặng."""
+    return np.pad(x[:n], (0, max(0, n - len(x))))
+
+
 @bed('HC-SFX-158', 'Chợ sớm', 'ALL', -36., MIX, base=26., deps=VOICES, tags=('người', 'nền', 'chợ'))
 def market(rng, n):
     crowd = dsp.space(people(rng, n, 9, 2.0, 1800, 6000), 'outdoor', -17)[:n]
@@ -141,7 +146,7 @@ def canteen(rng, n):
     tin = lambda g: hit(g, .25, f * g.uniform(.8, 1.2), d, a, .6, 2000, 9000, .8)
     cup = lambda g: hit(g, .3, np.array([1450, 2600, 4100, 6300]) * g.uniform(.85, 1.2), [.09, .06, .04, .02], [1, .7, .4, .2], .5)
     chair = lambda g: unit(dsp.bp(dsp.noise(g, secs(.4), -3), 180, 1600)) * lobe(secs(.4), .5, 1) * (1 + .6 * dsp.wander(g, secs(.4), 30))
-    laugh = lambda g: dsp.lp(babble.load('laugh')[g.integers(5)][:secs(1.4)], 2600) * curve(secs(1.4), (0, 1), (.6, .8), (1, 0))
+    laugh = lambda g: dsp.lp(fit(babble.load('laugh')[g.integers(5)], secs(1.4)), 2600) * curve(secs(1.4), (0, 1), (.6, .8), (1, 0))
     return layers(n, (dsp.space(people(rng, n, 13, .7, 1500, 5200), 'office', -7)[:n], 0), (dsp.space(sprinkle(rng, n, .9, tin, .9, .6), 'office', -10)[:n], -8),
                   (dsp.space(sprinkle(rng, n, 1.7, cup, .9, .5), 'office', -10)[:n], -8), (sprinkle(rng, n, 6., chair, .8, .4), -11), (dsp.space(sprinkle(rng, n, 9., laugh, .8, .3), 'office', -8)[:n], -6))
 
@@ -158,7 +163,7 @@ def classroom(rng, n):
         out += dsp.pan(dsp.lp(child(rng), rng.uniform(2200, 5600)), rng.uniform(-.95, .95)) * rng.lognormal(-.3, .35)
     paper = lambda g: dsp.mono(shower(g, secs(.5), 700, [hit(g, .01, g.uniform(1500, 6000, 3), .003, None, .5) for _ in range(6)], 1., 0, lobe(secs(.5), .5)))
     desk = lambda g: hit(g, .25, *wood(g, g.uniform(230, 380), 6, .06), .4, 400, 3500, 2)
-    giggle = lambda g: dsp.lp(babble.load('kid')[g.integers(3)][:secs(1.1)], 3800) * curve(secs(1.1), (0, 1), (.6, .8), (1, 0))
+    giggle = lambda g: dsp.lp(fit(babble.load('kid')[g.integers(3)], secs(1.1)), 3800) * curve(secs(1.1), (0, 1), (.6, .8), (1, 0))
     return layers(n, (dsp.space(out, 'office', -8)[:n], 0), (sprinkle(rng, n, 2.8, paper, .9, .4), -11), (dsp.space(sprinkle(rng, n, 2.6, desk, .9, .5), 'office', -9)[:n], -8), (dsp.space(sprinkle(rng, n, 7., giggle, .8, .3), 'office', -8)[:n], -5))
 
 

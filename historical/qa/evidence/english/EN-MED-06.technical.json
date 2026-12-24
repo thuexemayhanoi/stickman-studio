@@ -1,0 +1,274 @@
+{
+ "film": "EN-MED-06",
+ "mp4_sha256": "f0a0086fd964488ee166ff14516cfc23c95f1c96e8f976e7c28f14165587f958",
+ "passed": 17,
+ "total": 17,
+ "ok": true,
+ "checks": {
+  "1920×1080, 24 fps, H.264, yuv420p": true,
+  "đủ số khung theo bảng thời gian": true,
+  "thời lượng 12–15 phút": true,
+  "tiếng và hình dài bằng nhau": true,
+  "không khung đen ngoài ý": true,
+  "không đứng hình quá 2,5 giây": true,
+  "không chớp sáng quá 3 lần/giây trên 25% một vùng nhìn": true,
+  "giải mã sạch": true,
+  "âm lượng −15 ±0,7 LUFS, đỉnh ≤ −1 dBTP": true,
+  "ba stem cộng lại đúng bản trộn": true,
+  "bản trộn đạt mốc tự kiểm": true,
+  "SRT UTF-8 đúng khuôn": true,
+  "chữ trên hình không đè phụ đề": true,
+  "máy nhận dạng lại lời: CER trung bình dưới 0,15": true,
+  "khẩu hình khớp tiếng trong ±2 khung ở ít nhất 90% câu": true,
+  "khung trong MP4 trùng bảng thời gian": true,
+  "mọi mã tài sản có biên nhận kiểm": true
+ },
+ "info": {
+  "duration": 806.292,
+  "planned": 806.292,
+  "frames": 19351,
+  "planned_frames": 19351,
+  "bitrate_mbps": 1.89,
+  "bytes": 190610597,
+  "video": "h264 1920x1080 24/1 yuv420p bt709",
+  "audio": "aac 48000 2ch",
+  "black": [],
+  "freeze": [],
+  "lufs": -15.0,
+  "true_peak": -1.7,
+  "flash": {
+   "qua": 0.0,
+   "sat": 0.001736111111111111,
+   "o10": 0.0,
+   "o10sat": 0.015151515151515152,
+   "giay": 493.25,
+   "max": 3.0,
+   "vuot": []
+  },
+  "mix": {
+   "lufs": -15.01,
+   "true_peak_dbtp": -1.7,
+   "voice_over_music_db": {
+    "median": 18.5,
+    "min": 14.0,
+    "phrases": 32
+   },
+   "stem_sum_error_db": -132.5,
+   "quiet": [],
+   "warnings": [
+    "stem dialogue đỉnh 0.2 dBFS, đã ghi bằng float"
+   ]
+  },
+  "srt_issues": [],
+  "srt_cues": 242,
+  "text_clash": [],
+  "dialogue": {
+   "lines": 157,
+   "cer_mean": 0.008,
+   "doubtful": []
+  },
+  "lipsync": {
+   "lines": 121,
+   "within_2_frames": 120,
+   "median_r": 0.7,
+   "worst": [
+    {
+     "line": "S18.01.0",
+     "r_at_zero": 0.36,
+     "best_lag_frames": -2,
+     "r_best": 0.65
+    },
+    {
+     "line": "S8.04.0",
+     "r_at_zero": 0.49,
+     "best_lag_frames": 0,
+     "r_best": 0.49
+    },
+    {
+     "line": "S13.02.0",
+     "r_at_zero": 0.52,
+     "best_lag_frames": 0,
+     "r_best": 0.52
+    },
+    {
+     "line": "S3.04.0",
+     "r_at_zero": 0.53,
+     "best_lag_frames": -1,
+     "r_best": 0.58
+    },
+    {
+     "line": "S6.07.0",
+     "r_at_zero": 0.53,
+     "best_lag_frames": 0,
+     "r_best": 0.53
+    }
+   ]
+  },
+  "picture_sync": [
+   {
+    "line": "S2.01.0",
+    "t": 45.25,
+    "psnr": {
+     "-3": 31.3,
+     "-1": 34.5,
+     "0": 38.6,
+     "1": 32.9,
+     "3": 26.9
+    },
+    "ok": true
+   },
+   {
+    "line": "S5.06.0",
+    "t": 153.917,
+    "psnr": {
+     "-3": 30.4,
+     "-1": 35.2,
+     "0": 40.2,
+     "1": 37.1,
+     "3": 31.6
+    },
+    "ok": true
+   },
+   {
+    "line": "S9.05.0",
+    "t": 264.208,
+    "psnr": {
+     "-3": 26.1,
+     "-1": 32.2,
+     "0": 39.9,
+     "1": 36.2,
+     "3": 33.5
+    },
+    "ok": true
+   },
+   {
+    "line": "S13.03.0",
+    "t": 375.958,
+    "psnr": {
+     "-3": 29.7,
+     "-1": 37.8,
+     "0": 40.3,
+     "1": 38.3,
+     "3": 30.0
+    },
+    "ok": true
+   },
+   {
+    "line": "S17.04.0",
+    "t": 483.333,
+    "psnr": {
+     "-3": 27.5,
+     "-1": 34.1,
+     "0": 39.9,
+     "1": 36.7,
+     "3": 31.7
+    },
+    "ok": true
+   },
+   {
+    "line": "S21.04.0",
+    "t": 602.125,
+    "psnr": {
+     "-3": 30.8,
+     "-1": 32.6,
+     "0": 33.7,
+     "1": 31.7,
+     "3": 26.4
+    },
+    "ok": true
+   }
+  ],
+  "assets": [
+   "HC-BG-016",
+   "HC-BG-017",
+   "HC-BG-041",
+   "HC-BG-059",
+   "HC-BG-060",
+   "HC-CAM-001",
+   "HC-CAM-002",
+   "HC-CAM-003",
+   "HC-CHR-017",
+   "HC-CHR-018",
+   "HC-CHR-021",
+   "HC-CHR-026",
+   "HC-CHR-045",
+   "HC-CHR-049",
+   "HC-CHR-076",
+   "HC-CHR-077",
+   "HC-CHR-078",
+   "HC-CHR-153",
+   "HC-MOT-001",
+   "HC-MOT-002",
+   "HC-MOT-006",
+   "HC-MOT-007",
+   "HC-MOT-008",
+   "HC-MOT-009",
+   "HC-MOT-010",
+   "HC-MOT-011",
+   "HC-MOT-016",
+   "HC-MOT-018",
+   "HC-MOT-019",
+   "HC-MOT-020",
+   "HC-MOT-022",
+   "HC-MOT-024",
+   "HC-MOT-029",
+   "HC-MOT-030",
+   "HC-MOT-051",
+   "HC-MOT-052",
+   "HC-MOT-054",
+   "HC-MOT-055",
+   "HC-MOT-056",
+   "HC-MOT-057",
+   "HC-MOT-058",
+   "HC-MOT-059",
+   "HC-MOT-060",
+   "HC-MOT-061",
+   "HC-MOT-062",
+   "HC-MOT-063",
+   "HC-MOT-137",
+   "HC-MOT-195",
+   "HC-MOT-219",
+   "HC-MUS-019",
+   "HC-MUS-033",
+   "HC-MUS-061",
+   "HC-MUS-062",
+   "HC-MUS-063",
+   "HC-MUS-064",
+   "HC-MUS-075",
+   "HC-PRP-018",
+   "HC-PRP-021",
+   "HC-PRP-061",
+   "HC-PRP-063",
+   "HC-PRP-064",
+   "HC-SFX-030",
+   "HC-SFX-037",
+   "HC-SFX-039",
+   "HC-SFX-040",
+   "HC-SFX-060",
+   "HC-SFX-061",
+   "HC-SFX-073",
+   "HC-SFX-074",
+   "HC-SFX-075",
+   "HC-SFX-077",
+   "HC-SFX-117",
+   "HC-SFX-123",
+   "HC-SFX-125",
+   "HC-SFX-128",
+   "HC-SFX-130",
+   "HC-SFX-131",
+   "HC-SFX-139",
+   "HC-SFX-140",
+   "HC-SFX-162",
+   "HC-SFX-179",
+   "HC-VFX-015",
+   "HC-VFX-035",
+   "HC-VFX-084",
+   "HC-VFX-105",
+   "HC-VFX-109",
+   "HC-WPN-076"
+  ],
+  "assets_without_receipt": []
+ },
+ "visual_audio_score": null,
+ "human_review": "CHỜ NGƯỜI DUYỆT"
+}

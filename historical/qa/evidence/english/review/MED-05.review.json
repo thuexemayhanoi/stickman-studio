@@ -1,0 +1,126 @@
+{
+ "film": "MED-05",
+ "mp4_sha256": "634e28a2c7f7b4791f69259792c2ed461a33c8a33998cdb282b054856fd1dabe",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 14,
+  "dien_xuat": 8,
+  "nhan_vat": 7,
+  "boi_canh": 9,
+  "dien_thoai": 7,
+  "loi": 8,
+  "am": 8,
+  "lich_su": 8
+ },
+ "total": 69,
+ "blockers": [
+  "230,7–233 s: ảo ảnh lạc cảnh treo giữa bão cát, vệt trắng cắt ngang đầu nhân vật",
+  "435,8–436,1 s và 438,5–438,9 s: bát nước lơ lửng, không tay nào cầm",
+  "630,3–635 s: Tariq ngồi lơ lửng trên không, không có gì đỡ",
+  "651–668 s và 677–682 s: Tariq đứng đè lên hàng người ngồi, chân không chạm đất"
+ ],
+ "findings": [
+  {
+   "t": 230.7,
+   "level": "nặng",
+   "what": "230,7–233 s, giữa bão cát: hình ảo ảnh (thành phố, cây cọ xám và vệt nước trắng) hiện đè lên cảnh, vệt trắng cắt ngang khăn của người phía sau, bóng nhà chạm đầu Omar. Chuyện chưa nói gì tới ảo ảnh (mãi 337 s mới có), nên đây là lớp hình lạc cảnh, trông như lỗi dựng."
+  },
+  {
+   "t": 299.0,
+   "level": "nặng",
+   "what": "299–318 s, cận ở 310 s: ông lão ngã và Bako chồng lên nhau thành một khối rối. Đầu ông lão bị đầu và cánh tay Bako che gần hết, chỉ còn một con mắt và mảng tóc; tay Bako vắt ngang chính cằm mình, bàn chân ông lão thò ra dưới áo. Không đọc được là đang đỡ người."
+  },
+  {
+   "t": 435.8,
+   "level": "nặng",
+   "what": "Bát nước lơ lửng: 435,8–436,1 s bát treo sau lưng Zina khi em còn quay mặt sang phải, không tay nào chạm; 438,5–438,9 s bát lại treo giữa không khí sau lưng ông lão rồi ông mới quay lại. Những lúc 'cầm', bát cũng chỉ nằm trên nắm tay và che miệng, mũi người cầm."
+  },
+  {
+   "t": 630.3,
+   "level": "nặng",
+   "what": "630,3–635 s: Tariq ngồi trên không khí như có ghế vô hình, mông cao ngang đầu Bako, dưới người không có gì."
+  },
+  {
+   "t": 628.0,
+   "level": "nặng",
+   "what": "628–635 s, cú chuyển tình cảm của phim: lời kể nói Bako lấy tấm vải trên vai mình đắp cho nhà buôn, nhưng trên hình không có tấm vải nào. Bako chỉ giơ hai tay không lên đầu, vai chỉ có cuộn dây thừng; sáng hôm sau (636–650 s) Tariq cũng không đắp gì. Đến 790–797 s Tariq trả một tấm vải xanh có tua mà người xem chưa từng thấy."
+  },
+  {
+   "t": 651.0,
+   "level": "nặng",
+   "what": "651–668 s và 677–682 s: Tariq đứng đè lên hàng người ngồi. Bàn chân anh ở ngang ngực, đùi hai người phía trước và vẽ đè lên họ, không chạm đất, không có bóng; trông như lơ lửng hoặc giẫm lên người. Đây lại là cảnh lật bài của phim."
+  },
+  {
+   "t": 292.0,
+   "level": "vừa",
+   "what": "292–298 s: lời kể nói Zina xoắn đuôi khăn và Bako nhận ra, đây là manh mối chính. Hình chỉ có thân dưới Zina ở góc phải, đầu bị cắt khỏi khung, không có động tác xoắn khăn; cảnh 280–288 s cũng không thấy."
+  },
+  {
+   "t": 523.0,
+   "level": "vừa",
+   "what": "523–535 s: gấu áo ướt và việc vắt nước lên môi từng người không thấy trên hình; Musa chỉ cúi xuống giữa đống người nằm chồng nhau. Phải nghe lời mới hiểu."
+  },
+  {
+   "t": 584.0,
+   "level": "vừa",
+   "what": "584–596 s: 'mười hai lần xé giấy' không được diễn, máy giữ một cảnh người ngồi nghe khoảng 15 giây. Đến 603 s tờ giấy trên tay Tariq vẫn nguyên."
+  },
+  {
+   "t": 118.0,
+   "level": "vừa",
+   "what": "Đụn cát lớn y hệt có mặt từ đêm đầu (118 s), lúc người đưa thư đi (147 s) và trước bão (224 s). Cú lật 'vẫn là đụn cát đó, bốn đêm' vì thế mất sức: người xem đã thấy nó từ trước khi lạc."
+  },
+  {
+   "t": 240.0,
+   "level": "vừa",
+   "what": "240–249 s: Musa ngồi xổm, đứng thẳng rồi lại ngồi xổm trong vài giây mà không có lý do; tư thế nhảy khi đổi câu."
+  },
+  {
+   "t": 440.0,
+   "level": "vừa",
+   "what": "Mỗi lần Tariq ngồi xổm (430–445, 474–500, 610–630, 640–644 s), hai đuôi thắt lưng vàng thò xuống dưới mặt đất như chân ghế; ở cận cảnh 640 s rất rõ."
+  },
+  {
+   "t": 657.0,
+   "level": "vừa",
+   "what": "Lời nói 'hai trăm người' nhưng chỉ thấy khoảng mười bốn người ngồi. Trong hàng có bản sao của chính Musa (khăn xanh, mắt đục) và nhiều bản sao dáng Tariq, dễ nhầm với nhân vật chính. Mười hai người được mua cũng chỉ thấy sáu đến chín, dáng thay đổi giữa các cảnh."
+  },
+  {
+   "t": 537.0,
+   "level": "nhẹ",
+   "what": "537–545 s: người kiệt sức sắp chết khát vẫn ngồi đội rổ hàng trên đầu và nằm ôm khối muối, trái với không khí cảnh."
+  },
+  {
+   "t": 260.0,
+   "level": "nhẹ",
+   "what": "249–274 s: áo Musa khi cúi có lỗ tam giác nhìn xuyên ra nền giữa thân và tay áo."
+  },
+  {
+   "t": 337.0,
+   "level": "nhẹ",
+   "what": "337–342 s: lời nói 'anh thấy một cái hồ' nhưng hình là bóng nhà và cây cọ lưng chừng đụn cát, vệt mờ đè lên mặt Tariq."
+  },
+  {
+   "t": 0.0,
+   "level": "nhẹ",
+   "what": "0–25 s đầu gần như một cảnh toàn tĩnh, người rất nhỏ, không có mặt nào để bám; mở phim chậm so với lời kể tốt."
+  },
+  {
+   "t": 64.0,
+   "level": "nhẹ",
+   "what": "Phong bì nắp nhọn có dấu sáp đỏ trên tay Tariq và áo cài cúc cổ bẻ của Omar trông hiện đại hơn năm 1352. Nắp bầu nước vẽ thành chậu gỗ to. Các chi tiết lớn (nhà muối, người đi trước báo tin, người dẫn đường hỏng mắt, thả nô lệ để chuộc lỗi) hợp nguồn."
+  },
+  {
+   "t": 640.0,
+   "level": "nhẹ",
+   "what": "Diễn xuất toàn phim cứng: tay trái Tariq luôn giữ phong bì, nắm tay Bako luôn chìa ra trước, thân ít chuyển động; mắt nhìn phần lớn đúng hướng và có chớp mắt."
+  },
+  {
+   "t": 0.0,
+   "level": "nhẹ",
+   "what": "Ảnh bìa: chữ lớn, đọc tốt ở cỡ nhỏ, đúng nội dung; chữ O chạm mép khăn cạnh mắt Musa, nửa phải tối và trống."
+  }
+ ],
+ "method": "Đọc hết SRT, JSON mô tả và ảnh bìa. Xem 169 khung cách nhau 5 giây trên toàn phim (640 px mỗi khung), rồi trích dày hơn ở các chỗ nghi ngờ (đến 6 khung mỗi giây, có khung cắt từ cỡ gốc) để loại trừ khung chuyển cảnh. Không xem trọn phim ở tốc độ thật. Không nghe được: mục 'loi' và 'am' chấm theo số đo máy trong EN-MED-05.technical.json (CER trung bình 0,005; khẩu hình 129/132 câu trong ±2 khung, r trung vị 0,71; −15,0 LUFS, đỉnh −1,6 dBTP; lời cao hơn nhạc trung vị 17,3 dB, thấp nhất 13,9 dB; không có đoạn mất tiếng) và SRT; chất giọng, độ phân biệt giọng và chất nhạc chưa được tai người kiểm. Chữ trên hình (tên phim, thẻ thời gian, THE END) không thấy lỗi chính tả. Không đọc kịch bản, mã nguồn, hồ sơ bàn giao hay lịch sử git."
+}

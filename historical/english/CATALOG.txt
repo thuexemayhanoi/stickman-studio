@@ -1,0 +1,1241 @@
+LOOKS: cq_dem_vay cq_kho_thoc cq_ngay_gio cq_som_mai med_lang_chieu trung_tinh ww1_ben_cang ww1_binh_minh ww1_lan_dem ww1_nha_may ww1_van_phong ww2_pho_mua ww3_ga_dem ww3_khan_cap ww3_mat_dien ww3_phong_day
+HC-CHR-001 | WW1 | Lành: lính thợ viết thư thuê
+HC-CHR-002 | WW1 | Cả Thìn: lính thợ to tay
+HC-CHR-003 | WW1 | Bác Tư Kèn: thợ già ngậm tẩu | made for WW1-01
+HC-CHR-004 | WW1 | Jeanne: nữ thợ nhà máy
+HC-CHR-005 | WW1 | Viên kiểm duyệt: người đọc thư
+HC-CHR-006 | WW1 | Bà cụ mẹ Thìn: khăn mỏ quạ, áo tứ thân
+HC-CHR-007 | WW1 | Cô Gấm: người viết thư thuê ở làng
+HC-CHR-008 | WW1 | Lính thợ A: áo khoác dài, mũ nỉ mềm
+HC-CHR-009 | WW1 | Lính thợ B: khăn quấn kín cằm, bụng tròn
+HC-CHR-010 | WW1 | Lính thợ C: rất trẻ, áo thùng thình
+HC-CHR-011 | WW1 | Đốc công nhà máy: râu ghi đông, bụng lớn
+HC-CHR-012 | WW1 | Nữ công nhân nhà máy: bluza thắt eo, tóc búi cao
+HC-CHR-013 | WW1 | Người lính về phép: áo choàng xẻ vạt, mũ sắt, ba lô
+HC-CHR-014 | WW1 | Phu trạm đưa thư ở làng quê
+HC-CHR-015 | WW1 | Nữ hộ lý: khăn trắng phủ vai
+HC-CHR-016 | CQ | Mặc: viên lại trẻ coi kho | made for CQ-01
+HC-CHR-017 | CQ | Bà Lựu: khăn vấn cao, giỏ tre | made for CQ-01
+HC-CHR-018 | CQ | Bé Tảo: áo người lớn quét đất
+HC-CHR-019 | CQ | Quan Hứa: quan coi kho, áo rộng dần
+HC-CHR-020 | CQ | Khuyển: người bán thịt vai rộng
+HC-CHR-021 | CQ | Lính Đỗ: mũ da lệch, giáp da tấm
+HC-CHR-022 | CQ | Dân phố A: ông lão râu dài, áo vá, chống gậy
+HC-CHR-023 | CQ | Dân phố B: người mẹ địu con sau lưng
+HC-CHR-024 | CQ | Dân phố C: thợ mộc, khăn buộc trán, cuộn dây
+HC-CHR-025 | CQ | Dân phố D: học trò áo dài ống rộng
+HC-CHR-026 | CQ | Dân phố E: người đàn bà trùm khăn kín đầu vai
+HC-CHR-027 | CQ | Lính già giữ thành: giáp da, khăn quấn cổ, râu bạc
+HC-CHR-028 | CQ | Người nhà quyền quý: tóc búi cao cài trâm
+HC-CHR-029 | CQ | Người nấu cháo: tạp dề da, tay áo buộc, người tròn
+HC-CHR-030 | CQ | Người đưa tin: áo choàng ngắn, mũ rộng vành
+HC-CHR-031 | WW3 | An: thợ tín hiệu trẻ, túi đồ nghề to hơn lưng
+HC-CHR-032 | WW3 | Ông Bách: trưởng ga già, mũ cũ, chùm chìa khóa | made for WW3-01
+HC-CHR-033 | WW3 | Nhím: bé 7 tuổi, tóc dựng, áo mưa vàng | made for WW3-01
+HC-CHR-034 | WW3 | Khôi: người trực đài, tai nghe ở cổ
+HC-CHR-035 | WW3 | Cô Tuyến: dáng vuông, sổ kẹp nách
+HC-CHR-036 | WW3 | Người trú A: áo phao phồng, khăn ống
+HC-CHR-037 | WW3 | Người trú B: sinh viên áo trùm mũ, ba lô
+HC-CHR-038 | WW3 | Người trú C: người mẹ bế con quấn chăn
+HC-CHR-039 | WW3 | Người trú D: đầu bếp tạp dề, mũ vải
+HC-CHR-040 | WW3 | Người trú E: ông lão áo len dài khuy, ba toong
+HC-CHR-041 | WW3 | Người trú F: người giao hàng mũ bảo hiểm tròn
+HC-CHR-042 | WW3 | Người trú G: bác sĩ áo blouse khoác ngoài áo ấm
+HC-CHR-043 | WW3 | Người trú H: cậu bé khăn len quấn ba vòng
+HC-CHR-044 | WW3 | Người trú I: nhạc công đeo bao đàn
+HC-CHR-045 | CQ | Bộ đám đông xếp hàng nhận thóc mùa đông, 12 dáng | made for CQ-01
+HC-CHR-046 | CQ | Thợ chỉnh chuông già lưng gù, tạp dề da | made for CQ-02
+HC-CHR-047 | CQ | Đội nữ gõ chuông nước Tăng, váy dài, vồ gỗ (6 dáng, dáng 1 là em nhỏ cầm vồ dài nhất) | made for CQ-02
+HC-CHR-048 | CQ | Người mang thư thuê, đòn gánh hai đầu: một đầu thư, một đầu áo | made for CQ-03
+HC-CHR-049 | CQ | Lính Tần cấp thấp: áo giáp mảnh, khăn chít đầu | made for CQ-03
+HC-CHR-050 | CQ | Người đàn bà nước Sở: khăn trùm thấp, tay trái cầm kim | made for CQ-03
+HC-CHR-051 | CQ | Dân phu đào kênh đủ ba lứa tuổi, chân trần | made for CQ-04
+HC-CHR-052 | CQ | Quan đo đất: áo sạch, mũ dẹt dài, thước dài | made for CQ-04
+HC-CHR-053 | CQ | Người chép thư thuê: bàn gỗ đeo ngực, bút cài tai | made for CQ-05
+HC-CHR-054 | CQ | Môn khách mũ cao, bộ 8 dáng đang cãi nhau | made for CQ-05
+HC-CHR-055 | CQ | Người chợ Hàm Dương: gánh hàng, khách mua, bán gà, xách làn, que ngào, chạy bánh (6 dáng) | made for CQ-05
+HC-CHR-056 | CQ | Viên lại chép án: lưng thẳng quá mức, chùm thẻ và túi mực bên hông | made for CQ-06
+HC-CHR-057 | CQ | Hai người lính Tần lấm bùn: một cao vai lệch (dáng 0), một ngang cổ ngắn (dáng 1) | made for CQ-06
+HC-CHR-058 | CQ | Quan huyện béo chân đau, kỷ tựa thấp đeo theo | made for CQ-06
+HC-CHR-059 | CQ | Người gác cổng: mũ lệch, ôm bó phù gỗ | made for CQ-07
+HC-CHR-060 | CQ | Ông lão chân quấn vải, thắt lưng bằng dây rơm | made for CQ-07
+HC-CHR-061 | CQ | Đoàn thợ áo thô chân đất, 6 dáng | made for CQ-07
+HC-CHR-062 | MED | Thợ đá Đại Việt: cởi trần đóng khố, khăn đầu rìu | made for MED-01
+HC-CHR-063 | MED | Dân làng gánh trắng ban đêm, 8 dáng | made for MED-01
+HC-CHR-064 | MED | Bà chủ nhà nhuộm: tay chàm tới khuỷu, váy đụp thời Trần | made for MED-02
+HC-CHR-065 | MED | Lính trinh sát Đại Lý: áo giáp mượn quá khổ | made for MED-02
+HC-CHR-066 | MED | Lính nhà Trần: tóc cắt sát đầu, khăn chàm buộc cổ tay | made for MED-02
+HC-CHR-067 | MED | Người đàn tì bà mù: đầu cạo, đàn đeo lưng | made for MED-03
+HC-CHR-068 | MED | Người đàn bà giả ma Heike: áo nhiều lớp, tóc xõa | made for MED-03
+HC-CHR-069 | MED | Lính bắt phu thời Nam Bắc triều Nhật: giáp chắp vá, buộc dây lệch | made for MED-03
+HC-CHR-070 | MED | Phu khuân vác Baghdad: đệm vai da, dây thừng | made for MED-04
+HC-CHR-071 | MED | Học giả già băng mắt, áo dài sờn | made for MED-04
+HC-CHR-072 | MED | Lính Mông Cổ trẻ: mũ lông, áo cổ chéo buộc dây, ủng mềm (ngựa là đạo cụ riêng) | made for MED-04
+HC-CHR-073 | MED | Người dẫn đường sa mạc: khăn chàm, một mắt mờ một mắt đục | made for MED-05
+HC-CHR-074 | MED | Người đào muối Taghaza, 12 dáng, tay bạc muối | made for MED-05
+HC-CHR-075 | MED | Thương nhân đoàn muối: áo choàng đẹp, túi giấy tờ ôm trước ngực | made for MED-05
+HC-CHR-076 | MED | Sư coi hang: áo nâu vá, tràng hạt gỗ | made for MED-06
+HC-CHR-077 | MED | Nữ thợ trát vữa: tay áo buộc dây vải, bay giắt lưng, xách thùng vữa | made for MED-06
+HC-CHR-078 | MED | Lái buôn Con đường tơ lụa: mũ nỉ nhọn, râu xoăn, giày đường xa | made for MED-06
+HC-CHR-079 | MED | Trẻ em Novgorod: áo vải len viền dệt, ủng to (hai em: bé gái tóc bện, cậu bé mũ sụp) | made for MED-07
+HC-CHR-080 | MED | Bà giáo phố cổ: thấp chắc, đai dệt hoa, que xương cài tóc | made for MED-07
+HC-CHR-081 | MED | Lái buôn da: bụng to, áo lông, túi thư nợ | made for MED-07
+HC-CHR-082 | MED | Bà quản nhà: cao, khăn lúp, tạp dề trắng, chùm chìa khóa bên hông | made for MED-08
+HC-CHR-083 | MED | Thầy thuốc trung cổ: áo thụng gọn gàng, túi da rút dây đeo hông, găng tay trái không tháo | made for MED-08
+HC-CHR-084 | MED | Nhóm người trốn trong nhà phong, 9 dáng | made for MED-08
+HC-CHR-085 | WW1 | Lành ngày về làng: áo dạ dài, mũ nỉ cũ, kèn đeo lưng, tay nải (vai đã có áo thợ ở HC-CHR-001) | made for WW1-01
+HC-CHR-086 | WW1 | Cô Gấm ngồi quán đêm đông: khăn mỏ quạ, áo bông chần, giỏ ấm tích (vai đã có nón ở HC-CHR-007) | made for WW1-01
+HC-CHR-087 | WW1 | Lý Khoan: khăn xếp, áo the đen, ô đen kẹp nách | made for WW1-02
+HC-CHR-088 | WW1 | Phó Bền: thợ mộc lùn vai rộng, tóc búi cài bút chì đỏ | made for WW1-02
+HC-CHR-089 | WW1 | Trai làng áo vá, cõng em gái trên lưng | made for WW1-02
+HC-CHR-090 | WW1 | Nữ phu gùi Carnia: khăn đen, váy dài, gùi gerla, gậy sắt, băng tay đỏ vạch đếm | made for WW1-03
+HC-CHR-091 | WW1 | Bà già gùi hàng Carnia: lưng cong, tẩu nhỏ, tay chắp sau | made for WW1-03
+HC-CHR-092 | WW1 | Thợ Hoa ở Flanders: mũ da vạt tai, áo bông, tay áo dài hơn tay | made for WW1-04
+HC-CHR-093 | WW1 | Chủ trại Flanders đội mũ lưỡi trai vải: bản trẻ 1919 (dáng 0) và bản già 1953 (dáng 1) | made for WW1-04
+HC-CHR-094 | WW1 | Cô sinh viên 1975: tóc ngắn, áo len rộng, ôm bình đồng | made for WW1-04
+HC-CHR-095 | WW1 | Bà chủ tiệm: áo khoác mặc trong nhà, tay quấn vải, chùm chìa khóa | made for WW1-05
+HC-CHR-096 | WW1 | Cậu bé giữ chỗ thuê: mũ len quá to, dây xâu thẻ số | made for WW1-05
+HC-CHR-097 | WW1 | Lính phục viên: áo khoác nhuộm lại, một ống tay ghim lên | made for WW1-05
+HC-CHR-098 | WW1 | Người gác biển Samoa: tóc cắt ngắn, khăn vải quấn hông, mái chèo gác ngang đùi | made for WW1-06
+HC-CHR-099 | WW1 | Người phụ nữ Samoa khăn quấn vai: dáng 0 đủ màu, dáng 1 bóng đen ven trăng | made for WW1-06
+HC-CHR-100 | WW1 | Bé gái Samoa tám tuổi quấn chăn từ vai xuống gối, vòng cổ vỏ ốc (thuyền là đạo cụ riêng) | made for WW1-06
+HC-CHR-101 | WW1 | Thợ mộc Nhật già: khăn quấn trán, bút mực giắt tai | made for WW1-07
+HC-CHR-102 | WW1 | Tù binh Đức cao lêu nghêu: áo lính cũ, tạp dề mộc, ngón tay to | made for WW1-07
+HC-CHR-103 | WW1 | Dàn hợp xướng nam của trại, 7 dáng, có người đội khăn hát bè nữ | made for WW1-07
+HC-CHR-104 | WW1 | Tù binh Himalaya kể chuyện: khăn dày quấn cổ, áo lính cũ | made for WW1-08
+HC-CHR-105 | WW1 | Cô thư ký 1916: cổ áo trắng, tóc tết vòng, đầu ngón dính mực giấy than | made for WW1-08
+HC-CHR-106 | WW1 | Người giữ kho lưu trữ: găng tay vải trắng, áo len, bưng hộp phẳng | made for WW1-08
+HC-CHR-107 | WW2 | Bà chủ ghe miền Nam: khăn rằn vấn đầu, đòn gánh chống như gậy | made for WW2-01
+HC-CHR-108 | WW2 | Phu cao su già: lưng khòm, nón mê sờn vành, áo vá, tay nải nhỏ | made for WW2-01
+HC-CHR-109 | WW2 | Bé gái mặc áo người lớn dài quá gối, tóc cháy nắng | made for WW2-01
+HC-CHR-110 | WW2 | Thợ cắt tóc Hải Phòng: ria tỉa, tóc bóng, lược kéo giắt túi áo | made for WW2-02
+HC-CHR-111 | WW2 | Chủ trang trại miền nam nước Pháp: bụng to, mũ rơm, khăn đỏ | made for WW2-02
+HC-CHR-112 | WW2 | Người chăn ngựa: mũ nồi, giày vải đế dây buộc cổ chân, đai vải đen | made for WW2-02
+HC-CHR-113 | WW2 | Người dẫn khách bảo tàng: áo khoác dài, khăn len vá, tay xa lướt trên tường | made for WW2-03
+HC-CHR-114 | WW2 | Thủy thủ trẻ: mũ dải băng, áo sọc, tai to vểnh | made for WW2-03
+HC-CHR-115 | WW2 | Thợ mộc già của bảo tàng: râu rậm, đinh ngậm miệng, tạp dề túi búa | made for WW2-03
+HC-CHR-116 | WW2 | Nữ sinh Nhật thời chiến: băng trán, hai bím tóc, tay áo buộc xắn, quần thụng | made for WW2-04
+HC-CHR-117 | WW2 | Bà lão áo len xám: lưng thẳng, hai tay luôn đút túi | made for WW2-04
+HC-CHR-118 | WW2 | Cô bé trang trại: tóc rơm buộc hai chùm, váy yếm, đầu gối trầy dán băng | made for WW2-04
+HC-CHR-119 | WW2 | Thợ may Vienna: bành tô dài thanh lịch (dáng 0), về sau áo chắp mảnh rèm (dáng 1) | made for WW2-05
+HC-CHR-120 | WW2 | Người kéo xe Thượng Hải: nón nan, quần xắn cao, bắp chân gân guốc (xe kéo là đạo cụ riêng) | made for WW2-05
+HC-CHR-121 | WW2 | Bé gái chui rèm: mép rèm hoa vắt trên đầu và lưng, đầu tròn tóc mái | made for WW2-05
+HC-CHR-122 | WW2 | Cô bé mũ len đỏ chóp dài, ủng quá cỡ | made for WW2-06
+HC-CHR-123 | WW2 | Thầy giáo áo cổ lọ: vai dính phấn, đi khập khiễng, kẹp chồng vở | made for WW2-06
+HC-CHR-124 | WW2 | Lao công coi lò: tạp dề da, que cời lò, râu quai nón bạc | made for WW2-06
+HC-CHR-125 | WW2 | Thư ký cảng: áo khoác xám rộng thùng thình, sổ kẹp nách, chìa khóa đeo cổ | made for WW2-07
+HC-CHR-126 | WW2 | Phu khuân vác cảng: vai rộng, khăn quấn đầu, ria muối tiêu, bao lúa trên vai | made for WW2-07
+HC-CHR-127 | WW2 | Bé gái váy may từ rèm hoa: khuyên rèm còn ở gấu, đầu gối to hơn bắp chân | made for WW2-07
+HC-CHR-128 | WW2 | Nhân viên phơi giấy: blouse xám, găng vải, hai tay giữ tờ giấy ướt | made for WW2-08
+HC-CHR-129 | WW2 | Cậu bé đưa giấy: mũ lưỡi trai to, quần cụt, cặp học trò thò giấy | made for WW2-08
+HC-CHR-130 | WW2 | Thợ máy xúc: quần yếm, tay to, đi nhón rón rén quanh giấy | made for WW2-08
+HC-CHR-131 | WW2 | Ông gác phòng không: mũ sắt trơn, bụng tròn, dắt xe đạp cũ | made for WW2-09
+HC-CHR-132 | WW2 | Cô trông thú: ủng cao su cao, áo khoác túi căng bánh mì | made for WW2-09
+HC-CHR-133 | WW2 | Voi con: đi rất êm, tai tam giác phe phẩy, vòi vươn được | made for WW2-09
+HC-CHR-134 | WW2 | Thợ giặt: thấp đậm vai rộng, hai tay đỏ, tạp dề ướt nhỏ giọt | made for WW2-10
+HC-CHR-135 | WW2 | Bé gái đeo túi kẹp phơi trước ngực, hai bím ngắn cong | made for WW2-10
+HC-CHR-136 | WW2 | Sĩ quan chỉ huy toán lính: găng tay da, cổ áo cài kín, dáng luôn thẳng | made for WW2-10
+HC-CHR-137 | WW2 | Người mẹ Liverpool ba độ tuổi, cùng một tạp dề hoa (dáng 0: 22, dáng 1: 48, dáng 2: 78) | made for WW2-11
+HC-CHR-138 | WW2 | Thủy thủ người Hoa: áo len xanh cổ cao, đứng dang chân như trên boong, túi vải | made for WW2-11
+HC-CHR-139 | WW2 | Con gái cằm hếch, bốn độ tuổi (dáng 0: 30, dáng 1: 9, dáng 2: 55, dáng 3: 79) | made for WW2-11
+HC-CHR-140 | WW2 | Người đọc báo: cao lêu nghêu, áo sơ mi trắng duy nhất, một tay múa một tay cầm báo | made for WW2-12
+HC-CHR-141 | WW2 | Người lấy mủ già: lưng cong, mũ lá, ống điếu úp ngược không thuốc, xô mủ | made for WW2-12
+HC-CHR-142 | WW2 | Chủ kho cao su: kính gọng vàng, quạt lá, sổ nợ to như cánh cửa | made for WW2-12
+HC-CHR-143 | WW3 | An đi trong hầm: mũ có đèn trán, áo mưa ngắn, cuộn dây điện thoại quàng người (vai đã có áo phản quang và túi đồ nghề ở HC-CHR-031) | made for WW3-01
+HC-CHR-144 | WW3 | Người vẽ bản đồ: kính tròn, bút chì cài búi tóc, ống bản đồ sau lưng | made for WW3-02
+HC-CHR-145 | WW3 | Dân làng Mây Trong, 5 dáng áo màu đất, đi nhón chân | made for WW3-02
+HC-CHR-146 | WW3 | Bà lao công ca đêm: thấp đậm, khăn vuông, cây lau cao hơn người | made for WW3-03
+HC-CHR-147 | WW3 | Bộ ủy ban điều trần ba người (chủ tọa búi tóc bạc, ủy viên cặp da, ủy viên béo tròn); bàn dài là đạo cụ riêng | made for WW3-03
+HC-CHR-148 | WW3 | Ca trực đêm, 4 dáng: trưởng ca, anh nuôi khay cháo, người nghe bản tin, nhân viên trực bàn; quân phục hư cấu trơn | made for WW3-03
+HC-CHR-149 | WW3 | Bộ trẻ em trên tàu, 20 dáng áo khoác quá cỡ | made for WW3-04
+HC-CHR-150 | WW3 | Người vẫy tay bên đường, 10 bộ hóa trang chắp vá từ đồ trong nhà | made for WW3-04
+HC-CHR-151 | WW3 | Dân cảng Sậy, 14 nghề nhận ra từ dáng (bán cá, thợ giày, thị trưởng, lái phà, thợ bánh, cô giáo, học trò, vá lưới, bà đỡ, gác hải đăng, thợ mộc, thợ máy, nhạc công mù, bán trứng) | made for WW3-05
+HC-CHR-152 | WW3 | Ông Lâm: vest rộng quá khổ, mũ phớt cũ, vali buộc dây | made for WW3-05
+HC-CHR-153 | ALL | Đám trẻ con xúm xem, 8 dáng (trẻ làng quê, có chú tiểu cầm chổi, chị cõng em) | made for CQ-02 MED-03 MED-06 WW1-01 WW1-02 WW1-08 WW2-01
+HC-CHR-154 | ALL | Người xách đèn đi đêm (dáng 0: đèn lồng giấy, áo choàng; dáng 1: đèn bão, áo khoác dày) | made for CQ-02 MED-06 WW1-02
+HC-CHR-155 | ALL | Người lái đò, 3 dáng: ông râu dài gác sào ngang vai, tay chèo cởi trần nón rách, người chở hàng vai cháy nắng | made for CQ-07 MED-07 WW2-01 WW2-12
+HC-CHR-156 | ALL | Linh mục già (dáng 0: áo chùng đen, mũ vành tròn, tai to; dáng 1: tu sĩ trung đại áo thụng vá, đầu chừa vành tóc) | made for MED-08 WW1-04
+HC-CHR-157 | ALL | Viên chức đi kiểm tra: mũ quả dưa, cặp da mỏng, ô đen móc trên cẳng tay | made for WW2-09 WW2-11
+HC-CHR-158 | ALL | Chủ quán gốc Hoa: tạp dề trắng dài, khăn vắt vai (dáng 0: trung niên, ấm trà; dáng 1: già còng, kính buộc dây) | made for WW1-04 WW2-11
+HC-CHR-159 | ALL | Lính gác ngủ đứng (dáng 0: to như cánh cổng, ôm gậy như ôm gối; dáng 1: lính trẻ mũ rộng, gậy tuần vác vai) | made for CQ-05 WW1-07
+HC-CHR-160 | ALL | Cụ già giữ làng: khăn vấn trắng, râu bạc dài, gậy trúc cao hơn vai | made for WW1-02 WW2-01
+HC-MOT-001 | ALL | Đứng thở, vai rũ vì mệt
+HC-MOT-002 | ALL | Đứng thẳng, hai tay chắp sau lưng
+HC-MOT-003 | ALL | Đứng co ro ôm người vì lạnh
+HC-MOT-004 | ALL | Đứng chống gậy, dồn sức lên một tay
+HC-MOT-005 | ALL | Ngồi ghế, hai tay đặt trên bàn
+HC-MOT-006 | ALL | Ngồi thùng, kê giấy lên gối để viết
+HC-MOT-007 | ALL | Ngồi xổm, hai khuỷu tay tì gối
+HC-MOT-008 | ALL | Quỳ gối, lưng thẳng, tay đặt đùi
+HC-MOT-009 | ALL | Ngồi bệt co chân, tay ôm gối
+HC-MOT-010 | ALL | Đứng xếp hàng, đổi chân trụ
+HC-MOT-011 | ALL | Đứng ôm vật trước bụng bằng hai tay
+HC-MOT-012 | ALL | Ngồi ngủ gục, đầu gật
+HC-MOT-013 | ALL | Đứng áp ống nghe vào tai | made for WW3-01
+HC-MOT-014 | ALL | Đứng tựa vai vào cột, chân bắt chéo
+HC-MOT-015 | ALL | Đứng bế con, đung đưa nhẹ
+HC-MOT-016 | ALL | Đứng thoải mái, chuyện trò, trọng tâm đổi chậm
+HC-MOT-017 | ALL | Đi thường của người trẻ
+HC-MOT-018 | ALL | Đi chậm, đầu cúi, chân kéo
+HC-MOT-019 | ALL | Đi già, lưng còng, bước ngắn
+HC-MOT-020 | ALL | Đi khập khiễng một chân
+HC-MOT-021 | ALL | Chạy gấp
+HC-MOT-022 | ALL | Trẻ con lon ton, nhún
+HC-MOT-023 | ALL | Rón rén trong đêm
+HC-MOT-024 | ALL | Đi đĩnh đạc, thân thẳng, tay ít đung đưa
+HC-MOT-025 | ALL | Đi vác nặng, thân đổ trước
+HC-MOT-026 | ALL | Đi ngược gió, tay che mặt
+HC-MOT-027 | ALL | Xòe tay phân trần
+HC-MOT-028 | ALL | Đưa vật cho người đối diện
+HC-MOT-029 | ALL | Nhận vật bằng hai tay
+HC-MOT-030 | ALL | Chỉ tay về phía trước
+HC-MOT-031 | ALL | Viết chữ, tay chạy theo dòng
+HC-MOT-032 | ALL | Dừng bút, ngẩng lên nghĩ | made for WW1-01
+HC-MOT-033 | ALL | Khắc thẻ tre, nhát ngắn lặp lại
+HC-MOT-034 | ALL | Đưa thẻ lên thổi bụi | made for CQ-01
+HC-MOT-035 | ALL | Gấp thư, cất vào ngực áo
+HC-MOT-036 | ALL | Mở thư, nâng lên đọc
+HC-MOT-037 | ALL | Lắc đầu chậm
+HC-MOT-038 | ALL | Gật đầu, mắt nhắm một nhịp
+HC-MOT-039 | ALL | Ngẩng nhìn lên cao
+HC-MOT-040 | ALL | Ngoái đầu lại phía sau
+HC-MOT-041 | ALL | Thở dài, vai hạ
+HC-MOT-042 | ALL | Đưa ngón tay lên môi xin im lặng
+HC-MOT-043 | ALL | Đặt tay lên vai người bên cạnh
+HC-MOT-044 | ALL | Cúi chào, hai tay chắp trước
+HC-MOT-045 | ALL | Quệt mắt bằng cổ tay
+HC-MOT-046 | ALL | Gõ nhịp bằng ngón tay
+HC-MOT-047 | ALL | Nhấc ống nghe rồi áp tai
+HC-MOT-048 | ALL | Giật mình, rụt vai
+HC-MOT-049 | ALL | Gạt miệng đấu thóc | made for CQ-01
+HC-MOT-050 | ALL | Đóng dấu xuống bàn
+HC-MOT-051 | ALL | Bình thản
+HC-MOT-052 | ALL | Cười nhẹ
+HC-MOT-053 | ALL | Cười rồi tắt dần | made for WW1-01
+HC-MOT-054 | ALL | Buồn nén lại
+HC-MOT-055 | ALL | Sắp khóc, mắt ngấn nước
+HC-MOT-056 | ALL | Lo lắng
+HC-MOT-057 | ALL | Sợ
+HC-MOT-058 | ALL | Giận mà nén
+HC-MOT-059 | ALL | Ngạc nhiên
+HC-MOT-060 | ALL | Mệt, mí nặng
+HC-MOT-061 | ALL | Nghi ngờ, một bên mày nhướn
+HC-MOT-062 | ALL | Dịu dàng
+HC-MOT-063 | ALL | Quyết tâm
+HC-MOT-064 | ALL | Lắng nghe chăm chú
+HC-MOT-065 | CQ | Gõ chuông hai điểm giữa và bên, thân xoay theo | made for CQ-02
+HC-MOT-066 | CQ | Áp tay lên chuông để nghe rung | made for CQ-02
+HC-MOT-067 | CQ | May áo bằng tay trái, cắn chỉ | made for CQ-03
+HC-MOT-068 | CQ | Đi bộ đường dài gánh hai đầu, nhiều tâm trạng | made for CQ-03
+HC-MOT-069 | CQ | Xúc đất, hất đất, chuyền sọt theo dây người | made for CQ-04
+HC-MOT-070 | CQ | Khắc vạch lên cán gỗ, ướm vào vách đất | made for CQ-04
+HC-MOT-071 | CQ | Đọc dò từng thẻ, ngón tay lướt không chạm | made for CQ-05
+HC-MOT-072 | CQ | Đám đông giả vờ không quan tâm rồi cùng ngoái lại | made for CQ-05
+HC-MOT-073 | CQ | Cãi nhau chỉ tay, bước lên bước xuống nhịp đôi | made for CQ-06
+HC-MOT-074 | CQ | Đi bộ xuyên ngày đêm, dáng mệt dần mà nhịp không đổi | made for CQ-07
+HC-MOT-075 | CQ | Đứng gác ngủ gật rồi giật mình | made for CQ-07
+HC-MOT-076 | MED | Kéo khối đá trên con lăn, tốp mười người | made for MED-01
+HC-MOT-077 | MED | Gánh hũ cốt rón rén qua ruộng đêm | made for MED-01
+HC-MOT-078 | MED | Bày mâm, úp bát, đậy lồng bàn | made for MED-02
+HC-MOT-079 | MED | Ăn vội rồi khựng lại, ăn chậm dần | made for MED-02
+HC-MOT-080 | MED | Đàn tì bà, gảy mạnh, dừng, nghiêng tai | made for MED-03
+HC-MOT-081 | MED | Lật sách, ngửi sách, lướt ngón cái theo mép | made for MED-04
+HC-MOT-082 | MED | Đi trên cát lún kiệt sức, năm mức mệt | made for MED-05
+HC-MOT-083 | MED | Chia nước bằng nắp bầu, uống từng giọt | made for MED-05
+HC-MOT-084 | MED | Trát vữa, miết phẳng, tay trẻ in lên | made for MED-06
+HC-MOT-085 | MED | Khắc chữ lên vỏ cây, ấn mạnh, thổi vụn | made for MED-07
+HC-MOT-086 | MED | Dệt đai trên khung nhỏ, tay thoăn thoắt | made for MED-07
+HC-MOT-087 | MED | Tập đi đứng giả bệnh, sai rồi sửa, không giễu | made for MED-08
+HC-MOT-088 | MED | Kiểm tra cảm giác bằng lông chim, nhắm mắt | made for MED-08
+HC-MOT-089 | WW1 | Đứng thẳng lưng vào cột cho người ta đo, nhón gót rồi hạ gót | made for WW1-02
+HC-MOT-090 | WW1 | Đám đông rẽ ra hai bên khi có người bước vào đình | made for WW1-02
+HC-MOT-091 | WW1 | Leo dốc dưới gùi nặng, một tay gậy, một tay vịn dây | made for WW1-03
+HC-MOT-092 | WW1 | Ngồi nghỉ mà không tháo gùi, lưng tựa vách đá | made for WW1-03
+HC-MOT-093 | WW1 | Khắc chữ lên đồng, gõ nhẹ, thổi mạt | made for WW1-04
+HC-MOT-094 | WW1 | Đi vòng tránh một chỗ quen như có người đang nằm | made for WW1-04
+HC-MOT-095 | WW1 | Dậm chân tại chỗ theo nhịp cả hàng người | made for WW1-05
+HC-MOT-096 | WW1 | Tựa lưng vào tường, vai hạ xuống khi thấy ấm | made for WW1-05
+HC-MOT-097 | WW1 | Chèo thuyền ngồi, dừng chèo để nghe, thuyền tự quay | made for WW1-06
+HC-MOT-098 | WW1 | Đẩy bè dừa trôi bằng mái chèo | made for WW1-06
+HC-MOT-099 | WW1 | Bào gỗ hai tay kéo về phía mình kiểu Nhật | made for WW1-07
+HC-MOT-100 | WW1 | Ghép mộng, gõ nhẹ, vuốt mạch gỗ bằng ngón cái | made for WW1-07
+HC-MOT-101 | WW1 | Kể chuyện bằng tay trước loa sừng, đứng yên hai chân | made for WW1-08
+HC-MOT-102 | WW1 | Nghe tai nghe, tay dừng giữa không trung | made for WW1-08
+HC-MOT-103 | WW2 | Vác bao gạo lên vai, đi nghiêng, đặt xuống nhẹ | made for WW2-01
+HC-MOT-104 | WW2 | Bốc nắm gạo, ngửi, để chảy qua kẽ tay | made for WW2-01
+HC-MOT-105 | WW2 | Đi trong bùn rút chân không nổi, ngã ngồi | made for WW2-02
+HC-MOT-106 | WW2 | Cấy lúa vụng, rồi cấy lúa đều tay thành hàng | made for WW2-02
+HC-MOT-107 | WW2 | Đếm bước đi dọc hành lang, dừng đúng chỗ không nhìn | made for WW2-03
+HC-MOT-108 | WW2 | Tay tả một bức tranh trong không khí | made for WW2-03
+HC-MOT-109 | WW2 | Đặt bàn tay lên một dấu tay không khớp | made for WW2-04
+HC-MOT-110 | WW2 | Miết giấy theo hàng, cả dãy người cùng một nhịp | made for WW2-04
+HC-MOT-111 | WW2 | Đạp máy khâu, tay lái vải | made for WW2-05
+HC-MOT-112 | WW2 | Nghe trộm qua rèm, nín thở | made for WW2-05
+HC-MOT-113 | WW2 | Vác khúc củi lớn hơn người qua tuyết | made for WW2-06
+HC-MOT-114 | WW2 | Cả lớp quay lưng cùng một nhịp | made for WW2-06
+HC-MOT-115 | WW2 | Vác bao theo hàng, nhịp chân chung | made for WW2-07
+HC-MOT-116 | WW2 | Giả vờ không hiểu, ngón tay ra hiệu vụng | made for WW2-07
+HC-MOT-117 | WW2 | Nhấc một tờ giấy ướt bằng hai que tre | made for WW2-08
+HC-MOT-118 | WW2 | Chạy giao giấy, trượt qua khe tường | made for WW2-08
+HC-MOT-119 | WW2 | Dắt voi rón rén qua phố đêm, tay sau giữ dây, ngoái nhìn | made for WW2-09
+HC-MOT-120 | WW2 | Đạp xe dừng, nhìn, ghi sổ, đi tiếp | made for WW2-09
+HC-MOT-121 | WW2 | Vắt ga hai người, xoắn ngược chiều | made for WW2-10
+HC-MOT-122 | WW2 | Dáng đứng quân nhân lộ ra trong áo dân | made for WW2-10
+HC-MOT-123 | WW2 | Bày bàn ăn, đặt đũa thẳng hàng | made for WW2-11
+HC-MOT-124 | WW2 | Lật ngửa một cái ghế | made for WW2-11
+HC-MOT-125 | WW2 | Đọc báo như diễn trò, tay múa thành thuyền, thành máy bay | made for WW2-12
+HC-MOT-126 | WW2 | Đi rừng tiếp tục dáng cúi, tay dò đường | made for WW2-12
+HC-MOT-127 | WW3 | Ẩn nấp trong mười nhịp, dừng nhịp nào thành dáng ấy | made for WW3-02
+HC-MOT-128 | WW3 | Tô chì lên vết hằn cho nét cũ hiện ra | made for WW3-02
+HC-MOT-129 | WW3 | Trì hoãn bằng tay, năm kiểu cử chỉ nhỏ | made for WW3-03
+HC-MOT-130 | WW3 | Vẫy tay từ xa rồi chạy theo tàu, hụt hơi | made for WW3-04
+HC-MOT-131 | WW3 | Nói dối giấu tay sau lưng, ba mức ngượng | made for WW3-05
+HC-MOT-132 | WW3 | Trốn đêm ôm vali bị chào liên tục | made for WW3-05
+HC-MOT-133 | ALL | Ngồi bệt sụp xuống, hai tay buông | made for CQ-02 MED-02 WW1-02 WW2-11 WW3-02
+HC-MOT-134 | ALL | Ngồi bậc cửa chống cằm chờ | made for CQ-01 WW2-09 WW3-02
+HC-MOT-135 | ALL | Ngồi khoanh chân trên chiếu | made for WW1-06 MED-03 WW2-05
+HC-MOT-136 | ALL | Quỳ dập đầu tạ lỗi | made for CQ-07 CQ-01 MED-03
+HC-MOT-137 | ALL | Nằm co ngủ | made for WW1-06 MED-05 WW3-04
+HC-MOT-138 | ALL | Nằm ngửa gối tay nhìn lên | made for WW1-06 MED-07 WW1-07
+HC-MOT-139 | ALL | Nằm sấp chống cằm nhòm khe | made for WW2-05 MED-07 WW1-07
+HC-MOT-140 | ALL | Bò bốn chân lần tìm | made for CQ-05 WW3-02 MED-05
+HC-MOT-141 | ALL | Đứng cõng người, xốc lại | made for WW1-02 MED-04 MED-05
+HC-MOT-142 | ALL | Đi cõng người | made for CQ-06 MED-04 MED-05 WW1-02
+HC-MOT-143 | ALL | Dắt trẻ, tay thấp, bước chờ | made for CQ-03 MED-01 MED-05 WW3-04
+HC-MOT-144 | ALL | Lội nước, tay giơ giữ thăng bằng | made for WW2-01 WW1-06 WW3-05
+HC-MOT-145 | ALL | Đi tuyết, rút chân cao từng bước | made for WW1-03 WW2-06 MED-04 CQ-01
+HC-MOT-146 | ALL | Người mù dò đường bằng gậy | made for MED-03 MED-04 MED-05 WW2-03
+HC-MOT-147 | ALL | Lùi từng bước, mắt không rời | made for MED-01 MED-08 WW2-04 WW1-02
+HC-MOT-148 | ALL | Khiêng đòn hai người, bước đều | made for WW1-03 CQ-06
+HC-MOT-149 | ALL | Đi bụng bầu, tay đỡ lưng | made for WW1-04 MED-04 WW3-01
+HC-MOT-150 | ALL | Mệt lả dần, lớp cộng chồng lên dáng đi | made for CQ-07 MED-05 WW2-01 WW1-03
+HC-MOT-151 | ALL | Đi chống nạng | made for CQ-03 WW1-05 WW3-02
+HC-MOT-152 | ALL | Đi loạng choạng không giữ được thẳng | made for CQ-07 MED-05
+HC-MOT-153 | ALL | Đi nép tường, liếc ngang | made for WW3-05 WW2-08
+HC-MOT-154 | ALL | Chạy ôm vật trước ngực, ngoái lại | made for MED-06 MED-02 WW2-08
+HC-MOT-155 | ALL | Bước duyệt binh vụng, tay chân cùng bên | made for WW2-02 WW2-10
+HC-MOT-156 | ALL | Nhảy lò cò qua các ô | made for WW3-04
+HC-MOT-157 | ALL | Đi giày quá rộng, lẹp kẹp | made for WW1-03 WW2-12 MED-02
+HC-MOT-158 | ALL | Đi vênh váo ưỡn ngực | made for WW1-02 CQ-07
+HC-MOT-159 | ALL | Ngồi quạt bếp | made for WW1-06 WW2-01 WW2-12 WW2-05
+HC-MOT-160 | ALL | Khuấy nồi lớn bằng hai tay | made for CQ-04 WW2-01 WW3-01
+HC-MOT-161 | ALL | Múc cháo chia bát, chìa ra từng người | made for CQ-04 WW1-01 WW2-01
+HC-MOT-162 | ALL | Rửa bát ngồi xổm | made for MED-02 MED-08 WW1-04
+HC-MOT-163 | ALL | Lau một vật nhỏ rất lâu | made for CQ-01 WW1-04 WW1-08 WW2-05
+HC-MOT-164 | ALL | Lau sàn bằng cây lau | made for WW3-03
+HC-MOT-165 | ALL | Quét chổi, vun lại, đứng nhìn chỗ vừa sạch | made for MED-03 CQ-01 WW2-09 MED-06
+HC-MOT-166 | ALL | Thắt nút dây đếm ngày | made for WW3-02 WW1-06
+HC-MOT-167 | ALL | Giặt vò trong chậu, vắt nước | made for WW2-10
+HC-MOT-168 | ALL | Phơi vải lên dây, kẹp hai đầu | made for WW2-10 WW2-08 WW2-03
+HC-MOT-169 | ALL | Đan len, đếm mũi, tháo ra đan lại | made for WW2-09
+HC-MOT-170 | ALL | Cuốn dây vào cẳng tay | made for CQ-05 MED-03
+HC-MOT-171 | ALL | Đóng đinh, đinh ngậm môi | made for WW2-03 WW3-05
+HC-MOT-172 | ALL | Leo thang, tay chân thay nhau | made for WW1-05 CQ-05
+HC-MOT-173 | ALL | Xắt rau, gạt vào rổ, nếm trộm | made for CQ-03 MED-02
+HC-MOT-174 | ALL | Gõ phím, đọc lại, xóa, gõ tiếp | made for WW1-08 WW3-03 WW3-01
+HC-MOT-175 | ALL | Bới tro bằng que, nhặt lên thổi | made for WW2-04 MED-07 WW2-08
+HC-MOT-176 | ALL | Sàng nia, hất thóc | made for WW2-01 MED-06 CQ-01
+HC-MOT-177 | ALL | Cúi thổi lửa nhóm bếp | made for MED-02 CQ-03 WW3-01
+HC-MOT-178 | ALL | Hơ tay trên lửa | made for MED-02 CQ-04 WW1-03 WW1-01
+HC-MOT-179 | ALL | Vẽ bằng que trên đất, xóa bằng bàn tay | made for WW1-04 WW1-07 MED-06 MED-04
+HC-MOT-180 | ALL | Viết phấn lên bảng, lùi xem, ngoảnh xuống lớp | made for WW3-01 WW3-04 WW3-05 WW2-06
+HC-MOT-181 | ALL | Phát thẻ, phát giấy dọc hàng | made for WW1-05 WW3-02 WW3-05
+HC-MOT-182 | ALL | Chải tóc, cắt tóc cho người ngồi | made for CQ-06 WW2-02 WW2-08
+HC-MOT-183 | ALL | Khoác áo cho người khác | made for WW1-01 CQ-03 MED-05 MED-02
+HC-MOT-184 | ALL | Cởi mũ ôm trước ngực | made for WW2-08 MED-07 WW2-10 WW2-01
+HC-MOT-185 | ALL | Đội và chỉnh mũ cho ngay ngắn | made for CQ-07 WW1-01 WW2-12
+HC-MOT-186 | ALL | Tháo giày đổ sỏi, xỏ lại | made for MED-08 MED-06 WW3-04
+HC-MOT-187 | ALL | Hà hơi xoa tay | made for WW1-05 WW2-06 WW1-03
+HC-MOT-188 | ALL | Cúi gập, tay áp đùi kiểu Nhật | made for WW2-04 MED-03
+HC-MOT-189 | ALL | Ôm chầm rồi mới tin là thật | made for CQ-04 WW3-02 WW2-12
+HC-MOT-190 | ALL | Kéo con sát vào, che chở | made for WW2-11 WW3-02 MED-07
+HC-MOT-191 | ALL | Nắm tay kéo đi | made for WW3-04 MED-03
+HC-MOT-192 | ALL | Đỡ người ngã dậy | made for WW3-04 MED-05
+HC-MOT-193 | ALL | Chào kiểu nhà binh vụng | made for WW2-02 WW1-05
+HC-MOT-194 | ALL | Chắp tay khấn, lần hạt | made for MED-03 MED-01 WW1-07
+HC-MOT-195 | ALL | Đặt tay lên ngực, cảm ơn | made for WW2-07 MED-04 WW1-08
+HC-MOT-196 | ALL | Giơ tay xin nói, rồi hạ xuống | made for MED-01 WW2-02 MED-07
+HC-MOT-197 | ALL | Đứng chống nạnh | made for MED-04 WW3-05
+HC-MOT-198 | ALL | Khoanh tay trước ngực | made for WW3-04
+HC-MOT-199 | ALL | Vẫy tay thấp như sợ làm phiền | made for WW3-04 WW1-04 WW2-04
+HC-MOT-200 | ALL | Ghé tai thì thầm, che miệng | made for WW1-05 CQ-05 MED-05
+HC-MOT-201 | ALL | Bịt miệng nén tiếng | made for WW2-05 WW2-07 WW3-02
+HC-MOT-202 | ALL | Đếm trên ngón tay | made for CQ-03 MED-08 WW1-08 WW1-02
+HC-MOT-203 | ALL | Giơ ba ngón, ra dấu số | made for WW3-03 WW2-11
+HC-MOT-204 | ALL | Gãi đầu ngượng | made for WW2-07 WW3-05
+HC-MOT-205 | ALL | Phẩy tay xua: thôi, bỏ đi | made for WW1-07 MED-04 WW1-08
+HC-MOT-206 | ALL | Vỗ túi tìm chìa khóa | made for WW3-03
+HC-MOT-207 | ALL | Ho che miệng, xua tay bảo không sao | made for WW1-01 MED-03 MED-04
+HC-MOT-208 | ALL | Ngồi thụp xuống, ôm mặt | made for WW2-07 WW3-04 WW3-05
+HC-MOT-209 | ALL | Ngồi phịch xuống ghế | made for WW3-03 MED-07
+HC-MOT-210 | ALL | Đứng bật dậy khỏi ghế | made for WW3-03 WW1-06 WW2-05
+HC-MOT-211 | ALL | Cúi nhặt vật dưới đất | made for CQ-01 WW1-07 CQ-05 WW3-02
+HC-MOT-212 | ALL | Áp tai vào vách nghe | made for CQ-01 CQ-04 WW2-03 WW1-08
+HC-MOT-213 | ALL | Gõ cửa, chần chừ | made for CQ-07 MED-02 WW2-09
+HC-MOT-214 | ALL | Nhòm qua khe | made for MED-03 WW1-05 WW2-04
+HC-MOT-215 | ALL | Khép cửa, tựa vào cửa | made for MED-02 CQ-07 WW2-06
+HC-MOT-216 | ALL | Soi vật lên ánh sáng | made for WW2-08 WW2-09 WW1-08 WW3-02
+HC-MOT-217 | ALL | Giơ đèn soi mặt người | made for MED-02 MED-03 WW2-05
+HC-MOT-218 | ALL | Quẹt diêm, khum tay che lửa | made for WW1-03 WW3-01
+HC-MOT-219 | ALL | Chìa tay rồi rụt lại | made for CQ-02 WW1-06 WW1-07
+HC-MOT-220 | ALL | Bẻ bánh chia đôi, nhường nửa to | made for WW3-03 CQ-07 MED-03 WW1-06
+HC-MOT-221 | ALL | Trượt chân, giữ được thăng bằng | made for WW2-02 WW3-04
+HC-MOT-222 | ALL | Đụng đầu xà nhà, xoa đầu | made for WW1-07 WW2-07
+HC-MOT-223 | ALL | Cười gập bụng | made for WW3-03 MED-04 CQ-07
+HC-MOT-224 | ALL | Quay đi khóc, vai rung | made for WW1-06 CQ-07 MED-05
+HC-MOT-225 | ALL | Nhận ra: ngỡ ngàng, hiểu, ngấn nước | made for WW1-01 MED-02 MED-07 WW1-04
+HC-MOT-226 | ALL | Cười ra nước mắt rồi khóc thật | made for CQ-07 CQ-03
+HC-MOT-227 | ALL | Ngượng, tránh mắt | made for WW2-07 WW3-05
+HC-MOT-228 | ALL | Cố nhịn cười | made for WW3-03 MED-08 MED-03
+HC-MOT-229 | ALL | Đau mà nén | made for CQ-03 MED-08
+HC-MOT-230 | ALL | Giận rồi hối ngay | made for MED-02
+HC-MOT-231 | ALL | Chột dạ, đứng hình | made for MED-01 WW2-10
+HC-MOT-232 | ALL | Khinh khỉnh | made for MED-04 WW1-02
+HC-MOT-233 | ALL | Háo hức rồi xẹp | made for CQ-02 WW1-02
+HC-MOT-234 | ALL | Thở phào | made for CQ-06 WW3-03
+HC-MOT-235 | ALL | Trống rỗng, nhìn xa | made for WW1-06 MED-05
+HC-MOT-236 | ALL | Buồn ngủ, chống mí | made for CQ-07 MED-08 WW1-01
+HC-MOT-237 | ALL | Nhăn mũi vì mùi | made for CQ-06 MED-02
+HC-MOT-238 | ALL | Mỉm cười qua nước mắt | made for WW2-03 CQ-06 WW2-08
+HC-MOT-239 | ALL | Cứng rồi mềm | made for MED-04 WW1-07
+HC-MOT-240 | ALL | Mắt sáng háo hức trẻ con | made for WW3-04 WW2-06
+HC-BG-001 | WW1 | Lán gỗ lính thợ ban đêm | floor 890 | ban=980 giuong=420 cua=1660 | opts den=True, giuong=True, troi='dem', cua=None, treo=0, tuyet=True | made for WW1-01
+HC-BG-002 | WW1 | Cổng và mái hiên khu lán, sáng sương | floor 890 | thung=470 hang=960 cong=1530 | opts tuyet=True, mua=False
+HC-BG-003 | WW1 | Nhà ăn khu lán, bàn dài, hơi cháo | floor 890 | ban=900 cua=1690 bep=190 | opts hoi=True, dong=True, bat=True
+HC-BG-004 | WW1 | Phòng kiểm duyệt thư | floor 890 | ban=900 tu=1520 | opts ban=True, rong=False, den=True | made for WW1-01
+HC-BG-005 | WW1 | Sân nhà máy, ống khói, đường goòng, sương | floor 892 | cong=420 goong=1240 chuong=850 | opts khoi=True, suong=1.0, mo_cua=False
+HC-BG-006 | WW1 | Quầy bưu điện quân sự gỗ, lưới sắt | floor 892 | quay=1130 trong=1330 | opts den=True, mo=1, nguoi=False
+HC-BG-007 | WW1 | Khoảnh nghĩa trang nhỏ ngoài tường, cọc gỗ trong sương giá | floor 896 | coc=1180 dung=860 | opts suong=1.0, hoa=False
+HC-BG-008 | WW1 | Quán nước đầu làng dưới gốc đa | floor 890 | chong=700 goc=1400 de=1880 | opts den=False, troi='chieu' | made for WW1-01
+HC-BG-009 | WW1 | Bến tàu Marseille bình minh, mạn tàu lớn | floor 892 | cau=1210 mep=700 | opts khoi=True, cau=True, hoi_huong=False
+HC-BG-010 | CQ | Cổng kho thóc phường Đông | floor 890 | cong=1270 the=1165 hang=480 | opts tuyet=False, mo=False, the=True | made for CQ-01
+HC-BG-011 | CQ | Lòng kho rỗng nhiều cột | floor 890 | bac=430 giua=1040 | opts dem=False, bao=0, hang=5 | made for CQ-01
+HC-BG-012 | CQ | Gian khắc thẻ sau kho | floor 890 | ban=860 cua=1560 | opts den=True, ong=True, ghe=True
+HC-BG-013 | CQ | Phố phường ban đêm, tuyết thưa, tường đất | floor 890 | goc=400 cua=1240 | opts den=True, tuyet=True, mo=0.16
+HC-BG-014 | CQ | Mặt thành ban đêm có chòi canh | floor 895 | choi=420 lan=1240 | opts lua=True, troi='dem'
+HC-BG-015 | CQ | Sân giếng phường buổi sáng | floor 888 | gieng=720 hien=1500 | opts xuan=False, suong=0.8, gau=True
+HC-BG-016 | CQ | Mái hiên bếp cháo | floor 890 | noi=420 hang=1180 | opts lua=True, hoi=True, tuyet=False
+HC-BG-017 | CQ | Trong nhà bà Lựu, bếp nhỏ, chiếu | floor 890 | chieu=850 bep=1530 | opts den=True, mam=True, ngua=False
+HC-BG-018 | CQ | Cổng thành sáng sau vòng vây, đường dài | floor 892 | cong=640 duong=1440 | opts mo=True, xuan=False, tan_tich=True | made for CQ-07
+HC-BG-019 | WW3 | Sân ga ngầm số 9 thành nơi trú | floor 895 | bang=1480 leu=430 mep=960 | opts den='hophach', cho_tru=True, so=True | made for WW3-01
+HC-BG-020 | WW3 | Phòng dây của An | floor 900 | may=1120 ghe=760 ong=1330 day=1312 | opts den=True, may=True, ong=False | made for WW3-01
+HC-BG-021 | WW3 | Đường hầm dài, đèn nối nhau mất hút | floor 900 | ray=960 | opts den=True, tat=0 | made for WW3-01
+HC-BG-022 | WW3 | Phòng dây ở đầu bên kia (Khôi) | floor 900 | may=800 ghe=1150 ong=590 day=608 | opts den=True, may=True, ong=False, bien=False
+HC-BG-023 | WW3 | Trong toa tàu thành phòng ngủ, rèm vải | floor 895 | ghe=880 cua=1330 | opts den=True, ngoai='ga', chay=False, tranh=True | made for WW3-04
+HC-BG-024 | WW3 | Cầu thang lên cửa ga, ánh ngày trên đầu | floor 895 | chan=720 giua=1000 | opts troi='ngay', cua='he', cay=True
+HC-BG-025 | WW3 | Thành phố tắt điện nhìn từ sân thượng ban đêm | floor 895 | lan=1080 | opts trang=True, den=True, dom=5
+HC-BG-026 | WW3 | Bờ sông có cầu gãy, hai thành phố hai bên | floor 895 | bo=1070 | opts troi='sang', day=True, thuyen=True
+HC-BG-027 | WW3 | Góc bếp chung trên sân ga | floor 895 | bep=830 ban=1130 | opts lua=True, toa=True, bang=True
+HC-BG-028 | MED | Làng trên đồi buổi chiều, tháp đá nhỏ, ruộng bậc thang | floor 895 | duong=690 tuong=1400 | opts gio=True, cuu=True
+HC-BG-029 | MED | Sảnh đá có lò sưởi và cửa vòm | floor 895 | lo=800 giua=1010 cua=1270 | opts lua=True, cua='mo', ban=True
+HC-BG-030 | WW2 | Phố nhỏ trong mưa, hiệu buôn kéo rèm tối | floor 895 | hieu=760 den=1345 | opts mua=True, den=True, he=0.8
+HC-BG-031 | WW2 | Bếp nhà dân, cửa sổ dán giấy, bàn ăn nhỏ | floor 895 | bep=640 ban=1050 chan=1530 | opts den=True, hoc=True, meo=True | made for WW2-06
+HC-BG-032 | ALL | Mặt giấy thư cũ phủ kín khung cho tiêu đề và chữ hiện | floor 880 | chu=960 | opts den=True, vet=True
+HC-BG-033 | CQ | Sảnh nhạc nước Tăng, giàn chuông ba tầng hình thước thợ | floor 892 | goc=660 gian=1060 quan=1500 | opts troi='ngay', chu=0.0, goc=True | made for CQ-02
+HC-BG-034 | CQ | Lò đúc ven sông buổi sớm, hàng khuôn đất | floor 895 | lo=640 khuon=1010 ben=1460 | opts troi='som', lua=True, gio=1.0 | made for CQ-02
+HC-BG-035 | CQ | Nhà vách đất có khung cửi, sân mở ra luống dâu | floor 892 | cui=560 cua=960 cot=1420 bep=1600 | opts troi='ngay', mua='he', lua=True, vach=0 | made for CQ-03
+HC-BG-036 | CQ | Bãi trại quân Tần ven sông Hoài, khói bếp | floor 895 | bep=560 doc=960 leu=1400 | opts troi='ngay', gio=1.0, vang=False | made for CQ-03
+HC-BG-037 | CQ | Đường bờ đất giữa đầm Vân Mộng mùa sen | floor 896 | trai=420 giua=960 phai=1500 | opts mua='sen', troi='som', vit=True | made for CQ-03
+HC-BG-038 | CQ | Lòng kênh đang đào nhìn dọc, hai vách đất cao | floor 895 | vach=540 giua=960 mai=1430 | opts troi='trua', nuoc=0.0, nguoi=True | made for CQ-04
+HC-BG-039 | CQ | Lán công trường ven sông Kính, bếp chung | floor 896 | cui=470 bep=960 lan=1480 | opts troi='dem', lua=True, trang_=True | made for CQ-04
+HC-BG-040 | CQ | Cửa chợ Hàm Dương treo mành thẻ tre cao hai tầng | floor 896 | quay=380 cong=700 manh=1120 linh=1560 | opts troi='sang', manh=True, hom=True, quay=True, cao=0.0 | made for CQ-05
+HC-BG-041 | CQ | Phòng xâu thẻ trong phủ, vách khung gỗ căng lụa thô | floor 892 | mai=560 khe=1010 giam=1490 | opts troi='chieu', bong=1, khe=True | made for CQ-05
+HC-BG-042 | CQ | Huyện đình quận Nam ngày mưa, bậc đá và mái hiên | floor 898 | bac=700 san=1080 cong=1580 them=560 | opts troi='mua', den=True, kho=True | made for CQ-06
+HC-BG-043 | CQ | Buồng giam hai ngăn có khe chung | floor 894 | trai=640 phai=1280 khe=860 cua=1760 | opts troi='dem', den=True, bat=1 | made for CQ-06
+HC-BG-044 | CQ | Vườn dâu và nhà góa bụa bị dán niêm | floor 897 | rao=520 ngo=960 cua=1390 | opts troi='ngay', niem=True, cho=True, gio=1.0 | made for CQ-06
+HC-BG-045 | CQ | Con đường đất dài từ bắc xuống nam | floor 897 | trai=560 go=1000 phai=1440 | opts troi='som', nguoi=True, di=0.35 | made for CQ-07
+HC-BG-046 | MED | Chân tường thành Tây Đô đang xây, khối đá lớn | floor 896 | mong=520 giua=980 gao=1500 | opts troi='chieu', sap=False, nguoi=True | made for MED-01
+HC-BG-047 | MED | Bờ ruộng đêm sương cạnh thành, đốm lửa xa | floor 896 | bo=520 giua=960 trau=1420 | opts lua=5, suong=1.0, mua=False | made for MED-01
+HC-BG-048 | MED | Mỏ đá núi An Tôn, vách xẻ bậc và khối chờ kéo | floor 896 | khoi=500 giua=960 vach=1460 | opts troi='sang', nguoi=True | made for MED-01
+HC-BG-049 | MED | Sân nhuộm chàm Thăng Long, dây phơi và chum | floor 896 | chum=500 giua=960 hien=1420 | opts troi='chieu', gio=1.0, vai=6, mam=True, giao=False | made for MED-02
+HC-BG-050 | MED | Phố kinh thành trống trong sương đông | floor 896 | trai=580 giua=960 nguong=1420 | opts troi='som', guoc=True, suong=1.0 | made for MED-02
+HC-BG-051 | MED | Khu mộ rêu sau chùa Akama, đêm trăng | floor 896 | trai=560 giua=980 den=1480 | opts lua=7, trang_=True, den=True, mua=False | made for MED-03
+HC-BG-052 | MED | Eo biển Dan-no-ura trong đêm, đốm lửa trên sóng | floor 896 | cot=520 giua=960 bac=1430 | opts troi='dem', lua=16, thuyen=False | made for MED-03
+HC-BG-053 | MED | Kho sách thành Baghdad, kệ cao như hẻm núi | floor 896 | thang=540 giua=980 ban=1460 | opts troi='ngay', tro=0.0, trong=0.0, den=True | made for MED-04
+HC-BG-054 | MED | Đường núi tuyết tan lên Maragha | floor 896 | trai=540 giua=970 moc=1480 | opts troi='sang', doan=True, tuyet=0.6 | made for MED-04
+HC-BG-055 | MED | Thư viện đài thiên văn Maragha chưa có mái | floor 896 | ban=520 giua=970 cau=1430 | opts troi='dem', mai=0.0, den=True, sach=0.75 | made for MED-04
+HC-BG-056 | MED | Làng muối Taghaza, nhà khối muối mái da lạc đà | floor 896 | nha=520 giua=960 can=1440 | opts troi='trua', nguoi=True | made for MED-05
+HC-BG-057 | MED | Biển cát Sahara, đụn lớn nối nhau | floor 898 | trai=520 giua=940 phai=1420 lua=1180 | opts troi='chieu', trai=False, lua=False, doan=True, bao=0.0 | made for MED-05
+HC-BG-058 | MED | Thị trấn Walata lúc bình minh nhìn từ đỉnh đụn cát | floor 896 | go=500 giua=960 doc=1420 | opts troi='rang', gan=False | made for MED-05
+HC-BG-059 | MED | Vách hang Mạc Cao trước dòng sông cạn | floor 896 | duong=460 san=900 cua=1400 | opts mau=None, troi='rang', bui_xa=0.4 | made for MED-06
+HC-BG-060 | MED | Căn phòng nhỏ chất giấy trong hang, cửa vữa xây dở | floor 896 | giay=540 giua=900 cua=1230 | opts vua='nua', day=1.0, den=True, dau_tay=True | made for MED-06
+HC-BG-061 | MED | Phố lát gỗ Novgorod mùa bùn | floor 896 | hien=520 ngo=960 cong=1440 | opts mua=1.0, troi='sang', thap=True | made for MED-07
+HC-BG-062 | MED | Bến sông Volkhov ngày băng vỡ | floor 898 | cau=500 giua=940 thuyen=1400 | opts bang=1.0, troi='trua' | made for MED-07
+HC-BG-063 | MED | Nhà Thánh Giles: nhà nguyện đá lửa, nhà rạ và vườn bắp cải | floor 896 | rao=480 cong=980 da=1450 | opts troi='he', chuong=True | made for MED-08
+HC-BG-064 | MED | Cổng thị trấn ngày phiên chợ, con đường ở giữa | floor 896 | cong=520 giua=960 da=1420 | opts cho=True, vach=True, troi='sang' | made for MED-08
+HC-BG-065 | WW1 | Sân đình làng Bắc Kỳ, cột lim có tờ yết thị | floor 900 | da=470 giua=960 cot=1430 | opts troi='sang', yet=True, vach=False | made for WW1-02
+HC-BG-066 | WW1 | Con mương ranh hai làng, cầu tre một nhịp soi bóng | floor 806 | vac=430 giua=960 ha=1490 | opts troi='chieu' | made for WW1-02
+HC-BG-067 | WW1 | Trung tâm tuyển mộ trên tỉnh, sân gạch chói nắng | floor 898 | hien=480 giua=940 ban=1400 | opts troi='nong', hang=True | made for WW1-02
+HC-BG-068 | WW1 | Đường mòn núi tuyết Carnia ban đêm, hàng đèn leo dốc | floor 898 | duoi=480 giua=940 vach=1400 | opts troi='dem', den=True, doc=0.0 | made for WW1-03
+HC-BG-069 | WW1 | Chốt núi đá xếp trên biển mây, bếp dã chiến và dây phơi len | floor 898 | bep=560 giua=960 lieu=1420 | opts troi='dem', lua=True, tat=9 | made for WW1-03
+HC-BG-070 | WW1 | Kho hàng dưới thung lũng, dãy gùi chờ và cửa kho mở ra đêm tuyết | floor 898 | so=560 giua=960 cua=1370 | opts troi='dem', gui=12, trong=False | made for WW1-03
+HC-BG-071 | WW1 | Trại lê Flanders, cây lê già giữa sân gạch | floor 898 | cua=480 giua=900 le=1240 | opts thoi=1975, troi='ngay' | made for WW1-04
+HC-BG-072 | WW1 | Đồng hoang Flanders tháng hai 1919, hố nước soi trời | floor 898 | van=480 giua=940 bac=1430 | opts nang=0.6, troi='sang' | made for WW1-04
+HC-BG-073 | WW1 | Quán ăn Trung Hoa nhỏ ở Ypres, ô kính nhìn ra phố hồi bậc thang | floor 898 | kinh=560 giua=960 trang=1410 | opts troi='trua', khach=3 | made for WW1-04
+HC-BG-074 | WW1 | Mặt tiền hiệu tạp hóa Berlin-Wedding, vỉa hè tuyết có dải tan | floor 900 | cot=440 cua=930 den=1440 | opts troi='dem', chu=15, tan=1.0, tuyet=True | made for WW1-05
+HC-BG-075 | WW1 | Trong hiệu tạp hóa đã dọn sạch, vết kệ in trên giấy tường, bếp lò đỏ | floor 900 | ke=480 khe=960 lo=1370 | opts troi='toi', lua=True, giuong=True | made for WW1-05
+HC-BG-076 | WW1 | Ngoài rạn san hô Tutuila trong đêm, vệt sóng trắng và lân tinh | floor 892 | trai=600 nuoc=935 phai=1270 | opts troi='dem', tuan=0.55, suong=False, thuyen=2, den=0, cach=335 | made for WW1-06
+HC-BG-077 | WW1 | Nhà fale mở vách, cột tròn, chiếu, nhìn thẳng ra biển | floor 896 | trai=600 bien=960 phai=1300 cot=1420 | opts gio='sang', den=None, mua=False, manh=True, com=False | made for WW1-06
+HC-BG-078 | WW1 | Xưởng mộc mở vách nhìn ra ruộng lúa | floor 896 | do_nghe=520 xa_dai=820 giua=1060 hien=1500 | opts mua='he', mua_roi=False, xa=True | made for WW1-07
+HC-BG-079 | WW1 | Nhà gỗ dài trong trại, sân khấu dựng dở rồi hoàn chỉnh | floor 896 | trai=600 giua=960 phai=1320 mep_san=960 | opts san_khau='xong', dem=False, khach=False, ghe_=True | made for WW1-07
+HC-BG-080 | WW1 | Bãi biển xám, gò cát và một cọc gỗ, trong ký ức | floor 896 | giua=880 mep_nuoc=1080 coc=1290 | opts coc=True, suong=1.0, gio_cat=1.0 | made for WW1-07
+HC-BG-081 | WW1 | Lán ghi âm có loa sừng lớn, rèm nỉ | floor 896 | cua_so=520 giua=860 vach=1090 may=1560 | opts tuyet='tan', dia=True, den=True | made for WW1-08
+HC-BG-082 | WW1 | Trại lán gỗ mùa đông, hàng rào, tháp canh mờ | floor 896 | lan_trai=580 dai_tuyet=960 lan_phai=1360 | opts dai_tuyet=True, roi=True, gio='ngay', dau_chan=False | made for WW1-08
+HC-BG-083 | WW1 | Kho lưu trữ hiện đại, tủ kéo và đèn bàn | floor 896 | loi=560 ngan_keo=820 giua=1060 ban=1400 | opts dem=True, song_am=True, ngan_mo=True | made for WW1-08
+HC-BG-084 | WW2 | Bến ghe Nam Bộ, dừa nước, lúa xanh | floor 892 | bao_gao=560 cau=820 giua=1040 ghe=1380 | opts gio='sang', bao_gao=True, ghe_mui=True, mua=False | made for WW2-01
+HC-BG-085 | WW2 | Đường sắt gãy trên khe nước miền Trung, dãy người gồng gánh | floor 884 | ray=700 giua=940 mep=1230 | opts gio='chieu', nguoi=True, nuoc=1.0 | made for WW2-01
+HC-BG-086 | WW2 | Cổng làng Bắc Bộ vắng, đồng nứt chờ mưa | floor 896 | dong=620 giua=960 duong=1330 | opts mua=None, la_bay=True, xanh=False | made for WW2-01
+HC-BG-087 | WW2 | Đồng nước Camargue bốn mùa, trời thấp, cò trắng | floor 896 | bo_trai=600 giua=960 bo_phai=1330 coc=430 | opts mua='he', gio='chieu', ngua_=True, lua=None, co_bay=True | made for WW2-02
+HC-BG-088 | WW2 | Chuồng ngựa cải làm chỗ ngủ, rơm và mái dột | floor 896 | cua=520 giua=930 o_ngua=1290 | opts gio='ngay', ngua_=True, ruong_rom=False, nguoi=False, dot=True | made for WW2-02
+HC-BG-089 | WW2 | Phòng tranh lớn, khung rỗng mạ vàng, kính vỡ, tuyết trên sàn gỗ | floor 896 | cua_so=430 giua=820 khung=960 cua=1480 | opts canh='tuyet', khung=True, tranh=None | made for WW2-03
+HC-BG-090 | WW2 | Hầm trú ẩn vòm gạch, giường san sát, đèn dầu | floor 896 | giuong_trai=560 loi=960 giuong_phai=1360 | opts nguoi=True, den=True, tranh_thu=False | made for WW2-03
+HC-BG-091 | WW2 | Nhà thể dục trường học thành xưởng giấy, cửa sổ bịt kín | floor 896 | ban_trai=560 giua=930 san_khau=1080 ban_phai=1400 | opts bit=True, giay=True, gio='ngay' | made for WW2-04
+HC-BG-092 | WW2 | Đồng cỏ miền tây nước Mỹ mùa xuân, hàng rào gỗ | floor 896 | giay=600 giua=960 rao=1330 | opts giay=True, gio='sang', hoa=True | made for WW2-04
+HC-BG-093 | WW2 | Nhà gỗ Shikoku thập niên 1980, hiên và chậu cây | floor 896 | bac_da=720 giua=1000 cay_hong=1420 | opts mua='thu', gio='chieu', mo_cua=True | made for WW2-04
+HC-BG-094 | WW2 | Phòng gác hai chia đôi bằng rèm, hai nửa hai màu sáng | floor 896 | trai=560 giua=820 rem=960 phai=1380 | opts rem_='day', phan=True, trong_=False, gio='chieu' | made for WW2-05
+HC-BG-095 | WW2 | Ngõ nhỏ Hồng Khẩu, dây phơi chằng chịt | floor 896 | cua_da=600 giua=950 quan_nuoc=1340 | opts gio='ngay', mua=False, phoi=True | made for WW2-05
+HC-BG-096 | WW2 | Lớp học gỗ, lò sưởi gang, cửa sổ đóng băng hoa | floor 896 | bang=520 giua=930 lo=1420 | opts lua=True, ghe_trong=3, gio='sang' | made for WW2-06
+HC-BG-097 | WW2 | Cầu cảng Na Uy mùa đông, đèn vàng | floor 896 | kho=560 den=930 cau_tau=1290 | opts tau_=True, roi=True, den=True, gio='dem' | made for WW2-06
+HC-BG-098 | WW2 | Bến cảng Piraeus mùa đông, cần cẩu im, xác tàu nghiêng xa | floor 896 | tuong=560 giua=950 mep_nuoc=1400 | opts troi_='xam', khoi_tau=False, vach=True, tau_xa=False | made for WW2-07
+HC-BG-099 | WW2 | Ngôi nhà Ayvalık có cây lựu, tưởng tượng và thật | floor 896 | cay_luu=560 giua=950 cua=1330 | opts tuong=False, gio='chieu', luu=True, cua_mo=False | made for WW2-07
+HC-BG-100 | WW2 | Phòng sấy giấy, dây phơi hàng trăm tờ, cửa sổ lớn | floor 896 | ban=560 giua=960 binh_sua=1400 | opts gio='sang', to=True, binh=True | made for WW2-08
+HC-BG-101 | WW2 | Bãi gạch vụn Muranów, móng nhà mới, máy xúc | floor 896 | ho_dao=600 giua=960 mong=1360 | opts nam=1950, bui_=True, dao=True | made for WW2-08
+HC-BG-102 | WW2 | Phòng học lén dưới tầng hầm | floor 896 | cua_so=540 den=930 cau_thang=1330 | opts tre_em=False, gio='dem', den=True | made for WW2-08
+HC-BG-103 | WW2 | Phố nhà gạch Belfast ban đêm, cửa sổ bịt đen, đồi phía sau | floor 896 | doi=560 giua=940 cua=1290 ga_ra=1560 | opts canh='dem', den_tay=False, cua_xe=True | made for WW2-09
+HC-BG-104 | WW2 | Sườn đồi cỏ đầy người ngủ dưới trời | floor 896 | doc=580 giua=950 tuong_da=1390 | opts gio='dem', nguoi=True, lua=False | made for WW2-09
+HC-BG-105 | WW2 | Quảng trường làng Franken chằng chịt dây phơi trắng | floor 896 | thap=560 gieng=760 giua=1000 banh=1400 | opts khan=True, gio='sang', nguoi=False | made for WW2-10
+HC-BG-106 | WW2 | Nhà giặt chung có hơi nước, chậu gỗ | floor 896 | noi=560 giua=880 be=1180 chau=1430 | opts gio='sang', hoi=True, ga=True | made for WW2-10
+HC-BG-107 | WW2 | Phòng ăn nhà gạch, giấy dán tường đổi theo thập niên | floor 896 | cua=520 trai=700 phai=1240 cua_so=1450 | opts thap_nien=1944, ban_=None, gio='sang', ghe_trong=True | made for WW2-11
+HC-BG-108 | WW2 | Phố người Hoa Liverpool 1940, đèn quán trà trong sương | floor 896 | suong=560 giua=900 cua_quan=1250 | opts gio='dem', suong=True, den=True, dong=False | made for WW2-11
+HC-BG-109 | WW2 | Kho hàng nhà sàn bên sông, đèn dầu, võng | floor 896 | quay=560 giua=940 hien=1400 | opts gio='toi', mu=8, vong=True, nguoi=False | made for WW2-12
+HC-BG-110 | WW2 | Rừng cao su trước bình minh, sương và đốm đèn đội đầu | floor 896 | cay=560 giua=920 loi_mon=1080 cay_phai=1400 | opts gio='truoc_sang', den=6, mua=False, vet=True | made for WW2-12
+HC-BG-111 | WW3 | Phòng Bản đồ với bàn đèn hộp và tủ ngăn kéo cao | floor 896 | ban=560 giua=960 thang=1400 | opts den='het', gio='dem', mua=False, trong_=False | made for WW3-02
+HC-BG-112 | WW3 | Làng trong thung lũng sương, mái phủ lá ngụy trang | floor 896 | bo_san=600 giua=940 goc_mit=1390 | opts gio='sang', den='tat', suong=True, phoi=True | made for WW3-02
+HC-BG-113 | WW3 | Đường núi mất biển chỉ dẫn, cột trơ | floor 896 | vach=560 giua=940 mep=1330 | opts gio='chieu', suong=True, bien=False, cot=6 | made for WW3-02
+HC-BG-114 | WW3 | Phòng trực đêm một cái bàn, một cái đèn, một đồng hồ lớn | floor 896 | ban=570 giua=960 cua_so=1390 | opts kim=(2, 14), den=True, mua=True, nuoc=True, gio='dem' | made for WW3-03
+HC-BG-115 | WW3 | Hành lang ghế dài trước phòng điều trần | floor 896 | ghe=580 giua=960 cua=1380 | opts mua=True, cua='he', gio='sang', o_=True | made for WW3-03
+HC-BG-116 | WW3 | Phòng điều trần cao trần, một cửa sổ mưa | floor 896 | cua_so=560 nhan_chung=900 ban=1360 | opts mua=True, gio='sang', ghe_ngoi=None, nuoc=True | made for WW3-03
+HC-BG-117 | WW3 | Cầu sắt ba nhịp qua sông, bốn mùa | floor 896 | bo=560 giua=940 mo_cau=1400 | opts mua='xuan', gio='sang', tau_=False, thieu_thanh=False, vai_do=False | made for WW3-04
+HC-BG-118 | WW3 | Cánh đồng, nhà ga trống, bốn đoạn đường vẫy tay | floor 896 | trai=600 giua=940 phai=1260 moc=1420 | opts doan=1, gio='sang', tau_=False, mua='ha' | made for WW3-04
+HC-BG-119 | WW3 | Bến cảng Sậy có dốc, nhà xếp tầng, biển trống tàu | floor 896 | bien=520 bang=800 giua=1000 bac=1330 | opts mo='khe', tau_=False, gio='xam', nguoi=False | made for WW3-05
+HC-BG-120 | WW3 | Cửa trường tiểu học treo sổ, bảng đen và ghế nhỏ | floor 896 | bang=580 giua=900 so=1090 cua=1400 | opts bao_gao=10, so_dai=False, gio='sang', cua='he', den=False | made for WW3-05
+HC-PRP-001 | WW1 | Bàn viết thấp có đèn dầu, giấy, lọ mực | opts den=True, viet=False, chong=4
+HC-PRP-002 | WW1 | Lá thư mở | opts net=9, nhoe=False, bang=False, dung=None, phong=False
+HC-PRP-003 | WW1 | Bút sắt | opts goc=None, quan=52
+HC-PRP-004 | WW1 | Lọ mực, hộp mực dấu và con dấu gỗ | opts dau=True | made for WW1-01
+HC-PRP-005 | WW1 | Hộp thiếc đựng thư hai ngăn, nắp mở | opts thu=(9, 6), mo=1.0, phan=None | made for WW1-01
+HC-PRP-006 | WW1 | Thùng gỗ đóng nan để ngồi viết
+HC-PRP-007 | WW1 | Bao bưu và chồng thư buộc dây | opts mo=True, thu=9, roi=True
+HC-PRP-008 | WW1 | Bếp lò than trong lán, ống khói | opts lua=1.0, ong=560, am=True, tat=True
+HC-PRP-009 | WW1 | Bàn dài nhà ăn, bát sắt và thìa | opts bat=6, day=1.0, up=1, noi=True
+HC-PRP-010 | WW1 | Kèn bầu | opts goc=26.0, tua=True
+HC-PRP-011 | WW1 | Xe goòng chở thùng gỗ | opts thung=3, lan=0.0, ray=True
+HC-PRP-012 | WW1 | Đôi giày há mõm và chăn gấp trên giường trống | opts giay='duoi', ao=None
+HC-PRP-013 | CQ | Thẻ tre lớn treo cổng kho | opts khia=3, gio=1.0, rung=0.0, sau=0.0, can=None | made for CQ-01
+HC-PRP-014 | CQ | Đấu gỗ đong thóc và thanh gạt | opts day=1.0, gat=None, co=0.76 | made for CQ-01
+HC-PRP-015 | CQ | Chồng bao thóc xẹp | opts lop=3
+HC-PRP-016 | CQ | Dao khắc thẻ của viên lại | opts goc=20.0
+HC-PRP-017 | CQ | Thẻ tre nhỏ | opts khia=3, sau=0.0, goc=-12.0
+HC-PRP-018 | CQ | Giỏ tre có nắp | opts kieu='gio', thoc=0.35, roi=(), cao=150.0, can=None
+HC-PRP-019 | CQ | Que gõ của bé Tảo
+HC-PRP-020 | CQ | Bàn thấp khắc thẻ, đèn đĩa dầu, đống mạt tre | opts den=True, the=7
+HC-PRP-021 | CQ | Chum nước có gáo | opts nuoc=0.85, nap=True, gao=True
+HC-PRP-022 | CQ | Nồi cháo lớn trên kiềng ba chân | opts lua=1.0, day=0.85, muoi=True, bat=4, kieu='noi'
+HC-PRP-023 | CQ | Xe kéo tay bánh gỗ | opts hang=2, nang=0.0, lan=0.0
+HC-PRP-024 | CQ | Trống canh trên giá gỗ | opts danh=(), dui=True
+HC-PRP-025 | WW3 | Máy thoại bảo trì quay số gắn tường | opts ong=True, rung=0.0, lat=False, quay=0.0, day=True, c='#3c464a', cao=None, giac=None, can=None | made for WW3-01
+HC-PRP-026 | WW3 | Ống nghe có dây xoắn | opts day=(148.0, 74.0)
+HC-PRP-027 | WW3 | Bản đồ tuyến tàu vẽ thêm bằng bút màu | opts them=1.0, chan=True | made for WW3-01
+HC-PRP-028 | WW3 | Túi đồ nghề mở nắp
+HC-PRP-029 | WW3 | Lều vải nhỏ và chiếu cuộn | opts mo=0.8, den=True, cuon=True, c='#6f8a7c'
+HC-PRP-030 | WW3 | Đèn khẩn cấp chân đứng màu hổ phách | opts sang=1.0, nhay=1.0, xoay=0.0
+HC-PRP-031 | WW3 | Toa tàu điện đứng im, cửa mở | opts dai=1.3, mo=1.0, den=0.0, gam=False, c='#8fa0a3'
+HC-PRP-032 | WW3 | Ghế băng sân ga | opts chan=True, tui=True
+HC-PRP-033 | WW3 | Bếp cồn nhỏ và nồi canh | opts lua=1.0, nap=0.5, bat=2
+HC-PRP-034 | WW3 | Cụm loa ga treo và bảng giờ tàu viết phấn | opts gio=('05:40', '07:15', '--:--'), noi=0.0, xoa=1
+HC-PRP-035 | WW3 | Hộp bút màu | opts but=('#d2503c', '#e0a52e', '#4f9a62', '#4a70b0', '#8a5a9a', '#e8e0cc')
+HC-PRP-036 | WW3 | Va li, thùng và chăn chất đống | opts tang=3
+HC-PRP-037 | MED | Xe bò chở cỏ khô | opts co=1.0, bo=True, di=0.0
+HC-PRP-038 | MED | Giếng đá có tay quay | opts quay=0.0, xo=1.0, mai=True
+HC-PRP-039 | WW2 | Xe đạp dựng tường có giỏ | opts gio=True, bong=True, lan=0.0, nghieng=1.0
+HC-PRP-040 | WW2 | Máy thu thanh để bàn | opts bat=True, muc=0.42, am=1.0, khan=True, co=0.72
+HC-PRP-041 | CQ | Giàn chuông 65 quả, tượng người đỡ xà | opts trong=(), go=(), bac=True, vo=True | made for CQ-02
+HC-PRP-042 | CQ | Quả chuông lớn lẻ bộ trên xe bò | opts di=0.0, bo=True, kieu='bac', he=0.0, go=None | made for CQ-02
+HC-PRP-043 | CQ | Thư gỗ hai mặt chữ, dây buộc | opts mo=0.5, mat=1, lat=0.0, buoc=True, uot=0.0 | made for CQ-03
+HC-PRP-044 | CQ | Áo hè sáu chiếc khác nhau đường may | opts chiec=0, gio=1.0, gap=0 | made for CQ-03
+HC-PRP-045 | CQ | Cái mai cán gỗ có vạch, sáu trạng thái mòn | opts mon=1, buoc=False, cam_dat=True, nua=False, bong=0.0, xuong=205.0 | made for CQ-04
+HC-PRP-046 | CQ | Thước quan dài và mẩu thước cưa thừa | opts khop=0.0, manh=True, tay='thuoc', lung=0.0, xuong=205.0 | made for CQ-04
+HC-PRP-047 | CQ | Bát nước làm mức, thuyền lá | opts chi='ca', me=False, day_=1.0, nghieng=0.0, noi=0.0, day_ngam=True | made for CQ-04
+HC-PRP-048 | CQ | Mành thẻ tre khổng lồ có dây xâu | opts cuon=0.0, gio=1.0, the=None, moi=None, roi=0.0, gia=True | made for CQ-05
+HC-PRP-049 | CQ | Hòm nghìn vàng niêm dây lụa và đất sét | opts treo=True, mo=0.0, rong=True, lac=1.0, cao=238.0 | made for CQ-05
+HC-PRP-050 | CQ | Hộp gỗ niêm phong đất sét có dấu | opts vo=0.0, mo=0.0, do_=('dep', 'luoc'), bui=0.0 | made for CQ-06
+HC-PRP-051 | CQ | Dép rơm, thẻ tên và lược gỗ | opts chi='ca', mon=True, khan=True, nam_dat=False | made for CQ-06
+HC-PRP-052 | CQ | Bó phù gỗ khớp đôi và then cổng lớn | opts chi='ca', nang=0.0, khop=1.0, roi=None | made for CQ-07
+HC-PRP-053 | CQ | Đai lưng xếp thành hình thành lũy | opts buoc=4, lui=0.0, cong=True | made for CQ-07
+HC-PRP-054 | MED | Khối đá vôi hai mươi tấn, con lăn gỗ và bi đá | opts di=0.0, keo=True, bi=True, lan=True, vet=False | made for MED-01
+HC-PRP-055 | MED | Hũ cốt bằng sành phủ vải điều | opts phu=0.5, day_=True, bui=0.0 | made for MED-01
+HC-PRP-056 | MED | Mâm gỗ năm bát, lồng bàn tre, ống đũa | opts long_='dung', com=(1.0, 0.8, 1.0, 0.6, 1.0), up=(), dua=5, hoi=True, bui=0.0 | made for MED-02
+HC-PRP-057 | MED | Khăn chàm có hoa văn ba con cá | opts mo=1.0, gio=0.4, uot=0.0 | made for MED-02
+HC-PRP-058 | MED | Đàn tì bà và miếng gảy lớn | opts chi='ca', gay=None, dut=0, nghieng=34.0 | made for MED-03
+HC-PRP-059 | MED | Xe bò chở sách phủ bạt | opts di=0.0, bo=True, lat=0.0, nap=False, gio=0.5, day_=1.0 | made for MED-04
+HC-PRP-060 | MED | Bộ sách bẩn, sáu kiểu vết ố kể chuyện | opts vet=0, hinh=0.0, bia=False, giay=1.0 | made for MED-04
+HC-PRP-061 | MED | Lạc đà chở hai phiến muối, hàng dài | opts di=0.0, so=3, nam=0.0, roi=False, muoi=1.0, noi=True | made for MED-05
+HC-PRP-062 | MED | Bầu da nước và bảng gỗ khế ước | opts chi='ca', day_=0.9, xoa=0.0, cot=1.0, nap=False, uot=0.0 | made for MED-05
+HC-PRP-063 | MED | Cuộn kinh, bó khế ước và bài tập học trò | opts chi='dong', cao=1.0, mo=1.0 | made for MED-06
+HC-PRP-064 | MED | Thùng vữa, bay, sàng cát | opts chi='ca', uot=1.0, khuay=0.0, tay=0.0, day_=1.0 | made for MED-06
+HC-PRP-065 | MED | Sáu mảnh vỏ bạch dương ghép được thành một | opts ghep=6, khit=0.8, chi=0, nap=False, sang=None | made for MED-07
+HC-PRP-066 | MED | Đai dệt hoa văn chữ lộn ngược | opts chi='khung', lat=0.0, soi=1.0, det=0.7 | made for MED-07
+HC-PRP-067 | MED | Mõ gỗ ba thanh của người bệnh | opts go=1.0, gio=0.0 | made for MED-08
+HC-PRP-068 | MED | Cuộn điều lệ có dấu triện và giấy chứng nhận lành | opts mo=0.8, chung=True, ban=True, chi='ca' | made for MED-08
+HC-PRP-069 | WW1 | Cây thước gỗ lim khắc vạch, hai bản giống nhau | opts ban='ca', muc=338.0, tay=0.0, goc=0, lung=0.0 | made for WW1-02
+HC-PRP-070 | WW1 | Sổ đinh bìa nâu, triện gỗ lý trưởng | opts chi='ca', mo=1.0, an=0.0, dau=True, trang=0.0, gach=False | made for WW1-02
+HC-PRP-071 | WW1 | Gùi đan gerla có quai da | opts hang=('banh', 'len', 'thu'), khan=False, deo=False, tuyet=0.0, nang=0.0, lop='ca' | made for WW1-03
+HC-PRP-072 | WW1 | Kiện gỗ dài niêm phong sáp đỏ | opts treo=False, vo=0.0, he=0.0, mo=0.0, don=True, lac=1.0 | made for WW1-03
+HC-PRP-073 | WW1 | Tấm bia gỗ viết tên, chừa trống ngày | opts so_=5, chong=3, ngay=0.0, tuyet=0.0, chi='ca' | made for WW1-03
+HC-PRP-074 | WW1 | Bình đồng làm từ vỏ đạn, bốn mặt khắc chữ | opts xoay=0.0, hoa='nhua', cau=4, vong=0.0, boc=False, moi=0.0 | made for WW1-04
+HC-PRP-075 | WW1 | Bát xúp men xanh đặt dưới gốc cây | opts goc=True, day_=0.85, hoi=1.0, nhim=0.0, mua=0.0, hoa=0.0 | made for WW1-04
+HC-PRP-076 | WW1 | Biển gỗ chữ rời KOLONIALWAREN VOGEL mất dần từng chữ | opts con=13, vogel=5, roi=None, gia=True, chi=None | made for WW1-05
+HC-PRP-077 | WW1 | Lò gang nhỏ kê sát vách | opts lua_=1.0, cua=0.0, chu=None, am=True, vach=True, tro=0.0 | made for WW1-05
+HC-PRP-078 | WW1 | Củ cải to đẩy trên xe cút kít | opts di=0.0, nang=0.0, day_=1.0, hoa=0.0 | made for WW1-05
+HC-PRP-079 | WW1 | Thuyền độc mộc có phao, ba cỡ | opts co=1, nuoc=0.0, lac=1.0, cheo=True, lop='ca' | made for WW1-06
+HC-PRP-080 | WW1 | Bè nhỏ thả dừa và bánh | opts dua=2, banh=2, nuoc=1.0, lac=1.0, day_=False | made for WW1-06
+HC-PRP-081 | WW1 | Tấm gỗ thông khắc vạch chiều cao một đứa trẻ | opts nam=False, moi=0.0, bong=0.0, up=False, dinh=True, sang=0.0 | made for WW1-07
+HC-PRP-082 | WW1 | Túi bùa omamori vải đỏ sờn | opts son=0.6, mo=0.0, lac=1.0, cat=0.0 | made for WW1-07
+HC-PRP-083 | WW1 | Xấp giấy vụn viết chữ kana nguệch ngoạc | opts day_=1.0, ra=0.35, sua=0.0, nap=True, chi=None | made for WW1-07
+HC-PRP-084 | WW1 | Máy ghi đĩa sáp, loa sừng, đồng hồ bấm giây | opts quay=1.0, dh=None, kim=1.0, vun=1.0, loa=True | made for WW1-08
+HC-PRP-085 | WW1 | Mười bốn thẻ nhãn viết tay | opts xep=0.0, cham=0.0, keo=None, khay=True, chi=None | made for WW1-08
+HC-PRP-086 | WW2 | Mười hai bao cói đánh số vôi trắng | opts con=12, phai=0.0, rong=True, chi=0, bui=0.0 | made for WW2-01
+HC-PRP-087 | WW2 | Nồi gang lớn nấu cháo | opts lua_=1.0, muc=0.9, soi=1.0, muoi=True, phen=True, bat=4, vung=True | made for WW2-01
+HC-PRP-088 | WW2 | Bó mạ, liềm, sào đo nước có vạch | opts chi=None, nuoc=0.0, muc=0.32, gio=1.0, dem=1 | made for WW2-02
+HC-PRP-089 | WW2 | Bảng đen, phấn và chứng chỉ có dấu đỏ | opts viet=1.0, xoa=0.0, chung=True, chi=None, dau=1.0 | made for WW2-02
+HC-PRP-090 | WW2 | Khung tranh rỗng nhiều cỡ, thùng gỗ đánh dấu | opts treo=False, nap=0.35, khay=0.0, bui=0.0, tuyet=0.0, chi=None, rom_=True | made for WW2-03
+HC-PRP-091 | WW2 | Quả lê sáp nhỏ | opts mon=0.3, soi=0.0, la=True | made for WW2-03
+HC-PRP-092 | WW2 | Mảnh giấy washi có dấu bàn tay trái | opts gio=0.5, soi=0.0, bia=False, uot=0.0, dau=1.0 | made for WW2-04
+HC-PRP-093 | WW2 | Dây một nghìn hạc giấy | opts gia=True, day_=5, lac=1.0, mo=0.0, chi=None, day_so=11, c='#c2483a' | made for WW2-04
+HC-PRP-094 | WW2 | Máy khâu đạp chân đầu đen chữ vàng | opts dap=1.0, goc=None, vai_=True, dau=True, chi=None, phu_=False | made for WW2-05
+HC-PRP-095 | WW2 | Tấm rèm xanh sáu độ dài khác nhau | opts do_dai=3, gio=0.6, den=0.0, bong=None, keo=1.0, cot=True, ram=0.0 | made for WW2-05
+HC-PRP-096 | WW2 | Xe kéo tay và tờ giấy cầm đồ | opts lan=0.0, nang=0.0, mui=1.0, to=True, chi=None, den_=False | made for WW2-05
+HC-PRP-097 | WW2 | Khúc củi bạch dương có nút gỗ giấu | opts mo=0.55, bun=1.0, tuyet=0.0, giay=True, roi=0.0 | made for WW2-06
+HC-PRP-098 | WW2 | Kẹp giấy cài ve áo | opts chi=None, cai=1.0, s=1.0, sang=0.6, day_=0 | made for WW2-06
+HC-PRP-099 | WW2 | Chìa khóa sắt cũ và ổ khóa cùng hoa văn | opts cam=0.0, xoay=0.0, chi=None, lac=1.0, hat=0.0, gi=0.5 | made for WW2-07
+HC-PRP-100 | WW2 | Sổ cái có cột "Hụt" | opts hut=0.55, dong=0.8, lat=0.0, chi=None, but=True, trong=False | made for WW2-07
+HC-PRP-101 | WW2 | Bao đậu, giỏ trứng, bó hành | opts do=0.0, chi='ca', day_=1.0, lan=0.0 | made for WW2-07
+HC-PRP-102 | WW2 | Thùng sữa kim loại hoen gỉ, nắp kẹp | opts the='dat', mo=0.55, sang=1.0, giay=1.0, chi='ca', do=0.0 | made for WW2-08
+HC-PRP-103 | WW2 | Vỏ kẹo và tờ khai viết tay cùng một chữ r lệch | opts chi='ca', r_=1.0, keo=True, tan=0.0 | made for WW2-08
+HC-PRP-104 | WW2 | Chồng thư nặc danh phong bì xanh | opts so_=9, mo=1.0, chi='ca', uot=0.0 | made for WW2-09
+HC-PRP-105 | WW2 | Sổ gác phòng không buộc dây | opts mo=1.0, xoa=0.7, lat=0.0 | made for WW2-09
+HC-PRP-106 | WW2 | Đèn pin che nửa ống kính | opts sang=1.0, che=0.5, goc=14.0, dai=270.0 | made for WW2-09
+HC-PRP-107 | WW2 | Ga giường trắng nhiều cỡ và một áo sơ mi xanh, kẹp gỗ | opts gio=0.5, ao=1.0, thao=0.0, vit=True, uot=0.0 | made for WW2-10
+HC-PRP-108 | WW2 | Tạp dề đỏ có vệt tròn sẫm màu | opts gio=0.5, chi='treo' | made for WW2-10
+HC-PRP-109 | WW2 | Ghế gỗ mặt đệm khâu lại bằng chỉ xanh | opts lat=0.0, mo=0.0, moi=0.0 | made for WW2-11
+HC-PRP-110 | WW2 | Tấm bưu thiếp chữ Hoa | opts chi='ca', mat='chu', sang_=0.0 | made for WW2-11
+HC-PRP-111 | WW2 | Giấy đăng ký ngoại kiều của mẹ | opts mo=1.0, dau=1.0 | made for WW2-11
+HC-PRP-112 | WW2 | Tờ báo ngả vàng cầm ngược | opts xoay=180.0, rach=0.6, bay_=1.0 | made for WW2-12
+HC-PRP-113 | WW2 | Sổ nợ khổ lớn, cân tạ, quả cầu cao su đen | opts chi='ca', mo=1.0, cau=1, xep=3, nghieng=0.4, lat=0.0, lan=0.0 | made for WW2-12
+HC-PRP-114 | WW3 | Tờ bản đồ có vết tẩy tròn | opts tay=1.0, tra_=1.0, den_=0.5, chi_=0.0, chi='ban' | made for WW3-02
+HC-PRP-115 | WW3 | Thùng hàng có dù rơi | opts the='roi', cao=0.0, gio=0.4, mo=0.0, chon=0.0 | made for WW3-02
+HC-PRP-116 | WW3 | Chuỗi nút dây đếm ngày | opts chi='cam', dem=1.0, moi=0.0 | made for WW3-02
+HC-PRP-117 | WW3 | Đồng hồ treo tường kim giây kêu to | opts gio=2.0, phut=15.0, giay=None, keu=0.7, chet=False, vach=True, cao=226.0, r=82.0 | made for WW3-03
+HC-PRP-118 | WW3 | Bát cháo, cây lau nhà và ổ cắm số ba | opts chi='ca', cam='lau', do=0.0, nong=1.0, uot=1.0 | made for WW3-03
+HC-PRP-119 | WW3 | Đoàn tàu trắng bảy toa | opts kieu='xa', son='trang', toa=7, di=0.0, tre=1.0, mo=0.0, den_=1.0, bien=False | made for WW3-04
+HC-PRP-120 | WW3 | Bảng phấn đếm cầu trên vách toa | opts cau=20, nha=1.0, vay=1.0, giay_=1.0, xoa=0.0, vach=True | made for WW3-04
+HC-PRP-121 | WW3 | Cuốn sổ nợ dày, trang đầu bị xé | opts khop=0.0, ghi=0.3, chi='ca' | made for WW3-05
+HC-PRP-122 | WW3 | Ghế danh dự đan bằng dây lưới | opts den_=1.0, khan=0.0 | made for WW3-05
+HC-PRP-123 | WW3 | Chiếc phà nhỏ hai đầu | opts cau=(0.0, 0.0), khach=0, khoi=0.6, di=0.0, nuoc=True, den_=0.5 | made for WW3-05
+HC-PRP-124 | MED | Ngựa nhỏ đứng, đi, phi và gặm cỏ, có yên hoặc thồ | opts di=0.0, phi=0.0, cui=0.0, mau='hung', yen='yen', cuong=True, key=0 | made for MED-02 MED-04 MED-07 CQ-06 CQ-07 WW2-02
+HC-PRP-125 | MED | Trâu nước đứng, đi, gặm cỏ và nằm nhai | opts di=0.0, nam=0.0, cui=0.0, thung=True, nghe_=False, key=0 | made for MED-01 WW1-08
+HC-PRP-126 | CQ | Chó vện đứng, đi, chạy, ngồi và cuộn ngủ | opts the='dung', di=0.0, chay=0.0, vay=0.7, nghe=0.0, sua=0.0, mau='ven', key=0 | made for CQ-06 WW2-03
+HC-PRP-127 | MED | Mèo mướp ngồi, đi tới, đi lùi và nằm cuộn | opts the='ngoi', di=0.0, duoi=0.6, keu=0.0, mau='xam', key=0 | made for MED-02 WW2-07
+HC-PRP-128 | MED | Gà trống, gà mái dẫn con và ổ trứng | opts chi='ca', mo=None, di=0.0, con=3, trung=4, key=0 | made for MED-08 MED-05
+HC-PRP-129 | MED | Lợn ủi ván đường, lật ra mảnh vỏ bạch dương | opts di=0.0, ui=0.8, van=0.6, manh_=1.0, duong=True, key=0 | made for MED-07 WW1-05
+HC-PRP-130 | WW3 | Con vẹt trên giá đậu tự chế | opts noi=0.0, nghieng=0.3, xoe=0.0, chi='ca', doi=0.0 | made for WW3-01
+HC-PRP-131 | CQ | Đàn vịt bơi, lội bờ và vỗ cánh | opts chi='ca', boi=True, bay=0.0, cui=0.0, di=0.0, con=3, lau=True, key=0 | made for CQ-03 CQ-05
+HC-PRP-132 | CQ | Thuyền gỗ chở khách, sào chống, mui lá | opts mui=0.0, khach=0, hang=0, sao=True, cheo=False, di=0.0, nghieng=0.0, nuoc=True | made for MED-02 MED-03 WW1-06
+HC-PRP-133 | ALL | Quạ, bồ câu, chim sẻ: đậu, nhảy và cất cánh | opts chi='ca', bay=0.0, di=0.0, mo_=0.0, cui=0.0, key=0 | made for CQ-07 WW1-04 WW1-08
+HC-PRP-134 | CQ | Bò vàng đứng, đi, gặm cỏ, nằm và thồ bao | opts di=0.0, nam=0.0, cui=0.0, tho='', mau='vang', mui=True, key=0 | made for CQ-07 CQ-02 MED-04
+HC-PRP-135 | WW2 | Tàu hơi nước chở hàng | opts di=0.0, khoi=1.0, den_=0.4, hang=1.0, vanh=True, chim_=0.0, nuoc=True | made for WW2-07 WW2-02 WW2-06
+HC-PRP-136 | WW2 | Đầu máy hơi nước, toa than và toa gỗ | opts di=0.0, khoi=1.0, toa=1, mo=0.0, den_=1.0, tay=0.0, chi='ca' | made for WW2-03 WW1-08
+HC-PRP-137 | WW2 | Xe tải mui bạt | opts di=0.0, bat=1.0, hang=0.0, den_=0.0, khoi=0.5, bun=0.5, may_=True | made for WW2-10
+HC-PRP-138 | WW2 | Xe trượt gỗ chở củi | opts cui_=1.0, co_=True, keo=0.0, tuyet=1.0, di=0.0 | made for WW2-06
+HC-PRP-139 | ALL | Thang tre dựng tường, thang gỗ chữ A | opts kieu='tre', nghieng=13.0, cao=460.0, rung=0.0, do=0.0 | made for CQ-05 WW1-05 WW2-10
+HC-PRP-140 | WW3 | Máy bay nhỏ tìm người, đèn nháy | opts goc='ngang', cao=230.0, nghieng=-3.0, nhay=1.0, mo=0.0, day_nhay=0.0 | made for WW3-02
+HC-PRP-141 | WW1 | Cáng vải hai người khiêng | opts cao=0.0, chan_=0.0, tay=0.0, tuyet=0.0, nhun=0.0, chi='ca' | made for WW1-03
+HC-PRP-142 | ALL | Khung cửa có cánh mở, ánh sáng lọt | opts mo=0.45, kieu='van', sang=0.8, khoa=False, tuong=True, mau='' | made for MED-02 MED-07 WW1-04 WW1-05 WW2-07 WW2-11 WW3-01 WW3-05
+HC-PRP-143 | CQ | Cổng thành hai cánh đóng đinh, then ngang | opts mo=0.0, then=1.0, rung=0.0, duoc=0.0, sang=0.5, lau=True | made for CQ-01 CQ-05 CQ-07 MED-02 MED-05 MED-08
+HC-PRP-144 | ALL | Hàng rào và cổng ngõ: tre, ván, kẽm trại | opts kieu='tre', mo=0.0, thung=0.0, do=0.0, dai=3, cong=True | made for CQ-03 CQ-06 WW1-02 WW1-08 WW2-04 WW2-09
+HC-PRP-145 | WW2 | Cầu lên tàu hạ xuống bến | opts ha=1.0, cao=170.0, tai=0.0, tranh=True | made for WW2-06 WW2-07 WW3-05
+HC-PRP-146 | WW1 | Đèn đường gang, tuyết đọng, quầng sáng | opts sang=1.0, chap=0.3, tuyet=0.6, den_mat=False | made for WW1-05 WW2-08
+HC-PRP-147 | MED | Sạp chợ mái vải, đổi hàng bày | opts hang='gom', day_=1.0, mai='soc', ha=0.0, gio=0.4 | made for CQ-05 MED-08 WW2-01
+HC-PRP-148 | WW3 | Nôi tre còn đưa | opts dua=0.8, be=0.0, khan=1.0 | made for WW3-02
+HC-PRP-149 | WW1 | Tủ ngăn thư chồng tới trần | opts day_=1.0, rut=-1, rut_k=0.0, thang_go=True, nhan=True | made for WW1-01
+HC-PRP-150 | MED | Giá sách hốc vòm, sách xếp nằm | opts voi=0.0, bui=0.0, den_=1.0, roi=0.0, cot=3 | made for MED-04
+HC-PRP-151 | WW2 | Võng mắc giữa hai cây cao su | opts dua=0.5, nam=0.0, bao=0.0, mu=0.6, cay=True | made for WW2-12
+HC-PRP-152 | MED | Khung cửi đang dệt, thoi chạy | opts det=1.0, vai_=0.55, mau='do', go_=0.0, dut_=0.0 | made for CQ-03 CQ-06 MED-02 MED-07
+HC-PRP-153 | MED | Bàn xoay gốm và cái bát có quai | opts nan_=1.0, quay=1.0, quai=1.0, chi='ca', men=0.0 | made for MED-08
+HC-PRP-154 | WW2 | Máy chữ trên bàn nhỏ, trang giấy cuốn | opts go=0.0, dong=4, trang=1.0, ban=True, chuong=0.0 | made for WW1-08 WW2-06
+HC-PRP-155 | WW3 | Bàn trực đêm: máy ghi băng cuộn, đèn, công tắc | opts quay=1.0, den_=1.0, kim=0.4, tay_=0.0, ong=True, bang_=0.5 | made for WW3-03
+HC-PRP-156 | CQ | Quang gánh hai thúng, đòn tre cong | opts the=None, trai='thu', phai='goi', nang=0.6, di=0.0 | made for CQ-03 CQ-04 CQ-05 CQ-06 MED-01 WW1-02 WW2-01
+HC-PRP-157 | WW1 | Đèn bão xách tay | opts sang=1.0, che=0.0, dua=0.6, tat=0.0 | made for WW1-02 WW1-03 WW2-02
+HC-PRP-158 | MED | Đuốc cầm tay | opts chay=1.0, gio=0.0, tan=0.0 | made for CQ-07 MED-01 MED-02 MED-03
+HC-PRP-159 | ALL | Đèn lồng treo cán, cầm tay hoặc treo hiên | opts sang=1.0, the='can', mau='giay', dua=0.7, rach=0.0 | made for CQ-02 CQ-06 CQ-07 WW1-02 WW1-04
+HC-PRP-160 | ALL | Tủ kính bảo tàng, đổi hiện vật bên trong | opts vat='go', den_=1.0, nhin=0.0, tay=0.0, mo=0.0, bui=0.0 | made for CQ-02 CQ-03
+HC-CAM-001 | ALL | Đẩy vào chậm theo nhịp thở | opts amount=0.11, breath=3.8
+HC-CAM-002 | ALL | Kéo ra, bỏ nhân vật lại một mình | opts amount=0.34, sink=95.0
+HC-CAM-003 | ALL | Trượt ngang dọc hàng người | opts amount=190.0, dir=1, zoom=1.05
+HC-CAM-004 | ALL | Cẩu lên cao dần | opts amount=210.0, zoom=0.2
+HC-CAM-005 | ALL | Cẩu hạ xuống, đáp ngang mắt | opts amount=240.0, zoom=0.14, land=0.8
+HC-CAM-006 | ALL | Cầm tay nhẹ | opts amount=1.0, zoom=1.035
+HC-CAM-007 | ALL | Cầm tay gấp, bước chạy | opts amount=1.0, pace=2.7, zoom=1.11
+HC-CAM-008 | ALL | Nghiêng khung tăng dần | opts amount=7.0, zoom=0.12, dir=1
+HC-CAM-009 | ALL | Rung theo chấn động xa rồi lắng | opts amount=1.0, hits=(0.7,), decay=2.3, zoom=1.03
+HC-CAM-010 | ALL | Vuốt nhanh sang bên rồi dừng | opts amount=560.0, dir=1, at=0.3, zoom=1.02
+HC-CAM-011 | ALL | Đẩy rồi khựng lại một nhịp | opts amount=0.2, halt=0.42, hold=0.16
+HC-CAM-012 | ALL | Trôi chéo như dòng nước | opts amount=130.0, dir=1, zoom=1.09
+HC-CAM-013 | ALL | Nhích từng nấc theo nhịp gõ | opts amount=0.045, beat=0.75, first=0.45, move=0.17
+HC-CAM-014 | ALL | Vòng cung nhẹ quanh nhân vật | opts amount=150.0, dir=1, zoom=0.1
+HC-CAM-015 | ALL | Phập phồng theo ánh đèn | opts amount=1.0, f=1.15
+HC-CAM-016 | ALL | Ngước từ dưới lên | opts amount=280.0, zoom=0.16
+HC-CAM-017 | ALL | Hạ mắt xuống bàn tay | opts amount=250.0, zoom=0.34, dx=0.0
+HC-CAM-018 | ALL | Đứng yên tuyệt đối, chỉ trôi rất khẽ | opts amount=1.0
+HC-CAM-019 | CQ | Trượt dọc giàn chuông theo vòng thước thợ | opts amount=1.0, goc=0.6, chuong=7 | made for CQ-02
+HC-CAM-020 | CQ | Cú lia thời gian dọc lòng kênh, mùa đổi theo bước | opts amount=430.0, mua=4, zoom=0.22 | made for CQ-04
+HC-CAM-021 | CQ | Đẩy máy từ mành thẻ khổng lồ vào một chữ | opts amount=1.9, x=0.0, y=-60.0 | made for CQ-05
+HC-CAM-022 | MED | Cú máy lùi thời gian, vật trên mâm trở lại chỗ cũ | opts amount=1.0, nhip=0.42 | made for MED-02
+HC-CAM-023 | MED | Ba cú máy y hệt cho ba lần kể | opts amount=1.0, lan=1, lech=3.2 | made for MED-06
+HC-CAM-024 | WW1 | Cận bàn tay viết, tiêu cự chuyển sang mặt người đọc cho viết | opts amount=1.0, tay=(-250, 330), mat=(165, -34), doi=0.5, dong=2 | made for WW1-01
+HC-CAM-025 | WW1 | Khung chính diện cố định, từng người bước vào đứng cạnh thước | opts amount=1.0, nguoi=3, cham=0.45 | made for WW1-02
+HC-CAM-026 | WW1 | Máy leo song song với đoàn người, chênh cao thấy rõ | opts amount=1.0, doc=-5.5, buoc=5 | made for WW1-03
+HC-CAM-027 | WW1 | Xoay quanh chiếc bình, mỗi mặt mở sang một năm | opts amount=170.0, mat=4, sau=0.1 | made for WW1-04
+HC-CAM-028 | WW1 | Máy lia dọc hàng người, đi về vẫn cùng một đường | opts amount=290.0, toi=0.4, dung=0.13 | made for WW1-05
+HC-CAM-029 | WW1 | Máy sát mặt nước, đường chân trời lắc nhẹ | opts amount=1.0, song=3.7, liem=2.6 | made for WW1-06
+HC-CAM-030 | WW1 | Cận bàn tay hai người trên cùng một thanh gỗ | opts amount=1.0, nua=270.0, ha=320.0, zoom=0.9 | made for WW1-07
+HC-CAM-031 | WW1 | Đẩy từ rãnh đĩa vào không gian câu chuyện | opts amount=1.5, vong=2.6, ban=150.0 | made for WW1-08
+HC-CAM-032 | WW2 | Toàn cảnh rất rộng, đoàn người nhỏ xíu đi ngang khung | opts amount=150.0, tre=0.52 | made for WW2-01
+HC-CAM-033 | WW2 | Toàn cảnh đối xứng hài, cả đội xếp hàng đứng nghiêm trong bùn | opts amount=0.62, nac=(0.7, 1.6), lun=74.0, nhac=0.8 | made for WW2-02
+HC-CAM-034 | WW2 | Đẩy xuyên khung rỗng vào không gian bức tranh | opts amount=0.85, qua=0.52, canh=(230.0, -96.0) | made for WW2-03
+HC-CAM-035 | WW2 | Cảnh chuyển ngược bằng vật thể trở về trạng thái cũ | opts amount=1.0, nep=(-15.0, 11.0, -7.0, 0.0) | made for WW2-04
+HC-CAM-036 | WW2 | Khung chính diện cắt đôi bởi mép rèm | opts amount=1.0, trai=-175.0, phai=175.0 | made for WW2-05
+HC-CAM-037 | WW2 | Tiêu đề môn học viết phấn lên bảng, máy lùi ra thành cảnh | opts amount=0.95, net=5, xong=0.52 | made for WW2-06
+HC-CAM-038 | WW2 | Cảnh cập bến lặp năm lần cùng một góc | opts amount=1.0, cham=1.5 | made for WW2-07
+HC-CAM-039 | WW2 | Đẩy sát vật nhỏ rồi mở ra ký ức bằng chính bề mặt nó | opts amount=2.1, cham=0.46, x=70.0, y=120.0 | made for WW2-08
+HC-CAM-040 | WW2 | Lướt ngang dãy nhà, mỗi ô cửa một mẩu chuyện | opts amount=330.0, tang=(34, -58, 20), ghe=0.2 | made for WW2-09
+HC-CAM-041 | WW2 | Theo người đi xuyên những lớp ga phơi, chỉ thấy bóng và chân | opts amount=430.0, lop=(0.2, 0.46, 0.72), thap=640.0, gan=0.75 | made for WW2-10
+HC-CAM-042 | WW2 | Máy cố định đầu bàn, thời gian trôi quanh cái ghế | opts amount=1.0, nam=(0.24, 0.5, 0.74), lech=((0.0, 0.0, 0.0, 1.0), (17.0, -10.0, 0.38, 1.018), (-15.0, 11.0, -0.42, 1.034), (6.0, 3.0, 0.14, 1.01)) | made for WW2-11
+HC-CAM-043 | WW2 | Đảo khung hình lộn ngược theo tờ báo | opts amount=180.0, lat=0.46, ve=False | made for WW2-12
+HC-CAM-044 | WW3 | Máy quay tròn quanh phòng trực, mỗi lần một điểm nhìn | opts amount=250.0, diem=0, so=5, nghieng=1.7 | made for WW3-03
+HC-CAM-045 | WW3 | Nhìn qua cửa kính chạy ngang, phản chiếu mặt trẻ em | opts amount=1.0, ray=1.15, sat=0.17 | made for WW3-04
+HC-CAM-046 | ALL | Lia sang chỗ trống rồi ở lại | opts amount=1.0, x=230.0, y=54.0 | made for CQ-02 CQ-06 MED-02 MED-07 MED-08 WW2-05 WW2-06 WW2-08 WW2-09 WW2-10 WW2-11 WW3-02
+HC-CAM-047 | ALL | Nhảy từng gương mặt trong vòng người | opts amount=1.0, mat=((-255, 26), (-120, -62), (118, -66), (262, 18), (6, 74)), sat=0.4 | made for CQ-02 CQ-04 CQ-05 CQ-06 MED-01 MED-02 MED-05 MED-06 MED-07 MED-08 WW1-01 WW1-03 WW1-05 WW1-06 WW1-07 WW2-01 WW2-02 WW2-03 WW2-05 WW2-07 WW3-02 WW3-03 WW3-04 WW3-05
+HC-CAM-048 | ALL | Dò theo dòng chữ, vấp ở một chữ | opts amount=210.0, dong=3, cao=58.0, tu=4, vap=0.62 | made for CQ-02 CQ-06 MED-04 MED-07 MED-08 WW1-01 WW1-08 WW2-01 WW2-12 WW3-05
+HC-CAM-049 | ALL | Rình qua khe: ló ra, thụt lại | opts amount=1.0, nap=-185.0, lo=0.24, thut=0.44, lai=0.62 | made for CQ-01 CQ-05 CQ-06 CQ-07 MED-03 MED-07 MED-08 WW1-04 WW1-05 WW2-04 WW2-05 WW2-08 WW2-09 WW2-11 WW3-02 WW3-05
+HC-CAM-050 | ALL | Nhìn thẳng từ trên xuống, xoay chậm quanh vòng tròn | opts amount=34.0, nhac=0.24 | made for CQ-01 CQ-02 CQ-03 CQ-04 CQ-05 CQ-06 CQ-07 MED-01 MED-02 MED-03 MED-04 MED-05 MED-06 MED-07 MED-08 WW3-01 WW3-02 WW3-03 WW3-04 WW3-05
+HC-CAM-051 | ALL | Theo sợi dây: võng xuống rồi căng lên | opts amount=300.0, vong=150.0, cang=0.8 | made for WW1-06 WW2-03 WW2-08 WW2-10 WW3-02 WW3-05
+HC-CAM-052 | ALL | Đi bên cạnh người, trễ một nhịp rồi bắt kịp | opts amount=165.0, dir=1, buoc=1.75 | made for CQ-02 WW1-05 WW2-04 WW2-08 WW2-10
+HC-CAM-053 | ALL | Theo một đoạn rồi đứng lại nhìn họ đi khuất | opts amount=260.0, dir=1, dung=0.46 | made for MED-01 MED-04 MED-05 WW1-01 WW1-03 WW1-04 WW2-01 WW2-02
+HC-CAM-054 | ALL | Ngồi trên xe: xóc ổ gà, lắc theo trục | opts amount=1.0, o_ga=(0.9, 2.35, 2.75, 4.6, 6.3, 6.75, 8.8), truc=0.92 | made for CQ-02 MED-04 WW2-05 WW3-04
+HC-CAM-055 | ALL | Qua lại giữa hai người đang cãi | opts amount=235.0, nhip=(0.17, 0.33, 0.46, 0.56, 0.64, 0.71), sat=0.24 | made for CQ-02 CQ-05 CQ-06 CQ-07 MED-04 MED-07 WW1-02 WW1-07 WW2-01 WW2-05 WW2-10 WW3-01
+HC-CAM-056 | ALL | Lướt qua rồi giật mình quay lại | opts amount=330.0, dir=1, cho=0.13 | made for CQ-02 CQ-05 CQ-06 MED-02 MED-03 MED-04 WW1-06 WW2-07 WW3-05
+HC-CAM-057 | ALL | Theo vật rơi, nẩy rồi nằm yên | opts amount=330.0, roi=0.75, nang=0.52, sat=0.3 | made for CQ-01 CQ-06 CQ-07 MED-01 MED-02 MED-04 WW2-01 WW3-04
+HC-CAM-058 | ALL | Nháy ký ức: giật vào rồi trả về | opts amount=0.6, nhay=(0.9, 1.9, 3.0), giu=(0.1, 0.16, 0.3) | made for CQ-02 MED-04 MED-07 WW1-03 WW2-06 WW2-07 WW2-09 WW2-12 WW3-02
+HC-CAM-059 | ALL | Lần từ bóng trên vách về người đổ bóng | opts amount=1.0, bong=(-250, -210), chan=(-40, 150) | made for CQ-01 CQ-02 CQ-06 CQ-07 MED-03 WW1-01 WW1-02 WW2-04 WW2-05 WW2-08 WW3-01
+HC-CAM-060 | ALL | Lách qua vai người đứng chắn để thấy | opts amount=1.0, vai=1 | made for CQ-01 CQ-02 CQ-03 CQ-05 CQ-06 CQ-07 MED-01 MED-02 MED-03 MED-06 MED-08 WW1-01 WW2-04 WW2-06 WW3-01 WW3-02 WW3-03 WW3-04
+HC-VFX-001 | ALL | Bụi lơ lửng trong tia sáng | opts w=380, h=860, angle=30.0, n=150, strength=0.62, c='#ffe7bd'
+HC-VFX-002 | ALL | Sương thấp trôi ngang | opts w=2700, h=330, density=0.62, speed=24.0, c='#e4eaec', under=190
+HC-VFX-003 | ALL | Tuyết rơi thưa có chiều sâu | opts n=210, wind=0.22, speed=1.0, size=1.0, alpha=1.0, c='#f4f7fb'
+HC-VFX-004 | ALL | Mưa xiên và vệt nước | opts n=300, slant=0.2, ground=(850, 1075), speed=1.0, alpha=1.0, c='#cfdeea', splash=34, glass=0
+HC-VFX-005 | ALL | Khói ống khói bốc xa | opts h=470, wind=270, r=21, n=38, life=8.5, c='#3f3d43', lit='#97928f', alpha=0.88
+HC-VFX-006 | ALL | Hơi thở lạnh | opts facing=1, period=3.5, size=1.25, strength=0.85, c='#dfe9f2', phase=0.0 | made for CQ-01
+HC-VFX-007 | ALL | Tàn lửa bay lên từ lò | opts n=80, w=120, h=560, wind=0.12, glow=0.55, c='#ffd58a', deep='#ff6a22'
+HC-VFX-008 | ALL | Lá khô cuốn theo gió | opts n=20, w=2300, h=560, wind=230.0, size=20.0, palette=('#a4622c', '#c08a3c', '#7d4a2a', '#8f7a3a')
+HC-VFX-009 | ALL | Mạt tre rơi khỏi lưỡi khắc | opts rate=1.6, facing=1, ground=230, size=1.5, keep=34, c='#ead9a0', skin='#a89a58'
+HC-VFX-010 | ALL | Tro mỏng bay ngang chân trời | opts n=120, w=2500, h=520, wind=46.0, haze=0.4, c='#4a4548', pale='#b9b1a8'
+HC-VFX-011 | ALL | Hơi nước từ nồi, bát | opts w=92, h=270, strength=0.62, ribbons=6, wind=0.1, c='#f6f1e7'
+HC-VFX-012 | ALL | Quầng sáng xa nhấp nháy sau đường chân trời | opts w=2300, h=460, rate=0.95, strength=1.0, c='#ffb27c', cloud='#8f7f8c', flashes=None
+HC-VFX-013 | ALL | Đèn khẩn cấp yếu dần rồi sáng lại | opts keys=((0.0, 1.0), (1.6, 0.55), (2.6, 0.1), (3.6, 0.06), (5.0, 1.0)), x=960.0, y=90.0, reach=1180.0, c='#ffb14a', dark='#04060b', lamps=() | made for WW3-01
+HC-VFX-014 | ALL | Ánh đèn dầu chập chờn phủ cảnh | opts x=1060.0, y=560.0, reach=900.0, amount=1.0, c='#ff9d45', dark='#0a0510', gust=1.0
+HC-VFX-015 | ALL | Tia sáng xiên qua khe ván | opts n=7, w=900, h=820, angle=26.0, strength=0.42, c='#ffe2a8', dust=60
+HC-VFX-016 | ALL | Bụi rơi từ trần khi mặt đất rung | opts w=1250, h=670, hits=(0.0, 2.1), spouts=8, strength=1.0, c='#d3c6ab', dark='#8f8269'
+HC-VFX-017 | ALL | Sóng nhiễu dây thoại chạy ngang khung | opts y=540.0, amp=120.0, level=1.0, facing=1, speed=0.55, c='#a8ecff', echo='#ffb667', width=3.4
+HC-VFX-018 | ALL | Mực loang trên giấy | opts w=820, h=560, grow=3.6, drops=((0.42, 0.46, 1.0, 0.0), (0.66, 0.64, 0.62, 0.14), (0.24, 0.74, 0.42, 0.3), (0.78, 0.26, 0.36, 0.36)), reach=0.46, c='#1a1420', wash='#3b4a78', paper='#eaddc0' | made for WW1-01
+HC-VFX-019 | ALL | Dòng chữ viết tay hiện dần theo nét | opts lines=('Mẹ ơi, con vẫn khỏe.', 'Dạo này con tập viết, chữ còn xấu,', 'mẹ đừng cười.'), size=78, speed=15.0, gap=1.5, pause=0.35, c='#f6ecd6', halo=0.55, align='left', nib=True, vung=0.0, tay=None, giay=None, cho=0.15, moc=(), ten='Thìn', ngay=('24', '29'), thang='tháng Tư 1917', khoanh=False
+HC-VFX-020 | ALL | Nét bút màu trẻ con bò trên tường | opts w=880, h=470, grow=5.6, alpha=0.95, delay=0.0
+HC-VFX-021 | ALL | Chuyển: mực loang nuốt cảnh cũ, mở cảnh mới | opts c='#100c16', wash='#2a3050'
+HC-VFX-022 | ALL | Chuyển: hai cánh cửa kho khép rồi mở | opts dust='#cbb894'
+HC-VFX-023 | CQ | Chuyển: mảnh tre rơi lấp kín khung | opts cols=14, rows=6
+HC-VFX-024 | WW3 | Chuyển: nhiễu dây thoại thành sóng nước | opts c='#a8ecff', deep='#0d3444'
+HC-VFX-025 | ALL | Chuyển: đèn tắt từng dãy, bật ở nơi khác | opts rows=6, lamp='#ffbe63', dark='#030409'
+HC-VFX-026 | ALL | Chuyển: khung hình gấp như lá thư | opts paper='#e9dcbe', desk='#2b1d15', ink='#3c3042'
+HC-VFX-027 | ALL | Chuyển: dấu mực đen đóng tràn khung | opts c='#0d0b10'
+HC-VFX-028 | ALL | Chuyển: tan qua quầng đèn | opts x=960.0, y=470.0, c='#ffb75e', hot='#fff1cf'
+HC-VFX-029 | ALL | Chuyển: tuyết trắng dày kín khung | opts c='#c6d0da', wind=0.55
+HC-VFX-030 | ALL | Chuyển: sương lau ngang khung | opts c='#d5dcdf', low='#9aa6ac', facing=1
+HC-VFX-031 | CQ | Vòng âm thanh lan từ chuông, hai màu cho hai âm | opts hits=((0.15, 0), (1.35, 1), (2.45, 0), (2.6, 1), (3.9, 1)), reach=1000.0, life=2.5, c='#ffbf52', c2='#4fd8c8', strength=1.0, chuong=True | made for CQ-02
+HC-VFX-032 | CQ | Nước đầu tiên bò theo lòng kênh khô | opts w=2000, depth=86, mark=0.66, facing=-1, travel=5.2, c='#8fa08c', sky='#e6eee4', kenh=True | made for CQ-04
+HC-VFX-033 | CQ | Rối bóng cho lời khai mâu thuẫn | opts w=1000, h=590, doi=(0.4, 0.74), warm='#eeb15c', c='#1d120d', khung=True | made for CQ-06
+HC-VFX-034 | CQ | Mưa lớn nhiều lớp và vũng nước loang | opts n=230, slant=0.07, ground=(820, 1070), grow=5.0, alpha=1.0, c='#dbe6ea', mud='#4a3b2c', sky='#a9b8bd' | made for CQ-07
+HC-VFX-035 | MED | Sương đất thấp và bụi tường sụp | opts tall=380, reach=1050, fall=0.35, c='#a78a62', lit='#f0dcb4', fog='#d9ddd8', strength=1.0, tuong=True | made for MED-01
+HC-VFX-036 | MED | Cảnh nhìn bằng tai, vòng âm vẽ dáng người trong tối | opts hits=((0.1, 1180, 905), (1.5, 1330, 905), (2.9, 1470, 905), (4.3, 420, 700)), speed=760.0, dark=0.86, c='#9fdcec', warm='#ffe2a0', who=None | made for MED-03
+HC-VFX-037 | MED | Hạm đội ma hiện từ tiếng đàn | opts notes=(0.3, 1.1, 1.7, 2.6, 3.2, 3.9, 4.8, 5.7, 6.6), start=0.9, end=5.0, horizon=560, c='#cfe6ee', stone='#7d8b92', deep='#0a1726', strength=1.0 | made for MED-03
+HC-VFX-038 | MED | Ghi chú bên lề hóa thành người viết nhỏ xíu | opts loi=('Cho quế vào.', 'Đừng nghe nó!'), w=860, h=800, ink='#a3281c', ink2='#22456b', giay=True, start=(1.1, 2.3), morph=1.1 | made for MED-04
+HC-VFX-039 | MED | Ảo ảnh hơi nóng và bão cát nuốt khung | opts horizon=640, storm=(3.0, 7.2), facing=-1, colors=('#e2a94e', '#8f5a2c', '#120b08'), glim=True | made for MED-05
+HC-VFX-040 | MED | Màu phim đổi theo từng giả thuyết, đỏ, nâu, xanh | opts doi=(0.33, 0.66), sweep=0.75, amount=0.92, thu_tu=(0, 1, 2) | made for MED-06
+HC-VFX-041 | MED | Chữ khắc phát sáng, đổi thể loại phim theo từng mảnh | opts manh=('Ba lần nó tìm đến', 'đã đốt cả', 'về trước khi băng tan'), starts=(0.2, 3.1, 6.0), w=760, h=176, write=1.5 | made for MED-07
+HC-VFX-042 | MED | Mưa rửa trôi phấn hóa trang trong vườn | opts dau=(13, -294, 37), quay=30.0, huong=1, grow=5.2, co=46, vung=(34, 30, 250, 30), phan='#fbf6ec', da='#e2ab86', muoi='#24222b', bun='#4a4038', mua=True | made for MED-08
+HC-VFX-043 | WW1 | Vạch thước phóng to thành ruộng bậc và bờ mương | opts start=1.1, morph=3.4, y=470, gap=118, xanh=('#5f9a52', '#a8cf72'), nuoc='#bfe0de' | made for WW1-02
+HC-VFX-044 | WW1 | Tuyết bay ngang quầng đèn bão, hơi thở trắng | opts reach=430, wind=620.0, n=330, c='#ffc06a', tho=((-296, 84, 1),), den=True | made for WW1-03
+HC-VFX-045 | WW1 | Chữ khắc sáng dần theo từng nét | opts start=0.4, each=0.52, gap=0.12, hold=True, binh=True, c='#ffd27a', dong='#b98540' | made for WW1-04
+HC-VFX-046 | WW1 | Hơi ấm lung linh trên mặt gạch, tuyết tan thành vệt tối | opts w=1240, h=640, melt=5.5, tam=(0.0, -270.0), tuong=True, c='#ffb980' | made for WW1-05
+HC-VFX-047 | WW1 | Trăng vỡ trên nước, lân tinh theo mái chèo | opts horizon=560, trang=(1180, 250, 92), cheo=(0.6, 2.2, 3.8, 5.4), ox=1240, stride=110, c='#fff1cf', lan='#5cf2d6', nuoc='#0c2b3a', troi=None, mai=True | made for WW1-06
+HC-VFX-048 | WW1 | Con vật cổ tích vẽ bằng rãnh đĩa xoáy tròn | opts R=430, con=('cao', 'qua', 'de', 'trau'), spin=0.5, gap=11.5, c='#ffcf7a', nen_dia='#17131a', kim=True | made for WW1-08
+HC-VFX-049 | WW2 | Con số trên bao mờ đi khi bao rỗng | opts so=('10', '11', '12'), start=0.5, het=6.2, gao='#fdf6e2', mo_bao=True | made for WW2-01
+HC-VFX-050 | WW2 | Mặt ruộng thành gương, trời lộn ngược | opts horizon=520, ngap=2.6, troi=('#7fb4cf', '#d8e6dd', '#f7dcae'), bun='#6b5138', bong=((780, 884, 330),), giot=((3.4, 1010, 900), (4.9, 620, 960), (6.3, 1400, 860)) | made for WW2-02
+HC-VFX-051 | WW2 | Bức tranh hiện dần theo lời tả rồi tan | opts w=750, h=506, loi=((0.5, 0.66, 0.4), (1.9, 0.18, 0.5), (3.3, 0.66, 0.66), (4.4, 0.45, 0.85)), tan=6.4, khung=True, brush=1150 | made for WW2-03
+HC-VFX-052 | WW2 | Viền khung hình mờ dần theo thị lực nhân vật | opts nhin=(900, 520), r0=1150.0, r1=300.0, hep=5.4, c='#cfd6da', strength=1.0 | made for WW2-03
+HC-VFX-053 | WW2 | Giấy rách tự liền, tuyết bay lên, hoa khép lại | opts lien=3.6, w=560, h=380, y=-440, tuyet=190, hoa=True, giay='#f2e6c6' | made for WW2-04
+HC-VFX-054 | WW2 | Bóng đổ của nhà bên lên rèm như rối bóng | opts w=1080, h=690, vai='#3f7f86', den='#ffdf9a', c='#0e2a31', sang=0.7 | made for WW2-05
+HC-VFX-055 | WW2 | Khói hơi thở hiện thành chữ số, bản đồ | opts phep='7 × 8 = 56', cho=(463, -128), cues=(0.05, 5.2), size=236, c='#eaf3fb', w=760, nha=2 | made for WW2-06
+HC-VFX-056 | WW2 | Hai phụ đề song song hai màu cho lời độc thoại lẩm bẩm | opts c='#7fd0ff', c2='#ffb45c', starts=(0.2, 1.1), each=0.27, size=62, y=(872, 990) | made for WW2-07
+HC-VFX-057 | WW2 | Chữ mực nổi lên khi giấy khô | opts w=610, h=660, chu_giay=(('Vé tàu điện', 86, 'Regular', '#2b2350'), ('Một lượt', 104, 'Italic', '#8d2320'), ('Số 0417', 70, 'Regular', '#2b2350')), kho=6.4, giay='#efdfb6', day=True | made for WW2-08
+HC-VFX-058 | WW2 | Quầng đèn pin hé từng phần của con voi | opts x=640, y=120, scale=0.84, r=225, tay=(872, 650), di=((0.0, 0.54, 0.9), (2.0, 0.57, 0.37), (3.7, 0.86, 0.8), (5.6, 0.765, 0.345)), dark=0.9, c='#ffe3a6' | made for WW2-09
+HC-VFX-059 | WW2 | Gió lên làm cả làng trắng phồng như buồm | opts gio=(1.6, 3.4, 6.6), troi=None, manh=1.0 | made for WW2-10
+HC-VFX-060 | WW2 | Giấy dán tường và ánh sáng đổi thập niên trong một cú máy | opts nam=('1946', '1963', '1987', '2022'), doi=(1.7, 4.1, 6.5), keo=1.35, san=880 | made for WW2-11
+HC-VFX-061 | WW2 | Bản tin bịa diễn bằng hình cắt giấy báo | opts tit='TIN TỪ BIỂN LỚN', cues=(0.3, 1.5, 3.3, 4.4), mu='#1d1a18', giay='#ebe2c6' | made for WW2-12
+HC-VFX-062 | WW3 | Đèn làng bật lần lượt nhìn từ núi xa | opts n=46, dau=(690, 700), tu=0.6, xong=6.6, c='#ffc562', dat='#141a26' | made for WW3-02
+HC-VFX-063 | WW3 | Vệt mưa trên kính chuyển thành vệt sáng trên màn | opts w=900, h=640, doi=(2.8, 4.4), mua='#d6e6ee', man='#7dffb0', n=26 | made for WW3-03
+HC-VFX-064 | WW3 | Phong cảnh trôi nhiều lớp theo vận tốc tàu | opts v0=0.0, v1=900.0, tang=5.0, cua=((520, 250, 560, 400), (1150, 250, 560, 400)), troi=('#33456b', '#e0906a'), chieu=1 | made for WW3-04
+HC-VFX-065 | WW3 | Chữ trong sổ hóa thành hình việc đã hứa | opts loi=('Một đôi giày,', 'cho đứa nào đi học', 'mà chân ướt.'), w=940, h=640, viet=(0.3, 2.6), hoa=(3.4, 5.0), ink='#22305c' | made for WW3-05
+HC-VFX-066 | ALL | Ô nắng cửa sổ bò trên sàn theo giờ | opts cua=1080.0, san=880, rong=300, o=(2, 3), sang=(0.0, 1.0), sac=('#ffb86b', '#fff6dc', '#ff8a4a'), manh=0.72, bui=True | made for WW1-02 MED-05 WW2-11 CQ-06 WW2-05
+HC-VFX-067 | ALL | Mây trôi qua trăng, sáng tối đổi trên cảnh | opts trang=(1430, 215, 84), v=92.0, toi=0.4, c='#f6f1da', may='#27304a', n=9 | made for CQ-05 WW1-06 CQ-04
+HC-VFX-068 | ALL | Rạng đông dâng quạt nắng sau đường chân trời | opts x=1180, horizon=640, len_=2.4, r=78, sac=('#ff9b52', '#ffd58a', '#fff4d0'), doi='#5a5566' | made for WW1-04 WW2-12 WW1-06 CQ-07 MED-05
+HC-VFX-069 | ALL | Sao hiện từng cái, chòm sao xoay chậm | opts cuc=(1130, 190), n=240, xoay=26.0, bat=2.2, noi=3.6, c='#eaf2ff', day=720 | made for MED-05 MED-04 WW3-04
+HC-VFX-070 | MED | Đốm lửa xanh lập lòe đi trên ruộng | opts n=7, y=800, x=(420, 1850), toc=95.0, sac=('#1c7fa6', '#58d8e6', '#ecffff'), ruong=True | made for MED-01 MED-03
+HC-VFX-071 | ALL | Hàng đuốc truyền lửa nối nhau trong đêm | opts n=9, x=(330, 1880), y=(700, 850), cao=(150, 330), start=0.4, each=0.72, c='#ffab45', bong='#171019' | made for CQ-07 MED-01 MED-02 MED-03
+HC-VFX-072 | ALL | Đèn xe quét qua tường, bóng cửa sổ chạy | opts luot=((0.05, 2.05), (1.7, 3.5), (3.3, 4.95)), huong=(1, 1, 1), y=(210, 720), c='#ffe9b4', bong=((780, 880, 330), (1560, 880, 250)), o=2 | made for WW2-06 WW3-04
+HC-VFX-073 | ALL | Bóng dầm cầu đánh nhịp | opts nhip=1.15, tu=0.7, den=5.2, toi=0.58, nang='#ffd79a', huong=-1 | made for WW3-04
+HC-VFX-074 | ALL | Bóng lá lốm đốm nắng lay | opts toi=0.44, nang=0.55, c='#14200f', sac='#fff3bd', gio=1.0 | made for CQ-06
+HC-VFX-075 | ALL | Hoa băng bám kính | opts moc=5.4, n=32, c='#f2fbff', suong='#cfe4f0', tan=None | made for WW1-05 WW2-06 WW3-04
+HC-VFX-076 | ALL | Bếp lửa ngọn thấp hắt sáng | opts s=1.2, lua=1.0, c=('#d8431a', '#ff9c2e', '#ffe39a'), sang='#ff9440', da='#5a5148' | made for CQ-03 CQ-04 MED-04 MED-05
+HC-VFX-077 | ALL | Tờ giấy cháy cong từ góc | opts w=560, h=440, start=0.4, end=8.2, goc=(1, 1), c='#efe3c4', ink='#4a3d2c', dong=9 | made for WW1-03 WW2-01 MED-07 CQ-02
+HC-VFX-078 | ALL | Mặt nước xô rung từng vòng | opts s=1.0, nhip=(0.5, 1.5, 2.5, 3.4, 4.2, 4.9), manh=1.0, vo='#7f8f98', nuoc='#2f5a6e', sang='#cfeaf2' | made for WW1-04 WW1-02
+HC-VFX-079 | ALL | Nước mái hiên nhỏ thành chuỗi | opts mai=250, san=965, n=15, x=(60, 1860), mua=1.0, c='#dff1fa', mai_c='#6b4a35', kieu='ngoi' | made for CQ-07 WW1-02 CQ-04
+HC-VFX-080 | ALL | Dấu chân đầy nước soi trời | opts dau=((400, 1012, 1.0), (700, 948, 0.9), (985, 1024, 1.06), (1260, 946, 0.92), (1530, 1018, 1.04), (1790, 944, 0.9)), troi=('#6fa8d6', '#e9f4fa'), bun='#4a3b2e', hien=(0.0, 1.6), huong=78 | made for CQ-07 WW2-02 CQ-03 MED-01
+HC-VFX-081 | ALL | Dấu chân hiện lần lượt trên tuyết, cát | opts nen_c='#dfe8f0', bong='#6f86a3', tu=(1180, 1040), toi=(1420, 716), n=19, bat=0.3, each=0.27, chan_troi=692, vui=None | made for WW1-03 WW2-06
+HC-VFX-082 | ALL | Hạt, cát chảy qua kẽ tay | opts c='#e2b765', san=420, sac='#d9a679', tay_ao='#6c7f86', het=5.2, hat='cat' | made for MED-05 WW2-01 CQ-01
+HC-VFX-083 | ALL | Vết nứt chạy trên vữa rồi sáng | opts w=660, h=660, nut=(0.4, 3.2), sang=(3.4, 5.6), c='#ffd98c', vua='#cbb894', seed=7 | made for CQ-02 MED-06
+HC-VFX-084 | ALL | Nến chảy giọt, ngắn dần | opts cao=(430, 150), rong=74, c='#efe2c0', sang='#ffb35a', dia='#8f7a52', vach=6 | made for MED-08 MED-04 WW2-04
+HC-VFX-085 | ALL | Khói hương mảnh cuộn xoáy | opts n=3, cao=500, khoi='#e6e0f0', bat='#5b7488', gio=0.0, dom='#ff6a2a' | made for MED-01 WW2-04
+HC-VFX-086 | ALL | Bong bóng xà phòng | opts n=24, toc=1.0, gio=1.0, to=(28, 104), vo=0.55 | made for WW2-06
+HC-VFX-087 | ALL | Bụi lắng phủ dần lên bàn đồ vật | opts phu=(0.4, 6.6), bui='#cfc6b6', go='#7a5236' | made for WW2-09 WW2-05 CQ-04 WW2-03 CQ-03
+HC-VFX-088 | ALL | Giấy tờ bay qua phố vắng | opts n=26, gio=1.0, bat=0.0, het=None, san=930 | made for WW1-05 MED-05 MED-04 WW3-02
+HC-VFX-089 | ALL | Cột khói xa đổi hướng ở chân trời | opts goc=((1390, 20, 1.0), (1600, 14, 0.55)), gio=(-1.0, 0.9), doi=(2.2, 4.4), c=('#3c3b42', '#8d8890'), dat='#4b4a45' | made for CQ-01 MED-06
+HC-VFX-090 | ALL | Ánh chớp xa hắt qua cửa sổ, kính rung | opts w=560, h=560, nhip=(0.62, 0.84, 2.72, 2.94, 4.8, 5.06), c='#ffe3b0', troi=('#1c2440', '#4a4a6a'), dan=True | made for WW2-09 WW2-03
+HC-VFX-091 | ALL | Bóng ký ức đứng trong sáng rồi tan | opts h=470, pose=('dung', 'vay'), hat='khan', skirt=1.0, hien=(0.3, 1.9), tan=(5.0, 7.4), c='#ffe6b0', face=-1 | made for CQ-02 WW1-03 MED-01 WW3-05
+HC-VFX-092 | ALL | Chữ thư rời trang bay lên thành cảnh | opts loi=('Con đã về tới đầu làng.', 'Cây gạo vẫn đỏ, khói bếp', 'vẫn bay. Mẹ đứng ở cửa.', 'Con nhìn mãi mà chưa', 'dám gọi. Mẹ nhìn lên đi.'), w=760, bay=(1.6, 5.4), canh=(1.12, 800, -475), ink='#2c2620' | made for CQ-03 WW1-01 MED-07
+HC-VFX-093 | ALL | Bản đồ tay vẽ hiện dần đường đi | opts di=(1.2, 6.4), c='#2e1c10', red='#d23a22', giay='#a5824f', moc=((0.0, 'nha'), (0.22, 'cay'), (0.42, 'gieng'), (0.66, 'cau'), (1.0, 'x')) | made for WW2-08 WW2-02 WW3-02 MED-04
+HC-VFX-094 | ALL | Ảnh cũ phai mất người | opts mat=((1, 1.4), (3, 3.0), (4, 4.6)), giay=1.8, w=720, h=520, sac=('#d8bf94', '#5b4128') | made for WW3-01 WW2-11
+HC-VFX-095 | ALL | Bốn mùa đổi ngoài khung cửa | opts w=470, h=720, mua=(0, 1, 2, 3), khung='#6a4a30' | made for WW1-01 WW2-09 CQ-04 WW2-03
+HC-VFX-096 | ALL | Tờ lịch rơi | opts tu=1, so=14, chu_tren='THÁNG BA', nhanh=(0.4, 6.4), do='#a8322a', w=330, h=400 | made for WW2-09 WW2-08
+HC-VFX-097 | ALL | Lời thì thầm chuyền từ người sang người | opts n=5, x=(1000, 1720), san=868, h=330, tu=0.5, moi=1.55, c='#1b151c', sac=('#ffe6a8', '#ffb45e', '#f0763c', '#d8443a', '#a12c4c') | made for CQ-05 MED-01 CQ-01
+HC-VFX-098 | ALL | Vạch đếm ngày hiện trên vách | opts vung=(930, 250, 850, 520), so=95, tu=0.3, het=7.2, c='#efe6d2', co=1.0 | made for CQ-04 CQ-03
+HC-VFX-099 | ALL | Tro giấy thành đàn chim | opts n=46, huong=-1.0, cao=(300, 640), hoa=0.38, c=('#3a3436', '#f4efe6'), than=True | made for WW3-02 WW2-04 MED-05
+HC-VFX-100 | WW1 | Phim câm thập niên 1910 xước, nháy | opts nhip=16, am=('#1a120b', '#f6e6c4'), xuoc=5, nhay=0.05, muc=1.0 | made for WW1-08 WW1-01 WW1-02
+HC-VFX-101 | WW2 | Phim gia đình thập niên 1950 rò sáng, lỗ kim | opts ro=((0.2, 1.5), (3.4, 4.7)), c=('#f2622a', '#ffe6b0'), lo=True, noi=2.45 | made for WW2-11
+HC-VFX-102 | ALL | Màn hình, băng từ nhiễu quét | opts lech=1.0, mau='#a2d6d2', dai=((0.4, 1.9), (2.6, 4.4)), chu_goc=('PHÁT', ''), cong=True | made for WW1-08 WW3-03
+HC-VFX-103 | ALL | Khung tranh lụa, giấy cổ ố viền | opts vien=(150, 92), gam=('#5d3a2c', '#8a5f3f'), mo=(0.0, 1.6), lua=0.1, o=0.62 | made for MED-06
+HC-VFX-104 | ALL | Nhìn qua mắt ngấn lệ | opts dang=(0.3, 4.6), chop=(4.9, 5.5), day=0.72, mi='#1c100c' | made for WW1-01 CQ-03
+HC-VFX-105 | ALL | Chuyển: trang sổ lật | opts giay='#eadfc4', bia='#6d3227', ban='#241811', n=64 | made for WW1-01 WW1-03 WW2-09 WW2-12 WW2-10 WW3-05 MED-04
+HC-VFX-106 | ALL | Chuyển: rèm kéo ngang khung | opts c='#8e3f34', vien='#d9b26a' | made for WW2-05 CQ-02 WW2-09 WW3-04 CQ-05
+HC-VFX-107 | ALL | Chuyển: que diêm tắt, tối, rồi một đốm sáng mở | opts x=1040, y=560, toi='#040307', tay='#c99770', ao='#3b4652' | made for WW1-01 WW1-03 WW3-01
+HC-VFX-108 | ALL | Chuyển: sóng biển tràn rồi rút | opts c=('#1f6f80', '#0f3f55'), bot='#f3fbfa' | made for WW1-01 WW1-06 MED-03
+HC-VFX-109 | ALL | Chuyển: cát nuốt khung | opts c='#d8aa62' | made for MED-05 WW1-07
+HC-VFX-110 | ALL | Chuyển: lúa phủ kín khung | opts n=30 | made for CQ-04 WW2-01 WW2-02 WW1-01
+HC-VFX-111 | ALL | Chuyển: kính mờ hơi thở, ngón tay lau | opts suong='#6d8698', tay='#d3a27c', ao='#4a5866', go='#2b1d16' | made for WW1-05 WW1-08 WW3-04
+HC-VFX-112 | ALL | Chuyển: toa tàu lướt qua tiền cảnh | opts c='#2f5a4c', huong=-1 | made for WW2-03 WW3-04 WW1-08
+HC-VFX-113 | ALL | Chuyển: cảnh tan thành phác phấn rồi lên màu | opts giay='#39434d', phan='#f6f1e4', mo='#9fb0bd' | made for WW3-02 WW3-01 WW2-08
+HC-VFX-114 | ALL | Chuyển: vải chàm phất che khung | opts c='#4a6ea8', bong='#152444', vien='#e9e2cf' | made for WW3-02 CQ-01 MED-01 MED-03 WW2-10 WW2-11
+HC-VFX-115 | ALL | Chuyển: đất lấp kín rồi mở | opts c='#6b4a31' | made for WW3-02 MED-01 MED-07
+HC-VFX-116 | ALL | Chuyển: tờ giấy xé đôi | opts giay='#f8f3e6' | made for WW2-11 WW3-05
+HC-VFX-117 | ALL | Chuyển: khe cửa hẹp còn vệt sáng rồi mở | opts x=1210, c='#ffdca0', toi='#07060a' | made for CQ-07 WW3-01 MED-08 WW2-11 CQ-05
+HC-VFX-118 | ALL | Chuyển: gợn nước vòng đồng tâm mở cảnh mới | opts x=1140, y=580, vong=4, day=215, sang='#eefaff', nuoc=('#0d3f52', '#03141f') | made for CQ-04 CQ-02 WW2-02 WW1-02 MED-07
+HC-VFX-119 | ALL | Chuyển: đàn cò trắng bay che khung | opts dan=((0.16, 0.33, 0.45, 0.6), (0.02, 0.17, 0.5, 0.01), (0.1, 0.02, 0.62, 0.9), (0.02, 0.54, 0.7, 0.41), (0.02, 1.1, 0.85, 0.17), (0.38, 0.02, 1.0, 0.81), (0.24, 0.02, 1.15, 0.46), (0.14, 0.98, 1.25, 0.84), (0.38, 1.1, 1.3, 0.89), (0.38, 0.65, 1.75, 0.06)), troi=('#86a0ae', '#b0c3cb'), nhip=2.9 | made for WW2-02 MED-03
+HC-VFX-120 | ALL | Chuyển: tua ngược | opts khung=9, phim='#120d0b' | made for MED-02 WW2-04
+HC-SFX-001 | WW1 | Mưa trên mái tôn
+HC-SFX-002 | WW1 | Gió lùa khe ván
+HC-SFX-003 | WW1 | Bếp than lách tách
+HC-SFX-004 | WW1 | Ngòi bút cào giấy | made for WW1-01
+HC-SFX-005 | WW1 | Gấp thư
+HC-SFX-006 | WW1 | Xé phong bì
+HC-SFX-007 | WW1 | Dấu cộp
+HC-SFX-008 | WW1 | Ho khan
+HC-SFX-009 | WW1 | Lán đêm có người ngủ
+HC-SFX-010 | WW1 | Guốc gỗ trên ván
+HC-SFX-011 | WW1 | Tốp ủng lội bùn
+HC-SFX-012 | WW1 | Còi tan ca xa
+HC-SFX-013 | WW1 | Máy dập nhịp đều
+HC-SFX-014 | WW1 | Trục dây cu-roa
+HC-SFX-015 | WW1 | Hơi nước xả
+HC-SFX-016 | WW1 | Đoàn tàu hơi nước qua xa
+HC-SFX-017 | WW1 | Chuông nhà thờ xa
+HC-SFX-018 | WW1 | Dột vào chậu thiếc
+HC-SFX-019 | WW1 | Tuyết dưới chân
+HC-SFX-020 | ALL | Đồng hồ treo
+HC-SFX-021 | ALL | Côn trùng đêm
+HC-SFX-022 | CQ | Dao khắc thẻ tre
+HC-SFX-023 | CQ | Thẻ tre lách cách | made for CQ-05
+HC-SFX-024 | CQ | Thóc đổ vào đấu
+HC-SFX-025 | CQ | Gạt đấu
+HC-SFX-026 | CQ | Cửa gỗ nặng
+HC-SFX-027 | CQ | Kho rỗng vang | made for CQ-01
+HC-SFX-028 | CQ | Gió thành cao
+HC-SFX-029 | CQ | Quạ kêu xa
+HC-SFX-030 | CQ | Trống canh xa
+HC-SFX-031 | CQ | Đám đông rì rầm ngoài trời
+HC-SFX-032 | ALL | Cười đám đông nhỏ
+HC-SFX-033 | CQ | Bát sành
+HC-SFX-034 | CQ | Dép cỏ lê bước
+HC-SFX-035 | ALL | Lửa đuốc
+HC-SFX-036 | ALL | Cờ vải phần phật
+HC-SFX-037 | ALL | Bước trên đất
+HC-SFX-038 | ALL | Bước trên ván gỗ
+HC-SFX-039 | ALL | Bước trên nền đá
+HC-SFX-040 | ALL | Vải áo sột soạt
+HC-SFX-041 | ALL | Chim sớm
+HC-SFX-042 | WW3 | Nền ga ngầm
+HC-SFX-043 | WW3 | Máy phát điện
+HC-SFX-044 | WW3 | Đèn huỳnh quang ù
+HC-SFX-045 | WW3 | Nhiễu đường dây | made for WW3-01
+HC-SFX-046 | WW3 | Chuông máy thoại quay tay
+HC-SFX-047 | WW3 | Nhấc ống nghe
+HC-SFX-048 | WW3 | Gác ống nghe
+HC-SFX-049 | WW3 | Gạt cầu dao
+HC-SFX-050 | WW3 | Đèn tắt từng dãy
+HC-SFX-051 | WW3 | Mất điện tụt
+HC-SFX-052 | WW3 | Loa ga chuông báo
+HC-SFX-053 | WW3 | Giọt nước trong hầm
+HC-SFX-054 | WW3 | Rung trầm từ xa | made for WW3-01
+HC-SFX-055 | WW3 | Thì thầm trong hầm
+HC-SFX-056 | WW3 | Trẻ cười xa
+HC-SFX-057 | WW3 | Dò đài radio
+HC-SFX-058 | ALL | Kéo chăn
+HC-SFX-059 | ALL | Cốc thiếc
+HC-SFX-060 | ALL | Tim đập
+HC-SFX-061 | ALL | Hơi thở trong lạnh
+HC-SFX-062 | ALL | Lướt chuyển cảnh
+HC-SFX-063 | ALL | Trầm nhấn
+HC-SFX-064 | CQ | Chuông đồng hai âm, 12 cao độ | made for CQ-02
+HC-SFX-065 | CQ | Đầm nước, vịt trời, gió qua sen khô | made for CQ-03
+HC-SFX-066 | CQ | Công trường đào đất nghìn người, nghe xa và gần | made for CQ-04
+HC-SFX-067 | CQ | Trống thăng đường và tiếng thẻ đặt xuống | made for CQ-06
+HC-SFX-068 | CQ | Trống chiều mười hồi và mưa trên mái cổng | made for CQ-07
+HC-SFX-069 | MED | Tiếng đá trườn, đá nứt và tường đổ xa | made for MED-01
+HC-SFX-070 | MED | Thành phố trống, gió qua khung cửi, mèo kêu | made for MED-02
+HC-SFX-071 | MED | Hơi thở nhiều người trong tối, đếm được | made for MED-03
+HC-SFX-072 | MED | Tì bà, sáu ngón gảy và tiếng lụa ướt | made for MED-03
+HC-SFX-073 | MED | Giấy cũ, sách rơi, ngọn lửa xa | made for MED-04
+HC-SFX-074 | MED | Cát hát, dây da kẽo kẹt, sa mạc im | made for MED-05
+HC-SFX-075 | MED | Gió qua vách hang và giấy cuộn cọ nhau | made for MED-06
+HC-SFX-076 | MED | Que xương trên vỏ cây, khung cửi, băng nứt | made for MED-07
+HC-SFX-077 | MED | Mõ gỗ lách cách từ xa, chuông nhà nguyện | made for MED-08
+HC-SFX-078 | WW1 | Mõ làng, tiếng bào gỗ, trống đình | made for WW1-02
+HC-SFX-079 | WW1 | Giày đinh trên băng, quai da kẽo kẹt, gió khe núi | made for WW1-03
+HC-SFX-080 | WW1 | Búa nhỏ gõ đồng, quạ, gió qua cành lê | made for WW1-04
+HC-SFX-081 | WW1 | Guốc gỗ dậm tuyết, chuông cửa tiệm, tiếng gỗ gãy sau tường | made for WW1-05
+HC-SFX-082 | WW1 | Sóng vỗ rạn, mái chèo nhỏ giọt, giọng hát vang qua nước | made for WW1-06
+HC-SFX-083 | WW1 | Tiếng bào dài, vồ gỗ, guốc gỗ, dây đàn lên | made for WW1-07
+HC-SFX-084 | WW1 | Tiếng kim, rè, nổ lách tách, hơi thở sát loa | made for WW1-08
+HC-SFX-085 | WW2 | Gạo đổ vào nồi, mái dầm, đòn gánh nhún | made for WW2-01
+HC-SFX-086 | WW2 | Bùn rút chân, ếch, gió mistral | made for WW2-02
+HC-SFX-087 | WW2 | Bước chân vang phòng lớn, băng rơi từ trần, máy đếm nhịp phát thanh | made for WW2-03
+HC-SFX-088 | WW2 | Tay miết giấy, còi ca, sấm xa | made for WW2-04
+HC-SFX-089 | WW2 | Máy khâu, dép lê, tiếng rao ngõ | made for WW2-05
+HC-SFX-090 | WW2 | Guốc giày trên tuyết khô, lửa nổ tí tách, chuông tay | made for WW2-06
+HC-SFX-091 | WW2 | Còi tàu xa, dây thừng, hành rơi lăn trên ván | made for WW2-07
+HC-SFX-092 | WW2 | Giấy phơi lao xao, giọt nước, máy xúc xa | made for WW2-08
+HC-SFX-093 | WW2 | Tiếng thở voi, xe đạp cót két, còi báo động | made for WW2-09
+HC-SFX-094 | WW2 | Ván giặt, nước dội, pháo rất xa như ai kê bàn | made for WW2-10
+HC-SFX-095 | WW2 | Còi tàu cảng Mersey, dao dĩa, ấm nước | made for WW2-11
+HC-SFX-096 | WW2 | Rừng đêm, mưa trên mái lá, máy đò | made for WW2-12
+HC-SFX-097 | WW3 | Tiếng sáo miệng giả tiếng chim, sáu câu | made for WW3-02
+HC-SFX-098 | WW3 | Kim giây, mưa, giọng qua loa bàn | made for WW3-03
+HC-SFX-099 | WW3 | Nhịp bánh ray ba tốc độ và tiếng cầu sắt | made for WW3-04
+HC-SFX-100 | WW3 | Bến cảng yên lặng khi không có tàu và khi có | made for WW3-05
+HC-SFX-101 | ALL | Gà gáy sớm | made for CQ-02 CQ-03 CQ-04 MED-01 MED-05 MED-08 WW1-01 WW1-02 WW1-06 WW1-07 WW2-01
+HC-SFX-102 | ALL | Chó sủa xa | made for CQ-01 CQ-03 CQ-06 CQ-07 MED-01 MED-04 MED-08 WW1-02
+HC-SFX-103 | ALL | Mưa trên lá và sân đất | made for CQ-01 CQ-03 CQ-04 CQ-05 CQ-07 MED-01 MED-02 MED-07 MED-08 WW1-07 WW2-01 WW2-04
+HC-SFX-104 | ALL | Mưa trên bạt vải | made for CQ-06 WW1-04 WW2-07
+HC-SFX-105 | WW3 | Mưa đập cửa kính | made for WW1-08 WW2-08 WW2-11 WW3-03
+HC-SFX-106 | ALL | Sấm rền xa | made for CQ-07 WW2-04
+HC-SFX-107 | ALL | Ếch nhái đồng đêm | made for CQ-04 CQ-07 WW1-01 WW1-04 WW1-07 WW2-12
+HC-SFX-108 | ALL | Ve mùa hè | made for WW1-01 WW1-06 WW2-01 WW2-04
+HC-SFX-109 | ALL | Mương nước chảy | made for CQ-03 CQ-04 MED-06 MED-08 WW1-01 WW1-02 WW1-04
+HC-SFX-110 | ALL | Sóng biển vỗ bãi | made for MED-03 WW1-06 WW2-03 WW2-07 WW2-08 WW3-05
+HC-SFX-111 | ALL | Chim biển | made for WW1-06 WW3-05
+HC-SFX-112 | ALL | Chim sẻ, chào mào ban ngày | made for CQ-04 CQ-05 MED-04 MED-08 WW1-02 WW1-05 WW2-01 WW2-04 WW2-10 WW3-02
+HC-SFX-113 | ALL | Ruồi và muỗi vo ve | made for MED-02 MED-05 MED-08 WW2-01 WW2-03
+HC-SFX-114 | ALL | Bò rống xa | made for CQ-04 CQ-07 MED-01 WW2-04
+HC-SFX-115 | MED | Vó ngựa đi bước một | made for CQ-04 MED-02 MED-04
+HC-SFX-116 | MED | Ngựa phì, cựa móng | made for MED-02 MED-04 WW2-02
+HC-SFX-117 | MED | Lạc đà gầm gừ | made for MED-05 MED-06
+HC-SFX-118 | CQ | Gió đồng cỏ khô | made for CQ-01 CQ-03 CQ-04 MED-01 MED-04
+HC-SFX-119 | WW1 | Gió tuyết ngoài vách | made for MED-04 WW1-03 WW1-08 WW2-06 WW2-08
+HC-SFX-120 | CQ | Gió qua bụi tre | made for CQ-07 WW1-01 WW1-02 WW2-01
+HC-SFX-121 | WW1 | Cành thông trút tuyết | made for WW1-03 WW2-06
+HC-SFX-122 | CQ | Bút lông trên thẻ gỗ | made for CQ-03 CQ-04 CQ-05 MED-03 WW1-07
+HC-SFX-123 | MED | Mài mực | made for CQ-05 MED-03 WW1-07
+HC-SFX-124 | ALL | Lật trang giấy | made for MED-04 MED-06 WW1-02 WW1-08 WW2-03 WW2-08 WW2-09 WW2-12 WW3-03
+HC-SFX-125 | MED | Mở cuộn giấy | made for MED-03 MED-06 WW1-07 WW3-05
+HC-SFX-126 | CQ | Đũa bát bữa cơm | made for CQ-01 CQ-03 CQ-04 MED-02 WW1-02 WW2-02
+HC-SFX-127 | WW2 | Thìa và bát sắt | made for WW1-01 WW1-04 WW2-01 WW2-03 WW2-07
+HC-SFX-128 | ALL | Nồi sôi lục bục | made for CQ-01 MED-03 MED-04 MED-06 WW1-01 WW1-03 WW2-05
+HC-SFX-129 | MED | Sáo diều trên gió | made for MED-01
+HC-SFX-130 | ALL | Rót nước vào bát | made for CQ-02 CQ-06 MED-05 MED-08 WW1-04 WW3-03
+HC-SFX-131 | ALL | Bếp củi cháy | made for CQ-01 MED-02 MED-07 WW1-01 WW1-03 WW1-05 WW2-06 WW2-10
+HC-SFX-132 | WW1 | Quẹt diêm | made for WW1-01 WW1-03 WW3-01 WW3-02
+HC-SFX-133 | MED | Chổi quét sân | made for CQ-01 CQ-02 MED-02 MED-03
+HC-SFX-134 | MED | Khung cửi dệt đều | made for CQ-03 MED-07
+HC-SFX-135 | ALL | Kim xuyên vải, kéo chỉ | made for CQ-03 MED-02 WW1-01 WW2-05 WW2-10 WW2-11
+HC-SFX-136 | WW2 | Kéo cắt vải | made for WW1-05 WW2-02 WW2-05 WW2-08 WW2-11
+HC-SFX-137 | CQ | Đục đồng gõ đều | made for CQ-02 CQ-04 MED-04 WW2-06
+HC-SFX-138 | ALL | Búa đóng đinh gỗ | made for WW1-05 WW1-07 WW2-03 WW2-06 WW2-11 WW3-05
+HC-SFX-139 | WW1 | Xẻng xúc đất | made for MED-04 WW1-04 WW1-07 WW2-03 WW2-08
+HC-SFX-140 | MED | Bay trát vữa | made for MED-06 WW1-02
+HC-SFX-141 | ALL | Bấc đèn xèo, nến lụp bụp | made for CQ-01 CQ-05 CQ-06 MED-06 MED-08 WW1-03
+HC-SFX-142 | WW2 | Máy chữ | made for WW1-01 WW1-08 WW2-06 WW2-08
+HC-SFX-143 | WW2 | Dấu nện liên tục | made for WW2-02 WW2-06 WW2-11 WW3-02
+HC-SFX-144 | WW3 | Phấn viết bảng | made for WW2-02 WW2-05 WW2-06 WW3-01 WW3-04 WW3-05
+HC-SFX-145 | WW3 | Bút chì và cục tẩy | made for WW1-05 WW1-08 WW2-01 WW2-03 WW2-08 WW3-02
+HC-SFX-146 | CQ | Gầu nước và ròng rọc | made for CQ-05 WW2-01 WW2-02
+HC-SFX-147 | ALL | Nước đổ vào chậu | made for CQ-03 MED-08 WW1-03 WW2-01 WW2-10
+HC-SFX-148 | ALL | Đồng tiền rơi và xoay | made for CQ-06 WW1-01 WW1-07 WW2-02
+HC-SFX-149 | MED | Đậu rơi và lăn trên ván | made for MED-01 MED-08 WW2-07 WW3-05
+HC-SFX-150 | WW1 | Cân đòn | made for WW1-03 WW1-05 WW2-12
+HC-SFX-151 | ALL | Vỗ tay và reo hò nhỏ | made for CQ-07 MED-08 WW2-10 WW2-11 WW3-01
+HC-SFX-152 | ALL | Ngáy hai người | made for CQ-03 CQ-04 CQ-06 MED-08 WW1-05 WW2-05
+HC-SFX-153 | ALL | Em bé khóc xa | made for CQ-03 WW1-05 WW1-06 WW3-01
+HC-SFX-154 | ALL | Cười rộ cả phòng | made for CQ-01 CQ-06 WW2-02 WW3-04
+HC-SFX-155 | ALL | Thở dốc rồi lắng | made for CQ-02 CQ-07 MED-02 MED-06 WW1-04 WW2-08 WW3-04
+HC-SFX-156 | WW3 | Cả phòng thở phào | made for CQ-03 CQ-05 CQ-06 CQ-07 WW3-04
+HC-SFX-157 | ALL | Ho sau vách | made for CQ-02 CQ-03 MED-03 MED-06 WW1-01 WW1-08 WW2-05
+HC-SFX-158 | ALL | Chợ sớm | made for CQ-01 CQ-05 MED-05 MED-08 WW1-02
+HC-SFX-159 | WW2 | Quán đông người | made for WW1-04 WW2-11
+HC-SFX-160 | WW3 | Lớp học rì rầm | made for WW2-02 WW2-05 WW2-06 WW3-04 WW3-05
+HC-SFX-161 | ALL | Loa phóng thanh ngoài phố | made for WW2-07 WW2-12 WW3-03
+HC-SFX-162 | ALL | Gõ cửa ba tiếng | made for WW1-03 WW2-06 WW2-11 WW3-03
+HC-SFX-163 | ALL | Then cửa gỗ | made for CQ-07 WW1-02 WW1-03 WW1-04 WW1-05
+HC-SFX-164 | ALL | Chìa xoay trong ổ khóa | made for MED-08 WW2-06 WW2-07 WW2-12 WW3-01 WW3-03
+HC-SFX-165 | ALL | Cửa gỗ mở, bản lề kêu | made for CQ-01 MED-02 WW2-09 WW3-01
+HC-SFX-166 | ALL | Ghế kéo trên sàn gỗ | made for CQ-06 MED-08 WW2-02 WW2-09 WW2-11 WW3-03
+HC-SFX-167 | WW3 | Cảng đông khi tàu vào | made for WW1-01 WW2-07 WW2-11 WW3-05
+HC-SFX-168 | ALL | Bánh xe gỗ lăn | made for CQ-01 CQ-02 CQ-05 MED-04 WW1-01 WW2-05
+HC-SFX-169 | ALL | Xe tải nổ máy chờ | made for WW1-04 WW2-06 WW2-08 WW3-02
+HC-SFX-170 | ALL | Trong toa tàu đêm | made for WW2-01 WW2-03 WW3-04
+HC-SFX-171 | ALL | Đồng hồ quả lắc điểm giờ | made for WW1-04 WW2-06 WW2-08
+HC-SFX-172 | ALL | Quạt trần cọt kẹt | made for WW1-02 WW2-12
+HC-SFX-173 | ALL | Ống sưởi lách cách | made for WW1-08 WW2-04 WW3-02
+HC-SFX-174 | WW3 | Bút bấm và công tắc | made for WW3-02 WW3-03
+HC-SFX-175 | ALL | Tù và gọi xa | made for CQ-01 MED-02 WW1-06
+HC-SFX-176 | ALL | Dao thái trên thớt | made for CQ-01 CQ-04 WW2-02 WW2-11
+HC-SFX-177 | ALL | Bước trên sỏi | made for CQ-07 WW1-04 WW3-01
+HC-SFX-178 | WW3 | Tốp người chạy trong hầm | made for WW3-01 WW3-03 WW3-04
+HC-SFX-179 | ALL | Hơi phòng lặng | made for CQ-05 MED-06 WW1-01 WW1-05 WW2-06 WW2-12 WW3-02
+HC-SFX-180 | ALL | Chậu sành vỡ | made for CQ-03 WW3-01 WW3-03
+HC-MUS-001 | WW1 | Bài ru thổi kèn
+HC-MUS-002 | WW1 | Đêm lán
+HC-MUS-003 | WW1 | Nhịp máy
+HC-MUS-004 | WW1 | Tin buồn
+HC-MUS-005 | WW1 | Hy vọng nhẹ
+HC-MUS-006 | WW1 | Kết: ru về nhà
+HC-MUS-007 | CQ | Đàn cầm và trống da
+HC-MUS-008 | CQ | Khắc thẻ
+HC-MUS-009 | CQ | Trống vây thành
+HC-MUS-010 | CQ | Xếp hàng
+HC-MUS-011 | CQ | Sự thật
+HC-MUS-012 | CQ | Kết: đấu đầy
+HC-MUS-013 | WW3 | Đàn gỗ và chuông tàu chậm
+HC-MUS-014 | WW3 | Đường dây
+HC-MUS-015 | WW3 | Mất điện
+HC-MUS-016 | WW3 | Tiếng trẻ
+HC-MUS-017 | WW3 | Kết: lên mặt đất
+HC-MUS-018 | ALL | Mở phim
+HC-MUS-019 | ALL | Căng thấp
+HC-MUS-020 | ALL | Khoảng lặng có nền
+HC-MUS-021 | CQ | Chủ đề hàng người, đàn cầm và trống da nhỏ | made for CQ-01
+HC-MUS-022 | CQ | Khúc chuông về nhà, giai điệu hai tiếng | made for CQ-02
+HC-MUS-023 | CQ | Khúc đi bộ bốn trăm cây số, trống tay và sáo | made for CQ-03
+HC-MUS-024 | CQ | Bài hò chuyền sọt, dày dần theo từng đời người | made for CQ-04
+HC-MUS-025 | CQ | Khúc hài chợ, phách tre và sáo ngắn | made for CQ-05
+HC-MUS-026 | CQ | Khúc điều tra, đàn trầm và gõ gỗ | made for CQ-06
+HC-MUS-027 | CQ | Khúc chờ đợi, trống da và sáo trúc nhát gừng | made for CQ-07
+HC-MUS-028 | MED | Khúc ma đêm chuyển thành khúc chèo đưa linh | made for MED-01
+HC-MUS-029 | MED | Khúc bữa cơm, đàn đáy một dây, chơi ngược rồi xuôi | made for MED-02
+HC-MUS-030 | MED | Khúc Dan-no-ura cho tì bà và biển | made for MED-03
+HC-MUS-031 | MED | Khúc đàn oud cho xe sách, thêm bè theo từng cuốn | made for MED-04
+HC-MUS-032 | MED | Khúc đoàn lạc đà, đàn ngoni và trống bầu | made for MED-05
+HC-MUS-033 | MED | Một chủ đề, ba cách hòa âm | made for MED-06
+HC-MUS-034 | MED | Đàn gusli, một điệu bốn cách kể | made for MED-07
+HC-MUS-035 | MED | Đàn vielle và sáo gỗ, điệu nhảy chậm thành điệu ru | made for MED-08
+HC-MUS-036 | WW1 | Kèn đám ma thổi chậm một mình, biến tấu thành bài ru | made for WW1-01
+HC-MUS-037 | WW1 | Nhị và phách nhẹ, dí dỏm, về sau chỉ còn phách | made for WW1-02
+HC-MUS-038 | WW1 | Bài hát lao động nữ hợp xướng thì thầm, không nhạc cụ | made for WW1-03
+HC-MUS-039 | WW1 | Phong cầm Flanders và sáo trúc cùng một giai điệu | made for WW1-04
+HC-MUS-040 | WW1 | Đàn thùng quay tay chơi thiếu nốt | made for WW1-05
+HC-MUS-041 | WW1 | Một giai điệu ru hai bè, bè hai đến trễ nửa nhịp | made for WW1-06
+HC-MUS-042 | WW1 | Giai điệu Khải hoàn ca do vài nhạc cụ tự chế chơi, rồi dày dần | made for WW1-07
+HC-MUS-043 | WW1 | Sarangi và phím dương cầm lạc, thưa | made for WW1-08
+HC-MUS-044 | WW2 | Hò miền Nam đổi dần thành hát ru miền Bắc | made for WW2-01
+HC-MUS-045 | WW2 | Phong cầm miền nam chơi nhại quân nhạc, có đàn nguyệt đáp | made for WW2-02
+HC-MUS-046 | WW2 | Đàn dây thưa, một chủ đề ngắn lặp mỗi lần tả tranh | made for WW2-03
+HC-MUS-047 | WW2 | Bài hát thiếu nữ hát sai lời, đảo ngược giai điệu ở hồi đầu | made for WW2-04
+HC-MUS-048 | WW2 | Vĩ cầm quán cà phê Vienna và đàn nhị đối đáp | made for WW2-05
+HC-MUS-049 | WW2 | Harmonium trường làng, một câu đồng ca thiếu bè | made for WW2-06
+HC-MUS-050 | WW2 | Một điệu hát Crete dùng chung hai lời | made for WW2-07
+HC-MUS-051 | WW2 | Đàn dương cầm một ngón, mỗi món đồ một nốt | made for WW2-08
+HC-MUS-052 | WW2 | Kèn tuba nhỏ và sáo thiếc, bước đi vụng | made for WW2-09
+HC-MUS-053 | WW2 | Accordion chậm, nhịp chày giặt | made for WW2-10
+HC-MUS-054 | WW2 | Bản nhạc phòng khiêu vũ 1940 chơi chậm dần theo năm | made for WW2-11
+HC-MUS-055 | WW2 | Đàn viola và trống lục lạc vùng đông bắc Brazil | made for WW2-12
+HC-MUS-056 | WW3 | Chủ đề hai đầu dây, đàn gỗ và tiếng chuông tàu chậm | made for WW3-01
+HC-MUS-057 | WW3 | Hai chủ đề đan chéo, bút chì gõ và sáo lá | made for WW3-02
+HC-MUS-058 | WW3 | Mười một phút, một nốt giữ và năm nhạc cụ vào dần | made for WW3-03
+HC-MUS-059 | WW3 | Khúc ru theo nhịp ray, hộp nhạc và kèn nhỏ | made for WW3-04
+HC-MUS-060 | WW3 | Khúc hài phong cầm cảng Sậy, có bản buồn | made for WW3-05
+HC-MUS-061 | MED | Bên bếp lửa Trung cổ, nền thoại thưa | made for MED-02 MED-06 MED-07 MED-08
+HC-MUS-062 | MED | Trống xa có thể là tim, khúc căng Trung cổ | made for MED-01 MED-02 MED-05 MED-06
+HC-MUS-063 | MED | Cãi nhau quanh nồi cháo, sáo gỗ và kèn trầm | made for MED-02 MED-04 MED-07 MED-08
+HC-MUS-064 | MED | Đọc tên người đã khuất, đàn kéo và bè trầm | made for MED-01 MED-03 MED-05
+HC-MUS-065 | MED | Kết phim Trung cổ: trời sáng trên đường về | made for MED-04 MED-07 MED-08
+HC-MUS-066 | WW2 | Đèn che vải, nền thoại thưa Thế chiến II | made for WW2-03 WW2-05 WW2-06 WW2-10 WW2-11
+HC-MUS-067 | WW2 | Nín thở nghe tiếng giày trên gác | made for WW2-03 WW2-05 WW2-06 WW2-10 WW2-11
+HC-MUS-068 | WW2 | Xếp tem phiếu, khúc hài nhẹ | made for WW2-05 WW2-07 WW2-08 WW2-09
+HC-MUS-069 | WW2 | Chỗ ngồi còn trống, đàn viola và dương cầm cũ | made for WW2-05 WW2-08 WW2-11
+HC-MUS-070 | WW2 | Dương cầm bằng cả hai tay, khúc kết Thế chiến II | made for WW2-08
+HC-MUS-071 | WW2 | Tứ tấu, một cây đàn thiếu dây | made for WW2-08
+HC-MUS-072 | WW1 | Kèn đồng hụt hơi vì nhạc công đói | made for WW1-05
+HC-MUS-073 | WW1 | Đường tuyết lúc nửa đêm, khúc căng Thế chiến I | made for WW1-03 WW1-04
+HC-MUS-074 | CQ | Khúc về nhà gõ trên lòng bàn tay, không có chuông | made for CQ-02
+HC-MUS-075 | CQ | Thẻ tre bỏ lại, khúc mất mát cho tiêu và đàn cầm | made for CQ-02 CQ-03 CQ-04
+HC-MUS-076 | WW3 | Đếm trong bóng tối, khúc căng Thế chiến III | made for WW3-01 WW3-03 WW3-04
+HC-MUS-077 | WW3 | Câu sáo xa, khoảng trống, rồi nốt trả lời | made for WW3-02
+HC-MUS-078 | ALL | Nối hồi, một câu ngắn để sang cảnh | made for CQ-01 MED-04 WW1-07 WW2-09 WW3-04
+HC-MUS-079 | ALL | Lật sang năm khác, chuyển thời gian | made for CQ-04 CQ-05 MED-05 MED-06 WW1-04 WW1-06 WW2-02 WW2-11 WW3-04 WW3-05
+HC-MUS-080 | ALL | Khúc kết chung: đọc tên người | made for CQ-02 MED-05 WW1-06 WW2-06 WW2-11 WW3-04
+HC-WPN-001 | WW1 | Ba khẩu súng dài dựng chụm, đầu bọc vải, mũ sắt treo
+HC-WPN-002 | WW1 | Tường bao cát chữ U chừa khe nhìn
+HC-WPN-003 | WW1 | Cọc chữ X và dây rối, chiếc khăn mắc lại
+HC-WPN-004 | WW1 | Khẩu pháo cũ ngủ dưới tấm bạt
+HC-WPN-005 | WW1 | Bánh xe pháo gãy, cỏ đã cao
+HC-WPN-006 | WW1 | Khung cửa hầm gỗ, bao cát và ngọn đèn bão
+HC-WPN-007 | WW1 | Chồng hòm gỗ buộc dây, bạt rủ
+HC-WPN-008 | WW1 | Ghế băng nhà ga: áo khoác, khẩu súng, chiếc ba lô chờ chủ
+HC-WPN-009 | WW1 | Giá gỗ mười chỗ, chín khẩu súng dài và một chỗ trống
+HC-WPN-010 | WW1 | Tủ ba tầng xếp mũ sắt
+HC-WPN-011 | WW1 | Bàn kiểm kê: lưỡi lê trong bao, nhãn giấy, sổ và đèn
+HC-WPN-012 | WW1 | Ba thùng mở nắp lót rơm, xếp bậc thang
+HC-WPN-013 | WW1 | Giá móc mặt nạ phòng độc, sáu khuôn mặt trống
+HC-WPN-014 | WW1 | Ống trụ gỗ cắm gươm trong vỏ, gậy và ô
+HC-WPN-015 | WW1 | Bóng xa: đoàn xe ngựa phủ bạt trên sống đồi
+HC-WPN-016 | WW1 | Bóng xa: dãy nòng pháo phủ bạt dưới hàng cây trụi
+HC-WPN-017 | WW1 | Bóng xa: khí cầu quan sát neo dây
+HC-WPN-018 | WW1 | Bóng xa: chòi canh gỗ và hàng cọc dây
+HC-WPN-019 | WW1 | Bóng xa: đoàn toa sàn phủ bạt, đầu máy nhả khói
+HC-WPN-020 | WW1 | Mũ sắt úp ngửa, cỏ và hoa mọc trong lòng
+HC-WPN-021 | WW1 | Khẩu súng cắm xuống đất, mũ đội trên báng, đôi giày xếp ngay ngắn
+HC-WPN-022 | WW1 | Đôi giày há mõm cạnh hòm trống, lá thư ướt
+HC-WPN-023 | WW1 | Cửa hầm sập, ba lô, cà mèn và chiếc tẩu gãy
+HC-WPN-024 | WW1 | Khẩu pháo gỉ giữa ruộng, tổ chim ở miệng nòng
+HC-WPN-025 | WW2 | Súng trường gỗ đạo cụ dựng thành bó, không ai cầm | made for WW2-10
+HC-WPN-026 | WW2 | Ô cửa sổ dán băng chữ X, bao cát chèn tới bậu | made for WW2-09
+HC-WPN-027 | WW2 | Răng rồng bê tông thành cọc phơi ga trắng
+HC-WPN-028 | WW2 | Con nhím thép chắn đường, chiếc xe trượt trẻ con buộc vào
+HC-WPN-029 | WW2 | Khí cầu chắn phố xẹp nằm ngủ trên bãi cỏ | made for WW2-09
+HC-WPN-030 | WW2 | Đèn rọi trời trùm vải, nhện chăng tơ | made for WW2-09
+HC-WPN-031 | WW2 | Vỏ khí cầu giấy phồng dở trên sàn, một dấu tay trẻ con | made for WW2-04
+HC-WPN-032 | WW2 | Chòi gác bỏ trống, thanh chắn dựng ngược lên trời | made for WW2-05
+HC-WPN-033 | WW2 | Hàng móc áo lớp học: năm mũ sắt quá rộng, năm đôi giày nhỏ | made for WW2-10
+HC-WPN-034 | WW2 | Giá sáu xô cát đỏ, chiếc xẻng dài và tòa lâu đài cát | made for WW2-09
+HC-WPN-035 | WW2 | Xe kéo trẻ con chất hộp mặt nạ, chiếc mặt nạ đỏ ngồi trên cùng | made for WW2-09
+HC-WPN-036 | WW2 | Đống củi bạch dương, vài khẩu súng xếp lẫn như củi khô
+HC-WPN-037 | WW2 | Giá treo máy bay gỗ đen để học nhận dạng, lẫn một chiếc gấp giấy | made for WW2-09
+HC-WPN-038 | WW2 | Tủ kính bảo tàng: mũ bẹp, bi đông, và một đế trống
+HC-WPN-039 | WW2 | Khí cầu chắn neo trên mái phố như đàn voi ngủ đứng, bóng xa | made for WW2-09
+HC-WPN-040 | WW2 | Đoàn tàu hàng nối đuôi có tàu hộ tống, im lìm ở chân trời | made for WW2-11
+HC-WPN-041 | WW2 | Đoàn xe xích bịt bạt qua làng, tấm ga trắng vướng trên mũi xe đầu | made for WW2-10
+HC-WPN-042 | WW2 | Cầu sắt gãy nhịp bên chòi gác trống, người gánh hàng đi vòng dưới bãi | made for WW2-01
+HC-WPN-043 | WW2 | Lô cốt nghiêng trên bãi biển, cừu gặm cỏ trên nóc
+HC-WPN-044 | WW2 | Mũ sắt thành nồi cháo treo trên ba que, thìa gỗ còn cắm | made for WW2-01
+HC-WPN-045 | WW2 | Mũ sắt úp trên cọc rào, chim sẻ đậu | made for WW2-10
+HC-WPN-046 | WW2 | Vòng bao cát thành vườn cà chua
+HC-WPN-047 | WW2 | Xe xích chìm nửa trong ao làng, vịt bơi quanh
+HC-WPN-048 | WW2 | Vỏ thép rỗng treo làm kẻng gọi làng
+HC-WPN-049 | WW3 | Cỗ máy gác bốn chân quỳ gối, đã tắt đèn, ai đó quàng cho vòng hoa giấy
+HC-WPN-050 | WW3 | Hàng khiên trong suốt xếp chéo dựa nhau
+HC-WPN-051 | WW3 | Thiết bị bay sáu cánh ngủ dưới bạt, trên xe đẩy
+HC-WPN-052 | WW3 | Khối chắn chân chạc và cuộn cáp lớn
+HC-WPN-053 | WW3 | Cột cảm biến nghiêng, vành đĩa lặng im, một dây néo đã tuột
+HC-WPN-054 | WW3 | Cửa cuốn kéo lưng chừng, lộ mũi xe bọc vải
+HC-WPN-055 | WW3 | Đống ống xếp tổ ong bịt đầu, một ống có người từng ngủ
+HC-WPN-056 | WW3 | Vòm cáp rủ và hai tủ điều khiển đã chết
+HC-WPN-057 | WW3 | Bốn khung giáp ngoài đứng trên giá chữ T, tay chống hông, có nhãn kho
+HC-WPN-058 | WW3 | Tủ ô vòm như chuồng chim câu, mỗi ô một thiết bị bay gập cánh
+HC-WPN-059 | WW3 | Cây treo mũ kính liền, bảy khuôn mặt tối
+HC-WPN-060 | WW3 | Dãy ống năng lượng rỗng, còn một ống sáng thoi thóp
+HC-WPN-061 | WW3 | Hộp lót xốp mở nắp: ba dáng lạ và một ô trống
+HC-WPN-062 | WW3 | Xe đẩy ba tầng chở hộp niêm phong
+HC-WPN-063 | WW3 | Bóng xa: tháp đĩa nghiêng và hàng cột tắt đèn
+HC-WPN-064 | WW3 | Bóng xa: đoàn xe sáu bánh phủ bạt, không ai ngồi lái
+HC-WPN-065 | WW3 | Bóng xa: thiết bị bay đậu trên dây điện như đàn chim
+HC-WPN-066 | WW3 | Bóng xa: vòm chắn thành phố đã tắt, vỡ vài tấm
+HC-WPN-067 | WW3 | Bóng xa: cỗ máy khổng lồ quỵ gối bên triền đồi
+HC-WPN-068 | WW3 | Cỗ máy gác nằm nghiêng, dây leo phủ, mèo ngủ trên hông
+HC-WPN-069 | WW3 | Mũ kính nứt đựng nước mưa, một mầm cây đang lên
+HC-WPN-070 | WW3 | Thiết bị bay mắc vào dây phơi áo quần trẻ con
+HC-WPN-071 | WW3 | Tấm khiên trong có hình vẽ sáp màu, dựng che chậu cây con
+HC-WPN-072 | WW3 | Cột đổ, ba lô đồ nghề, băng tay và đèn pin leo lét
+HC-WPN-073 | MED | Giá giáo và mộc lính canh công trường, bóng nền | made for MED-01
+HC-WPN-074 | MED | Bó giáo dựa hiên phủ áo khoác, đạo cụ nền | made for MED-02
+HC-WPN-075 | MED | Giáo lính dựng trước cổng chùa, bóng nền | made for MED-03
+HC-WPN-076 | MED | Cờ hiệu và giáo lính xa trên đường chân trời, chỉ trong hồi một | made for MED-06
+HC-WPN-077 | MED | Khung cổng thành, song gỗ kéo lưng chừng có chim câu làm tổ | made for MED-08
+HC-WPN-078 | MED | Giàn ném đá bỏ không, trẻ con mắc xích đu vào cần
+HC-WPN-079 | MED | Lều che nắng dựng từ lao và khiên da, bầu nước treo giữa
+HC-WPN-080 | MED | Bốn khiên hạnh nhân bên rào cọc nhọn, len nhuộm phơi vắt ngang
+HC-WPN-081 | MED | Thuyền gỗ kéo lên bến, khiên tròn xếp mạn, lưới cá phơi cột buồm | made for MED-07
+HC-WPN-082 | MED | Chóp bi đá xếp như cam bày chợ, một viên lăn ra làm ghế | made for MED-01
+HC-WPN-083 | MED | Giá cung dựng như khung đàn hạc, chim nhỏ đậu dây
+HC-WPN-084 | MED | Yên cương và áo ngựa trên giá gỗ, cây chổi làm đầu ngựa
+HC-WPN-085 | MED | Bốn mũ trụ khác xứ trên cọc gỗ, chiếc cuối là cái nồi súp
+HC-WPN-086 | MED | Thảm treo gác ba thanh gươm cong ngủ trong bao
+HC-WPN-087 | MED | Rương mở nắp: áo lưới sắt gấp như chăn, mèo ngủ trên
+HC-WPN-088 | MED | Đàn voi trận về, bành trống, trẻ con chạy theo sau
+HC-WPN-089 | MED | Trại lều tròn trên thảo nguyên, giáo cắm thành hàng rào phơi sữa | made for MED-04
+HC-WPN-090 | MED | Lâu đài trên gò ngủ quên, cối xay gió vẫn quay
+HC-WPN-091 | MED | Xác chiến thuyền nghiêng trên bãi triều, lưới cá phơi cột buồm | made for MED-03
+HC-WPN-092 | MED | Áo giáp quá to vắt cạnh áo bông bé tí vá chỉ hồng | made for MED-02
+HC-WPN-093 | MED | Khiên lật ngửa kê đá thành máng nước, ngựa già cúi uống
+HC-WPN-094 | MED | Bù nhìn mặc giáp giữa ruộng lúa, quạ đậu trên vai
+HC-WPN-095 | MED | Thanh kiếm gỉ cắm đất thành cọc buộc dê
+HC-WPN-096 | MED | Khiên hạnh nhân thành xe trượt tuyết, găng len để quên
+HC-WPN-097 | CQ | Bó kích dựng tựa tường đất nện, buộc thừng | opts mot=False, cao=205.0, nghieng=7.0 | made for CQ-01 CQ-05 CQ-07
+HC-WPN-098 | CQ | Hàng khiên sơn mài dựng sát nhau, thiếu một tấm | made for CQ-07
+HC-WPN-099 | CQ | Xe ngựa bánh lớn không ngựa, càng chống xuống đất
+HC-WPN-100 | CQ | Trống lớn treo giữa hai chim gỗ đứng trên lưng hổ
+HC-WPN-101 | CQ | Cự mã cọc gỗ chắn đường, vướng một dải khăn
+HC-WPN-102 | CQ | Giá cắm ba cột phướn trơn đuôi rách, gió thổi
+HC-WPN-103 | CQ | Ba ống tên mây đan cao ngang ngực
+HC-WPN-104 | CQ | Khung lỗ châu mai đất nện và khiên gỗ lăn
+HC-WPN-105 | CQ | Giá ngang ba tầng gác cán dài, đầu bọc vải | made for CQ-03 CQ-06
+HC-WPN-106 | CQ | Vách treo nỏ úp mặt, một móc trống còn in vệt bụi
+HC-WPN-107 | CQ | Ba bộ giáp da tấm mặc trên giá chữ thập, một bộ rất nhỏ
+HC-WPN-108 | CQ | Hộp sơn mài mở nắp, kiếm đồng nằm trên lụa cạnh một rãnh trống
+HC-WPN-109 | CQ | Chum gốm lớn cắm giáo gãy như cắm chổi
+HC-WPN-110 | CQ | Mũ da xếp chồng như bát trên sạp tre, một chiếc ngửa đựng kê
+HC-WPN-111 | CQ | Bóng xa: thành lũy dài và chòi canh mái cong
+HC-WPN-112 | CQ | Bóng xa: đoàn xe bò rỗng quay về
+HC-WPN-113 | CQ | Bóng xa: rừng kích nhô sau đồi
+HC-WPN-114 | CQ | Bóng xa: tháp gỗ công thành đứng im, chim làm tổ
+HC-WPN-115 | CQ | Bóng xa: lều trại và khói bếp chiều
+HC-WPN-116 | CQ | Khiên nứt đôi tựa gốc cây đang nảy chồi
+HC-WPN-117 | CQ | Đôi giày cỏ và cây kích gãy trong tuyết, dấu chân đi mất
+HC-WPN-118 | CQ | Bánh xe lớn chôn nửa, dây bầu leo kín và ra quả
+HC-WPN-119 | CQ | Trống thủng mặt thành ổ gà mái
+HC-WPN-120 | CQ | Lưỡi qua cũ tra cán thành cuốc, bên luống mầm và nón
