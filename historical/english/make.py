@@ -14,7 +14,7 @@ from functools import lru_cache
 
 import skia
 
-from ..core import registry
+from ..core import motion, registry
 from ..core.stage import FPS, HGT, Renderer, W
 from ..matrix import filmfmt
 from ..pipeline import film as F
@@ -38,7 +38,11 @@ def thumbnail(tl, q, path):
     c.d['titles'], keep = [], c.d['titles']
     for k in q.get('hide', ()):
         c.actors[k].cue(0., 'hide', None, {})
-    img = Renderer(c).frame(q['at'])
+    blink, motion.blink = motion.blink, lambda seed, t: 1.      # nobody blinks on a thumbnail
+    try:
+        img = Renderer(c).frame(q['at'])
+    finally:
+        motion.blink = blink
     c.d['titles'] = keep
     surf = skia.Surface(1280, 720)
     g, k, z = surf.getCanvas(), 1280 / W, q.get('zoom', 1.15)

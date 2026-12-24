@@ -605,7 +605,7 @@ def film():
                 chapters=[('One room, two families', 'S1'), ('Forty kilos', 'S3'), ('Three hours', 'S6'), ('A coat for porridge', 'S10'), ('The machine is gone', 'S12'), ('Mice with scissors', 'S15'), ('A noise in the night', 'S17'), ('Behind the curtain', 'S20'), ('The window', 'S28')])
 
 
-THUMB = dict(scene='S15', at=10.4, text='WHO CUT|THE CURTAIN?', side='right', zoom=1.12, dx=-130, dy=0)
+THUMB = dict(scene='S15', at=10.7, text='WHO CUT|THE CURTAIN?', side='right', zoom=1.12, dx=-130, dy=0)
 SEO = dict(
     title='Two Families, One Room, One Curtain. Who Was Cutting It? Shanghai, WW2',
     alt_titles=['The Blue Curtain | An Animated Story from Wartime Shanghai', 'He Heard His Stolen Sewing Machine Behind the Curtain'],
