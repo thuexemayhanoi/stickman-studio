@@ -274,7 +274,7 @@ def s8():
     s.prop('HC-PRP-020', 1060, 896, z=6)
     s.prop('HC-PRP-935', **CAN, t0='S1', t1='S3', sang=.5)
     s.tell('He could not sleep. So he took down the army lists.', 'MLS', on='FU', dx=90, cam=PUSH, wait=.6, do=[(0, 'FU', 'look', (1060, 820))], sfx=[(.3, TALLY, 0)], post=.5)
-    s.shot('AT', at=(960, 540, 1.), lines=[('FU', 'Chai. Mu. Tan. Three names in a row. So they shared one sleeping mat.', dict(wait=.4, tone='quiet'))])
+    s.shot('AT', at=(960, 540, 1.), cam=PUSH, lines=[('FU', 'Chai. Mu. Tan. Three names in a row. So they shared one sleeping mat.', dict(wait=.4, tone='quiet'))])
     s.tell('Next to the third name, somebody had written one word. Deserted. The ink was newer than all the rest.', 'AT', at=(1130, 690, 1.9), cam=PUSH, wait=.4, post=.6)
     s.shot('CU', on='FU', lines=[('FU', 'You two never stop talking. So why have you never told me about him?', dict(wait=.8, tone='quiet'))], do=[(0, 'FU', 'look', (1060, 860)), ('L0+2.', 'FU', 'look', (1500, 560))], post=1.1)
     s.amb(NIGHT, -8).amb(LAMP, -6).amb(DRIP, -12)

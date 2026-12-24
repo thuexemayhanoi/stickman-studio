@@ -7,6 +7,8 @@
     s.hush('CU', 'LANH', 2.5, emo='sad')
 talk() covers a conversation by itself: opening two-shot, then singles that cut to whoever speaks, eyelines set both ways, back to the two-shot now and then.
 """
+import functools
+
 from .alive import PUSHED
 from ..core.stage import Scene
 from ..pipeline.film import Film
@@ -27,6 +29,15 @@ CUTS = dict(ink=('HC-VFX-021', 1.4), doors=('HC-VFX-022', 1.4), lights=('HC-VFX-
             page=('HC-VFX-105', 1.4), curtain=('HC-VFX-106', 1.4), match=('HC-VFX-107', 1.8), wave=('HC-VFX-108', 1.6), sand=('HC-VFX-109', 1.6), rice=('HC-VFX-110', 1.6), breath=('HC-VFX-111', 1.6),
             train=('HC-VFX-112', 1.4), chalk=('HC-VFX-113', 1.4), cloth=('HC-VFX-114', 1.4), earth=('HC-VFX-115', 1.4), torn=('HC-VFX-116', 1.4), door=('HC-VFX-117', 1.4), ripple=('HC-VFX-118', 1.4),
             egrets=('HC-VFX-119', 1.6), rewind=('HC-VFX-120', 1.4))
+
+
+def closer(fn, speed=.005):
+    """For full-frame inserts drawn with screen=True: they ignore the camera, so they drift closer by themselves and never stand still."""
+    @functools.wraps(fn)
+    def draw(g, *a, **k):
+        with g.at(960, 540, scale=1 + speed * g.t), g.at(-960, -540):
+            return fn(g, *a, **k)
+    return draw
 
 
 def _pick(table, v):

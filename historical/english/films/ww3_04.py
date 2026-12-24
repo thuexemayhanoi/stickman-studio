@@ -15,7 +15,7 @@ from ...core import motion, rig
 from ...core.stage import _do
 from ...core.draw import shade
 from ...core.registry import asset, get
-from ..kit import CRANE_DOWN, CRANE_UP, PULL, PUSH, SLIDE, Sc, film as make
+from ..kit import CRANE_DOWN, CRANE_UP, PULL, PUSH, SLIDE, Sc, closer, film as make
 
 TAU = 2 * np.pi
 INK = '#2f2a2c'
@@ -384,6 +384,7 @@ def _boots(g, x, y, t0, s=1.):
 
 
 @asset('HC-VFX-953', 'Chalk on the wall of carriage five', era='WW3', basis='made for this film', at=(0, 0), z=90, dur=12.)
+@closer
 def chalk_wall(g, dur=12., mode='boots', t0=.2, boots=5.):
     g.rect(-20, -20, 1960, 1120, '#7a5c44', outline=False, shade_k=.2)
     g.rect(44, 34, 1832, 1012, '#4a3426', width=5, r=14); g.rect(62, 52, 1796, 976, '#2c4a44', width=3, r=6, shade_k=.18)

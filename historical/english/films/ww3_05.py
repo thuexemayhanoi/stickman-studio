@@ -16,7 +16,7 @@ from ...core import motion
 from ...core.draw import shade
 from ...core.registry import asset, get
 from ...core.stage import _do
-from ..kit import CRANE_DOWN, CRANE_UP, PULL, PUSH, SLIDE, Sc, film as make
+from ..kit import CRANE_DOWN, CRANE_UP, PULL, PUSH, SLIDE, Sc, closer, film as make
 from . import ww3_02  # noqa: F401  (the tea mug)
 from .ww3_04 import _part, chr_
 
@@ -247,6 +247,7 @@ def stub(g, dur=12., join=None):
 
 
 @asset('HC-VFX-992', 'A page that somebody writes on', era='WW3', basis='made for this film', at=(0, 0), z=90, dur=14.)
+@closer
 def page(g, dur=14., title='', lines=(), starts=(), paid=None, size=78, foot=None):
     """lines appear at starts (seconds). paid: seconds at which every line gets its tick. foot: (text, second), written by another hand."""
     _desk(g)
@@ -269,6 +270,7 @@ def page(g, dur=14., title='', lines=(), starts=(), paid=None, size=78, foot=Non
 
 
 @asset('HC-VFX-993', "Tally's notebook: open doors", era='WW3', basis='made for this film: one bar for every count', at=(0, 0), z=90, dur=8.)
+@closer
 def doors(g, dur=8., counts=(11, 4), t0=.5):
     _desk(g, '#5a4a3a')
     with g.at(960, 560, rot=-1.4):

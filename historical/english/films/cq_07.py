@@ -267,7 +267,7 @@ def s4():
     s.prop(BOARD, 925, 600, z=-6, scale=.95)
     s.prop(TOKEN, **CAN, t0='S0', t1='S1', khop=2.6)
     s.prop(BOARD, **CAN, t0='S4', t1='E', can=True)
-    s.shot('AT', at=(960, 540, 1.), lines=[('REN', 'Two halves of the same piece of wood. If they fit, you open the gate. No token, no entry.', dict(wait=.5))], sfx=[(2.6, CLACK, 1)])
+    s.shot('AT', at=(960, 540, 1.), cam=PUSH, lines=[('REN', 'Two halves of the same piece of wood. If they fit, you open the gate. No token, no entry.', dict(wait=.5))], sfx=[(2.6, CLACK, 1)])
     s.shot('MS', on=['REN', 'PENG'], lines=[('PENG', 'And if I know him?', dict(wait=.3)), ('REN', 'No token, no entry.', dict(wait=.2)), ('PENG', 'And if it\'s raining?', dict(wait=.4)), ('REN', 'The rain hasn\'t got a token, either.', dict(wait=.4))], do=[(0, 'PENG', 'look', 'REN'), (0, 'REN', 'look', 'PENG'), ('L2', 'PENG', 'look', (1000, 300))])
     s.shot('MCU', on='PENG', lines=[('PENG', 'Last year, I opened it once. For an old man, who was crying. There were three thieves behind him.', dict(wait=.6, tone='quiet'))], do=[(0, 'PENG', 'look', (900, 860)), (0, 'PENG', 'emo', 'HC-MOT-054')])
     s.shot('MS', on=['REN', 'PENG'], lines=[('REN', 'And what happened to you?', dict(wait=.4, tone='quiet')), ('PENG', 'Ask my back. It remembers, whenever the weather changes.', dict(wait=.6, tone='quiet'))], do=[(0, 'REN', 'look', 'PENG'), (0, 'PENG', 'look', 'REN')], post=.6)

@@ -8,7 +8,7 @@ import numpy as np
 
 from ...assets.bg.batch_07 import B as bar, L as path, contact, lap_lanh, mat_nuoc, nen_troi, stars, trang
 from ...core.registry import asset, get
-from ..kit import CRANE_DOWN, CRANE_UP, PULL, PUSH, SLIDE, Sc, film as make
+from ..kit import CRANE_DOWN, CRANE_UP, PULL, PUSH, SLIDE, Sc, closer, film as make
 
 TAU = 2 * np.pi
 INK = '#3a3226'
@@ -185,6 +185,7 @@ STROKES = dict(P=[[(0, 1), (0, 0)], [(0, 0), (.6, 0), (.92, .1), (1, .26), (.92,
 
 
 @asset('HC-VFX-981', 'A letter cut into a rubber tree fills with white', era='WW2', basis='rubber tapping cuts, turned into a letter; made for this film', at=(0, 0), z=90, dur=12.)
+@closer
 def tree_letter(g, dur=12., letters='P', gap_=1.6, at_=1.2):
     g.vgrad(-400, -300, 2800, 1700, ['#8fae7a', '#40583e'])
     g.glow(1500, 200, 900, '#f4f0b8', .5)
@@ -279,6 +280,7 @@ def bird_form(g, dur=8., at_=1.2, title='RUBBER SOLDIER', wood_='#7a5a3e'):
 
 
 @asset('HC-VFX-984', 'The drawer: three years of newspapers in order', era='WW2', basis='made for this film', at=(0, 0), z=90, dur=9.)
+@closer
 def drawer(g, dur=9., out=1.4):
     g.vgrad(-400, -300, 2800, 1700, ['#6a4c36', '#2c201a'])
     g.glow(700, 300, 900, '#ffcf8a', .36)

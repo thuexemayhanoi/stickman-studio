@@ -940,7 +940,7 @@ def s28():
 
 def s29():
     s = S('S29', 'Behind the wall', 'HC-BG-977', 'trung_tinh', 'hall')
-    s.shot('WS', at=(960, 540, 1.04), dur=8.4)
+    s.shot('WS', at=(960, 540, 1.04), cam=PUSH, dur=8.4)
     s.text('THE END', 'E-6', 'E', y=890, size=96, spacing=8, plate=.8)
     s.text('Fictional characters, real history. AI-generated voices.', 'E-5.6', 'E', y=970, size=46, c='#efe2c8')
     s.amb(WAVES, -8).amb(GULLS, -10)

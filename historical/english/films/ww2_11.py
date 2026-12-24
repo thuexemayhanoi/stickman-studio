@@ -848,7 +848,7 @@ def s26():
     knocks = [(3.4 + .95 * i, 'HC-SFX-174', -4) for i in range(18)]
     s.shot('WS', at=(960, 560, 1.12), lines=[('WONGO', 'Fifty years I said it was the sun.', dict(wait=1.)), ('WONGO', 'Chan Yau. Lam Hing. Big Yip, the cook.', dict(wait=1.2)), ('KE', 'Some of them had wives in Liverpool. Some had babies. Most of the babies had been told that he left.', dict(wait=.9)), ('WONGO', 'And Sam.', dict(wait=1.))],
            do=[(2.6, 'WONGO', 'gesture', 'HC-MOT-028'), (5., 'WONGO', 'gesture', 'HC-MOT-030'), (0, 'WONGO', 'look', (700, 420)), (0, 'CON', 'look', (700, 420)), (0, 'JO', 'look', (700, 420))], sfx=knocks, post=1.)
-    s.shot('MS', at=(500, 566, 3.1), lines=[('JO', "That's your chin.", dict(wait=1.)), ('CON', "Yes. I couldn't get it changed.", dict(wait=.8))], post=1.8)
+    s.shot('MS', at=(500, 566, 3.1), cam=PUSH, lines=[('JO', "That's your chin.", dict(wait=1.)), ('CON', "Yes. I couldn't get it changed.", dict(wait=.8))], post=1.8)
     return s.cut('glow')
 
 
