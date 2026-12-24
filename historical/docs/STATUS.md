@@ -19,7 +19,8 @@ Cập nhật khi khép mỗi phiên. Số liệu sống nằm ở `HISTORICAL_40
 - Tác nhân độc lập đã chấm trên đúng MP4 hiện hành, không còn lỗi chặn: CQ-01 78, WW2-09 74, WW3-03 74, WW1-08 74, MED-05 78 (bản fad4c321). Các phim còn lại chỉ qua kiểm máy. Phiếu ở `qa/evidence/english/review/`, phiếu của bản cũ ở `superseded/`.
 - Tác nhân chấm không nghe được tiếng: giọng, nhạc và tiếng động cần người nghe.
 - `pipeline/build.py` đo lại đỉnh thật sau khi nén AAC và hạ âm lượng nếu vượt -1,05 dBTP.
-- Việc còn lại: người duyệt xem và nghe từng phim; đăng YouTube là việc của chủ dự án.
+- Chủ dự án báo ngày 24/12/2026 đã tự tải cả 40 phim lên YouTube. Chưa có phiếu người duyệt nào được ghi.
+- Đã dọn repo cùng ngày: bỏ 88 bảng ảnh kiểm phim (`qa/evidence/**/*.jpg`), giữ biên nhận JSON. Cần xem lại thì chạy `python3 -m historical.qa.technical EN-<ID>`.
 - Khi hàng đợi đang chạy thì đừng sửa `core/`: phim đang dựng phải dựng lại từ đầu.
 
 ## Kho tài sản sau đợt mở rộng
