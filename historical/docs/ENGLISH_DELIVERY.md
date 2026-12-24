@@ -13,3 +13,4 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 7 | WW2-02 | They Lied About Knowing Rice. Someone Fixed It Every Night. | 13:24 | 17/17 | `a81e1ac79e45be39…` | 2026-12-24 | 2026-12-24 |
 | 8 | WW2-01 | She Fed Everyone on the Road. But Never From Sack Twelve. | 14:34 | 17/17 | `1bb8579ec1c57bef…` | 2026-12-24 | 2026-12-24 |
 | 9 | CQ-02 | 65 Bells Were Buried With Him. One Did Not Belong. | 13:17 | 17/17 | `41eb95ecdb1055ef…` | 2026-12-24 | 2026-12-24 |
+| 10 | WW2-09 | An Elephant Hid on This Street During the Belfast Blitz | 13:13 | 17/17 | `0bf79fb743b30f3d…` | 2026-12-24 | 2026-12-24 |
