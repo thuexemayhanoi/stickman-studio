@@ -25,3 +25,4 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 19 | WW2-04 | A Paper Hand Crossed the Pacific in 1945. One Woman Knew Whose. | 14:02 | 17/17 | `d7b63ecc6c57eb97…` | 2026-12-24 | 2026-12-24 |
 | 20 | CQ-04 | They Arrested Him for 41 Marks on a Spade. Ancient China | 12:57 | 17/17 | `0ae74c643d9f0146…` | 2026-12-24 | 2026-12-24 |
 | 21 | MED-05 | A Blind Guide, a Salt Caravan and Ten Nights Without Water (1352) | 14:05 | 17/17 | `634e28a2c7f7b479…` | 2026-12-24 | 2026-12-24 |
+| 22 | WW3-03 | Five Witnesses, One Order, and 11 Minutes of Silence / WW3 Fiction | 14:31 | 17/17 | `d1e344d7524272f3…` | 2026-12-24 | 2026-12-24 |
