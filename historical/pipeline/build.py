@@ -12,6 +12,7 @@ import json
 import multiprocessing as mp
 import os
 import platform
+import re
 import subprocess
 import sys
 import threading
@@ -190,6 +191,12 @@ def plan(film_id, tl, audio, folder, size, grain, only=None):
     return jobs
 
 
+def true_peak(path):
+    """Đỉnh thật (dBTP) của tiếng trong một tệp."""
+    log = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', str(path), '-vn', '-af', 'ebur128=peak=true:framelog=quiet', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    return float(re.findall(r'Peak:\s+(-?[\d.]+|-inf) dBFS', log)[-1])
+
+
 def concat(paths, out, extra=()):
     lst = out.with_suffix('.txt')
     lst.write_text(''.join(f"file '{Path(p).resolve()}'\n" for p in paths))
@@ -303,9 +310,15 @@ def build(film_id, jobs=4, stage='all', only=None, draft=False, asr=True):
     silent = concat(parts, folder / 'picture.mp4')
     master = folder / f'{film_id}.mp4'
     tongue, credit = ('eng', 'AI-generated voices (Kokoro TTS).') if film.lang == 'en' else ('vie', 'Giọng đọc do máy tạo (VieNeu-TTS v3 Turbo).')
-    run(['ffmpeg', '-v', 'error', '-y', '-i', str(silent), '-i', str(mixed['mix']), '-i', str(folder / f'{film_id}.srt'), '-map', '0:v', '-map', '1:a', '-map', '2:s',
-         '-c:v', 'copy', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-c:s', 'mov_text', '-metadata:s:s:0', f'language={tongue}', '-metadata:s:a:0', f'language={tongue}', '-disposition:s:0', '0',
-         '-metadata', f'title={film.title}', '-metadata', 'comment=' + ' '.join(q for q in (credit, film.notice) if q), '-movflags', '+faststart', str(master)])
+    cut = 0.
+    for _ in range(3):                                      # AAC có thể vọt đỉnh quá mốc của bản trộn: đo lại, hạ vừa đủ rồi ghi lại
+        run(['ffmpeg', '-v', 'error', '-y', '-i', str(silent), '-i', str(mixed['mix']), '-i', str(folder / f'{film_id}.srt'), '-map', '0:v', '-map', '1:a', '-map', '2:s',
+             '-c:v', 'copy', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', *(['-af', f'volume={-cut:.2f}dB'] if cut else []), '-c:s', 'mov_text', '-metadata:s:s:0', f'language={tongue}', '-metadata:s:a:0', f'language={tongue}', '-disposition:s:0', '0',
+             '-metadata', f'title={film.title}', '-metadata', 'comment=' + ' '.join(q for q in (credit, film.notice) if q), '-movflags', '+faststart', str(master)])
+        peak = true_peak(master)
+        if peak <= -1.05:
+            break
+        cut += peak + 1.15
     silent.unlink()
     lap('xong')
     meter.on = False
