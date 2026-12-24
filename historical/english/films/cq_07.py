@@ -225,7 +225,7 @@ def s1():
     s.text('THE GATEKEEPER IN THE RAIN', 'S2+5.', 'E', y=790, size=84, spacing=6, plate=.6)
     s.text('A story from ancient China', 'S2+5.4', 'E', y=870, size=42, c='#fff4dc')
     s.amb(WIND, -6).amb(BIRDS, -12)
-    s.music(LOWT, -8, t1='S0', fade_in=1.)
+    s.music(LOWT, -8, t1='S1', fade_in=1.)
     return s.cut('rewind')
 
 
