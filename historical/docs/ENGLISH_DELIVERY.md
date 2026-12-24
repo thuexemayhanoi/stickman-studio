@@ -22,3 +22,4 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 16 | WW2-10 | White Flags Meant Death in 1945, So They Did the Laundry | 13:22 | 17/17 | `23c86c96b9521f55…` | 2026-12-24 | 2026-12-24 |
 | 17 | WW1-05 | They Queued All Winter at a Shop That Sold Nothing (WW1) | 13:28 | 17/17 | `00f6697f49e6fcb8…` | 2026-12-24 | 2026-12-24 |
 | 18 | MED-04 | He Could Not Read. He Had One Night to Save the Books of Baghdad | 14:34 | 17/17 | `adec8cdd52c75eea…` | 2026-12-24 | 2026-12-24 |
+| 19 | WW2-04 | A Paper Hand Crossed the Pacific in 1945. One Woman Knew Whose. | 14:02 | 17/17 | `d7b63ecc6c57eb97…` | 2026-12-24 | 2026-12-24 |
