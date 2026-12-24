@@ -722,7 +722,7 @@ def s20():
     s.talk(('HASAN', 'A wardrobe?', dict(emo='HC-MOT-061', to='STAV')),
            ('STAV', 'I eat the ink?', dict(emo='HC-MOT-061', to='HASAN')),
            ('HASAN', 'There was no scorpion.', dict(emo='HC-MOT-061', to='STAV', wait=.7)),
-           ('ALI', 'Two months! You were rude to each other in two languages for two months, and you never needed an interpreter!', dict(emo='HC-MOT-226', act='HC-MOT-223', to='HASAN', tone='laugh', post=.9)), wide=None)
+           ('ALI', 'Two months! You were rude to each other in two languages for two months, and you never needed an interpreter!', dict(emo='smile', to='HASAN', tone='laugh', post=.9)), wide=None)
     s.music(LIGHT, -5, t0='S4', fade_in=.6)
     return s.cut('ink')
 
@@ -893,7 +893,7 @@ def film():
                 chapters=[('Two men on a quay', 'S1'), ('Ship one', 'S2'), ('Ordinary soup', 'S6'), ('Ship two', 'S7'), ('Ship three', 'S10'), ('Talking to the sea', 'S13'), ('Ship four', 'S18'), ('Ship five', 'S22'), ('Ship six', 'S26'), ('Another ship', 'S27')])
 
 
-THUMB = dict(scene='S4', at=24.6, text='WHO TOOK|THE FOOD?', side='left', zoom=1.22, dx=200, dy=20)
+THUMB = dict(scene='S4', at=24.6, text='WHO TOOK|THE FOOD?', side='left', zoom=1.22, dx=250, dy=20)
 SEO = dict(
     title='He Counted Every Bean. Someone Still Took Five Onions. Greece, 1941',
     alt_titles=['Two Men Who Insulted Each Other for Months | Animated WW2 Story', 'The Clerk, the Porter and the Missing Onions (Piraeus, 1941)'],
