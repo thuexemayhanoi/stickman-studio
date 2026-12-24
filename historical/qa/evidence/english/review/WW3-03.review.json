@@ -1,0 +1,121 @@
+{
+ "film": "EN-WW3-03",
+ "mp4_sha256": "d1e344d7524272f3c707c8f70dc80ac8deb3528c5a4956a93148649e77e5fade",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 16,
+  "dien_xuat": 10,
+  "nhan_vat": 8,
+  "boi_canh": 10,
+  "dien_thoai": 7,
+  "loi": 9,
+  "am": 8,
+  "lich_su": 8
+ },
+ "total": 76,
+ "blockers": [],
+ "findings": [
+  {
+   "t": 739,
+   "level": "nặng",
+   "what": "Lời kể 'She stood there with her hand on the telephone for nine more minutes' là cao trào của bí mật, nhưng hình cho thấy bà Thorne đứng cách xa máy, tay chống hông và giấu sau lưng, không hề đặt tay lên điện thoại (cả cảnh toàn 722–727 lẫn cận 737–744)."
+  },
+  {
+   "t": 859,
+   "level": "nặng",
+   "what": "Lớp mưa ở cảnh cuối tràn ra ngoài khung cửa sổ: một mảng chữ nhật xám đè lên khung gỗ, giấy tường và đèn lồng, cạnh dưới cắt ngang giữa ô kính. Thấy rõ từ khoảng 856 đến hết phim, ngay dưới chữ THE END."
+  },
+  {
+   "t": 633,
+   "level": "vừa",
+   "what": "Đồng hồ tường bị chồng hai chiếc lệch nhau: đồng hồ mới vẽ đè lên đồng hồ có sẵn trong nền, lộ viền và vạch giờ của chiếc cũ ở mép trái và dưới suốt đoạn 630–667, đúng cảnh người xem phải nhìn đồng hồ."
+  },
+  {
+   "t": 129,
+   "level": "vừa",
+   "what": "Lời kể nói 'Under her chair, one shoe was rubbing the floor' nhưng bà Bly đang đứng, không có ghế nào, và cử động chân không được cho xem gần."
+  },
+  {
+   "t": 237.4,
+   "level": "vừa",
+   "what": "Ba ổ cắm 1-2-3 (mấu chốt của chuyện) có ở 130–162 và 630–674 nhưng biến mất ở cùng chỗ trong các cảnh cùng đêm: 0–34, 220–248, khoảng 510; chỉ còn một ổ nhỏ sau ghế đẩu, phích đã rút cũng không thấy."
+  },
+  {
+   "t": 238.2,
+   "level": "vừa",
+   "what": "Cú đổ cháo không có động tác: 238,1 Finch còn bưng khay ba bát, 238,3 khay và bát biến mất hẳn, vũng cháo đã nằm sẵn trên bàn. Lặp lại ở khoảng 640,5–641."
+  },
+  {
+   "t": 288,
+   "level": "vừa",
+   "what": "Cận cảnh đồng hồ đeo tay (khoảng 285–292, 706–712, 730–736): bàn tay vẽ thành một đầu tròn không ngón, trông như một ngón tay khổng lồ hoặc mỏm cụt. Bị khung hình cắt một phần nên không tính là tay biến mất, nhưng gây lạ ở hình ảnh biểu tượng của phim."
+  },
+  {
+   "t": 499,
+   "level": "vừa",
+   "what": "Lời kể nói thuyền trưởng nhìn vào gương xem ai sẽ làm việc đó, nhưng gương trống trơn, không có hình phản chiếu, dù anh đứng ngay trước gương."
+  },
+  {
+   "t": 187,
+   "level": "vừa",
+   "what": "Nhiều hành động được kể mà không diễn: rót cốc nước cho bà Bly (184–190, không có cốc hay bình), với tay tắt máy ghi âm (702–705), chiếc bánh thành vụn và thuyền trưởng ăn vụn (377–386, tay không), bà Thorne nhìn ngón tay Owen gõ mã (412–421, bà không có trong khung, ngón tay quá nhỏ)."
+  },
+  {
+   "t": 187,
+   "level": "vừa",
+   "what": "Miệng nhân vật kẹt ở tư thế há khi không nói: ông Sterne ở mép khung 184–190, Owen khi người khác nói (146–154), bà Thorne khi người kể đang nói (737–744), cả nhóm cùng há miệng đứng yên 592–598. Dễ tưởng là đang nói."
+  },
+  {
+   "t": 341,
+   "level": "vừa",
+   "what": "Nora nghe điện đài mà tai nghe vẫn quàng cổ suốt 330–347, không có máy thu hay thao tác nghe nào trong khung; khó hiểu tiếng 'Hello? Do you see it too?' từ đâu ra."
+  },
+  {
+   "t": 650,
+   "level": "vừa",
+   "what": "Đoạn giải mã 630–667 giữ gần 40 giây một khung toàn đứng yên, sáu nhân vật rất nhỏ; ở bề rộng 640 px không đọc được mặt và cử chỉ, ổ cắm số 3 chỉ vài điểm ảnh. Đoạn mở đầu 16–34 cũng là một khung toàn đứng lâu."
+  },
+  {
+   "t": 571,
+   "level": "nhẹ",
+   "what": "Năm chiếc ghế của nhân chứng biến mất ngay khi họ đứng dậy (570,3 còn, 571 không còn)."
+  },
+  {
+   "t": 142,
+   "level": "nhẹ",
+   "what": "Bà Bly luôn cầm cây lau ngược, đầu lau chĩa lên trần, kể cả lúc đang 'lau sàn'; lời thoại nói tới máy đánh sàn cắm điện nhưng không bao giờ thấy máy."
+  },
+  {
+   "t": 479,
+   "level": "nhẹ",
+   "what": "Chùm chìa khóa trên bàn (456–488) là một mảng vàng không ra hình chìa, khác nét vẽ với chùm chìa đeo ở thắt lưng."
+  },
+  {
+   "t": 249,
+   "level": "nhẹ",
+   "what": "Bàn tay: Finch có nắm tay tròn như dùi trống, giữ nguyên một dáng hai tay chìa trước gần như cả phim; ngón tay ông Sterne và bà Thorne là các sọc đen trắng như xương khi nhìn gần (203, 474)."
+  },
+  {
+   "t": 361,
+   "level": "nhẹ",
+   "what": "Lông mày xa của thuyền trưởng khi quay nghiêng dựng đứng thành một vệt đen trông như vết bầm (361, 498–506)."
+  },
+  {
+   "t": 869,
+   "level": "nhẹ",
+   "what": "Nhãn giả tưởng có nhưng yếu: đầu phim chỉ nói vòng 'A place that does not exist. A war that did not start.' trong khoảng 16–20; câu rõ nghĩa 'Entirely fictional' chỉ hiện khoảng 4 giây cuối, chữ nhỏ mảnh trên nền ca-rô. Không chỗ nào trên hình ghi World War III."
+  },
+  {
+   "t": 834,
+   "level": "nhẹ",
+   "what": "Quán cháo có đèn lồng, cửa tròn kiểu Hoa đặt trước dãy nhà đầu hồi bậc thang giống phố Bỉ–Hà Lan thật; không có cờ hay nước nào được nêu, nhưng lệch với thế giới hư cấu của các cảnh trước."
+  },
+  {
+   "t": 702,
+   "level": "nhẹ",
+   "what": "Phụ đề cắt sai chỗ: '... telephone the minister. Mrs.' / 'Thorne reached over ...'."
+  }
+ ],
+ "method": "Tự tính sha256 của MP4. Đọc trọn SRT trước, rồi xem hai lượt bảng khung hình rải đều cả phim (mỗi lượt 5 giây một khung, lệch nhau, 640 px và 480 px), sau đó trích khung dày đúng thời điểm ở 640–1920 px để xác nhận từng lỗi nêu trên; xem thử ở 320 px và 640 px cho mục điện thoại; xem ảnh bìa và JSON tiêu đề. Không xem phim chạy liên tục nên nhịp chuyển động suy từ khung hình. Không nghe được: mục âm và phần tiếng của mục lời chấm theo số đo máy (−15,0 LUFS, đỉnh −1,6 dBTP, lời trên nhạc trung vị 18,2 dB, thấp nhất 14,0 dB, CER trung bình 0,013, khẩu hình 123/124 câu trong ±2 khung) và SRT; chất giọng, độ tự nhiên và tiếng động khớp hành động chưa được kiểm bằng tai. Đã soát danh sách lỗi chặn: không thấy máu me, hướng dẫn vũ khí, sai chính tả trên hình, mất mặt; có nhãn hư cấu ở đầu và cuối. Không đọc kịch bản, mã nguồn, hồ sơ giao hay lịch sử git."
+}

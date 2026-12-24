@@ -1,0 +1,103 @@
+{
+ "film": "WW1-08",
+ "mp4_sha256": "a54e9b320a9101f8d9905620c32cb4f29d6f4cef3dd3fece29a2f88302a53767",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 15,
+  "dien_xuat": 9,
+  "nhan_vat": 8,
+  "boi_canh": 11,
+  "dien_thoai": 7,
+  "loi": 8,
+  "am": 8,
+  "lich_su": 6
+ },
+ "total": 72,
+ "blockers": [
+  "Vật lơ lửng thấy rõ, khoảng 699–727 s: dây ống nghe điện thoại của Maya kết thúc bằng một đầu nhọn giữa không khí, không nối vào đâu, trong suốt cảnh cận."
+ ],
+ "findings": [
+  {
+   "t": 699.0,
+   "level": "nặng",
+   "what": "Cảnh cận Maya gọi điện (khoảng 699–727 s): dây ống nghe to, nét sắc, cong lên rồi kết thúc bằng một đầu nhọn lơ lửng giữa không khí, không nối vào máy hay bàn. Thấy rõ trong mọi khung cận của cảnh. Lỗi chặn."
+  },
+  {
+   "t": 547.0,
+   "level": "nặng",
+   "what": "Các dấu chấm trên thẻ mâu thuẫn với lời giải bí ẩn: đếm được 1 đến 7 chấm, mỗi số lặp ở hai thẻ (thẻ 7 và 14 đều 1 chấm, 1 và 8 đều 6, 4 và 11 đều 7), nên không thể xếp thứ tự 14 bản ghi. Thẻ 9 có 4 chấm, thẻ 1 có 6 chấm, dù lời kể nói 9 đứng ngay trước 1; thẻ 14 là bản cuối nhưng chỉ có 1 chấm."
+  },
+  {
+   "t": 728.0,
+   "level": "nặng",
+   "what": "Dân làng Nepal năm 2015 mặc như nông dân Đông Á thời phong kiến: nón lá chóp, búi tó, áo thắt dây, đi chân trần, đòn gánh. Sai cả nơi lẫn thời, làm hỏng cảnh kết ở quê nhà (728–760 s)."
+  },
+  {
+   "t": 381.0,
+   "level": "vừa",
+   "what": "Cảnh then chốt 'mười hai tấm thẻ' (381–407 s) không có tấm thẻ nào trên hình: lời kể nói rút thẻ, đọc tên làng, vẽ hình nhỏ ở góc, nhưng Elsa chỉ đưa hai tay không ra trên mặt bàn. Dấu chữ thập và con dê ở 557–566 s cũng không được cho xem."
+  },
+  {
+   "t": 753.0,
+   "level": "vừa",
+   "what": "Lời kể nói 'một ông già bỏ mũ ra, cầm rất lâu' và 'bọn trẻ vẫn chơi', nhưng trong cảnh toàn 751–760 s không ai bỏ mũ, không ai chơi, cũng không ai ngồi xuống sau câu 'Sit down first'. Cao trào cảm xúc không có hình."
+  },
+  {
+   "t": 97.0,
+   "level": "vừa",
+   "what": "Elsa là người đánh máy nhưng trên bàn không có máy chữ, thẻ hay bút (93–117 s, 517–533 s); hai tay giơ ra giữa không khí."
+  },
+  {
+   "t": 568.0,
+   "level": "vừa",
+   "what": "Mặt ông Weber bị lệch lớp khi cúi hoặc nghiêng đầu (568–571 s, 781–791 s): mảng tóc bên trượt lên đỉnh đầu như cái mũ, một đường kẻ chạy từ tóc qua má và cổ xuống cổ áo."
+  },
+  {
+   "t": 205.5,
+   "level": "vừa",
+   "what": "Khăn của Bimal che gần hết miệng khi đang nói (205–212 s, 609–615 s, 623–625 s), nên không đọc được khẩu hình ở cận cảnh của nhân vật chính."
+  },
+  {
+   "t": 322.0,
+   "level": "vừa",
+   "what": "Sĩ quan từ Berlin (315–339 s) đội mũ vải mềm, áo xám trơn, da nâu; không giống sĩ quan Phổ và lệch với người lính gác ở cảnh trại. Người xem khó biết đây là cấp trên."
+  },
+  {
+   "t": 690.0,
+   "level": "nhẹ",
+   "what": "Maya gọi điện năm 2014–2015 bằng điện thoại bàn kiểu cũ có ống nghe to và dây xoắn, trông như thập niên 1950."
+  },
+  {
+   "t": 30.0,
+   "level": "vừa",
+   "what": "Nhân vật gần như đứng nguyên một thế: Weber ôm cùng một chiếc hộp suốt phim, Maya luôn chìa một tay, Elsa và Harka cũng vậy. Chỉ đầu, mắt và miệng diễn; cử chỉ ít khớp lời."
+  },
+  {
+   "t": 58.0,
+   "level": "vừa",
+   "what": "Nhiều cảnh toàn kéo dài với người chỉ cao khoảng một phần ba khung (0–12 s, 25–35 s, 58–73 s, 556–567 s, 597–603 s). Ở khung rộng 640 px đầu người chỉ còn khoảng 25 px, không đọc được nét mặt."
+  },
+  {
+   "t": 429.0,
+   "level": "nhẹ",
+   "what": "Bàn tay viết thư mặc tay áo nâu, trong khi Elsa mặc áo xanh đậm với bao tay áo đen ở ngay cảnh trước."
+  },
+  {
+   "t": 416.0,
+   "level": "nhẹ",
+   "what": "Thư báo tin từ quân đội trông như một cuốn sổ mở, dòng chữ chạy gần dọc trang; khó hiểu là một lá thư."
+  },
+  {
+   "t": 258.0,
+   "level": "nhẹ",
+   "what": "Phòng Elsa ở Đức năm 1916 có chuỗi ớt đỏ treo tường và nồi trên bếp lò đất, giống bối cảnh dùng lại từ nơi khác."
+  },
+  {
+   "t": 662.0,
+   "level": "nhẹ",
+   "what": "Đoàn tù binh rời trại năm 1917 là đám đông chung chung, khăn đỏ, mũ phớt, áo trắng; không giống lính thuộc địa trong trại Wünsdorf."
+  }
+ ],
+ "method": "Đọc trọn SRT trước. Xem khung trích từ MP4 toàn phim: một lượt mỗi 5 s ở 640 px, một lượt lệch 2,5 s ở 480 px, rồi khung dày hơn hoặc lớn hơn ở các chỗ nghi vấn (182–215, 381–434, 516–582, 656–688, 696–725, 744–765, 787 s). Đã xem ảnh bìa, tệp mô tả và chữ trên hình; không thấy lỗi chính tả. Không nghe được: mục 'loi' và 'am' chấm theo số đo kỹ thuật (CER 0,005; khẩu hình 88/89 câu trong ±2 khung; −15 LUFS; lời trên nhạc trung vị 18 dB) cùng SRT, và ước lượng cao độ giọng vài câu. Chưa kiểm được chất giọng, cảm xúc lời đọc hay tiếng động có khớp hành động. Nhận xét lịch sử dựa trên hiểu biết chung, không tra nguồn. Không đọc kịch bản, mã, hồ sơ bàn giao hay lịch sử git."
+}
