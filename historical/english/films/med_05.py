@@ -1,5 +1,5 @@
 """One More Day. English film from historical/films/MED-05.film.txt. A blind guide who has never lost anybody gets a salt caravan lost, and the dune behind the camp never changes."""
-from ..costumes import BOWL, DUNE, GIRL, GUIDE, HEM, LAKE, MERCHANT, PLAIN, SCARF_END, SHAWL, SHEET, TRADER
+from ..costumes import BOWL, DUNE, GIRL, GUIDE, HEM, LAKE, MERCHANT, PLAIN, SCARF_END, SEAT, SHAWL, SHEET, SLAB, TRADER
 from ..kit import CRANE_UP, PULL, PUSH, SLIDE, Sc, film as make
 from .med_01 import dress
 
@@ -18,6 +18,13 @@ CLOTH_IN_HAND = {'f': (SHAWL, dict(way='hand'))}
 
 def lid(s, x, t0=0, t1='E', y=826, k=1.75):
     s.prop('HC-PRP-062', x, y, z=6, scale=k, chi='nap', t0=t0, t1=t1)
+
+
+def sit(s, x, f=1, t0=0, t1='E'):
+    """Musa sits on a rolled blanket."""
+    s.prop(SEAT, x - 34 * f, 904, z=-1, t0=t0, t1=t1)
+
+
 BOARD = {'f': ('HC-PRP-062', dict(chi='bang', cot=.6))}
 
 
@@ -73,7 +80,7 @@ def s2():
 
 def s3():
     s = salt('S3', 'Names or numbers', 'med_lang_chieu', 'chieu', nguoi=False)
-    men(s, 6, 1330, 1760, ('HC-MOT-010', 'HC-MOT-016'), seed=3, faces=-1)
+    men(s, 11, 1330, 1800, ('HC-MOT-010', 'HC-MOT-016'), seed=3, faces=-1)
     s.who('OMAR', OMAR, 640, 1, 'stand', V['OMAR'], hold=BOARD)
     s.who('TARIQ', TARIQ, 930, -1, 'stand', V['TARIQ'])
     s.who('BAKO', MINER, 1240, -1, 'stand', V['BAKO'])
@@ -113,6 +120,7 @@ def s5():
     s.who('BAKO', MINER, 370, 1, SIT, V['BAKO'])
     s.who('OLD', MINER, 210, 1, SIT, V['OLD'], z=3)
     s.who('ZINA', GIRL, 500, 1, SIT, V['ZINA'])
+    sit(s, 610, 1)
     s.who('MUSA', MUSA, 610, 1, SIT, V['MUSA'])
     s.who('TARIQ', TARIQ, 955, -1, 'stand', V['TARIQ'], hold=CUP)
     s.who('OMAR', OMAR, 1330, -1, SIT, V['OMAR'])
@@ -148,6 +156,7 @@ def s6():
 def s7():
     s = early('S7', 'One mile', 'ww1_lan_dem', 'dem', trai=False).amb(FIRE, -4)
     s.vfx('HC-VFX-076', 645, 902, z=-2, scale=.42)
+    sit(s, 440, 1)
     s.who('MUSA', MUSA, 440, 1, SIT, V['MUSA'])
     s.who('BAKO', MINER, 850, -1, SIT, V['BAKO'])
     s.who('ZINA', GIRL, 215, 1, DOWN, V['ZINA'])
@@ -216,8 +225,11 @@ def s10():
 
 def s11():
     s = dunes('S11', 'One thing', 'cq_ngay_gio', 'trua')
-    s.prop('HC-PRP-061', 1330, 902, z=1, so=1, t0=0, t1='S3')
-    s.prop('HC-PRP-061', 1330, 902, z=1, so=1, roi=True, t0='S3')
+    s.prop('HC-PRP-061', 1330, 902, z=1, so=1, t0=0, t1='S3+.7')
+    s.prop('HC-PRP-061', 1330, 902, z=1, so=1, roi=True, t0='S3+1.')
+    s.prop('HC-PRP-061', 1330, 902, z=1, so=1, muoi=0., t0='S3+.7', t1='S3+1.')
+    for n in range(7):
+        s.prop(SLAB, 1318 - n, 806 + 96 * ((n + 1) / 7) ** 2, z=2, scale=.8, rot=-1.2 * n, t0=f'S3+{.7 + n / 24:.3f}', t1=f'S3+{.7 + (n + 1) / 24:.3f}' if n < 6 else 'S3+1.')
     s.who('OLD', MINER, 520, 1, 'HC-MOT-133', V['OLD'])
     s.who('BAKO', MINER, 735, -1, 'squat', V['BAKO'])
     s.who('TARIQ', TARIQ, 900, -1, 'stand', V['TARIQ'])
@@ -226,7 +238,7 @@ def s11():
     s.tell('On the sixth day, the old man fell down. Tariq looked at him. Then he looked at the salt. You could see him counting.', 'WS', at=(960, 640, 1.1), cam=PUSH, sfx=[(1., HIT, -4)], do=[(3.6, 'TARIQ', 'face', 1), (5.6, 'TARIQ', 'gesture', 'HC-MOT-202')], post=.5)
     s.shot('MCU', on='BAKO', lines=[('BAKO', 'He weighs less than your salt, sir.', dict(wait=.6))], do=[(0, 'BAKO', 'emo', 'HC-MOT-058'), (0, 'BAKO', 'look', 'TARIQ')], post=1.)
     s.shot('MCU', on='MUSA', lines=[('MUSA', 'This is my camel. It can carry one thing.', dict(wait=.3))], do=[(0, 'MUSA', 'face', 1), (0, 'MUSA', 'emo', 'HC-MOT-063')], post=.6)
-    s.shot('WS', at=(1150, 700, 1.4), dur=2.4, do=[(0, 'TARIQ', 'emo', 'HC-MOT-059')], sfx=[(.1, ROCK, 6), (.3, HIT, 2)])
+    s.shot('WS', at=(1150, 700, 1.4), dur=3., do=[(0, 'MUSA', 'face', 1), (.35, 'MUSA', 'gesture', 'HC-MOT-028'), (.8, 'TARIQ', 'emo', 'HC-MOT-059')], sfx=[(.9, ROCK, 6), (1., HIT, 2)])
     s.talk(('TARIQ', 'That was thirty pieces of gold! That comes out of your wages!', dict(emo='angry', to='MUSA', act='point', do=[(0, 'MUSA', 'face', -1)])),
            ('MUSA', 'Take it out. I am keeping a bill for you as well.', dict(emo='calm', to='TARIQ', post=1.)), wide=None, every=9)
     s.amb(WIND, -6).amb(SAND, -8)
@@ -255,6 +267,7 @@ def s12():
 def s13():
     s = camp('S13', 'Eleven others')
     men(s, 6, 260, 620, (DOWN,), seed=13)
+    sit(s, 1010, 1)
     s.who('MUSA', MUSA, 1010, 1, SIT, V['MUSA'])
     s.who('BAKO', MINER, 1320, -1, 'stand', V['BAKO'])
     s.place('That night')
@@ -296,6 +309,7 @@ def s15():
     s.who('ZINA', GIRL, 1170, 1, SIT, V['ZINA'])
     s.who('OLD', MINER, 960, 1, SIT, V['OLD'])
     s.who('BAKO', MINER, 750, 1, SIT, V['BAKO'])
+    sit(s, 540, 1)
     s.who('MUSA', MUSA, 540, 1, SIT, V['MUSA'])
     s.place('The eighth evening')
     s.tell('On the eighth evening there was one lid of water left. By the rule, it was his. He looked at it. And then he gave it to the girl.', 'WS', at=(980, 690, 1.18), cam=PUSH, do=[(7., 'TARIQ', 'gesture', 'HC-MOT-028'), (8., 'TARIQ', 'drop'), (8., 'ZINA', 'hold', CUP)], sfx=[(1., SIP, -4)], post=.8)
@@ -362,6 +376,7 @@ def s18():
     s.who('BAKO', MINER, 640, 1, SIT, V['BAKO'], z=2)
     s.prop(SHAWL, 637, 806, z=3, scale=.74)
     s.who('OMAR', OMAR, 1480, -1, SIT, V['OMAR'])
+    sit(s, 950, 1)
     s.who('MUSA', MUSA, 950, 1, SIT, V['MUSA'])
     s.who('TARIQ', TARIQ, 1250, -1, 'HC-MOT-133', V['TARIQ'])
     s.shot('WS', at=(960, 600, 1.05), cam=PUSH, lines=[('KE', 'The water was gone. The fire was gone. Nobody had the strength to put the salt back on the camels.', dict(wait=.8))], sfx=[(1., BREATH, 0), (4., BREATH, 0)], post=.8)
@@ -403,6 +418,7 @@ def s20():
     s = dunes('S20', 'Tomorrow', 'ww3_ga_dem', 'dem')
     s.who('TARIQ', TARIQ, 1010, -1, SIT, V['TARIQ'])
     s.who('BAKO', MINER, 760, 1, SIT, V['BAKO'])
+    sit(s, 1330, -1)
     s.who('MUSA', MUSA, 1330, -1, SIT, V['MUSA'])
     s.prop(SHAWL, 757, 806, z=1, scale=.74, t1='S6')
     s.who('BAKO2', MINER, 905, 1, 'HC-MOT-016', hidden=True, hold={'n': (SHAWL, dict(way='hand'))})
@@ -435,6 +451,7 @@ def s21():
 
 def s22():
     s = walata('S22', 'Two hundred witnesses', 'ww1_binh_minh', 'rang')
+    s.crowd([MINER, 'HC-CHR-070'], 46, 640, 1900, 786, 842, [SIT, KNEEL], faces=-1, seed=52, s0=.50, s1=.70, dim=.34)
     s.crowd([MINER, 'HC-CHR-070'], 26, 700, 1880, 850, 884, [SIT, KNEEL], faces=-1, seed=41, s0=.74, s1=.84, dim=.22)
     s.crowd([MINER, 'HC-CHR-070'], 13, 690, 1880, 896, 960, [SIT, KNEEL], faces=-1, seed=22, s0=.9, s1=1.1, dim=.06, gap=(860, 1060))
     s.who('TARIQ', TARIQ, 540, 1, 'stand', V['TARIQ'], y=905)
@@ -473,6 +490,7 @@ def s23():
 
 def s24():
     s = walata('S24', 'Frightened for a mile', 'cq_ngay_gio', 'trua', gan=True)
+    sit(s, 420, 1)
     s.who('MUSA', MUSA, 420, 1, SIT, V['MUSA'])
     s.who('BAKO', MINER, 720, -1, SIT, V['BAKO'])
     s.who('ZINA', GIRL, 220, 1, DOWN, V['ZINA'])
@@ -494,6 +512,7 @@ def s25():
     s = walata('S25', 'The line', 'med_lang_chieu', 'chieu', gan=True)
     for n, k in enumerate(('M1', 'M2', 'M3', 'M4')):
         s.who(k, MINER, 1230 + 130 * n, -1, 'HC-MOT-010')
+    men(s, 6, 1170, 1720, ('HC-MOT-010', 'HC-MOT-016'), seed=8, faces=-1, y=(862, 872))
     s.who('BAKO', MINER, 940, -1, 'stand', V['BAKO'])
     s.who('OLD', MINER, 1090, -1, 'stand', V['OLD'])
     s.who('TARIQ', TARIQ, 600, 1, 'stand', V['TARIQ'], hidden=True, hold=CLOTH_IN_HAND)

@@ -1,0 +1,126 @@
+{
+  "film": "MED-05 One More Day",
+  "mp4_sha256": "54d4adcc7d84e094833f4e5b55064f842577d5846b6d75112f3e2e2e3a513e57",
+  "reviewer": "tác nhân QA độc lập",
+  "reviewer_kind": "agent",
+  "scores": {
+    "ke_chuyen": 16,
+    "dien_xuat": 9,
+    "nhan_vat": 7,
+    "boi_canh": 12,
+    "dien_thoai": 7,
+    "loi": 9,
+    "am": 8,
+    "lich_su": 8
+  },
+  "total": 76,
+  "blockers": [],
+  "findings": [
+    {
+      "t": 148,
+      "level": "vừa",
+      "what": "Cảnh giao thư khoảng 145-158 s gần như đứng yên; lạc đà không yên, không hành lý cho chuyến đi xa, và không thấy người đưa thư lên đường."
+    },
+    {
+      "t": 166.5,
+      "level": "vừa",
+      "what": "Musa thì thầm với người đưa thư nhưng bàn tay che lên mắt người kia thay vì che bên tai hoặc miệng."
+    },
+    {
+      "t": 178,
+      "level": "vừa",
+      "what": "Khung cắt mất khăn và mắt của Musa trong lúc ông đang đối thoại; ở 131 s đỉnh khăn cũng bị cắt."
+    },
+    {
+      "t": 191,
+      "level": "vừa",
+      "what": "Bóng đen mờ qua vai chiếm khoảng một phần tư tới một phần ba khung trong rất nhiều cảnh thoại (191, 254, 403, 461, 616, 673, 744, 836 s); cách đặt máy lặp lại và làm chật khung trên điện thoại."
+    },
+    {
+      "t": 207,
+      "level": "nặng",
+      "what": "Musa ngồi xổm mà thân và vạt áo sau treo cách mặt đất, bóng đổ nằm hẳn phía dưới, trông như ngồi trên ghế vô hình; đầu tay áo lại thõng thấp hơn bàn chân. Cảnh trung 207-216 và 758-770, cùng nhiều cảnh rộng (183, 361, 540). Sát mức lỗi chặn 'vật lơ lửng'; chưa tính là lỗi chặn vì bàn chân trước và gậy vẫn chạm đất, dáng còn đọc được là ngồi xổm."
+    },
+    {
+      "t": 248,
+      "level": "vừa",
+      "what": "Lời kể nói Musa bốc cát lên ngửi; hình chỉ thấy ông cúi, đứng dậy rồi quỳ, không thấy cát trong tay hay động tác ngửi."
+    },
+    {
+      "t": 294,
+      "level": "vừa",
+      "what": "Khăn nhỏ của Zina bỗng có thêm một dải khăn xoắn cứng như gậy, chắn ngang má và miệng; hai tay không thật sự nắm vào khăn."
+    },
+    {
+      "t": 318,
+      "level": "nặng",
+      "what": "Hành động then chốt 'bỏ muối' không được diễn: 317,5 s muối còn buộc trên lạc đà, cắt sang 318,5 s khối muối đã nằm giữa bốn chân lạc đà, tấm phủ đỏ và dây buộc biến mất, không ai cởi dây."
+    },
+    {
+      "t": 397,
+      "level": "nhẹ",
+      "what": "Hai kiểu lửa khác hẳn nhau (cam có bát đá và ngọn vàng đơn giản) thay nhau giữa các đêm (183, 361, 397, 507 s)."
+    },
+    {
+      "t": 403,
+      "level": "vừa",
+      "what": "Bóng người tiền cảnh của Omar có một mảng đen rời lơ lửng dưới cằm, không nối với gì; thấy ở 403-412 và lại ở 497 s."
+    },
+    {
+      "t": 490,
+      "level": "vừa",
+      "what": "Khi Omar cúi đầu, râu dài quay cứng theo đầu, vắt ngang vai ra sau lưng áo thay vì rủ xuống."
+    },
+    {
+      "t": 497,
+      "level": "vừa",
+      "what": "Dáng ngồi của Tariq làm túi, giấy, đai và tua lưng dồn thành khối rối, thò xuống dưới vạt áo; lặp lại ở 616 và 632 s. Túi giấy dính trước ngực trong mọi dáng."
+    },
+    {
+      "t": 507.5,
+      "level": "nhẹ",
+      "what": "Chữ mốc thời gian nhỏ, nét mảnh, đè lên người đang ngủ nên khó đọc ở bề ngang 640 px; tương tự ở 361 s."
+    },
+    {
+      "t": 596,
+      "level": "vừa",
+      "what": "Người trùm khăn be giống hệt người đưa thư (148-166 s) ngồi giữa nhóm nô lệ dù người đưa thư đã đi trước tới Walata; cũng có mặt trong nhóm nô lệ ở 55 s. Dễ gây hiểu nhầm."
+    },
+    {
+      "t": 636,
+      "level": "nhẹ",
+      "what": "Tấm vải Bako đắp cho Tariq cứng như tấm ván, không rủ theo người; lặp lại khi Tariq cầm ở 652 và 800 s."
+    },
+    {
+      "t": 663,
+      "level": "vừa",
+      "what": "Lời nói hai trăm người ngồi ôm nước ngay sau đụn cát, hình chỉ có khoảng 30-40 người, rất ít bình nước, và không thấy đụn cát nào trong khung nên cú lật 'ở ngay sau đụn cát' yếu đi về hình."
+    },
+    {
+      "t": 678.5,
+      "level": "nhẹ",
+      "what": "Thùng gỗ dán lên váy người phụ nữ, hai tay không chạm quai."
+    },
+    {
+      "t": 690,
+      "level": "nhẹ",
+      "what": "Cuộn trắng vác vai nằm ngang mặt người tóc bạc phía sau; cuộn này cũng đè lên người ở 125 và 672 s. Người tóc bạc này trùng mẫu với ông lão đang uống nước cùng khung."
+    },
+    {
+      "t": 714,
+      "level": "nhẹ",
+      "what": "Áo khoác sẫm cài cúc có cổ và cây bút dáng ống tre của Omar không gợi thư lại vùng Sahara thế kỷ 14, trông như mẫu dùng lại từ bối cảnh khác."
+    },
+    {
+      "t": 744.5,
+      "level": "vừa",
+      "what": "Mắt đục của Musa lệch khỏi tròng khi nghiêng đầu: đĩa đục trượt ra mép khăn, lộ con ngươi đen bên dưới. Thấy ở 191-200, 462,5, 744,5 s và cả ở ảnh bìa."
+    },
+    {
+      "t": 777,
+      "level": "vừa",
+      "what": "Mười hai người là con số trung tâm của truyện nhưng hình không bao giờ đủ: 7 người ở 55 s, 6 người ở 777-791 s."
+    }
+  ],
+  "method": "Đọc hết SRT, xem bảng khung hình toàn phim (một khung mỗi 5 giây ở 640 px và mỗi 2 giây ở 480 px), rồi trích khung đúng thời điểm ở 960-1920 px để xác nhận từng lỗi; xem cả ảnh bìa. Xét khung tĩnh, không xem phim chạy liên tục, nên nhịp và độ mượt chuyển động chỉ được suy ra từ các khung liền nhau. Tôi không nghe được: mục âm và mục lời chấm theo số đo máy (EN-MED-05.technical.json: -15,0 LUFS, đỉnh -1,7, lời trên nhạc trung vị 17,6 dB và thấp nhất 13,9 dB, CER trung bình 0,006, khớp môi 129/132 câu trong ±2 khung) và theo SRT; chất giọng, cảm xúc giọng và độ hợp của tiếng động chưa được người nghe kiểm. Mục 'dấu' hiểu là tiếng Anh rõ. Chữ trên hình không có lỗi chính tả. Không thấy máu me, hướng dẫn dùng vũ khí hay mất tiếng lời. Đây là điểm của tác nhân, không thay điểm của người xem."
+}

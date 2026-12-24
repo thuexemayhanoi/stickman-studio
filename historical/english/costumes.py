@@ -11,6 +11,7 @@ from ..core.registry import asset
 
 MERCHANT, SHEET, CLOAK, SCARF_END = 'HC-CHR-906', 'HC-PRP-909', 'HC-PRP-910', 'HC-PRP-922'
 SHAWL, BOWL, HEM, LAKE, PLAIN = 'HC-PRP-923', 'HC-PRP-924', 'HC-PRP-925', 'HC-VFX-922', 'HC-BG-920'
+SEAT, SLAB = 'HC-PRP-926', 'HC-PRP-927'
 DUNE, GIRL, GUIDE, TRADER, INDIGO = 'HC-BG-921', 'HC-CHR-923', 'HC-CHR-924', 'HC-CHR-925', '#3f63ad'
 
 
@@ -238,3 +239,20 @@ def trader():
             o = dict(o, tail=.075)
         wear.append((slot, fn, o))
     return dict(d, skin='#8a5a3a', wear=wear)
+
+
+@asset(SEAT, 'Rolled camel blanket to sit on', era='MED', basis='rolled woollen saddle blanket tied with cord, generic; drawn for the film One More Day', w=130, h=80)
+def seat(g, c='#9a4a34', w=124, h=74):
+    g.path(smooth_path([(-w * .5, -h * .45), (-w * .42, -h * .94), (0, -h), (w * .42, -h * .94), (w * .5, -h * .45), (w * .42, -2), (0, 1), (-w * .42, -2)], True), c, width=3.2)
+    for x in (-w * .27, w * .25):
+        g.curve([(x, -h * .98), (x + 5, -h * .5), (x, 0)], 6, '#d8b98a')
+    for u in (.30, .62):
+        g.curve([(-w * .46, -h * u), (0, -h * u - 5), (w * .46, -h * u)], 2.2, shade(c, -.4), .6)
+
+
+@asset(SLAB, 'Falling slabs of salt', era='MED', basis='HC-PRP-061, the load alone, untied', w=280, h=110)
+def slab(g, h=100):
+    g.poly([(-135, -h), (125, -h), (138, -h - 10), (-120, -h - 10)], '#fbf8ee', width=3)
+    g.poly([(-135, -h), (125, -h), (125, 0), (-135, 0)], '#e9e4d6', width=3.2)
+    for i in (1, 2, 3):
+        g.line([(-133, -h * i / 4), (123, -h * i / 4)], 2, '#b9b3a4', .8)
