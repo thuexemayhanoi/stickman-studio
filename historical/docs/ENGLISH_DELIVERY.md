@@ -41,3 +41,4 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 35 | WW2-07 | He Counted Every Bean. Someone Still Took Five Onions. Greece, 1941 | 14:10 | 17/17 | `e4ce29d38bd6a858…` | 2026-12-24 | 2026-12-24 |
 | 36 | WW3-01 | A Stranger on an Old Phone Kept Her Shelter Alive All Winter | 13:38 | 17/17 | `9339e59f69d0f14f…` | 2026-12-24 | 2026-12-24 |
 | 37 | WW2-12 | The Upside-Down Newspaper: Brazil's Forgotten WW2 Rubber Soldiers | 13:58 | 17/17 | `58923744fdad2db6…` | 2026-12-24 | 2026-12-24 |
+| 38 | WW3-05 | She Invented a Kind Stranger. Then He Got Off the Ferry / WW3 Fiction | 13:57 | 17/17 | `0a01b06a9d28ef35…` | 2026-12-24 | 2026-12-24 |
