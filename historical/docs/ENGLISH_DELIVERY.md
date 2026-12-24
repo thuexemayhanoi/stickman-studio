@@ -35,3 +35,4 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 29 | CQ-06 | Two Soldiers Went to Court. Neither of Them Wanted to Win | 13:02 | 17/17 | `5685496d833537e8…` | 2026-12-24 | 2026-12-24 |
 | 30 | MED-07 | A 900-Year-Old Love Letter, Torn Up and Thrown in the Mud | 13:35 | 17/17 | `050788715c5436fb…` | 2026-12-24 | 2026-12-24 |
 | 31 | WW1-08 | 14 Fairy Tales Recorded in a WW1 Camp. They Weren't Fairy Tales. | 13:26 | 17/17 | `a54e9b320a9101f8…` | 2026-12-24 | 2026-12-24 |
+| 32 | WW2-11 | Why Liverpool's Chinese Sailors Vanished in 1946 / The Broken Chair | 13:44 | 17/17 | `37bb8b078a6489ab…` | 2026-12-24 | 2026-12-24 |
