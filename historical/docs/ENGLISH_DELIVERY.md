@@ -22,7 +22,6 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 25 | CQ-05 | 1,000 Pieces of Gold for One Mistake. Nobody Said a Word | 13:05 | 17/17 | `7ea345f7287bdf8d…` | 2026-12-24 | 2026-12-24 |
 | 26 | WW1-07 | The Prisoner Wrote Him 117 Letters. He Said He Couldn't Read. | 13:21 | 17/17 | `4e89802eb41e5f6f…` | 2026-12-24 | 2026-12-24 |
 | 27 | WW2-06 | She Told the Class to Burn Her Log First. Nobody Did. Norway, 1942 | 13:39 | 17/17 | `3158cf773bc03070…` | 2026-12-24 | 2026-12-24 |
-| 28 | MED-06 | Why Did They Seal 50,000 Papers in a Cave? Three Answers | 13:26 | 17/17 | `f0a0086fd964488e…` | 2026-12-24 | 2026-12-24 |
 | 29 | CQ-06 | Two Soldiers Went to Court. Neither of Them Wanted to Win | 13:02 | 17/17 | `5685496d833537e8…` | 2026-12-24 | 2026-12-24 |
 | 30 | MED-07 | A 900-Year-Old Love Letter, Torn Up and Thrown in the Mud | 13:35 | 17/17 | `050788715c5436fb…` | 2026-12-24 | 2026-12-24 |
 | 32 | WW2-11 | Why Liverpool's Chinese Sailors Vanished in 1946 / The Broken Chair | 13:44 | 17/17 | `37bb8b078a6489ab…` | 2026-12-24 | 2026-12-24 |
@@ -36,7 +35,6 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 40 | WW3-04 | The Children's Train That Was Never Allowed to Stop / WW3 Fiction | 14:14 | 17/17 | `9f9bc73d51fa6c88…` | 2026-12-24 | 2026-12-24 |
 | 40 | CQ-01 | He Lied About the Food in a Starving City. For Two Years. | 14:29 | 17/17 | `da6b642f70ee21fc…` | 2026-12-24 | 2026-12-24 |
 | 40 | WW3-03 | Five Witnesses, One Order, and 11 Minutes of Silence / WW3 Fiction | 14:31 | 17/17 | `a84a244c8717032c…` | 2026-12-24 | 2026-12-24 |
-| 40 | MED-05 | A Blind Guide, a Salt Caravan and Ten Nights Without Water (1352) | 14:05 | 17/17 | `0a047479ff46e1e3…` | 2026-12-24 | 2026-12-24 |
 | 40 | WW2-09 | An Elephant Hid on This Street During the Belfast Blitz | 13:13 | 17/17 | `e77b8bc4a955d2fb…` | 2026-12-24 | 2026-12-24 |
 | 40 | CQ-04 | They Arrested Him for 41 Marks on a Spade. Ancient China | 12:57 | 17/17 | `41772d8fa34ca6d9…` | 2026-12-24 | 2026-12-24 |
 | 40 | CQ-03 | A Soldier Looked at His Mother's Stitches and Said Nothing | 12:51 | 17/17 | `90ceea79e6345f0c…` | 2026-12-24 | 2026-12-24 |
@@ -44,3 +42,5 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 40 | WW2-01 | She Fed Everyone on the Road. But Never From Sack Twelve. | 14:34 | 17/17 | `10015202b5f37871…` | 2026-12-24 | 2026-12-24 |
 | 40 | WW1-08 | 14 Fairy Tales Recorded in a WW1 Camp. They Weren't Fairy Tales. | 13:26 | 17/17 | `377f9ccc9ac8c7a2…` | 2026-12-24 | 2026-12-24 |
 | 40 | MED-04 | He Could Not Read. He Had One Night to Save the Books of Baghdad | 14:34 | 17/17 | `25823be0f377328a…` | 2026-12-24 | 2026-12-24 |
+| 40 | MED-05 | A Blind Guide, a Salt Caravan and Ten Nights Without Water (1352) | 14:07 | 17/17 | `4d635b18df7a3717…` | 2026-12-24 | 2026-12-24 |
+| 40 | MED-06 | Why Did They Seal 50,000 Papers in a Cave? Three Answers | 13:26 | 17/17 | `83cbd5d3f0ee5261…` | 2026-12-24 | 2026-12-24 |

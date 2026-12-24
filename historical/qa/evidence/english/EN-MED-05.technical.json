@@ -1,6 +1,6 @@
 {
  "film": "EN-MED-05",
- "mp4_sha256": "0a047479ff46e1e362683dd9858525a0f5aecaa632245ba2a42bd5ffe8077c4c",
+ "mp4_sha256": "4d635b18df7a3717f595376f088288a56a4f177709821da315f7a5e749510960",
  "passed": 17,
  "total": 17,
  "ok": true,
@@ -24,18 +24,18 @@
   "mọi mã tài sản có biên nhận kiểm": true
  },
  "info": {
-  "duration": 845.125,
-  "planned": 845.125,
-  "frames": 20283,
-  "planned_frames": 20283,
-  "bitrate_mbps": 2.04,
-  "bytes": 215822772,
+  "duration": 847.292,
+  "planned": 847.292,
+  "frames": 20335,
+  "planned_frames": 20335,
+  "bitrate_mbps": 2.06,
+  "bytes": 217675390,
   "video": "h264 1920x1080 24/1 yuv420p bt709",
   "audio": "aac 48000 2ch",
   "black": [],
   "freeze": [],
   "lufs": -15.0,
-  "true_peak": -1.6,
+  "true_peak": -1.7,
   "flash": {
    "qua": 0.0,
    "sat": 0.003472222222222222,
@@ -49,20 +49,20 @@
    "lufs": -15.03,
    "true_peak_dbtp": -1.7,
    "voice_over_music_db": {
-    "median": 17.3,
+    "median": 17.5,
     "min": 13.9,
-    "phrases": 31
+    "phrases": 30
    },
-   "stem_sum_error_db": -125.6,
+   "stem_sum_error_db": -125.9,
    "quiet": [],
    "warnings": []
   },
   "srt_issues": [],
-  "srt_cues": 252,
+  "srt_cues": 251,
   "text_clash": [],
   "dialogue": {
-   "lines": 174,
-   "cer_mean": 0.005,
+   "lines": 175,
+   "cer_mean": 0.006,
    "doubtful": []
   },
   "lipsync": {
@@ -133,7 +133,7 @@
     "psnr": {
      "-3": 28.2,
      "-1": 35.9,
-     "0": 38.6,
+     "0": 38.7,
      "1": 36.8,
      "3": 30.9
     },
@@ -155,17 +155,17 @@
     "line": "S18.01.0",
     "t": 546.167,
     "psnr": {
-     "-3": 30.0,
-     "-1": 35.5,
-     "0": 37.7,
-     "1": 35.6,
-     "3": 31.2
+     "-3": 30.1,
+     "-1": 35.7,
+     "0": 37.9,
+     "1": 35.8,
+     "3": 31.3
     },
     "ok": true
    },
    {
     "line": "S23.02.0",
-    "t": 696.708,
+    "t": 698.875,
     "psnr": {
      "-3": 27.7,
      "-1": 32.9,
@@ -183,11 +183,12 @@
    "HC-CAM-001",
    "HC-CAM-002",
    "HC-CAM-003",
+   "HC-CHR-070",
    "HC-CHR-073",
    "HC-CHR-074",
-   "HC-CHR-075",
    "HC-CHR-078",
    "HC-CHR-160",
+   "HC-CHR-906",
    "HC-MOT-001",
    "HC-MOT-004",
    "HC-MOT-007",
@@ -227,6 +228,7 @@
    "HC-MOT-200",
    "HC-MOT-202",
    "HC-MOT-211",
+   "HC-MOT-220",
    "HC-MOT-228",
    "HC-MUS-019",
    "HC-MUS-020",
@@ -240,6 +242,8 @@
    "HC-PRP-012",
    "HC-PRP-061",
    "HC-PRP-062",
+   "HC-PRP-909",
+   "HC-PRP-910",
    "HC-SFX-008",
    "HC-SFX-028",
    "HC-SFX-039",
