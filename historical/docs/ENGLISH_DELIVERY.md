@@ -29,3 +29,4 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 23 | WW2-05 | Two Families, One Room, One Curtain. Who Was Cutting It? Shanghai, WW2 | 13:39 | 17/17 | `42f2faa6c4b22522…` | 2026-12-24 | 2026-12-24 |
 | 24 | WW1-06 | He Had to Keep His Own Sister Out for Ten Nights (Samoa 1918) | 13:44 | 17/17 | `28e5e5b06f32020d…` | 2026-12-24 | 2026-12-24 |
 | 25 | CQ-05 | 1,000 Pieces of Gold for One Mistake. Nobody Said a Word | 13:05 | 17/17 | `7ea345f7287bdf8d…` | 2026-12-24 | 2026-12-24 |
+| 26 | WW1-07 | The Prisoner Wrote Him 117 Letters. He Said He Couldn't Read. | 13:21 | 17/17 | `4e89802eb41e5f6f…` | 2026-12-24 | 2026-12-24 |
