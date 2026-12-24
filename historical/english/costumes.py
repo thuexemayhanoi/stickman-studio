@@ -2,7 +2,7 @@
 import math
 
 from ..assets.bg._kit import ground_dir
-from ..assets.bg.kit_a_nha import dan_kho, don_cat
+from ..assets.bg.kit_a_nha import L, dan_kho, don_cat, fill, smooth_top
 from ..assets.chr import batch_04 as B
 from ..core import parts as P
 from ..core import registry
@@ -11,7 +11,7 @@ from ..core.registry import asset
 
 MERCHANT, SHEET, CLOAK, SCARF_END = 'HC-CHR-906', 'HC-PRP-909', 'HC-PRP-910', 'HC-PRP-922'
 SHAWL, BOWL, HEM, LAKE, PLAIN = 'HC-PRP-923', 'HC-PRP-924', 'HC-PRP-925', 'HC-VFX-922', 'HC-BG-920'
-SEAT, SLAB = 'HC-PRP-926', 'HC-PRP-927'
+SEAT, SLAB, SLOPE = 'HC-PRP-926', 'HC-PRP-927', 'HC-PRP-928'
 DUNE, GIRL, GUIDE, TRADER, INDIGO = 'HC-BG-921', 'HC-CHR-923', 'HC-CHR-924', 'HC-CHR-925', '#3f63ad'
 
 
@@ -115,10 +115,10 @@ def bowl(g, k=1.5):
 def hem(g, c='#dcd2b8', drops=False):
     """drops: only the falling water, placed in the scene in front of the sleeper."""
     if drops:
-        g.line([(0, 0), (0, 40), (0, 82)], 4.5, '#a6dcee', .8)
+        g.line([(0, 0), (0, 44), (0, 92)], 4.5, '#a6dcee', .8)
         for i in range(3):
             u = (g.t * 1.3 + i / 3) % 1.
-            g.ellipse(0, 84 * u, 5, 8, '#c4ecf7', width=1.6)
+            g.ellipse(0, 93 * u, 5, 8, '#c4ecf7', width=1.6)
         return
     (dx, dy), (fx, fy) = ground_dir(g)
     q = lambda f, u: (fx * f + dx * u, fy * f + dy * u)
@@ -256,3 +256,11 @@ def slab(g, h=100):
     g.poly([(-135, -h), (125, -h), (125, 0), (-135, 0)], '#e9e4d6', width=3.2)
     for i in (1, 2, 3):
         g.line([(-133, -h * i / 4), (123, -h * i / 4)], 2, '#b9b3a4', .8)
+
+
+@asset(SLOPE, 'Foot of the big dune, seen from the town side', era='MED', basis='film-only foreground of HC-BG-057 for the film One More Day', w=900, h=560)
+def slope(g, c='#e2a873', dark='#a5685a', ground='#d98d58'):
+    pts = smooth_top([(-760, -600), (-560, -570), (-420, -520), (-300, -444), (-200, -360), (-120, -272), (-40, -190), (40, -124), (130, -70), (230, -32), (330, -10), (420, 2)])
+    fill(g, L(pts + smooth_top([(420, 2), (240, 18), (0, 26), (-300, 34), (-760, 36)])), [c, c, ground], (0, -420), (0, 24))
+    fill(g, L([(-760, -600), (-560, -570), (-420, -520)] + smooth_top([(-420, -520), (-330, -420), (-390, -300), (-250, -180), (-330, -80), (-240, 10)]) + [(-760, 34)]), [dark, dark, ground], (0, -420), (0, 24))
+    g.line(pts, 2.6, shade(c, .5), .7)
