@@ -1,6 +1,6 @@
 # English films delivered
 
-Technical check is automatic (17 items). No film has a human review yet. Nothing has been uploaded to YouTube.
+Technical check is automatic (17 items). No film has a human review yet. The owner reported on 2026-12-24 that all 40 films were uploaded to YouTube by the owner; no agent uploads anything.
 
 | # | Film | Title | Length | Technical check | MP4 sha256 | Sent in session | SEO files on Drive |
 |---|---|---|---|---|---|---|---|

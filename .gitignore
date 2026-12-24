@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 .venv/
 out/
+# contact sheets for reviewing a film: made again by historical.qa.technical, not kept in git
+historical/qa/evidence/**/*.jpg
