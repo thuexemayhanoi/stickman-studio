@@ -53,10 +53,22 @@ def sync_picture(tl, path, count=6):
         shot = c.shot_at(t)
         if tl.film.luat == 3 and r.still(shot) and round((t - shot['t0']) * FPS) % 2:       # hình giữ hai khung: chọn khung đầu của cặp
             t -= 1 / FPS
-        want = {k: r.frame(t + k / FPS).resize(480, 270, skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)).toarray(colorType=skia.kRGBA_8888_ColorType)[..., :3].astype(np.float32) for k in (-3, -1, 0, 1, 3)}
         got = frame_at(path, tl.starts[i] + t - .5 / FPS)
-        s = {k: psnr(got, v) for k, v in want.items()}
-        rows.append(dict(line=ln['key'], t=round(tl.starts[i] + t, 3), psnr={str(k): round(v, 1) for k, v in s.items()}, ok=s[0] >= max(s.values()) - .3 and s[0] > 33))
+
+        def compare(warm):
+            if warm:                             # lớp tĩnh được nướng một lần ở khung đầu cú máy, nên vẽ lần lượt từ đầu cú máy như lúc dựng
+                for f in range(round((t - shot['t0']) * FPS) % 2, round((t - shot['t0']) * FPS), 2):
+                    r.frame(shot['t0'] + f / FPS)
+            small = {k: r.frame(t + k / FPS).resize(480, 270, skia.SamplingOptions(skia.FilterMode.kLinear, skia.MipmapMode.kLinear)).toarray(colorType=skia.kRGBA_8888_ColorType)[..., :3].astype(np.float32) for k in (-3, -1, 0, 1, 3)}
+            return {k: psnr(got, v) for k, v in small.items()}
+
+        def fits(s):
+            return s[0] >= max(s.values()) - .3 and s[0] > 33
+        s = compare(False)
+        if not fits(s):
+            r = Renderer(c)
+            s = compare(True)
+        rows.append(dict(line=ln['key'], t=round(tl.starts[i] + t, 3), psnr={str(k): round(v, 1) for k, v in s.items()}, ok=fits(s)))
     return rows
 
 

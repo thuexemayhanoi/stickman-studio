@@ -1,0 +1,327 @@
+{
+ "film": "EN-CQ-02",
+ "mp4_sha256": "41eb95ecdb1055efc624259fca624a03de57fc116e1b330a602bf69d54bf9229",
+ "passed": 17,
+ "total": 17,
+ "ok": true,
+ "checks": {
+  "1920×1080, 24 fps, H.264, yuv420p": true,
+  "đủ số khung theo bảng thời gian": true,
+  "thời lượng 12–15 phút": true,
+  "tiếng và hình dài bằng nhau": true,
+  "không khung đen ngoài ý": true,
+  "không đứng hình quá 2,5 giây": true,
+  "không chớp sáng quá 3 lần/giây trên 25% một vùng nhìn": true,
+  "giải mã sạch": true,
+  "âm lượng −15 ±0,7 LUFS, đỉnh ≤ −1 dBTP": true,
+  "ba stem cộng lại đúng bản trộn": true,
+  "bản trộn đạt mốc tự kiểm": true,
+  "SRT UTF-8 đúng khuôn": true,
+  "chữ trên hình không đè phụ đề": true,
+  "máy nhận dạng lại lời: CER trung bình dưới 0,15": true,
+  "khẩu hình khớp tiếng trong ±2 khung ở ít nhất 90% câu": true,
+  "khung trong MP4 trùng bảng thời gian": true,
+  "mọi mã tài sản có biên nhận kiểm": true
+ },
+ "info": {
+  "duration": 797.25,
+  "planned": 797.25,
+  "frames": 19134,
+  "planned_frames": 19134,
+  "bitrate_mbps": 2.05,
+  "bytes": 204305936,
+  "video": "h264 1920x1080 24/1 yuv420p bt709",
+  "audio": "aac 48000 2ch",
+  "black": [],
+  "freeze": [],
+  "lufs": -15.1,
+  "true_peak": -1.6,
+  "flash": {
+   "qua": 0.024305555555555556,
+   "sat": 0.09722222222222222,
+   "o10": 0.13636363636363635,
+   "o10sat": 0.3484848484848485,
+   "giay": 686.1666666666666,
+   "max": 4.5,
+   "vuot": []
+  },
+  "mix": {
+   "lufs": -15.03,
+   "true_peak_dbtp": -1.7,
+   "voice_over_music_db": {
+    "median": 15.5,
+    "min": 14.0,
+    "phrases": 31
+   },
+   "stem_sum_error_db": -131.8,
+   "quiet": [
+    {
+     "t0": 289.5,
+     "t1": 295.4167,
+     "mix_lufs": -14.8,
+     "music_dbfs": -120.0,
+     "has_event": true
+    },
+    {
+     "t0": 321.7083,
+     "t1": 325.2917,
+     "mix_lufs": -16.9,
+     "music_dbfs": -120.0,
+     "has_event": true
+    },
+    {
+     "t0": 605.0833,
+     "t1": 611.5833,
+     "mix_lufs": -27.2,
+     "music_dbfs": -120.0,
+     "has_event": true
+    }
+   ],
+   "warnings": [
+    "stem dialogue đỉnh 1.0 dBFS, đã ghi bằng float",
+    "stem music đỉnh 1.5 dBFS, đã ghi bằng float"
+   ]
+  },
+  "srt_issues": [],
+  "srt_cues": 224,
+  "text_clash": [],
+  "dialogue": {
+   "lines": 154,
+   "cer_mean": 0.011,
+   "doubtful": []
+  },
+  "lipsync": {
+   "lines": 132,
+   "within_2_frames": 132,
+   "median_r": 0.69,
+   "worst": [
+    {
+     "line": "S8.05.0",
+     "r_at_zero": 0.33,
+     "best_lag_frames": -2,
+     "r_best": 0.44
+    },
+    {
+     "line": "S17.01.0",
+     "r_at_zero": 0.35,
+     "best_lag_frames": -1,
+     "r_best": 0.5
+    },
+    {
+     "line": "S3.02.0",
+     "r_at_zero": 0.39,
+     "best_lag_frames": -2,
+     "r_best": 0.71
+    },
+    {
+     "line": "S12.04.0",
+     "r_at_zero": 0.4,
+     "best_lag_frames": 1,
+     "r_best": 0.62
+    },
+    {
+     "line": "S13.03.0",
+     "r_at_zero": 0.44,
+     "best_lag_frames": 1,
+     "r_best": 0.47
+    }
+   ]
+  },
+  "picture_sync": [
+   {
+    "line": "S2.02.0",
+    "t": 41.083,
+    "psnr": {
+     "-3": 28.4,
+     "-1": 35.9,
+     "0": 37.5,
+     "1": 34.4,
+     "3": 27.2
+    },
+    "ok": true
+   },
+   {
+    "line": "S5.01.2",
+    "t": 134.667,
+    "psnr": {
+     "-3": 31.5,
+     "-1": 35.6,
+     "0": 38.8,
+     "1": 35.5,
+     "3": 31.2
+    },
+    "ok": true
+   },
+   {
+    "line": "S9.02.0",
+    "t": 257.292,
+    "psnr": {
+     "-3": 32.4,
+     "-1": 35.1,
+     "0": 37.9,
+     "1": 34.1,
+     "3": 32.2
+    },
+    "ok": true
+   },
+   {
+    "line": "S13.03.0",
+    "t": 385.25,
+    "psnr": {
+     "-3": 31.5,
+     "-1": 36.9,
+     "0": 39.0,
+     "1": 35.0,
+     "3": 29.5
+    },
+    "ok": true
+   },
+   {
+    "line": "S16.03.0",
+    "t": 482.125,
+    "psnr": {
+     "-3": 32.5,
+     "-1": 36.5,
+     "0": 38.2,
+     "1": 36.4,
+     "3": 31.6
+    },
+    "ok": true
+   },
+   {
+    "line": "S21.03.0",
+    "t": 627.542,
+    "psnr": {
+     "-3": 30.0,
+     "-1": 35.2,
+     "0": 38.9,
+     "1": 32.5,
+     "3": 25.4
+    },
+    "ok": true
+   }
+  ],
+  "assets": [
+   "HC-BG-012",
+   "HC-BG-033",
+   "HC-BG-034",
+   "HC-BG-037",
+   "HC-BG-040",
+   "HC-BG-041",
+   "HC-BG-042",
+   "HC-BG-045",
+   "HC-CAM-001",
+   "HC-CAM-002",
+   "HC-CAM-003",
+   "HC-CAM-005",
+   "HC-CHR-025",
+   "HC-CHR-045",
+   "HC-CHR-046",
+   "HC-CHR-047",
+   "HC-CHR-050",
+   "HC-CHR-053",
+   "HC-CHR-054",
+   "HC-CHR-057",
+   "HC-CHR-153",
+   "HC-CHR-154",
+   "HC-MOT-002",
+   "HC-MOT-003",
+   "HC-MOT-007",
+   "HC-MOT-008",
+   "HC-MOT-009",
+   "HC-MOT-016",
+   "HC-MOT-017",
+   "HC-MOT-018",
+   "HC-MOT-019",
+   "HC-MOT-021",
+   "HC-MOT-022",
+   "HC-MOT-023",
+   "HC-MOT-024",
+   "HC-MOT-027",
+   "HC-MOT-028",
+   "HC-MOT-029",
+   "HC-MOT-030",
+   "HC-MOT-031",
+   "HC-MOT-033",
+   "HC-MOT-037",
+   "HC-MOT-038",
+   "HC-MOT-039",
+   "HC-MOT-043",
+   "HC-MOT-044",
+   "HC-MOT-045",
+   "HC-MOT-046",
+   "HC-MOT-048",
+   "HC-MOT-052",
+   "HC-MOT-053",
+   "HC-MOT-054",
+   "HC-MOT-055",
+   "HC-MOT-056",
+   "HC-MOT-057",
+   "HC-MOT-058",
+   "HC-MOT-059",
+   "HC-MOT-060",
+   "HC-MOT-061",
+   "HC-MOT-062",
+   "HC-MOT-063",
+   "HC-MOT-065",
+   "HC-MOT-066",
+   "HC-MOT-073",
+   "HC-MUS-018",
+   "HC-MUS-022",
+   "HC-MUS-074",
+   "HC-MUS-075",
+   "HC-PRP-016",
+   "HC-PRP-017",
+   "HC-PRP-020",
+   "HC-PRP-041",
+   "HC-PRP-132",
+   "HC-PRP-982",
+   "HC-PRP-983",
+   "HC-PRP-984",
+   "HC-PRP-985",
+   "HC-PRP-986",
+   "HC-PRP-987",
+   "HC-SFX-022",
+   "HC-SFX-023",
+   "HC-SFX-028",
+   "HC-SFX-030",
+   "HC-SFX-031",
+   "HC-SFX-032",
+   "HC-SFX-038",
+   "HC-SFX-040",
+   "HC-SFX-041",
+   "HC-SFX-046",
+   "HC-SFX-053",
+   "HC-SFX-054",
+   "HC-SFX-064",
+   "HC-SFX-065",
+   "HC-SFX-103",
+   "HC-SFX-107",
+   "HC-SFX-114",
+   "HC-SFX-118",
+   "HC-SFX-131",
+   "HC-SFX-133",
+   "HC-SFX-137",
+   "HC-SFX-141",
+   "HC-SFX-146",
+   "HC-SFX-147",
+   "HC-SFX-154",
+   "HC-SFX-157",
+   "HC-SFX-168",
+   "HC-SFX-179",
+   "HC-SFX-180",
+   "HC-VFX-021",
+   "HC-VFX-030",
+   "HC-VFX-031",
+   "HC-VFX-106",
+   "HC-VFX-111",
+   "HC-VFX-114",
+   "HC-VFX-115",
+   "HC-VFX-118",
+   "HC-VFX-119"
+  ],
+  "assets_without_receipt": []
+ },
+ "visual_audio_score": null,
+ "human_review": "CHỜ NGƯỜI DUYỆT"
+}

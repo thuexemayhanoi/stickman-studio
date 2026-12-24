@@ -1568,7 +1568,11 @@ def _to_giay(i):
 @asset('HC-VFX-088', 'Giấy tờ bay qua phố vắng', era='ALL', basis='sau khi cơ quan và nhà cửa bỏ trống, giấy tờ cá nhân bị gió cuốn ngoài phố', tags=('khong_khi',), at=(0, 0), z=20, dur=8., look='ww1_ben_cang')
 def paper_storm(g, dur=8., n=26, gio=1., bat=0., het=None, san=930):
     """Gốc góc trên trái cảnh toàn. gio: 1 thổi sang phải, −1 sang trái. bat: giây gió nổi. het: giây gió lặng, giấy đáp xuống và nằm lại."""
-    t = g.t - bat
+    now = g.t
+    if het is not None and now > het:           # gió lặng dần trong 2,4 giây rồi giấy nằm yên, không trượt tiếp trên sàn
+        w = min(1., (now - het) / 2.4)
+        now = het + 2.4 * (w - w * w / 2)
+    t = now - bat
     q = rand('giấy bay', n, 8)
     calm = 0. if het is None else ease((g.t - het) / 2.4)
     for i in np.argsort(q[:, 0]):

@@ -285,7 +285,7 @@ def s11():
     s.who('BRAM', BRAM, 'giua-60', 1, 'HC-MOT-133', V['BRAM'], emo='tired')
     s.who('DARA', DARA, 'giua+190', -1, 'kneel', V['DARA'], emo='worried')
     s.vfx('HC-VFX-016', 960, 120, z=60)
-    s.vfx('HC-VFX-088', 0, 0, z=20, gio=.5, het=6.)
+    s.vfx('HC-VFX-088', 0, 0, z=20, gio=.5, het=4., n=18)
     s.place('The Map Office. Twelfth month of the war')
     s.tell('In the twelfth month, the war came to see the people who were drawing it.', 'WS', on=['BRAM', 'DARA'], cam=PULL, wait=1.4, sfx=[(.05, 'HC-SFX-054', 3), (.3, 'HC-SFX-063', 2)], post=.8)
     s.talk(('BRAM', 'Is my tea safe?', dict(emo='worried', tone='quiet')),

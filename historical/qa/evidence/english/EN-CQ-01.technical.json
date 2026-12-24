@@ -1,22 +1,22 @@
 {
  "film": "EN-CQ-01",
- "mp4_sha256": "cb865cbe78c7100fcba458d4774b758fa17963f597e71c425758ce6b1a5bdba7",
- "passed": 15,
+ "mp4_sha256": "c3099433901def6001301f65b894968eb38d0beaa162eccc10bdfb59a589dadb",
+ "passed": 17,
  "total": 17,
- "ok": false,
+ "ok": true,
  "checks": {
   "1920×1080, 24 fps, H.264, yuv420p": true,
   "đủ số khung theo bảng thời gian": true,
   "thời lượng 12–15 phút": true,
   "tiếng và hình dài bằng nhau": true,
   "không khung đen ngoài ý": true,
-  "không đứng hình quá 2,5 giây": false,
+  "không đứng hình quá 2,5 giây": true,
   "không chớp sáng quá 3 lần/giây trên 25% một vùng nhìn": true,
   "giải mã sạch": true,
   "âm lượng −15 ±0,7 LUFS, đỉnh ≤ −1 dBTP": true,
   "ba stem cộng lại đúng bản trộn": true,
   "bản trộn đạt mốc tự kiểm": true,
-  "SRT UTF-8 đúng khuôn": false,
+  "SRT UTF-8 đúng khuôn": true,
   "chữ trên hình không đè phụ đề": true,
   "máy nhận dạng lại lời: CER trung bình dưới 0,15": true,
   "khẩu hình khớp tiếng trong ±2 khung ở ít nhất 90% câu": true,
@@ -29,13 +29,11 @@
   "frames": 20857,
   "planned_frames": 20857,
   "bitrate_mbps": 2.04,
-  "bytes": 221877243,
+  "bytes": 222093098,
   "video": "h264 1920x1080 24/1 yuv420p bt709",
   "audio": "aac 48000 2ch",
   "black": [],
-  "freeze": [
-   792.875
-  ],
+  "freeze": [],
   "lufs": -15.1,
   "true_peak": -1.6,
   "flash": {
@@ -91,9 +89,7 @@
     "stem effects đỉnh 0.1 dBFS, đã ghi bằng float"
    ]
   },
-  "srt_issues": [
-   "150: nhanh 21 ký tự/giây"
-  ],
+  "srt_issues": [],
   "srt_cues": 247,
   "text_clash": [],
   "dialogue": {

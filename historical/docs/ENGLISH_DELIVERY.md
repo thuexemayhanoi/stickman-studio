@@ -7,3 +7,8 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 1 | WW1-01 | He Wrote Letters for a Dead Man. Then His Mother Answered. | 13:04 | 17/17 | `445b7acaf4cf2dd1…` | 2026-12-23 | 2026-12-23 |
 | 2 | WW1-02 | A Whole Village Shrank Overnight to Escape World War 1 | 13:21 | 17/17 | `b5cd752e9bfded2b…` | 2026-12-23 | 2026-12-23 |
 | 3 | MED-01 | The Wall That Fell Down Every Night: A Ghost Story of Old Vietnam | 14:03 | 17/17 | `7403b0531d81a7c5…` | 2026-12-23 | 2026-12-23 |
+| 4 | CQ-01 | He Lied About the Food in a Starving City. For Two Years. | 14:29 | 17/17 | `c3099433901def60…` | 2026-12-24 | 2026-12-24 |
+| 5 | MED-02 | The Enemy Broke Into Her House and Washed the Dishes (Vietnam, 1258) | 13:18 | 17/17 | `ea3cdc361a01854b…` | 2026-12-24 | 2026-12-24 |
+| 6 | WW1-03 | 13 Women Carried a Sealed Box to War. One Looked Inside | 13:12 | 17/17 | `56c5441799ab110a…` | 2026-12-24 | 2026-12-24 |
+| 7 | WW2-02 | They Lied About Knowing Rice. Someone Fixed It Every Night. | 13:24 | 17/17 | `a81e1ac79e45be39…` | 2026-12-24 | 2026-12-24 |
+| 8 | WW2-01 | She Fed Everyone on the Road. But Never From Sack Twelve. | 14:34 | 17/17 | `1bb8579ec1c57bef…` | 2026-12-24 | 2026-12-24 |
