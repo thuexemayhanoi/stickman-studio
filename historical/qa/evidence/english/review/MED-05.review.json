@@ -1,0 +1,96 @@
+{
+ "film": "MED-05",
+ "mp4_sha256": "fad4c32131aa62048002c47cd3f7bd3b3fb594bf80a619217e903ff272b6f80b",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 17,
+  "dien_xuat": 10,
+  "nhan_vat": 7,
+  "boi_canh": 11,
+  "dien_thoai": 8,
+  "loi": 9,
+  "am": 8,
+  "lich_su": 8
+ },
+ "total": 78,
+ "blockers": [],
+ "findings": [
+  {
+   "t": 691,
+   "level": "nặng",
+   "what": "Đám đông 'hai trăm người' vừa lấp đầy khung đến khoảng 690 s thì biến mất hẳn ở cùng địa điểm, cùng thời điểm: từ 691 đến 734 s nền sau lưng ông già, Omar và Tariq là bãi đất trống chỉ có vài hình nhỏ, trong khi lời thoại (717 s) vẫn nói về hai trăm người. Lỗi liên tục cảnh rõ nhất phim, nằm ngay ở cao trào. Không thuộc danh sách lỗi chặn."
+  },
+  {
+   "t": 612,
+   "level": "nặng",
+   "what": "Cảnh trả tự do ban đêm: cuộn/tấm muối trắng nằm ngang cổ một người đang ngủ, hai tay anh ta để trong lòng, không ai giữ; người sau lưng vẫn đeo tấm muối. Nhìn nhanh giống thanh trắng xuyên cổ. Đã xem khung lớn: vật tựa trên vai, hình nhỏ ở hậu cảnh, nên quyết định KHÔNG chặn."
+  },
+  {
+   "t": 645,
+   "level": "vừa",
+   "what": "Người nô lệ vẫn đeo tấm muối trên lưng khi ngồi, khi ngủ và cả sau khi đã được trả tự do (khoảng 360, 645, 787 s). Trái logic và làm yếu ý nghĩa của việc được tự do."
+  },
+  {
+   "t": 597,
+   "level": "vừa",
+   "what": "Bako, Zina, ông già và các nô lệ có cẳng tay, bàn tay xám trắng trên nền da nâu sẫm, trông như đeo găng hoặc tô màu sai; Musa và Tariq thì tay đúng màu da. Lặp suốt phim (44, 312, 442, 597, 804, 842 s), thấy rõ ở cận cảnh."
+  },
+  {
+   "t": 670,
+   "level": "vừa",
+   "what": "Lời kể nói hai trăm người ngồi với nước trong lòng, nhưng trên hình chỉ thấy một túi nước và một xô nhỏ; nhiều người đội rổ muối và có tấm muối trắng, là hình thợ mỏ dùng lại. Số người thấy được ít hơn hai trăm nhiều."
+  },
+  {
+   "t": 646,
+   "level": "vừa",
+   "what": "Tấm vải của Bako cứng như ván: khoảng 645,8-646,2 s nó dựng đứng thành hình chuông trên hông Tariq đang nằm, trong khi cảnh toàn ngay trước đó vải phủ phẳng. Khoảng 636-638 s vải bị cầm như một cái thùng. Quá ngắn và vẫn chạm đất nên không chặn."
+  },
+  {
+   "t": 71,
+   "level": "vừa",
+   "what": "Thư ký Omar mặc áo khoác sẫm có ve và cúc, chống gậy đốt tre, râu trắng dài kiểu Đông Á; không hợp thư ký vùng Sahara thế kỷ 14. Lặp ở 491-505, 571-605, 697-730 s."
+  },
+  {
+   "t": 395,
+   "level": "vừa",
+   "what": "Bảng ghi của Omar tự đứng thẳng trên cán mảnh, không có gì đỡ và gần như không có bóng (khoảng 117-145, 393-428, 475-508 s). Đầu cán ngang mặt đất nên đọc được là cắm xuống cát; quyết định không chặn."
+  },
+  {
+   "t": 400,
+   "level": "vừa",
+   "what": "Dàn cảnh lặp: nhiều cảnh qua vai với đầu đen mờ che tới một phần ba khung, cận cảnh Musa ngồi lặp lại, nhân vật phần lớn đứng hoặc ngồi yên, cử động thân ít. Phần giữa phim chậm về hình dù lời thoại tốt."
+  },
+  {
+   "t": 685,
+   "level": "nhẹ",
+   "what": "Câu 'A small boy sneezed' chạy trên cảnh toàn đám đông gần như không đổi; không thấy cậu bé nào hắt hơi, mất một điểm hài."
+  },
+  {
+   "t": 605,
+   "level": "nhẹ",
+   "what": "Cảnh trả tự do cho mười hai người chỉ thấy khoảng 8-9 người; ở 53-59 và 780-794 s thấy khoảng 10-11."
+  },
+  {
+   "t": 533,
+   "level": "nhẹ",
+   "what": "Musa vắt nước từ vạt áo: dáng quỳ chồng lên đầu Tariq, giọt nước bắt đầu ngay ở bàn tay nhưng rơi lên má hơn là vào miệng. Vẫn hiểu được."
+  },
+  {
+   "t": 510,
+   "level": "nhẹ",
+   "what": "Chữ mốc thời gian mảnh và nhỏ, đè lên người đang ngủ (khoảng 185, 361, 510 s); khó đọc ở bề ngang điện thoại. Tên phim (21-26 s) và THE END (848-853 s) cũng đè lên nhân vật."
+  },
+  {
+   "t": 510,
+   "level": "nhẹ",
+   "what": "Trăng lưỡi liềm giữ nguyên hình và vị trí từ đêm đầu đến đêm thứ chín; lửa trại đổi qua lại giữa hai kiểu vẽ."
+  },
+  {
+   "t": 697,
+   "level": "nhẹ",
+   "what": "Cặp giấy da có khuy của Tariq giống cặp tài liệu hiện đại và dính vào người gần như mọi cảnh."
+  }
+ ],
+ "method": "Đọc hết SRT trước; xem cả phim bằng tấm ảnh 1 khung/5 s và 1 khung/2 s, rồi khung cỡ đầy đủ và dãy khung dày (2-20 khung/s) ở các chỗ nghi ngờ; xem ảnh bìa. Không xem phim chạy liên tục theo thời gian thực nên nhịp chuyển động được suy từ dãy khung. KHÔNG nghe được: mục 'am' và phần giọng của 'loi' chấm theo số đo trong EN-MED-05.technical.json (-15,0 LUFS, đỉnh thật -1,4 dBTP, lời trên nhạc trung vị 17,6 dB và thấp nhất 13,9 dB, CER trung bình 0,006, khẩu hình 129/132 câu trong ±2 khung) và SRT. Mục lịch sử chấm theo hiểu biết chung về hành trình của Ibn Battuta năm 1352, không tra nguồn. Đã soát từng lỗi chặn: không có máu me, hướng dẫn vũ khí, chữ sai chính tả, mất tiếng lời hay mất mặt/tay; các vật nghi lơ lửng hoặc xuyên người đã xem khung lớn và quyết định không chặn. Điểm của tác nhân, không thay điểm của người xem."
+}
