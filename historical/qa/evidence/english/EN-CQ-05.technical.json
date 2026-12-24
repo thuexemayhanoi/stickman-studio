@@ -1,16 +1,16 @@
 {
  "film": "EN-CQ-05",
- "mp4_sha256": "3ad8860744a83b3248334c6c47fff71fc671f87f750e97294a2a06f42e5e869b",
- "passed": 16,
+ "mp4_sha256": "7ea345f7287bdf8d4969819f20dd194522f10630fd88641cad26101054802fe8",
+ "passed": 17,
  "total": 17,
- "ok": false,
+ "ok": true,
  "checks": {
   "1920×1080, 24 fps, H.264, yuv420p": true,
   "đủ số khung theo bảng thời gian": true,
   "thời lượng 12–15 phút": true,
   "tiếng và hình dài bằng nhau": true,
   "không khung đen ngoài ý": true,
-  "không đứng hình quá 2,5 giây": false,
+  "không đứng hình quá 2,5 giây": true,
   "không chớp sáng quá 3 lần/giây trên 25% một vùng nhìn": true,
   "giải mã sạch": true,
   "âm lượng −15 ±0,7 LUFS, đỉnh ≤ −1 dBTP": true,
@@ -29,13 +29,11 @@
   "frames": 18850,
   "planned_frames": 18850,
   "bitrate_mbps": 2.19,
-  "bytes": 214723343,
+  "bytes": 215069592,
   "video": "h264 1920x1080 24/1 yuv420p bt709",
   "audio": "aac 48000 2ch",
   "black": [],
-  "freeze": [
-   673.042
-  ],
+  "freeze": [],
   "lufs": -15.0,
   "true_peak": -1.7,
   "flash": {
