@@ -116,10 +116,10 @@ def bowl(g, k=1.5):
 def hem(g, c='#dcd2b8', drops=False):
     """drops: only the falling water, placed in the scene in front of the sleeper."""
     if drops:
-        g.line([(0, 0), (0, 44), (0, 92)], 4.5, '#a6dcee', .8)
         for i in range(3):
-            u = (g.t * 1.3 + i / 3) % 1.
-            g.ellipse(0, 93 * u, 5, 8, '#c4ecf7', width=1.6)
+            u = (g.t * .95 + i / 3) % 1.
+            y, k = 93 * u * (.35 + .65 * u), .75 + .5 * u
+            g.poly([(0, y - 11 * k), (4.6 * k, y), (0, y + 5.5 * k), (-4.6 * k, y)], '#c4ecf7', width=1.6, smooth=True)
         return
     (dx, dy), (fx, fy) = ground_dir(g)
     q = lambda f, u: (fx * f + dx * u, fy * f + dy * u)
@@ -214,12 +214,33 @@ def guide(kieu=0):
     return dict(d, wear=[(slot, _cane if fn is P.cane else _neckline if fn.__name__ == '_yem_thung' else fn, o) for slot, fn, o in d['wear']])
 
 
+def _scarf(g, S, c=INDIGO, w=.050):
+    """Neck scarf. Variant 1: its loose end runs from the neck down into her two hands, and she is twisting it."""
+    if str(S.p.get('kieu')) != '1':
+        return P.muffler(g, S, c=c, wraps=1, tail=.17, w=w)
+    h = S.h
+    x, y = S.trunk(.97, .030)
+    hands = sorted((S.pts['ha_n'], S.pts['ha_f']), key=lambda q: q[1])
+    (ax, ay), (bx, by) = hands
+    s = math.sin(g.t * 4.2) * h * .012
+    g.limb([(x, y), (.5 * (x + ax) + S.f * h * .012, .5 * (y + ay) + h * .014), (ax, ay)], w * h * .92, w * h * .62, c)      # neck to the upper hand
+    g.limb([(ax, ay), (.5 * (ax + bx) + s * .4, .5 * (ay + by)), (bx, by)], w * h * .52, w * h * .52, c)                       # wrung part between the hands
+    for i in range(3):
+        k = (i + .5) / 3
+        px, py = ax + (bx - ax) * k, ay + (by - ay) * k
+        g.line([(px - h * .011, py + h * .007), (px + h * .011, py - h * .007)], g.width * .8, shade(c, -.45))
+    g.poly([(bx - h * .012, by), (bx + h * .012, by), (bx + h * .030 + s, by + h * .105), (bx - h * .026 + s, by + h * .110)], c)
+    for i in (-1, 0, 1):
+        g.line([(bx + s + i * h * .020, by + h * .106), (bx + s * 1.3 + i * h * .022, by + h * .126)], g.width * .8, c)
+    P.muffler(g, S, c=c, wraps=1, tail=0, w=w)
+
+
 @asset(GIRL, 'Guide\'s granddaughter: long tied hair and an indigo scarf', era='MED', base='HC-MOT-010', basis='HC-CHR-074, the child, redrawn for the film One More Day; fictional character')
 def girl():
     d = B._taghaza(3)
     hair = '#17120f'
     wear = [q for q in d['wear'] if q[1] not in (B.D.bao_vai, B.M.trom_toc)]
-    wear += [('hair_back', P.long_hair, dict(c=hair, length=1.7, w=.50, tie=INDIGO)), ('hair', P.cap_hair, dict(c=hair, line=46)), ('collar', P.muffler, dict(c=INDIGO, wraps=1, tail=.17, w=.050))]
+    wear += [('hair_back', P.long_hair, dict(c=hair, length=1.7, w=.50, tie=INDIGO)), ('hair', P.cap_hair, dict(c=hair, line=46)), ('collar', _scarf, dict(c=INDIGO))]
     return dict(d, wear=wear)
 
 

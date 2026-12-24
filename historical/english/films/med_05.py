@@ -1,5 +1,5 @@
 """One More Day. English film from historical/films/MED-05.film.txt. A blind guide who has never lost anybody gets a salt caravan lost, and the dune behind the camp never changes."""
-from ..costumes import BOWL, DUNE, ELDER, GIRL, GUIDE, HEM, LAKE, MERCHANT, PLAIN, SCARF_END, SEAT, SHAWL, SHEET, SLAB, SLOPE, TRADER
+from ..costumes import BOWL, DUNE, ELDER, GIRL, GUIDE, HEM, LAKE, MERCHANT, PLAIN, SEAT, SHAWL, SHEET, SLAB, SLOPE, TRADER
 from ..kit import CRANE_UP, PULL, PUSH, SLIDE, Sc, film as make
 from .med_01 import dress
 
@@ -225,7 +225,7 @@ def s10():
     s.tell('He sent her up the big dune, to look. She looked for a long time.', 'WS', at=(960, 560, 1.02), sfx=[(1., WIND, 0)], do=[(0, 'ZINA', 'face', 1), (4.6, 'ZINA', 'face', -1)], post=.4)
     s.shot('AT', at=(1290, 500, 3.), lines=[('MUSA', 'What do you see?', dict(wait=.3)), ('ZINA', 'Sand.', dict(wait=1.2)), ('MUSA', 'And behind the sand?', dict(wait=.4)), ('ZINA', 'More... sand.', dict(wait=1.3))], do=[(0, 'ZINA', 'emo', 'HC-MOT-056'), (0, 'BAKO', 'hide')], sfx=[('L2e', HEART, -2)], post=.4)
     s.shot('MCU', on='TARIQ', lines=[('TARIQ', 'Useless! Both of them!', dict(wait=.3))], do=[(0, 'TARIQ', 'emo', 'HC-MOT-058'), (0, 'BAKO', 'show')], post=.4)
-    s.shot('MS', on='ZINA', lines=[('KE', 'While she said it, she was twisting the end of her scarf.', dict(wait=.3))], do=[(0, 'BAKO', 'hide'), (0, 'ZINA', 'hold', {'n': (SCARF_END, dict(k=.5))}, dict(fade=.01)), (0, 'ZINA', 'base', 'HC-MOT-011'), (.2, 'ZINA', 'emo', 'HC-MOT-056')], sfx=[(.6, CLOTH, -6)], post=.3)
+    s.shot('MS', on='ZINA', lines=[('KE', 'While she said it, she was twisting the end of her scarf.', dict(wait=.3))], do=[(0, 'BAKO', 'hide'), (0, 'ZINA', 'set', dict(kieu='1', nw=1., nx=.15, ny=.50, hn='fist', fw=1., fx=.17, fy=.42, hf='fist'), dict(fade=.01)), *[(.6 + .7 * n, 'ZINA', 'set', dict(nx=.15 + .025 * (n % 2), ny=.50 - .02 * (n % 2), fx=.17 - .025 * (n % 2), fy=.42 + .015 * (n % 2)), dict(fade=.5)) for n in range(5)], (.2, 'ZINA', 'emo', 'HC-MOT-056')], sfx=[(.6, CLOTH, -6)], post=.3)
     s.tell('Bako noticed the scarf.', 'CU', on='BAKO', wait=.5, do=[(0, 'BAKO', 'show'), (0, 'BAKO', 'look', (1290, 400)), (1.2, 'BAKO', 'emo', 'HC-MOT-061')], post=1.4)
     s.amb(WIND, -5)
     s.music(NGONI, -7, t0='S1', fade_in=1.)

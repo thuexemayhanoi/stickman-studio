@@ -1,0 +1,111 @@
+{
+  "film": "EN-MED-05",
+  "mp4_sha256": "023e6bbcd3f67328a6143fa9a046561c775df9aa76696023453ffc389224ae4b",
+  "reviewer": "tác nhân QA độc lập",
+  "reviewer_kind": "agent",
+  "scores": {
+    "ke_chuyen": 17,
+    "dien_xuat": 9,
+    "nhan_vat": 7,
+    "boi_canh": 12,
+    "dien_thoai": 8,
+    "loi": 9,
+    "am": 8,
+    "lich_su": 8
+  },
+  "total": 78,
+  "blockers": [
+    {
+      "t": 293.0,
+      "what": "Vật lơ lửng, đè lên mặt thấy rõ. Zina vặn đầu khăn (khoảng 293-297 s): dải khăn vẽ thành một thanh cứng có sọc, đầu trên tự do lơ lửng cạnh tai, đè lên má và sát khóe miệng, không nối với chiếc khăn vẫn quấn ở cổ (thành hai khăn). Đây là cảnh một mình nhân vật, rõ nét, đúng lúc lời kể nói về chiếc khăn."
+    }
+  ],
+  "findings": [
+    {
+      "t": 293.0,
+      "level": "nặng",
+      "what": "Zina vặn đầu khăn (khoảng 293-297 s): dải khăn vẽ thành một thanh cứng có sọc, đầu trên tự do lơ lửng cạnh tai, đè lên má và sát khóe miệng, không nối với chiếc khăn vẫn quấn ở cổ (thành hai khăn). Đây là cảnh một mình nhân vật, rõ nét, đúng lúc lời kể nói về chiếc khăn. Xếp là lỗi chặn."
+    },
+    {
+      "t": 532.5,
+      "level": "vừa",
+      "what": "Musa vắt nước cho Tariq đang ngủ (khoảng 532-536 s): nước là một chuỗi hạt cứng gần như đứng yên từ nắm tay xuống, đè qua đuôi khăn đội đầu và rơi vào má/râu chứ không vào môi; không thấy vạt áo ướt mà lời kể vừa nhắc. Không chặn vì vẫn đọc được là nước chảy từ tay, nhưng làm yếu cảnh cảm động nhất phim."
+    },
+    {
+      "t": 314.0,
+      "level": "vừa",
+      "what": "Bako ngồi xổm (khoảng 312-321 s): cánh tay mọc ngang tầm mặt, che cằm và râu; chân ông già ngã chồng rối dưới áo. Không chặn vì tay vẫn liền người và mặt vẫn thấy."
+    },
+    {
+      "t": 271.0,
+      "level": "vừa",
+      "what": "Áo Musa sai dáng lặp lại: khi quỳ (khoảng 238-275 s) là tấm phẳng góc cạnh có nét rối; khi ngồi (117-145, 183-220, 360-390, 430-465, 550-565, 737-775 s) tay áo thành một vạt nhọn như cánh chạm đất. Mắt đục cũng lồi ra ngoài viền mặt."
+    },
+    {
+      "t": 676.0,
+      "level": "vừa",
+      "what": "Lời kể nói hai trăm người ngồi với nước trong lòng, nhưng đám đông (khoảng 659-690 s) lại vác phiến muối và đội thúng cục trắng; chỉ thấy rõ một túi nước và một xô. Hình không đỡ được cao trào."
+    },
+    {
+      "t": 450.0,
+      "level": "vừa",
+      "what": "Nắp nước cuối cùng đi hết vòng người (khoảng 428-472 s) nhưng trong hình chỉ có năm người; Omar và những người còn lại vắng mặt."
+    },
+    {
+      "t": 690.0,
+      "level": "vừa",
+      "what": "Omar (thấy gần ở khoảng 64-75 và 688-698 s) mặc áo sẫm cổ đứng có khuy, chống gậy tre có đốt, râu trắng dài mảnh: giống nhân vật Đông Á dùng lại, không hợp thư ký đoàn buôn Sahara năm 1352."
+    },
+    {
+      "t": 400.0,
+      "level": "vừa",
+      "what": "Diễn xuất hạn chế cả phim: Tariq giữ một tư thế ôm cặp gần như ở mọi cảnh, kể cả lúc cầu nguyện, nằm, đứng bên hồ ảo ảnh; nhiều cảnh nhóm đứng yên và cú máy qua vai với khối đầu đen mờ lớn lặp đi lặp lại."
+    },
+    {
+      "t": 4.0,
+      "level": "nhẹ",
+      "what": "Các cảnh toàn (khoảng 1-8, 28-40, 80-90, 340-346 s) để nhân vật rất nhỏ, nhiều trời trống; ở bề ngang điện thoại khó đọc nét mặt."
+    },
+    {
+      "t": 509.5,
+      "level": "nhẹ",
+      "what": "Chữ \"The ninth night\" nằm trên những người đang ngủ, tương phản thấp. Tên phim (khoảng 23-25 s) và thẻ kết (khoảng 848 s) cũng đè ngang nhân vật."
+    },
+    {
+      "t": 594.0,
+      "level": "nhẹ",
+      "what": "Mảnh giấy xé che miệng Tariq."
+    },
+    {
+      "t": 636.0,
+      "level": "nhẹ",
+      "what": "Tấm vải của Bako trông như bao hoặc thùng cứng trước khi phủ lên Tariq; khoảng 796 s cũng treo như tấm ván."
+    },
+    {
+      "t": 690.5,
+      "level": "nhẹ",
+      "what": "Ông già uống nước: bát luôn giữ ngang, mặt nước không nghiêng, một tay lơ lửng không đỡ bát."
+    },
+    {
+      "t": 700.0,
+      "level": "nhẹ",
+      "what": "Tariq nói \"Four nights\" tại cùng cồn cát, trong khi các thẻ thời gian cho thấy trại ở đó từ ngày thứ năm tới đêm thứ chín; con số khó khớp."
+    },
+    {
+      "t": 737.0,
+      "level": "nhẹ",
+      "what": "\"Bóng râm của tường thành\": tường là tấm phẳng mép thẳng, không có bề dày và không đổ bóng lên nhân vật."
+    },
+    {
+      "t": 786.0,
+      "level": "nhẹ",
+      "what": "Mười hai người được trả tự do nhưng chỉ đếm được khoảng 9-11 (cũng ở khoảng 614 s); lời kể nói đứng thành hàng, hình là một cụm."
+    },
+    {
+      "t": 0.0,
+      "level": "nhẹ",
+      "what": "Ảnh đại diện: đọc tốt và mạnh, nhưng chữ \"O\" của \"ONE\" chạm mép khăn/mặt, vạt tay áo nhọn trông như cánh tay không có bàn tay."
+    }
+  ],
+  "method": "Tự tính sha256 của MP4. Xem toàn phim bằng hai lượt khung hình lệch nhau (mỗi lượt cách 3,5 s), rồi trích dày hơn và phóng to các đoạn nghi lỗi để loại trừ chuyển cảnh; mốc thời gian là gần đúng, các mốc có khung trích riêng chính xác hơn. Đọc hết SRT (252 mục), siêu dữ liệu và xem ảnh đại diện. Không đọc kịch bản, mã nguồn hay bản chấm khác. KHÔNG nghe được: mục âm và phần giọng của mục lời chấm từ số đo và SRT (-15,0 LUFS, đỉnh thực -1,4 dBTP, lời cao hơn nhạc trung vị 17,6 dB, CER trung bình 0,006, khớp môi 129/132 câu trong ±2 khung), nên không đánh giá được sắc thái giọng, chất lượng nhạc và hiệu ứng. Lịch sử đối chiếu theo hiểu biết sẵn có về Ibn Battuta, không tra cứu mạng. Danh sách chặn đã soát: có một lỗi vật lơ lửng/đè mặt; không thấy mất mặt, mất tiếng lời, sai chính tả trên hình, máu me hay hướng dẫn vũ khí; nhãn WW3 không áp dụng. Tổng điểm trên ngưỡng 70 nhưng phim KHÔNG đạt vì có lỗi chặn. Đây là điểm của tác nhân, không phải điểm người xem."
+}
