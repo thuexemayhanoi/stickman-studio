@@ -40,3 +40,4 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 34 | CQ-07 | They Waited 18 Days for an Army. Nobody Asked Why It Never Came | 13:03 | 17/17 | `3026f8ddb71fcc3e…` | 2026-12-24 | 2026-12-24 |
 | 35 | WW2-07 | He Counted Every Bean. Someone Still Took Five Onions. Greece, 1941 | 14:10 | 17/17 | `e4ce29d38bd6a858…` | 2026-12-24 | 2026-12-24 |
 | 36 | WW3-01 | A Stranger on an Old Phone Kept Her Shelter Alive All Winter | 13:38 | 17/17 | `9339e59f69d0f14f…` | 2026-12-24 | 2026-12-24 |
+| 37 | WW2-12 | The Upside-Down Newspaper: Brazil's Forgotten WW2 Rubber Soldiers | 13:58 | 17/17 | `58923744fdad2db6…` | 2026-12-24 | 2026-12-24 |
