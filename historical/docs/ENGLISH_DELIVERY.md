@@ -17,3 +17,4 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 11 | MED-03 | The Blind Musician Who Played for Ghosts Every Night (Japan, 1355) | 13:14 | 17/17 | `80503ed299237223…` | 2026-12-24 | 2026-12-24 |
 | 12 | WW2-03 | She Gave Tours of a Museum With No Paintings. Leningrad, 1942. | 13:12 | 17/17 | `a816ddecd286fb60…` | 2026-12-24 | 2026-12-24 |
 | 13 | WW3-02 | She Erased Her Own Village From the Map to Save It | 13:43 | 17/17 | `cdb5055ef3cd2594…` | 2026-12-24 | 2026-12-24 |
+| 14 | CQ-03 | A Soldier Looked at His Mother's Stitches and Said Nothing | 12:51 | 17/17 | `4ee3a805a3b8155b…` | 2026-12-24 | 2026-12-24 |
