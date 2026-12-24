@@ -24,7 +24,6 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 27 | WW2-06 | She Told the Class to Burn Her Log First. Nobody Did. Norway, 1942 | 13:39 | 17/17 | `3158cf773bc03070…` | 2026-12-24 | 2026-12-24 |
 | 29 | CQ-06 | Two Soldiers Went to Court. Neither of Them Wanted to Win | 13:02 | 17/17 | `5685496d833537e8…` | 2026-12-24 | 2026-12-24 |
 | 30 | MED-07 | A 900-Year-Old Love Letter, Torn Up and Thrown in the Mud | 13:35 | 17/17 | `050788715c5436fb…` | 2026-12-24 | 2026-12-24 |
-| 32 | WW2-11 | Why Liverpool's Chinese Sailors Vanished in 1946 / The Broken Chair | 13:44 | 17/17 | `37bb8b078a6489ab…` | 2026-12-24 | 2026-12-24 |
 | 33 | MED-08 | The Medieval Leper House Where Nobody Was Actually Sick | 13:38 | 17/17 | `6245e46beaf90788…` | 2026-12-24 | 2026-12-24 |
 | 34 | CQ-07 | They Waited 18 Days for an Army. Nobody Asked Why It Never Came | 13:03 | 17/17 | `3026f8ddb71fcc3e…` | 2026-12-24 | 2026-12-24 |
 | 35 | WW2-07 | He Counted Every Bean. Someone Still Took Five Onions. Greece, 1941 | 14:10 | 17/17 | `e4ce29d38bd6a858…` | 2026-12-24 | 2026-12-24 |
@@ -44,3 +43,4 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 40 | MED-04 | He Could Not Read. He Had One Night to Save the Books of Baghdad | 14:34 | 17/17 | `25823be0f377328a…` | 2026-12-24 | 2026-12-24 |
 | 40 | MED-05 | A Blind Guide, a Salt Caravan and Ten Nights Without Water (1352) | 14:07 | 17/17 | `4d635b18df7a3717…` | 2026-12-24 | 2026-12-24 |
 | 40 | MED-06 | Why Did They Seal 50,000 Papers in a Cave? Three Answers | 13:26 | 17/17 | `83cbd5d3f0ee5261…` | 2026-12-24 | 2026-12-24 |
+| 40 | WW2-11 | Why Liverpool's Chinese Sailors Vanished in 1946 / The Broken Chair | 13:44 | 17/17 | `dadbda725852e1ed…` | 2026-12-24 | 2026-12-24 |
