@@ -63,6 +63,7 @@ NAMES = {
     'Hansard, House of Commons, 21 tháng 7 năm 2021': 'Hansard, House of Commons, 21 July 2021',
     'The Guardian, 25 tháng 5 năm 2021': 'The Guardian, 25 May 2021',
     'The Guardian, 2 tháng 8 năm 2022': 'The Guardian, 2 August 2022',
+    'The National Archives (Anh)': 'The National Archives, UK',
     'Hansard, House of Lords, 26 tháng 6 năm 1946': 'Hansard, House of Lords, 26 June 1946',
 }
 VIETNAMESE = re.compile('[ăđơưĂĐƠƯạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹĩũ]')

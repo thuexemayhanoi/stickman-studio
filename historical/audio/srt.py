@@ -129,6 +129,11 @@ def entries(cue_sheet, base=Path('.')):
                 move = max(0., min(lack, .3, n[1] - n[0] - max(SHORTEST, len(n[2]) / CPS)))
                 if n[0] - q[1] < GAP + .02:
                     q[1], n[0] = q[1] + move, n[0] + move
+            lack = len(q[2]) / CPS - (q[1] - q[0])
+            if lack > 0 and i and q[0] - out[i - 1][1] < GAP + .02:         # vẫn thiếu: câu trước ngắn mà còn dư giờ thì nhường một chút
+                p = out[i - 1]
+                move = max(0., min(lack, .3, p[1] - p[0] - max(SHORTEST, len(p[2]) / CPS)))
+                p[1], q[0] = p[1] - move, q[0] - move
     return [(a, b, t if '\n' in t else wrap(t, weak)) for a, b, t in out]
 
 
