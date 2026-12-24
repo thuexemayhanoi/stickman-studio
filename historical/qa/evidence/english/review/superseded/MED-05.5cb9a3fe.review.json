@@ -1,0 +1,149 @@
+{
+  "film": "MED-05",
+  "mp4_sha256": "5cb9a3feb18bc9db84cc6969035b1180bdcc8dfa15516e43adcf8930b73ab006",
+  "reviewer": "tác nhân QA độc lập",
+  "reviewer_kind": "agent",
+  "scores": {
+    "ke_chuyen": 16,
+    "dien_xuat": 9,
+    "nhan_vat": 7,
+    "boi_canh": 11,
+    "dien_thoai": 7,
+    "loi": 9,
+    "am": 8,
+    "lich_su": 8
+  },
+  "total": 75,
+  "blockers": [
+    "435,8–440,4 s (rõ nhất 438,0–440,4 s, trung cảnh): bát nước cuối cùng lơ lửng trước mặt Zina, đáy bát cách hẳn nắm tay, không tay nào chạm vào. Đây là khoảnh khắc then chốt của phim.",
+    "339–343,5 s (rõ nhất từ 341 s): ảo ảnh (nhà, cọ, dải sương) vẽ đè lên trước Tariq, cắt ngang khăn, trán và mắt; đầu và mặt mờ thành trong suốt trong khi anh là nhân vật duy nhất trong cảnh."
+  ],
+  "findings": [
+    {
+      "t": 439.0,
+      "level": "nặng",
+      "what": "CHẶN: 435,8–440,4 s (rõ nhất 438,0–440,4 s, trung cảnh): bát nước cuối cùng lơ lửng trước mặt Zina, đáy bát cách hẳn nắm tay, không tay nào chạm vào. Đây là khoảnh khắc then chốt của phim."
+    },
+    {
+      "t": 342.0,
+      "level": "nặng",
+      "what": "CHẶN: 339–343,5 s (rõ nhất từ 341 s): ảo ảnh (nhà, cọ, dải sương) vẽ đè lên trước Tariq, cắt ngang khăn, trán và mắt; đầu và mặt mờ thành trong suốt trong khi anh là nhân vật duy nhất trong cảnh."
+    },
+    {
+      "t": 642.7,
+      "level": "nặng",
+      "what": "“Tấm vải” Bako đắp cho Tariq là một tấm áo xanh cứng đờ dựng đứng cạnh người, không phủ lên người; ở cảnh rộng trước đó nó nằm ngang nên nhảy tư thế ngay chỗ cắt. 647–653 s nó vẫn đứng như tấm ván bên chân Tariq."
+    },
+    {
+      "t": 206.0,
+      "level": "vừa",
+      "what": "Dáng ngồi của Musa (lặp lại khoảng 125–145, 190–220, 545–560, 735–770 s): thân áo treo trên mặt đất, có khe hở và bóng bên dưới, không thấy đùi hay chỗ ngồi, đầu tay áo thõng thấp hơn bàn chân; trông như lơ lửng một nửa."
+    },
+    {
+      "t": 530.0,
+      "level": "vừa",
+      "what": "Đoạn vắt gấu áo ướt lên môi người ngủ chỉ có cảnh rộng: không thấy động tác vắt, không thấy gấu áo ướt; những người ngủ chồng thành một đống khó đọc. Mất sức nặng của một nhịp cảm xúc chính."
+    },
+    {
+      "t": 542.0,
+      "level": "vừa",
+      "what": "Đứt liên tục: đoàn sắp chết khát lại có một người đội rổ đầy trên đầu (mẫu quần chúng của Walata), còn Bako, Omar, ông già và Zina vắng mặt rồi lại có mặt ở 565–595 s."
+    },
+    {
+      "t": 150.0,
+      "level": "vừa",
+      "what": "Cùng một cồn cát làm nền từ đêm đầu, cảnh đưa thư, đêm thứ ba đến sau bão và cả một năm sau; cú lật “vẫn là cồn cát ấy, bốn đêm” vì thế yếu đi và mâu thuẫn, vì đoàn như chưa từng đi khỏi chỗ đầu tiên."
+    },
+    {
+      "t": 55.0,
+      "level": "vừa",
+      "what": "Lời nói mười hai người nhưng hàng chỉ có 7; trong đó có đúng mẫu hình của Zina trước khi cô được giới thiệu là cháu người dẫn đường (khoảng 80 s), và một người giống kỵ sĩ xuất hiện sau."
+    },
+    {
+      "t": 436.0,
+      "level": "vừa",
+      "what": "Lời kể nói bát nước đi hết vòng tròn, hình chỉ có 5 người ngồi thành hàng ngang; bát nhảy tức thời từ người này sang người kia (435,8 và 440,5 s), không có động tác trao."
+    },
+    {
+      "t": 441.0,
+      "level": "vừa",
+      "what": "Bát che hết miệng và nửa dưới mặt ông già, không đọc được là ông uống hay từ chối."
+    },
+    {
+      "t": 575.0,
+      "level": "vừa",
+      "what": "Áo xanh có cổ, tay áo và miếng vá bỗng xuất hiện trên người Bako, vốn cởi trần suốt phim; kiểu áo trông hiện đại và không khớp lời gọi là tấm vải."
+    },
+    {
+      "t": 518.0,
+      "level": "vừa",
+      "what": "Zina bị đẩy xuống mép dưới khung, mất cằm và miệng, hai phần ba khung hình trống."
+    },
+    {
+      "t": 600.0,
+      "level": "vừa",
+      "what": "Lời nói lửa đã tắt nhưng mọi người vẫn có viền sáng cam mạnh (khoảng 540–637 s) mà không có nguồn sáng."
+    },
+    {
+      "t": 65.0,
+      "level": "vừa",
+      "what": "Lạm dụng cú máy qua vai với bóng đen nhòe rất lớn: lặp lại gần như mọi cảnh thoại, nhiều cảnh nhân vật chỉ đứng yên cử động miệng."
+    },
+    {
+      "t": 248.0,
+      "level": "vừa",
+      "what": "Musa cúi người như tờ giấy gập, thân và áo gãy khúc (238–261 s)."
+    },
+    {
+      "t": 317.5,
+      "level": "nhẹ",
+      "what": "Phiến muối rơi khỏi lạc đà xảy ra ngoài hình ở chỗ cắt; sau đó phiến muối nằm chồng lên chân lạc đà."
+    },
+    {
+      "t": 340.0,
+      "level": "nhẹ",
+      "what": "Lời nói anh thấy hồ nước nhưng ảo ảnh là một thị trấn xám với cọ, không thấy nước rõ."
+    },
+    {
+      "t": 681.8,
+      "level": "nhẹ",
+      "what": "Lời kể có cậu bé hắt hơi nhưng hình chỉ là đám đông đứng yên; “hai trăm người” trông như khoảng 35."
+    },
+    {
+      "t": 166.5,
+      "level": "nhẹ",
+      "what": "Musa thì thầm nhưng bàn tay đặt trước mắt và mũi kỵ sĩ thay vì ở tai."
+    },
+    {
+      "t": 507.0,
+      "level": "nhẹ",
+      "what": "Dòng chữ “The ninth night” nằm đè lên những người đang ngủ, khó đọc; các dòng chữ địa điểm nhỏ trên điện thoại."
+    },
+    {
+      "t": 22.0,
+      "level": "nhẹ",
+      "what": "Tên phim đè ngang người Musa, chữ mảnh trên nền sáng nên tương phản kém."
+    },
+    {
+      "t": 588.0,
+      "level": "nhẹ",
+      "what": "Miệng Omar há đứng yên khoảng 585–591 s. Tariq gần như lúc nào cũng dính cặp giấy da vào ngực, kể cả khi bò tìm nước và khi ngủ."
+    },
+    {
+      "t": 333.0,
+      "level": "nhẹ",
+      "what": "Lớp cồn cát giữa bị cắt thành cạnh thẳng đứng như bức tường (thấy ở 170–300, 334–338, 653, 832 s)."
+    },
+    {
+      "t": 845.0,
+      "level": "nhẹ",
+      "what": "Thương nhân năm sau đội mũ nhọn đỏ vành trắng, mặc áo xanh cài khuy, lạc lõng với đoàn buôn Sahara; Omar mặc áo khoác tối có cổ và khuy."
+    },
+    {
+      "t": 396.0,
+      "level": "nhẹ",
+      "what": "Bảng sổ sách bằng gỗ to như biển hiệu cắm trên cát, không giống đồ ghi sổ của đoàn buôn thế kỷ 14."
+    }
+  ],
+  "method": "Tự tính sha256 của MP4. Đọc hết SRT (251 dòng), rubric, tệp json và ảnh bìa. Xem toàn phim bằng bảng khung hình cách nhau 5 giây (không phát liên tục), rồi xem dày hơn và ở cỡ gốc tại các chỗ đáng ngờ; thời điểm lấy từ bảng 5 giây có thể lệch khoảng 2,5 giây, hai lỗi chặn đã được kiểm lại bằng khung hình trích đúng thời điểm. KHÔNG nghe được âm thanh: mục am và phần giọng chấm từ số đo trong EN-MED-05.technical.json (LUFS -15,0; đỉnh thật -1,7 dBTP; lời trên nhạc trung vị 17,6 dB, thấp nhất 13,9 dB; CER trung bình 0,006; khớp môi 129/132 câu trong 2 khung) và từ SRT, nên cảm xúc giọng và chất lượng nhạc chưa được xác nhận. Không đọc kịch bản, mã nguồn, lịch sử git hay bản chấm khác. Tổng điểm trên 70 nhưng có 2 lỗi chặn nên phim KHÔNG đạt theo rubric."
+}
