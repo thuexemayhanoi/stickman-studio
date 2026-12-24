@@ -722,7 +722,7 @@ def film():
                           ('The gap', 'S18'), ('The line of men', 'S20'), ('That one stays', 'S25')])
 
 
-THUMB = dict(scene='S9', at=14.5, text='NO FLAGS|JUST|LAUNDRY', side='left', zoom=1.25, dx=170, dy=40)
+THUMB = dict(scene='S9', at=14.5, text='NO FLAGS|JUST|LAUNDRY', side='left', zoom=1.25, dx=280, dy=40)
 SEO = dict(
     title='White Flags Meant Death in 1945, So They Did the Laundry',
     alt_titles=['Washing Day | A World War 2 Story', '312 White Sheets: How a German Village Said It Without a Flag'],
