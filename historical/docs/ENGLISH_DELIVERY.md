@@ -42,5 +42,5 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 40 | WW2-11 | Why Liverpool's Chinese Sailors Vanished in 1946 / The Broken Chair | 13:44 | 17/17 | `dadbda725852e1ed…` | 2026-12-24 | 2026-12-24 |
 | 40 | WW1-08 | 14 Fairy Tales Recorded in a WW1 Camp. They Weren't Fairy Tales. | 13:27 | 17/17 | `013c2a01f533c0c0…` | 2026-12-24 | 2026-12-24 |
 | 40 | WW2-12 | The Upside-Down Newspaper: Brazil's Forgotten WW2 Rubber Soldiers | 13:58 | 17/17 | `454061115bd2f1d6…` | 2026-12-24 | 2026-12-24 |
-| 40 | MED-05 | A Blind Guide, a Salt Caravan and Ten Nights Without Water (1352) | 14:09 | 17/17 | `5cb9a3feb18bc9db…` | 2026-12-24 | 2026-12-24 |
 | 40 | WW1-03 | 13 Women Carried a Sealed Box to War. One Looked Inside | 13:12 | 17/17 | `c8527fd18eb891ac…` | 2026-12-24 | 2026-12-24 |
+| 40 | MED-05 | A Blind Guide, a Salt Caravan and Ten Nights Without Water (1352) | 14:10 | 17/17 | `0c85ad73c28d79a7…` | 2026-12-24 | 2026-12-24 |

@@ -1,6 +1,6 @@
 {
  "film": "EN-MED-05",
- "mp4_sha256": "5cb9a3feb18bc9db84cc6969035b1180bdcc8dfa15516e43adcf8930b73ab006",
+ "mp4_sha256": "0c85ad73c28d79a7f408652ea49d22b1fe1b0a937d5cb0fe3f799ea29022ae5d",
  "passed": 17,
  "total": 17,
  "ok": true,
@@ -24,12 +24,12 @@
   "mọi mã tài sản có biên nhận kiểm": true
  },
  "info": {
-  "duration": 849.458,
-  "planned": 849.458,
-  "frames": 20387,
-  "planned_frames": 20387,
-  "bitrate_mbps": 2.04,
-  "bytes": 216696014,
+  "duration": 850.5,
+  "planned": 850.5,
+  "frames": 20412,
+  "planned_frames": 20412,
+  "bitrate_mbps": 2.05,
+  "bytes": 218020188,
   "video": "h264 1920x1080 24/1 yuv420p bt709",
   "audio": "aac 48000 2ch",
   "black": [],
@@ -53,7 +53,7 @@
     "min": 13.9,
     "phrases": 31
    },
-   "stem_sum_error_db": -127.0,
+   "stem_sum_error_db": -125.0,
    "quiet": [],
    "warnings": []
   },
@@ -61,7 +61,7 @@
   "srt_cues": 251,
   "text_clash": [],
   "dialogue": {
-   "lines": 176,
+   "lines": 177,
    "cer_mean": 0.006,
    "doubtful": []
   },
@@ -121,9 +121,9 @@
     "psnr": {
      "-3": 28.6,
      "-1": 31.9,
-     "0": 36.0,
-     "1": 31.6,
-     "3": 27.6
+     "0": 36.1,
+     "1": 31.7,
+     "3": 27.7
     },
     "ok": true
    },
@@ -153,22 +153,22 @@
    },
    {
     "line": "S18.01.0",
-    "t": 548.333,
+    "t": 549.375,
     "psnr": {
-     "-3": 30.1,
-     "-1": 35.7,
-     "0": 37.9,
-     "1": 35.8,
-     "3": 31.3
+     "-3": 28.6,
+     "-1": 35.2,
+     "0": 38.5,
+     "1": 35.4,
+     "3": 30.1
     },
     "ok": true
    },
    {
     "line": "S23.02.0",
-    "t": 701.042,
+    "t": 702.083,
     "psnr": {
      "-3": 27.7,
-     "-1": 32.8,
+     "-1": 32.9,
      "0": 37.2,
      "1": 32.4,
      "3": 25.5
@@ -180,6 +180,7 @@
    "HC-BG-056",
    "HC-BG-057",
    "HC-BG-058",
+   "HC-BG-920",
    "HC-CAM-001",
    "HC-CAM-002",
    "HC-CAM-003",
@@ -240,12 +241,13 @@
    "HC-MUS-064",
    "HC-MUS-075",
    "HC-PRP-002",
-   "HC-PRP-012",
    "HC-PRP-061",
    "HC-PRP-062",
    "HC-PRP-909",
-   "HC-PRP-910",
    "HC-PRP-922",
+   "HC-PRP-923",
+   "HC-PRP-924",
+   "HC-PRP-925",
    "HC-SFX-008",
    "HC-SFX-028",
    "HC-SFX-039",
@@ -272,7 +274,8 @@
    "HC-SFX-158",
    "HC-VFX-039",
    "HC-VFX-076",
-   "HC-VFX-109"
+   "HC-VFX-109",
+   "HC-VFX-922"
   ],
   "assets_without_receipt": []
  },
