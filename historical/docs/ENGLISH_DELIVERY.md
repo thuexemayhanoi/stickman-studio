@@ -43,3 +43,4 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 37 | WW2-12 | The Upside-Down Newspaper: Brazil's Forgotten WW2 Rubber Soldiers | 13:58 | 17/17 | `58923744fdad2db6…` | 2026-12-24 | 2026-12-24 |
 | 38 | WW3-05 | She Invented a Kind Stranger. Then He Got Off the Ferry / WW3 Fiction | 13:57 | 17/17 | `0a01b06a9d28ef35…` | 2026-12-24 | 2026-12-24 |
 | 39 | WW2-08 | They Hid Everything From the Nazis. One Page Was a Lie. Warsaw, 1950 | 14:56 | 17/17 | `1cc2acc04f162094…` | 2026-12-24 | 2026-12-24 |
+| 40 | WW3-04 | The Children's Train That Was Never Allowed to Stop / WW3 Fiction | 14:14 | 17/17 | `9f9bc73d51fa6c88…` | 2026-12-24 | 2026-12-24 |

@@ -195,7 +195,7 @@ def window_view(g, dur=8., season='summer', who=(), v=400., bridge=False, gap_at
                     if sign and i == 0:
                         plank(g, -262, -178, sign)
         if bridge:
-            P, vb = 380., 520.
+            P, vb = 380., 300.                                           # slow enough that the bars do not flicker
             n0 = int(gap_at * vb // P)
             for i in range(-2, 9):
                 k = i + int(t * vb // P)
@@ -734,7 +734,7 @@ def s3():
     s.who('WREN', KID, 850, 1, SEAT, V['WREN'], y=890).who('TOBY', KID, 1070, -1, SEAT, V['TOBY'], y=890)
     s.amb('HC-SFX-054', -14, t0='S1', t1='S3').music(LULL, -5, fade_in=1.5, fade_out=2.)
     s.tell("Nell was ten. When she didn't want to think, she counted things. That day, she counted bridges.", 'MS', on='WREN', do=[(0, 'WREN', 'look', (960, 420))])
-    window(s, 1, bridge=True, gap_at=3.6, kids=(560, 760))
+    window(s, 1, bridge=True, gap_at=4.6, kids=(560, 760))
     s.shot('WS', **FULL, lines=[('KE', 'The first one had three arches, and one bar missing in the middle.', dict(wait=.6))], sfx=[(0, 'HC-SFX-099', -4, 0, 5.)], post=.8)
     s.talk(('WREN', 'One.', dict(emo='calm', frame='CU', act='write')), ('TOBY', "What's it called?", dict(emo='calm', to='WREN', frame='MCU')), ('WREN', 'Gap-Tooth Bridge.', dict(emo='smile', to='TOBY', frame='MCU')), wide=None, over=False)
     window(s, 5, season='summer', who=((HAT, 2.2, None, 'HC-MOT-052'),), kids=(560, 760))
