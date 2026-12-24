@@ -122,7 +122,7 @@ def entries(cue_sheet, base=Path('.')):
     for i, q in enumerate(out):                             # nói nhanh, sát câu sau: cho phụ đề hiện sớm lên một chút, thiếu nữa thì câu sau hiện muộn lại
         lack = len(q[2]) / CPS - (q[1] - q[0])
         if lack > 0:
-            q[0] = max(q[0] - min(lack, .35), out[i - 1][1] + GAP if i else 0.)
+            q[0] = max(q[0] - min(lack, .42), out[i - 1][1] + GAP if i else 0.)
             lack = len(q[2]) / CPS - (q[1] - q[0])
             if lack > 0 and i + 1 < len(out):
                 n = out[i + 1]
