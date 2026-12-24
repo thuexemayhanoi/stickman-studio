@@ -1,0 +1,111 @@
+{
+ "film": "WW1-08",
+ "mp4_sha256": "377f9ccc9ac8c7a2facb537bd663fcb200c8f1f80bef16b43210c6218e23c32a",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 15,
+  "dien_xuat": 9,
+  "nhan_vat": 7,
+  "boi_canh": 11,
+  "dien_thoai": 6,
+  "loi": 8,
+  "am": 8,
+  "lich_su": 6
+ },
+ "total": 70,
+ "blockers": [],
+ "findings": [
+  {
+   "t": 382,
+   "level": "nặng",
+   "what": "Cảnh then chốt chỉ kể, không cho thấy: lời nói Elsa lấy ra 12 thẻ có dấu thập, đọc tên làng rồi vẽ con vật nhỏ ở góc từng thẻ (381–407 s), nhưng trên hình bàn trống, hai tay cô chìa ra không cầm gì, không có thẻ, bút hay hình vẽ."
+  },
+  {
+   "t": 557.8,
+   "level": "nặng",
+   "what": "Cú lật của phim không có hình: lời nói mở hộp thẻ cũ, 12 thẻ có dấu thập và hình con vật (557–578 s), nhưng chỉ thấy toàn cảnh hai người đứng yên và cái hộp đóng nắp. Người xem không bao giờ thấy thẻ có dấu thập hay con dê bị nhắc tới."
+  },
+  {
+   "t": 315.5,
+   "level": "nặng",
+   "what": "Sĩ quan từ Berlin (315–340 s) đội mũ lưỡi trai thợ thuyền, áo xám trơn, da nâu cùng tông với tù binh, không quân phục hay phù hiệu. Dễ nhầm là tù binh hoặc công nhân, trong khi lính gác ở 160 s lại có mũ và áo lính đúng kiểu."
+  },
+  {
+   "t": 609,
+   "level": "vừa",
+   "what": "Khăn quàng che miệng Bimal đúng lúc nói: 609–613 s và 623–626 s miệng gần như khuất hẳn, 183–188 s chỉ hở một phần. Khẩu hình không đọc được; ở 612 s đầu cúi làm mặt trượt ra bên cạnh khăn, trông méo."
+  },
+  {
+   "t": 294,
+   "level": "vừa",
+   "what": "Mặt Otto vẽ sai lớp khi quay trái (294–313 s, lặp lại ở khoảng 520 s): mảng tóc trắng bên kia đè lên mắt xa, chỉ còn vệt xám, trông như bị che mất một mắt ngay ở cận cảnh."
+  },
+  {
+   "t": 452,
+   "level": "vừa",
+   "what": "Cao trào cảm xúc (hơi thở cuối của Bimal, 452–458 s, và Harka nghe đĩa, gật, cau mày, cười, 459–467 s) đều quay toàn cảnh, mặt rất nhỏ; không thấy rõ nét cau mày hay nụ cười mà lời kể tả."
+  },
+  {
+   "t": 728,
+   "level": "vừa",
+   "what": "Cảnh làng 2015: lời nói Maya mang loa nhỏ lên và một cụ già bỏ mũ, cầm rất lâu (728–759 s), nhưng không có cái loa nào, không ai bỏ mũ; cả đám đứng thành hàng, lũ trẻ cũng không chơi."
+  },
+  {
+   "t": 734,
+   "level": "vừa",
+   "what": "Dân làng núi Himalaya là bộ nhân vật phố thị: hai người đội mũ bảo hiểm xe máy đỏ, một người đeo thùng giao hàng xanh, người áo khoác trắng, đứng xếp hàng. Không hợp ngôi làng nhỏ trong chuyện."
+  },
+  {
+   "t": 72,
+   "level": "vừa",
+   "what": "Gần như mọi nhân vật dùng chung một tư thế: một tay đặt ở thắt lưng, một tay chìa thấp xòe ngón (Kranz 72 s, Harka 156 s, Elsa 300 s, Maya 576 s, 746 s). Tay ít khi khớp nội dung câu; ở bàn, Elsa và sĩ quan cùng chìa hai tay trống."
+  },
+  {
+   "t": 0,
+   "level": "vừa",
+   "what": "11 giây mở đầu là một toàn cảnh gần như đứng yên, mặt rất nhỏ ở khung 640 px. Kiểu toàn cảnh này lặp lại nhiều (18–35 s, 116–122 s, 556–565 s)."
+  },
+  {
+   "t": 4.6,
+   "level": "vừa",
+   "what": "Lời nhấn mạnh trên từng nhãn có gõ hai chữ Fairy tale, và 517–521 s Elsa gõ nhãn, nhưng cả phim không có hình nhãn nào đọc được chữ đó; không thấy máy chữ, cũng không thấy cô chấm bút chì ở 528 s."
+  },
+  {
+   "t": 772,
+   "level": "vừa",
+   "what": "Lời nói ông Weber viết thêm một thẻ cho Elsa và vẽ con chim sẻ ở góc (769–778 s), trên hình ông vẫn ôm hộp đứng yên. Hình ảnh khép phim quan trọng nhất bị bỏ lỡ."
+  },
+  {
+   "t": 425.5,
+   "level": "vừa",
+   "what": "Cận cảnh tay viết mặc tay áo nâu, trong khi Elsa ngay trước đó mặc váy xanh đậm và bao tay áo đen: sai liên tục trang phục."
+  },
+  {
+   "t": 15,
+   "level": "nhẹ",
+   "what": "Con cáo trên đĩa có cái đuôi rất to, trong khi chuyện nói cáo đã mất đuôi (185 s, 326 s)."
+  },
+  {
+   "t": 260,
+   "level": "nhẹ",
+   "what": "Phòng Elsa ở Đức 1916 có xâu ớt đỏ, bếp lò đất đặt nồi và tường bong gạch: giống bếp vùng khác hơn là phòng ở Berlin."
+  },
+  {
+   "t": 415,
+   "level": "nhẹ",
+   "what": "Thư báo tin mất tích được vẽ như cuốn sổ hoặc tờ báo mở đôi có nhiều cột, không giống thư quân đội một trang."
+  },
+  {
+   "t": 600,
+   "level": "nhẹ",
+   "what": "Hai vũng nước xanh đậm nằm lệch dưới chân Harka và Bimal trong cảnh đêm, dễ tưởng là bóng đổ của người đang lơ lửng. Đã đối chiếu cảnh ngày 734 s: là vũng nước, chân vẫn chạm đất."
+  },
+  {
+   "t": 612,
+   "level": "nhẹ",
+   "what": "Một vạch cam nhỏ thò ra ngoài ngực áo Bimal (608–628 s), do đường chỉ áo vẽ lố khỏi thân."
+  }
+ ],
+ "method": "Đọc trọn SRT, xem ảnh lấy mẫu toàn phim (1 khung mỗi 4 giây, 640 px mỗi khung), rồi trích dày hơn quanh các chỗ nghi ngờ (0,5–2 giây một khung) và xem một số khung ở 960–1280 px; xem ảnh bìa và tệp mô tả. Không xem phát liên tục nên chuyển động giữa các khung mẫu chưa được kiểm hết. Tác nhân không nghe được: mục âm và phần giọng của mục lời chấm theo số đo máy (−15,0 LUFS, đỉnh −1,7 dBTP, lời cao hơn nhạc trung vị 18 dB, thấp nhất 14 dB, CER trung bình 0,005, khẩu hình 88/89 câu trong ±2 khung) và SRT; độ hợp của nhạc, tiếng động và sự phân biệt giọng chưa được xác nhận bằng tai. Mục lịch sử chấm theo hiểu biết chung, không tra lại nguồn. Đã soát danh sách lỗi chặn: chữ trên hình đọc được đều đúng chính tả; không thấy máu me hay hướng dẫn vũ khí; WW3 không áp dụng. Hai chỗ sát lỗi 'mặt biến mất' (khăn che miệng Bimal, tóc đè mắt Otto) xếp mức vừa vì khuôn mặt vẫn còn trên hình."
+}

@@ -1,10 +1,12 @@
 """Fourteen Fairy Tales. English film from historical/films/WW1-08.film.txt."""
+from .. import tales as T
 from ..kit import PULL, PUSH, SLIDE, Sc, film as make
 
 MAYA, WEBER, ELSA, KRANZ, HARKA, BIMAL, OTTO, GUARD, BROTHER, MAJOR = (f'HC-CHR-{n:03d}' for n in (139, 106, 105, 5, 104, 9, 124, 136, 10, 148))
+BIMAL, OTTO, MAJOR = T.COLD, T.STOKER, T.CAPTAIN
 V = dict(MAYA='EN-17', WEBER='EN-14', ELSA='EN-20', KRANZ='EN-10', HARKA='EN-03', BIMAL='EN-02', OTTO='EN-12', GUARD='EN-07', MAJOR='EN-08', OLDMAN='EN-16', GRANNY='EN-27')
 PRISONERS = ['HC-CHR-092', 'HC-CHR-126', 'HC-CHR-008', 'HC-CHR-001']
-HILLFOLK = [f'HC-CHR-{n:03d}' for n in (40, 36, 43, 37, 42, 41)]      # 2015: jackets, jumpers and scarves
+HILLFOLK = [f'HC-CHR-{n:03d}' for n in (40, 36, 43, 37, 38)]      # 2015: jackets, jumpers and scarves
 DISC, CARDS, FRAME, SLIPS, LAMP = 'HC-VFX-048', 'HC-PRP-085', 'HC-PRP-090', 'HC-PRP-083', 'HC-PRP-157'
 NEEDLE, TYPE, WIND, SNOW, BREATH, COUGH, CLOCK, BELLS, PENCIL, PAGE, CLOTH, ROOM, RAIN, TRAIN, BIRDS, NIGHT, HEATER = (
     f'HC-SFX-{n:03d}' for n in (84, 142, 118, 119, 61, 157, 20, 17, 145, 124, 40, 179, 103, 33, 112, 21, 173))
@@ -238,7 +240,9 @@ def s13():
     s.shot('MCU', on='ELSA', lines=[('ELSA', 'Cotton Tree. Two Rivers. Steep Bank.', dict(tone='quiet', wait=.8)), ('ELSA', 'Oh.', dict(tone='quiet', wait=1.4))],
            do=[(0, 'ELSA', 'look', (960, 790)), ('L1-.6', 'ELSA', 'emo', 'HC-MOT-055')], post=1.8)
     s.shot('WS', cam=PULL, lines=[('KE', 'She put the cards back exactly as she had found them. Then she took her pencil, and drew something small in the corner of each one.', dict(wait=.5))], post=1.4)
-    s.amb(HEATER, -8).amb(PENCIL, -7, t0='S2+4')
+    s.vfx(T.ROLL, screen=True, z=90, t0=3.6, t1='S1', draw=False)
+    s.vfx(T.ROLL, screen=True, z=90, t0='S2+4.2', t1='E', draw=.5)
+    s.amb(HEATER, -8).amb(PENCIL, -7, t0='S2+4.6')
     s.music(NEAR, -4, t0='S1')
     return s
 
@@ -252,7 +256,7 @@ def s14():
     s.shot('MCU', on='ELSA', lines=[('ELSA', 'Missing.', dict(tone='quiet', wait=.8)), ('ELSA', 'One word. They could not even spare him an animal.', dict(tone='quiet', wait=1.))],
            do=[(-.05, 'ELSA', 'hold', {'n': 'HC-PRP-002'}, dict(fade=.01)), ('L0e', 'ELSA', 'emo', 'HC-MOT-055')], post=1.8)
     s.shot('MS', on='ELSA', lines=[('KE', 'So she took a sheet of paper and gave him one herself.', dict(wait=.4))], post=5.2)
-    s.vfx('HC-VFX-019', screen=True, z=90, t0='S2+3.6', t1='E', giay='thu', tay='gam', cho=.3, size=100, c='#2a1a14', speed=17, lines=['Once upon a time', 'there was a sparrow', 'in Linden Street.'])
+    s.vfx('HC-VFX-019', screen=True, z=90, t0='S2+3.6', t1='E', giay='thu', tay='duyet', cho=.3, size=100, c='#2a1a14', speed=17, lines=['Once upon a time', 'there was a sparrow', 'in Linden Street.'])
     s.amb(BELLS, -8, t1='S1').amb(PENCIL, -8, t0='S2+3.6')
     return s
 
@@ -336,6 +340,8 @@ def s20():
            ('MAYA', 'They were calling the roll, Mr Weber. Every animal is a man who died.', dict(emo='tears', tone='quiet', wait=.8, frame='CU', post=1.8)),
            ('WEBER', 'Then why on earth did she write fairy tale on it?', dict(emo='worried', wait=.6)),
            ('MAYA', 'Would you have destroyed a fairy tale?', dict(emo='tender', wait=.7, post=1.6)), wide=None, every=9)
+    s.vfx(T.ROLL, screen=True, z=90, t0=3.4, t1='S1')
+    s.vfx(T.SOLO, screen=True, z=90, t0='S2', t1='S2+4.6')
     s.amb(PAGE, -9, t1='S1').amb(ROOM, -10)
     return s
 
@@ -420,11 +426,12 @@ def s26():
     s.who('MAYA', MAYA, 1190, -1, 'stand', V['MAYA'])
     s.talk(('WEBER', 'I have to write a new label. What do I put?', dict(emo='calm', wait=.4)),
            ('MAYA', 'Fairy tales. Leave it the way it is.', dict(emo='smile', wait=.6, post=.6)), wide='WS', every=9)
-    s.shot('MS', on='WEBER', lines=[('KE', 'He made one more card, for somebody who had never had one. Elsa, typist, Wünsdorf. In the corner he drew a sparrow.', dict(wait=.4, say='He made one more card, for somebody who had never had one. Elsa, typist, Vuensdorf. In the corner he drew a sparrow.'))], post=.8)
+    s.shot('MS', on='WEBER', lines=[('KE', 'He made one more card, for somebody who had never had one. Elsa, typist, Wünsdorf. In the corner he drew a sparrow.', dict(wait=.4, say='He made one more card, for somebody who had never had one. Elsa, typist, Vuensdorf. In the corner he drew a sparrow.'))], post=1.8)
     s.talk(('MAYA', 'Why a sparrow?', dict(emo='doubt', wait=.5)),
            ('WEBER', 'There was one sheet of paper left in her desk. Once upon a time there was a sparrow in Linden Street. Nobody ever knew what it meant.', dict(emo='tender', wait=.6, post=1.2)),
            ('MAYA', 'Now you do.', dict(emo='tears', tone='quiet', wait=.9, frame='CU', post=1.8)), wide=None, every=9)
     s.shot('WS', cam=PULL, dur=11.)
+    s.vfx(T.SOLO, screen=True, z=90, t0='S2+3.6', t1='S3', title='Wünsdorf', lines=('Elsa', 'Typist'), kind='sparrow', cross=False, draw=3.6)
     s.text('THE END', 'E-7', 'E', y=985, size=88, spacing=8, plate=.6)
     s.text('Fictional characters, real history. AI-generated voices.', 'E-6.6', 'E', y=1045, size=44, c='#efe2c8')
     s.amb(ROOM, -9).amb(PENCIL, -9, t0='S2', t1='S3')
