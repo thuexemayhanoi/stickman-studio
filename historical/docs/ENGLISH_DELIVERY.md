@@ -18,3 +18,4 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 12 | WW2-03 | She Gave Tours of a Museum With No Paintings. Leningrad, 1942. | 13:12 | 17/17 | `a816ddecd286fb60…` | 2026-12-24 | 2026-12-24 |
 | 13 | WW3-02 | She Erased Her Own Village From the Map to Save It | 13:43 | 17/17 | `cdb5055ef3cd2594…` | 2026-12-24 | 2026-12-24 |
 | 14 | CQ-03 | A Soldier Looked at His Mother's Stitches and Said Nothing | 12:51 | 17/17 | `4ee3a805a3b8155b…` | 2026-12-24 | 2026-12-24 |
+| 15 | WW1-04 | The Poem on This WW1 Vase Hid a Secret for 56 Years | 13:13 | 17/17 | `ba705fbfe56ab0fe…` | 2026-12-24 | 2026-12-24 |
