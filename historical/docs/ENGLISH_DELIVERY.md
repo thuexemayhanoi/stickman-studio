@@ -16,7 +16,6 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 15 | WW1-04 | The Poem on This WW1 Vase Hid a Secret for 56 Years | 13:13 | 17/17 | `ba705fbfe56ab0fe…` | 2026-12-24 | 2026-12-24 |
 | 16 | WW2-10 | White Flags Meant Death in 1945, So They Did the Laundry | 13:22 | 17/17 | `23c86c96b9521f55…` | 2026-12-24 | 2026-12-24 |
 | 17 | WW1-05 | They Queued All Winter at a Shop That Sold Nothing (WW1) | 13:28 | 17/17 | `00f6697f49e6fcb8…` | 2026-12-24 | 2026-12-24 |
-| 18 | MED-04 | He Could Not Read. He Had One Night to Save the Books of Baghdad | 14:34 | 17/17 | `adec8cdd52c75eea…` | 2026-12-24 | 2026-12-24 |
 | 19 | WW2-04 | A Paper Hand Crossed the Pacific in 1945. One Woman Knew Whose. | 14:02 | 17/17 | `d7b63ecc6c57eb97…` | 2026-12-24 | 2026-12-24 |
 | 23 | WW2-05 | Two Families, One Room, One Curtain. Who Was Cutting It? Shanghai, WW2 | 13:39 | 17/17 | `42f2faa6c4b22522…` | 2026-12-24 | 2026-12-24 |
 | 24 | WW1-06 | He Had to Keep His Own Sister Out for Ten Nights (Samoa 1918) | 13:44 | 17/17 | `28e5e5b06f32020d…` | 2026-12-24 | 2026-12-24 |
@@ -26,7 +25,6 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 28 | MED-06 | Why Did They Seal 50,000 Papers in a Cave? Three Answers | 13:26 | 17/17 | `f0a0086fd964488e…` | 2026-12-24 | 2026-12-24 |
 | 29 | CQ-06 | Two Soldiers Went to Court. Neither of Them Wanted to Win | 13:02 | 17/17 | `5685496d833537e8…` | 2026-12-24 | 2026-12-24 |
 | 30 | MED-07 | A 900-Year-Old Love Letter, Torn Up and Thrown in the Mud | 13:35 | 17/17 | `050788715c5436fb…` | 2026-12-24 | 2026-12-24 |
-| 31 | WW1-08 | 14 Fairy Tales Recorded in a WW1 Camp. They Weren't Fairy Tales. | 13:26 | 17/17 | `a54e9b320a9101f8…` | 2026-12-24 | 2026-12-24 |
 | 32 | WW2-11 | Why Liverpool's Chinese Sailors Vanished in 1946 / The Broken Chair | 13:44 | 17/17 | `37bb8b078a6489ab…` | 2026-12-24 | 2026-12-24 |
 | 33 | MED-08 | The Medieval Leper House Where Nobody Was Actually Sick | 13:38 | 17/17 | `6245e46beaf90788…` | 2026-12-24 | 2026-12-24 |
 | 34 | CQ-07 | They Waited 18 Days for an Army. Nobody Asked Why It Never Came | 13:03 | 17/17 | `3026f8ddb71fcc3e…` | 2026-12-24 | 2026-12-24 |
@@ -44,3 +42,5 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 40 | CQ-03 | A Soldier Looked at His Mother's Stitches and Said Nothing | 12:51 | 17/17 | `90ceea79e6345f0c…` | 2026-12-24 | 2026-12-24 |
 | 40 | MED-02 | The Enemy Broke Into Her House and Washed the Dishes (Vietnam, 1258) | 13:18 | 17/17 | `f5c7a5bc7e988d95…` | 2026-12-24 | 2026-12-24 |
 | 40 | WW2-01 | She Fed Everyone on the Road. But Never From Sack Twelve. | 14:34 | 17/17 | `10015202b5f37871…` | 2026-12-24 | 2026-12-24 |
+| 40 | WW1-08 | 14 Fairy Tales Recorded in a WW1 Camp. They Weren't Fairy Tales. | 13:26 | 17/17 | `377f9ccc9ac8c7a2…` | 2026-12-24 | 2026-12-24 |
+| 40 | MED-04 | He Could Not Read. He Had One Night to Save the Books of Baghdad | 14:34 | 17/17 | `25823be0f377328a…` | 2026-12-24 | 2026-12-24 |
