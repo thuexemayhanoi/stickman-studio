@@ -15,3 +15,4 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 9 | CQ-02 | 65 Bells Were Buried With Him. One Did Not Belong. | 13:17 | 17/17 | `41eb95ecdb1055ef…` | 2026-12-24 | 2026-12-24 |
 | 10 | WW2-09 | An Elephant Hid on This Street During the Belfast Blitz | 13:13 | 17/17 | `0bf79fb743b30f3d…` | 2026-12-24 | 2026-12-24 |
 | 11 | MED-03 | The Blind Musician Who Played for Ghosts Every Night (Japan, 1355) | 13:14 | 17/17 | `80503ed299237223…` | 2026-12-24 | 2026-12-24 |
+| 12 | WW2-03 | She Gave Tours of a Museum With No Paintings. Leningrad, 1942. | 13:12 | 17/17 | `a816ddecd286fb60…` | 2026-12-24 | 2026-12-24 |

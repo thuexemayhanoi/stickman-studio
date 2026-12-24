@@ -15,7 +15,7 @@ from functools import lru_cache
 import skia
 
 from ..core import registry
-from ..core.stage import HGT, Renderer, W
+from ..core.stage import FPS, HGT, Renderer, W
 from ..matrix import filmfmt
 from ..pipeline import film as F
 from ..pipeline.build import OUT, build
@@ -73,6 +73,20 @@ def preview(name, path):
     thumbnail(F.Timeline(film, voices(film, OUT / film.id)[0]), module(name).THUMB, path)
 
 
+def settled(film, tl, q):
+    """The thumbnail moment was picked with estimated line lengths: find the same shot, and the same place in it, with the real voices."""
+    from ..pipeline.rehearse import voices
+    plan = F.Timeline(film, voices(film, OUT / 'none yet')[0])
+    i = next(i for i, c in enumerate(tl.comps) if c.d['id'] == q['scene'])
+    a, b, t = plan.comps[i], tl.comps[i], q['at']
+    n = max(k for k, sh in enumerate(a.shots) if sh['t0'] <= t)
+
+    def span(c):
+        return c.shots[n]['t0'], (c.shots[n + 1]['t0'] if n + 1 < len(c.shots) else c.dur)
+    (p0, p1), (r0, r1) = span(a), span(b)
+    return dict(q, at=round(r0 + min(1., (t - p0) / (p1 - p0)) * (r1 - r0 - 1 / FPS), 3))
+
+
 def clock(t):
     t = int(t)
     return f'{t // 3600}:{t // 60 % 60:02d}:{t % 60:02d}' if t >= 3600 else f'{t // 60}:{t % 60:02d}'
@@ -90,7 +104,7 @@ def pack(name):
         video.unlink(missing_ok=True)
         video.hardlink_to(folder / f'{vid}.mp4')
     shutil.copyfile(folder / f'{vid}.srt', sub)
-    thumbnail(tl, m.THUMB, pic)
+    thumbnail(tl, settled(film, tl, m.THUMB), pic)
     script, seo = filmfmt.parse(filmfmt.FILMS / f'{name}.film.txt'), m.SEO
     ids = [c.d['id'] for c in tl.comps]
     chapters = [dict(time=clock(0 if n == 0 else tl.starts[ids.index(s)]), title=t) for n, (t, s) in enumerate(film.marks)]
