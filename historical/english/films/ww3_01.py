@@ -9,7 +9,7 @@ from ..kit import CRANE_UP, PULL, PUSH, SLIDE, Sc, film as make
 from ...trials.blocking import tay
 
 
-@asset('HC-PRP-881', 'House rules on a chalk board', era='WW3', basis='chalk board on two legs, drawn for this film', w=330, h=440)
+@asset('HC-PRP-911', 'House rules on a chalk board', era='WW3', basis='chalk board on two legs, drawn for this film', w=330, h=440)
 def rules(g):
     for x in (-120, 120):
         contact(g, x, 0, 40, 6, .3)
@@ -22,7 +22,7 @@ def rules(g):
         g.text(q, -116, -322 + i * 52, 33, '#eef0e6', .92, align='left')
 
 
-@asset('HC-PRP-882', 'Bricked-up tunnel with a steel door', era='WW3', basis='brick wall across a tunnel with a small service door, drawn for this film', w=2400, h=1000)
+@asset('HC-PRP-912', 'Bricked-up tunnel with a steel door', era='WW3', basis='brick wall across a tunnel with a small service door, drawn for this film', w=2400, h=1000)
 def wall(g, mo=0., sang=0.):
     """Origin on the sill, in the middle of the door. mo: 0 shut, 1 open. sang: light from the other side."""
     W, H = 216, 452
@@ -45,13 +45,13 @@ def wall(g, mo=0., sang=0.):
         g.ellipse(W / 2 - 39, -216, 5, 5, '#1a1611', outline=False)
 
 
-@asset('HC-PRP-884', 'Glare of many hand lamps', era='WW3', basis='soft light, drawn for this film', w=1700, h=1000)
+@asset('HC-PRP-914', 'Glare of many hand lamps', era='WW3', basis='soft light, drawn for this film', w=1700, h=1000)
 def glare(g, a=1.):
     for x, y, r, k in ((0, -230, 620, .55), (-40, -250, 260, .8), (50, -210, 200, .8), (-10, -300, 150, .9), (30, -150, 130, .9)):
         warm(g, x, y, r, '#fff0c8', k * a, 1., .35)
 
 
-@asset('HC-PRP-883', 'Lettering of a station sign', era='WW3', basis='invented name, drawn for this film', w=290, h=100)
+@asset('HC-PRP-913', 'Lettering of a station sign', era='WW3', basis='invented name, drawn for this film', w=290, h=100)
 def sign_name(g):
     g.text('OSTREY', 0, 14, 41, '#2b3a40', .95, align='center')
 
@@ -151,7 +151,7 @@ def s2():
 
 def s3():
     s = Sc('S3', 'House rules', 'HC-BG-027', 'trung_tinh', 'station')
-    s.prop('HC-PRP-881', 1400, 900, z=-10)
+    s.prop('HC-PRP-911', 1400, 900, z=-10)
     s.who('MARTA', MARTA, 1090, 1, 'stand', V['MARTA'])
     s.who('BARROW', BARROW, 760, -1, 'formal', V['BARROW'])
     s.who('MIDGE', MIDGE, 540, 1, 'queue', V['MIDGE'], z=6, hold={'n': 'HC-PRP-035'})
@@ -418,7 +418,7 @@ def s20():
 
 def s21():
     s = kai('S21', 'Since the first sentence', sign=True)
-    s.prop('HC-PRP-883', 1152, 378, z=-190, depth=.725)
+    s.prop('HC-PRP-913', 1152, 378, z=-190, depth=.725)
     s.prop(PARROT, 1330, 905, z=-10, noi=0.)
     s.shot('WS', cam=PUSH, lines=[('WREN', 'How long have you known?', dict(LINE, wait=1.2, tone='quiet')), ('KAI', 'Since your first sentence.', dict(wait=.9))], do=[(0, 'KAI', 'emo', 'HC-MOT-054')], post=.5)
     s.shot('MCU', on='KAI', dx=-90, lines=[('KAI', 'You said, Station Nine. Our stations don\'t have numbers.', dict(wait=.4))], do=[(0, 'KAI', 'emo', 'HC-MOT-061')], post=.2)
@@ -460,14 +460,14 @@ def s23():
 def tunnel(id, title, mo=0., sang=0., build=True):
     s = Sc(id, title, 'HC-BG-021', 'ww3_phong_day', 'hall', bg_opts=dict(den=False))
     if build:
-        s.prop('HC-PRP-882', 1060, 872, z=-700, mo=mo, sang=sang)
+        s.prop('HC-PRP-912', 1060, 872, z=-700, mo=mo, sang=sang)
     return s.amb(DRIP, -1)
 
 
 def s24():
     s = tunnel('S24', 'The key', build=False)
-    s.prop('HC-PRP-882', 1060, 872, z=-700, t1='S2+1.6')
-    s.prop('HC-PRP-882', 1060, 872, z=-700, mo=1., sang=1., t0='S2+1.6')
+    s.prop('HC-PRP-912', 1060, 872, z=-700, t1='S2+1.6')
+    s.prop('HC-PRP-912', 1060, 872, z=-700, mo=1., sang=1., t0='S2+1.6')
     s.who('BARROW', BARROW, 890, 1, 'formal', V['BARROW'])
     s.who('WREN', HIKER, 660, 1, 'stand', V['WREN'])
     s.who('MARTA', MARTA, 440, 1, 'stand', V['MARTA'])
@@ -479,7 +479,7 @@ def s24():
     s.shot('WS', lines=[('KE', 'Two rows of lamps shone straight into each other. For a moment nobody could see a single face.', dict(wait=.6)), ('KE', 'Then, one after another, each of them put a hand over their own light.', dict(wait=.6))], do=[('L1+1', 'KAI', 'show', None), ('L1+1', 'KAI', 'emo', 'HC-MOT-059')], post=1.6)
     s.vfx(LIGHT, 0, 0, screen=True, z=80, t0='S3', keys=[(0, 1.), (90., 1.)])
     for k in range(6):
-        s.prop('HC-PRP-884', 1060, 872, z=40, a=1. - k * .15, t0='S2+1.8' if not k else f'S3+{6.6 + k * .5}', t1=f'S3+{7.1 + k * .5}')
+        s.prop('HC-PRP-914', 1060, 872, z=40, a=1. - k * .15, t0='S2+1.8' if not k else f'S3+{6.6 + k * .5}', t1=f'S3+{7.1 + k * .5}')
     s.quiet('S2+3', 'S3')
     return s
 
