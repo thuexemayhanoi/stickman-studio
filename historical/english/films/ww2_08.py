@@ -714,7 +714,7 @@ def s14():
     s.put('ROTH', 790, 1)
     s.put('ADAM', 1160, -1)
     s.put('MIRA', 1420, -1)
-    s.tell('And so we are back at the milk can, and at the four people around it.', 'WS', at=(980, 620, 1.3))
+    s.tell('And so we are back at the milk can.', 'WS', at=(980, 620, 1.3))
     s.talk(('MIRA', 'Who eats a candy and throws the paper in here?', dict(emo='HC-MOT-061', to='ROTH')),
            ('ADAM', 'A child. It is a game.', dict(emo='HC-MOT-052', to='ROTH')),
            ('ROTH', 'It is a disaster. One false page. That is all they need.', dict(emo='HC-MOT-056', to='ADAM')),
@@ -733,7 +733,7 @@ def s15():
     s.put('ROTH', 530, 1)
     s.put('HANNA', 1390, -1)
     s.put('ADAM', 1840, -1, hidden=True)
-    s.tell('They checked dates against weather. They checked prices against bread. They checked whether a street had really had that many houses.', 'WS', at=(960, 590, 1.2), cam=SLIDE, sfx=[(1., PAGE, -2), (3., PAGE, -2), (5., PAGE, -4)])
+    s.tell('They checked dates against weather, and prices against bread.', 'WS', at=(960, 590, 1.2), cam=SLIDE, sfx=[(1., PAGE, -2), (3., PAGE, -4)])
     s.tell('Adam had only come to deliver two milk cans. He was still there in January, carrying boxes on tiptoe.', 'WS', at=(1340, 620, 1.35), do=[(0, 'ADAM', 'show'), (.3, 'ADAM', 'move', 1640, dict(dur=5., gait=SNEAK)), (6., 'ADAM', 'emo', 'HC-MOT-052')])
     s.talk(('ADAM', 'I found it! I have got the lie!', dict(emo='HC-MOT-240', to='HANNA', do=[(0, 'ADAM', 'hold', {'n': 'HC-PRP-002'})])),
            ('ROTH', 'Not so loud. You will tear something.', dict(emo='HC-MOT-061', to='ADAM', post=.6)), wide=None)
@@ -858,7 +858,7 @@ def s23():
     s.put('ADAM', 1240, -1)
     s.tell('Everyone went home. Adam did not. He had been thinking about the second half of that message.', 'WS', at=(980, 610, 1.3))
     s.shot('MS', on=['ADAM', 'HANNA'], lines=[('ADAM', 'Whoever finds it gets the candy. And a boy like that pays his debts.', dict(wait=.6))], do=[(0, 'ADAM', 'look', (980, 860)), (0, 'ADAM', 'emo', 'HC-MOT-063')], sfx=[(.2, LID, -2), (4.6, COIN, 0)])
-    s.item([('KE', 'It had been under a double layer of newspaper, at the very bottom.')], 'HC-PRP-958', wrapper=False, zoom=3., dy=60, y=860)
+    s.item([('KE', 'It had been at the very bottom.')], 'HC-PRP-958', wrapper=False, zoom=3., dy=60, y=860)
     s.talk(('ADAM', 'You found the lie. So this is yours.', dict(emo='tender', to='HANNA', act=GIVE, do=s.back())),
            ('HANNA', 'He has kept it since 1941.', dict(emo='HC-MOT-238', to='ADAM', wait=1.)),
            ('ADAM', 'Where is he now?', dict(emo='HC-MOT-056', to='HANNA', wait=.7)),
