@@ -39,8 +39,8 @@ Technical check is automatic (17 items). No film has a human review yet. Nothing
 | 40 | CQ-03 | A Soldier Looked at His Mother's Stitches and Said Nothing | 12:51 | 17/17 | `90ceea79e6345f0c…` | 2026-12-24 | 2026-12-24 |
 | 40 | MED-02 | The Enemy Broke Into Her House and Washed the Dishes (Vietnam, 1258) | 13:18 | 17/17 | `f5c7a5bc7e988d95…` | 2026-12-24 | 2026-12-24 |
 | 40 | WW2-01 | She Fed Everyone on the Road. But Never From Sack Twelve. | 14:34 | 17/17 | `10015202b5f37871…` | 2026-12-24 | 2026-12-24 |
-| 40 | WW1-08 | 14 Fairy Tales Recorded in a WW1 Camp. They Weren't Fairy Tales. | 13:26 | 17/17 | `377f9ccc9ac8c7a2…` | 2026-12-24 | 2026-12-24 |
 | 40 | MED-04 | He Could Not Read. He Had One Night to Save the Books of Baghdad | 14:34 | 17/17 | `25823be0f377328a…` | 2026-12-24 | 2026-12-24 |
 | 40 | MED-05 | A Blind Guide, a Salt Caravan and Ten Nights Without Water (1352) | 14:07 | 17/17 | `4d635b18df7a3717…` | 2026-12-24 | 2026-12-24 |
 | 40 | MED-06 | Why Did They Seal 50,000 Papers in a Cave? Three Answers | 13:26 | 17/17 | `83cbd5d3f0ee5261…` | 2026-12-24 | 2026-12-24 |
 | 40 | WW2-11 | Why Liverpool's Chinese Sailors Vanished in 1946 / The Broken Chair | 13:44 | 17/17 | `dadbda725852e1ed…` | 2026-12-24 | 2026-12-24 |
+| 40 | WW1-08 | 14 Fairy Tales Recorded in a WW1 Camp. They Weren't Fairy Tales. | 13:27 | 17/17 | `013c2a01f533c0c0…` | 2026-12-24 | 2026-12-24 |

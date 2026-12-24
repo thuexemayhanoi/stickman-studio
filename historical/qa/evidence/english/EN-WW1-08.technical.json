@@ -1,6 +1,6 @@
 {
  "film": "EN-WW1-08",
- "mp4_sha256": "377f9ccc9ac8c7a2facb537bd663fcb200c8f1f80bef16b43210c6218e23c32a",
+ "mp4_sha256": "013c2a01f533c0c0a4c3fe35862a04a745c5860af392eb697dd20cd5a9342a17",
  "passed": 17,
  "total": 17,
  "ok": true,
@@ -24,12 +24,12 @@
   "mọi mã tài sản có biên nhận kiểm": true
  },
  "info": {
-  "duration": 806.458,
-  "planned": 806.458,
-  "frames": 19355,
-  "planned_frames": 19355,
-  "bitrate_mbps": 1.88,
-  "bytes": 189168192,
+  "duration": 807.458,
+  "planned": 807.458,
+  "frames": 19379,
+  "planned_frames": 19379,
+  "bitrate_mbps": 1.91,
+  "bytes": 192938724,
   "video": "h264 1920x1080 24/1 yuv420p bt709",
   "audio": "aac 48000 2ch",
   "black": [],
@@ -38,9 +38,9 @@
   "true_peak": -1.7,
   "flash": {
    "qua": 0.008680555555555556,
-   "sat": 0.010416666666666666,
+   "sat": 0.024305555555555556,
    "o10": 0.07575757575757576,
-   "o10sat": 0.09090909090909091,
+   "o10sat": 0.18181818181818182,
    "giay": 534.0416666666666,
    "max": 4.0,
    "vuot": []
@@ -51,9 +51,9 @@
    "voice_over_music_db": {
     "median": 18.0,
     "min": 14.0,
-    "phrases": 21
+    "phrases": 22
    },
-   "stem_sum_error_db": -127.5,
+   "stem_sum_error_db": -128.2,
    "quiet": [],
    "warnings": []
   },
@@ -167,11 +167,11 @@
     "line": "S22.05.0",
     "t": 624.167,
     "psnr": {
-     "-3": 29.0,
-     "-1": 33.1,
+     "-3": 28.6,
+     "-1": 31.6,
      "0": 39.3,
-     "1": 32.5,
-     "3": 28.4
+     "1": 32.3,
+     "3": 28.1
     },
     "ok": true
    }
@@ -190,24 +190,23 @@
    "HC-CHR-001",
    "HC-CHR-005",
    "HC-CHR-008",
-   "HC-CHR-009",
    "HC-CHR-010",
    "HC-CHR-036",
    "HC-CHR-037",
+   "HC-CHR-038",
    "HC-CHR-040",
-   "HC-CHR-041",
-   "HC-CHR-042",
    "HC-CHR-043",
    "HC-CHR-064",
    "HC-CHR-092",
    "HC-CHR-104",
    "HC-CHR-105",
    "HC-CHR-106",
-   "HC-CHR-124",
    "HC-CHR-126",
    "HC-CHR-136",
    "HC-CHR-139",
-   "HC-CHR-148",
+   "HC-CHR-920",
+   "HC-CHR-921",
+   "HC-CHR-922",
    "HC-MOT-002",
    "HC-MOT-003",
    "HC-MOT-005",
@@ -218,7 +217,6 @@
    "HC-MOT-017",
    "HC-MOT-018",
    "HC-MOT-019",
-   "HC-MOT-021",
    "HC-MOT-022",
    "HC-MOT-023",
    "HC-MOT-024",
@@ -269,7 +267,9 @@
    "HC-VFX-029",
    "HC-VFX-048",
    "HC-VFX-105",
-   "HC-VFX-118"
+   "HC-VFX-118",
+   "HC-VFX-920",
+   "HC-VFX-921"
   ],
   "assets_without_receipt": []
  },
