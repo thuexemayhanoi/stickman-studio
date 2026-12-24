@@ -2,7 +2,7 @@
  "kind": "sfx",
  "batch": 7,
  "source": "historical/assets/sfx/batch_07.py",
- "source_sha256": "a713c13193f0db76980ecfb2a341b45c13e3dbdec77b8178117c6c15a524520e",
+ "source_sha256": "d0392704ded7a0cde58cae5a8c5aa2de3332a2a4b4b12a720c24481b8e8baec2",
  "sample_rate": 48000,
  "reproduce": "python -m historical.audio.qa sfx 7",
  "human_listen": "chưa duyệt",
