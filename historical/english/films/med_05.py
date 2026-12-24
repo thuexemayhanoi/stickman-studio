@@ -1,5 +1,5 @@
 """One More Day. English film from historical/films/MED-05.film.txt. A blind guide who has never lost anybody gets a salt caravan lost, and the dune behind the camp never changes."""
-from ..costumes import BOWL, DUNE, GIRL, GUIDE, HEM, LAKE, MERCHANT, PLAIN, SCARF_END, SEAT, SHAWL, SHEET, SLAB, SLOPE, TRADER
+from ..costumes import BOWL, DUNE, ELDER, GIRL, GUIDE, HEM, LAKE, MERCHANT, PLAIN, SCARF_END, SEAT, SHAWL, SHEET, SLAB, SLOPE, TRADER
 from ..kit import CRANE_UP, PULL, PUSH, SLIDE, Sc, film as make
 from .med_01 import dress
 
@@ -73,9 +73,9 @@ def s1():
 
 def s2():
     s = salt('S2', 'Eating the wall', 'cq_ngay_gio', 'trua', nguoi=False)
-    s.crowd([MINER], 4, 1200, 1640, 800, 846, ['HC-MOT-010', 'HC-MOT-016'], faces=-1, seed=4, s0=.50, s1=.62, dim=.30)
+    s.crowd([MINER], 4, 1310, 1700, 800, 846, ['HC-MOT-010', 'HC-MOT-016'], faces=-1, seed=4, s0=.50, s1=.62, dim=.30)
     s.who('OLD', MINER, 760, 1, SIT, V['OLD'])
-    s.who('BAKO', MINER, 1010, -1, 'stand', V['BAKO'])
+    s.who('BAKO', MINER, 1120, -1, 'stand', V['BAKO'])
     s.place('Taghaza, the salt mines')
     s.tell(['The only people who lived there were slaves, who dug the salt. The water was bad, and the food came by camel, when it came. Only the flies were doing well.', 'Salt was cheap in that town. People were cheaper.'], 'WS', at=(930, 650, 1.15), cam=PUSH, sfx=[(.6, PICK, -4), (3.4, PICK, -6)], post=.4)
     s.talk(('OLD', 'Is there any water left, Bako?', dict(emo='tired')),
@@ -132,7 +132,7 @@ def s5():
     s.who('TARIQ', TARIQ, 955, -1, 'stand', V['TARIQ'], hold=CUP)
     s.who('OMAR', OMAR, 1330, -1, SIT, V['OMAR'])
     s.place('The first night')
-    s.tell(['Ahead of them were ten nights without a well. So the water was measured in the lid of a gourd.', 'First the merchant. Then the clerk, then the guide. The twelve men drank last.'], 'WS', at=(700, 690, 1.30), cam=PUSH, sfx=[(4., SIP, -4), (7., SIP, -6)], do=[(4.6, 'TARIQ', 'gesture', 'HC-MOT-083'), (9.1, 'TARIQ', 'drop'), (6.1, 'OMAR', 'gesture', 'HC-MOT-083'), (9.1, 'OMAR', 'hold', CUP), (10.7, 'OMAR', 'drop'), (7.5, 'MUSA', 'gesture', 'HC-MOT-083'), (10.7, 'MUSA', 'hold', CUP), (12.2, 'MUSA', 'drop'), (9., 'BAKO', 'gesture', 'HC-MOT-083'), (12.2, 'BAKO', 'hold', CUP)], post=.4)
+    s.tell(['Ahead of them were ten nights without a well. So the water was measured in the lid of a gourd.', 'First the merchant. Then the clerk, then the guide. The twelve men drank last.'], 'WS', at=(700, 690, 1.30), cam=PUSH, sfx=[(4., SIP, -4), (7., SIP, -6)], do=[(4.6, 'TARIQ', 'gesture', 'HC-MOT-083'), ('E', 'TARIQ', 'drop'), ('E', 'BAKO', 'hold', CUP), ('E-.6', 'BAKO', 'gesture', 'HC-MOT-083')], post=.4)
     s.talk(('ZINA', 'Why do the thirstiest people drink last?', dict(emo='doubt', to='TARIQ')),
            ('TARIQ', 'They are used to it.', dict(emo='calm', to='ZINA', post=.6)),
            ('MUSA', 'Nobody gets used to being thirsty. People get used to not mentioning it.', dict(emo='calm', to='TARIQ', post=.8)), wide=None, every=9)
@@ -186,11 +186,13 @@ def s8():
     s.who('OMAR', OMAR, 780, 1, KNEEL, V['OMAR'])
     s.who('TARIQ', TARIQ, 1000, -1, KNEEL, V['TARIQ'])
     s.who('BAKO', MINER, 620, 1, KNEEL, V['BAKO'], z=3)
+    s.who('MUSA', MUSA, 160, 1, KNEEL, V['MUSA'])
+    s.who('ZINA', GIRL, 265, 1, KNEEL, V['ZINA'])
     s.vfx('HC-VFX-039', 0, 0, screen=True, z=70, t0='S3', t1='E', opts=dict(storm=(-2.2, 13.), glim=False, horizon=240))
     s.tell('On the fourth night, the sky turned yellow. Then brown.', 'WS', at=(960, 620, 1.1), do=[(0, 'OMAR', 'emo', 'HC-MOT-057'), (0, 'BAKO', 'emo', 'HC-MOT-057')], sfx=[(.2, WIND, 8), (1., CLOTH, 4)], post=.2)
     s.talk(('OMAR', 'The water! Sir! The water!', dict(emo='afraid', tone='shout', to='TARIQ', sfx=[(0, WIND, 8)])),
            ('TARIQ', 'The papers! Hold on to the papers!', dict(emo='afraid', tone='shout', to='OMAR', sfx=[(0, CLOTH, 6)], post=.3)),
-           ('BAKO', 'Hold hands! If you can’t find a hand, take a foot!', dict(emo='firm', tone='shout', to='TARIQ', sfx=[(0, WIND, 8)], post=.6)), wide=None, every=9)
+           ('BAKO', 'Hold hands! If you can’t find a hand, take a foot!', dict(emo='firm', tone='shout', to='TARIQ', sfx=[(0, WIND, 8)], do=[(.5, k, 'set', dict(nw=1., nx=.34, ny=.30, hn='fist')) for k in ('MUSA', 'ZINA', 'BAKO', 'OMAR', 'TARIQ')], post=1.)), wide=None, every=9)
     s.shot('WS', at=(960, 560, 1.), dur=2.4, sfx=[(0, WIND, 2)])
     s.amb(WIND, 2).amb(SAND, -2)
     s.music(TENSE, -4, fade_in=.5)
@@ -314,13 +316,14 @@ def s14():
 def s15():
     s = dunes('S15', 'The last lid', 'med_lang_chieu', 'chieu')
     s.who('TARIQ', TARIQ, 1390, -1, SIT, V['TARIQ'], hold=CUP)
-    s.who('ZINA', GIRL, 1170, 1, SIT, V['ZINA'])
+    s.who('ZINA', GIRL, 1225, 1, SIT, V['ZINA'])
     s.who('OLD', MINER, 960, 1, SIT, V['OLD'])
     s.who('BAKO', MINER, 750, 1, SIT, V['BAKO'])
     sit(s, 540, 1)
     s.who('MUSA', MUSA, 540, 1, SIT, V['MUSA'])
     s.place('The eighth evening')
-    s.tell('On the eighth evening there was one lid of water left. By the rule, it was his. He looked at it. And then he gave it to the girl.', 'WS', at=(980, 690, 1.18), cam=PUSH, do=[(7., 'TARIQ', 'gesture', 'HC-MOT-028'), (8., 'TARIQ', 'drop'), (8., 'ZINA', 'hold', CUP)], sfx=[(1., SIP, -4)], post=.8)
+    s.tell('On the eighth evening there was one lid of water left. By the rule, it was his. He looked at it.', 'WS', at=(980, 690, 1.18), cam=PUSH, do=[(5., 'TARIQ', 'look', (1300, 860))], sfx=[(1., SIP, -4)], post=.3)
+    s.shot('AT', at=(1300, 780, 2.2), lines=[('KE', 'And then he gave it to the girl.', dict(wait=.3))], do=[(.1, 'TARIQ', 'set', dict(nw=1., nx=.38, ny=.22), dict(fade=.7)), (.7, 'ZINA', 'gesture', 'HC-MOT-028'), (1.55, 'TARIQ', 'drop'), (1.55, 'ZINA', 'hold', CUP), (1.7, 'TARIQ', 'set', dict(nw=0.), dict(fade=.6))], post=.9)
     s.shot('MCU', on='ZINA', dur=2.8, do=[(.2, 'ZINA', 'look', 'OLD'), (-.35, 'ZINA', 'face', -1), ('E', 'ZINA', 'drop'), ('E', 'OLD', 'hold', CUP)])
     s.shot('MCU', on='OLD', dur=2.8, do=[(.2, 'OLD', 'look', 'BAKO'), (-.35, 'OLD', 'face', -1), ('E', 'OLD', 'drop'), ('E', 'TARIQ', 'hold', CUP)])
     s.tell('It went all the way around the circle. When it came back to Tariq, it was still full.', 'MCU', on='TARIQ', do=[(3., 'TARIQ', 'emo', 'HC-MOT-059')], post=.8)
@@ -369,7 +372,7 @@ def s17():
            ('ZINA', 'The sand.', dict(emo='worried', to='TARIQ')),
            ('TARIQ', 'It sounded like a donkey.', dict(emo='doubt', to='ZINA', post=.4)),
            ('ZINA', 'It is... donkey sand.', dict(emo='afraid', to='TARIQ', post=1.3)), wide=None, every=9)
-    s.shot('WS', at=(960, 680, 1.25), lines=[('KE', 'When he came back, the hem of his robe was wet.', dict(wait=.4))], do=[(0, 'TARIQ', 'base', DOWN), (0, 'ZINA', 'face', 1), (0, 'ZINA', 'base', DOWN), (0, 'ZINA', 'set', dict(lid=0.)), (-.3, 'MUSA', 'move', 1420, dict(dur=.1)), (0, 'MUSA', 'face', -1), (.1, 'MUSA', 'move', 1062, dict(gait='HC-MOT-018', dur=3.4))], post=.3)
+    s.shot('WS', at=(960, 680, 1.25), lines=[('KE', 'When he came back, the hem of his robe was wet.', dict(wait=.4))], do=[(0, 'TARIQ', 'base', DOWN, dict(fade=.01)), (0, 'ZINA', 'face', 1), (0, 'ZINA', 'base', DOWN, dict(fade=.01)), (0, 'ZINA', 'set', dict(lid=0.), dict(fade=.01)), (-.3, 'MUSA', 'move', 1166, dict(dur=.1)), (0, 'MUSA', 'face', -1), (.1, 'MUSA', 'move', 1062, dict(gait='HC-MOT-018', dur=2.2))], post=.3)
     s.shot('AT', at=(1120, 745, 2.3), lines=[('KE', 'He went from one sleeping man to the next, and squeezed it over their lips.', dict(wait=.3))], do=[(0, 'MUSA', 'base', KNEEL), (0, 'MUSA', 'hold', {'n': (HEM, {})}), (0, 'MUSA', 'look', (970, 870)), (0, 'ZINA', 'set', dict(lid=0.)), (0, 'MUSA', 'set', dict(kieu='1', nw=1., nx=.30, ny=.36, hn='fist'))], sfx=[(1.4, SIP, -6), (3.2, SIP, -8)], post=.5)
     s.tell('Only one of them was awake to see it.', 'AT', at=(700, 730, 1.55), do=[(0, 'MUSA', 'hide'), (.5, 'BAKO', 'base', SIT), (.5, 'BAKO', 'emo', 'HC-MOT-059'), (.6, 'BAKO', 'face', -1), (2., 'BAKO', 'emo', 'HC-MOT-061')], post=1.2)
     s.music(COMIC, -9, t0='S1', t1='S5', fade_in=.6)
@@ -483,8 +486,9 @@ def s23():
     s.who('TARIQ', TARIQ, 860, 1, 'stand', V['TARIQ'])
     s.who('MUSA', MUSA, 560, 1, 'HC-MOT-004', V['MUSA'])
     s.who('OMAR', OMAR, 1180, -1, 'stand', V['OMAR'], hold=BOARD)
-    s.who('OLD', MINER, 1330, -1, 'stand', V['OLD'], hold=CUP)
-    s.tell('The thirstiest drank first. Tariq drank last. And when he had finished, he started to count again.', 'WS', at=(1050, 670, 1.34), cam=PUSH, sfx=[(1., GULP, 0), (3., GULP, -2)], do=[(-2.4, 'OLD', 'gesture', 'HC-MOT-083'), (2., 'OLD', 'drop'), (2., 'TARIQ', 'hold', CUP), (.1, 'TARIQ', 'gesture', 'HC-MOT-083'), (4.9, 'TARIQ', 'drop'), (5., 'TARIQ', 'emo', 'HC-MOT-061')], post=.3)
+    s.who('OLD', ELDER, 1330, -1, 'stand', V['OLD'], hold=CUP)
+    s.shot('MCU', on='OLD', lines=[('KE', 'The thirstiest drank first.', dict(wait=.3))], do=[(-1.6, 'OLD', 'gesture', 'HC-MOT-083'), ('E', 'OLD', 'drop'), ('E', 'TARIQ', 'hold', CUP)], sfx=[(1., GULP, 0)], post=.7)
+    s.tell('Tariq drank last. And when he had finished, he started to count again.', 'WS', at=(1050, 670, 1.34), cam=PUSH, sfx=[(1., GULP, -2)], do=[(-2.2, 'TARIQ', 'gesture', 'HC-MOT-083'), (4., 'TARIQ', 'emo', 'HC-MOT-061'), ('E', 'TARIQ', 'drop')], post=.3)
     s.talk(('TARIQ', 'It was the same dune! Four nights! It was the same dune!', dict(emo='angry', to='MUSA', act='point')),
            ('MUSA', 'I told you, sir. One big family.', dict(emo='calm', to='TARIQ', post=.7)),
            ('TARIQ', 'It was a trick! A man will swear anything when he is dying, and I was not dying!', dict(emo='angry', to='OMAR')),

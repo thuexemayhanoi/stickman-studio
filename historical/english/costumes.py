@@ -13,6 +13,7 @@ MERCHANT, SHEET, CLOAK, SCARF_END = 'HC-CHR-906', 'HC-PRP-909', 'HC-PRP-910', 'H
 SHAWL, BOWL, HEM, LAKE, PLAIN = 'HC-PRP-923', 'HC-PRP-924', 'HC-PRP-925', 'HC-VFX-922', 'HC-BG-920'
 SEAT, SLAB, SLOPE = 'HC-PRP-926', 'HC-PRP-927', 'HC-PRP-928'
 DUNE, GIRL, GUIDE, TRADER, INDIGO = 'HC-BG-921', 'HC-CHR-923', 'HC-CHR-924', 'HC-CHR-925', '#3f63ad'
+ELDER = 'HC-CHR-926'
 
 
 def _case(g, S, c='#8a5a36', u=.40, v=.050):
@@ -264,3 +265,9 @@ def slope(g, c='#e2a873', dark='#a5685a', ground='#d98d58'):
     fill(g, L(pts + smooth_top([(420, 2), (240, 18), (0, 26), (-300, 34), (-760, 36)])), [c, c, ground], (0, -420), (0, 24))
     fill(g, L([(-760, -600), (-560, -570), (-420, -520)] + smooth_top([(-420, -520), (-330, -420), (-390, -300), (-250, -180), (-330, -80), (-240, 10)]) + [(-760, 34)]), [dark, dark, ground], (0, -420), (0, 24))
     g.line(pts, 2.6, shade(c, .5), .7)
+
+
+@asset(ELDER, 'The old man once he has laid his stick down', era='MED', base='HC-MOT-010', basis='HC-CHR-074, the old man, without the stick, for the film One More Day; fictional character')
+def elder():
+    d = B._taghaza(2)
+    return dict(d, wear=[q for q in d['wear'] if q[1] is not B.P.cane])
