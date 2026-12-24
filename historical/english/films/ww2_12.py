@@ -9,6 +9,7 @@ import numpy as np
 from ...assets.bg.batch_07 import B as bar, L as path, contact, lap_lanh, mat_nuoc, nen_troi, stars, trang
 from ...core.registry import asset, get
 from ..kit import CRANE_DOWN, CRANE_UP, PULL, PUSH, SLIDE, Sc, closer, film as make
+from ..seats import STOOL
 
 TAU = 2 * np.pi
 INK = '#3a3226'
@@ -793,7 +794,7 @@ def s18():
 
 def s19():
     s = Sc('S19', 'Nobody can go home', 'HC-BG-017', 'cq_dem_vay', 'hut', bg_opts=dict(mam=False))
-    s.who('NINO', NINO, 700, 1, 'asleep', V['NINO'], y=930).who('BENTO', BENTO, 960, -1, 'kneel', V['BENTO'], y=930, hold={'n': NEWS}).who('DORA', DORA_HAT, 1230, -1, 'stand', V['DORA'], y=915)
+    s.prop(STOOL, 696, 930, z=-6, cao=80, w=100).who('NINO', NINO, 700, 1, 'asleep', V['NINO'], y=930).who('BENTO', BENTO, 960, -1, 'kneel', V['BENTO'], y=930, hold={'n': NEWS}).who('DORA', DORA_HAT, 1230, -1, 'stand', V['DORA'], y=915)
     s.prop('HC-PRP-982', 752, 872, z=12, t0='S4+.4', t1='S7', scale=.85, jump=.6)
     s.amb('HC-SFX-131', -8).amb(NIGHT, -8).music('HC-MUS-067', -5, fade_in=2., fade_out=2.)
     s.tell("That week, Nino didn't get up.", 'WS', at=(960, 620, 1.25))

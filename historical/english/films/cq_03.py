@@ -5,6 +5,7 @@ import random
 from ...assets.prp.batch_01 import _ban_tay
 from ...core.registry import asset, get
 from ..kit import CRANE_DOWN, CRANE_UP, PULL, PUSH, SLIDE, Sc, film as make
+from ..seats import STOOL
 from .cq_01 import CAN, respell
 
 
@@ -88,6 +89,8 @@ def house(id, title, look='cq_ngay_gio', lu=(985, -1, 'sit_table'), mei=(1270, -
     s = Sc(id, title, 'HC-BG-035', look, 'hut', bg_opts=opts)
     if lu:
         s.who('LU', LU, lu[0], lu[1], lu[2], V['LU'])
+        if lu[2] == 'sit_table':
+            s.prop(STOOL, lu[0] - 2 * lu[1], z=-6, cao=76, w=88)
     if mei:
         s.who('MEI', MEI, mei[0], mei[1], mei[2], V['MEI'])
     if dou:

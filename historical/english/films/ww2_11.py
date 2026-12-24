@@ -713,7 +713,7 @@ def s17():
 
 def s18():
     s = Sc('S18', 'A ship', 'HC-BG-009', 'ww1_lan_dem', 'outdoor', bg_opts=dict(khoi=True, cau=True))
-    s.crowd([SAILOR, MATE], 9, 880, 1700, 884, 904, ['HC-MOT-010', 'HC-MOT-012', 'HC-MOT-001'], faces=1, seed=3, s0=.93, s1=1., dim=.3, drift=14.)
+    s.crowd([SAILOR, MATE], 9, 880, 1700, 884, 904, ['HC-MOT-010', 'HC-MOT-011', 'HC-MOT-001'], faces=1, seed=3, s0=.93, s1=1., dim=.3, drift=14.)
     s.amb('HC-SFX-110', -4).amb('HC-SFX-002', -8)
     s.shot('WS', at=(1180, 600, 1.12), cam=SLIDE, lines=[('KE', 'Sam sailed on the Tuesday night. Nobody told his wife.', dict(wait=1.)), ('KE', "The ships on the river all sound the same, so she never knew which one was his.", dict(wait=.8))], sfx=[(.5, SHIP, 2), (6.4, SHIP, -2)], post=1.4)
     return s

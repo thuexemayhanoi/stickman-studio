@@ -1,5 +1,6 @@
 """Twelve Sacks. English film from historical/films/WW2-01.film.txt. The letter stays closed until the last sack is opened."""
 from ..kit import CRANE_DOWN, CRANE_UP, PULL, PUSH, SLIDE, Sc, film as make
+from ..seats import STUMP
 
 SIX, HOI, SPARROW, ELDER = 'HC-CHR-107', 'HC-CHR-108', 'HC-CHR-109', 'HC-CHR-160'
 TAM, MINH = 'HC-CHR-155', 'HC-CHR-140'
@@ -167,6 +168,7 @@ def s8():
 def s9():
     s = S('S9', 'It sounds different', 'HC-BG-039', 'ww1_lan_dem', 'outdoor', bg_opts=dict(troi='dem', lua=True))
     s.put('SIX', 1500, -1, 'asleep')
+    s.prop(STUMP, 1502, z=-4, cao=70)
     s.prop(SACKS, 1640, z=-12, chi=12)
     s.put('TAM', 660, 1)
     s.put('MINH', 960, -1)
@@ -340,11 +342,12 @@ def s17b():
 def s18():
     s = S('S18', 'The letter', 'HC-BG-109', 'ww1_lan_dem', 'outdoor', bg_opts=dict(gio='dem', nguoi=False, vong=False))
     s.put('SIX', 1290, -1, 'asleep')
+    s.prop(STUMP, 1292, z=-4, cao=70)
     s.prop(SACKS, 1430, z=-12, chi=12)
     s.put('MINH', 960, 1)
     s.tell(['On the third night, a paper slipped out of her jacket while she slept.', 'Minh only meant to put it back.'], 'WS', on=['MINH', 'SIX'], cam=PUSH, do=[(.5, 'MINH', 'look', (1240, 860)), (3.4, 'MINH', 'gesture', 'HC-MOT-211')])
     s.shot('MCU', on='MINH', lines=[('KE', 'He read it. Then he read it again.', dict(wait=1.4))], do=[(0, 'MINH', 'gesture', 'HC-MOT-036'), (0, 'MINH', 'emo', 'HC-MOT-064'), ('L0e', 'MINH', 'emo', 'HC-MOT-225')], sfx=[(.4, 'HC-SFX-005', 0)], post=1.4)
-    s.shot('CU', on='SIX', lines=[('SIX', 'Finished, student?', dict(wait=.9, tone='quiet'))], do=[(.4, 'SIX', 'base', 'HC-MOT-009'), (.4, 'SIX', 'look', 'MINH')], post=.4)
+    s.shot('CU', on='SIX', lines=[('SIX', 'Finished, student?', dict(wait=.9, tone='quiet'))], do=[(.4, 'SIX', 'set', dict(lid=1., head=2, neck=6, looky=0.)), (.4, 'SIX', 'look', 'MINH')], post=.4)
     s.talk(('MINH', 'You knew this before we even left.', dict(emo='sad', tone='quiet')),
            ('SIX', 'And if I had said it out loud? Who would have carried?', dict(emo='tired', tone='quiet', post=1.)), wide=None)
     s.tell('Minh was a man who wrote everything down. That night, for the first time, he did not write anything.', 'WS', on=['MINH', 'SIX'], cam=PULL, do=[(1., 'MINH', 'gesture', 'HC-MOT-035')], post=.8)

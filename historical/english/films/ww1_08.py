@@ -4,7 +4,7 @@ from ..kit import PULL, PUSH, SLIDE, Sc, film as make
 MAYA, WEBER, ELSA, KRANZ, HARKA, BIMAL, OTTO, GUARD, BROTHER, MAJOR = (f'HC-CHR-{n:03d}' for n in (139, 106, 105, 5, 104, 9, 124, 136, 10, 148))
 V = dict(MAYA='EN-17', WEBER='EN-14', ELSA='EN-20', KRANZ='EN-10', HARKA='EN-03', BIMAL='EN-02', OTTO='EN-12', GUARD='EN-07', MAJOR='EN-08', OLDMAN='EN-16', GRANNY='EN-27')
 PRISONERS = ['HC-CHR-092', 'HC-CHR-126', 'HC-CHR-008', 'HC-CHR-001']
-HILLFOLK = ['HC-CHR-016', 'HC-CHR-160', 'HC-CHR-090', 'HC-CHR-108', 'HC-CHR-089', 'HC-CHR-061', 'HC-CHR-153']
+HILLFOLK = [f'HC-CHR-{n:03d}' for n in (40, 36, 43, 37, 42, 41)]      # 2015: jackets, jumpers and scarves
 DISC, CARDS, FRAME, SLIPS, LAMP = 'HC-VFX-048', 'HC-PRP-085', 'HC-PRP-090', 'HC-PRP-083', 'HC-PRP-157'
 NEEDLE, TYPE, WIND, SNOW, BREATH, COUGH, CLOCK, BELLS, PENCIL, PAGE, CLOTH, ROOM, RAIN, TRAIN, BIRDS, NIGHT, HEATER = (
     f'HC-SFX-{n:03d}' for n in (84, 142, 118, 119, 61, 157, 20, 17, 145, 124, 40, 179, 103, 33, 112, 21, 173))
@@ -389,7 +389,7 @@ def s23():
 
 def s24():
     s = Sc('S25', 'Nine villages', 'HC-BG-114', 'ww3_phong_day', 'office')
-    s.who('MAYA', MAYA, 470, 1, 'HC-MOT-013', V['MAYA'], hold={'n': ('HC-PRP-026', dict(tai=0, day=(-95., 70.)))})
+    s.who('MAYA', MAYA, 470, 1, 'HC-MOT-013', V['MAYA'], hold={'n': ('HC-PRP-026', dict(tai=0, day_toi=(84, 664)))})
     s.tell('Maya spent her night shifts on the telephone. She called every office in the mountains. In the end somebody gave her the number of a very old man.', 'WS', cam=PUSH, wait=.4)
     s.shot('MCU', on='MAYA', lines=[('OLDMAN', 'My grandmother told me about him. A soldier came here on foot. He said, your goat fell asleep on the night of the big snow.', dict(wait=.5, **OLD)),
                                     ('OLDMAN', 'The children laughed. And the old people sat down and cried.', dict(wait=.6, **OLD))], do=[('L1', 'MAYA', 'emo', 'HC-MOT-055')], post=1.)

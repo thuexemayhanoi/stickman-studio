@@ -5,6 +5,7 @@ Planted for the last quarter: the watch that has stopped at a quarter past two, 
 import numpy as np
 
 from ...core.registry import asset, get
+from ...trials.blocking import tay
 from ..kit import PULL, PUSH, SLIDE, Sc, film as make
 
 TAU = 2 * np.pi
@@ -162,12 +163,12 @@ def trace_to_rain(g, dur=8., hold=2.6, turn=2.2):
 def shop_rain(g, dur=16.):
     import skia
     a = min(1., g.t / 2.5)
-    with g.clip(skia.Path().addRect(skia.Rect.MakeLTRB(300, 60, 1160, 560))):
-        g.rect(300, 60, 860, 500, '#5f7488', outline=False, alpha=.34 * a, shade_k=0)
+    with g.clip(skia.Path().addRect(skia.Rect.MakeLTRB(330, 236, 1110, 690))):
+        g.rect(330, 236, 780, 454, '#5f7488', outline=False, alpha=.34 * a, shade_k=0)
         r = g.rng('shop rain')
         for _ in range(90):
             x, y, v = r.uniform(290, 1180), r.uniform(0, 1), r.uniform(.7, 1.1)
-            y = 40 + 560 * ((y + g.t * v) % 1.)
+            y = 190 + 520 * ((y + g.t * v) % 1.)
             g.line([(x, y), (x - 5, y + 40)], 2.4, '#eaf3f6', .5 * a)
 
 
@@ -657,7 +658,7 @@ def s21():
 
 def s22():
     s = night('S22', 'Eleven minutes', m=4, order=False)
-    s.prop('HC-PRP-969', 860, 200, z=-40, span=38., delay=2.)
+    s.prop('HC-PRP-969', 860, 200, z=-40, scale=1.09, span=38., delay=2.)
     s.prop('HC-PRP-964', 672, 726, z=-8, t1='S2+2.9').prop('HC-PRP-964', 672, 726, z=-8, wet=1, t0='S2+2.9')
     s.prop('HC-PRP-963', 400, 846, z=-14, plug=1, t1='S1+2.4').prop('HC-PRP-963', 400, 846, z=-14, plug=0, t0='S1+2.4')
     s.who('OWEN', OWEN, 800, -1, SIT, None, emo='afraid').prop('HC-PRP-966', 806, z=-6, flip=-1)
@@ -707,12 +708,12 @@ def s24():
 
 def s25():
     s = Sc('S25', 'The sixth', 'HC-BG-020', 'ww3_phong_day', 'office', bg_opts=dict(ong=True, may=True))
-    s.who('THORNE', THORNE2, 1110, 1, 'formal', V['THORNE'], emo='worried')
+    s.who('THORNE', THORNE2, 1235, 1, 'formal', V['THORNE'], emo='worried')
     s.vfx('HC-VFX-960', 0, 0, z=90, screen=True, t0='S1', t1='S2', m0=6., m1=7.4, alive=1)
     s.place('The capital, the same night')
     s.shot('MS', on='THORNE', dx=90, cam=PUSH, lines=[('KE', 'She had a telephone, and one number to call. Station Seven.', dict(wait=.9)), ('KE', 'Station Seven was never late.', dict(wait=.7))], do=[(0, 'THORNE', 'look', (1330, 620))], post=1.3)
     s.shot('CU', on='THORNE', lines=[('THORNE', 'I looked at my watch. Two minutes. Then three. I thought, perhaps they are busy.', dict(wait=.8))], sfx=[(0, TICK, 4, 0., 7.)], post=.8)
-    s.shot('CU', on='THORNE', lines=[('KE', 'She stood there with her hand on the telephone for nine more minutes. She did not lift it.', dict(wait=.4))], do=[(0, 'THORNE', 'look', (1330, 700)), (0, 'THORNE', 'emo', 'HC-MOT-057')], sfx=[(.1, 'HC-SFX-060', -4)], post=1.)
+    s.shot('MS', on='THORNE', dx=50, lines=[('KE', 'She stood there with her hand on the telephone for nine more minutes. She did not lift it.', dict(wait=.4))], do=[(0, 'THORNE', 'set', dict(tay(THORNE2, 1235, 1, ('f', 1286, 652)), hf='flat')), (0, 'THORNE', 'look', (1330, 660)), (0, 'THORNE', 'emo', 'HC-MOT-057')], sfx=[(.1, 'HC-SFX-060', -4)], post=1.)
     s.amb(TICK, -2)
     s.music(EMPTY, -4, fade_in=1.)
     return s

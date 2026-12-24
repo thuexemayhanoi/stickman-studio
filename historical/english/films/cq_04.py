@@ -6,6 +6,7 @@ from ...assets.bg.batch_04 import E, L, fill, grass, may_dun, mist, nui, tex
 from ...assets.prp.kit_a_prpa import thang as upright
 from ...core.registry import asset, get
 from ..kit import CRANE_DOWN, CRANE_UP, PULL, PUSH, SLIDE, Sc, film as make
+from ..seats import STOOL
 from .cq_01 import CAN, respell
 
 
@@ -476,6 +477,7 @@ def s20():
     s = Sc('S20', 'Nine pieces', 'HC-BG-012', 'cq_som_mai', 'office')
     s.who('MAN', CLERK, 860, 1, 'formal', V['MAN'])
     s.who('FEI', FEI, 1160, -1, 'stand', V['FEI'], emo='worried')
+    s.prop(STOOL, 1164, z=-6, cao=94, w=104)
     s.prop('HC-PRP-020', 1010, 893, z=9, den=False)
     s.shot('MS', on=['MAN', 'FEI'], lines=[('MAN', 'I went through your firewood, sir. Nine pieces of ruler. One for every year.', dict(wait=.7))], do=[(0, 'MAN', 'look', 'FEI'), (0, 'FEI', 'look', (1010, 820)), ('L0', 'MAN', 'gesture', 'HC-MOT-028')], sfx=[('L0+.6', WOOD, 0)], post=.6)
     s.shot('MCU', on='FEI', lines=[('FEI', 'If you tell anyone, they will kill us both. You wrote it down.', dict(wait=.9, tone='quiet'))], do=[(0, 'FEI', 'look', 'MAN'), ('L0', 'FEI', 'emo', 'HC-MOT-057')], post=.4)

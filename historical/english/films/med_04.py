@@ -75,7 +75,7 @@ def s4():
     s.who('YUSUF', YUSUF, 1280, -1, 'stand', V['YUSUF'])
     s.who('MARY', MARY, 1480, -1, 'stand', V['MARY'])
     s.shot('MS', on=['IDRIS', 'ZAYN'], lines=[('ZAYN', 'The Movement of the Stars. Gold letters. Then, The Movement of the... of the...', dict(wait=.5))], do=[(0, 'ZAYN', 'gesture', 'HC-MOT-036'), ('L0e-1.6', 'ZAYN', 'gesture', 'HC-MOT-207')], post=.3)
-    s.shot('MS', on=['IDRIS', 'ZAYN'], dur=2.4, do=[(.1, 'ZAYN', 'base', 'HC-MOT-012')], sfx=[(.5, HIT, 0), (.7, PAPER, 3)])
+    s.shot('MS', on=['IDRIS', 'ZAYN'], dur=2.4, do=[(.1, 'ZAYN', 'base', 'HC-MOT-133')], sfx=[(.5, HIT, 0), (.7, PAPER, 3)])
     s.talk(('IDRIS', 'The movement of the what? Zayn?', dict(to='YUSUF', emo='worried')),
            ('YUSUF', 'He is asleep, sir. It was quite sudden.', dict(emo='worried', post=.5)),
            ('IDRIS', 'And who are you?', dict(emo='doubt')),

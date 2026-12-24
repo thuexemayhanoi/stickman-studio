@@ -12,6 +12,7 @@ from ...audio.foley2 import chain, curve, squeal, unit
 from ...core.draw import smooth_path
 from ...core.registry import asset, get
 from ..kit import CRANE_DOWN, CRANE_UP, PULL, PUSH, SLIDE, Sc, film as make
+from ..seats import STOOL
 
 
 def tape(g, S):
@@ -390,7 +391,7 @@ def s12():
     s.crowd(STREET, 5, 40, 380, 872, 900, ['HC-MOT-017', 'HC-MOT-018'], faces=1, seed=9, dim=.2, drift=26., s0=.92, s1=1.)
     keys = [('NORA', 1240), ('DUCHESS', 930), ('TOMMY', 700), ('AGNEW', 560)]
     s.shot('WS', on=['NORA', 'DUCHESS', 'TOMMY', 'AGNEW'], dx=-60, lines=[('KE', 'In the dark, nobody could see the path. But everybody could see the elephant.', dict(wait=.8))], do=[(0, k, 'move', x + 110, dict(dur=7., gait='HC-MOT-018')) for k, x in keys], sfx=[(.2, 'HC-SFX-037', -6), (3.2, 'HC-SFX-037', -6)], post=.8)
-    s.shot('MS', on=['TOMMY', 'AGNEW'], lines=[('AGNEW', "I still don't see an elephant.", dict(wait=.4)), ('TOMMY', "You're holding my hand, and I'm holding its tail.", dict(wait=.5)), ('AGNEW', "Then don't let go of it.", dict(wait=.7))], do=[(0, 'AGNEW', 'look', 'TOMMY'), (0, 'TOMMY', 'set', dict(fw=1., fx=.30, fy=.78)), (0, 'AGNEW', 'set', dict(fw=1., fx=.17, fy=.42)), (0, 'TOMMY', 'look', 'DUCHESS'), ('L1', 'TOMMY', 'look', 'AGNEW'), ('L2', 'AGNEW', 'emo', 'HC-MOT-062')], post=.6)
+    s.shot('MS', on=['TOMMY', 'AGNEW'], lines=[('AGNEW', "I still don't see an elephant.", dict(wait=.4)), ('TOMMY', "You're holding my hand, and I'm holding its tail.", dict(wait=.5)), ('AGNEW', "Then don't let go of it.", dict(wait=.7))], do=[(0, 'AGNEW', 'look', 'TOMMY'), (0, 'TOMMY', 'set', dict(fw=1., fx=.31, fy=.60)), (0, 'AGNEW', 'set', dict(fw=1., fx=.17, fy=.42)), (0, 'TOMMY', 'look', 'DUCHESS'), ('L1', 'TOMMY', 'look', 'AGNEW'), ('L2', 'AGNEW', 'emo', 'HC-MOT-062')], post=.6)
     s.tell('People from other streets joined the end of the line. They did not ask what was at the front.', 'WS', on=['NORA', 'DUCHESS', 'TOMMY', 'AGNEW'], dx=-140, cam=PULL, sfx=[(.2, 'HC-SFX-037', -6)], post=1.2)
     s.amb('HC-SFX-054', -8).amb('HC-SFX-118', -6)
     s.music(SOFT, -4, fade_in=2.)
@@ -419,8 +420,8 @@ def s14():
     s.who('BOYD', BOYD, 'giua+120', -1, 'stand', V['BOYD'], emo='afraid')
     s.who('KIRK', KIRK, 'giua+380', -1, 'stand', V['KIRK'], hidden=True)
     s.who('DUCHESS', DUCHESS, 'doi-60', 1, 'stand', None, z=-6, hidden=True)
-    s.who('TOMMY', TOMMY, 'doi+10', 1, 'sit_floor', V['TOMMY'], y=642, z=-5, hidden=True)
-    s.crowd(STREET, 4, 1480, 1860, 868, 898, ['HC-MOT-012', 'HC-MOT-010'], faces=-1, seed=14, dim=.2, emo='HC-MOT-054', s0=.9, s1=1.)
+    s.who('TOMMY', TOMMY, 'doi+10', 1, 'sit_floor', V['TOMMY'], y=664, z=-5, hidden=True)
+    s.crowd(STREET, 4, 1480, 1860, 868, 898, ['HC-MOT-011', 'HC-MOT-010'], faces=-1, seed=14, dim=.2, emo='HC-MOT-054', s0=.9, s1=1.)
     s.tell('In the morning, Mrs. Boyd ran all the way home from the mill. This end of Larch Street was still there. Number twelve was at the other end.', 'WS', on='BOYD', cam=PUSH, wait=1.2, do=[(0, 'BOYD', 'face', 1), (0, 'BOYD', 'look', (1300, 400))], post=.6)
     s.shot('MCU', on='BOYD', lines=[('BOYD', 'Tommy!', dict(wait=.4)), ('BOYD', 'Tommy!', dict(wait=1.2))], do=[(0, 'BOYD', 'look', (1300, 400)), ('L1-.4', 'BOYD', 'face', -1)], post=1.4)
     s.shot('WS', on=['BOYD', 'DUCHESS'], lines=[('TOMMY', 'Up here!', dict(wait=1.))], do=[(0, 'DUCHESS', 'show'), (0, 'TOMMY', 'show'), (0, 'TOMMY', 'look', 'BOYD'), ('L0+.2', 'BOYD', 'look', 'TOMMY'), ('L0+.5', 'BOYD', 'emo', 'HC-MOT-059')], post=2.2)
@@ -497,6 +498,7 @@ def s18():
     s.who('AGNEW', AGNEW, 'chan+90', -1, 'stand', V['AGNEW'])
     s.who('KIRK', KIRK, 'ban-40', 1, 'stand', V['KIRK'])
     s.who('TOMMY', TOMMY, 'bep-330', 1, 'HC-MOT-012', V['TOMMY'])
+    s.prop(STOOL, 308, z=-6, cao=50, w=84)
     s.tell('The Boyds were staying with Mrs. Agnew now. Mr. Kirk came to ask her about the handwriting. He did not get that far.', 'WS', on=['TOMMY', 'KIRK', 'AGNEW'], cam=PUSH, do=[(0, 'KIRK', 'look', 'AGNEW'), ('L0e-2', 'KIRK', 'look', (1160, 760)), ('L0e-1', 'KIRK', 'emo', 'HC-MOT-061')], post=.5)
     s.shot('MCU', on='KIRK', lines=[('KIRK', "My dad's ship makes a very loud nosie.", dict(tone='quiet', wait=1.8))], do=[(0, 'KIRK', 'look', (1160, 760)), (.4, 'KIRK', 'emo', 'HC-MOT-059')], sfx=[(.2, 'HC-SFX-124', -2)], post=1.6)
     note(s, ['My Dad. By Tommy Boyd.', "My dad's ship makes", 'a very loud NOSIE.'], 'S1+.1', 'S2', 92, speed=34.)
@@ -523,6 +525,7 @@ def s18c():
     s.who('AGNEW', AGNEW, 'chan+90', -1, 'stand', V['AGNEW'])
     s.who('KIRK', KIRK, 'ban+10', 1, 'stand', V['KIRK'], emo='sad')
     s.who('TOMMY', TOMMY, 'bep-330', 1, 'HC-MOT-012', V['TOMMY'])
+    s.prop(STOOL, 308, z=-6, cao=50, w=84)
     s.talk(('AGNEW', 'Nine letters, and you only know it now?', dict(tone='quiet', emo='doubt', wait=.4)),
            ('KIRK', 'You knew?', dict(tone='quiet', emo='surprised', wait=.3)),
            ('AGNEW', 'Who do you think sold him the stamps? He paid with his lunch money.', dict(tone='quiet', emo='firm', wait=.4, hear='sad', post=.9)),

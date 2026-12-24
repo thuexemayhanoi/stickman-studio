@@ -1,7 +1,6 @@
 """Three Thousand Sacks. English film from historical/films/CQ-01.film.txt. Gate, store and carving scenes reuse the staging of the reviewed trial."""
 import re
 
-from ...assets.prp.batch_01 import _ban_tay
 from ...core.registry import asset
 from ...trials.blocking import tay
 from ...trials.cq_01 import CAN, DAT_TAY, THE_CU, THE_MOI
@@ -40,14 +39,37 @@ def spoon(g, held=True, big=1.):
         for i in range(9):
             g.curve([(-1400 + i * 330, -900), (-1330 + i * 330, 0), (-1420 + i * 330, 900)], 26, '#465142', .5, 8)
         g.glow(200, -300, 1100, '#ffe2a8', .35)
-        with g.at(-330, 150, rot=-10):
-            _ban_tay(g, 235, '#c99464', '#6f6a58', 'tha', mo=1., cuff=.8)
+        with g.at(-40, 120, rot=-6):
+            _long_ban_tay(g)
+        with g.at(-40, 20, rot=-14):
+            _spoon(g, big)
+        with g.at(-40, 120, rot=-6):                                      # the thumb closes over the handle
+            g.limb([(-250, 40), (-150, -120), (-20, -170)], 104, 74, '#c99464', shade_k=.12)
+            g.ellipse(-22, -172, 25, 19, '#e3b78c', outline='#8a5f3e', shade_k=0)
+        return
     with g.at(0, 0, rot=-18, scale=big):
-        g.limb([(-26, 0), (10, -1), (46, 0)], 7, 6, '#a9794a')
-        g.ellipse(60, 1, 19, 11, '#b98a56')
-        g.ellipse(61, -1, 13, 6.5, '#8a5f38', outline=False)
-        g.poly([(-10, -3.6), (-3, -3.6), (-9, 2.2)], '#4e3218', outline=False)
-        g.line([(-24, -1.4), (40, -1.8)], 1.4, '#d8ab74', .7)
+        _spoon(g, 1.)
+
+
+def _spoon(g, k):
+    g.limb([(-26 * k, 0), (10 * k, -k), (46 * k, 0)], 7 * k, 6 * k, '#a9794a')
+    g.ellipse(60 * k, k, 19 * k, 11 * k, '#b98a56')
+    g.ellipse(61 * k, -k, 13 * k, 6.5 * k, '#8a5f38', outline=False)
+    g.poly([(-10 * k, -3.6 * k), (-3 * k, -3.6 * k), (-9 * k, 2.2 * k)], '#4e3218', outline=False)
+    g.line([(-24 * k, -1.4 * k), (40 * k, -1.8 * k)], 1.4 * k, '#d8ab74', .7)
+
+
+def _long_ban_tay(g, skin='#c99464', sleeve='#6f6a58'):
+    # an open palm from the left, close: four fingers to the right
+    g.limb([(-1500, 90), (-700, 60), (-420, 40)], 360, 250, sleeve)
+    g.limb([(-470, 40), (-330, 34), (-230, 30)], 196, 230, skin)
+    for i, (y, n) in enumerate(((-96, 300), (-22, 350), (52, 330), (120, 262))):
+        g.limb([(-60, 20 + y * .8), (n * .55, 30 + y * 1.05), (n, 6 + y * 1.05)], 88, 62, skin, shade_k=.10)
+        g.curve([(n * .50, 4 + y * 1.05), (n * .53, 30 + y * 1.05), (n * .50, 54 + y * 1.05)], 4, '#8f6440', .7)
+    g.ellipse(-130, 34, 196, 158, skin, shade_k=.10)
+    g.ellipse(-60, 34, 150, 130, skin, outline=False, shade_k=0)
+    g.curve([(-250, -60), (-120, 0), (-90, 120)], 5, '#8f6440', .7)
+    g.curve([(-170, -96), (-20, -40), (60, -52)], 5, '#8f6440', .7)
 
 
 def gate(id, title, look='cq_som_mai', tally=THE_CU, n=6, seed=3, snow=False, quan=False, nu=True, emo='HC-MOT-060', x1=430, folk=FOLK, liu='cong-330', zao='cong-205', mo='cong+110', opts=None):
@@ -476,12 +498,12 @@ def s26():
     s.tell('The snow went. She had taken him a bun every day for a year. That morning, he opened his hand.', 'FS', on=['LIU', 'BOY'], cam=PUSH, wait=.8, do=[*BOY9, (0, 'BOY', 'look', (1350, 1000)), (0, 'LIU', 'look', 'BOY'), (0, 'ZAO', 'look', 'BOY'), ('L0+2.2', 'LIU', 'gesture', 'HC-MOT-028')], post=.4)
     s.shot('MCU', on='BOY', dur=3., do=[(0, 'BOY', 'look', 'LIU'), (.3, 'BOY', 'set', dict(fw=1., fx=.30, fy=.66, hf='open', neck=4, head=2)), (.3, 'BOY', 'hold', {'f': 'HC-PRP-981'})])
     s.shot('AT', at=(960, 560, 1.25), cam=PUSH, dur=3.2, do=[(0, 'LIU', 'hide'), (0, 'ZAO', 'hide'), (0, 'BOY', 'hide'), ('E', 'LIU', 'show'), ('E', 'ZAO', 'show'), ('E', 'BOY', 'show')])
-    s.shot('CU', on='LIU', dur=3.4, do=[(0, 'LIU', 'look', (1420, 760)), (.6, 'LIU', 'emo', 'HC-MOT-059'), (2.2, 'LIU', 'emo', 'HC-MOT-062')])
+    s.shot('CU', on='LIU', dur=3.4, do=[(0, 'LIU', 'look', (1420, 760)), (.6, 'LIU', 'emo', 'HC-MOT-059'), (2.2, 'LIU', 'emo', 'HC-MOT-054')])
     s.shot('MS', on=['ZAO', 'BOY'], lines=[('ZAO', 'He is talking! He is very quiet. He says, this was Stone\'s spoon.', dict(tone='quiet', wait=.8)), ('ZAO', 'He says Stone told him: they only let the small ones go. You are small. Bend down, and be smaller.', dict(tone='quiet', wait=.7))],
            do=[(0, 'ZAO', 'look', 'BOY'), (0, 'BOY', 'look', 'ZAO'), (.1, 'ZAO', 'set', dict(lean=10, neck=8)), ('L1', 'ZAO', 'face', -1), ('L1', 'ZAO', 'look', 'LIU')], post=.4)
     s.shot('MCU', on='ZAO', lines=[('ZAO', 'And he gave him the spoon, and said, you go home first.', dict(tone='quiet', wait=.4))], do=[(0, 'ZAO', 'look', 'LIU')], post=1.8)
-    s.shot('CU', on='LIU', lines=[('LIU', 'Yes. That is him. He always let the others go first.', dict(tone='quiet', wait=1.))], do=[(0, 'LIU', 'look', 'BOY'), ('L0', 'LIU', 'emo', 'HC-MOT-055')], post=1.6)
-    s.shot('MS', on=['LIU', 'BOY'], lines=[('LIU', 'Keep it. Eat with it. It is cut backwards, so it does not slip in the hand.', dict(tone='quiet', wait=.6))], do=[(0, 'ZAO', 'hide'), (0, 'LIU', 'look', 'BOY'), (0, 'BOY', 'look', 'LIU'), ('L0', 'LIU', 'emo', 'HC-MOT-062'), ('L0+.6', 'LIU', 'gesture', 'HC-MOT-028')], post=2.6)
+    s.shot('CU', on='LIU', lines=[('LIU', 'Yes. That is him. He always let the others go first.', dict(tone='quiet', wait=1.))], do=[(0, 'LIU', 'look', 'BOY'), (.2, 'ZAO', 'move', 'hien-430', dict(dur=2.)), ('L0', 'LIU', 'emo', 'HC-MOT-055')], post=1.6)
+    s.shot('MS', on=['LIU', 'BOY'], lines=[('LIU', 'Keep it. Eat with it. It is cut backwards, so it does not slip in the hand.', dict(tone='quiet', wait=.6))], do=[(0, 'ZAO', 'face', 1), (0, 'ZAO', 'look', 'BOY'), (0, 'LIU', 'look', 'BOY'), (0, 'BOY', 'look', 'LIU'), ('L0', 'LIU', 'emo', 'HC-MOT-062'), ('L0+.6', 'LIU', 'gesture', 'HC-MOT-028')], post=2.6)
     s.amb('HC-SFX-053', -6).amb(BIRDS, -4)
     s.music('HC-MUS-075', -6, t0='S6', fade_in=3.)
     return s.cut('rice')

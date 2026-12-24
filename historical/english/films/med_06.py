@@ -1,5 +1,6 @@
 """The Hand in the Wall. English film from historical/films/MED-06.film.txt. One room full of paper is bricked up; the same day is told three times, for three different reasons, by somebody who was seven."""
 from ..kit import CRANE_UP, PULL, PUSH, SLIDE, Sc, film as make
+from ..seats import STOOL
 from .med_01 import dress
 
 SHEN, LAN, VANDAK, MEI, LI, GRAN, BOY, FOLK = 'HC-CHR-076', 'HC-CHR-077', 'HC-CHR-078', 'HC-CHR-018', 'HC-CHR-026', 'HC-CHR-017', 'HC-CHR-153', 'HC-CHR-045'
@@ -202,6 +203,7 @@ def s10():
 def s11():
     s = Sc('S11', 'Old paper', 'HC-BG-041', 'cq_kho_thoc', 'hall')
     s.who('SHEN', SHEN, 1060, -1, 'write_knee', V['SHEN'])
+    s.prop(STOOL, 1064, z=-6, cao=93, w=100)
     s.who('MEI', MEI, 790, 1, SIT, V['MEI'])
     s.prop('HC-PRP-063', 1330, 902, z=1, scale=.8, chi='dong', cao=.6)
     s.prop('HC-PRP-063', 940, 880, z=6, scale=1.1, chi='bai')

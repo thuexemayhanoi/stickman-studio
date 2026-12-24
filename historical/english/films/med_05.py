@@ -160,7 +160,7 @@ def s8():
     s.who('OMAR', OMAR, 780, 1, KNEEL, V['OMAR'])
     s.who('TARIQ', TARIQ, 1000, -1, KNEEL, V['TARIQ'])
     s.who('BAKO', MINER, 620, 1, KNEEL, V['BAKO'], z=3)
-    s.vfx('HC-VFX-039', 0, 0, screen=True, z=70, t0='S3', t1='E', opts=dict(storm=(.8, 13.), glim=False, horizon=240))
+    s.vfx('HC-VFX-039', 0, 0, screen=True, z=70, t0='S3', t1='E', opts=dict(storm=(-2.2, 13.), glim=False, horizon=240))
     s.tell('On the fourth night, the sky turned yellow. Then brown.', 'WS', at=(960, 620, 1.1), do=[(0, 'OMAR', 'emo', 'HC-MOT-057'), (0, 'BAKO', 'emo', 'HC-MOT-057')], sfx=[(.2, WIND, 8), (1., CLOTH, 4)], post=.2)
     s.talk(('OMAR', 'The water! Sir! The water!', dict(emo='afraid', tone='shout', to='TARIQ', sfx=[(0, WIND, 8)])),
            ('TARIQ', 'The papers! Hold on to the papers!', dict(emo='afraid', tone='shout', to='OMAR', sfx=[(0, CLOTH, 6)], post=.3)),
@@ -207,8 +207,8 @@ def s11():
     s = dunes('S11', 'One thing', 'cq_ngay_gio', 'trua')
     s.prop('HC-PRP-061', 1330, 902, z=1, so=1, t0=0, t1='S3')
     s.prop('HC-PRP-061', 1330, 902, z=1, so=1, roi=True, t0='S3')
-    s.who('OLD', MINER, 560, 1, 'HC-MOT-133', V['OLD'])
-    s.who('BAKO', MINER, 700, -1, 'squat', V['BAKO'])
+    s.who('OLD', MINER, 520, 1, 'HC-MOT-133', V['OLD'])
+    s.who('BAKO', MINER, 735, -1, 'squat', V['BAKO'])
     s.who('TARIQ', TARIQ, 900, -1, 'stand', V['TARIQ'])
     s.who('MUSA', MUSA, 1120, -1, 'HC-MOT-004', V['MUSA'])
     s.place('The sixth day')
@@ -283,9 +283,9 @@ def s15():
     s = dunes('S15', 'The last lid', 'med_lang_chieu', 'chieu')
     s.who('TARIQ', TARIQ, 1390, -1, SIT, V['TARIQ'])
     lid(s, 1322, 0, 'S0+8')
-    lid(s, 1236, 'S0+8', 'S1')
-    lid(s, 1104, 'S1', 'S2')
-    lid(s, 894, 'S2', 'S3')
+    lid(s, 1236, 'S0+8', 'S1-.35')
+    lid(s, 1104, 'S1-.35', 'S2-.35')
+    lid(s, 894, 'S2-.35', 'S3')
     lid(s, 1322, 'S3', 'E')
     s.who('ZINA', MINER, 1170, 1, SIT, V['ZINA'])
     s.who('OLD', MINER, 960, 1, SIT, V['OLD'])
@@ -293,8 +293,8 @@ def s15():
     s.who('MUSA', MUSA, 540, 1, SIT, V['MUSA'])
     s.place('The eighth evening')
     s.tell('On the eighth evening there was one lid of water left. By the rule, it was his. He looked at it. And then he gave it to the girl.', 'WS', at=(980, 690, 1.18), cam=PUSH, do=[(7., 'TARIQ', 'gesture', 'HC-MOT-028')], sfx=[(1., SIP, -4)], post=.8)
-    s.shot('MCU', on='ZINA', dur=2.8, do=[(.2, 'ZINA', 'look', 'OLD'), (.4, 'ZINA', 'face', -1)])
-    s.shot('MCU', on='OLD', dur=2.8, do=[(.2, 'OLD', 'look', 'BAKO'), (.4, 'OLD', 'face', -1)])
+    s.shot('MCU', on='ZINA', dur=2.8, do=[(.2, 'ZINA', 'look', 'OLD'), (-.35, 'ZINA', 'face', -1)])
+    s.shot('MCU', on='OLD', dur=2.8, do=[(.2, 'OLD', 'look', 'BAKO'), (-.35, 'OLD', 'face', -1)])
     s.tell('It went all the way around the circle. When it came back to Tariq, it was still full.', 'MCU', on='TARIQ', do=[(3., 'TARIQ', 'emo', 'HC-MOT-059')], post=.8)
     s.talk(('TARIQ', 'Why has nobody taken any?', dict(emo='surprised', tone='quiet', to='BAKO')),
            ('BAKO', 'The thirstiest goes first. That is the rule now.', dict(emo='calm', to='TARIQ')),
@@ -385,12 +385,13 @@ def s20():
     s.who('TARIQ', TARIQ, 1010, -1, SIT, V['TARIQ'])
     s.who('BAKO', MINER, 760, 1, SIT, V['BAKO'])
     s.who('MUSA', MUSA, 1330, -1, SIT, V['MUSA'])
+    s.prop('HC-PRP-012', 1012, 796, z=1, scale=.80, flip=-1, ao='phu', t0='S5+4.4')
     s.shot('WS', at=(980, 700, 1.3), dur=2.8, cam=PUSH)
     s.talk(('TARIQ', 'Do you forgive me?', dict(emo='tears', tone='quiet', to='BAKO', post=1.4)),
            ('BAKO', 'No.', dict(emo='firm', tone='quiet', to='TARIQ', post=1.2)),
            ('BAKO', 'Go to sleep. We will talk about it tomorrow.', dict(emo='calm', tone='quiet', to='TARIQ', post=.6)),
            ('TARIQ', 'There isn’t going to be a tomorrow.', dict(emo='sad', tone='quiet', to='BAKO', post=1.)), wide=None, every=9)
-    s.shot('MS', on=['BAKO', 'TARIQ'], lines=[('KE', 'Bako looked at the guide. He could have said it then. Instead he took the cloth off his own shoulders, and put it over the merchant.', dict(wait=.6))], do=[(0, 'BAKO', 'look', 'MUSA'), (3., 'BAKO', 'look', 'TARIQ'), (3.6, 'BAKO', 'gesture', 'HC-MOT-183'), (5.6, 'TARIQ', 'base', 'HC-MOT-012')], sfx=[(4.4, CLOTH, 0)], post=1.8)
+    s.shot('MS', on=['BAKO', 'TARIQ'], lines=[('KE', 'Bako looked at the guide. He could have said it then. Instead he took the cloth off his own shoulders, and put it over the merchant.', dict(wait=.6))], do=[(0, 'BAKO', 'look', 'MUSA'), (3., 'BAKO', 'look', 'TARIQ'), (3.6, 'BAKO', 'gesture', 'HC-MOT-183'), (6.4, 'TARIQ', 'set', dict(lid=0., head=16, neck=12))], sfx=[(4.4, CLOTH, 0)], post=1.8)
     s.amb(SAND, -6)
     s.music(LOSS, -7, fade_in=2.)
     return s
@@ -409,8 +410,8 @@ def s21():
 
 def s22():
     s = walata('S22', 'Two hundred witnesses', 'ww1_binh_minh', 'rang')
-    s.crowd([MINER, 'HC-CHR-073', 'HC-CHR-075'], 12, 300, 1700, 896, 960, [SIT, KNEEL], faces=-1, seed=22, s0=.9, s1=1.1, dim=.06, gap=(860, 1060))
-    s.who('TARIQ', TARIQ, 540, 1, 'stand', V['TARIQ'], y=874)
+    s.crowd([MINER, 'HC-CHR-073', 'HC-CHR-075'], 12, 690, 1760, 896, 960, [SIT, KNEEL], faces=-1, seed=22, s0=.9, s1=1.1, dim=.06, gap=(860, 1060))
+    s.who('TARIQ', TARIQ, 540, 1, 'stand', V['TARIQ'], y=905)
     s.who('MAN', MINER, 860, -1, SIT, V['MAN'], y=905, hold={'n': ('HC-PRP-062', dict(chi='bau', day_=1.))})
     s.who('WOMAN', MINER, 1050, -1, KNEEL, V['WOMAN'], y=912)
     s.shot('WS', at=(960, 460, 1.), lines=[('KE', 'Behind the dune was the town of Walata.', dict(wait=1.2)), ('KE', 'And along the far side of the sand, shoulder to shoulder, sat two hundred people with water in their laps. They had been there all night.', dict(wait=.8))], sfx=[(.6, 'HC-SFX-041', 0)], post=1.2)

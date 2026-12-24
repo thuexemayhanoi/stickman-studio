@@ -116,7 +116,7 @@ def s5():
     s.prop('HC-PRP-022', 890, 912, z=14, scale=.62)
     s.prop('HC-PRP-021', 1390, 896, z=-6, scale=.8)
     s.prop('HC-PRP-056', 560, 916, z=14, scale=.62, long_='dung', up=(4,), com=(0,) * 5, dua=0, hoi=False)
-    s.crowd(RIDERS, 5, 1300, 1800, 868, 896, ['HC-MOT-009', 'HC-MOT-012'], faces=-1, seed=11, s0=.9, s1=1., dim=.15)
+    s.crowd(RIDERS, 5, 1300, 1800, 868, 896, ['HC-MOT-009', 'HC-MOT-007'], faces=-1, seed=11, s0=.9, s1=1., dim=.15)
     s.place('January 26')
     s.tell('An army needs to eat. This city had been emptied down to the last grain. When you looked into the rice jars, they hummed.', 'WS', on=['HOK', 'YUN'], cam=SLIDE, sfx=[(4.5, 'HC-SFX-028', -4)], post=.3)
     s.talk(('HOK', 'Six days. I have found one radish. Somebody had already stepped on it.', dict(emo='tired')),

@@ -1,5 +1,6 @@
 """The Thirteenth Basket. English film from historical/films/WW1-03.film.txt."""
 from ..kit import CRANE_DOWN, CRANE_UP, PULL, PUSH, SLIDE, Sc, film as make
+from ..seats import ROCK
 
 MARTA, ROSA, PINA, LUCIA, BERTO, TONIO, LUIGI, CAPT = 'HC-CHR-090', 'HC-CHR-091', 'HC-CHR-122', 'HC-CHR-012', 'HC-CHR-008', 'HC-CHR-009', 'HC-CHR-010', 'HC-CHR-013'
 V = dict(MARTA='EN-25', ROSA='EN-27', PINA='EN-24', LUCIA='EN-22', BERTO='EN-03', TONIO='EN-09', CAPT='EN-06', CARRIER='EN-21', LUIGI='EN-04')
@@ -151,6 +152,7 @@ def s7():
     s.who('ROSA', ROSA, 1010, 1, REST, V['ROSA'])
     s.who('PINA', PINA, 1230, -1, REST, V['PINA'], scale=1.12)
     s.who('MARTA', MARTA, 1450, -1, REST, V['MARTA'])
+    s.prop(ROCK, 1210, 892, z=-30, w=980, cao=300)
     pack(s, 995, 262, 1)
     pack(s, 1245, 296, -1)
     s.tell('They rested against the rock, with the baskets still on. If you take one off, nobody has the strength to help you put it back.', 'FS', on=['ROSA', 'PINA', 'MARTA'], cam=PUSH, sfx=[(.4, BREATH, 0)])

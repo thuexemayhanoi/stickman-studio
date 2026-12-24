@@ -1054,8 +1054,8 @@ def the_nhan(g, xep=0., cham=0., keo=None, khay=True, chi=None):
                 g.line([(u, -h * v), (u + d, -h * v + r.uniform(-1, 1))], max(2., h * .034), MUC, .82)
                 u += d + 3.4
         if cham:
-            for i in range((n * 5) % 7 + 1):
-                x, y = -w / 2 + 7 + i * (w - 14) / 7, -5 - (i % 2) * 3
+            for i in range([9, 1, 4, 2, 11, 3, 6, 5, 13, 7, 8, 12, 10, 14].index(n) + 1):      # số chấm = thứ tự nghe được, hai hàng bảy
+                x, y = -w / 2 + 6 + (i % 7) * (w - 12) / 6, -5 - (i // 7) * 7
                 g.ellipse(x, y, 2.6, 2.6, '#2a1d17', outline=False, shade_k=0, alpha=clamp(cham))
                 g.glow(x, y, 8, '#ffd98a', .7 * cham)
     if chi:
