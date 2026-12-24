@@ -1,0 +1,119 @@
+{
+ "film": "MED-05",
+ "mp4_sha256": "0c85ad73c28d79a7f408652ea49d22b1fe1b0a937d5cb0fe3f799ea29022ae5d",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 16,
+  "dien_xuat": 8,
+  "nhan_vat": 7,
+  "boi_canh": 11,
+  "dien_thoai": 8,
+  "loi": 9,
+  "am": 8,
+  "lich_su": 7
+ },
+ "total": 74,
+ "blockers": [
+  "141,75-145,5 s: vật lơ lửng, bát nước treo giữa không trung, không ai cầm",
+  "529,05-534,6 s: vật lơ lửng, chuỗi giọt nước treo trên khăn và trán Tariq, tách khỏi tay Musa"
+ ],
+ "findings": [
+  {
+   "t": 22.5,
+   "level": "nhẹ",
+   "what": "Tên phim đè ngang người Musa, chữ sáng trên nền muối trắng nên độ tương phản thấp ở khung 640 px; vẫn đọc được."
+  },
+  {
+   "t": 47.5,
+   "level": "nhẹ",
+   "what": "47-50 s: đầu Bako bị mép trên khung cắt trong lúc ông già nói."
+  },
+  {
+   "t": 55.0,
+   "level": "nhẹ",
+   "what": "'Twelve men' thường chỉ vẽ 6-8 người (52-58, 688, 777-788 s). Ở 777-788 s một người giữ tay giơ cứng."
+  },
+  {
+   "t": 120.6,
+   "level": "vừa",
+   "what": "120-130 s: thứ tự chia nước (chủ buôn, thư lại, người dẫn đường, mười hai người) chỉ có trong lời. Mọi người ngồi yên, không thấy nắp bầu, không ai uống, không thấy thư lại trong khung."
+  },
+  {
+   "t": 133.0,
+   "level": "nhẹ",
+   "what": "Đường thêu trên áo Musa đọc thành chữ 'VIC' ở mọi cảnh ông ngồi (118-142, 187-215, 362-388, 457, 552-562, 742-765 s)."
+  },
+  {
+   "t": 141.75,
+   "level": "nặng",
+   "what": "LỖI CHẶN, 141,75-145,5 s: bát nước lơ lửng ngang cằm giữa ông già và người ngồi sau, không ai cầm. Bako chỉ chạm vào khoảng 143,5-144,25 s rồi rút tay, bát vẫn đứng nguyên một chỗ. Không ai uống."
+  },
+  {
+   "t": 195.0,
+   "level": "vừa",
+   "what": "Lớp cồn cát nền bị cắt bằng một cạnh thẳng đứng, trông như bức tường hoặc cái hộp. Lặp ở nhiều cảnh: khoảng 118-160, 172-215, 265-291, 335-355, 505-545, 649, 825-835 s."
+  },
+  {
+   "t": 267.5,
+   "level": "nhẹ",
+   "what": "Zina có tóc ngắn lởm chởm và áo ngắn nên dễ bị nhìn thành bé trai, chưa khớp với 'granddaughter'."
+  },
+  {
+   "t": 270.0,
+   "level": "vừa",
+   "what": "267-274 s: lời kể nói ông siết tay cháu nhưng hai người đứng rời nhau, tay Zina đưa ra không, không có cái nắm tay."
+  },
+  {
+   "t": 282.5,
+   "level": "nhẹ",
+   "what": "280-296 s: Zina đứng trên sườn cồn dốc với bóng đổ nằm ngang như trên đất phẳng."
+  },
+  {
+   "t": 292.4,
+   "level": "nặng",
+   "what": "292,4-296,5 s: lời kể nói Zina 'twisting the end of her scarf' nhưng hình cho thấy cô cầm một ổ bánh mì dài có vết rạch trong bao giấy; khăn thật vẫn nằm yên sau cổ. Sai đạo cụ, lạc thời, làm hỏng manh mối để Bako nghi ngờ ở 297 s."
+  },
+  {
+   "t": 318.0,
+   "level": "nhẹ",
+   "what": "Tảng muối được dỡ khỏi lạc đà ngoài hình; sau cú cắt nó đã nằm dưới đất giữa chân lạc đà."
+  },
+  {
+   "t": 400.0,
+   "level": "vừa",
+   "what": "Nhiều đoạn thoại lặp cùng một kiểu máy qua vai, với đầu đen nhòe chiếm tới một phần ba khung; hình đơn điệu và chật trên điện thoại."
+  },
+  {
+   "t": 525.5,
+   "level": "nhẹ",
+   "what": "525-526,5 s: động tác nằm xuống đột ngột, chân và áo Musa chồng lên Zina khi bước qua."
+  },
+  {
+   "t": 529.05,
+   "level": "nặng",
+   "what": "LỖI CHẶN, 529,05-534,6 s: chuỗi 3-5 giọt nước xanh treo giữa không trung trên khăn và trán Tariq. Giọt đã có khi Musa còn đứng cầm gậy và vẫn còn ở 533,3-534,6 s khi tay ông đã ở xa. Giọt rơi vào khăn, trán, mắt chứ không vào môi như lời kể."
+  },
+  {
+   "t": 531.0,
+   "level": "vừa",
+   "what": "Lời kể nói Musa đi từ người ngủ này sang người khác nhưng hình chỉ có một người nhận nước. Tay và vạt áo Musa vung loạn; 533,5-534,6 s một mảng áo xám lớn thõng xuống quá gối."
+  },
+  {
+   "t": 535.0,
+   "level": "vừa",
+   "what": "Tấm vải của Bako: đắp khi ngủ ở 505-529 s, mất ở 535-539 s, có lại trên vai từ khoảng 540 s."
+  },
+  {
+   "t": 688.0,
+   "level": "vừa",
+   "what": "688-693 s: 'The thirstiest drank first. Tariq drank last.' là cái kết của trò chia nước nhưng không ai uống, cả nhóm chỉ đứng thành hàng."
+  },
+  {
+   "t": 817.0,
+   "level": "nhẹ",
+   "what": "812-845 s: thương nhân mới mặc áo xanh lá, mũ đỏ nhọn vành trắng, lạc kiểu so với đoàn buôn Sahara thế kỷ 14."
+  }
+ ],
+ "method": "Tự tính sha256 của MP4. Xem toàn phim (850,5 s) bằng bảng ảnh cách nhau 5 s, hai lượt lệch pha nhau 2,5 s; các chỗ nghi ngờ xem dày hơn và ở cỡ đầy đủ. Không xem từng khung hình nên lỗi rất ngắn có thể sót. Đọc hết SRT và xem ảnh bìa. Tôi KHÔNG NGHE ĐƯỢC: mục 'am' và phần nghe của mục 'loi' chấm từ số đo kỹ thuật và SRT (-15,0 LUFS; đỉnh thật -1,7 dBTP; lời cao hơn nhạc trung vị 17,6 dB, thấp nhất 13,9 dB; 177 câu nhận dạng lại, CER trung bình 0,006; khẩu hình 129/132 câu lệch không quá 2 khung hình). Độ hay của giọng, nhạc và việc tiếng động khớp hành động chưa được tai người kiểm. Không đọc kịch bản, mã nguồn, lịch sử git hay phiếu chấm khác. Đây là điểm của tác nhân, không thay điểm người duyệt."
+}

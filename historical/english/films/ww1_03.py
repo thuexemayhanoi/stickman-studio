@@ -101,7 +101,7 @@ def s4():
     s.who('MARTA', MARTA, 'cua-330', 1, 'stand', V['MARTA'])
     s.who('PINA', PINA, 'cua-60', -1, 'stand', V['PINA'], scale=1.12)
     s.who('ROSA', ROSA, 'cua-590', 1, 'HC-MOT-002', V['ROSA'])
-    pack(s, 1310, 329, -1, t0='S1')
+    pack(s, 1310, 288, -1, t0='S1')
     pack(s, 780, 280, 1)
     s.tell('A box like that needs two people, and two more to change with. They were one short. One girl put up her hand.', 'WS', on=['ROSA', 'MARTA', 'PINA'], cam=PUSH, do=[(3.5, 'PINA', 'gesture', 'HC-MOT-196')])
     s.talk(('PINA', 'I am seventeen.', dict(emo='firm')),
@@ -118,11 +118,12 @@ def s5():
     s.who('MARTA', MARTA, 760, 1, 'stick', V['MARTA'])
     s.who('PINA', PINA, 1040, -1, 'stand', V['PINA'], scale=1.12)
     s.who('BERTO', BERTO, 1290, -1, 'stand', V['BERTO'], hold={'n': LANTERN})
-    pack(s, 1040, 329, -1)
+    pack(s, 1040, 288, -1, t1='S2')
+    pack(s, 1040, 288, 1, t0='S2')
     s.crowd([MARTA, ROSA, MARTA], 5, 120, 560, 893, 908, ['HC-MOT-010', 'HC-MOT-003'], faces=1, seed=15, dim=.2)
     s.shot('WS', on=['MARTA', 'PINA', 'BERTO'], cam=PUSH, lines=[('MARTA', 'Three rules. Nobody sings loudly. Nobody walks alone. And nobody asks what is in a basket.', dict(wait=.8))], do=[(0, 'MARTA', 'look', 'PINA'), (0, 'PINA', 'look', 'MARTA')], sfx=[(.2, PINE, 0)])
     s.talk(('PINA', 'May I guess?', dict(emo='smile', hear='tired')),
-           ('BERTO', "Guessing is free. I say it is the captain's wine. You see? It is lighter already.", dict(emo='smile', to='PINA', hear='smile', post=.5)), wide=None, group=['PINA', 'MARTA'])
+           ('BERTO', "Guessing is free. I say it is the captain's wine. You see? It is lighter already.", dict(emo='smile', to='PINA', hear='smile', post=.5, do=[(0, 'PINA', 'face', 1)])), wide=None, group=['PINA', 'MARTA'])
     s.shot('MS', on=['PINA', 'BERTO'], lines=[('KE', 'That was Corporal Berto. The army sent one soldier with every group, to protect the women.', dict(wait=.3)), ('KE', 'He had a bad leg, he sang out of tune, and until tonight he had never carried anything.')], do=[(0, 'BERTO', 'look', 'PINA'), (0, 'PINA', 'face', 1), (0, 'PINA', 'look', 'BERTO')], post=.6)
     s.amb(BLIZZARD, -5)
     return s
@@ -153,8 +154,8 @@ def s7():
     s.who('PINA', PINA, 1230, -1, REST, V['PINA'], scale=1.12)
     s.who('MARTA', MARTA, 1450, -1, REST, V['MARTA'])
     s.prop(ROCK, 1210, 892, z=-30, w=980, cao=300)
-    pack(s, 995, 262, 1)
-    pack(s, 1245, 296, -1)
+    pack(s, 995, 236, 1)
+    pack(s, 1245, 212, -1)
     s.tell('They rested against the rock, with the baskets still on. If you take one off, nobody has the strength to help you put it back.', 'FS', on=['ROSA', 'PINA', 'MARTA'], cam=PUSH, sfx=[(.4, BREATH, 0)])
     s.talk(('PINA', 'I know the cook up there. Tonio. He cannot write, so I write to his wife for him.', dict(emo='smile', hear='smile')),
            ('ROSA', 'And what does he say?', dict(emo='doubt')),
@@ -188,7 +189,7 @@ def s9():
     s.who('BERTO', BERTO, 1250, -1, 'stand', V['BERTO'])
     s.who('PINA', PINA, 1470, -1, 'stand', V['PINA'], scale=1.12)
     s.who('ROSA', ROSA, 440, 1, 'HC-MOT-002', V['ROSA'])
-    pack(s, 1470, 329, -1)
+    pack(s, 1470, 288, -1)
     pack(s, 440, 280, 1)
     s.prop(BOX, 980, 628, z=4, treo=True, lac=2.4, t1=1.5)
     s.prop(BOX, 970, F + 6, z=4, vo=1., he=.4, don=False, rot=-5., t0=1.5)
@@ -242,7 +243,7 @@ def s12():
     s.who('P1', MARTA, 700, -1, CARRY, None)
     s.who('P2', MARTA, 1210, -1, CARRY, V['CARRIER'])
     s.prop('HC-PRP-141', 955, F, z=4, cao=150, chan_=1., tay=1., tuyet=.4, nhun=.6)
-    pack(s, 1420, 329, -1)
+    pack(s, 1420, 288, -1)
     s.tell('At the narrow place, another group was coming down. Going up, they carried bread. Going down, they carried people.', 'WS', on=['P1', 'P2', 'PINA', 'BERTO'], cam=SLIDE, do=[(0, 'PINA', 'look', (900, 760)), (0, 'BERTO', 'look', (900, 760))])
     s.shot('AT', at=(940, 760, 2.9), dur=2.6)
     s.shot('MCU', on='PINA', lines=[('PINA', 'That is a stamp. Nino.', dict(tone='quiet', wait=.3))], do=[(0, 'PINA', 'look', (900, 760)), ('L0', 'PINA', 'emo', 'HC-MOT-057')], post=.5)
@@ -315,7 +316,7 @@ def s17():
     s.who('MARTA', MARTA, 1090, 1, 'stand', V['MARTA'])
     s.who('BERTO', BERTO, 1370, -1, 'stand', V['BERTO'], hold={'n': LANTERN})
     pack(s, 520, 280, 1, board=True)
-    pack(s, 790, 329, 1, board=True)
+    pack(s, 790, 288, 1, board=True)
     s.prop(BOARD, 1010, 604, z=-3, scale=.86, rot=78, chi='mot')
     s.shot('MCU', on='ROSA', lines=[('ROSA', 'I will take Luigi. He is afraid of the dark.', dict(tone='quiet', wait=.5))], do=[('L0', 'ROSA', 'emo', 'HC-MOT-062')], post=.4)
     s.shot('MCU', on='PINA', lines=[('PINA', 'Tonio.', dict(tone='quiet', wait=.5))], do=[('L0', 'PINA', 'emo', 'HC-MOT-063')], post=.5)
@@ -333,7 +334,7 @@ def s18():
     s.who('MARTA', MARTA, 'giua+190', -1, 'stand', V['MARTA'])
     s.who('PINA', PINA, 'lieu', -1, 'stand', V['PINA'], scale=1.12)
     s.crowd([BERTO, CAPT, LUIGI], 4, 600, 800, 893, 902, ['HC-MOT-002', 'HC-MOT-009'], faces=1, seed=12, dim=.12, emo='HC-MOT-052')
-    pack(s, 1420, 329, -1, board=True)
+    pack(s, 1420, 288, -1, board=True)
     s.tell('They reached the post at three in the morning. And the men whose names they were carrying came running out to meet them.', 'WS', on=['TONIO', 'MARTA', 'PINA'], cam=PUSH, sfx=[(.6, 'HC-SFX-151', -4)])
     s.talk(('TONIO', 'Thirteen! There is a new one! Come in, come in, the soup is hot!', dict(emo='smile', hear='sad')),
            ('MARTA', 'First I want my three sacks.', dict(emo='firm', wait=.6, hear='surprised')),

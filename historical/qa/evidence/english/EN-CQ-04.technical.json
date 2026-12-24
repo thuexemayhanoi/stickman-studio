@@ -1,6 +1,6 @@
 {
  "film": "EN-CQ-04",
- "mp4_sha256": "0ae74c643d9f0146f74ff259f4c09e258c4635b11e9232ff87fc34d883a1b64a",
+ "mp4_sha256": "41772d8fa34ca6d9da1593931cf0f4b3ab23e16e111d026935cf551dfa30a17e",
  "passed": 17,
  "total": 17,
  "ok": true,
@@ -29,7 +29,7 @@
   "frames": 18648,
   "planned_frames": 18648,
   "bitrate_mbps": 2.15,
-  "bytes": 208655425,
+  "bytes": 208885520,
   "video": "h264 1920x1080 24/1 yuv420p bt709",
   "audio": "aac 48000 2ch",
   "black": [],
@@ -169,7 +169,7 @@
     "line": "S8.05.0",
     "t": 230.75,
     "psnr": {
-     "-3": 36.5,
+     "-3": 36.6,
      "-1": 39.0,
      "0": 40.5,
      "1": 37.1,
@@ -291,6 +291,7 @@
    "HC-PRP-046",
    "HC-PRP-047",
    "HC-PRP-159",
+   "HC-PRP-906",
    "HC-PRP-991",
    "HC-PRP-992",
    "HC-PRP-993",

@@ -1,0 +1,98 @@
+{
+ "film": "EN-MED-05",
+ "mp4_sha256": "9abbeea4ee25b6e31dfc3c4408d300594dfa39ed19ab2e9730b85b8d568c7f78",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 17,
+  "dien_xuat": 9,
+  "nhan_vat": 8,
+  "boi_canh": 12,
+  "dien_thoai": 8,
+  "loi": 9,
+  "am": 8,
+  "lich_su": 9
+ },
+ "total": 80,
+ "blockers": [
+  "525,8–528,0 s: người xuyên người thấy rõ. Musa đi xuyên qua Zina đang nằm, chân và gậy đè qua thân và mặt cô bé trên cùng mặt đất; ngay trước đó Zina và Tariq gập người lơ lửng khỏi mặt đất khi đổi từ ngồi sang nằm."
+ ],
+ "findings": [
+  {
+   "t": 526.0,
+   "level": "nặng",
+   "what": "CHẶN. Toàn cảnh đêm thứ chín, 525,8–528,0 s: Musa đi xuyên qua Zina. Chân và gậy của ông cùng một mặt đất với cô bé, gậy cắm qua thân, hai bàn chân đè lên mặt và đầu cô, nhìn rõ khoảng 1,5 giây ở giữa khung. Đây là cảnh then chốt (gấu áo ướt), không phải chuyển cảnh."
+  },
+  {
+   "t": 525.9,
+   "level": "nặng",
+   "what": "Cùng cảnh: Zina và Tariq đang ngồi thức, trong khoảng 0,4 giây gập người lơ lửng khỏi mặt đất (chân Zina chổng lên sau lưng) rồi thành tư thế ngủ, đúng lúc Musa bước vào. Xem 526,0 s."
+  },
+  {
+   "t": 436.25,
+   "level": "nặng",
+   "what": "Lượt nước cuối, cú chuyển cảm xúc của phim: cái bát biến khỏi tay Tariq và hiện trong tay Zina ngay khung kế tiếp, không ai đưa tay. Lời kể nói 'he gave it to the girl' nhưng hình không có động tác trao."
+  },
+  {
+   "t": 690.8,
+   "level": "nặng",
+   "what": "Bát nước nhảy từ miệng ông già sang tay Tariq trong một khung hình, vượt qua người thư lại đứng giữa. Ông già còn đưa tay không ở miệng như đang uống tới khoảng 693 s, đầu gậy nhấc khỏi đất."
+  },
+  {
+   "t": 126.3,
+   "level": "vừa",
+   "what": "Đêm thứ nhất, 124–129 s: bát nước cũng nhảy cóc trong cùng một cú máy: Tariq → thư lại (qua nồi nước) → Musa (qua đống lửa) → Bako (qua đầu Zina)."
+  },
+  {
+   "t": 319.2,
+   "level": "vừa",
+   "what": "Tảng muối và yên đỏ rời lưng lạc đà trong một khung, dây buộc biến mất, tảng muối rơi trước chân lạc đà mà Musa không cởi hay đẩy; sau đó cũng không thấy ông già được đưa lên lạc đà."
+  },
+  {
+   "t": 231.8,
+   "level": "vừa",
+   "what": "Bão cát: lời thoại 'Hold hands! If you can't find a hand, take a foot!' nhưng mọi người quỳ yên, tay để trên đùi, không ai nắm tay, áo khăn không bay; Musa và Zina không có mặt trong cảnh bão."
+  },
+  {
+   "t": 531.0,
+   "level": "vừa",
+   "what": "Vắt gấu áo: nước rơi thành chuỗi hạt thẳng từ nắm tay, không thấy gấu áo ướt, chảy xuống má và râu chứ không vào môi; lời kể nói đi từ người này sang người khác nhưng hình chỉ có Tariq."
+  },
+  {
+   "t": 49.6,
+   "level": "vừa",
+   "what": "Cắt đầu nhân vật phụ trong khung thoại: Bako mất nửa mặt trên (49,6–53,7 s), Musa mất phần mắt trở lên (177–179 s)."
+  },
+  {
+   "t": 24.0,
+   "level": "nhẹ",
+   "what": "Tên phim và dòng năm đè lên người Musa và nền cát sáng; 'Taghaza, the salt mines' (27–31 s) chữ kem nhỏ trên cát, khó đọc ở khung 640 px. Các nhãn 184 s, 510 s, 817 s đè lên thân người hoặc bụi cỏ."
+  },
+  {
+   "t": 690.0,
+   "level": "nhẹ",
+   "what": "Trùng mẫu nhân vật: một bản sao ông già tóc trắng áo xanh xám đứng ngay sau ông già đang uống; trong đám dân Walata (657–680 s) có người vác tảng muối dùng lại từ mỏ."
+  },
+  {
+   "t": 815.5,
+   "level": "nhẹ",
+   "what": "Đoàn lạc đà 'một năm sau': người và lạc đà gần như giậm chân tại chỗ so với đụn cát, lạc đà không bước; lời kể tả một đoàn đang đi."
+  },
+  {
+   "t": 545.0,
+   "level": "nhẹ",
+   "what": "Lời kể nói không ai còn sức chất muối lại lên lạc đà nhưng trong khung không có muối lẫn lạc đà."
+  },
+  {
+   "t": 60.0,
+   "level": "nhẹ",
+   "what": "Diễn xuất lặp: Tariq giữ một dáng ôm cặp giấy gần như cả phim, Bako giữ một dáng tay chìa; phần lớn thoại là khuôn qua vai với đầu đen mờ. Mắt và lông mày làm việc tốt, thân người ít diễn."
+  },
+  {
+   "t": 566.0,
+   "level": "nhẹ",
+   "what": "Áo khoác của Omar có cổ bẻ và cúc như áo hiện đại, không hợp năm 1352. Còn lại bối cảnh hợp: nhà muối Taghaza, tháp đất Walata, người đưa thư đi trước, 100 đồng vàng, phóng thích nô lệ; hư cấu được ghi ở cuối phim và mô tả."
+  }
+ ],
+ "method": "Đọc trọn SRT, xem bảng khung cả phim 4 giây một khung (512 px), rồi trích khung dày (3–24 khung/giây) và khung 1920×1080 ở các chỗ nghi ngờ; xem ảnh bìa và JSON; soát chính tả chữ trên hình (không thấy lỗi). Không xem kịch bản, mã hay phiếu chấm cũ. Không nghe được: mục âm thanh và lời chấm theo số đo EN-MED-05.technical.json (−15,0 LUFS, đỉnh −1,6 dBTP, lời cao hơn nhạc 13,9–17,6 dB, CER 0,006, khẩu hình 129/132 câu trong ±2 khung), ffmpeg silencedetect (không có khoảng lặng dưới −45 dB dài quá 0,7 s) và SRT; chưa kiểm được chất giọng, độ phân biệt giọng và tiếng động có khớp hành động hay không."
+}

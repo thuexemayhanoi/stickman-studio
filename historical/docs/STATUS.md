@@ -16,6 +16,9 @@ Cập nhật khi khép mỗi phiên. Số liệu sống nằm ở `HISTORICAL_40
 - Phim đã giao, mã sha256 và ngày: `docs/ENGLISH_DELIVERY.md`. Bằng chứng kiểm máy: `qa/evidence/english/`. **Chưa phim nào có phiếu người duyệt.**
 - MP4 không nằm trong git và máy phiên này là tạm: bản giữ lâu là bản chủ dự án tải từ phiên làm việc. Muốn dựng lại một phim: cài Kokoro như trong `docs/ENGLISH.md`, rồi `python3 -m historical.english.make <ID> --jobs 4` và `python3 -m historical.qa.technical EN-<ID>`.
 - Dựng cả loạt: tạo tệp rỗng `out/english/ready/<ID>` rồi chạy `HC_AUDIO_THREADS=1 python3 -m historical.english.queue --jobs 4 --voices 1`; phim xong nằm ở `done`, phim lỗi ở `failed`.
+- Tác nhân độc lập đã chấm trên đúng MP4 hiện hành, không còn lỗi chặn: CQ-01 78, WW2-09 74, WW3-03 74, WW1-08 74, MED-05 78 (bản fad4c321). Các phim còn lại chỉ qua kiểm máy. Phiếu ở `qa/evidence/english/review/`, phiếu của bản cũ ở `superseded/`.
+- Tác nhân chấm không nghe được tiếng: giọng, nhạc và tiếng động cần người nghe.
+- `pipeline/build.py` đo lại đỉnh thật sau khi nén AAC và hạ âm lượng nếu vượt -1,05 dBTP.
 - Việc còn lại: người duyệt xem và nghe từng phim; đăng YouTube là việc của chủ dự án.
 - Khi hàng đợi đang chạy thì đừng sửa `core/`: phim đang dựng phải dựng lại từ đầu.
 

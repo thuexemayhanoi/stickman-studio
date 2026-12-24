@@ -1,0 +1,118 @@
+{
+ "film": "MED-05",
+ "mp4_sha256": "d738f631b61c6e3da66364fea02ef6f7cccab91652bebdc21f913528ddb8e1b9",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 17,
+  "dien_xuat": 10,
+  "nhan_vat": 7,
+  "boi_canh": 11,
+  "dien_thoai": 7,
+  "loi": 9,
+  "am": 8,
+  "lich_su": 8
+ },
+ "total": 77,
+ "blockers": [
+  "541,0–549,2 s: hai nhân vật xuyên người thấy rõ (Bako ngồi xuyên qua ông già, đầu ông già thò ra dưới áo choàng của Bako)."
+ ],
+ "findings": [
+  {
+   "t": 22.0,
+   "level": "nhẹ",
+   "what": "22–26 s: tên phim chạy qua người Musa và nền rối; 186, 361, 510 s chữ mốc thời gian đè lên người ngủ; 846–850 s chữ cuối đè lên chân. Vẫn đọc được, không thấy lỗi chính tả."
+  },
+  {
+   "t": 43.0,
+   "level": "vừa",
+   "what": "43–51 s: người thợ mỏ ở hậu cảnh sau lưng ông già không thấy tay chân, thân thuôn nhọn như cái đuôi, treo trước thành hố. Không chặn vì nhỏ, bị làm mờ và nằm ở hậu cảnh, nhưng lộ trong cảnh gần dài."
+  },
+  {
+   "t": 49.7,
+   "level": "vừa",
+   "what": "49,7–51 s: đầu Bako bị cắt ngang mặt ở mép trên khi ông già nói; khoảng 178 s đầu Musa bị cắt khi Zina nói."
+  },
+  {
+   "t": 54.0,
+   "level": "vừa",
+   "what": "54 s: hai Bako giống hệt nhau trong đám đông (khăn đỏ, râu, cuộn dây)."
+  },
+  {
+   "t": 54.0,
+   "level": "vừa",
+   "what": "54, 78 và 689–693 s: đầu tròn của tảng muối che miệng người đứng sau; tảng muối trông như khúc gỗ cuộn, không giống phiến muối."
+  },
+  {
+   "t": 62.0,
+   "level": "nhẹ",
+   "what": "62–78 s và về sau: áo tối có cổ bẻ, cúc và gậy tre của Omar gợi Đông Á hoặc hiện đại hơn là Sahara thế kỷ 14."
+  },
+  {
+   "t": 65.0,
+   "level": "vừa",
+   "what": "Cả phim (ví dụ 65, 112, 176, 351, 454, 700, 838 s): đầu đen mờ ở tiền cảnh lặp lại trong phần lớn cảnh thoại, có lúc che đến khoảng một phần ba khung."
+  },
+  {
+   "t": 91.0,
+   "level": "vừa",
+   "what": "91–95 s: Musa nói Tariq đang vẫy tay trước mặt mình, nhưng Tariq giữ cả hai tay ở hộp, không vẫy."
+  },
+  {
+   "t": 221.0,
+   "level": "nhẹ",
+   "what": "221–232 s: lời kể nói đêm thứ tư, hình là ban ngày có mặt trời."
+  },
+  {
+   "t": 244.0,
+   "level": "vừa",
+   "what": "244–252 s: Musa đổi đột ngột giữa quỳ, đứng, cúi; lúc 245 s giày treo khỏi tư thế quỳ. Động tác ngửi cát khó nhận ra."
+  },
+  {
+   "t": 278.0,
+   "level": "nhẹ",
+   "what": "278–294 s: Zina được sai lên đụn cát để nhìn, nhưng đứng giữa sườn dốc và quay mặt về trại."
+  },
+  {
+   "t": 318.7,
+   "level": "vừa",
+   "what": "318,7–319,2 s: yên, bọc đỏ và dây buộc trên lạc đà biến mất cùng lúc, chỉ một tảng muối rơi xuống."
+  },
+  {
+   "t": 430.0,
+   "level": "nhẹ",
+   "what": "430–446 s: lời nói đi hết vòng tròn, hình chỉ có năm người ngồi thành hàng ngang."
+  },
+  {
+   "t": 510.0,
+   "level": "nặng",
+   "what": "510–549 s và 640–655 s: nhóm người ngủ là một đống thân, đầu, tay chồng lẫn nhau, khó biết tay chân của ai; tảng muối vẫn buộc trên lưng khi ngủ. Không tính là lỗi chặn riêng vì có thể hiểu là nằm sát nhau."
+  },
+  {
+   "t": 530.0,
+   "level": "vừa",
+   "what": "530–536 s: lời nói vắt nước lên môi, nhưng các giọt có viền như chuỗi hạt rơi vào thái dương và mắt Tariq; không thấy vạt áo ướt được vắt."
+  },
+  {
+   "t": 541.0,
+   "level": "nặng",
+   "what": "CHẶN. 541,0–549,2 s (cả cảnh, nét, toàn thân): Bako ngồi xuyên qua người ông già. Chân và áo ông già thò ra bên trái, đầu thò ra dưới áo choàng và giữa hai chân Bako. Hai nhân vật chiếm cùng một chỗ, thấy rõ ở khung đầy đủ."
+  },
+  {
+   "t": 655.0,
+   "level": "vừa",
+   "what": "655–658 s: Tariq đang ở trước đụn cát thì nhảy thẳng sang đám đông trong thị trấn; không có hình cho thấy thị trấn nằm ngay sau đụn cát, làm yếu cú lật chính."
+  },
+  {
+   "t": 670.0,
+   "level": "vừa",
+   "what": "670–688 s: lời kể hai trăm người mang nước, hình là vài mẫu người lặp lại, có người ôm tảng muối hoặc giỏ đá trắng, ít thấy đồ đựng nước."
+  },
+  {
+   "t": 689.0,
+   "level": "nhẹ",
+   "what": "689–693 và 778–790 s: người đã được tự do vẫn mang tảng muối."
+  }
+ ],
+ "method": "Không nghe được âm thanh: mục am và loi chấm từ số đo máy (EN-MED-05.technical.json) và phụ đề SRT, không phải từ việc nghe. Hình: xem khung lấy mẫu trên toàn phim (khoảng 4 giây một khung), lấy dày hơn và cắt phóng to ở các chỗ nghi ngờ; không xem từng khung nên lỗi rất ngắn có thể bị sót. Đã đọc hết SRT, xem ảnh bìa và mô tả. Độ đọc trên điện thoại xét ở khung thu nhỏ 640 px. Bối cảnh lịch sử xét theo hiểu biết chung về ghi chép của Ibn Battuta, không tra nguồn. Không đọc kịch bản, mã nguồn hay các bản chấm khác."
+}

@@ -20,9 +20,13 @@ def main(name):
     if not sums['mp4'][0] == qa['mp4_sha256'] == seo['video_sha256']:
         raise SystemExit(f'{name}: the MP4, its metadata and its technical check do not belong together')
     rows = [q for q in LIST.read_text().splitlines() if f'| {name} |' not in q]
-    n = sum(q[2:3].isdigit() for q in rows) + 1
     day = datetime.date.today().isoformat()
-    rows.append(f"| {n} | {name} | {seo['title'].replace('|', '/')} | {seo['duration']} | {qa['passed']}/{qa['total']} | `{sums['mp4'][0][:16]}…` | {day} | {day} |")
+    rows.append(f"| 0 | {name} | {seo['title'].replace('|', '/')} | {seo['duration']} | {qa['passed']}/{qa['total']} | `{sums['mp4'][0][:16]}…` | {day} | {day} |")
+    n = 0
+    for i, q in enumerate(rows):                             # one running number, also after a film is replaced
+        if q[2:3].isdigit():
+            n += 1
+            rows[i] = f'| {n} |' + q.split('|', 2)[2]
     LIST.write_text('\n'.join(rows) + '\n')
     print(rows[-1], [k for k, v in qa['checks'].items() if not v], qa['info']['dialogue']['doubtful'], qa['info']['flash']['o10'])
     for k in ('mp4', 'jpg', 'json', 'srt'):

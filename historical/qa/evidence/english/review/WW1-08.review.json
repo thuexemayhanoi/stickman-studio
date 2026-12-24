@@ -1,103 +1,116 @@
 {
  "film": "WW1-08",
- "mp4_sha256": "a54e9b320a9101f8d9905620c32cb4f29d6f4cef3dd3fece29a2f88302a53767",
+ "mp4_sha256": "013c2a01f533c0c0a4c3fe35862a04a745c5860af392eb697dd20cd5a9342a17",
  "reviewer": "tác nhân QA độc lập",
  "reviewer_kind": "agent",
  "scores": {
-  "ke_chuyen": 15,
+  "ke_chuyen": 17,
   "dien_xuat": 9,
   "nhan_vat": 8,
   "boi_canh": 11,
   "dien_thoai": 7,
   "loi": 8,
-  "am": 8,
-  "lich_su": 6
+  "am": 7,
+  "lich_su": 7
  },
- "total": 72,
- "blockers": [
-  "Vật lơ lửng thấy rõ, khoảng 699–727 s: dây ống nghe điện thoại của Maya kết thúc bằng một đầu nhọn giữa không khí, không nối vào đâu, trong suốt cảnh cận."
- ],
+ "total": 74,
+ "blockers": [],
  "findings": [
   {
-   "t": 699.0,
+   "t": 754.0,
    "level": "nặng",
-   "what": "Cảnh cận Maya gọi điện (khoảng 699–727 s): dây ống nghe to, nét sắc, cong lên rồi kết thúc bằng một đầu nhọn lơ lửng giữa không khí, không nối vào máy hay bàn. Thấy rõ trong mọi khung cận của cảnh. Lỗi chặn."
+   "what": "Lời kể ở cao trào: 'An old man took off his hat, and held it for a long time', nhưng suốt 752–760 s chỉ có cảnh toàn dân làng đứng yên; không ông cụ nào đội mũ, không ai bỏ mũ. Hình không cho thấy đúng khoảnh khắc xúc động nhất của phim, lời và hình trái nhau."
   },
   {
-   "t": 547.0,
-   "level": "nặng",
-   "what": "Các dấu chấm trên thẻ mâu thuẫn với lời giải bí ẩn: đếm được 1 đến 7 chấm, mỗi số lặp ở hai thẻ (thẻ 7 và 14 đều 1 chấm, 1 và 8 đều 6, 4 và 11 đều 7), nên không thể xếp thứ tự 14 bản ghi. Thẻ 9 có 4 chấm, thẻ 1 có 6 chấm, dù lời kể nói 9 đứng ngay trước 1; thẻ 14 là bản cuối nhưng chỉ có 1 chấm."
-  },
-  {
-   "t": 728.0,
-   "level": "nặng",
-   "what": "Dân làng Nepal năm 2015 mặc như nông dân Đông Á thời phong kiến: nón lá chóp, búi tó, áo thắt dây, đi chân trần, đòn gánh. Sai cả nơi lẫn thời, làm hỏng cảnh kết ở quê nhà (728–760 s)."
-  },
-  {
-   "t": 381.0,
+   "t": 660.0,
    "level": "vừa",
-   "what": "Cảnh then chốt 'mười hai tấm thẻ' (381–407 s) không có tấm thẻ nào trên hình: lời kể nói rút thẻ, đọc tên làng, vẽ hình nhỏ ở góc, nhưng Elsa chỉ đưa hai tay không ra trên mặt bàn. Dấu chữ thập và con dê ở 557–566 s cũng không được cho xem."
+   "what": "Hàng tù binh Himalaya mùa xuân 1917 (660–688 s) mặc đồ dân sự chắp vá: mũ phớt vành, khăn đỏ, tím, xanh lá, áo sơ mi trắng tay không, túi vải vác vai, như phu bến cảng. Chỉ Harka giống lính. Không hợp tù binh Gurkha ở Wünsdorf. Nhà gỗ có hiên và cổng gỗ kiểu miền Tây, khác hẳn trại đã thấy ở 140–170 s."
   },
   {
-   "t": 753.0,
+   "t": 92.0,
    "level": "vừa",
-   "what": "Lời kể nói 'một ông già bỏ mũ ra, cầm rất lâu' và 'bọn trẻ vẫn chơi', nhưng trong cảnh toàn 751–760 s không ai bỏ mũ, không ai chơi, cũng không ai ngồi xuống sau câu 'Sit down first'. Cao trào cảm xúc không có hình."
+   "what": "Elsa là người đánh máy nhưng cả phim không có máy chữ. Các cảnh bàn giấy (91–114, 381–401, 517–533 s) dùng lại một tư thế hai tay không chìa ra trên mặt bàn trống, kể cả lúc kể 'cards were typed by Elsa' và lúc cô đọc 'Fairy tale. Fairy tale.' khi làm nhãn."
   },
   {
-   "t": 97.0,
+   "t": 528.0,
    "level": "vừa",
-   "what": "Elsa là người đánh máy nhưng trên bàn không có máy chữ, thẻ hay bút (93–117 s, 517–533 s); hai tay giơ ra giữa không khí."
+   "what": "Lời kể nói cô lấy bút chì chấm những chấm rất nhỏ dưới từng nhãn, là manh mối then chốt, nhưng hình chỉ là cảnh toàn Elsa tay không, Otto đứng cạnh (528–533 s). Không có cận nhãn, bút hay chấm; nhãn ghi chữ 'Fairy tale' cũng không hề được cho xem trong cả phim."
   },
   {
-   "t": 568.0,
+   "t": 729.0,
    "level": "vừa",
-   "what": "Mặt ông Weber bị lệch lớp khi cúi hoặc nghiêng đầu (568–571 s, 781–791 s): mảng tóc bên trượt lên đỉnh đầu như cái mũ, một đường kẻ chạy từ tóc qua má và cổ xuống cổ áo."
+   "what": "'Maya carried a small loudspeaker up' nhưng trong toàn bộ cảnh làng (728–760 s) không có loa, cô đứng tay không. Tương tự ở 667–671 s: 'I have written them down for you' mà không có tờ giấy nào trên tay Elsa hay Harka."
   },
   {
-   "t": 205.5,
+   "t": 413.0,
    "level": "vừa",
-   "what": "Khăn của Bimal che gần hết miệng khi đang nói (205–212 s, 609–615 s, 623–625 s), nên không đọc được khẩu hình ở cận cảnh của nhân vật chính."
+   "what": "Đo sóng âm: nhiều khe giữa câu rơi về im lặng số tuyệt đối (dưới −110 dB) ở 413–422, 437–442, 470–472, 477–488 s; khe dài nhất 482,7–488,7 s. Các cảnh khác vẫn có nền khoảng −60 dB. Lặng sau câu 'Can he still hear it?' là có ý, nhưng thiếu tiếng phòng nên dễ nghe thành mất tiếng. Khoảng 20% thời lượng phim dưới −50 dB."
   },
   {
-   "t": 322.0,
+   "t": 26.0,
    "level": "vừa",
-   "what": "Sĩ quan từ Berlin (315–339 s) đội mũ vải mềm, áo xám trơn, da nâu; không giống sĩ quan Phổ và lệch với người lính gác ở cảnh trại. Người xem khó biết đây là cấp trên."
+   "what": "Nhiều đoạn thoại và lời kể đặt trên cảnh toàn rất rộng, người chỉ cao khoảng 1/4–1/3 khung và gần như đứng yên (0–11, 24–35, 58–73, 172–181, 260–272, 490–495, 728–739, 761–764 s). Ở bề ngang 640 px không đọc được nét mặt người đang nói."
   },
   {
-   "t": 690.0,
+   "t": 92.0,
+   "level": "vừa",
+   "what": "Phòng làm việc trong trại năm 1916 là thư viện khổng lồ kín tường sách, có thang trượt và hai bao tải buộc miệng như bao tiền; quá sang và lạc với phòng thu ván gỗ cùng trại."
+  },
+  {
+   "t": 260.0,
+   "level": "vừa",
+   "what": "Phòng Elsa ở Đức (260–289, 408–426 s) treo chùm ớt đỏ, có nồi trên bếp lò đất và tường tróc gạch, trông như bối cảnh bếp Á, Nam Âu dùng lại, không ra nhà Berlin 1916. Ảnh em trai là hình người que toàn thân đội mũ lưỡi trai, không giống ảnh lính ngoài mặt trận."
+  },
+  {
+   "t": 16.0,
    "level": "nhẹ",
-   "what": "Maya gọi điện năm 2014–2015 bằng điện thoại bàn kiểu cũ có ống nghe to và dây xoắn, trông như thập niên 1950."
+   "what": "Chuyện kể con cáo 'had lost his tail', 'a fox with no tail', nhưng hình cáo trên đĩa có đuôi rất to; hình cáo trên thẻ White Stone (402, 561 s) cũng có đuôi dài."
   },
   {
-   "t": 30.0,
-   "level": "vừa",
-   "what": "Nhân vật gần như đứng nguyên một thế: Weber ôm cùng một chiếc hộp suốt phim, Maya luôn chìa một tay, Elsa và Harka cũng vậy. Chỉ đầu, mắt và miệng diễn; cử chỉ ít khớp lời."
-  },
-  {
-   "t": 58.0,
-   "level": "vừa",
-   "what": "Nhiều cảnh toàn kéo dài với người chỉ cao khoảng một phần ba khung (0–12 s, 25–35 s, 58–73 s, 556–567 s, 597–603 s). Ở khung rộng 640 px đầu người chỉ còn khoảng 25 px, không đọc được nét mặt."
-  },
-  {
-   "t": 429.0,
+   "t": 689.0,
    "level": "nhẹ",
-   "what": "Bàn tay viết thư mặc tay áo nâu, trong khi Elsa mặc áo xanh đậm với bao tay áo đen ở ngay cảnh trước."
+   "what": "Năm 2014–2015 Maya gọi điện bằng ống nghe đen to có dây xoắn kiểu giữa thế kỷ 20, trong phòng trực không có dấu hiệu bệnh viện; cô vẫn mặc váy đỏ thay vì đồ y tá. Sàn phòng có các mảng trắng như vũng tuyết trong nhà."
   },
   {
-   "t": 416.0,
+   "t": 705.0,
    "level": "nhẹ",
-   "what": "Thư báo tin từ quân đội trông như một cuốn sổ mở, dòng chữ chạy gần dọc trang; khó hiểu là một lá thư."
+   "what": "Đoạn điện thoại 700–727 s gần 30 giây chỉ một góc máy và hai tư thế tay lặp lại; người ở đầu dây kia không được cho thấy, nên phát hiện Harka đi bộ về báo tin chỉ nằm trong lời."
   },
   {
-   "t": 258.0,
+   "t": 426.0,
    "level": "nhẹ",
-   "what": "Phòng Elsa ở Đức năm 1916 có chuỗi ớt đỏ treo tường và nồi trên bếp lò đất, giống bối cảnh dùng lại từ nơi khác."
+   "what": "Lời kể gọi là một tờ giấy cô tự viết, nhưng cận cảnh là bàn tay to kiểu vẽ khác, tay áo đen có cổ tay trắng (Elsa mặc xanh navy); nét chữ là phông in nghiêng."
   },
   {
-   "t": 662.0,
+   "t": 38.0,
    "level": "nhẹ",
-   "what": "Đoàn tù binh rời trại năm 1917 là đám đông chung chung, khăn đỏ, mũ phớt, áo trắng; không giống lính thuộc địa trong trại Wünsdorf."
+   "what": "Khuôn đối thoại lặp nhiều: đầu người nghe tối đen nhòe chiếm 1/4–1/3 khung (36, 76, 191, 471, 496, 594, 611, 648, 740, 765, 785 s); mặt tối làm mất nhận dạng nhân vật và thấy lòng trắng mắt mờ khá kỳ."
+  },
+  {
+   "t": 622.5,
+   "level": "nhẹ",
+   "what": "Áo Bimal có một nét chỉ viền thò ra ngoài thân ở ngực trái, sáng lên nhờ viền sáng cam (610–630 s)."
+  },
+  {
+   "t": 740.0,
+   "level": "nhẹ",
+   "what": "Các mảng tuyết trên sườn đồi là hình bầu dục trắng phẳng như đĩa bay, lộ rõ ở cảnh trung 740–750 s; tuyết và vũng nước lặp lại đúng kiểu này trên mặt đất cảnh đêm 596–633 s."
+  },
+  {
+   "t": 59.0,
+   "level": "nhẹ",
+   "what": "Chữ địa điểm 'Wünsdorf camp, near Berlin, 1916' và 'Berlin, 2014' (24 s) nhỏ và mảnh, khó đọc trên điện thoại; tựa phim và 'THE END' đè lên chân nhân vật."
+  },
+  {
+   "t": 414.0,
+   "level": "nhẹ",
+   "what": "Máy đo khẩu hình: 88/89 câu trong ±2 khung; câu S15.01.0 (theo thứ tự cảnh, có lẽ là 'Missing.') lệch 3 khung."
+  },
+  {
+   "t": 0.0,
+   "level": "nhẹ",
+   "what": "Ảnh bìa: chữ to, dễ đọc, nhưng không có gì gợi Thế chiến I, trại tù hay bản ghi âm; tròng mắt và mi bên phải lấn ra ngoài viền mặt; vẻ mặt cau có không khớp Elsa dịu trong phim."
   }
  ],
- "method": "Đọc trọn SRT trước. Xem khung trích từ MP4 toàn phim: một lượt mỗi 5 s ở 640 px, một lượt lệch 2,5 s ở 480 px, rồi khung dày hơn hoặc lớn hơn ở các chỗ nghi vấn (182–215, 381–434, 516–582, 656–688, 696–725, 744–765, 787 s). Đã xem ảnh bìa, tệp mô tả và chữ trên hình; không thấy lỗi chính tả. Không nghe được: mục 'loi' và 'am' chấm theo số đo kỹ thuật (CER 0,005; khẩu hình 88/89 câu trong ±2 khung; −15 LUFS; lời trên nhạc trung vị 18 dB) cùng SRT, và ước lượng cao độ giọng vài câu. Chưa kiểm được chất giọng, cảm xúc lời đọc hay tiếng động có khớp hành động. Nhận xét lịch sử dựa trên hiểu biết chung, không tra nguồn. Không đọc kịch bản, mã, hồ sơ bàn giao hay lịch sử git."
+ "method": "Đọc trọn SRT trước, rồi xem khung hình suốt phim: tấm ghép 5 giây/khung (512 px mỗi khung) và lượt hai 2,5 giây/khung (480 px), sau đó trích khung gốc 1920×1080 tại các chỗ nghi vấn (cỡ 640–960 px). Đã xem ảnh bìa và JSON mô tả. Đã rà danh sách lỗi chặn, không thấy lỗi chặn: chữ trên hình đúng chính tả (12 tên làng trên thẻ, Weaver, Age 20, Wünsdorf, Typist, câu 'Once upon a time…'), thứ tự chấm trên 14 nhãn khớp thứ tự xếp lại 9, 1, 4, 2, 11, 3, 6…; không máu me, không vũ khí, cuối phim có ghi nhân vật hư cấu và giọng AI. Không nghe được: mục âm và lời chấm từ SRT, tệp đo EN-WW1-08.technical.json (−15 LUFS, đỉnh −1,7 dBTP, lời trên nhạc trung vị 18 dB, CER 0,005, khẩu hình 88/89) và mức RMS 0,1 giây tự đo trên MP4; chưa đánh giá được chất giọng, nhạc hay cảm xúc. Chuyển động chỉ xét qua khung rời, không phát liên tục. Nhận xét lịch sử dựa trên hiểu biết chung, không tra nguồn mới. Không đọc kịch bản, mã, hồ sơ giao hay phiếu chấm cũ."
 }

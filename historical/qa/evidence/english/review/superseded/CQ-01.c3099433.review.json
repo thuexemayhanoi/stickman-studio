@@ -1,0 +1,121 @@
+{
+ "film": "CQ-01",
+ "mp4_sha256": "c3099433901def6001301f65b894968eb38d0beaa162eccc10bdfb59a589dadb",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 16,
+  "dien_xuat": 9,
+  "nhan_vat": 9,
+  "boi_canh": 12,
+  "dien_thoai": 8,
+  "loi": 8,
+  "am": 7,
+  "lich_su": 8
+ },
+ "total": 77,
+ "blockers": [],
+ "findings": [
+  {
+   "t": 793.5,
+   "level": "nặng",
+   "what": "Cận cảnh chiếc thìa, đạo cụ then chốt của đoạn kết (khoảng 793–796 s): thìa nằm dán trên một bàn tay úp rủ, ngón chúc xuống, không ngón nào cầm hay đỡ; nét viền thìa dày gấp nhiều lần nét viền tay. Lời nói 'he opened his hand' nhưng không thấy bàn tay mở. Chưa xếp lỗi chặn vì thìa vẫn tì lên tay, không lơ lửng hay xuyên hẳn."
+  },
+  {
+   "t": 797,
+   "level": "nặng",
+   "what": "Từ khoảng 797 đến 818 s bà Liu giữ nguyên một nụ cười há miệng trong lúc cô bé kể lời trăn trối của con trai bà. Miệng bà mở suốt khi người khác nói nên khó biết ai đang nói, và nét mặt trái với cảm xúc của cảnh."
+  },
+  {
+   "t": 720,
+   "level": "vừa",
+   "what": "Lời kể: mọi người mở áo, lấy ra vỏ cây, đậu khô, nửa cái bánh, rồi Quan khoe con cá giấu từ mùa thu. Hình chỉ có hàng người đứng yên và nồi canh nấu sẵn; không ai mở áo, không có con cá. Cao trào chỉ nghe mà không thấy."
+  },
+  {
+   "t": 739,
+   "level": "vừa",
+   "what": "Thầy Xu nói 'as much as this bowl' nhưng tay không cầm bát, chỉ đứng cạnh nồi; cùng lúc Mo nhìn ra ngoài khung bên phải, không nhìn người đang nói."
+  },
+  {
+   "t": 832,
+   "level": "vừa",
+   "what": "Thẻ mới ghi 214 người vẽ y hệt thẻ 3000 cũ (ba khấc nhỏ, một khấc sâu, cùng nét chữ), nên cú kết 'con số mới' không thấy được bằng mắt. Suốt phim thẻ trên cổng cũng không đổi dù lời nói mỗi ngày bớt vài chục bao."
+  },
+  {
+   "t": 824,
+   "level": "vừa",
+   "what": "Cô bé đứng giữa bà Liu và cậu lính tới hết khoảng 823 s, cắt sang toàn cảnh ở 824 s thì biến mất, không thấy đi ra."
+  },
+  {
+   "t": 790.5,
+   "level": "vừa",
+   "what": "Từ khoảng 790 đến 829 s cậu lính giơ thìa bằng bàn tay xòe hết ngón, cán thìa chạy dọc cẳng tay mà không được nắm; tư thế này đứng gần như nguyên gần 40 giây."
+  },
+  {
+   "t": 752,
+   "level": "vừa",
+   "what": "Lời kể 'before dawn, everybody woke at once' nhưng trời sáng rõ và mọi người đã đứng sẵn trên tường thành. Quân Ngụy, quân Sở và tiếng tù và chỉ có trong lời, không có hình; đoạn giải vây nhạt."
+  },
+  {
+   "t": 610,
+   "level": "vừa",
+   "what": "'The queue was longer than it had ever been' nhưng chỉ thấy khoảng 11 người, gần bằng các buổi trước; vài mẫu người phụ lặp lại, chỉ đổi màu áo."
+  },
+  {
+   "t": 560,
+   "level": "vừa",
+   "what": "'They swept the floor': Mo khua hai tay không, không có chổi, và cũng không thấy nắm thóc quét được."
+  },
+  {
+   "t": 444,
+   "level": "vừa",
+   "what": "Mo ngồi trên bậc thềm: thân gập sát đất, không rõ đùi, mông và bao dao thõng xuống quá mép bậc; dáng ngồi như không có chỗ tựa (khoảng 440–472 s)."
+  },
+  {
+   "t": 400,
+   "level": "nhẹ",
+   "what": "Cô bé ngồi thụp không thấy chân, mép váy cong hở khỏi mặt đất, trông hơi bồng bềnh dù có bóng đổ."
+  },
+  {
+   "t": 352,
+   "level": "nhẹ",
+   "what": "Trụ đuốc chưa thắp đứng ngay sau đầu cô bé, chân đế loe hai bên váy; nhìn như cái mũ và đôi giày khổng lồ (khoảng 351–380 s)."
+  },
+  {
+   "t": 663,
+   "level": "nhẹ",
+   "what": "Khi khoanh tay, ống tay áo của Quan tách thành khối riêng cạnh vai, trông như tay lắp rời (cũng thấy ở 480–500 s)."
+  },
+  {
+   "t": 728,
+   "level": "nhẹ",
+   "what": "Quan để bàn tay trần áp lên thành nồi đang sôi trên lửa trong nhiều giây."
+  },
+  {
+   "t": 68,
+   "level": "nhẹ",
+   "what": "Cỡ khung này cắt mất phần trên đầu bà Liu và chị địu con; ở 812–818 s bà Liu cũng bị cắt nửa đầu trong khi vẫn há miệng."
+  },
+  {
+   "t": 638.3,
+   "level": "nhẹ",
+   "what": "Sau lời thú nhận có khoảng 6,5 giây gần như lặng tuyệt đối (−99 LUFS theo máy đo), không có cả tiếng gió nền; ý đồ rõ nhưng người xem có thể tưởng mất tiếng."
+  },
+  {
+   "t": 479,
+   "level": "nhẹ",
+   "what": "Xe cút kít ở bếp chung: loại xe này chỉ có bằng chứng từ thời Hán. 'Bun' (bánh hấp bột mì) cũng sớm so với năm 259 TCN."
+  },
+  {
+   "t": 836,
+   "level": "nhẹ",
+   "what": "Sân nhà đã có lá xuân ở 785 s nhưng cây trước cổng kho ở cảnh sau (852–869 s) vẫn trụi lá."
+  },
+  {
+   "t": 0,
+   "level": "nhẹ",
+   "what": "Ảnh bìa: dòng 'HIS LIE' đè lên đúng khấc sâu của thẻ, chi tiết quan trọng nhất; con mắt xa của Mo lấn ra ngoài viền mặt."
+  }
+ ],
+ "method": "Đọc hết SRT, xem bảng ảnh toàn phim 1 khung mỗi 4 giây ở bề rộng 640 px, rồi xem khung dày hơn ở 960–1920 px tại các chỗ nghi vấn. Xem cả ảnh bìa và JSON mô tả. Không xem chuyển động liên tục như người xem thật. Tác nhân không nghe được: mục âm thanh và phần nghe của mục lời chấm theo số đo máy trong EN-CQ-01.technical.json (−15,1 LUFS, đỉnh −1,6 dBTP, lời hơn nhạc trung vị 16,3 dB, CER 0,011, khẩu hình 122/123 câu trong ±2 khung) và SRT; chưa kiểm được độ tự nhiên và khác biệt giữa các giọng, hay tiếng động có khớp hành động không. Không đọc kịch bản, mã nguồn, phiếu bàn giao hay lịch sử git. Nhận xét lịch sử dựa vào hiểu biết chung, không tra nguồn mới."
+}

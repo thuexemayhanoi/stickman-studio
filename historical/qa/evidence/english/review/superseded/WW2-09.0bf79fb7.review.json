@@ -1,0 +1,130 @@
+{
+ "film": "WW2-09",
+ "mp4_sha256": "0bf79fb743b30f3defc2872df7f47657ab411b117a49b06fdc4b60277c47b673",
+ "reviewer": "tác nhân QA độc lập",
+ "reviewer_kind": "agent",
+ "scores": {
+  "ke_chuyen": 16,
+  "dien_xuat": 9,
+  "nhan_vat": 7,
+  "boi_canh": 10,
+  "dien_thoai": 7,
+  "loi": 8,
+  "am": 7,
+  "lich_su": 6
+ },
+ "total": 70,
+ "blockers": [
+  "Vật lơ lửng: 409–416 s và 420–430 s, Tommy \"cưỡi voi\" nhưng mông và vạt áo ở hẳn trên không, hở rõ một khoảng nền phía trên lưng voi, chỉ bàn chân chạm đầu voi; bóng đổ của cậu nằm giữa không trung. Cận cảnh 413–416 s thấy rất rõ, đúng cú gặp lại mẹ.",
+  "Vật lơ lửng: 524–532 s và 540–541 s, Tommy ngồi trong bếp bà Agnew mà không có ghế hay thùng nào dưới người; cận cảnh 540–541 s thấy rõ khoảng trống dưới mông.",
+  "Vật lơ lửng: 393–403 s, 409–412 s và 420–430 s, cô bé mũ đỏ ngồi ngủ giữa vỉa hè, dưới người không có gì."
+ ],
+ "findings": [
+  {
+   "t": 415.5,
+   "level": "nặng",
+   "what": "Tommy lơ lửng trên lưng voi, không ngồi chạm lưng (lỗi chặn)."
+  },
+  {
+   "t": 540.5,
+   "level": "nặng",
+   "what": "Tommy ngồi trên không trong bếp, cận cảnh, thiếu ghế (lỗi chặn)."
+  },
+  {
+   "t": 397.5,
+   "level": "nặng",
+   "what": "Cô bé mũ đỏ ngồi trên không giữa nhóm người trên phố (lỗi chặn)."
+  },
+  {
+   "t": 209.0,
+   "level": "vừa",
+   "what": "Đèn đường trước tiệm bánh đang sáng, có quầng và bóng phản chiếu (thấy rõ ở toàn cảnh 207–215 s) giữa thời tắt đèn phòng không 1941. Trái lịch sử và trái chính lời phim: 182 s nói đèn phố đã tắt, 748 s nói tháng 5/1945 mới bật lại; làm yếu cú kết."
+  },
+  {
+   "t": 350.0,
+   "level": "vừa",
+   "what": "Lời: \"You're holding my hand, and I'm holding its tail\", nhưng tay Tommy giơ vào khoảng trống phía trên đuôi, không chạm đuôi; tay kia để trên bụng, bà Agnew cũng không nắm. Hình phủ định câu thoại suốt 347–353 s."
+  },
+  {
+   "t": 249.0,
+   "level": "vừa",
+   "what": "Lời kể nói có một ngọn đèn ở sai cửa sổ rồi ông Kirk quát tắt đèn, nhưng 248–256 s mọi cửa sổ trong khung đều tối. Người xem không thấy nguyên nhân."
+  },
+  {
+   "t": 455.0,
+   "level": "vừa",
+   "what": "Sở thú Belfast có nền núi tuyết nhọn, chuồng gia súc đỏ và hàng rào gỗ kiểu Bắc Mỹ; không hợp Belfast và không khớp đồi xanh ở các cảnh phố."
+  },
+  {
+   "t": 463.0,
+   "level": "vừa",
+   "what": "Gấu, sư tử, sói ghép từ hình bầu dục thô, sói mắt trắng và mõm tam giác lệch; khác hẳn nét vẽ voi và người, làm giảm sức nặng của cảnh danh sách 33 con vật."
+  },
+  {
+   "t": 616.0,
+   "level": "vừa",
+   "what": "Nhảy vị trí trong gara: 595–602 s bà Agnew ngồi bên phải tấm vải cùng ông già và cô bé; từ 615 s bà ngồi bên trái, đám đông cũ và cô Quinn biến mất, thay bằng Tommy, mẹ và người bán bánh."
+  },
+  {
+   "t": 582.0,
+   "level": "vừa",
+   "what": "\"Gara\" số 14 bên trong là chuồng trại gỗ lớn, vách đá, ngăn chuồng, cửa sổ nhìn ra đồng cỏ; không khớp cửa gara trong dãy nhà gạch ở các cảnh ngoài."
+  },
+  {
+   "t": 395.0,
+   "level": "vừa",
+   "what": "Sáng sau trận bom phố y nguyên, không khói, không gạch vỡ. Lời chỉ nói số 12 ở đầu kia; việc nhà Tommy bị phá phải tự suy ra từ 525 s, mất cú đánh cảm xúc."
+  },
+  {
+   "t": 395.0,
+   "level": "nhẹ",
+   "what": "Lời nói bà Boyd chạy suốt đường về nhà, hình là bà đứng yên từ 393 đến 403 s."
+  },
+  {
+   "t": 43.0,
+   "level": "vừa",
+   "what": "Tư thế lặp suốt phim: một tay ôm vật, tay kia xòe ra phía trước, gần như mọi nhân vật; thân ít tham gia, nhiều cảnh toàn người đứng yên lâu (524–532 s, 420–430 s)."
+  },
+  {
+   "t": 176.0,
+   "level": "nhẹ",
+   "what": "Khung hình cắt ngang mặt hoặc mất đầu ông Kirk ở các cảnh hai người (145, 176, 185, 190, 730 s)."
+  },
+  {
+   "t": 35.0,
+   "level": "nhẹ",
+   "what": "Thư toàn màn hình là giấy trơn, chữ nghiêng thư pháp; lời nói giấy \"has lines on it\" và tờ ông Kirk cầm có kẻ dòng. Thư của Tommy, của ông Kirk và bài tập cùng một kiểu chữ dù nét chữ là manh mối. Phong bì khi thì xanh có tem, khi thì giấy niêm sáp đỏ."
+  },
+  {
+   "t": 754.0,
+   "level": "nhẹ",
+   "what": "Tommy 9 tuổi năm 1941 vẫn y hệt chiều cao, quần áo, khuôn mặt ở 1943, 1944, 1945, dù lời nhấn vào thời gian trôi."
+  },
+  {
+   "t": 283.0,
+   "level": "nhẹ",
+   "what": "Cẳng tay ông Kirk quét ngang che gần hết mặt trong cận cảnh 282–284 s."
+  },
+  {
+   "t": 609.0,
+   "level": "nhẹ",
+   "what": "Trò mất bánh quy không có hình: vòi voi vòng ra sau người ông Pike, không thấy bánh ở đâu cả."
+  },
+  {
+   "t": 32.0,
+   "level": "nhẹ",
+   "what": "Chữ địa điểm màu kem đè lên trang thư màu kem (32 s, 297 s), tương phản thấp; chữ phụ đề địa điểm nhỏ ở khung 640 px."
+  },
+  {
+   "t": 394.0,
+   "level": "nhẹ",
+   "what": "SRT ngắt câu sau \"Mrs.\" và \"Mr.\" (394, 525, 528 s), thành các dòng cụt \"In the morning, Mrs.\" / \"Boyd ran…\"."
+  },
+  {
+   "t": 516.0,
+   "level": "nhẹ",
+   "what": "Điểm tốt: cốt chuyện rõ, tiếng cười và cú lật người viết thư gài tốt; chi tiết NOSIES cố ý và được đáp lại ở thư thứ mười; ngày 15 và 19/4/1941 và 33 con vật khớp nguồn; không máu me."
+  }
+ ],
+ "method": "Đọc trọn SRT trước. Xem khung cách 5 giây ở 640 px và một lượt lệch pha 2,5 giây ở 480 px cho cả phim, trích thêm khung dày ở 640–960 px và cắt nguyên cỡ tại các chỗ nghi; dò từng giây 392–433 s và 522–545 s để lấy mốc lỗi chặn; xem thumbnail và JSON. Không nghe được: mục âm và phần tiếng của mục lời chấm bằng EN-WW2-09.technical.json (−15,0 LUFS, đỉnh −1,5 dBTP, lời cao hơn nhạc trung vị 17,9 dB và thấp nhất 14 dB, CER trung bình 0,022, 142/142 câu khẩu hình trong ±2 khung) cùng SRT; không xác nhận được chất giọng, độ phân biệt giọng hay tiếng động có khớp hành động. Không đọc kịch bản, mã, hồ sơ giao hàng hay lịch sử git. Tiếng Anh rõ được tính thay cho mục dấu."
+}
