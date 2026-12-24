@@ -2,13 +2,16 @@
 import math
 
 from ..assets.bg._kit import ground_dir
+from ..assets.bg.kit_a_nha import dan_kho, don_cat
 from ..assets.chr import batch_04 as B
+from ..core import parts as P
 from ..core import registry
-from ..core.draw import shade, smooth_path
+from ..core.draw import mix, shade, smooth_path
 from ..core.registry import asset
 
 MERCHANT, SHEET, CLOAK, SCARF_END = 'HC-CHR-906', 'HC-PRP-909', 'HC-PRP-910', 'HC-PRP-922'
 SHAWL, BOWL, HEM, LAKE, PLAIN = 'HC-PRP-923', 'HC-PRP-924', 'HC-PRP-925', 'HC-VFX-922', 'HC-BG-920'
+DUNE, GIRL, GUIDE, TRADER, INDIGO = 'HC-BG-921', 'HC-CHR-923', 'HC-CHR-924', 'HC-CHR-925', '#3f63ad'
 
 
 def _case(g, S, c='#8a5a36', u=.40, v=.050):
@@ -56,15 +59,18 @@ def cloak(g):
 
 
 @asset(SCARF_END, 'End of a neck scarf pulled forward and twisted in the hand', era='MED', basis='generic cotton scarf, drawn for the film One More Day', w=60, h=110)
-def scarf_end(g, c='#b98a55', k=1.):
-    """Held in the hand: the cloth runs up towards the neck and its loose end turns below the fist."""
-    g.c.scale(k, k)
-    q = 7 * math.sin(g.t * 5.2)
-    g.limb([(0, 0), (-10, -22), (-24, -40)], 13, 18, c)
-    for i in range(3):
-        g.line([(-4 - 7 * i, -10 - 13 * i), (-14 - 7 * i, -14 - 13 * i)], 2.4, shade(c, -.4))
-    g.limb([(0, 2), (q * .5, 20), (q, 38)], 14, 24, c)
-    g.line([(q - 9, 46), (q + 9, 46)], 3, shade(c, .3))
+def scarf_end(g, c=INDIGO, k=1.):
+    """Held in the hand: a thin wrung cloth runs up to the neck, a loose fringed end hangs below the fist."""
+    (dx, dy), (fx, fy) = ground_dir(g)
+    q = lambda f, u: ((fx * f + dx * u) * k, (fy * f + dy * u) * k)
+    s = 5 * math.sin(g.t * 5.2)
+    g.limb([q(0, 0), q(-12, -26), q(-34, -58), q(-52, -86)], 9 * k, 15 * k, c)
+    for i in range(6):
+        f, u = -5 - 8 * i, -10 - 13 * i
+        g.line([q(f - 5, u + 4), q(f + 5, u - 4)], 2.2, shade(c, -.45))
+    g.poly([q(-4, 2), q(5, 2), q(15 + s, 44), q(2 + s, 50), q(-13 + s, 45)], c, width=2.6)
+    for f in (-10, -4, 2, 8, 13):
+        g.line([q(f + s, 46), q(f + s * 1.3, 58)], 2.4, shade(c, .35))
 
 
 def _bands(g, a, b, c, n=2):
@@ -108,20 +114,21 @@ def bowl(g, k=1.5):
 def hem(g, c='#dcd2b8', drops=False):
     """drops: only the falling water, placed in the scene in front of the sleeper."""
     if drops:
-        for i in range(4):
-            u = (g.t * .8 + i / 4) % 1.
-            g.ellipse(-9 * u, 72 * u * u, 5.5, 8.5, '#a6dcee', width=1.8)
+        g.line([(0, 0), (0, 40), (0, 82)], 4.5, '#a6dcee', .8)
+        for i in range(3):
+            u = (g.t * 1.3 + i / 3) % 1.
+            g.ellipse(0, 84 * u, 5, 8, '#c4ecf7', width=1.6)
         return
     (dx, dy), (fx, fy) = ground_dir(g)
     q = lambda f, u: (fx * f + dx * u, fy * f + dy * u)
-    wet = shade(c, -.34)
-    g.limb([q(-2, 0), q(-22, 34), q(-34, 82)], 22, 62, wet)                      # the raised corner, still joined to the robe behind
+    wet = shade(c, -.30)
+    g.limb([q(-2, 0), q(-26, 10), q(-58, 34)], 18, 46, wet)                      # the raised corner, still joined to the robe behind
     for i in range(3):
-        g.curve([q(-6 - 3 * i, 10), q(-20 - 9 * i, 40), q(-22 - 16 * i, 74)], 2.6, shade(c, -.6), .7)
+        g.curve([q(-6, 2 + 2 * i), q(-26, 8 + 6 * i), q(-50, 22 + 11 * i)], 2.4, shade(c, -.6), .7)
     s = 2.5 * math.sin(g.t * 3)
-    g.limb([q(2, -2), q(12 + s, 16), q(10, 36)], 24, 12, wet)                    # wrung end under the fist
-    for i in range(3):
-        g.line([q(0 + 2 * i, 4 + 10 * i), q(20 - i, 9 + 10 * i)], 2.6, shade(c, -.6))
+    g.limb([q(1, -2), q(5 + s, 12), q(3, 26)], 20, 9, wet)                       # wrung end under the fist
+    for i in range(2):
+        g.line([q(-4, 6 + 9 * i), q(11, 10 + 9 * i)], 2.4, shade(c, -.6))
 
 
 @asset(LAKE, 'Mirage of a lake with palms, trembling over far sand', era='MED', basis='inferior mirage over hot sand, natural observation; drawn for the film One More Day', tags=('khong_khi',), at=(0, 0), dur=8., bg='HC-BG-057', look='cq_ngay_gio')
@@ -150,14 +157,84 @@ def lake(g, y=690, x0=1010, x1=1900, dur=8.):
 
 @asset(PLAIN, 'Low open dunes, before the storm', era='MED', basis='HC-BG-057 with low dunes instead of the big one, so the caravan is seen to move', look='med_lang_chieu')
 def plain(b, **o):
+    _dunes(b, o.get('troi', 'chieu'), False, o)
+
+
+@asset(DUNE, 'The big dune with soft low dunes behind it', era='MED', basis='HC-BG-057; the far dunes run out to the ground instead of ending in a straight edge', look='med_lang_chieu')
+def dune(b, **o):
+    _dunes(b, o.get('troi', 'chieu'), True, o)
+
+
+def _dunes(b, troi, big, o):
     registry.get('HC-BG-057').fn(b, **o)
-    troi = o.get('troi', 'chieu')
-    C, dark = dict(chieu=('#e8a860', '#8a4f4a'), trua=('#f0cf94', '#b98a5c'), dem=('#8f86a8', '#3f4270'), rang=('#e6b48e', '#7a5a78'))[troi]
+    c, dark = dict(chieu=('#e8a860', '#8a4f4a'), trua=('#f0cf94', '#b98a5c'), dem=('#8f86a8', '#3f4270'), rang=('#e6b48e', '#7a5a78'))[troi]
+    haze = mix(c, dict(chieu='#ffcf90', trua='#fff0d0', dem='#6078ac', rang='#ffcfa8')[troi], .55)
+
+    def one(g, x, w, y, k, sun, shadow):
+        don_cat(g, (x - w * 1.5, x + w * 1.5, 905), [(x - w * 1.5, 900), (x - w * .75, y + 60), (x - w * .25, y - k * .3), (x, y - k), (x + w * .28, y - k * .3), (x + w * .8, y + 64), (x + w * 1.5, 900)],
+                [(x, y - k), (x - w * .07, y - k * .35), (x + w * .05, y + 6), (x - w * .12, y + 90), (x - w * .04, 905)], sun, shadow)
+
+    def far(g):
+        for i, (x, w, y, k) in enumerate(((-150, 620, 640, 74), (430, 560, 634, 96), (1010, 700, 638, 70), (1700, 700, 640, 90), (170, 700, 676, 84), (860, 640, 680, 70), (1520, 760, 680, 88))):
+            near = i > 3
+            one(g, x, w, y, k, haze if near else mix(haze, '#ffffff', .15), mix(dark, haze, .5 if near else .7))
 
     def mid(g):
-        for x, w, y, tone in ((330, 1500, 742, .06), (1560, 1700, 716, .02), (860, 1300, 790, -.04)):
-            g.path(smooth_path([(x - w / 2, 905), (x - w * .3, y + 66), (x - w * .06, y + 6), (x + w * .10, y), (x + w * .28, y + 52), (x + w / 2, 905)], True), shade(C, tone), outline=False, width=0)
-            g.path(smooth_path([(x + w * .10, y), (x + w * .02, y + 34), (x + w * .08, y + 70), (x - w * .02, 905), (x - w * .20, 905), (x - w * .14, y + 60), (x - w * .05, y + 8)], True), dark, outline=False, width=0, alpha=.45)
+        one(g, -120, 760, 706, 74, shade(c, -.05), dark)
+        if big:
+            don_cat(g, (360, 2700, 900), [(360, 870), (620, 800), (880, 690), (1080, 540), (1230, 400), (1340, 316), (1450, 350), (1650, 470), (1900, 590), (2200, 660), (2700, 720)],
+                    [(1340, 316), (1290, 400), (1330, 500), (1230, 610), (1090, 700), (1130, 790), (960, 900)], c, dark)
+            rnd = g.rng('sand grain')
+            for _ in range(46):
+                x, y = rnd.uniform(1300, 2350), rnd.uniform(480, 880)
+                g.curve([(x, y), (x + 60, y + 9), (x + 130, y + 6), (x + 200, y + 16)], 2.4, shade(c, -.2), .30)
+        else:
+            one(g, 760, 900, 776, 46, shade(c, .03), dark)
+            one(g, 1640, 820, 760, 66, c, dark)
     for i, l in enumerate(b.layers):
-        if l.name == 'mid' or l.fn.__name__ == 'mid':
-            b.layers[i] = type(l)(l.depth, mid, l.blur, l.live, 'mid')
+        if l.name in ('far', 'mid'):
+            fn = dan_kho(far, y1=900) if l.name == 'far' else dan_kho(mid, y1=920) if l.live else mid
+            b.layers[i] = type(l)(l.depth, fn, l.blur, l.live, l.name)
+
+
+def _neckline(g, S):
+    g.curve([S.trunk(1.0, -.030), S.trunk(.66, .012), S.trunk(1.0, .040)], S.h * .010, '#33477e')
+
+
+def _cane(g, S, **o):
+    if str(S.p.get('kieu')) != '1':
+        P.cane(g, S, **o)
+
+
+@asset(GUIDE, 'Blind desert guide, plain neckline; variant 1 has laid his stick down', era='MED', base='HC-MOT-004', basis='HC-CHR-073 redrawn for the film One More Day; fictional character')
+def guide(kieu=0):
+    d = registry.get('HC-CHR-073').fn()
+    return dict(d, wear=[(slot, _cane if fn is P.cane else _neckline if fn.__name__ == '_yem_thung' else fn, o) for slot, fn, o in d['wear']])
+
+
+@asset(GIRL, 'Guide\'s granddaughter: long tied hair and an indigo scarf', era='MED', base='HC-MOT-010', basis='HC-CHR-074, the child, redrawn for the film One More Day; fictional character')
+def girl():
+    d = B._taghaza(3)
+    hair = '#17120f'
+    wear = [q for q in d['wear'] if q[1] not in (B.D.bao_vai, B.M.trom_toc)]
+    wear += [('hair_back', P.long_hair, dict(c=hair, length=1.7, w=.50, tie=INDIGO)), ('hair', P.cap_hair, dict(c=hair, line=46)), ('collar', P.muffler, dict(c=INDIGO, wraps=1, tail=.17, w=.050))]
+    return dict(d, wear=wear)
+
+
+@asset(TRADER, 'Another Saharan merchant: green cloak, yellow turban, short beard', era='MED', base='HC-MOT-011', basis='HC-CHR-075 redrawn in other colours and without the letter case for the film One More Day; fictional character')
+def trader():
+    d = registry.get('HC-CHR-075').fn()
+    swap = {'#7d2f35': '#2f6f5e', '#c98f3a': '#7a3f2c'}
+    wear = []
+    for slot, fn, o in d['wear']:
+        if fn in (B.D.tui_giay, B.A.dat_tay, B.M.ria):
+            continue
+        o = {k: swap.get(v, v) if isinstance(v, str) else v for k, v in o.items()}
+        if fn is B.M.khan_dong:
+            o = dict(o, c='#d9a441')
+        if fn is B.P.beard:
+            o = dict(o, length=.16)
+        if fn is B.P.sash:
+            o = dict(o, tail=.075)
+        wear.append((slot, fn, o))
+    return dict(d, skin='#8a5a3a', wear=wear)

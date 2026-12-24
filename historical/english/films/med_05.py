@@ -1,11 +1,11 @@
 """One More Day. English film from historical/films/MED-05.film.txt. A blind guide who has never lost anybody gets a salt caravan lost, and the dune behind the camp never changes."""
-from ..costumes import BOWL, HEM, LAKE, MERCHANT, PLAIN, SCARF_END, SHAWL, SHEET
+from ..costumes import BOWL, DUNE, GIRL, GUIDE, HEM, LAKE, MERCHANT, PLAIN, SCARF_END, SHAWL, SHEET, TRADER
 from ..kit import CRANE_UP, PULL, PUSH, SLIDE, Sc, film as make
 from .med_01 import dress
 
-MUSA, MINER, TARIQ, OMAR, BUYER = 'HC-CHR-073', 'HC-CHR-074', MERCHANT, 'HC-CHR-160', 'HC-CHR-078'
+MUSA, MINER, TARIQ, OMAR, BUYER = GUIDE, 'HC-CHR-074', MERCHANT, 'HC-CHR-160', TRADER
 V = dict(MUSA='EN-13', ZINA='EN-30', TARIQ='EN-05', BAKO='EN-02', OMAR='EN-15', OLD='EN-14', MAN='EN-09', WOMAN='EN-21', BUYER='EN-03')
-KIEU = dict(ZINA='3', BAKO='7', BAKO2='7', OLD='2', RIDER='5', MAN='9', WOMAN='11', M1='4', M2='8', M3='0', M4='10')
+KIEU = dict(BAKO='7', BAKO2='7', OLD='2', RIDER='5', MAN='9', WOMAN='11', M1='4', M2='8', M3='0', M4='10')
 FLIES, PICK, CAMEL, GRASS, FIRE, SAND, ROCK, HIT, HEART, BREATH = (f'HC-SFX-{n:03d}' for n in (113, 66, 117, 118, 131, 74, 39, 63, 60, 61))
 SIP, CLOTH, PAPER, ROOST, CROWD, GULP, MARKET, WIND, LAUGH, WRITE, PANT, COUGH = (f'HC-SFX-{n:03d}' for n in (130, 40, 73, 101, 71, 130, 158, 28, 154, 76, 155, 8))
 NGONI, TENSE, SOFT, COMIC, QUIET, LOSS, HEARTH, NAMES = (f'HC-MUS-{n:03d}' for n in (32, 62, 20, 63, 19, 75, 61, 64))
@@ -26,7 +26,7 @@ def salt(id, title, look, troi, **o):
 
 
 def dunes(id, title, look, troi, **o):
-    return Sc(id, title, 'HC-BG-057', look, 'outdoor', bg_opts=dict(troi=troi, **{'doan': False, **o}))
+    return Sc(id, title, DUNE, look, 'outdoor', bg_opts=dict(troi=troi, **{'doan': False, **o}))
 
 
 def early(id, title, look, troi, **o):
@@ -91,7 +91,7 @@ def s3():
 def s4():
     s = salt('S4', 'Half price', 'med_lang_chieu', 'chieu', nguoi=False)
     s.who('MUSA', MUSA, 960, 1, 'HC-MOT-004', V['MUSA'])
-    s.who('ZINA', MINER, 760, 1, 'stand', V['ZINA'])
+    s.who('ZINA', GIRL, 760, 1, 'stand', V['ZINA'])
     s.who('TARIQ', TARIQ, 1260, -1, 'stand', V['TARIQ'])
     s.tell('Musa had one dead eye and one cloudy one. He was led by his granddaughter, Zina, who was a very good pair of eyes, and a very bad liar.', 'WS', at=(1000, 650, 1.18), cam=PUSH, sfx=[(.4, SAND, -4)], post=.3)
     s.talk(('MUSA', 'You are waving your hand in front of my face, sir. Please stop.', dict(emo='calm', to='TARIQ', do=[(0, 'TARIQ', 'gesture', 'HC-MOT-199')], hear='surprised', post=.5)),
@@ -112,16 +112,16 @@ def s5():
     men(s, 4, 60, 270, seed=8, faces=1)
     s.who('BAKO', MINER, 370, 1, SIT, V['BAKO'])
     s.who('OLD', MINER, 210, 1, SIT, V['OLD'], z=3)
-    s.who('ZINA', MINER, 500, 1, SIT, V['ZINA'])
+    s.who('ZINA', GIRL, 500, 1, SIT, V['ZINA'])
     s.who('MUSA', MUSA, 610, 1, SIT, V['MUSA'])
-    s.who('TARIQ', TARIQ, 955, -1, 'stand', V['TARIQ'], hold=LID)
+    s.who('TARIQ', TARIQ, 955, -1, 'stand', V['TARIQ'], hold=CUP)
+    s.who('OMAR', OMAR, 1330, -1, SIT, V['OMAR'])
     s.place('The first night')
-    s.tell(['Ahead of them were ten nights without a well. So the water was measured in the lid of a gourd.', 'First the merchant. Then the clerk, then the guide. The twelve men drank last.'], 'WS', at=(640, 690, 1.42), cam=PUSH, sfx=[(4., SIP, -4), (7., SIP, -6)], do=[(3.6, 'TARIQ', 'gesture', 'HC-MOT-029')], post=.4)
+    s.tell(['Ahead of them were ten nights without a well. So the water was measured in the lid of a gourd.', 'First the merchant. Then the clerk, then the guide. The twelve men drank last.'], 'WS', at=(700, 690, 1.30), cam=PUSH, sfx=[(4., SIP, -4), (7., SIP, -6)], do=[(4.6, 'TARIQ', 'gesture', 'HC-MOT-083'), (9.1, 'TARIQ', 'drop'), (6.1, 'OMAR', 'gesture', 'HC-MOT-083'), (9.1, 'OMAR', 'hold', CUP), (10.7, 'OMAR', 'drop'), (7.5, 'MUSA', 'gesture', 'HC-MOT-083'), (10.7, 'MUSA', 'hold', CUP), (12.2, 'MUSA', 'drop'), (9., 'BAKO', 'gesture', 'HC-MOT-083'), (12.2, 'BAKO', 'hold', CUP)], post=.4)
     s.talk(('ZINA', 'Why do the thirstiest people drink last?', dict(emo='doubt', to='TARIQ')),
            ('TARIQ', 'They are used to it.', dict(emo='calm', to='ZINA', post=.6)),
            ('MUSA', 'Nobody gets used to being thirsty. People get used to not mentioning it.', dict(emo='calm', to='TARIQ', post=.8)), wide=None, every=9)
-    s.shot('AT', at=(500, 700, 1.75), dur=4., do=[(.3, 'BAKO', 'look', 'OLD'), (.6, 'BAKO', 'face', -1), (1., 'BAKO', 'gesture', 'HC-MOT-028')], sfx=[(1.2, SIP, -4)])
-    lid(s, 300, 'S4', 'E')
+    s.shot('AT', at=(500, 700, 1.75), dur=4., do=[(0, 'BAKO', 'hold', CUP), (0, 'BAKO', 'look', 'OLD'), (0, 'BAKO', 'face', -1), (.4, 'BAKO', 'gesture', 'HC-MOT-028'), (-1.4, 'OLD', 'gesture', 'HC-MOT-083'), (1.5, 'BAKO', 'drop'), (1.5, 'OLD', 'hold', CUP)], sfx=[(1.2, SIP, -4)])
     s.music(QUIET, -6, fade_in=1.)
     return s
 
@@ -132,7 +132,7 @@ def s6():
     s.who('RIDER', MINER, 610, 1, 'stand')
     s.who('TARIQ', TARIQ, 900, -1, 'stand', V['TARIQ'])
     s.who('MUSA', MUSA, 760, -1, 'HC-MOT-004', V['MUSA'], hidden=True)
-    s.who('ZINA', MINER, 1000, -1, 'stand', V['ZINA'], hidden=True)
+    s.who('ZINA', GIRL, 1000, -1, 'stand', V['ZINA'], hidden=True)
     s.tell(['There was a custom on that road. One rider went ahead with a letter, so that the people of Walata would come out to meet the caravan with water.', 'If he got lost, nobody came.'], 'WS', at=(640, 640, 1.3), cam=PUSH, sfx=[(.6, CAMEL, -4)], post=.2)
     s.shot('MCU', on='TARIQ', lines=[('TARIQ', 'Four days out! Tell them to come four days out! And to bring a lot of it!', dict(wait=.3))], do=[(0, 'TARIQ', 'look', 'RIDER'), (0, 'TARIQ', 'emo', 'HC-MOT-063'), (.6, 'TARIQ', 'gesture', 'HC-MOT-030')], post=.4)
     s.shot('MS', on=['RIDER', 'MUSA'], lines=[('KE', 'Then Musa put his mouth to the rider’s ear, and said something short. The wind took it.', dict(wait=.6))], do=[(0, 'TARIQ', 'hide'), (0, 'MUSA', 'show'), (.4, 'MUSA', 'gesture', 'HC-MOT-200'), (3.4, 'RIDER', 'emo', 'HC-MOT-059'), (4.8, 'RIDER', 'gesture', 'HC-MOT-038')], sfx=[(1., WIND, 4)], post=.8)
@@ -150,7 +150,7 @@ def s7():
     s.vfx('HC-VFX-076', 645, 902, z=-2, scale=.42)
     s.who('MUSA', MUSA, 440, 1, SIT, V['MUSA'])
     s.who('BAKO', MINER, 850, -1, SIT, V['BAKO'])
-    s.who('ZINA', MINER, 215, 1, DOWN, V['ZINA'])
+    s.who('ZINA', GIRL, 215, 1, DOWN, V['ZINA'])
     s.place('The third night')
     s.shot('WS', at=(600, 710, 1.45), dur=3.6, cam=PUSH, sfx=[(.6, COUGH, -14)])
     s.talk(('BAKO', 'The girl. Where is her mother?', dict(emo='calm', tone='quiet', post=.8)),
@@ -184,7 +184,7 @@ def s8():
 def s9():
     s = dunes('S9', 'Strange sand', 'cq_som_mai', 'rang')
     s.who('MUSA', MUSA, 880, 1, KNEEL, V['MUSA'])
-    s.who('ZINA', MINER, 680, 1, 'stand', V['ZINA'])
+    s.who('ZINA', GIRL, 745, 1, 'stand', V['ZINA'])
     s.who('TARIQ', TARIQ, 1190, -1, 'stand', V['TARIQ'])
     s.shot('WS', at=(960, 600, 1.05), cam=PUSH, lines=[('KE', 'In the morning, two skins of water were gone. All the papers were safe.', dict(wait=.8)), ('KE', 'The desert was brand new. There was not a track on it. Musa picked up some sand, and smelled it.', dict(wait=.7))], do=[('L1', 'MUSA', 'gesture', 'HC-MOT-211')], sfx=[('L1+1', SAND, 0)], post=1.)
     s.talk(('TARIQ', 'Well?', dict(emo='worried', to='MUSA', post=.4)),
@@ -193,14 +193,14 @@ def s9():
            ('TARIQ', 'Are we lost?', dict(emo='afraid', to='MUSA', frame='CU')),
            ('MUSA', 'You said lost, sir. I said strange.', dict(emo='calm', to='TARIQ', post=.6)),
            ('MUSA', 'It means, drink slowly.', dict(emo='firm', to='TARIQ', post=.8)), wide=None, every=9)
-    s.shot('MCU', on='ZINA', lines=[('KE', 'Zina looked around, and opened her mouth. Her grandfather squeezed her hand. She closed it again.', dict(wait=.5))], do=[(.3, 'ZINA', 'emo', 'HC-MOT-059'), (3.2, 'ZINA', 'look', 'MUSA'), (4.4, 'ZINA', 'emo', 'HC-MOT-056')], post=.8)
+    s.shot('MS', on=['ZINA', 'MUSA'], lines=[('KE', 'Zina looked around, and opened her mouth. Her grandfather squeezed her hand. She closed it again.', dict(wait=.5))], do=[(.3, 'ZINA', 'emo', 'HC-MOT-059'), (2.6, 'MUSA', 'face', -1), (2.8, 'MUSA', 'gesture', 'HC-MOT-028'), (2.9, 'ZINA', 'gesture', 'HC-MOT-028'), (3.2, 'ZINA', 'look', 'MUSA'), (4.4, 'ZINA', 'emo', 'HC-MOT-056')], post=.8)
     s.amb(SAND, -4)
     return s
 
 
 def s10():
     s = dunes('S10', 'Sand behind the sand', 'cq_ngay_gio', 'trua')
-    s.who('ZINA', MINER, 1290, -1, 'stand', V['ZINA'], y=560, scale=.5)
+    s.who('ZINA', GIRL, 1290, -1, 'stand', V['ZINA'], y=560, scale=.5)
     s.who('MUSA', MUSA, 760, 1, 'HC-MOT-004', V['MUSA'])
     s.who('TARIQ', TARIQ, 520, 1, 'stand', V['TARIQ'])
     s.who('BAKO', MINER, 1010, 1, 'stand', V['BAKO'])
@@ -293,7 +293,7 @@ def s14():
 def s15():
     s = dunes('S15', 'The last lid', 'med_lang_chieu', 'chieu')
     s.who('TARIQ', TARIQ, 1390, -1, SIT, V['TARIQ'], hold=CUP)
-    s.who('ZINA', MINER, 1170, 1, SIT, V['ZINA'])
+    s.who('ZINA', GIRL, 1170, 1, SIT, V['ZINA'])
     s.who('OLD', MINER, 960, 1, SIT, V['OLD'])
     s.who('BAKO', MINER, 750, 1, SIT, V['BAKO'])
     s.who('MUSA', MUSA, 540, 1, SIT, V['MUSA'])
@@ -334,20 +334,21 @@ def s17():
     s = dunes('S17', 'Donkey sand', 'ww1_lan_dem', 'dem', trai=True).amb(FIRE, -8).amb(SAND, -8)
     s.vfx('HC-VFX-076', 1530, 902, z=-2, scale=.42)
     men(s, 4, 160, 470, (DOWN,), seed=17)
-    s.who('ZINA', MINER, 1240, -1, SIT, V['ZINA'])
+    s.who('ZINA', GIRL, 1240, -1, SIT, V['ZINA'])
     s.who('MUSA', MUSA, 1665, 1, 'HC-MOT-004', V['MUSA'])
     s.who('TARIQ', TARIQ, 860, 1, SIT, V['TARIQ'], z=2)
     s.who('BAKO', MINER, 600, 1, DOWN, V['BAKO'])
-    s.prop(SHAWL, 660, 898, z=1, way='over', t1='S6')
-    s.prop(HEM, 1003, 778, z=6, drops=True, t0='S6', t1='S7')
+    s.prop(SHAWL, 660, 898, z=1, way='over', t1='S7+.55')
+    s.prop(HEM, 985, 780, z=6, drops=True, t0='S6+.9', t1='S7')
+    s.prop(SHAWL, 603, 806, z=1, scale=.74, flip=True, t0='S7+.55')
     s.place('The ninth night')
     s.tell('Close to midnight, Musa went behind the big dune to pray. He was gone for a very long time.', 'WS', at=(1060, 600, 1.08), do=[(1., 'MUSA', 'move', 1900, dict(gait='HC-MOT-018'))], sfx=[(5.6, 'HC-SFX-114', -4)], post=1.)
     s.talk(('TARIQ', 'What was that?', dict(emo='surprised', to='ZINA')),
            ('ZINA', 'The sand.', dict(emo='worried', to='TARIQ')),
            ('TARIQ', 'It sounded like a donkey.', dict(emo='doubt', to='ZINA', post=.4)),
            ('ZINA', 'It is... donkey sand.', dict(emo='afraid', to='TARIQ', post=1.3)), wide=None, every=9)
-    s.shot('WS', at=(960, 680, 1.25), lines=[('KE', 'When he came back, the hem of his robe was wet.', dict(wait=.4))], do=[(0, 'TARIQ', 'base', DOWN), (0, 'ZINA', 'face', 1), (0, 'ZINA', 'base', DOWN), (0, 'ZINA', 'set', dict(lid=0.)), (-.3, 'MUSA', 'move', 1420, dict(dur=.1)), (0, 'MUSA', 'face', -1), (.1, 'MUSA', 'move', 1112, dict(gait='HC-MOT-018', dur=3.4))], post=.3)
-    s.shot('AT', at=(1120, 745, 2.3), lines=[('KE', 'He went from one sleeping man to the next, and squeezed it over their lips.', dict(wait=.3))], do=[(0, 'MUSA', 'base', KNEEL), (0, 'MUSA', 'hold', {'n': (HEM, {})}), (0, 'MUSA', 'look', (1080, 860)), (0, 'ZINA', 'set', dict(lid=0.)), (-.2, 'MUSA', 'gesture', 'HC-MOT-028'), (1.9, 'MUSA', 'gesture', 'HC-MOT-028')], sfx=[(1.4, SIP, -6), (3.2, SIP, -8)], post=.5)
+    s.shot('WS', at=(960, 680, 1.25), lines=[('KE', 'When he came back, the hem of his robe was wet.', dict(wait=.4))], do=[(0, 'TARIQ', 'base', DOWN), (0, 'ZINA', 'face', 1), (0, 'ZINA', 'base', DOWN), (0, 'ZINA', 'set', dict(lid=0.)), (-.3, 'MUSA', 'move', 1420, dict(dur=.1)), (0, 'MUSA', 'face', -1), (.1, 'MUSA', 'move', 1077, dict(gait='HC-MOT-018', dur=3.4))], post=.3)
+    s.shot('AT', at=(1120, 745, 2.3), lines=[('KE', 'He went from one sleeping man to the next, and squeezed it over their lips.', dict(wait=.3))], do=[(0, 'MUSA', 'base', KNEEL), (0, 'MUSA', 'hold', {'n': (HEM, {})}), (0, 'MUSA', 'look', (985, 860)), (0, 'ZINA', 'set', dict(lid=0.)), (0, 'MUSA', 'set', dict(kieu='1', nw=1., nx=.30, ny=.36, hn='fist'))], sfx=[(1.4, SIP, -6), (3.2, SIP, -8)], post=.5)
     s.tell('Only one of them was awake to see it.', 'AT', at=(700, 730, 1.55), do=[(0, 'MUSA', 'hide'), (.5, 'BAKO', 'base', SIT), (.5, 'BAKO', 'emo', 'HC-MOT-059'), (.6, 'BAKO', 'face', -1), (2., 'BAKO', 'emo', 'HC-MOT-061')], post=1.2)
     s.music(COMIC, -9, t0='S1', t1='S5', fade_in=.6)
     return s
@@ -357,7 +358,7 @@ def s18():
     s = dunes('S18', 'One more day', 'ww3_ga_dem', 'dem')
     men(s, 4, 120, 380, (DOWN,), seed=18)
     s.who('OLD', MINER, 500, 1, DOWN, V['OLD'])
-    s.who('ZINA', MINER, 760, 1, SIT, V['ZINA'])
+    s.who('ZINA', GIRL, 760, 1, SIT, V['ZINA'])
     s.who('BAKO', MINER, 640, 1, SIT, V['BAKO'], z=2)
     s.prop(SHAWL, 637, 806, z=3, scale=.74)
     s.who('OMAR', OMAR, 1480, -1, SIT, V['OMAR'])
@@ -452,11 +453,12 @@ def s22():
 
 def s23():
     s = walata('S23', 'Which word', 'cq_som_mai', 'rang')
-    s.crowd([MINER], 5, 1390, 1760, 880, 910, ['HC-MOT-016', 'HC-MOT-010'], faces=-1, seed=23, s0=.9, s1=1., dim=.08)
+    s.crowd([MINER], 5, 1470, 1800, 880, 910, ['HC-MOT-016', 'HC-MOT-010'], faces=-1, seed=23, s0=.9, s1=1., dim=.08)
     s.who('TARIQ', TARIQ, 860, 1, 'stand', V['TARIQ'])
     s.who('MUSA', MUSA, 560, 1, 'HC-MOT-004', V['MUSA'])
     s.who('OMAR', OMAR, 1180, -1, 'stand', V['OMAR'], hold=BOARD)
-    s.tell('The thirstiest drank first. Tariq drank last. And when he had finished, he started to count again.', 'WS', at=(960, 640, 1.1), cam=PUSH, sfx=[(1., GULP, 0), (3., GULP, -2)], do=[(5., 'TARIQ', 'emo', 'HC-MOT-061')], post=.3)
+    s.who('OLD', MINER, 1330, -1, 'stand', V['OLD'], hold=CUP)
+    s.tell('The thirstiest drank first. Tariq drank last. And when he had finished, he started to count again.', 'WS', at=(1050, 670, 1.34), cam=PUSH, sfx=[(1., GULP, 0), (3., GULP, -2)], do=[(-2.4, 'OLD', 'gesture', 'HC-MOT-083'), (2., 'OLD', 'drop'), (2., 'TARIQ', 'hold', CUP), (.1, 'TARIQ', 'gesture', 'HC-MOT-083'), (4.9, 'TARIQ', 'drop'), (5., 'TARIQ', 'emo', 'HC-MOT-061')], post=.3)
     s.talk(('TARIQ', 'It was the same dune! Four nights! It was the same dune!', dict(emo='angry', to='MUSA', act='point')),
            ('MUSA', 'I told you, sir. One big family.', dict(emo='calm', to='TARIQ', post=.7)),
            ('TARIQ', 'It was a trick! A man will swear anything when he is dying, and I was not dying!', dict(emo='angry', to='OMAR')),
@@ -473,7 +475,7 @@ def s24():
     s = walata('S24', 'Frightened for a mile', 'cq_ngay_gio', 'trua', gan=True)
     s.who('MUSA', MUSA, 420, 1, SIT, V['MUSA'])
     s.who('BAKO', MINER, 720, -1, SIT, V['BAKO'])
-    s.who('ZINA', MINER, 220, 1, DOWN, V['ZINA'])
+    s.who('ZINA', GIRL, 220, 1, DOWN, V['ZINA'])
     s.tell('In the shade of the town wall, Zina was asleep. It is hard work, being a bad liar for four days.', 'WS', at=(600, 660, 1.35), cam=PUSH, post=.3)
     s.talk(('BAKO', 'How did you know that he would do it?', dict(emo='calm')),
            ('MUSA', 'I didn’t. My daughter died a mile from water, because one man was not afraid.', dict(emo='sad', tone='quiet', post=.6)),
@@ -508,14 +510,14 @@ def s25():
 def s26():
     s = dunes('S26', 'More sand', 'med_lang_chieu', 'chieu')
     s.prop('HC-PRP-061', 1430, 902, z=1, so=2)
-    s.who('ZINA', MINER, 760, 1, 'stand', V['ZINA'], scale=1.08)
+    s.who('ZINA', GIRL, 760, 1, 'stand', V['ZINA'], scale=1.08)
     s.who('MUSA', MUSA, 580, 1, 'HC-MOT-004', V['MUSA'])
     s.who('BUYER', BUYER, 320, 1, 'stand', V['BUYER'])
     s.who('TARIQ', TARIQ, 80, 1, 'stand', V['TARIQ'])
     s.who('BAKO', MINER, 990, 1, 'stand', V['BAKO'], z=3)
     s.place('A year later')
     s.tell(['The next year there was another caravan. It had another merchant, and the same guide.', 'And at the back walked an older man in a very good coat, who sighed a lot.'], 'WS', at=(960, 640, 1.08), cam=SLIDE, sfx=[(.6, CAMEL, 0)], post=.2,
-           do=[(0, 'ZINA', 'move', 1060), (0, 'MUSA', 'move', 880), (0, 'BUYER', 'move', 620), (0, 'TARIQ', 'move', 380, dict(gait='HC-MOT-018')), (0, 'BAKO', 'move', 1290), ('E-.6', 'BAKO', 'face', -1)])
+           do=[(0, 'ZINA', 'move', 1010), (0, 'MUSA', 'move', 840), (0, 'BUYER', 'move', 620), (0, 'TARIQ', 'move', 380, dict(gait='HC-MOT-018')), (0, 'BAKO', 'move', 1290), ('E-.6', 'BAKO', 'face', -1)])
     s.talk(('BUYER', 'Guide! How far is it now?', dict(emo='worried', to='MUSA')),
            ('MUSA', 'Zina. What do you see?', dict(emo='calm', to='ZINA', post=.3)),
            ('ZINA', 'Sand.', dict(emo='calm', to='MUSA', post=.8)),
