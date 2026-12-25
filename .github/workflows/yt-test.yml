@@ -19,6 +19,7 @@ jobs:
           YT_CODE: ${{ secrets.YT_CODE }}
         run: python3 yt_test/upload.py
       - name: Keep the encrypted channel permission
+        if: always()
         run: |
           test -d yt_test/keys || exit 0
           git add yt_test/keys

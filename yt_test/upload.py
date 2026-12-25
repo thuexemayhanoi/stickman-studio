@@ -1,9 +1,10 @@
 """Connect YouTube channels once each, then upload to them without asking again.
 
-request.json picks one action for one channel listed in channels.json:
-  connect  no usable YT_CODE: print the Google consent link.
-           YT_CODE from that link: check the channel and keep its permission,
-           encrypted, in keys/. Uploads nothing.
+request.json picks one action for channels listed in channels.json:
+  connect  for each of "channels" not connected yet: print its Google consent
+           link, or, if YT_CODE holds the address that link led to, check the
+           channel and keep its permission, encrypted, in keys/. YT_CODE may
+           hold several addresses, one per line. Uploads nothing.
   check    confirm that the kept permission still works. Uploads nothing.
   upload   upload "clip" with "title" and "description". Always PRIVATE.
 
@@ -83,13 +84,15 @@ def consent_link(app, channel):
 
 
 def read_code(app, channel, pasted):
-    """The code in a pasted 127.0.0.1 address, if our link for this channel made it."""
-    query = urllib.parse.parse_qs(urllib.parse.urlparse(pasted.strip()).query)
-    if not hmac.compare_digest(query.get('state', [''])[0].encode(), state(app, channel).encode()):
-        return None
-    if 'error' in query:
-        stop('Google báo từ chối cấp quyền: ' + query['error'][0][:80])
-    return query.get('code', [None])[0]
+    """The code in the pasted 127.0.0.1 address that our link for this channel made."""
+    for address in reversed(pasted.split()):
+        query = urllib.parse.parse_qs(urllib.parse.urlparse(address).query)
+        if not hmac.compare_digest(query.get('state', [''])[0].encode(), state(app, channel).encode()):
+            continue
+        if 'error' in query:
+            stop(f'Google báo từ chối cấp quyền {channel}: ' + query['error'][0][:80])
+        return query.get('code', [None])[0]
+    return None
 
 
 def key_file(channel):
@@ -154,6 +157,10 @@ def open_channel(app, channel, name, refresh):
 
 
 def connect(app, channel, name):
+    if key_file(channel).exists():
+        open_channel(app, channel, name, kept(app, channel))
+        say(f'✅ {name} đã nối từ trước, quyền còn dùng được.')
+        return
     code = read_code(app, channel, os.environ.get('YT_CODE', ''))
     if not code:
         say(f'👉 [CẤP QUYỀN KÊNH {name}]({consent_link(app, channel)})')
@@ -190,14 +197,24 @@ def upload(app, channel, name, request):
 
 def main():
     request = json.loads(Path(os.environ.get('YT_REQUEST', HERE / 'request.json')).read_text(encoding='utf-8'))
-    channel = request['channel'].lower()
-    name = json.loads((HERE / 'channels.json').read_text(encoding='utf-8')).get(channel)
-    if not name:
-        stop(f'{channel} chưa có trong channels.json.')
+    known = json.loads((HERE / 'channels.json').read_text(encoding='utf-8'))
+    wanted = [c.lower() for c in request.get('channels') or [request['channel']]]
+    for channel in wanted:
+        if channel not in known:
+            stop(f'{channel} chưa có trong channels.json.')
     app = client()
     if request['action'] == 'connect':
-        connect(app, channel, name)
-    elif request['action'] == 'check':
+        failed = False
+        for channel in wanted:
+            try:
+                connect(app, channel, known[channel])
+            except SystemExit:
+                failed = True
+        sys.exit(failed)
+    if len(wanted) != 1:
+        stop('Lệnh này chỉ nhận một kênh mỗi lần.')
+    channel, name = wanted[0], known[wanted[0]]
+    if request['action'] == 'check':
         open_channel(app, channel, name, kept(app, channel))
         say(f'✅ Quyền của {name} còn dùng được.')
     elif request['action'] == 'upload':
