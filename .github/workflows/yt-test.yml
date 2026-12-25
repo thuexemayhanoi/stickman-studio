@@ -1,0 +1,19 @@
+name: YouTube upload test
+on:
+  push:
+    branches: [yt-test]
+permissions:
+  contents: read
+concurrency:
+  group: yt-test
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check key, then upload one private clip
+        env:
+          YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
+          YT_CODE: ${{ secrets.YT_CODE }}
+        run: python3 yt_test/upload.py
