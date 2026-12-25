@@ -2,6 +2,7 @@ name: YouTube channels
 on:
   push:
     branches: [yt-test]
+    paths: [yt_test/request.json]
 permissions:
   contents: write
 concurrency:
