@@ -1,19 +1,27 @@
-name: YouTube upload test
+name: YouTube channels
 on:
   push:
     branches: [yt-test]
 permissions:
-  contents: read
+  contents: write
 concurrency:
   group: yt-test
 jobs:
-  test:
+  run:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - name: Check key, then upload one private clip
+      - run: pip install --quiet cryptography==51.0.1
+      - name: Run the request
         env:
           YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
           YT_CODE: ${{ secrets.YT_CODE }}
         run: python3 yt_test/upload.py
+      - name: Keep the encrypted channel permission
+        run: |
+          test -d yt_test/keys || exit 0
+          git add yt_test/keys
+          git diff --cached --quiet && exit 0
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -q -m "Keep encrypted channel permission"
+          git push -q

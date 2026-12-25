@@ -1,14 +1,23 @@
-"""One-off YouTube upload test: a single PRIVATE clip, standard library only.
+"""Connect YouTube channels once each, then upload to them without asking again.
 
-Step 1 (no YT_CODE): print the Google consent link.
-Step 2 (YT_CODE set): swap the code for a token, check the channel, upload.
-Never prints the client secret, the code or a token. Nothing is stored.
+request.json picks one action for one channel listed in channels.json:
+  connect  no usable YT_CODE: print the Google consent link.
+           YT_CODE from that link: check the channel and keep its permission,
+           encrypted, in keys/. Uploads nothing.
+  check    confirm that the kept permission still works. Uploads nothing.
+  upload   upload "clip" with "title" and "description". Always PRIVATE.
+
+The encryption key comes from the client secret, which exists only in GitHub
+Secrets. The secret, the code and the tokens are never printed.
 """
 import base64, hashlib, hmac, json, os, sys, urllib.error, urllib.parse, urllib.request
 from pathlib import Path
 
-CHANNEL = '@oddstickgym'
-CLIP = Path(__file__).with_name('clip.mp4')
+from cryptography.exceptions import InvalidTag
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+
+HERE = Path(__file__).resolve().parent
+KEYS = Path(os.environ.get('YT_KEYS_DIR', HERE / 'keys'))
 REDIRECT = 'http://127.0.0.1:8765'
 SCOPES = ('https://www.googleapis.com/auth/youtube.upload '
           'https://www.googleapis.com/auth/youtube.readonly')
@@ -30,6 +39,10 @@ def stop(text):
     sys.exit(1)
 
 
+def mask(value):
+    print(f'::add-mask::{value}', flush=True)
+
+
 def client():
     raw = os.environ.get('YT_CLIENT_JSON', '').strip()
     if not raw:
@@ -39,38 +52,67 @@ def client():
     except ValueError:
         stop('YT_CLIENT_JSON không phải JSON hợp lệ. Mở lại file, chọn tất cả rồi dán lại.')
     app = data.get('installed') if isinstance(data, dict) else None
-    if not app:
-        stop('JSON không phải loại Desktop app.')
-    if not app.get('client_id') or not app.get('client_secret'):
-        stop('JSON thiếu client_id hoặc client_secret.')
+    if not app or not app.get('client_id') or not app.get('client_secret'):
+        stop('JSON không phải loại Desktop app hoặc thiếu client_id, client_secret.')
     return app
 
 
 def derive(app, label):
-    """PKCE verifier and state, rebuilt in each run without storing anything."""
-    mac = hmac.new(app['client_secret'].encode(), label.encode(), hashlib.sha256).digest()
-    return base64.urlsafe_b64encode(mac).rstrip(b'=').decode()
+    return hmac.new(app['client_secret'].encode(), label.encode(), hashlib.sha256).digest()
 
 
-def consent_link(app):
-    verifier = derive(app, 'yt-test-verifier')
-    challenge = base64.urlsafe_b64encode(hashlib.sha256(verifier.encode()).digest()).rstrip(b'=').decode()
+def text64(data):
+    return base64.urlsafe_b64encode(data).rstrip(b'=').decode()
+
+
+def verifier(app, channel):
+    """PKCE verifier, rebuilt in each run so that nothing has to be stored."""
+    return text64(derive(app, 'verifier ' + channel))
+
+
+def state(app, channel):
+    return text64(derive(app, 'state ' + channel))
+
+
+def consent_link(app, channel):
+    challenge = text64(hashlib.sha256(verifier(app, channel).encode()).digest())
     return AUTH + '?' + urllib.parse.urlencode({
         'client_id': app['client_id'], 'redirect_uri': REDIRECT, 'response_type': 'code',
-        'scope': SCOPES, 'state': derive(app, 'yt-test-state'), 'prompt': 'consent select_account',
-        'code_challenge': challenge, 'code_challenge_method': 'S256'})
+        'scope': SCOPES, 'state': state(app, channel), 'access_type': 'offline',
+        'prompt': 'consent select_account', 'code_challenge': challenge, 'code_challenge_method': 'S256'})
 
 
-def read_code(app, pasted):
-    """Accept the whole 127.0.0.1 address, and only one made by our own link."""
+def read_code(app, channel, pasted):
+    """The code in a pasted 127.0.0.1 address, if our link for this channel made it."""
     query = urllib.parse.parse_qs(urllib.parse.urlparse(pasted.strip()).query)
+    if not hmac.compare_digest(query.get('state', [''])[0].encode(), state(app, channel).encode()):
+        return None
     if 'error' in query:
         stop('Google báo từ chối cấp quyền: ' + query['error'][0][:80])
-    if not query.get('code'):
-        stop('YT_CODE phải là cả địa chỉ bắt đầu bằng http://127.0.0.1:8765/')
-    if not hmac.compare_digest(query.get('state', [''])[0], derive(app, 'yt-test-state')):
-        stop('Địa chỉ này không khớp link cấp quyền của lần thử này.')
-    return query['code'][0]
+    return query.get('code', [None])[0]
+
+
+def key_file(channel):
+    return KEYS / (channel.lstrip('@') + '.enc')
+
+
+def keep(app, channel, refresh):
+    nonce = os.urandom(12)
+    sealed = nonce + AESGCM(derive(app, 'keys')).encrypt(nonce, refresh.encode(), channel.encode())
+    KEYS.mkdir(parents=True, exist_ok=True)
+    key_file(channel).write_text(base64.b64encode(sealed).decode() + '\n')
+
+
+def kept(app, channel):
+    if not key_file(channel).exists():
+        stop(f'{channel} chưa được cấp quyền.')
+    sealed = base64.b64decode(key_file(channel).read_text())
+    try:
+        refresh = AESGCM(derive(app, 'keys')).decrypt(sealed[:12], sealed[12:], channel.encode()).decode()
+    except InvalidTag:
+        stop(f'Không mở được quyền đã lưu của {channel}. Cần cấp quyền lại.')
+    mask(refresh)
+    return refresh
 
 
 def call(request, what):
@@ -87,39 +129,55 @@ def call(request, what):
         if isinstance(detail, dict):
             reason = (detail.get('errors') or [{}])[0].get('reason', '')
             detail = f"{reason} {detail.get('message', '')}".strip()
-        hint = ' (mã đã dùng hoặc hết hạn, bấm link cấp quyền lại)' if detail == 'invalid_grant' else ''
+        hint = ' (hết hạn hoặc đã bị gỡ quyền, cần cấp quyền lại)' if detail == 'invalid_grant' else ''
         stop(f'{what}: HTTP {e.code} {str(detail)[:300]}{hint}')
 
 
-def main():
-    app = client()
-    say('✅ YT_CLIENT_JSON đúng định dạng Desktop app.')
-    pasted = os.environ.get('YT_CODE', '').strip()
-    if not pasted:
-        say(f'👉 [BẤM VÀO ĐÂY ĐỂ CẤP QUYỀN KÊNH]({consent_link(app)})')
-        return
-    form = urllib.parse.urlencode({
-        'client_id': app['client_id'], 'client_secret': app['client_secret'],
-        'code': read_code(app, pasted), 'code_verifier': derive(app, 'yt-test-verifier'),
-        'grant_type': 'authorization_code', 'redirect_uri': REDIRECT}).encode()
-    _, token = call(urllib.request.Request(TOKEN, form), 'Đổi mã lấy quyền')
-    access = token['access_token']
-    print(f'::add-mask::{access}', flush=True)
-    if token.get('refresh_token'):
-        print(f"::add-mask::{token['refresh_token']}", flush=True)
-    if not set(SCOPES.split()) <= set(token.get('scope', '').split()):
-        stop('Chưa tích đủ các ô quyền trên màn hình Google. Bấm link cấp quyền lại và tích hết.')
-    auth = {'Authorization': 'Bearer ' + access}
+def token(app, what, **grant):
+    form = {'client_id': app['client_id'], 'client_secret': app['client_secret'], **grant}
+    _, got = call(urllib.request.Request(TOKEN, urllib.parse.urlencode(form).encode()), what)
+    for name in ('access_token', 'refresh_token'):
+        if got.get(name):
+            mask(got[name])
+    return got
 
+
+def open_channel(app, channel, name, refresh):
+    """Headers for the channel, only after Google says that it is the right one."""
+    got = token(app, 'Mở quyền kênh', grant_type='refresh_token', refresh_token=refresh)
+    auth = {'Authorization': 'Bearer ' + got['access_token']}
     _, mine = call(urllib.request.Request(API + '/youtube/v3/channels?part=snippet&mine=true', headers=auth), 'Đọc kênh')
     handles = [c['snippet'].get('customUrl', '').lower() for c in mine.get('items', [])]
-    if CHANNEL not in handles:
-        stop(f'Đang chọn kênh {handles or "không có kênh"}, không phải {CHANNEL}. Chưa đăng gì. Cấp quyền lại, chọn đúng Oddstick Gym.')
-    say(f'✅ Đúng kênh {CHANNEL}.')
+    if channel not in handles:
+        stop(f'Đang chọn {", ".join(handles) or "tài khoản không có kênh"}, không phải {name} ({channel}). Không lưu, không đăng gì. Cấp quyền lại và chọn đúng kênh.')
+    return auth
 
-    video = CLIP.read_bytes()
+
+def connect(app, channel, name):
+    code = read_code(app, channel, os.environ.get('YT_CODE', ''))
+    if not code:
+        say(f'👉 [CẤP QUYỀN KÊNH {name}]({consent_link(app, channel)})')
+        return
+    got = token(app, 'Đổi mã lấy quyền', grant_type='authorization_code', code=code,
+                code_verifier=verifier(app, channel), redirect_uri=REDIRECT)
+    if not set(SCOPES.split()) <= set(got.get('scope', '').split()):
+        stop('Chưa tích đủ các ô quyền trên màn hình Google. Cấp quyền lại và tích hết.')
+    if not got.get('refresh_token'):
+        stop('Google không trả quyền lâu dài. Cấp quyền lại.')
+    open_channel(app, channel, name, got['refresh_token'])
+    keep(app, channel, got['refresh_token'])
+    say(f'🎉 Đã nối kênh {name} ({channel}). Chưa đăng gì.')
+
+
+def upload(app, channel, name, request):
+    clip = (HERE / request['clip']).resolve()
+    if HERE not in clip.parents:
+        stop('Clip phải nằm trong thư mục yt_test.')
+    auth = open_channel(app, channel, name, kept(app, channel))
+    video = clip.read_bytes()
     meta = json.dumps({
-        'snippet': {'title': 'API upload test', 'description': 'Private upload test.', 'categoryId': '23'},
+        'snippet': {'title': request['title'], 'description': request.get('description', ''),
+                    'categoryId': request.get('category', '1')},
         'status': {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}}).encode()
     head, _ = call(urllib.request.Request(
         API + '/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', meta,
@@ -127,7 +185,25 @@ def main():
          'X-Upload-Content-Type': 'video/mp4', 'X-Upload-Content-Length': str(len(video))}), 'Mở phiên đăng')
     _, done = call(urllib.request.Request(head['Location'], video,
                    {**auth, 'Content-Type': 'video/mp4'}, method='PUT'), 'Tải video')
-    say(f"🎉 Đã đăng, chế độ {done['status']['privacyStatus']}: https://studio.youtube.com/video/{done['id']}/edit")
+    say(f"🎉 Đã đăng lên {name}, chế độ {done['status']['privacyStatus']}: https://studio.youtube.com/video/{done['id']}/edit")
+
+
+def main():
+    request = json.loads(Path(os.environ.get('YT_REQUEST', HERE / 'request.json')).read_text(encoding='utf-8'))
+    channel = request['channel'].lower()
+    name = json.loads((HERE / 'channels.json').read_text(encoding='utf-8')).get(channel)
+    if not name:
+        stop(f'{channel} chưa có trong channels.json.')
+    app = client()
+    if request['action'] == 'connect':
+        connect(app, channel, name)
+    elif request['action'] == 'check':
+        open_channel(app, channel, name, kept(app, channel))
+        say(f'✅ Quyền của {name} còn dùng được.')
+    elif request['action'] == 'upload':
+        upload(app, channel, name, request)
+    else:
+        stop('Lệnh không hợp lệ.')
 
 
 if __name__ == '__main__':
