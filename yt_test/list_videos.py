@@ -33,6 +33,21 @@ def videos(auth):
             page = got.get('nextPageToken')
             if not page:
                 break
+        # The uploads playlist can repeat and skip items between pages, so ask search too.
+        listed, page, pages = len(set(ids)), '', 0
+        while pages < 12:
+            query = {'part': 'id', 'forMine': 'true', 'type': 'video', 'maxResults': 50, 'order': 'date'}
+            if page:
+                query['pageToken'] = page
+            got = get(auth, 'search', **query)
+            ids += [i['id']['videoId'] for i in got.get('items', [])]
+            page, pages = got.get('nextPageToken'), pages + 1
+            if not page:
+                break
+        extra = Path(__file__).resolve().parent / 'list_extra.txt'
+        if extra.exists():
+            ids += extra.read_text().split()
+        ids = list(dict.fromkeys(ids))
         for i in range(0, len(ids), 50):
             got = get(auth, 'videos', part='snippet,status,contentDetails', id=','.join(ids[i:i + 50]))
             for v in got.get('items', []):
@@ -41,7 +56,7 @@ def videos(auth):
                             'privacy': t.get('privacyStatus'), 'publishAt': t.get('publishAt'),
                             'upload': t.get('uploadStatus'), 'kids': t.get('selfDeclaredMadeForKids'),
                             'duration': v['contentDetails'].get('duration'), 'tags': len(s.get('tags', []))})
-        out.append({'playlist_ids': len(ids)})
+        out.append({'playlist': listed, 'asked': len(ids), 'search_pages': pages})
     return out
 
 
