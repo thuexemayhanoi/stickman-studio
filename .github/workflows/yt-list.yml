@@ -1,0 +1,17 @@
+name: YouTube channel list (read only)
+on:
+  push:
+    branches: [doc-kenh-mns]
+permissions:
+  contents: read
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet cryptography==51.0.1
+      - name: Read the list
+        env:
+          YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
+        run: python3 yt_test/list_videos.py @u09lab
