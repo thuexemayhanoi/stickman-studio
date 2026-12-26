@@ -13,6 +13,10 @@ from cryptography.hazmat.primitives.asymmetric import padding
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
 
+_deep = Path(__file__).resolve().parent / 'list_deep.txt'
+DEEP = set(_deep.read_text().split()) if _deep.exists() else set()
+
+
 def get(auth, path, **query):
     url = f'{U.API}/youtube/v3/{path}?' + urllib.parse.urlencode(query)
     return U.call(urllib.request.Request(url, headers=auth), 'Đọc ' + path)[1]
@@ -56,6 +60,32 @@ def videos(auth):
                             'privacy': t.get('privacyStatus'), 'publishAt': t.get('publishAt'),
                             'upload': t.get('uploadStatus'), 'kids': t.get('selfDeclaredMadeForKids'),
                             'duration': v['contentDetails'].get('duration'), 'tags': len(s.get('tags', []))})
+                if v['id'] in DEEP:
+                    out[-1].update(desc=s.get('description'), tagList=s.get('tags', []), cat=s.get('categoryId'),
+                                   lang=s.get('defaultLanguage'), audio=s.get('defaultAudioLanguage'),
+                                   caption=v['contentDetails'].get('caption'), thumbs=sorted(s.get('thumbnails', {})))
+        page = ''
+        while DEEP:
+            query = {'part': 'snippet,status,contentDetails', 'mine': 'true', 'maxResults': 50}
+            if page:
+                query['pageToken'] = page
+            got = get(auth, 'playlists', **query)
+            for pl in got.get('items', []):
+                items, token = [], ''
+                while True:
+                    ask = {'part': 'contentDetails', 'playlistId': pl['id'], 'maxResults': 50}
+                    if token:
+                        ask['pageToken'] = token
+                    part = get(auth, 'playlistItems', **ask)
+                    items += [i['contentDetails']['videoId'] for i in part.get('items', [])]
+                    token = part.get('nextPageToken')
+                    if not token:
+                        break
+                out.append({'plid': pl['id'], 'title': pl['snippet']['title'], 'desc': pl['snippet'].get('description'),
+                            'privacy': pl['status']['privacyStatus'], 'items': items})
+            page = got.get('nextPageToken')
+            if not page:
+                break
         out.append({'playlist': listed, 'asked': len(ids), 'search_pages': pages})
     return out
 
