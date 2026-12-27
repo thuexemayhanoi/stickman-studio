@@ -9,8 +9,9 @@ request.json picks one action for channels listed in channels.json:
   upload   upload "clip" with "title" and "description". Always PRIVATE, unless
            "publishAt" (a future time such as 2026-12-27T22:00:00+07:00) asks
            YouTube to make it public then. Optional: "tags", "language",
-           "thumbnail" (JPG in yt_test). A title that the channel already has
-           is refused, so running the same request twice uploads once.
+           "thumbnail" (JPG in yt_test). "items" holds several videos for one
+           run. A title that the channel already has is refused, so running
+           the same request twice uploads once.
 
 The encryption key comes from the client secret, which exists only in GitHub
 Secrets. The secret, the code and the tokens are never printed.
@@ -215,7 +216,8 @@ def set_thumbnail(auth, video_id, picture):
         say('⚠️ Video đã lên, nhưng ảnh bìa chưa đặt được. Đừng đăng lại; đặt bìa trong YouTube Studio.')
 
 
-def upload(app, channel, name, request):
+def plan(request):
+    """Check everything about one video before anything is sent."""
     clip = inside(request['clip'])
     picture = inside(request['thumbnail']).read_bytes() if request.get('thumbnail') else None
     status = {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}
@@ -230,8 +232,11 @@ def upload(app, channel, name, request):
         snippet['tags'] = request['tags']
     if request.get('language'):
         snippet['defaultLanguage'] = snippet['defaultAudioLanguage'] = request['language']
-    auth = open_channel(app, channel, name, kept(app, channel))
-    refuse_double(auth, request['title'])
+    return clip, picture, snippet, status
+
+
+def send(auth, name, clip, snippet, status):
+    refuse_double(auth, snippet['title'])
     video = clip.read_bytes()
     meta = json.dumps({'snippet': snippet, 'status': status}).encode()
     head, _ = call(urllib.request.Request(
@@ -243,12 +248,25 @@ def upload(app, channel, name, request):
     say(f"🎉 Đã đăng lên {name}, chế độ {done['status']['privacyStatus']}: https://studio.youtube.com/video/{done['id']}/edit")
     if status.get('publishAt'):
         say(f"⏰ Giờ công khai YouTube ghi nhận: {done['status'].get('publishAt', 'CHƯA CÓ')} (yêu cầu {status['publishAt']})")
-    if picture:
-        set_thumbnail(auth, done['id'], picture)
-    now = read(auth, 'videos', part='status,snippet', id=done['id'])
-    if now:
-        t = now[0]['status']
-        say(f"🔎 Đọc lại: {t.get('uploadStatus')}, {t.get('privacyStatus')}, công khai lúc {t.get('publishAt', 'không hẹn')}, {len(now[0]['snippet'].get('tags', []))} thẻ.")
+    return done['id']
+
+
+def upload(app, channel, name, request):
+    plans = [plan(item) for item in request.get('items') or [request]]
+    auth = open_channel(app, channel, name, kept(app, channel))
+    sent, failed = [], False
+    for clip, picture, snippet, status in plans:
+        try:
+            sent.append((send(auth, name, clip, snippet, status), picture))
+        except SystemExit:
+            failed = True
+    for video_id, picture in sent:
+        if picture:
+            set_thumbnail(auth, video_id, picture)
+        for v in read(auth, 'videos', part='status,snippet', id=video_id):
+            t = v['status']
+            say(f"🔎 {video_id}: {t.get('uploadStatus')}, {t.get('privacyStatus')}, công khai lúc {t.get('publishAt', 'không hẹn')}, {len(v['snippet'].get('tags', []))} thẻ.")
+    sys.exit(failed)
 
 
 def main():
