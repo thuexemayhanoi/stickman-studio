@@ -33,3 +33,9 @@ Kênh đã nối: xem `channels.json` và `keys/`. Tài khoản Google giữ API
 - In, chép hoặc đưa `YT_CLIENT_JSON`, `YT_CODE` hay token vào chat, log hoặc file.
 - Xóa secret `YT_CLIENT_JSON`: mất nó thì mọi kênh phải nối lại.
 - Đăng lên Mây Ngũ Sắc khi chưa đối chiếu lịch đăng đang có.
+
+## Phim dài không nằm trong repo này
+
+Phim dài đi thẳng từ gói mã hoá của máy render (`c3-<phim>` ở `video-youtube`). Mỗi mục dùng `package` thay cho `clip`:
+`url`, `file` (tên MP4 trong gói), `sha256` của gói đã duyệt, `sealed` (khoá riêng của đúng gói đó, chỉ máy có `YT_CLIENT_JSON` mở được),
+`limit` (tuỳ chọn, hạ đỉnh âm thanh). Lệnh `seal` in khoá công khai để niêm phong; không đăng gì.

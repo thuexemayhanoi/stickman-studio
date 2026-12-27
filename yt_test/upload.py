@@ -13,15 +13,22 @@ request.json picks one action for channels listed in channels.json:
            "thumbnail" (JPG in yt_test). "items" holds several videos for one
            run. A title that the channel already has is refused, so running
            the same request twice uploads once.
+  seal     like check, and print the public half of the key that opens "package" items.
+
+A long film never lies in this public repository. Its item has "package" instead
+of "clip": the address of an encrypted package that the render machine already
+published, the file to take out of it, and the key of that one package, sealed so
+that only a run holding the client secret can open it.
 
 The encryption key comes from the client secret, which exists only in GitHub
 Secrets. The secret, the code and the tokens are never printed.
 """
-import base64, hashlib, hmac, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import base64, hashlib, hmac, json, os, re, shutil, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from cryptography.exceptions import InvalidTag
+from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey, X25519PublicKey
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
 HERE = Path(__file__).resolve().parent
@@ -197,9 +204,64 @@ def read(auth, path, **query):
 
 def refuse_double(auth, title):
     uploads = read(auth, 'channels', part='contentDetails', mine='true')[0]['contentDetails']['relatedPlaylists']['uploads']
-    for item in read(auth, 'playlistItems', part='snippet', playlistId=uploads, maxResults=50):
-        if item['snippet']['title'].strip() == title.strip():
-            stop(f"Kênh đã có video cùng tiêu đề ({item['snippet']['resourceId']['videoId']}). Không đăng lại.")
+    page = {}
+    for _ in range(40):
+        url = f'{API}/youtube/v3/playlistItems?' + urllib.parse.urlencode(
+            {'part': 'snippet', 'playlistId': uploads, 'maxResults': 50, **page})
+        got = call(urllib.request.Request(url, headers=auth), 'Đọc playlistItems')[1]
+        for item in got.get('items', []):
+            if item['snippet']['title'].strip() == title.strip():
+                stop(f"Kênh đã có video cùng tiêu đề ({item['snippet']['resourceId']['videoId']}). Không đăng lại.")
+        if not got.get('nextPageToken'):
+            return
+        page = {'pageToken': got['nextPageToken']}
+
+
+PACKAGES = 'https://github.com/thuexemayhanoi/video-youtube/releases/download/'
+
+
+def package_key(app):
+    return X25519PrivateKey.from_private_bytes(derive(app, 'packages'))
+
+
+def open_sealed(app, sealed, url):
+    raw = base64.b64decode(sealed)
+    shared = package_key(app).exchange(X25519PublicKey.from_public_bytes(raw[:32]))
+    try:
+        return AESGCM(hashlib.sha256(shared + raw[:32]).digest()).decrypt(raw[32:44], raw[44:], url.encode())
+    except InvalidTag:
+        stop('Khoá của gói phim không khớp. Không đăng gì.')
+
+
+def fetch(app, package, folder):
+    """Download one encrypted package, check it, take the film out and, if asked, lower its audio peak."""
+    if not package['url'].startswith(PACKAGES) or not re.fullmatch(r'[A-Za-z0-9_-]+\.mp4', package['file']):
+        stop('Gói phim không hợp lệ.')
+    secret = open_sealed(app, package['sealed'], package['url'])
+    mask(secret[:32].hex()); mask(secret[32:48].hex())
+    packed, seen = folder / 'p.enc', hashlib.sha256()
+    with urllib.request.urlopen(package['url'], timeout=300) as r, open(packed, 'wb') as f:
+        while part := r.read(1 << 20):
+            seen.update(part); f.write(part)
+    if seen.hexdigest() != package['sha256']:
+        stop('Gói phim tải về không đúng bản đã duyệt. Không đăng gì.')
+    with open(packed, 'rb') as f:
+        f.seek(16)  # "Salted__" and the salt; the key and iv were derived from it beforehand
+        unlock = subprocess.Popen(['openssl', 'enc', '-d', '-aes-256-cbc', '-K', secret[:32].hex(), '-iv', secret[32:48].hex()],
+                                  stdin=f, stdout=subprocess.PIPE)
+        done = subprocess.run(['tar', '-xf', '-', '-C', str(folder), './' + package['file']], stdin=unlock.stdout)
+        unlock.stdout.close()
+        if unlock.wait() or done.returncode:
+            stop('Không mở được gói phim. Không đăng gì.')
+    packed.unlink()
+    film = folder / package['file']
+    if package.get('limit'):
+        lower = folder / 'lower.mp4'
+        subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', str(film), '-map', '0:v', '-map', '0:a', '-c:v', 'copy', '-af',
+                        f"aresample=192000,alimiter=limit={float(package['limit'])}:attack=2:release=60:level=disabled,aresample=48000",
+                        '-c:a', 'aac', '-b:a', '192k', '-aac_pns', '0', '-aac_tns', '0', '-movflags', '+faststart', str(lower)], check=True)
+        film.unlink(); film = lower
+    return film
 
 
 def set_thumbnail(auth, video_id, picture):
@@ -219,7 +281,7 @@ def set_thumbnail(auth, video_id, picture):
 
 def plan(request):
     """Check everything about one video before anything is sent."""
-    clip = inside(request['clip'])
+    clip = request['package'] if request.get('package') else inside(request['clip'])
     picture = inside(request['thumbnail']).read_bytes() if request.get('thumbnail') else None
     status = {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}
     if request.get('publishAt'):
@@ -236,9 +298,16 @@ def plan(request):
     return clip, picture, snippet, status
 
 
-def send(auth, name, clip, snippet, status):
+def send(app, auth, name, clip, snippet, status):
     refuse_double(auth, snippet['title'])
-    video = clip.read_bytes()
+    if isinstance(clip, dict):
+        folder = Path(tempfile.mkdtemp())
+        try:
+            video = fetch(app, clip, folder).read_bytes()
+        finally:
+            shutil.rmtree(folder, ignore_errors=True)
+    else:
+        video = clip.read_bytes()
     meta = json.dumps({'snippet': snippet, 'status': status}).encode()
     head, _ = call(urllib.request.Request(
         API + '/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', meta,
@@ -264,9 +333,11 @@ def upload(app, channel, name, request):
     sent, failed = [], False
     for clip, picture, snippet, status in plans:
         try:
-            sent.append((send(auth, name, clip, snippet, status), picture))
+            auth = open_channel(app, channel, name, kept(app, channel))  # an hour-long run needs fresh permission
+            sent.append((send(app, auth, name, clip, snippet, status), picture))
         except SystemExit:
             failed = True
+    auth = open_channel(app, channel, name, kept(app, channel))
     for video_id, picture in sent:
         if picture:
             set_thumbnail(auth, video_id, picture)
@@ -296,6 +367,10 @@ def main():
     if request['action'] == 'check':
         open_channel(app, channel, name, kept(app, channel))
         say(f'✅ Quyền của {name} còn dùng được.')
+    elif request['action'] == 'seal':
+        open_channel(app, channel, name, kept(app, channel))
+        say(f'✅ Quyền của {name} còn dùng được.')
+        say('🔐 ' + base64.b64encode(package_key(app).public_key().public_bytes_raw()).decode())
     elif request['action'] == 'status':
         auth = open_channel(app, channel, name, kept(app, channel))
         for video_id in request['ids']:
