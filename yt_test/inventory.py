@@ -32,10 +32,11 @@ def every(call, api, auth, path, **query):
         page = {'pageToken': got['nextPageToken']}
 
 
-def run(call, api, auth, to):
+def run(call, api, auth, to, more=()):
     channel = every(call, api, auth, 'channels', part='id,snippet,brandingSettings,contentDetails,statistics,status,topicDetails', mine='true')[0]
     uploads = channel['contentDetails']['relatedPlaylists']['uploads']
     ids = list(dict.fromkeys(i['contentDetails']['videoId'] for i in every(call, api, auth, 'playlistItems', part='contentDetails', playlistId=uploads)))
+    ids += [i for i in more if i not in ids]  # the uploads list leaves out some scheduled videos
     videos = []
     for k in range(0, len(ids), 50):
         url = f'{api}/youtube/v3/videos?' + urllib.parse.urlencode({'part': VIDEO, 'id': ','.join(ids[k:k + 50])})

@@ -379,7 +379,7 @@ def main():
     elif request['action'] == 'inventory':
         import inventory
         auth = open_channel(app, channel, name, kept(app, channel))
-        found = inventory.run(call, API, auth, request['to'])
+        found = inventory.run(call, API, auth, request['to'], request.get('ids', ()))
         say(f'📋 {name}: {found[0]} video trong danh sách tải lên, đọc được {found[1]}, {found[2]} danh sách phát. Đã mã hóa.')
     elif request['action'] == 'upload':
         upload(app, channel, name, request)
