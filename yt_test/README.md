@@ -39,3 +39,7 @@ Kênh đã nối: xem `channels.json` và `keys/`. Tài khoản Google giữ API
 Phim dài đi thẳng từ gói mã hoá của máy render (`c3-<phim>` ở `video-youtube`). Mỗi mục dùng `package` thay cho `clip`:
 `url`, `file` (tên MP4 trong gói), `sha256` của gói đã duyệt, `sealed` (khoá riêng của đúng gói đó, chỉ máy có `YT_CLIENT_JSON` mở được),
 `limit` (tuỳ chọn, hạ đỉnh âm thanh). Lệnh `seal` in khoá công khai để niêm phong; không đăng gì.
+
+## Kiểm kê kênh (chỉ đọc)
+
+`{"action": "inventory", "channel": "@...", "to": "<khóa công khai X25519, base64>"}` đọc mọi video, danh sách phát và trang kênh, mã hóa bằng khóa trong `to`, để ở artifact `inventory` 1 ngày. Không đổi gì trên kênh.

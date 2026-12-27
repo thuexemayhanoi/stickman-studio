@@ -13,6 +13,7 @@ request.json picks one action for channels listed in channels.json:
            "thumbnail" (JPG in yt_test). "items" holds several videos for one
            run. A title that the channel already has is refused, so running
            the same request twice uploads once.
+  inventory  read every video, playlist and the channel page, sealed to the public key in "to".
   seal     like check, and print the public half of the key that opens "package" items.
 
 A long film never lies in this public repository. Its item has "package" instead
@@ -375,6 +376,11 @@ def main():
         auth = open_channel(app, channel, name, kept(app, channel))
         for video_id in request['ids']:
             tell(auth, video_id)
+    elif request['action'] == 'inventory':
+        import inventory
+        auth = open_channel(app, channel, name, kept(app, channel))
+        found = inventory.run(call, API, auth, request['to'])
+        say(f'📋 {name}: {found[0]} video trong danh sách tải lên, đọc được {found[1]}, {found[2]} danh sách phát. Đã mã hóa.')
     elif request['action'] == 'upload':
         upload(app, channel, name, request)
     else:
