@@ -25,6 +25,7 @@ Kênh đã nối: xem `channels.json` và `keys/`. Tài khoản Google giữ API
 ## Lệnh khác
 
 - Kiểm tra quyền: `{"action": "check", "channel": "@u09lab"}`
+- Xem lại video đã đăng (chỉ đọc): `{"action": "status", "channel": "@kydaiphongvan", "ids": ["..."]}`
 - Nối kênh mới: thêm kênh vào `channels.json`, rồi `{"action": "connect", "channels": ["@tenkenh"]}`. Lấy link trong log cho chủ kênh bấm. Chủ kênh dán cả địa chỉ `http://127.0.0.1:8765/...` vào secret `YT_CODE`, sau đó đổi `request.json` (ví dụ thêm `"lan": 2`) và push lại.
 
 ## Không được

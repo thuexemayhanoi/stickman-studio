@@ -6,6 +6,7 @@ request.json picks one action for channels listed in channels.json:
            channel and keep its permission, encrypted, in keys/. YT_CODE may
            hold several addresses, one per line. Uploads nothing.
   check    confirm that the kept permission still works. Uploads nothing.
+  status   read "ids" back: privacy, scheduled time, number of tags. Changes nothing.
   upload   upload "clip" with "title" and "description". Always PRIVATE, unless
            "publishAt" (a future time such as 2026-12-27T22:00:00+07:00) asks
            YouTube to make it public then. Optional: "tags", "language",
@@ -251,6 +252,12 @@ def send(auth, name, clip, snippet, status):
     return done['id']
 
 
+def tell(auth, video_id):
+    for v in read(auth, 'videos', part='status,snippet', id=video_id):
+        t = v['status']
+        say(f"🔎 {video_id}: {t.get('uploadStatus')}, {t.get('privacyStatus')}, công khai lúc {t.get('publishAt', 'không hẹn')}, {len(v['snippet'].get('tags', []))} thẻ.")
+
+
 def upload(app, channel, name, request):
     plans = [plan(item) for item in request.get('items') or [request]]
     auth = open_channel(app, channel, name, kept(app, channel))
@@ -263,9 +270,7 @@ def upload(app, channel, name, request):
     for video_id, picture in sent:
         if picture:
             set_thumbnail(auth, video_id, picture)
-        for v in read(auth, 'videos', part='status,snippet', id=video_id):
-            t = v['status']
-            say(f"🔎 {video_id}: {t.get('uploadStatus')}, {t.get('privacyStatus')}, công khai lúc {t.get('publishAt', 'không hẹn')}, {len(v['snippet'].get('tags', []))} thẻ.")
+        tell(auth, video_id)
     sys.exit(failed)
 
 
@@ -291,6 +296,10 @@ def main():
     if request['action'] == 'check':
         open_channel(app, channel, name, kept(app, channel))
         say(f'✅ Quyền của {name} còn dùng được.')
+    elif request['action'] == 'status':
+        auth = open_channel(app, channel, name, kept(app, channel))
+        for video_id in request['ids']:
+            tell(auth, video_id)
     elif request['action'] == 'upload':
         upload(app, channel, name, request)
     else:
