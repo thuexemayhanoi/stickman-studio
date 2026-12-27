@@ -1,8 +1,6 @@
 {
- "action": "upload",
- "channel": "@oddstickgym",
- "clip": "clip.mp4",
- "title": "TEST API - Bell Duel (private test, safe to delete)",
- "description": "Private API test clip. Not for release.",
- "category": "1"
+ "action": "connect",
+ "channels": [
+  "@stickmangoals"
+ ]
 }
