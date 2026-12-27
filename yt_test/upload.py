@@ -6,12 +6,17 @@ request.json picks one action for channels listed in channels.json:
            channel and keep its permission, encrypted, in keys/. YT_CODE may
            hold several addresses, one per line. Uploads nothing.
   check    confirm that the kept permission still works. Uploads nothing.
-  upload   upload "clip" with "title" and "description". Always PRIVATE.
+  upload   upload "clip" with "title" and "description". Always PRIVATE, unless
+           "publishAt" (a future time such as 2026-12-27T22:00:00+07:00) asks
+           YouTube to make it public then. Optional: "tags", "language",
+           "thumbnail" (JPG in yt_test). A title that the channel already has
+           is refused, so running the same request twice uploads once.
 
 The encryption key comes from the client secret, which exists only in GitHub
 Secrets. The secret, the code and the tokens are never printed.
 """
-import base64, hashlib, hmac, json, os, sys, urllib.error, urllib.parse, urllib.request
+import base64, hashlib, hmac, json, os, sys, time, urllib.error, urllib.parse, urllib.request
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from cryptography.exceptions import InvalidTag
@@ -176,16 +181,59 @@ def connect(app, channel, name):
     say(f'🎉 Đã nối kênh {name} ({channel}). Chưa đăng gì.')
 
 
+def inside(name):
+    path = (HERE / name).resolve()
+    if HERE not in path.parents or not path.is_file():
+        stop(f'{name} phải là file nằm trong thư mục yt_test.')
+    return path
+
+
+def read(auth, path, **query):
+    url = f'{API}/youtube/v3/{path}?' + urllib.parse.urlencode(query)
+    return call(urllib.request.Request(url, headers=auth), 'Đọc ' + path)[1].get('items', [])
+
+
+def refuse_double(auth, title):
+    uploads = read(auth, 'channels', part='contentDetails', mine='true')[0]['contentDetails']['relatedPlaylists']['uploads']
+    for item in read(auth, 'playlistItems', part='snippet', playlistId=uploads, maxResults=50):
+        if item['snippet']['title'].strip() == title.strip():
+            stop(f"Kênh đã có video cùng tiêu đề ({item['snippet']['resourceId']['videoId']}). Không đăng lại.")
+
+
+def set_thumbnail(auth, video_id, picture):
+    """YouTube takes a Short's own thumbnail only after it has processed the video."""
+    for _ in range(int(os.environ.get('YT_WAIT_ROUNDS', 40))):
+        found = read(auth, 'videos', part='processingDetails', id=video_id)
+        if found and found[0].get('processingDetails', {}).get('processingStatus') == 'succeeded':
+            break
+        time.sleep(float(os.environ.get('YT_WAIT_SECONDS', 15)))
+    try:
+        call(urllib.request.Request(f'{API}/upload/youtube/v3/thumbnails/set?uploadType=media&videoId={video_id}', picture,
+                                    {**auth, 'Content-Type': 'image/jpeg'}), 'Đặt ảnh bìa')
+        say('🖼️ Đã đặt ảnh bìa.')
+    except SystemExit:
+        say('⚠️ Video đã lên, nhưng ảnh bìa chưa đặt được. Đừng đăng lại; đặt bìa trong YouTube Studio.')
+
+
 def upload(app, channel, name, request):
-    clip = (HERE / request['clip']).resolve()
-    if HERE not in clip.parents:
-        stop('Clip phải nằm trong thư mục yt_test.')
+    clip = inside(request['clip'])
+    picture = inside(request['thumbnail']).read_bytes() if request.get('thumbnail') else None
+    status = {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}
+    if request.get('publishAt'):
+        when = datetime.fromisoformat(request['publishAt'])
+        if when.tzinfo is None or when < datetime.now(timezone.utc) + timedelta(minutes=15):
+            stop('publishAt phải có múi giờ và còn cách bây giờ ít nhất 15 phút. Không đăng gì.')
+        status['publishAt'] = when.astimezone(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    snippet = {'title': request['title'], 'description': request.get('description', ''),
+               'categoryId': request.get('category', '1')}
+    if request.get('tags'):
+        snippet['tags'] = request['tags']
+    if request.get('language'):
+        snippet['defaultLanguage'] = snippet['defaultAudioLanguage'] = request['language']
     auth = open_channel(app, channel, name, kept(app, channel))
+    refuse_double(auth, request['title'])
     video = clip.read_bytes()
-    meta = json.dumps({
-        'snippet': {'title': request['title'], 'description': request.get('description', ''),
-                    'categoryId': request.get('category', '1')},
-        'status': {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}}).encode()
+    meta = json.dumps({'snippet': snippet, 'status': status}).encode()
     head, _ = call(urllib.request.Request(
         API + '/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status', meta,
         {**auth, 'Content-Type': 'application/json; charset=UTF-8',
@@ -193,6 +241,14 @@ def upload(app, channel, name, request):
     _, done = call(urllib.request.Request(head['Location'], video,
                    {**auth, 'Content-Type': 'video/mp4'}, method='PUT'), 'Tải video')
     say(f"🎉 Đã đăng lên {name}, chế độ {done['status']['privacyStatus']}: https://studio.youtube.com/video/{done['id']}/edit")
+    if status.get('publishAt'):
+        say(f"⏰ Giờ công khai YouTube ghi nhận: {done['status'].get('publishAt', 'CHƯA CÓ')} (yêu cầu {status['publishAt']})")
+    if picture:
+        set_thumbnail(auth, done['id'], picture)
+    now = read(auth, 'videos', part='status,snippet', id=done['id'])
+    if now:
+        t = now[0]['status']
+        say(f"🔎 Đọc lại: {t.get('uploadStatus')}, {t.get('privacyStatus')}, công khai lúc {t.get('publishAt', 'không hẹn')}, {len(now[0]['snippet'].get('tags', []))} thẻ.")
 
 
 def main():

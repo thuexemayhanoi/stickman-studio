@@ -2,7 +2,7 @@
 
 Phiên AI nào ghi được vào repo này cũng dùng được. Không cần cấp quyền kênh lại.
 
-**Chỉ đăng khi chủ kênh đã duyệt video đó trong phiên chat.** Lệnh luôn đăng ở chế độ riêng tư.
+**Chỉ đăng khi chủ kênh đã duyệt video đó trong phiên chat.** Lệnh luôn đăng ở chế độ riêng tư; chỉ khi có `publishAt` thì YouTube tự công khai đúng giờ đó.
 
 Kênh đã nối: xem `channels.json` và `keys/`. Tài khoản Google giữ API (project `auto-video`) khác tài khoản của các kênh.
 
@@ -15,6 +15,8 @@ Kênh đã nối: xem `channels.json` và `keys/`. Tài khoản Google giữ API
 ```json
 {"action": "upload", "channel": "@oddstickgym", "clip": "clip.mp4", "title": "Tiêu đề", "description": "Mô tả", "category": "1"}
 ```
+
+   Thêm được: `"publishAt": "2026-12-27T22:00:00+07:00"` (hẹn giờ công khai), `"tags": [...]`, `"language": "vi"`, `"thumbnail": "bia.jpg"` (JPG trong `yt_test/`). Trùng tiêu đề với video đã có trên kênh thì lệnh dừng, không đăng. Quyền hiện có chưa đủ để tải phụ đề SRT hay thêm vào danh sách phát.
 
 4. Commit rồi push. Workflow **YouTube channels** chỉ chạy khi `request.json` thay đổi. Kết quả và link nằm trong log.
 
