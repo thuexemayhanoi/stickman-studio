@@ -16,7 +16,7 @@ Kênh đã nối: xem `channels.json` và `keys/`. Tài khoản Google giữ API
 {"action": "upload", "channel": "@oddstickgym", "clip": "clip.mp4", "title": "Tiêu đề", "description": "Mô tả", "category": "1"}
 ```
 
-   Thêm được: `"publishAt": "2026-12-27T22:00:00+07:00"` (hẹn giờ công khai), `"tags": [...]`, `"language": "vi"`, `"thumbnail": "bia.jpg"` (JPG trong `yt_test/`). Đăng nhiều video một lượt: để `action`, `channel` ở ngoài, còn từng video nằm trong `"items": [{...}, {...}]`. Trùng tiêu đề với video đã có trên kênh thì lệnh dừng, không đăng. Quyền hiện có chưa đủ để tải phụ đề SRT hay thêm vào danh sách phát.
+   Thêm được: `"publishAt": "2026-12-27T22:00:00+07:00"` (hẹn giờ công khai), `"tags": [...]`, `"language": "vi"`, `"thumbnail": "bia.jpg"` (JPG trong `yt_test/`). Đăng nhiều video một lượt: để `action`, `channel` ở ngoài, còn từng video nằm trong `"items": [{...}, {...}]`. Nhiều file nặng thì để ở một nhánh tạm không có lịch sử (file nằm ngay gốc nhánh), ghi `"files_branch": "ten-nhanh"` trong `request.json`, đăng xong thì xóa nhánh đó. Trùng tiêu đề với video đã có trên kênh thì lệnh dừng, không đăng. Quyền hiện có chưa đủ để tải phụ đề SRT hay thêm vào danh sách phát.
 
 4. Commit rồi push. Workflow **YouTube channels** chỉ chạy khi `request.json` thay đổi. Kết quả và link nằm trong log.
 

@@ -315,7 +315,7 @@ def send(app, auth, name, clip, snippet, status):
          'X-Upload-Content-Type': 'video/mp4', 'X-Upload-Content-Length': str(len(video))}), 'Mở phiên đăng')
     _, done = call(urllib.request.Request(head['Location'], video,
                    {**auth, 'Content-Type': 'video/mp4'}, method='PUT'), 'Tải video')
-    say(f"🎉 Đã đăng lên {name}, chế độ {done['status']['privacyStatus']}: https://studio.youtube.com/video/{done['id']}/edit")
+    say(f"🎉 {clip['file'] if isinstance(clip, dict) else clip.name}: đã đăng lên {name}, chế độ {done['status']['privacyStatus']}: https://studio.youtube.com/video/{done['id']}/edit")
     if status.get('publishAt'):
         say(f"⏰ Giờ công khai YouTube ghi nhận: {done['status'].get('publishAt', 'CHƯA CÓ')} (yêu cầu {status['publishAt']})")
     return done['id']

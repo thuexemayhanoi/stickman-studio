@@ -18,6 +18,13 @@ jobs:
         run: |
           grep -q '"limit"' yt_test/request.json || exit 0
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - name: Bring in the files from a temporary branch
+        run: |
+          B=$(python3 -c "import json; print(json.load(open('yt_test/request.json')).get('files_branch', ''))")
+          test -n "$B" || exit 0
+          case "$B" in *[!a-z0-9-]*) echo "Bad branch name"; exit 1;; esac
+          git fetch -q --depth 1 origin "refs/heads/$B"
+          git archive FETCH_HEAD | tar -x -C yt_test
       - name: Run the request
         env:
           YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
