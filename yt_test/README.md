@@ -36,7 +36,7 @@ Kênh đã nối: xem `channels.json` và `keys/`. Tài khoản Google giữ API
 
 ## Phim dài không nằm trong repo này
 
-Phim dài đi thẳng từ gói mã hoá của máy render (`c3-<phim>` ở `video-youtube`). Mỗi mục dùng `package` thay cho `clip`:
+Phim dài đi thẳng từ gói mã hoá ở mục Releases của `video-youtube` (`c3-<phim>`, máy render) hoặc `cotuong-clip` (`hd-goi`, phim cờ tướng). Mỗi mục dùng `package` thay cho `clip`:
 `url`, `file` (tên MP4 trong gói), `sha256` của gói đã duyệt, `sealed` (khoá riêng của đúng gói đó, chỉ máy có `YT_CLIENT_JSON` mở được),
 `limit` (tuỳ chọn, hạ đỉnh âm thanh). Lệnh `seal` in khoá công khai để niêm phong; không đăng gì.
 

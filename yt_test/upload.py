@@ -218,7 +218,7 @@ def refuse_double(auth, title):
         page = {'pageToken': got['nextPageToken']}
 
 
-PACKAGES = 'https://github.com/thuexemayhanoi/video-youtube/releases/download/'
+PACKAGES = tuple(f'https://github.com/thuexemayhanoi/{repo}/releases/download/' for repo in ('video-youtube', 'cotuong-clip'))
 
 
 def package_key(app):
