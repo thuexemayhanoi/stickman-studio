@@ -236,14 +236,17 @@ def open_sealed(app, sealed, url):
 
 def fetch(app, package, folder):
     """Download one encrypted package, check it, take the film out and, if asked, lower its audio peak."""
-    if not package['url'].startswith(PACKAGES) or not re.fullmatch(r'[A-Za-z0-9_-]+\.mp4', package['file']):
+    parts = [inside(p) for p in package.get('parts', ())]  # pieces of one package on the temporary files branch
+    if not (parts or package['url'].startswith(PACKAGES)) or not re.fullmatch(r'[A-Za-z0-9_-]+\.mp4', package['file']):
         stop('Gói phim không hợp lệ.')
-    secret = open_sealed(app, package['sealed'], package['url'])
+    secret = open_sealed(app, package['sealed'], 'parts:' + package['file'] if parts else package['url'])
     mask(secret[:32].hex()); mask(secret[32:48].hex())
     packed, seen = folder / 'p.enc', hashlib.sha256()
-    with urllib.request.urlopen(package['url'], timeout=300) as r, open(packed, 'wb') as f:
-        while part := r.read(1 << 20):
-            seen.update(part); f.write(part)
+    with open(packed, 'wb') as f:
+        for source in parts or [None]:
+            with open(source, 'rb') if source else urllib.request.urlopen(package['url'], timeout=300) as r:
+                while part := r.read(1 << 20):
+                    seen.update(part); f.write(part)
     if seen.hexdigest() != package['sha256']:
         stop('Gói phim tải về không đúng bản đã duyệt. Không đăng gì.')
     with open(packed, 'rb') as f:

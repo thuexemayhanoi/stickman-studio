@@ -38,7 +38,7 @@ Kênh đã nối: xem `channels.json` và `keys/`. Tài khoản Google giữ API
 
 Phim dài đi thẳng từ gói mã hoá ở mục Releases của `video-youtube` (`c3-<phim>`, máy render) hoặc `cotuong-clip` (`hd-goi`, phim cờ tướng). Mỗi mục dùng `package` thay cho `clip`:
 `url`, `file` (tên MP4 trong gói), `sha256` của gói đã duyệt, `sealed` (khoá riêng của đúng gói đó, chỉ máy có `YT_CLIENT_JSON` mở được),
-`limit` (tuỳ chọn, hạ đỉnh âm thanh). Lệnh `seal` in khoá công khai để niêm phong; không đăng gì.
+`limit` (tuỳ chọn, hạ đỉnh âm thanh). Phiên không tạo được Releases thì cắt gói thành các mảnh dưới 100 MB ở nhánh tạm (`files_branch`) và ghi `"parts": ["HD007.p0", "HD007.p1"]` thay cho `url`. Lệnh `seal` in khoá công khai để niêm phong; không đăng gì.
 
 ## Kiểm kê kênh (chỉ đọc)
 
