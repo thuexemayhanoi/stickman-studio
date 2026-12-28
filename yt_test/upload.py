@@ -13,6 +13,7 @@ request.json picks one action for channels listed in channels.json:
            "thumbnail" (JPG in yt_test). "items" holds several videos for one
            run. A title that the channel already has is refused, so running
            the same request twice uploads once.
+  thumbnail  set the picture of videos that are already up: "items" of {"id", "thumbnail"}. Changes nothing else.
   inventory  read every video, playlist and the channel page, sealed to the public key in "to".
   seal     like check, and print the public half of the key that opens "package" items.
 
@@ -379,6 +380,12 @@ def main():
         auth = open_channel(app, channel, name, kept(app, channel))
         for video_id in request['ids']:
             tell(auth, video_id)
+    elif request['action'] == 'thumbnail':
+        auth = open_channel(app, channel, name, kept(app, channel))
+        for item in request['items']:
+            say(f"🎞 {item['id']}")
+            set_thumbnail(auth, item['id'], inside(item['thumbnail']).read_bytes())
+            tell(auth, item['id'])
     elif request['action'] == 'inventory':
         import inventory
         auth = open_channel(app, channel, name, kept(app, channel))
