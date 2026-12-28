@@ -1,68 +1,11 @@
 {
- "action": "upload",
+ "action": "thumbnail",
  "channel": "@u09lab",
+ "luc": 1798449434,
  "items": [
   {
-   "package": {
-    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-n169-bunbuku/n169-bunbuku.out.enc",
-    "file": "n169-bunbuku.mp4",
-    "sha256": "ca5578e0956a074f2b95f1b1556d292acfaf1b89a88e91f3d91543652fba47be",
-    "sealed": "FOO5a0RPN4SpUvWiop9j7rjgh2RbSsW7XyIDsQNptTon64bHIDQbian+GtNgEOXowt07IHMh2NNbu3iEM8cstIbRDMXI7W4+wliHvc4dgVWYNfoMb2fP+unb6NM3ARbiAb9vvsCtMDWvc7/z"
-   },
-   "title": "Ấm Trà Bunbuku: Chú Lửng Hóa Thành Ấm Trà | Cổ Tích Nhật Bản Hoạt Hình 3D",
-   "description": "Chú lửng hóa thành ấm trà bị bắc lên bếp nóng, rồi cùng người nghèo đi diễn xiếc kiếm sống.\nẤm Trà Lửng: phim hoạt hình 3D tiếng Việt, kể lại từ cổ tích Nhật Bản.\n\nMùa đông ấy, anh Kenta đi mua sắt vụn, trong túi còn đúng ba đồng.\n\nPhim kể cho mọi lứa tuổi, cả nhà cùng xem. Lời kết của phim: Người ta kể, chiếc ấm ấy rót mãi không cạn. Có lẽ cũng dễ hiểu thôi. Cứ ai được cảm ơn đủ nhiều, thì lúc nào trong lòng cũng ấm. Hôm nay, bạn muốn rót trà cho ai?\n\nChương:\n00:00 Cái ấm kêu nóng\n00:13 Tiếng kêu trong tuyết\n00:37 Bụng kêu\n00:55 Ba đồng và một cái bẫy\n01:08 Có người gõ cửa\n01:27 Biến\n01:42 Bán cho chùa\n01:57 Trên đường về\n02:13 Kỳ cọ\n02:30 Lên bếp\n02:43 Hai chú tiểu cãi nhau\n02:56 Đuổi ấm\n03:11 Trả lại\n03:32 Kẹt\n03:49 Lời xin lỗi\n04:08 Nghĩ trò\n04:25 Tập đi dây\n04:38 Lần thứ ba mươi\n04:53 Dán tờ giấy mời\n05:06 Mở màn\n05:23 Trên dây\n05:37 Ấm ngã\n05:49 Đếm tiền\n06:05 Đông khách\n06:23 Lãnh chúa\n06:40 Lãnh chúa cười\n06:58 Đường về nhà\n07:18 Đủ rồi\n07:36 Quay lại chùa\n07:52 Bánh nếp mỗi sáng\n08:07 Lời kết\n\n▶ Xem tiếp cùng chủ đề:\n• Mũ Rơm Cho Tượng Jizo: https://youtu.be/ImmxQszst_w\n• Ông Lão Làm Hoa Nở: https://youtu.be/36hNHhlHov0\n• Chim Sẻ Cụt Lưỡi: https://youtu.be/huQIrL2Nxvw\n\n📂 Trọn bộ Cổ Tích Châu Á: https://www.youtube.com/playlist?list=PLXVDeQHIr53M\n📂 Xem thêm Truyện Cổ Tích Thế Giới – Công Chúa: https://www.youtube.com/playlist?list=PLUrnUre6bdXU\n\n🔔 Đăng ký kênh Mây Ngũ Sắc, mỗi ngày đều có phim hoạt hình mới.\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\n🎬 Phim hoạt hình 3D dựng hoàn toàn bằng code, nhân vật và bối cảnh thiết kế riêng của kênh. Phỏng theo: Cổ tích Nhật Bản (Bunbuku Chagama). Lồng tiếng Việt bằng giọng tổng hợp offline VieNeu-TTS (Apache-2.0). Nhạc nền do kênh tự tạo.\n\n#AmTraLung #CoTichNhatBan #PhimHoatHinh3D #MayNguSac",
-   "tags": [
-    "ấm trà bunbuku",
-    "truyện ấm trà bunbuku",
-    "ấm trà bunbuku hoạt hình",
-    "ấm trà lửng",
-    "truyện cổ tích nhật bản",
-    "truyện cổ tích thế giới",
-    "phim hoạt hình 3d",
-    "phim hoạt hình tiếng việt",
-    "mây ngũ sắc",
-    "bunbuku chagama",
-    "tanuki",
-    "ấm trà biết đi",
-    "cổ tích nhật bản",
-    "truyện cổ tích",
-    "hoạt hình cổ tích",
-    "kể chuyện cổ tích"
-   ],
-   "language": "vi",
-   "category": "1",
-   "thumbnail": "mns/MN2-169.jpg",
-   "publishAt": "2027-01-31T21:30:00+07:00"
-  },
-  {
-   "package": {
-    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-n198-bo-dua/n198-bo-dua.out.enc",
-    "file": "n198-bo-dua.mp4",
-    "sha256": "7f22576d94c6dd111082c6b505fb9717e32e08b8e58ffe7f41d3bb14c5f9999e",
-    "sealed": "/kCaOIRUtKqFOIS/ow0KCmBbGmIFf9xQg8sVfs44t2eetIWsY+RAOypfogQafIeqvLB+tW8AsxMp7rDfWj58B0OmZnQDdDaP4Rj0h1D7mKmhbu5nFQ+fBupjTRY8xanDreo7i20ztwARNnLr"
-   },
-   "title": "Câu Chuyện Bó Đũa: Bài Học Đoàn Kết Của Cha | Truyện Ngụ Ngôn Hoạt Hình 3D",
-   "description": "Người cha thấy các con bất hòa liền đố ai bẻ gãy được cả bó đũa.\nCâu Chuyện Bó Đũa: phim hoạt hình 3D tiếng Việt, kể lại từ truyện ngụ ngôn.\n\nTrên bàn có một bó đũa và một túi tiền. Ai bẻ gãy bó đũa thì được túi tiền. Bạn có dám thử không?\n\nPhim kể cho mọi lứa tuổi, cả nhà cùng xem. Lời kết của phim: Một chiếc đũa thì gắp không nổi hạt cơm. Tối nay so đũa cho cả nhà, bạn đếm thử xem được mấy đôi nhé?\n\nChương:\n00:00 Ai bẻ được\n00:17 Ba anh em hồi bé\n00:37 Chia nhau củ khoai\n00:52 Ba cái nhà\n01:10 Con gà mái mơ\n01:25 Cái gàu\n01:38 Ông Năm nghe hết\n01:55 Lão Tham sang chơi\n02:09 Lại sang chơi\n02:24 Con Vàng biết\n02:42 Ông Năm ốm\n03:01 Gọi các con\n03:16 Anh Cả bẻ\n03:30 Anh Hai bẻ\n03:43 Em Út bẻ\n03:57 Hai chị dâu nhìn qua khe cửa\n04:12 Im lặng\n04:29 Cha bẻ\n04:46 Thế thì ai chẳng bẻ được\n05:02 Ghép hai câu chuyện\n05:20 Hai chị dâu bên giếng\n05:36 Lão Tham và chiếc cọc\n05:52 Ba anh em lên đồi\n06:09 Mưa lũ\n06:23 Cả ba nhà một mái\n06:40 Thiếu đũa\n06:56 Vót đũa mới\n07:09 Con Vàng được khen\n07:23 Nhổ rào\n07:38 Túi tiền\n07:54 Bó đũa trên cột\n08:10 Lời kết\n\n▶ Xem tiếp cùng chủ đề:\n• Nồi Súp Đá: https://youtu.be/KUD45p7RJ-E\n• Chuột Nhà Và Chuột Đồng: https://youtu.be/dlpQSrKkqE8\n• Cây Khế – Ăn Một Quả Trả Cục Vàng: https://youtu.be/UR0AYd7x-70\n\n📂 Trọn bộ Truyện Ngụ Ngôn – Bài Học Cuộc Sống: https://www.youtube.com/playlist?list=PLAL-dffn_fzE\n📂 Xem thêm Truyện Cổ Tích Việt Nam 3D: https://www.youtube.com/playlist?list=PLeVf-rP-WPKA\n\n🔔 Đăng ký kênh Mây Ngũ Sắc, mỗi ngày đều có phim hoạt hình mới.\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\n🎬 Phim hoạt hình 3D dựng hoàn toàn bằng code, nhân vật và bối cảnh thiết kế riêng của kênh. Phỏng theo: Dân gian Việt Nam, Aesop. Lồng tiếng Việt bằng giọng tổng hợp offline VieNeu-TTS (Apache-2.0). Nhạc nền do kênh tự tạo.\n\n#CauChuyenBoDua #TruyenNguNgon #PhimHoatHinh3D #MayNguSac",
-   "tags": [
-    "câu chuyện bó đũa",
-    "truyện câu chuyện bó đũa",
-    "câu chuyện bó đũa hoạt hình",
-    "truyện ngụ ngôn",
-    "bài học cuộc sống",
-    "phim hoạt hình 3d",
-    "phim hoạt hình tiếng việt",
-    "mây ngũ sắc",
-    "bó đũa",
-    "bài học đoàn kết",
-    "truyện lớp 2",
-    "anh em như thể tay chân",
-    "truyện ngụ ngôn hoạt hình",
-    "kể chuyện cho bé"
-   ],
-   "language": "vi",
-   "category": "1",
-   "thumbnail": "mns/MN2-198.jpg",
-   "publishAt": "2027-02-02T21:30:00+07:00"
+   "id": "lmB9V75ukuI",
+   "thumbnail": "mns/MN2-153.jpg"
   }
  ]
 }
