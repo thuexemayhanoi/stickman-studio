@@ -183,6 +183,7 @@ def connect(app, channel, name):
     if not code:
         say(f'👉 [CẤP QUYỀN KÊNH {name}]({consent_link(app, channel)})')
         return
+    say(f"Mã đang dán có dấu {derive(app, 'mark ' + code).hex()[:6]} (dấu đổi nghĩa là mã mới).")
     got = token(app, 'Đổi mã lấy quyền', grant_type='authorization_code', code=code,
                 code_verifier=verifier(app, channel), redirect_uri=REDIRECT)
     if not set((SCOPES + MORE.get(channel, '')).split()) <= set(got.get('scope', '').split()):
