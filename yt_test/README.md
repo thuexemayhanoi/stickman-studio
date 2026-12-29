@@ -27,7 +27,7 @@ Kênh đã nối: xem `channels.json` và `keys/`. Tài khoản Google giữ API
 - Kiểm tra quyền: `{"action": "check", "channel": "@u09lab"}`
 - Xem lại video đã đăng (chỉ đọc): `{"action": "status", "channel": "@kydaiphongvan", "ids": ["..."]}`
 - Đặt lại ảnh bìa cho video đã đăng (khi lúc đăng bị giới hạn 429): `{"action": "thumbnail", "channel": "@u09lab", "items": [{"id": "...", "thumbnail": "mns/x.jpg"}]}`. Không đổi gì khác.
-- Nối kênh mới: thêm kênh vào `channels.json`, rồi `{"action": "connect", "channels": ["@tenkenh"]}`. Lấy link trong log cho chủ kênh bấm. Chủ kênh dán cả địa chỉ `http://127.0.0.1:8765/...` vào secret `YT_CODE`, sau đó đổi `request.json` (ví dụ thêm `"lan": 2`) và push lại.
+- Nối kênh mới: thêm kênh vào `channels.json`, rồi `{"action": "connect", "channels": ["@tenkenh"]}`. Lấy link trong log cho chủ kênh bấm. Chủ kênh dán cả địa chỉ `http://127.0.0.1:8765/...` vào secret `YT_CODE` (riêng Stickman Goals: `YT_CODE_BONGDA`), sau đó đổi `request.json` (ví dụ thêm `"lan": 2`) và push lại.
 
 ## Không được
 

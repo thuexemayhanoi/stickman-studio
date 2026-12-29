@@ -29,6 +29,7 @@ jobs:
         env:
           YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
           YT_CODE: ${{ secrets.YT_CODE }}
+          YT_CODE_BONGDA: ${{ secrets.YT_CODE_BONGDA }}
         run: python3 yt_test/upload.py
       - name: Hand over the encrypted inventory
         if: hashFiles('yt_test/inventory.enc') != ''

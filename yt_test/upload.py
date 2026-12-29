@@ -4,7 +4,8 @@ request.json picks one action for channels listed in channels.json:
   connect  for each of "channels" not connected yet: print its Google consent
            link, or, if YT_CODE holds the address that link led to, check the
            channel and keep its permission, encrypted, in keys/. YT_CODE may
-           hold several addresses, one per line. Uploads nothing.
+           hold several addresses, one per line; YT_CODE_BONGDA is a second
+           place for one, for @stickmangoals. Uploads nothing.
   check    confirm that the kept permission still works. Uploads nothing.
   status   read "ids" back: privacy, scheduled time, number of tags. Changes nothing.
   upload   upload "clip" with "title" and "description". Always PRIVATE, unless
@@ -38,6 +39,7 @@ KEYS = Path(os.environ.get('YT_KEYS_DIR', HERE / 'keys'))
 REDIRECT = 'http://127.0.0.1:8765'
 SCOPES = ('https://www.googleapis.com/auth/youtube.upload '
           'https://www.googleapis.com/auth/youtube.readonly')
+MORE = {'@stickmangoals': ' https://www.googleapis.com/auth/youtube.force-ssl'}  # subtitles and playlists too
 AUTH = 'https://accounts.google.com/o/oauth2/v2/auth'
 TOKEN = os.environ.get('YT_TOKEN_URL', 'https://oauth2.googleapis.com/token')
 API = os.environ.get('YT_API_BASE', 'https://www.googleapis.com')
@@ -95,7 +97,7 @@ def consent_link(app, channel):
     challenge = text64(hashlib.sha256(verifier(app, channel).encode()).digest())
     return AUTH + '?' + urllib.parse.urlencode({
         'client_id': app['client_id'], 'redirect_uri': REDIRECT, 'response_type': 'code',
-        'scope': SCOPES, 'state': state(app, channel), 'access_type': 'offline',
+        'scope': SCOPES + MORE.get(channel, ''), 'state': state(app, channel), 'access_type': 'offline',
         'prompt': 'consent select_account', 'code_challenge': challenge, 'code_challenge_method': 'S256'})
 
 
@@ -177,13 +179,13 @@ def connect(app, channel, name):
         open_channel(app, channel, name, kept(app, channel))
         say(f'✅ {name} đã nối từ trước, quyền còn dùng được.')
         return
-    code = read_code(app, channel, os.environ.get('YT_CODE', ''))
+    code = read_code(app, channel, os.environ.get('YT_CODE', '') + '\n' + os.environ.get('YT_CODE_BONGDA', ''))
     if not code:
         say(f'👉 [CẤP QUYỀN KÊNH {name}]({consent_link(app, channel)})')
         return
     got = token(app, 'Đổi mã lấy quyền', grant_type='authorization_code', code=code,
                 code_verifier=verifier(app, channel), redirect_uri=REDIRECT)
-    if not set(SCOPES.split()) <= set(got.get('scope', '').split()):
+    if not set((SCOPES + MORE.get(channel, '')).split()) <= set(got.get('scope', '').split()):
         stop('Chưa tích đủ các ô quyền trên màn hình Google. Cấp quyền lại và tích hết.')
     if not got.get('refresh_token'):
         stop('Google không trả quyền lâu dài. Cấp quyền lại.')
