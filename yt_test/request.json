@@ -1,1 +1,51 @@
-{"action": "seal", "channel": "@kydaiphongvan", "vi": "Kiếm Hiệp Kỳ Đài 31/12"}
+{
+ "action": "upload",
+ "channel": "@kydaiphongvan",
+ "files_branch": "kh-kh008-1",
+ "items": [
+  {
+   "package": {
+    "file": "KH008_master.mp4",
+    "sha256": "9a7be1510773ba09b233169938d0baafe6c323bd2816bbfa2327beb5e99ae326",
+    "sealed": "24FWQkwWmYootvqlTcmfMvIhug/5KvMo78RIVnPsAyUkOaEr6GW/WBFkiJBdCKYQExII8nxy2+LehCzYk5zePGMlniUUn3sobaar86g6ET4wUpzseTSd6vbx/x5Q6E3iHcJxP1LjBPmzdqAy",
+    "parts": [
+     "KH008.p0",
+     "KH008.p1"
+    ]
+   },
+   "title": "Phế Xe rồi thắng ở hiệp 37: Hồ Vinh Hoa vs Lữ Khâm 1993 | Cờ tướng hay",
+   "description": "Ván cờ tướng có thật: Hồ Vinh Hoa (Đỏ) gặp Lữ Khâm (Đen). Giải Tranh bá Cúp Ngân Lệ lần 4 năm 1993, 8/6/1993. Kết quả: Đỏ thắng sau 37 hiệp.\nKhoái Mã Phi Đao một ngựa đòi hai Xe, Kỳ Tiên đáp lại bằng cách dâng chính chiếc Xe của mình vào miệng Tướng ở hiệp 34.\n\nĐỏ: Hồ Vinh Hoa (胡荣华, Thượng Hải). Đen: Lữ Khâm (吕钦, Quảng Đông). Khai cuộc: Pháo đầu đối Bình Phong Mã.\n\nBối cảnh:\n- Ván đấu ngày 8 tháng 6 năm 1993. (nguồn: kho kỳ phổ trên GitHub)\n- Hồ Vinh Hoa vô địch cá nhân toàn quốc lần đầu năm 1960; từ 1960 đến 1979 ông giành 10 chức vô địch cá nhân liên tiếp. (nguồn: zh.wikipedia.org)\n- Lữ Khâm vô địch cá nhân toàn quốc các năm 1986, 1988, 1999, 2003 và 2004. (nguồn: zh.wikipedia.org)\n- Lữ Khâm vô địch thế giới các năm 1990, 1995, 1997, 2001 và 2005. (nguồn: zh.wikipedia.org)\n\nMục lục:\n0:00 Ván cờ có thật\n0:29 Pháo đầu khai chưởng\n1:38 Hoành Xe đổi bộ\n2:25 Khoái Mã xuất kích\n3:22 Lùi để lấy đà\n4:31 Tốt Đen vượt sông\n6:12 Phi Đao hở sườn\n7:49 Hiến Tốt mở khí\n8:56 Một ngựa hai xe\n10:18 Mã lùi vào cung\n11:43 Bốn mặt vây thành\n13:10 Phế Xe lấy Tướng\n14:58 Thu kiếm vào vỏ\n\nNguồn và cách làm:\n- Từng nước, điểm dừng và kết quả được đối chiếu ở 2 kho kỳ phổ: dpxq.com, wxf-xiangqi.org. Không loại trừ khả năng các kho cùng một gốc xa.\n- Máy cờ Fairy-Stockfish NNUE chấm lại sau ván. Biến viền xanh là phương án của máy, không phải nước của ván thật.\n- Lời bình do kênh tự viết, giọng đọc tổng hợp (TTS). Video không dùng ảnh, giọng hay lời của các kỳ thủ.\n\nQuý vị thích nhất chiêu nào trong trận này? Hãy viết ở phần bình luận nhé!\nĐăng ký kênh Kỳ Đài Phong Vân: https://www.youtube.com/@kydaiphongvan\n\n#CờTướng #HồVinhHoa #LữKhâm #Xiangqi",
+   "category": "20",
+   "publishAt": "2026-12-31T21:30:00+07:00",
+   "tags": [
+    "phế xe",
+    "hồ vinh hoa vs lữ khâm",
+    "kỳ tiên hồ vinh hoa",
+    "bình phong mã",
+    "pháo đầu",
+    "cờ tướng hay",
+    "hồ vinh hoa",
+    "lữ khâm",
+    "cờ tướng hồ vinh hoa",
+    "cờ tướng lữ khâm",
+    "胡荣华",
+    "吕钦",
+    "cờ tướng",
+    "ván cờ tướng hay",
+    "cờ tướng đỉnh cao",
+    "bình luận cờ tướng",
+    "phân tích ván cờ tướng",
+    "kỳ phổ cờ tướng",
+    "cao thủ cờ tướng",
+    "kỳ đài phong vân",
+    "xiangqi",
+    "chinese chess",
+    "co tuong",
+    "ho vinh hoa",
+    "lu kham"
+   ],
+   "language": "vi",
+   "thumbnail": "KH008.jpg"
+  }
+ ]
+}
