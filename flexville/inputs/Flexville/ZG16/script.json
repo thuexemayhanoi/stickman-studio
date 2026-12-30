@@ -1,0 +1,61 @@
+{
+  "id": "ZG16",
+  "title": "What If Grandma Challenged Me to Arm Wrestling?",
+  "lead": "Zippy",
+  "co_star": "Gran June",
+  "location": "Market",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 155,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Gran brought soup to arm wrestling.",
+      "action": "Soup pot hits table",
+      "sfx": "thunk"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 32,
+      "voiceover": "Every Saturday the market holds a strength contest. This week my opponent is Gran June. I arrive with chalk, a towel and a speech for the local paper. Gran arrives with a pot of soup and asks which way the wind is blowing.",
+      "action": "Speech blows away",
+      "sfx": "flutter"
+    },
+    {
+      "beat": 3,
+      "start_s": 32,
+      "end_s": 62,
+      "voiceover": "She puts the pot between our elbows. We lock hands over the lid. The judge says go. I push. Gran reads her recipe card. She turns it over with her free hand and asks if anyone has a spare onion.",
+      "action": "Gran flips recipe",
+      "sfx": "simmer"
+    },
+    {
+      "beat": 4,
+      "start_s": 62,
+      "end_s": 95,
+      "voiceover": "I call a timeout. Mirror Zip steps out of a shiny serving tray to help. The judge checks the rules. Technically we're the same person. Gran shrugs. Now there are two of us pushing and one of her deciding how much pepper to add.",
+      "action": "Double emerges from tray",
+      "sfx": "shimmer"
+    },
+    {
+      "beat": 5,
+      "start_s": 95,
+      "end_s": 125,
+      "voiceover": "Something underneath the pot starts making a little clicking noise. Gran twists her wrist a fraction. I hear a pop. Both of us go tumbling into a display of oven mitts. The crowd stands up.",
+      "action": "Tumble into mitts",
+      "sfx": "pop"
+    },
+    {
+      "beat": 6,
+      "start_s": 125,
+      "end_s": 155,
+      "voiceover": "Gran lifts the soup pot. Underneath is a jar of pickled onions. We've been holding the lid steady while she turned the jar. She drops two onions into the soup. “Right, boys. Ready to start?” Mirror Zip dives straight back into the tray.",
+      "action": "Reveal open jar and fleeing double",
+      "sfx": "splash"
+    }
+  ]
+}

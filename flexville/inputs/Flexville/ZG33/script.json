@@ -1,0 +1,61 @@
+{
+  "id": "ZG33",
+  "title": "What If Mom Put a Fitness Tracker on My Excuses?",
+  "lead": "Zippy",
+  "co_star": "Mom",
+  "location": "Home",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 165,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "My watch counts excuses now.",
+      "action": "Three points before breakfast",
+      "sfx": "buzz"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "Mom got me a new fitness tracker. By the time I sit up in bed I've already earned three points. Too cold. Too early. My good socks are emotionally unavailable. The watch congratulates me on a personal best.",
+      "action": "Socks slump at bedside",
+      "sfx": "alarm"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 63,
+      "voiceover": "Then a tiny version of me crawls out of the watch wrapped in a blanket. A second one carries an alarm clock. A third sits down beside my socks and asks if they're ready to talk about their feelings.",
+      "action": "Tiny counselor pats sock",
+      "sfx": "pop"
+    },
+    {
+      "beat": 4,
+      "start_s": 63,
+      "end_s": 98,
+      "voiceover": "Whatever excuse I make, a little Zippy appears to act it out. I say I'm stuck in traffic. Suddenly there's a tiny traffic jam on the kitchen table. I say my dog ate the workout plan. Bean gets a very small paper menu.",
+      "action": "Mini cars jam table",
+      "sfx": "horns"
+    },
+    {
+      "beat": 5,
+      "start_s": 98,
+      "end_s": 131,
+      "voiceover": "I'm running out of room. There are eight versions of me asleep on the couch and one under a teacup waiting for the weather to improve. Mom steps over a miniature roadblock and takes out the frying pan.",
+      "action": "Pan past teacup shelter",
+      "sfx": "sizzle"
+    },
+    {
+      "beat": 6,
+      "start_s": 131,
+      "end_s": 165,
+      "voiceover": "She puts one pancake on the table. Every excuse leaps out of bed, clears the traffic jam and sprints across the kitchen. The watch buzzes. “Activity goal reached.” Mom looks at the empty plate. “Wonderful. Which one of you is doing the dishes?” Twenty little watches start buzzing.",
+      "action": "Pancake sprint into synchronized alerts",
+      "sfx": "buzz chorus"
+    }
+  ]
+}

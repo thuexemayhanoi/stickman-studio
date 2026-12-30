@@ -1,0 +1,61 @@
+{
+  "id": "ZG31",
+  "title": "What If The City Used Push-Ups as Money?",
+  "lead": "Zippy",
+  "co_star": "Mayor Watt",
+  "location": "Market",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "My sandwich costs twelve push-ups.",
+      "action": "Mat rolls across register",
+      "sfx": "till"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "Mayor Watt has replaced money with exercise. The cashier at the market rolls out a mat and asks how I'd like to pay. I offer my usual credit card. She uses it to scrape some gum off the floor.",
+      "action": "Credit card scrapes gum",
+      "sfx": "scrape"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 63,
+      "voiceover": "The guy ahead of me buys a grape for one squat. Another man is paying off a refrigerator in monthly installments. He's halfway through March. I look at the sandwich. Maybe I'll just buy one corner and come back for the rest.",
+      "action": "Cut between grape and fridge",
+      "sfx": "counting clicks"
+    },
+    {
+      "beat": 4,
+      "start_s": 63,
+      "end_s": 95,
+      "voiceover": "Then I see Mirror Zip in the glass beside the register. Same appetite, much bigger arms. I ask if he'll split the bill. He signals six. I do six on my side. He does six on his. Beautiful teamwork.",
+      "action": "Synchronize six movements in glass",
+      "sfx": "taps"
+    },
+    {
+      "beat": 5,
+      "start_s": 95,
+      "end_s": 127,
+      "voiceover": "I reach for the sandwich. The cashier slides it six inches away. “You're only halfway there.” I point at the glass. My double is already wiping mustard off his chin. The cashier turns the little mirror toward me.",
+      "action": "Sandwich slides away",
+      "sfx": "squeak"
+    },
+    {
+      "beat": 6,
+      "start_s": 127,
+      "end_s": 160,
+      "voiceover": "There's a second cashier in there, holding half a sandwich. “He already paid for the other one.” Mirror Zip grins and offers me a bite through the glass. I do the remaining six. Then the screen asks whether I'd like to leave a tip. I leave a wink.",
+      "action": "Reveal second register then wink",
+      "sfx": "chime"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ZG23",
+  "title": "What If My Jump Rope Controlled Traffic?",
+  "lead": "Zippy",
+  "co_star": "Mayor Watt",
+  "location": "City Hall",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 150,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "I just made a bus jump.",
+      "action": "Bus pops above crosswalk",
+      "sfx": "air hiss"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 30,
+      "voiceover": "City Hall gives me a gold jump rope for opening the fitness parade. I'm supposed to skip ten times for the cameras. On my first jump, every traffic light turns green. When I land, they all turn red.",
+      "action": "Cut lights on rope beats",
+      "sfx": "relay clicks"
+    },
+    {
+      "beat": 3,
+      "start_s": 30,
+      "end_s": 60,
+      "voiceover": "The mayor stops the parade vehicles and runs over with a map. The rope and the traffic system share a frequency. He asks if I could keep a steady rhythm until the engineers arrive. How long could that possibly take?",
+      "action": "Map blinks in rhythm",
+      "sfx": "radio"
+    },
+    {
+      "beat": 4,
+      "start_s": 60,
+      "end_s": 91,
+      "voiceover": "An hour later the parade is moving along nicely. Jump, roll, stop. Jump, roll, stop. A little girl in a bus window starts copying me. I give her a show and swing the rope twice in one jump.",
+      "action": "Child copies jumps",
+      "sfx": "shoe taps"
+    },
+    {
+      "beat": 5,
+      "start_s": 91,
+      "end_s": 121,
+      "voiceover": "The whole bus hops over a painted crosswalk. The passengers cheer. The next bus wants a turn. The mayor is on the phone asking whether buses have knees. That's when Bean notices the shiny gold handles.",
+      "action": "Ripple through bus springs",
+      "sfx": "boing"
+    },
+    {
+      "beat": 6,
+      "start_s": 121,
+      "end_s": 150,
+      "voiceover": "He snatches the rope and runs across the empty parade route. Every vehicle turns politely toward him. He throws one handle down the avenue. Thirty buses race after it. For the first time in his life, Bean gets to yell, “Fetch!”",
+      "action": "Fan out toy buses behind Bean",
+      "sfx": "whistle"
+    }
+  ]
+}

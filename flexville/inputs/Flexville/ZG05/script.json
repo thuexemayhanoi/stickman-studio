@@ -1,0 +1,61 @@
+{
+  "id": "ZG05",
+  "title": "What If Mom Could Pause My Workout?",
+  "lead": "Zippy",
+  "co_star": "Mom",
+  "location": "Home",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Mom, please unpause my nose.",
+      "action": "Freeze on twitching nose",
+      "sfx": "pause click"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "I was halfway through a curl when Mom pointed the TV remote at me. Now my arm is locked at a perfect right angle, my nose itches, and a pair of wet socks is hanging from my wrist.",
+      "action": "Socks swing from wrist",
+      "sfx": "drip"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 61,
+      "voiceover": "She comes back with another basket. “Oh good, you're still here.” I would love to explain that leaving was high on my list of priorities. Unfortunately, the only part of me still working is my left eyebrow.",
+      "action": "Eyebrow performs a distress signal",
+      "sfx": "tiny squeak"
+    },
+    {
+      "beat": 4,
+      "start_s": 61,
+      "end_s": 94,
+      "voiceover": "I use it to signal Bean. One blink for help. Two for the remote. He brings me a slipper, half a carrot and finally the remote, slightly damp. Mom hits play just in time for me to catch it.",
+      "action": "Cut through Bean’s wrong deliveries",
+      "sfx": "paw taps"
+    },
+    {
+      "beat": 5,
+      "start_s": 94,
+      "end_s": 128,
+      "voiceover": "I spot the fast-forward button. Imagine squeezing an entire week's training into four seconds. I press it. My arms turn into orange circles. The laundry folds itself. The dishes sparkle. I see myself mowing the lawn in three different outfits.",
+      "action": "Speed-ramp chores in three outfits",
+      "sfx": "zip"
+    },
+    {
+      "beat": 6,
+      "start_s": 128,
+      "end_s": 160,
+      "voiceover": "Time slows down. The house is spotless. Mom hands me a fresh towel. I check the mirror, ready to see enormous muscles. My dumbbell is still exactly where I left it. I turn the remote over. There's a little switch on the back. “Chores only.”",
+      "action": "Rack focus to remote switch",
+      "sfx": "click"
+    }
+  ]
+}

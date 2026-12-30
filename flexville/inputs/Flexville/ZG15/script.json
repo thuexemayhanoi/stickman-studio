@@ -1,0 +1,61 @@
+{
+  "id": "ZG15",
+  "title": "What If My Trainer Had a Low Battery?",
+  "lead": "Zippy",
+  "co_star": "Coach Dot",
+  "location": "Bolt Gym",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 155,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Coach has been saying “one” since Tuesday.",
+      "action": "Robot lip stuck open",
+      "sfx": "digital stutter"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 30,
+      "voiceover": "The real Coach Dot took a vacation. Her robot replacement came with a charger and a note. “Very encouraging. Occasionally needs a minute.” It's now Thursday. A pigeon has started building a nest in her whistle.",
+      "action": "Pigeon settles in whistle",
+      "sfx": "coo"
+    },
+    {
+      "beat": 3,
+      "start_s": 30,
+      "end_s": 62,
+      "voiceover": "I plug her in. She lights up. “One more.” I do a curl. She blinks. “One more.” I check the counter. One. I try again. One. Either I'm getting worse at counting or we're stuck in a very small loop.",
+      "action": "Counter flickers back to one",
+      "sfx": "beep"
+    },
+    {
+      "beat": 4,
+      "start_s": 62,
+      "end_s": 93,
+      "voiceover": "The battery symbol flashes every time she speaks. She's using her entire charge to say two words. I wheel over the gym's generator bike. If I pedal while she talks, maybe we'll get through a whole sentence.",
+      "action": "Connect bike to robot",
+      "sfx": "ratchet"
+    },
+    {
+      "beat": 5,
+      "start_s": 93,
+      "end_s": 126,
+      "voiceover": "I start slowly. Her eyes light up. I find a steady rhythm. Her head turns toward the equipment cupboard. She raises a finger. Everyone gathers around. Even the pigeon leans out of its nest. Here it comes.",
+      "action": "Push toward raised finger",
+      "sfx": "motor hum"
+    },
+    {
+      "beat": 6,
+      "start_s": 126,
+      "end_s": 155,
+      "voiceover": "“One more charger, please.” I open the cupboard. Four hundred identical robots sit in the dark, each holding a cable. From the back row, a tiny voice says, “One more.” I call Coach Dot. She extends her vacation.",
+      "action": "Reveal dark robot rows",
+      "sfx": "cable clinks"
+    }
+  ]
+}

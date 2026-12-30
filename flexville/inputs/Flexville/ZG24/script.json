@@ -1,0 +1,61 @@
+{
+  "id": "ZG24",
+  "title": "What If Dad Turned Our Garage Into a Giant Gym Bag?",
+  "lead": "Zippy",
+  "co_star": "Dad",
+  "location": "Garage",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Dad packed the entire garage.",
+      "action": "Garage folds into duffel",
+      "sfx": "zip"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 33,
+      "voiceover": "He was tired of getting to the gym and discovering he'd left something behind. So he installed a zipper around the garage door, folded up the roof and gave the whole building a shoulder strap. I was still inside looking for my shoes.",
+      "action": "Peek through closing gap",
+      "sfx": "buckle"
+    },
+    {
+      "beat": 3,
+      "start_s": 33,
+      "end_s": 65,
+      "voiceover": "The first step sends a yoga ball rolling toward me. The next step sends it back. I climb onto the workbench. A little family of screwdrivers sails past in a coffee mug. Somewhere a treadmill starts asking me to select a language.",
+      "action": "Rock tools across frame",
+      "sfx": "mug clink"
+    },
+    {
+      "beat": 4,
+      "start_s": 65,
+      "end_s": 98,
+      "voiceover": "I find Dad's old cargo straps and secure the equipment to the floor. I tuck the screwdrivers into a drawer. I rescue my left shoe from a ceiling fan. Then I hear a familiar sound from the glove compartment of the lawn mower.",
+      "action": "Track missing left shoe",
+      "sfx": "phone buzz"
+    },
+    {
+      "beat": 5,
+      "start_s": 98,
+      "end_s": 130,
+      "voiceover": "My phone! I call Dad. “You packed something you didn't mean to.” He stops walking. “Is it the freezer?” Dad, it's your son. He unzips a little window and hands me a granola bar for the journey.",
+      "action": "Snack arrives through slit",
+      "sfx": "wrapper"
+    },
+    {
+      "beat": 6,
+      "start_s": 130,
+      "end_s": 160,
+      "voiceover": "We arrive at Bolt Gym. Dad checks his pockets. He goes very quiet. “I left the house keys in the house.” I watch him turn and measure the building with his fingers. I call Mom. “Whatever you do, hide the big zipper.”",
+      "action": "Dad measures house across street",
+      "sfx": "distant zipper"
+    }
+  ]
+}

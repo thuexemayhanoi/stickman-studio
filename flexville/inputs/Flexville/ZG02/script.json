@@ -1,0 +1,61 @@
+{
+  "id": "ZG02",
+  "title": "What If Grandma Benched My Entire Family?",
+  "lead": "Zippy",
+  "co_star": "Gran June",
+  "location": "Home",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Why is the sofa airborne?",
+      "action": "Tilt with rising sofa",
+      "sfx": "creak"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "It's family movie night. Dad has the remote. Pip has the popcorn. I've got the good cushion and a firm policy against moving until the credits. Then my feet leave the floor and the ceiling fan parts my hair.",
+      "action": "Cut popcorn to ceiling fan",
+      "sfx": "whoosh"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 62,
+      "voiceover": "I look over the edge. Gran June is lying on the rug, pressing the whole sofa up and down. “Could somebody move a little to the left?” Dad slides over. Gran shakes her head. “Your other left, sweetheart.”",
+      "action": "Reveal Gran on rug",
+      "sfx": "cushion slide"
+    },
+    {
+      "beat": 4,
+      "start_s": 62,
+      "end_s": 94,
+      "voiceover": "Pip smells a business opportunity. She starts selling tickets for the upstairs seats. Bean climbs aboard for a single cracker. Dad shifts again to balance the load. On the screen, a spaceship takes off. So do we.",
+      "action": "Match sofa rise to spaceship",
+      "sfx": "launch"
+    },
+    {
+      "beat": 5,
+      "start_s": 94,
+      "end_s": 128,
+      "voiceover": "I ask Gran how many reps she's got left. She asks me to check under the middle cushion. I find two coins, three socks and a little note in my handwriting that says, “Remember to return Gran's knitting needle.” Interesting.",
+      "action": "Search cushion in macro",
+      "sfx": "coin jingle"
+    },
+    {
+      "beat": 6,
+      "start_s": 128,
+      "end_s": 160,
+      "voiceover": "I point to a glint under the rug. Gran parks us neatly on the sofa legs and pulls out the needle. “There you are!” Dad asks if that was her workout. She clicks her needles together. “That was the warm-up. Who's sitting on the piano?”",
+      "action": "Pan to piano and fleeing family",
+      "sfx": "two clicks"
+    }
+  ]
+}

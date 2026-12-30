@@ -1,0 +1,61 @@
+{
+  "id": "ZG03",
+  "title": "What If My Neighbor Charged Rent for Every Push-Up?",
+  "lead": "Zippy",
+  "co_star": "Mr. Pike",
+  "location": "Apartments",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 155,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "I owe rent on my elbows?",
+      "action": "Insert receipt at nose",
+      "sfx": "print buzz"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 30,
+      "voiceover": "My first push-up of the month costs me three dollars. A little paper receipt slides under my nose. I go back up. Another three dollars. I stay very still while my bank decides whether to call me.",
+      "action": "Freeze on bank alert",
+      "sfx": "beep"
+    },
+    {
+      "beat": 3,
+      "start_s": 30,
+      "end_s": 61,
+      "voiceover": "Mr. Pike lives downstairs. He unfolds a blueprint the size of my living room. Apparently our building has a crooked property line. At the bottom of every push-up, my elbows briefly enter his dining room. He charges by the visit.",
+      "action": "Unroll crooked boundary map",
+      "sfx": "paper snap"
+    },
+    {
+      "beat": 4,
+      "start_s": 61,
+      "end_s": 93,
+      "voiceover": "I try the hallway. He rolls out a parking meter. I try the balcony. A pigeon in a tiny tie hands me an airspace invoice. I ask Pike where he went to business school. He points at the pigeon.",
+      "action": "Pigeon stamps the bill",
+      "sfx": "coo"
+    },
+    {
+      "beat": 5,
+      "start_s": 93,
+      "end_s": 125,
+      "voiceover": "Dad lends me his gravity boots and magnetic gloves. Now I can do upside-down push-ups on the ceiling. No elbows crossing Pike's line. No receipts. I get through an entire set for free. Downstairs, the printer falls silent.",
+      "action": "Rotate room around floating Zippy",
+      "sfx": "magnetic clack"
+    },
+    {
+      "beat": 6,
+      "start_s": 125,
+      "end_s": 155,
+      "voiceover": "Then somebody knocks on Pike's door. It's the lady from upstairs. Her floor has been moving all morning because of his little billing machine vibrating through the pipes. She hands him a bill for my feet. The pigeon adds a service charge.",
+      "action": "Receipt winds down stairwell",
+      "sfx": "cash drawer"
+    }
+  ]
+}

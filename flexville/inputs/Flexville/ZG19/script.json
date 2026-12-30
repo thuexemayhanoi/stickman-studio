@@ -1,0 +1,61 @@
+{
+  "id": "ZG19",
+  "title": "What If My Muscles Only Worked During Commercials?",
+  "lead": "Zippy",
+  "co_star": "Pip",
+  "location": "Home",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 155,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Quick! Somebody sell me soap!",
+      "action": "Finger supports sofa",
+      "sfx": "TV chime"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 32,
+      "voiceover": "I discover my superpower during a commercial break. One second I'm looking for the TV remote under the sofa. The next I'm holding the sofa above my head with one finger. A lady on TV says her towels have never felt softer.",
+      "action": "Cut to soap bubbles",
+      "sfx": "sparkle"
+    },
+    {
+      "beat": 3,
+      "start_s": 32,
+      "end_s": 61,
+      "voiceover": "The show comes back. My muscles vanish. I land in a mountain of cushions. Another commercial starts and suddenly I can move the piano. I've got thirty seconds of incredible strength, brought to you by frozen peas.",
+      "action": "Foam avalanche resets",
+      "sfx": "poof"
+    },
+    {
+      "beat": 4,
+      "start_s": 61,
+      "end_s": 93,
+      "voiceover": "Pip offers to make a commercial that lasts exactly as long as the family strength contest. She points her phone at a sock. “Do you own a foot? Are you tired of seeing it? Try a sock.” My arms double in size.",
+      "action": "Sock spins on phone",
+      "sfx": "camera click"
+    },
+    {
+      "beat": 5,
+      "start_s": 93,
+      "end_s": 125,
+      "voiceover": "We invite everyone to watch. I'm about to lift the world's largest pile of foam cushions. Pip's sock commercial starts. I get them up to my chin. Dad walks in, sees another ad, and reaches for his phone.",
+      "action": "Dad taps upgrade",
+      "sfx": "payment ding"
+    },
+    {
+      "beat": 6,
+      "start_s": 125,
+      "end_s": 155,
+      "voiceover": "“I finally upgraded the family account. No more commercials!” The screen cuts to a nature documentary. The cushions swallow me whole. A calm voice on television says, “And here, beneath the soft undergrowth, a small creature waits for its father to cancel the subscription.”",
+      "action": "Nature close-up of two eyes in pillows",
+      "sfx": "crickets"
+    }
+  ]
+}

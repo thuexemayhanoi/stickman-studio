@@ -1,0 +1,61 @@
+{
+  "id": "ZG47",
+  "title": "What If Dad Put an Undo Button on My Workout?",
+  "lead": "Zippy",
+  "co_star": "Dad",
+  "location": "Garage",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 155,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "My sweat just went backward.",
+      "action": "Sweat returns to brow",
+      "sfx": "reverse drip"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 32,
+      "voiceover": "Dad installed an undo button in the garage. I test it after a missed lift with a foam bar. The bar floats back to its stand. My shirt dries. A drop of sweat jumps off the floor and lands on my forehead. Lovely.",
+      "action": "Foam bar rewinds",
+      "sfx": "tape whirr"
+    },
+    {
+      "beat": 3,
+      "start_s": 32,
+      "end_s": 63,
+      "voiceover": "I try a jump. My headband slides over my eyes. Undo. I try a victory pose and accidentally salute the laundry basket. Undo. Dad says that if I keep editing out the funny bits, he's going to have a very boring afternoon.",
+      "action": "Salute laundry twice",
+      "sfx": "rewind"
+    },
+    {
+      "beat": 4,
+      "start_s": 63,
+      "end_s": 95,
+      "voiceover": "By lunchtime I have the perfect routine. Every movement is smooth. Every landing is quiet. I can even take a sip of water without spilling it down my shirt. Then I notice the little red light on Dad's remote is still blinking.",
+      "action": "Red light pulses under elbow",
+      "sfx": "click"
+    },
+    {
+      "beat": 5,
+      "start_s": 95,
+      "end_s": 125,
+      "voiceover": "I've been leaning on the button. Through the garage window I see myself walking backward down the driveway. My gym bag unpacks itself. A slice of toast quietly reassembles on my breakfast plate. Dad pulls the plug.",
+      "action": "Rebuild breakfast in reverse",
+      "sfx": "reverse crunch"
+    },
+    {
+      "beat": 6,
+      "start_s": 125,
+      "end_s": 155,
+      "voiceover": "He prints out my workout history. A perfectly clean sheet of paper. I even undid the trip to the gym. I turn the page over and write one thing on the back. “Try again tomorrow.” Dad smiles. “Good news. Tomorrow was yesterday. You're early.”",
+      "action": "Blank paper rolls out",
+      "sfx": "printer"
+    }
+  ]
+}

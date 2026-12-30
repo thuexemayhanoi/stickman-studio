@@ -1,0 +1,61 @@
+{
+  "id": "ZG35",
+  "title": "What If My Gym Rival Was My Own Reflection?",
+  "lead": "Zippy",
+  "co_star": "Mirror Zip",
+  "location": "Bolt Gym",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Somebody stole my victory pose.",
+      "action": "Broad silhouette mimics pose",
+      "sfx": "tap"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 30,
+      "voiceover": "There's a new training room at Bolt Gym. Frosted glass, mysterious lighting, and behind it a huge figure doing my exact warm-up. I roll one shoulder. He rolls one shoulder. I flex. He flexes harder.",
+      "action": "Frame mismatched widths",
+      "sfx": "stretch squeak"
+    },
+    {
+      "beat": 3,
+      "start_s": 30,
+      "end_s": 62,
+      "voiceover": "I tap the glass twice. Two taps come back. Challenge accepted. I balance on one foot and do my famous flamingo curl. He does it standing on one toe. I wasn't even aware stick figures had toes.",
+      "action": "Balance on toe",
+      "sfx": "wobble"
+    },
+    {
+      "beat": 4,
+      "start_s": 62,
+      "end_s": 94,
+      "voiceover": "A crowd gathers. I go for the move I've been saving all year. The spinning double bicep with a surprise eyebrow finish. I spin. I flex. I raise the eyebrow. The stranger holds up two fingers.",
+      "action": "Rotate to eyebrow close-up",
+      "sfx": "sting"
+    },
+    {
+      "beat": 5,
+      "start_s": 94,
+      "end_s": 129,
+      "voiceover": "Two points? Out of ten? I demand to know who's judging this competition. Coach wipes a clear circle in the glass. There's the orange headband. The little chipped tooth. Mirror Zip is sitting on a stool with his feet up.",
+      "action": "Wipe circle to double on stool",
+      "sfx": "glass rub"
+    },
+    {
+      "beat": 6,
+      "start_s": 129,
+      "end_s": 160,
+      "voiceover": "Turns out the frosted glass was playing a recording of my own warm-up, stretched sideways. I lost a posing contest to a wide video of myself. I ask what the two fingers meant. “Two more minutes. I'm still watching the eyebrow part.”",
+      "action": "Reveal looping projection at double width",
+      "sfx": "rewind"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ZG49",
+  "title": "What If The Whole City Tried to Lift One Dumbbell?",
+  "lead": "Zippy",
+  "co_star": "Mayor Watt",
+  "location": "City Hall",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 165,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Two cranes. One pink dumbbell.",
+      "action": "Frame cranes around tiny weight",
+      "sfx": "steel strain"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 35,
+      "voiceover": "It's Founders' Day in Flexville. The mayor asks me to open the city games by lifting a ceremonial copy of my favorite pink weight. A little girl in the front row asks if she can have a turn when I'm finished. Absolutely. This'll take a second.",
+      "action": "Little girl starts stopwatch",
+      "sfx": "click"
+    },
+    {
+      "beat": 3,
+      "start_s": 35,
+      "end_s": 64,
+      "voiceover": "It doesn't move. I try the other hand. The mayor quietly checks whether the photographer got that. Mr. Pike starts selling front-row upgrades. Bean is scratching at a little metal circle underneath the handle.",
+      "action": "Bean paws metal circle",
+      "sfx": "scratch"
+    },
+    {
+      "beat": 4,
+      "start_s": 64,
+      "end_s": 97,
+      "voiceover": "Gran puts down her knitting. Mirror Zip rolls up his sleeves. They pull together. The stage comes up an inch, the mayor's hat comes off and the little girl politely asks if she'd have time to go to college first.",
+      "action": "Stage rises with mayor’s hat",
+      "sfx": "groan"
+    },
+    {
+      "beat": 5,
+      "start_s": 97,
+      "end_s": 130,
+      "voiceover": "Dad brings two cartoon cranes. We clear the square. Both hooks pull. A fountain at the other end of town goes sideways. Bean keeps digging. Pip gets down beside him and finds a little pink sticker matching the paint.",
+      "action": "Cut to leaning fountain then sticker",
+      "sfx": "peel"
+    },
+    {
+      "beat": 6,
+      "start_s": 130,
+      "end_s": 165,
+      "voiceover": "She peels it back. “Display model. Bolted to floor.” Silence. Then the little girl opens her toy toolbox and holds up a wrench. The mayor gives her the medal. In the shiny wrench I catch a glimpse of Mirror Zip. He's smiling, but the crack behind him is getting bigger.",
+      "action": "Hold label then reflect widening crack in wrench",
+      "sfx": "tick"
+    }
+  ]
+}

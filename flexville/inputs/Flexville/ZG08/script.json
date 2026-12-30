@@ -1,0 +1,61 @@
+{
+  "id": "ZG08",
+  "title": "What If My Abs Moved In Next Door?",
+  "lead": "Zippy",
+  "co_star": "Mr. Pike",
+  "location": "Apartments",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 155,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "My six-pack just gave notice.",
+      "action": "Suitcase wheels exit shirt",
+      "sfx": "tiny rumble"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 29,
+      "voiceover": "Six little bumps roll out from under my shirt, each pulling a suitcase. The smallest leaves a note on my nightstand. “We need space.” Guys, there's nothing but space between my ribs and my shorts.",
+      "action": "Leave handwritten notice",
+      "sfx": "paper tap"
+    },
+    {
+      "beat": 3,
+      "start_s": 29,
+      "end_s": 60,
+      "voiceover": "I follow them down the hall. Mr. Pike opens his door in a silk robe. Behind him my abs are lounging around a dollhouse swimming pool. One of them is wearing sunglasses. Another is getting a massage from an electric toothbrush.",
+      "action": "Peek through door at pool",
+      "sfx": "toothbrush buzz"
+    },
+    {
+      "beat": 4,
+      "start_s": 60,
+      "end_s": 92,
+      "voiceover": "Pike says he's offering a private gym, fresh towels and no more being poked every time I check the mirror. Okay. That last one hurts. I knock politely and ask the little guys what it would take to bring them home.",
+      "action": "Slide lease under door",
+      "sfx": "knock"
+    },
+    {
+      "beat": 5,
+      "start_s": 92,
+      "end_s": 124,
+      "voiceover": "They slide a list under the door. I build a pool out of a cereal bowl. I sew six robes out of a washcloth. I hang up a sign promising absolute privacy. Then I wait. Nothing. Until laundry day.",
+      "action": "Miniature construction montage",
+      "sfx": "scissors"
+    },
+    {
+      "beat": 6,
+      "start_s": 124,
+      "end_s": 155,
+      "voiceover": "Six tiny knocks. They're back! I hold open my shirt. They hand me six bags of washing and head straight back to Pike's. I look down at the little bundles sticking out under my shirt. Well, technically, I have a six-pack. Of wet socks.",
+      "action": "Match six bundles to abs",
+      "sfx": "six drips"
+    }
+  ]
+}

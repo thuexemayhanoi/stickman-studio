@@ -1,0 +1,61 @@
+{
+  "id": "ZG09",
+  "title": "What If My Gym Buddy Was a Ghost?",
+  "lead": "Zippy",
+  "co_star": "Boo",
+  "location": "Bolt Gym",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Boo, you dropped the bar.",
+      "action": "Foam bar passes through palms",
+      "sfx": "squeak"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 32,
+      "voiceover": "My new gym buddy is a ghost. He never sweats, never takes up a locker, and if somebody's been using the same machine for an hour, he can politely float through them and check how many sets they have left.",
+      "action": "Ghost peeks through machine",
+      "sfx": "airy flutter"
+    },
+    {
+      "beat": 3,
+      "start_s": 32,
+      "end_s": 63,
+      "voiceover": "Our first test involves a foam bar. I pass it to Boo. He reaches out with both hands. The bar sails straight through him and lands on a squeaky toy. We try a high five. I slap my own forehead.",
+      "action": "High five hits forehead",
+      "sfx": "pat"
+    },
+    {
+      "beat": 4,
+      "start_s": 63,
+      "end_s": 95,
+      "voiceover": "We need a workout where nobody has to touch anything. Dance class! Boo glides across the floor like a professional. I try to follow. The instructor says to lead with my left foot. Both of my shoes volunteer.",
+      "action": "Both shoes hop left",
+      "sfx": "double tap"
+    },
+    {
+      "beat": 5,
+      "start_s": 95,
+      "end_s": 129,
+      "voiceover": "The lights flicker. Boo starts glowing bright green. Everyone can follow his steps in the dark. Then the power goes out completely. I hear a scream. A second scream. Even Boo is hiding behind the speaker. What could possibly scare a ghost?",
+      "action": "Glow dance cuts to blackout",
+      "sfx": "gasp"
+    },
+    {
+      "beat": 6,
+      "start_s": 129,
+      "end_s": 160,
+      "voiceover": "Two glowing footprints creep across the ceiling. They're both left feet. I look down. My shoes are gone. Boo whispers, “Did you buy those secondhand?” Well, yes. The guy at the yard sale said they had a little sole left in them.",
+      "action": "Tilt to two left soles overhead",
+      "sfx": "ceiling shuffle"
+    }
+  ]
+}

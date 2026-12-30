@@ -1,0 +1,61 @@
+{
+  "id": "ZG42",
+  "title": "What If My Entire Family Shared One Pair of Legs?",
+  "lead": "Zippy",
+  "co_star": "Mom",
+  "location": "Home",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 155,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Who keeps turning us left?",
+      "action": "Four bodies lean in opposite directions",
+      "sfx": "shoe skid"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 30,
+      "voiceover": "We ordered matching family running shoes for the Flexville relay. The magical shoe store made a tiny mistake. We got one pair of shoes, one pair of legs and four very surprised people attached to the same waistband.",
+      "action": "Open tiny shoebox",
+      "sfx": "spring"
+    },
+    {
+      "beat": 3,
+      "start_s": 30,
+      "end_s": 60,
+      "voiceover": "Dad wants to jog to the garage. Mom wants breakfast. Pip leans toward the television and I try to stretch. We spend twenty minutes traveling in a perfect circle around one piece of toast. Bean watches from under the table.",
+      "action": "Orbit breakfast plate",
+      "sfx": "toast crunch"
+    },
+    {
+      "beat": 4,
+      "start_s": 60,
+      "end_s": 91,
+      "voiceover": "At the relay the judge decides we're technically a family team. He hands me the baton. I pass it to Pip. She passes it to Mom. We've completed three changes and we're still sitting on the starting line.",
+      "action": "Pass baton without movement",
+      "sfx": "whistle"
+    },
+    {
+      "beat": 5,
+      "start_s": 91,
+      "end_s": 123,
+      "voiceover": "We agree to move on a count of three. One. Two. The legs suddenly take off before I can say three. They clear a fence, turn sharply toward the grass and start digging a very energetic hole beside a tree.",
+      "action": "Legs bolt toward tree",
+      "sfx": "digging"
+    },
+    {
+      "beat": 6,
+      "start_s": 123,
+      "end_s": 155,
+      "voiceover": "Bean trots over on four ordinary paws and drops a tennis ball. Our shared legs chase it across the finish line. Mom checks the order form. “Who filled in favorite family activity?” There's a muddy paw print next to the word “Fetch.” Of course he's family too.",
+      "action": "Track ball to paw-print reveal",
+      "sfx": "bark"
+    }
+  ]
+}

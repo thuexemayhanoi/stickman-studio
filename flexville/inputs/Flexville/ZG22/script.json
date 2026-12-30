@@ -1,0 +1,61 @@
+{
+  "id": "ZG22",
+  "title": "What If My Mirror Double Got a Job?",
+  "lead": "Zippy",
+  "co_star": "Mirror Zip",
+  "location": "Market",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "My reflection got a job.",
+      "action": "Empty mirror with note",
+      "sfx": "sticky peel"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 30,
+      "voiceover": "I went to check my hair this morning. Yes, I know. I check in case anything's happened overnight. The mirror was completely empty except for a sticky note. “Working nine to five. Please flex after dinner.”",
+      "action": "Search bald head with magnifier",
+      "sfx": "ping"
+    },
+    {
+      "beat": 3,
+      "start_s": 30,
+      "end_s": 61,
+      "voiceover": "Across the street, Mirror Zip is stacking watermelons at the market. He holds three in each hand. Whenever a customer asks how fresh they are, he squeezes one between his biceps and serves the juice in a paper cup.",
+      "action": "Melon juice taps cup",
+      "sfx": "squirt"
+    },
+    {
+      "beat": 4,
+      "start_s": 61,
+      "end_s": 95,
+      "voiceover": "There's a line around the block. There's also a tip jar full of bills. I point out that those are technically my biceps, and without my charming face he wouldn't have a business. He agrees to split the tips right down the middle.",
+      "action": "Tip jar overflows",
+      "sfx": "coins"
+    },
+    {
+      "beat": 5,
+      "start_s": 95,
+      "end_s": 130,
+      "voiceover": "At closing time he tells me to stand outside the shop window. He holds up a bill. I see a second bill reflected beside me. He puts his in his wallet. My reflection puts the other one in mine. Fair enough.",
+      "action": "Align two wallets in glass",
+      "sfx": "leather snap"
+    },
+    {
+      "beat": 6,
+      "start_s": 130,
+      "end_s": 160,
+      "voiceover": "I order a watermelon. The cashier opens my wallet and calls the manager. Mirror Zip comes over, holds my wallet up to the glass and whistles. “Wow. You could buy the whole shop in there.” He hands me a reflected watermelon.",
+      "action": "Hold on bite into empty air",
+      "sfx": "crunch cut short"
+    }
+  ]
+}

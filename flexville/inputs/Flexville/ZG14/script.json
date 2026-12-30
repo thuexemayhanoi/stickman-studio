@@ -1,0 +1,61 @@
+{
+  "id": "ZG14",
+  "title": "What If Every Squat Made Me an Inch Taller?",
+  "lead": "Zippy",
+  "co_star": "Pip",
+  "location": "Home",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 150,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Good morning, upstairs neighbors.",
+      "action": "Head pops through breakfast floor",
+      "sfx": "ding"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 30,
+      "voiceover": "I was doing squats in my bedroom when my head appeared through a magical hole in the kitchen upstairs. A man offered me toast. I accepted. You don't want your first impression as a ceiling visitor to be rude.",
+      "action": "Accept toast",
+      "sfx": "crunch"
+    },
+    {
+      "beat": 3,
+      "start_s": 30,
+      "end_s": 58,
+      "voiceover": "Pip marks my height on the doorframe. I do one squat. She draws a second line an inch higher. I do another. She runs out of doorframe and starts drawing on the wall above it.",
+      "action": "Height marks climb wall",
+      "sfx": "pencil"
+    },
+    {
+      "beat": 4,
+      "start_s": 58,
+      "end_s": 89,
+      "voiceover": "By lunchtime she's built a tiny platform on my shoulder. People get on in our hallway and tell me which floor they want. I bend my knees. Ding. Fourth floor. Houseplants, accounting services and a gentleman who still owes me toast.",
+      "action": "Ride shoulder elevator",
+      "sfx": "lift bell"
+    },
+    {
+      "beat": 5,
+      "start_s": 89,
+      "end_s": 120,
+      "voiceover": "I reach the rooftop with a very important question. If I keep growing, where am I going to sleep? Pip says she's working on it. Through the window I see her measuring the distance between two apartment buildings.",
+      "action": "Measure skyline gap",
+      "sfx": "tape zip"
+    },
+    {
+      "beat": 6,
+      "start_s": 120,
+      "end_s": 150,
+      "voiceover": "Gran calls from the kitchen. Finally, somebody's worried about me. I bend my long neck down to listen. She points at a jar on the highest shelf. “While you're up there, sweetheart.” I hand her the jar. It's full of tiny elevator buttons.",
+      "action": "Reveal button jar",
+      "sfx": "rattle"
+    }
+  ]
+}

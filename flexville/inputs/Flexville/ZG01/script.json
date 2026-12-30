@@ -1,0 +1,61 @@
+{
+  "id": "ZG01",
+  "title": "What If My Reflection Walked Out of the Gym Mirror?",
+  "lead": "Zippy",
+  "co_star": "Mirror Zip",
+  "location": "Bolt Gym",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Hey! That's my dumbbell!",
+      "action": "Track the pink weight through the glass",
+      "sfx": "glass plink"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "Every morning I go to Bolt Gym, face the big silver mirror and give the crowd what they came for. Left arm. Right arm. Both arms. Usually the crowd is a guy trying to clean the mirror. Today he quit.",
+      "action": "Three poses block a cleaner’s squeegee",
+      "sfx": "rubber squeak"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 61,
+      "voiceover": "See that enormous guy in there? Same orange headband. Same chipped front tooth. Apparently all the muscle I've been building for ten years went to the wrong side of the glass. And now he's stepping through it.",
+      "action": "Match orange headbands across the frame",
+      "sfx": "bass footfall"
+    },
+    {
+      "beat": 4,
+      "start_s": 61,
+      "end_s": 95,
+      "voiceover": "He picks up my little pink dumbbell between two fingers. “Best lift wins the gym.” I pick up a matching one. We curl. We switch hands. We lift them with our pinkies. Wait. He's even copying the face I make when my shorts ride up.",
+      "action": "Cut between synchronized pinkies and grimaces",
+      "sfx": "paired clicks"
+    },
+    {
+      "beat": 5,
+      "start_s": 95,
+      "end_s": 130,
+      "voiceover": "I scratch my nose. He scratches his. I pretend to sneeze. He ducks into his elbow so hard he disappears for a second. Oh, this is going to be fun. I put down the weight and take three steps toward the drinking fountain.",
+      "action": "Track shoes and backward footprints",
+      "sfx": "sneeze"
+    },
+    {
+      "beat": 6,
+      "start_s": 130,
+      "end_s": 160,
+      "voiceover": "He backs up three steps toward the mirror. I give him a friendly little wave. He waves back. One more step. Pop! The cleaner comes back with a sign. “Winner by reflection.” From inside the glass, a giant finger adds, “Best of three?”",
+      "action": "Hold on the finger writing in fog",
+      "sfx": "pop"
+    }
+  ]
+}

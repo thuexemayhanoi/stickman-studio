@@ -1,0 +1,61 @@
+{
+  "id": "ZG43",
+  "title": "What If My Gym Locker Led to Another Universe?",
+  "lead": "Zippy",
+  "co_star": "Boo",
+  "location": "Bolt Gym",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "There's a foot in my locker.",
+      "action": "Giant sole exits locker",
+      "sfx": "thud"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "Locker thirteen has always been a little strange. Yesterday I put in a towel and got back a much larger towel. Today a giant sneaker steps through the door. Boo holds it open while I squeeze past the ankle.",
+      "action": "Walk past giant ankle",
+      "sfx": "hinge"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 64,
+      "voiceover": "On the other side, every person in the gym looks like a mountain with eyebrows. They're standing in front of mirrors trying to squeeze behind broom handles. A giant sees me and drops his water bottle. “It's the champion from the poster!”",
+      "action": "Match poster dot to headband",
+      "sfx": "gasp"
+    },
+    {
+      "beat": 4,
+      "start_s": 64,
+      "end_s": 96,
+      "voiceover": "There's a picture of me on the wall. Well, it's a line with an orange dot on top. Close enough. Their biggest event is the annual Narrow Games. First prize goes to whoever can disappear behind the thinnest object.",
+      "action": "Fridge rolls to stage",
+      "sfx": "wheels"
+    },
+    {
+      "beat": 5,
+      "start_s": 96,
+      "end_s": 129,
+      "voiceover": "The reigning champion hides behind a refrigerator. The crowd goes wild. I step behind a floor lamp. Absolute silence. Then Boo holds up a piece of uncooked spaghetti. I turn sideways. Somebody in the front row starts crying.",
+      "action": "Rotate behind spaghetti",
+      "sfx": "hush"
+    },
+    {
+      "beat": 6,
+      "start_s": 129,
+      "end_s": 160,
+      "voiceover": "They give me a trophy the size of a house. Everybody squeezes together for a photograph. The photographer counts heads, looks at the picture and counts again. They spend an hour searching for me. I'm right there on the podium. Behind the ribbon.",
+      "action": "Camera zooms past ribbon to eyes",
+      "sfx": "shutter"
+    }
+  ]
+}

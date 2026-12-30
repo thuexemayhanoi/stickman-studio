@@ -1,0 +1,61 @@
+{
+  "id": "ZG27",
+  "title": "What If Grandma Opened a Gym for Supervillains?",
+  "lead": "Zippy",
+  "co_star": "Gran June",
+  "location": "Bolt Gym",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Gran hired a lava monster.",
+      "action": "Burning card drops in tray",
+      "sfx": "hiss"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 30,
+      "voiceover": "He works reception at her new gym for supervillains. Every time he stamps a membership card it catches fire. Gran gives him a little tray of water and puts him in charge of the steam room instead.",
+      "action": "Steam monster waves",
+      "sfx": "puff"
+    },
+    {
+      "beat": 3,
+      "start_s": 30,
+      "end_s": 63,
+      "voiceover": "The first customer is a giant in a steel mask. He points at the rack. “Excuse me, ma'am. Are you using the little pink ones?” Gran says he can have them when he's finished putting away the mountain he brought in.",
+      "action": "Mountain squeezes through door",
+      "sfx": "rumble"
+    },
+    {
+      "beat": 4,
+      "start_s": 63,
+      "end_s": 95,
+      "voiceover": "Next comes a guy who can multiply himself. He makes forty copies to finish his workout early. Gran takes one look at the floor and hands out forty tiny towels. Suddenly every version of him has somewhere else to be.",
+      "action": "Forty hands receive towels",
+      "sfx": "flutter"
+    },
+    {
+      "beat": 5,
+      "start_s": 95,
+      "end_s": 129,
+      "voiceover": "At eleven the villains gather by the door. They've got a very important city to conquer. Gran folds her arms. Behind them are six abandoned mats, a pile of ray guns and a planet somebody left on the rowing machine.",
+      "action": "Pan over abandoned planet",
+      "sfx": "squeak"
+    },
+    {
+      "beat": 6,
+      "start_s": 129,
+      "end_s": 160,
+      "voiceover": "By midnight every last item is back where it belongs. The city is safe. Gran stamps their cards for two hours of community service. The giant asks if he can come back tomorrow. “Of course, sweetheart. Bring that planet. We're doing circuits.”",
+      "action": "Planet orbits Gran",
+      "sfx": "stamp"
+    }
+  ]
+}

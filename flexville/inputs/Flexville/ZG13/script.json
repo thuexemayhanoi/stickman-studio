@@ -1,0 +1,61 @@
+{
+  "id": "ZG13",
+  "title": "What If My Shadow Skipped Leg Day?",
+  "lead": "Zippy",
+  "co_star": "Boo",
+  "location": "Park",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 155,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "My shadow took a seat.",
+      "action": "Separate feet from shadow",
+      "sfx": "page flip"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 30,
+      "voiceover": "I bend down for the first squat of the evening and notice something strange on the path. My shadow is reading a newspaper. It's sitting on the shadow of a park bench. I'm standing twenty feet away.",
+      "action": "Dolly to bench silhouette",
+      "sfx": "birds"
+    },
+    {
+      "beat": 3,
+      "start_s": 30,
+      "end_s": 62,
+      "voiceover": "I tap my heel. It turns a page. I run to the next streetlight, hoping to pick up a more enthusiastic shadow. The old one folds its newspaper, takes a shortcut across a hedge and gets to the next bench before I do.",
+      "action": "Race under three lights",
+      "sfx": "footfalls"
+    },
+    {
+      "beat": 4,
+      "start_s": 62,
+      "end_s": 93,
+      "voiceover": "Boo floats over with a job application. Apparently my shadow hired him to cover leg day. I point out that Boo has no legs. Boo points out that the interview was conducted entirely over the phone.",
+      "action": "Boo presents résumé",
+      "sfx": "paper flutter"
+    },
+    {
+      "beat": 5,
+      "start_s": 93,
+      "end_s": 125,
+      "voiceover": "At sunset the park fills with folding chairs and little numbered flags. A judge carries a stopwatch along the benches. My shadow hasn't moved in hours. Every other shadow gets up when its owner leaves. Mine orders another newspaper.",
+      "action": "Track judges along chairs",
+      "sfx": "clock ticks"
+    },
+    {
+      "beat": 6,
+      "start_s": 125,
+      "end_s": 155,
+      "voiceover": "A tiny trophy appears on the pavement. First place in the Flexville Sitting Marathon. I reach down to congratulate the champion. It stands, bows, and does a perfect squat to pick up the trophy. So it knew how the whole time.",
+      "action": "Shadow squats for trophy",
+      "sfx": "tiny cheer"
+    }
+  ]
+}

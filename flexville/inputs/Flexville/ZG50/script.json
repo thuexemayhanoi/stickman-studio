@@ -1,0 +1,61 @@
+{
+  "id": "ZG50",
+  "title": "What If My Reflection Needed Me to Save Him?",
+  "lead": "Zippy",
+  "co_star": "Mirror Zip",
+  "location": "Bolt Gym",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 170,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "He's knocking from the wrong side.",
+      "action": "Tap from behind fractured frame",
+      "sfx": "three taps"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 33,
+      "voiceover": "Remember the first time my reflection walked out of this mirror? He stole my dumbbell and challenged me to a lift. Today he's behind the glass at Bolt Gym, tapping with one finger. Three quick taps. A pause. Three more. His smile is gone.",
+      "action": "Match first weight theft to silent face",
+      "sfx": "muffled knock"
+    },
+    {
+      "beat": 3,
+      "start_s": 33,
+      "end_s": 65,
+      "voiceover": "That little crack from the night we shared the sofa runs all the way across the frame. He went inside to fix it. Now the door won't open. I press my palm to his. For once, his hand is shaking more than mine.",
+      "action": "Align trembling palms",
+      "sfx": "quiet breath"
+    },
+    {
+      "beat": 4,
+      "start_s": 65,
+      "end_s": 99,
+      "voiceover": "Gran tries the handle. Dad brings his tools. Coach Dot clears the floor while Pip shines a flashlight along the frame. There's a release latch deep inside a narrow slot. Mirror Zip tries to reach it. His wrist won't fit. Neither will Gran's.",
+      "action": "Follow flashlight into smooth latch slot",
+      "sfx": "tool clink"
+    },
+    {
+      "beat": 5,
+      "start_s": 99,
+      "end_s": 133,
+      "voiceover": "I look down at the arms I've spent all year wishing were bigger. I slip one through the smooth little opening. My fingertips brush the latch. Almost. From the other side, he lifts his pink dumbbell and tilts the frame just enough. Click.",
+      "action": "Track fingertips and pink lever",
+      "sfx": "decisive click"
+    },
+    {
+      "beat": 6,
+      "start_s": 133,
+      "end_s": 170,
+      "voiceover": "He steps out. No flexing. Just a hug that lifts both my shoes off the floor. Then he hands me the weight and a pen. “Can I get your autograph?” I sign it. He sets it on the shelf between us. We turn to the mirror. Two skinny guys grin back. He whispers, “Teach me that one.”",
+      "action": "Hold hug then autograph and paired reflections",
+      "sfx": "pen squeak"
+    }
+  ]
+}

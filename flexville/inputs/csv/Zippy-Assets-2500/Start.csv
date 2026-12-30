@@ -1,0 +1,9 @@
+Flexville,Production notes
+Scope,"2,500 planning IDs across 18 categories. No production files have been verified for these IDs. This includes presets, variants and cues, not 2,500 independent source models."
+Episodes,English ZG01–ZG50. Preserve approved story beats and the Zippy silhouette. Use the mirror image as the main design reference.
+Order,"Pilot ZG01 → ZG02, 04, 06, 49, 50 → remaining stories → expansion library. Library IDs still need mapping or design review."
+Read first,"Read repo AGENTS.md, current jobs and checkpoints. Work only on production/zippy-flexville-50 in a separate flexville/ namespace. Do not reuse Odd Gym release approvals."
+New cast,"Six proposed adult women. Cameo slots are suggestions. Keep existing leads, story outcomes and the single English narrator."
+QA,"Actual path, provenance, proof and reviewer required. Tech and human >=7 for PASS. Automatic checks never imply human review. Track reuse per source hash."
+Imports,Legacy IDs are reference candidates only. Check source and permissions again. Raw source labels are in the included archive.
+Status,"Review count reflects evidence fields, not file existence. Verify artifacts directly. Empty cells mean pending."

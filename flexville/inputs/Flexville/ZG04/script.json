@@ -1,0 +1,61 @@
+{
+  "id": "ZG04",
+  "title": "What If My Dog Became My Personal Trainer?",
+  "lead": "Zippy",
+  "co_star": "Bean",
+  "location": "Park",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 155,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "My dog just whistled at me.",
+      "action": "Leash clips backward",
+      "sfx": "whistle"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "Bean brings me his leash at six in the morning. I reach for his collar. He clips the other end around my wrist, checks a stopwatch and points at the park. He's wearing a whistle. I don't remember buying him a whistle.",
+      "action": "Follow tiny coach checking watch",
+      "sfx": "tick"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 64,
+      "voiceover": "At the first tree he drops a tennis ball. I throw it. He watches it bounce into a bush. Then he looks at me. Then at the bush. Oh. I come back with the ball and he gives me a little square of cheese.",
+      "action": "Hold alternating eyelines",
+      "sfx": "ball bounce"
+    },
+    {
+      "beat": 4,
+      "start_s": 64,
+      "end_s": 93,
+      "voiceover": "By breakfast I've crawled through a tunnel, jumped a puddle and learned to stop immediately whenever Bean raises one ear. I try to negotiate a day off. He opens a second packet of cheese. Negotiations collapse.",
+      "action": "Tunnel POV into cheese close-up",
+      "sfx": "wrapper"
+    },
+    {
+      "beat": 5,
+      "start_s": 93,
+      "end_s": 126,
+      "voiceover": "On Saturday he brings me to the big agility course. The stands are packed. I nail every turn. I even catch the ball before it lands. Bean goes absolutely wild, which for him means both ears are up at the same time.",
+      "action": "Track clean course and rising ears",
+      "sfx": "applause"
+    },
+    {
+      "beat": 6,
+      "start_s": 126,
+      "end_s": 155,
+      "voiceover": "A judge walks over with a blue ribbon. I bend down so she can pin it on my shirt. She pins it on Bean. “Best Trained Human.” Somebody asks if I can do tricks. Bean shakes the cheese bag. I sit.",
+      "action": "Freeze on seated Zippy",
+      "sfx": "bag shake"
+    }
+  ]
+}

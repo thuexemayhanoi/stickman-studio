@@ -1,0 +1,61 @@
+{
+  "id": "ZG39",
+  "title": "What If I Had to Race a Snail on a Treadmill?",
+  "lead": "Zippy",
+  "co_star": "Coach Dot",
+  "location": "Bolt Gym",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 165,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "The snail has a fan club.",
+      "action": "Lettuce chariot enters",
+      "sfx": "crowd chant"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 32,
+      "voiceover": "Coach Dot tells me today's race is against the defending champion. I picture somebody tall, fast, maybe a little intimidating. Then a snail arrives on a lettuce leaf wearing an orange sweatband. The bleachers start chanting his name.",
+      "action": "Snail eyes appear one at a time",
+      "sfx": "pop"
+    },
+    {
+      "beat": 3,
+      "start_s": 32,
+      "end_s": 65,
+      "voiceover": "We each get a treadmill and a little white starting mark. The whistle blows. I take off. The snail slowly unfolds one eye. I glance at the scoreboard. He's ahead by a fraction of an inch. That's odd.",
+      "action": "Split two treadmill marks",
+      "sfx": "whistle"
+    },
+    {
+      "beat": 4,
+      "start_s": 65,
+      "end_s": 98,
+      "voiceover": "I lengthen my stride. The gap gets bigger. I move toward the front of the belt. He extends his other eye, takes a polite bite of lettuce and gains another six inches without moving his shell.",
+      "action": "Score changes with stride",
+      "sfx": "ticks"
+    },
+    {
+      "beat": 5,
+      "start_s": 98,
+      "end_s": 132,
+      "voiceover": "Two minutes in, I stop to ask Coach whether my machine is broken. My score instantly improves. I look down at that little white mark. The snail has been sitting directly over his the entire time.",
+      "action": "Camera drops to white mark",
+      "sfx": "hush"
+    },
+    {
+      "beat": 6,
+      "start_s": 132,
+      "end_s": 165,
+      "voiceover": "Coach turns the rule card around. Whoever stays closest to the starting mark wins. I demand a slow-motion replay. We watch a snail blink for eleven minutes. Halfway through, I finally see it. He's wearing a second sweatband under the first. Pure showmanship.",
+      "action": "Extreme replay of eye and bands",
+      "sfx": "applause"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ZG26",
+  "title": "What If My Gym Floated Away on Leg Day?",
+  "lead": "Zippy",
+  "co_star": "Coach Dot",
+  "location": "Rooftop",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "We just passed a plane.",
+      "action": "Plane slides past railing",
+      "sfx": "jet pass"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "Bolt Gym is hosting rooftop leg day. Coach Dot says we should aim a little higher this week. We all jump together. When I land, I can see over the wall of the building next door. That's new.",
+      "action": "Reveal higher skyline",
+      "sfx": "spring"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 60,
+      "voiceover": "We try a second jump. The building lifts right out of its parking lot. Below us, a man walks toward the gym entrance, checks his membership card and steps into a very surprised flower bed.",
+      "action": "Cut to baffled member in flowers",
+      "sfx": "rustle"
+    },
+    {
+      "beat": 4,
+      "start_s": 60,
+      "end_s": 90,
+      "voiceover": "Coach lines us up along the railing. Every time someone bounces, the whole building gains altitude. A cloud floats through the water cooler. Bean sticks his head into it and comes out looking like a sheep.",
+      "action": "Bean sprouts cloud wool",
+      "sfx": "airy puff"
+    },
+    {
+      "beat": 5,
+      "start_s": 90,
+      "end_s": 126,
+      "voiceover": "Then Coach spots the problem. Everyone left the weight plates floating on Dad's fancy antigravity racks. She tells us to put everything back on the regular shelves. One plate at a time, the gym sinks through the clouds. I lower the last pink dumbbell.",
+      "action": "Descend one plate at a time",
+      "sfx": "clicks"
+    },
+    {
+      "beat": 6,
+      "start_s": 126,
+      "end_s": 160,
+      "voiceover": "We land exactly inside the parking lines. The doors slide open. There's Mr. Pike in his striped robe, holding a complaint form. “Do you have any idea how loud that was upstairs?” Coach blinks. “You live three blocks away.” Pike points up. “For eleven minutes, you lived right over me.”",
+      "action": "Pike points to roof silhouette",
+      "sfx": "door ding"
+    }
+  ]
+}

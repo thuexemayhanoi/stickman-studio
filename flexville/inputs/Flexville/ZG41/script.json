@@ -1,0 +1,61 @@
+{
+  "id": "ZG41",
+  "title": "What If I Could Only Flex When Nobody Looked?",
+  "lead": "Zippy",
+  "co_star": "Pip",
+  "location": "Rooftop",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 165,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Don't look! I'm enormous!",
+      "action": "Huge shadow shrinks",
+      "sfx": "air hiss"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "I was alone on the rooftop when my arms suddenly filled out like two parade balloons. I called Pip. By the time her head appeared over the railing, both arms were back to their usual spaghetti setting.",
+      "action": "Pan from sleeves to Pip",
+      "sfx": "pop"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 64,
+      "voiceover": "She turns away. Huge. She peeks. Gone. We try it with one eye closed, through a spoon, even through a photo taken by a camera hidden inside a very suspicious flowerpot. Apparently being watched is enough to cancel the whole thing.",
+      "action": "Camera peeks from plant",
+      "sfx": "shutter"
+    },
+    {
+      "beat": 4,
+      "start_s": 64,
+      "end_s": 97,
+      "voiceover": "Pip takes the camera away. Nothing happens. We spend an hour staring at the skyline before we notice a tiny security camera swiveling above the door. It turns to follow a bird. My shirt sleeves launch themselves into orbit.",
+      "action": "Track bird then flying sleeves",
+      "sfx": "flap"
+    },
+    {
+      "beat": 5,
+      "start_s": 97,
+      "end_s": 131,
+      "voiceover": "Then Pip gets an idea. She brings in a sculptor who works by touch. He puts on a blindfold. With everyone facing away, he shapes a lump of clay into an exact copy of my enormous arms. Finally, proof.",
+      "action": "Clay muscles form in close-up",
+      "sfx": "pat"
+    },
+    {
+      "beat": 6,
+      "start_s": 131,
+      "end_s": 165,
+      "voiceover": "The city puts the statue in the square. People take pictures beside it. I stand next to my own foot and hear a little boy ask if I'm the model. His dad shakes his head. “No, buddy. That's the stick they used to hold up the clay.”",
+      "action": "Wide statue hides Zippy at base",
+      "sfx": "camera clicks"
+    }
+  ]
+}

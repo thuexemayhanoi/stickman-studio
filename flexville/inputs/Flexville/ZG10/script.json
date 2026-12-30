@@ -1,0 +1,61 @@
+{
+  "id": "ZG10",
+  "title": "What If The Whole Block Joined My Leg Day?",
+  "lead": "Zippy",
+  "co_star": "Coach Dot",
+  "location": "Apartments",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 155,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Why did everybody just squat?",
+      "action": "Windows fill with startled faces",
+      "sfx": "door bang"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "Coach Dot starts a free class in our courtyard. She asks if we want to feel more connected to our neighbors. We all say yes. She snaps a tiny green band around my wrist. Every door in the building swings open.",
+      "action": "Band locks and glows",
+      "sfx": "chime"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 63,
+      "voiceover": "I bend my knees. A hundred people bend theirs. I stand up. A hundred people stand up. Upstairs, a guy painting his kitchen draws a perfect orange stripe down the refrigerator. Across the hall, Pike lowers himself gently into his birthday cake.",
+      "action": "Paint stripe then cake landing",
+      "sfx": "squish"
+    },
+    {
+      "beat": 4,
+      "start_s": 63,
+      "end_s": 92,
+      "voiceover": "Coach checks the box. “Group mode. That's new.” We try to unlink the band. There's a button behind my ankle. To reach it, I have to bend down. Somewhere above me a hundred people yell, “Don't!”",
+      "action": "Macro on ankle button",
+      "sfx": "group gasp"
+    },
+    {
+      "beat": 5,
+      "start_s": 92,
+      "end_s": 125,
+      "voiceover": "I need to reach the repair shop without bending either knee. I rise carefully onto my toes. So does everybody else. I take one tiny step. Behind me, a hundred pairs of slippers make the softest sound I've ever heard.",
+      "action": "Street fills with synchronized slippers",
+      "sfx": "soft patter"
+    },
+    {
+      "beat": 6,
+      "start_s": 125,
+      "end_s": 155,
+      "voiceover": "I sneak around the corner. An entire apartment building's worth of people sneaks around it with me. Nobody says a word until Pike, still wearing the cake, leans in and whispers, “Are we following somebody, or do you actually know where we're going?”",
+      "action": "Pan back along enormous tiptoe parade",
+      "sfx": "whisper"
+    }
+  ]
+}

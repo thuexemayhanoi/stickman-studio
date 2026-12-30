@@ -1,0 +1,61 @@
+{
+  "id": "ZG18",
+  "title": "What If My Neighbor Stole My Rest Day?",
+  "lead": "Zippy",
+  "co_star": "Mr. Pike",
+  "location": "Apartments",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 150,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Somebody stole Sunday.",
+      "action": "Calendar skips a page",
+      "sfx": "alarm"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 29,
+      "voiceover": "Saturday night I put my feet up, ready for my favorite part of training. Rest day. I wake up to a Monday alarm, a Monday sky and a Monday email asking why I missed yesterday's neighborhood barbecue.",
+      "action": "Empty Sunday space",
+      "sfx": "email ping"
+    },
+    {
+      "beat": 3,
+      "start_s": 29,
+      "end_s": 59,
+      "voiceover": "Through the wall I hear somebody snoring in three different keys. Pike opens his door in pajamas. Behind him the sun is shining, birds are singing and seven little Sundays are stuck to his refrigerator with souvenir magnets.",
+      "action": "Reveal seven sunlit magnets",
+      "sfx": "snore"
+    },
+    {
+      "beat": 4,
+      "start_s": 59,
+      "end_s": 88,
+      "voiceover": "He's been borrowing rest days from everybody in the building. He's read six newspapers, eaten four brunches and spent an entire afternoon choosing which slippers to wear for his nap. I want my afternoon back.",
+      "action": "Slipper fashion show",
+      "sfx": "shuffle"
+    },
+    {
+      "beat": 5,
+      "start_s": 88,
+      "end_s": 121,
+      "voiceover": "The trick is in the magnets. Each one says “Snooze.” I fetch Mom's old alarm clock, set it down by the fridge and turn off snooze. The magnets let go. Seven Sundays fly out the window like little squares of toast.",
+      "action": "Days spring off fridge",
+      "sfx": "clock bell"
+    },
+    {
+      "beat": 6,
+      "start_s": 121,
+      "end_s": 150,
+      "voiceover": "I catch mine and head for the sofa. There's a knock across the hall. Seven Mondays stand outside Pike's door wearing running shoes. The first one checks a clipboard. “Morning. We're all here for the early meeting.” Pike quietly offers them brunch.",
+      "action": "Queue seven Mondays",
+      "sfx": "door knock"
+    }
+  ]
+}

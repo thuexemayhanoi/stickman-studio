@@ -1,0 +1,61 @@
+{
+  "id": "ZG12",
+  "title": "What If My Sweat Could Power the City?",
+  "lead": "Zippy",
+  "co_star": "Mayor Watt",
+  "location": "City Hall",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 155,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "My armpit just saved downtown.",
+      "action": "Avenue blazes on",
+      "sfx": "electric snap"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 30,
+      "voiceover": "At the Flexville science fair I test Mayor Watt's new sweat-powered streetlight. One drop lands on the sensor. A lamp comes on. Then another. Then every lamp on the avenue, including one the city disconnected in nineteen eighty-two.",
+      "action": "Follow lights to antique lamp",
+      "sfx": "relay clicks"
+    },
+    {
+      "beat": 3,
+      "start_s": 30,
+      "end_s": 61,
+      "voiceover": "The mayor offers me a job lighting the winter festival. I get a little badge, a towel and a switch marked “Emergency confetti.” All I have to do is ride a stationary bike until the big tree lights up.",
+      "action": "Reveal badge and switch",
+      "sfx": "fanfare"
+    },
+    {
+      "beat": 4,
+      "start_s": 61,
+      "end_s": 94,
+      "voiceover": "Opening night. Thousands of eyes. Cameras everywhere. I start pedaling. Usually I sweat opening a yogurt. Tonight I'm dry as a cracker. An engineer checks the wires. A little kid asks his dad if the tree is supposed to be invisible.",
+      "action": "Close on empty sensor",
+      "sfx": "dry creak"
+    },
+    {
+      "beat": 5,
+      "start_s": 94,
+      "end_s": 125,
+      "voiceover": "Then Mom steps up to the microphone. She's carrying a plastic bag full of blue ceramic pieces. Oh no. I recognize that little painted duck. I thought I hid the evidence behind the washing machine.",
+      "action": "Push in on ceramic duck",
+      "sfx": "bag rustle"
+    },
+    {
+      "beat": 6,
+      "start_s": 125,
+      "end_s": 155,
+      "voiceover": "“Sweetheart, do you know what happened to my vase?” Every bulb in Flexville comes on. Three towns away, a farmer wakes up and starts milking his cows. The mayor hits the confetti. Mom folds her arms. I light up the airport.",
+      "action": "Cut from cows to runway",
+      "sfx": "confetti burst"
+    }
+  ]
+}

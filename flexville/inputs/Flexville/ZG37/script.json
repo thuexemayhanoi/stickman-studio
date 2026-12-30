@@ -1,0 +1,61 @@
+{
+  "id": "ZG37",
+  "title": "What If My Rest Timer Froze the Whole City?",
+  "lead": "Zippy",
+  "co_star": "Boo",
+  "location": "City Hall",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 155,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "That pigeon hasn't blinked in hours.",
+      "action": "Hold pigeon mid-flap",
+      "sfx": "sudden silence"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 33,
+      "voiceover": "I was taking a break after a run when I tapped my rest timer. Everything stopped. The fountain turned into a glass sculpture. A hot dog hung in the air halfway to somebody's mouth. My watch slipped off into a crowd of frozen runners.",
+      "action": "Orbit suspended snacks",
+      "sfx": "single tick"
+    },
+    {
+      "beat": 3,
+      "start_s": 33,
+      "end_s": 62,
+      "voiceover": "Boo floats through the crowd. Ghosts apparently get their own time zone. We search every wrist. There are hundreds of watches and they all say exactly the same thing. Twelve fifteen. I should've picked a brighter strap.",
+      "action": "Ghost scans identical watches",
+      "sfx": "soft hum"
+    },
+    {
+      "beat": 4,
+      "start_s": 62,
+      "end_s": 94,
+      "voiceover": "We climb the steps of City Hall for a better view. Mayor Watt is frozen under a pigeon. Just above his best hat is a tiny white dot. Boo and I look at each other. We've got a second problem.",
+      "action": "Tilt from hat to white dot",
+      "sfx": "suspense pluck"
+    },
+    {
+      "beat": 5,
+      "start_s": 94,
+      "end_s": 126,
+      "voiceover": "We find the mayor holding an open umbrella and angle it over his head. Then I spot a little orange glow inside a runner's open backpack. My timer! I reach in. Boo gives me the thumbs-up. I hit resume.",
+      "action": "Find orange glow and position umbrella",
+      "sfx": "click"
+    },
+    {
+      "beat": 6,
+      "start_s": 126,
+      "end_s": 155,
+      "voiceover": "The fountain splashes. The runner takes off. The umbrella pops shut because the mayor was already halfway through closing it. The pigeon finishes what it started. Mayor Watt looks up at the clock. “Funny. Usually that happens at twelve sixteen.”",
+      "action": "Resume entire square in one beat",
+      "sfx": "splat"
+    }
+  ]
+}

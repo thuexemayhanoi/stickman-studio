@@ -1,0 +1,61 @@
+{
+  "id": "ZG32",
+  "title": "What If My Little Sister Became My Final Boss?",
+  "lead": "Zippy",
+  "co_star": "Pip",
+  "location": "Garage",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Pip gave me a health bar.",
+      "action": "Health bar loses pixel",
+      "sfx": "blip"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "It's red, it's floating above my head, and it loses a little piece every time I complain. I point out that this seems unfair. There goes another piece. My sister hands me a cardboard sword and opens the garage.",
+      "action": "Cardboard sword enters frame",
+      "sfx": "swish"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 62,
+      "voiceover": "Level one is a maze of resistance bands. I sneak through sideways. Level two is a river of rolling yoga mats. I ride one across like a surfboard. Pip offers to sell me a checkpoint. I pay with a cookie.",
+      "action": "Surf rolling mat",
+      "sfx": "arcade chime"
+    },
+    {
+      "beat": 4,
+      "start_s": 62,
+      "end_s": 96,
+      "voiceover": "At the top of the climbing wall there's a door with a skull painted on it. Behind it I can hear something growling. I take a deep breath, lift my sword and step into the most terrifying place in Flexville. My bedroom.",
+      "action": "Skull door opens to bedroom",
+      "sfx": "growl"
+    },
+    {
+      "beat": 5,
+      "start_s": 96,
+      "end_s": 129,
+      "voiceover": "The growling is Bean asleep under a towel. On the bed sits a single fitted sheet. Pip appears in a cape. “Fold it.” I find a corner. Then another. Then a fifth corner. How does a rectangle have five corners?",
+      "action": "Count elastic corners",
+      "sfx": "spring"
+    },
+    {
+      "beat": 6,
+      "start_s": 129,
+      "end_s": 160,
+      "voiceover": "I wrestle the sheet into a ball. My health bar packs a tiny suitcase and walks off the screen. Pip lifts the sheet with one finger. Gran's underneath, neatly folding the other end. Turns out I could've played this whole game in co-op.",
+      "action": "Bar quits and Gran emerges",
+      "sfx": "suitcase wheels"
+    }
+  ]
+}

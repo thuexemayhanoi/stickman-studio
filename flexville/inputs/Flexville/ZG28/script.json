@@ -1,0 +1,61 @@
+{
+  "id": "ZG28",
+  "title": "What If My Neighbor Could Hear Every Rep?",
+  "lead": "Zippy",
+  "co_star": "Mr. Pike",
+  "location": "Apartments",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 165,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "I blinked. He knocked.",
+      "action": "Blink then door rattle",
+      "sfx": "knock"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 32,
+      "voiceover": "Mr. Pike says the noise from my workouts is ruining his mornings. Fair enough. I roll out the thickest mat in Flexville and replace my weights with two marshmallows. Halfway through the first curl, he bangs on the door.",
+      "action": "Sink into enormous mat",
+      "sfx": "foam squeak"
+    },
+    {
+      "beat": 3,
+      "start_s": 32,
+      "end_s": 64,
+      "voiceover": "I try silent yoga. He hears the stretch. I try sitting absolutely still and thinking about yoga. Another knock. Finally I raise one eyebrow. From downstairs I hear, “That's thirteen! How many more are you planning to do?”",
+      "action": "Animate eyebrow counter",
+      "sfx": "muffled shout"
+    },
+    {
+      "beat": 4,
+      "start_s": 64,
+      "end_s": 98,
+      "voiceover": "Thirteen is exactly right. I ask if he's always had super hearing. He looks worried. We head to the park for a test. Boo sneaks up behind him and drops a stack of empty buckets. Pike doesn't even turn around.",
+      "action": "Buckets fall behind Pike",
+      "sfx": "clatter"
+    },
+    {
+      "beat": 5,
+      "start_s": 98,
+      "end_s": 131,
+      "voiceover": "I lift a marshmallow fifty yards away. Pike jumps. A tiny voice says, “Great job, Zippy!” I hear it too. It's coming from somewhere inside his bathrobe. Pike slowly pulls his sleeve over his elbow.",
+      "action": "Push into sleeve",
+      "sfx": "notification"
+    },
+    {
+      "beat": 6,
+      "start_s": 131,
+      "end_s": 165,
+      "voiceover": "His watch is playing my live workout updates. He's been my only subscriber for six months. I show him how to mute it. That evening I get a message. “Could you turn the sound back on? It's rather quiet down here.” I invite him upstairs for marshmallows.",
+      "action": "Share marshmallows on two mats",
+      "sfx": "gentle ping"
+    }
+  ]
+}

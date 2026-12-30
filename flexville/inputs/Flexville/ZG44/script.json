@@ -1,0 +1,61 @@
+{
+  "id": "ZG44",
+  "title": "What If My Neighbor Built a Gym for Ants?",
+  "lead": "Zippy",
+  "co_star": "Mr. Pike",
+  "location": "Park",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "An ant stole my bench.",
+      "action": "Orange bench moves across grass",
+      "sfx": "tiny steps"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "Actually, several thousand ants stole my bench. I follow a moving orange stripe across the park and find Mr. Pike collecting membership fees outside a hole under a daisy. He says there's plenty of room in the beginner class.",
+      "action": "Pike punches tickets",
+      "sfx": "stamp"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 61,
+      "voiceover": "One click of his shrinking machine and I'm standing in a gym built inside a lunchbox. The treadmills are rotating pencils. The swimming pool is a spoon. A gentleman with six arms asks if I'm finished using the sesame seed.",
+      "action": "Pan across teaspoon pool",
+      "sfx": "pencil roll"
+    },
+    {
+      "beat": 4,
+      "start_s": 61,
+      "end_s": 94,
+      "voiceover": "The coach recognizes my headband from the billboard above the park. He asks me to demonstrate a lift for the new members. I look around for a suitable weight. He brings over a very ordinary breadcrumb on a little silver tray.",
+      "action": "Tray arrives under spotlight",
+      "sfx": "ping"
+    },
+    {
+      "beat": 5,
+      "start_s": 94,
+      "end_s": 127,
+      "voiceover": "I take my position. The crumb stays exactly where it is. I inspect the floor for glue. One of the new members politely offers to remove the crust. A baby ant picks up the entire tray so I can check underneath.",
+      "action": "Baby ant raises entire platform",
+      "sfx": "squeak"
+    },
+    {
+      "beat": 6,
+      "start_s": 127,
+      "end_s": 160,
+      "voiceover": "The coach takes me aside, breaks a crumb off the crumb and sets it down. I finally lift it. The whole class cheers. Back at normal size I find a little envelope on my bench. It's a photograph of me lifting breakfast. They made me their new beginner poster.",
+      "action": "Zoom into envelope photo",
+      "sfx": "cheer"
+    }
+  ]
+}

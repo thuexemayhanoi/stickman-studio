@@ -1,0 +1,61 @@
+{
+  "id": "ZG21",
+  "title": "What If I Could Lift Anything Except My Gym Bag?",
+  "lead": "Zippy",
+  "co_star": "Mom",
+  "location": "Market",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "The van was the easy part.",
+      "action": "Hoist toy-like van",
+      "sfx": "suspension squeak"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 34,
+      "voiceover": "This morning I woke up with super strength. I lifted my bed to find a missing slipper. I lifted the house to find the other one. At the market I picked up a delivery van so the driver could get my gym bag out.",
+      "action": "Reveal missing slipper under house",
+      "sfx": "thump"
+    },
+    {
+      "beat": 3,
+      "start_s": 34,
+      "end_s": 64,
+      "voiceover": "Then I tried to lift the bag. Both handles stretched. My sneakers sank into the sidewalk. A man selling oranges asked me very politely if I could make the new pothole a little farther from his stall.",
+      "action": "Pavement sinks",
+      "sfx": "stone crack"
+    },
+    {
+      "beat": 4,
+      "start_s": 64,
+      "end_s": 96,
+      "voiceover": "Mom comes over to help me unpack. Out come my shoes, my towel and a few spare weight plates. Then my emergency sandwich, my backup emergency sandwich and a little bottle of mustard with its own carrying case.",
+      "action": "Line up sandwiches",
+      "sfx": "zipper"
+    },
+    {
+      "beat": 5,
+      "start_s": 96,
+      "end_s": 131,
+      "voiceover": "All that's left is a folded piece of paper. I try to pick up the bag again. A crack runs down the street. Mom opens the note and reads two words. “Take responsibility.” On the back is a picture of a broken blue vase.",
+      "action": "Match duck drawing to vase shards",
+      "sfx": "paper fold"
+    },
+    {
+      "beat": 6,
+      "start_s": 131,
+      "end_s": 160,
+      "voiceover": "Oh. I tell Mom I broke it practicing discus with a dinner plate. The bag floats right off the sidewalk. Mom kisses my forehead and puts a broom in my hand. “There. Now take responsibility for the sidewalk.”",
+      "action": "Bag floats and broom enters frame",
+      "sfx": "swish"
+    }
+  ]
+}

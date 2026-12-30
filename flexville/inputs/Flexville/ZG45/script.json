@@ -1,0 +1,61 @@
+{
+  "id": "ZG45",
+  "title": "What If The Moon Became My Personal Trainer?",
+  "lead": "Zippy",
+  "co_star": "Coach Dot",
+  "location": "Rooftop",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "The Moon just blew a whistle.",
+      "action": "Moon blows silver whistle",
+      "sfx": "tweet"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "Coach Dot booked a guest instructor for evening class. She said he had excellent references, mostly from surfers. At exactly eight, a giant silver face rises over the roof and asks everybody to give him a little wave.",
+      "action": "River sends ripple back",
+      "sfx": "wave"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 62,
+      "voiceover": "We wave. The river waves back. Then every dumbbell on the roof starts floating toward the clouds. The Moon has turned down gravity for the demonstration. I give the ground a tiny push and rise above the water tower.",
+      "action": "Weights drift above rooftop",
+      "sfx": "shimmer"
+    },
+    {
+      "beat": 4,
+      "start_s": 62,
+      "end_s": 94,
+      "voiceover": "This is fantastic. I do a slow spin, salute an airplane and discover a bird's nest full of missing tennis balls. The problem is that the roof keeps getting smaller. Coach unrolls the longest resistance band in Flexville.",
+      "action": "Reveal tennis nest and shrinking roof",
+      "sfx": "breeze"
+    },
+    {
+      "beat": 5,
+      "start_s": 94,
+      "end_s": 129,
+      "voiceover": "She flicks a loop around my floating sneaker and reels me in like a very skinny fish. The Moon gently returns the weights to their rack. I ask what a guy with his own orbit could possibly want from our little rooftop gym.",
+      "action": "Band reels sneaker home",
+      "sfx": "elastic twang"
+    },
+    {
+      "beat": 6,
+      "start_s": 129,
+      "end_s": 160,
+      "voiceover": "He looks embarrassed. “I was hoping to borrow a little space.” A cloud moves aside. There are eight planets lined up behind him with rolled-up yoga mats. Coach checks her schedule. “Fine. But the one with the rings has to leave them at reception.”",
+      "action": "Cloud reveals planets with mats",
+      "sfx": "bell"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+Code,Category,Planned,QA pass,Pending
+CH,Cast,140,"=COUNTIFS(Assets!$B$2:$B$2501,B2,Assets!$P$2:$P$2501,""PASS"")",=C2-D2
+KIT,Wearables,220,"=COUNTIFS(Assets!$B$2:$B$2501,B3,Assets!$P$2:$P$2501,""PASS"")",=C3-D3
+FACE,Expressions,80,"=COUNTIFS(Assets!$B$2:$B$2501,B4,Assets!$P$2:$P$2501,""PASS"")",=C4-D4
+ACT,Motion,300,"=COUNTIFS(Assets!$B$2:$B$2501,B5,Assets!$P$2:$P$2501,""PASS"")",=C5-D5
+SET,Locations,150,"=COUNTIFS(Assets!$B$2:$B$2501,B6,Assets!$P$2:$P$2501,""PASS"")",=C6-D6
+ENV,Lighting,100,"=COUNTIFS(Assets!$B$2:$B$2501,B7,Assets!$P$2:$P$2501,""PASS"")",=C7-D7
+MAC,Gym machines,120,"=COUNTIFS(Assets!$B$2:$B$2501,B8,Assets!$P$2:$P$2501,""PASS"")",=C8-D8
+GEAR,Training gear,100,"=COUNTIFS(Assets!$B$2:$B$2501,B9,Assets!$P$2:$P$2501,""PASS"")",=C9-D9
+ROOM,Furnishings,250,"=COUNTIFS(Assets!$B$2:$B$2501,B10,Assets!$P$2:$P$2501,""PASS"")",=C10-D10
+CITY,Street and transit,100,"=COUNTIFS(Assets!$B$2:$B$2501,B11,Assets!$P$2:$P$2501,""PASS"")",=C11-D11
+PROP,Story props,200,"=COUNTIFS(Assets!$B$2:$B$2501,B12,Assets!$P$2:$P$2501,""PASS"")",=C12-D12
+GAG,Fantasy mechanisms,150,"=COUNTIFS(Assets!$B$2:$B$2501,B13,Assets!$P$2:$P$2501,""PASS"")",=C13-D13
+VFX,Visual effects,180,"=COUNTIFS(Assets!$B$2:$B$2501,B14,Assets!$P$2:$P$2501,""PASS"")",=C14-D14
+SFX,Sound effects,250,"=COUNTIFS(Assets!$B$2:$B$2501,B15,Assets!$P$2:$P$2501,""PASS"")",=C15-D15
+MUS,Original music,60,"=COUNTIFS(Assets!$B$2:$B$2501,B16,Assets!$P$2:$P$2501,""PASS"")",=C16-D16
+STG,Stings,40,"=COUNTIFS(Assets!$B$2:$B$2501,B17,Assets!$P$2:$P$2501,""PASS"")",=C17-D17
+VO,Voice profiles,10,"=COUNTIFS(Assets!$B$2:$B$2501,B18,Assets!$P$2:$P$2501,""PASS"")",=C18-D18
+CAM,Cameras,50,"=COUNTIFS(Assets!$B$2:$B$2501,B19,Assets!$P$2:$P$2501,""PASS"")",=C19-D19
+TOTAL,All categories,=SUM(C2:C19),=SUM(D2:D19),=SUM(E2:E19)

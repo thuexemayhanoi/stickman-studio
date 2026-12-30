@@ -1,0 +1,61 @@
+{
+  "id": "ZG07",
+  "title": "What If My Sister Sold Tickets to My First Pull-Up?",
+  "lead": "Zippy",
+  "co_star": "Pip",
+  "location": "Bolt Gym",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Why are there ticket scalpers here?",
+      "action": "Scan line outside gym",
+      "sfx": "ticket rip"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 32,
+      "voiceover": "Yesterday I told Pip I was finally going to do my first pull-up. I meant sometime this month. She heard a date, a venue and an excellent opportunity to charge extra for people who wanted to sit near my chin.",
+      "action": "Show seating plan centered on chin",
+      "sfx": "stamp"
+    },
+    {
+      "beat": 3,
+      "start_s": 32,
+      "end_s": 63,
+      "voiceover": "I walk into Bolt Gym. There's a spotlight on the bar. Gran is in the front row holding a sign that says, “I believe in you.” Dad's sign says, “We paid for parking.” I grab the bar.",
+      "action": "Swing from two signs to bar",
+      "sfx": "crowd hush"
+    },
+    {
+      "beat": 4,
+      "start_s": 63,
+      "end_s": 96,
+      "voiceover": "I pull. An inch. Maybe two. A man with binoculars tells his wife he thinks something happened. Pip announces halftime. A marching band walks underneath me, followed by a tiny horse wearing my headband. I let go and take a bow.",
+      "action": "Binocular POV and miniature parade",
+      "sfx": "snare"
+    },
+    {
+      "beat": 5,
+      "start_s": 96,
+      "end_s": 130,
+      "voiceover": "Pip has already sold out tomorrow night. I ask for one last attempt. The crowd gets on its feet. Someone starts a wave at the back. It rolls through the bleachers, across the mats, right underneath my shoes.",
+      "action": "Follow traveling ripple in floor",
+      "sfx": "swell"
+    },
+    {
+      "beat": 6,
+      "start_s": 130,
+      "end_s": 160,
+      "voiceover": "Suddenly my chin clears the bar! The entire floor has lifted me up. The judges check the replay. No pull-up. Pip calmly changes one word on the poster. Tomorrow night's show is called “Can My Brother Do His SECOND Almost Pull-Up?”",
+      "action": "Replay rising tiles then paste new poster",
+      "sfx": "paper slap"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ZG06",
+  "title": "What If Dad Built a Time-Traveling Treadmill?",
+  "lead": "Zippy",
+  "co_star": "Dad",
+  "location": "Garage",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 155,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "That old guy has my shoes.",
+      "action": "Match stained shoes on two belts",
+      "sfx": "treadmill beep"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 28,
+      "voiceover": "Dad's new treadmill has two settings. Walk and tomorrow. I ask what happened to run. Dad says I should be grateful he labeled anything. Last week our toaster sent a bagel to the middle ages.",
+      "action": "Show missing switch and toaster",
+      "sfx": "pop"
+    },
+    {
+      "beat": 3,
+      "start_s": 28,
+      "end_s": 60,
+      "voiceover": "I step on. One stride takes me to Tuesday. Three more get me through Friday. I skip right over the dentist and land on my birthday. There's a cake in the garage with a little treadmill on top. That's a bit much.",
+      "action": "Window flips weekdays",
+      "sfx": "calendar riffle"
+    },
+    {
+      "beat": 4,
+      "start_s": 60,
+      "end_s": 91,
+      "voiceover": "Then I get curious. If I keep going for ten years, what will I look like? I twist the dial. The seasons spin past the window. The garage gets a second floor. My favorite sneakers come back into fashion twice.",
+      "action": "Age the garage in jump cuts",
+      "sfx": "motor whir"
+    },
+    {
+      "beat": 5,
+      "start_s": 91,
+      "end_s": 125,
+      "voiceover": "An old guy with a white beard appears on the belt beside me. Orange headband. Same skinny arms. Even the little ketchup stain on the left shoe. I ask him about our future. Do we ever become champion? Do we get a statue?",
+      "action": "Beard catches on headband",
+      "sfx": "brush"
+    },
+    {
+      "beat": 6,
+      "start_s": 125,
+      "end_s": 155,
+      "voiceover": "He grabs my shoulders. “Listen carefully. There's one question that matters.” I lean in. “Did Dad ever find the off switch?” Through the garage window I see Dad, ten years older, still turning the instructions around. The bagel comes back wearing a crown.",
+      "action": "Pull back to Dad and crowned bagel",
+      "sfx": "toaster ding"
+    }
+  ]
+}

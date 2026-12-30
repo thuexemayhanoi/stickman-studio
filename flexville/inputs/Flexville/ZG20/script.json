@@ -1,0 +1,61 @@
+{
+  "id": "ZG20",
+  "title": "What If My Gym Had a Secret Basement?",
+  "lead": "Zippy",
+  "co_star": "Coach Dot",
+  "location": "Bolt Gym",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 150,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Who's running under my treadmill?",
+      "action": "Tissue emerges under belt",
+      "sfx": "sneeze"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "Every morning at Bolt Gym I hear a little sneeze underneath the belt. Today I sneeze back. Something down there hands me a tissue. I go looking for Coach Dot. She's already in the elevator, holding a bag of sunflower seeds.",
+      "action": "Follow seed bag",
+      "sfx": "rustle"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 60,
+      "voiceover": "There's a tiny button shaped like a bicep below the basement button. Coach presses it with a pencil. We go down past the pipes, past the lost property office, past an entire floor dedicated to left socks.",
+      "action": "Pass sock floor",
+      "sfx": "elevator bell"
+    },
+    {
+      "beat": 4,
+      "start_s": 60,
+      "end_s": 90,
+      "voiceover": "The doors open on hundreds of hamsters in wheels. Every wheel connects to a treadmill upstairs. I recognize mine by the little orange headband hanging from the axle. My hamster sees me and slowly takes off his glasses.",
+      "action": "Reveal wheel network",
+      "sfx": "squeaking wheels"
+    },
+    {
+      "beat": 5,
+      "start_s": 90,
+      "end_s": 122,
+      "voiceover": "He's got a chart of every sprint I've ever done. All three of them. He's also got a picture of me standing still on the belt while I argue with my playlist. Apparently that's when he has to work hardest.",
+      "action": "Hamster removes glasses",
+      "sfx": "chart slap"
+    },
+    {
+      "beat": 6,
+      "start_s": 122,
+      "end_s": 150,
+      "voiceover": "Coach hands out the seeds. The hamsters vote. A tiny supervisor gives me a little badge and points toward a human-sized wheel. Upstairs I hear a familiar sneeze. My hamster has joined the gym. And guess who's powering his treadmill?",
+      "action": "Swap gym levels",
+      "sfx": "wheel spin"
+    }
+  ]
+}

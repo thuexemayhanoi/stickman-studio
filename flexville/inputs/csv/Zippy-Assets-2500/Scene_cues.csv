@@ -1,0 +1,301 @@
+ID,Beat,Start s,End s,Action,Action ID,SFX,SFX ID
+ZG01,1,0,3,Track the pink weight through the glass,ACT-001,glass plink,SFX-001
+ZG01,2,3,31,Three poses block a cleaner’s squeegee,ACT-002,rubber squeak,SFX-002
+ZG01,3,31,61,Match orange headbands across the frame,ACT-003,bass footfall,SFX-003
+ZG01,4,61,95,Cut between synchronized pinkies and grimaces,ACT-004,paired clicks,SFX-004
+ZG01,5,95,130,Track shoes and backward footprints,ACT-005,sneeze,SFX-005
+ZG01,6,130,160,Hold on the finger writing in fog,ACT-006,pop,SFX-006
+ZG02,1,0,3,Tilt with rising sofa,ACT-007,creak,SFX-007
+ZG02,2,3,31,Cut popcorn to ceiling fan,ACT-008,whoosh,SFX-008
+ZG02,3,31,62,Reveal Gran on rug,ACT-009,cushion slide,SFX-009
+ZG02,4,62,94,Match sofa rise to spaceship,ACT-010,launch,SFX-010
+ZG02,5,94,128,Search cushion in macro,ACT-011,coin jingle,SFX-011
+ZG02,6,128,160,Pan to piano and fleeing family,ACT-012,two clicks,SFX-012
+ZG03,1,0,3,Insert receipt at nose,ACT-013,print buzz,SFX-013
+ZG03,2,3,30,Freeze on bank alert,ACT-014,beep,SFX-014
+ZG03,3,30,61,Unroll crooked boundary map,ACT-015,paper snap,SFX-015
+ZG03,4,61,93,Pigeon stamps the bill,ACT-016,coo,SFX-016
+ZG03,5,93,125,Rotate room around floating Zippy,ACT-017,magnetic clack,SFX-017
+ZG03,6,125,155,Receipt winds down stairwell,ACT-018,cash drawer,SFX-018
+ZG04,1,0,3,Leash clips backward,ACT-019,whistle,SFX-019
+ZG04,2,3,31,Follow tiny coach checking watch,ACT-020,tick,SFX-020
+ZG04,3,31,64,Hold alternating eyelines,ACT-021,ball bounce,SFX-021
+ZG04,4,64,93,Tunnel POV into cheese close-up,ACT-022,wrapper,SFX-022
+ZG04,5,93,126,Track clean course and rising ears,ACT-023,applause,SFX-023
+ZG04,6,126,155,Freeze on seated Zippy,ACT-024,bag shake,SFX-024
+ZG05,1,0,3,Freeze on twitching nose,ACT-025,pause click,SFX-025
+ZG05,2,3,31,Socks swing from wrist,ACT-026,drip,SFX-026
+ZG05,3,31,61,Eyebrow performs a distress signal,ACT-027,tiny squeak,SFX-027
+ZG05,4,61,94,Cut through Bean’s wrong deliveries,ACT-028,paw taps,SFX-028
+ZG05,5,94,128,Speed-ramp chores in three outfits,ACT-029,zip,SFX-029
+ZG05,6,128,160,Rack focus to remote switch,ACT-030,click,SFX-030
+ZG06,1,0,3,Match stained shoes on two belts,ACT-031,treadmill beep,SFX-031
+ZG06,2,3,28,Show missing switch and toaster,ACT-032,pop,SFX-006
+ZG06,3,28,60,Window flips weekdays,ACT-033,calendar riffle,SFX-032
+ZG06,4,60,91,Age the garage in jump cuts,ACT-034,motor whir,SFX-033
+ZG06,5,91,125,Beard catches on headband,ACT-035,brush,SFX-034
+ZG06,6,125,155,Pull back to Dad and crowned bagel,ACT-036,toaster ding,SFX-035
+ZG07,1,0,3,Scan line outside gym,ACT-037,ticket rip,SFX-036
+ZG07,2,3,32,Show seating plan centered on chin,ACT-038,stamp,SFX-037
+ZG07,3,32,63,Swing from two signs to bar,ACT-039,crowd hush,SFX-038
+ZG07,4,63,96,Binocular POV and miniature parade,ACT-040,snare,SFX-039
+ZG07,5,96,130,Follow traveling ripple in floor,ACT-041,swell,SFX-040
+ZG07,6,130,160,Replay rising tiles then paste new poster,ACT-042,paper slap,SFX-041
+ZG08,1,0,3,Suitcase wheels exit shirt,ACT-043,tiny rumble,SFX-042
+ZG08,2,3,29,Leave handwritten notice,ACT-044,paper tap,SFX-043
+ZG08,3,29,60,Peek through door at pool,ACT-045,toothbrush buzz,SFX-044
+ZG08,4,60,92,Slide lease under door,ACT-046,knock,SFX-045
+ZG08,5,92,124,Miniature construction montage,ACT-047,scissors,SFX-046
+ZG08,6,124,155,Match six bundles to abs,ACT-048,six drips,SFX-047
+ZG09,1,0,3,Foam bar passes through palms,ACT-049,squeak,SFX-048
+ZG09,2,3,32,Ghost peeks through machine,ACT-050,airy flutter,SFX-049
+ZG09,3,32,63,High five hits forehead,ACT-051,pat,SFX-050
+ZG09,4,63,95,Both shoes hop left,ACT-052,double tap,SFX-051
+ZG09,5,95,129,Glow dance cuts to blackout,ACT-053,gasp,SFX-052
+ZG09,6,129,160,Tilt to two left soles overhead,ACT-054,ceiling shuffle,SFX-053
+ZG10,1,0,3,Windows fill with startled faces,ACT-055,door bang,SFX-054
+ZG10,2,3,31,Band locks and glows,ACT-056,chime,SFX-055
+ZG10,3,31,63,Paint stripe then cake landing,ACT-057,squish,SFX-056
+ZG10,4,63,92,Macro on ankle button,ACT-058,group gasp,SFX-057
+ZG10,5,92,125,Street fills with synchronized slippers,ACT-059,soft patter,SFX-058
+ZG10,6,125,155,Pan back along enormous tiptoe parade,ACT-060,whisper,SFX-059
+ZG11,1,0,3,Invert the curl,ACT-061,squeak,SFX-048
+ZG11,2,3,31,Reveal bald spot from above,ACT-062,boing,SFX-060
+ZG11,3,31,61,Dumbbells compare notes,ACT-063,pencil taps,SFX-061
+ZG11,4,61,91,Add rucksack,ACT-064,zipper,SFX-062
+ZG11,5,91,124,Lift baby key ring in towel,ACT-065,toy chirp,SFX-063
+ZG11,6,124,155,Rock the weight then pass bottle,ACT-066,hush,SFX-064
+ZG12,1,0,3,Avenue blazes on,ACT-067,electric snap,SFX-065
+ZG12,2,3,30,Follow lights to antique lamp,ACT-068,relay clicks,SFX-066
+ZG12,3,30,61,Reveal badge and switch,ACT-069,fanfare,SFX-067
+ZG12,4,61,94,Close on empty sensor,ACT-070,dry creak,SFX-068
+ZG12,5,94,125,Push in on ceramic duck,ACT-071,bag rustle,SFX-069
+ZG12,6,125,155,Cut from cows to runway,ACT-072,confetti burst,SFX-070
+ZG13,1,0,3,Separate feet from shadow,ACT-073,page flip,SFX-071
+ZG13,2,3,30,Dolly to bench silhouette,ACT-074,birds,SFX-072
+ZG13,3,30,62,Race under three lights,ACT-075,footfalls,SFX-073
+ZG13,4,62,93,Boo presents résumé,ACT-076,paper flutter,SFX-074
+ZG13,5,93,125,Track judges along chairs,ACT-077,clock ticks,SFX-075
+ZG13,6,125,155,Shadow squats for trophy,ACT-078,tiny cheer,SFX-076
+ZG14,1,0,3,Head pops through breakfast floor,ACT-079,ding,SFX-077
+ZG14,2,3,30,Accept toast,ACT-080,crunch,SFX-078
+ZG14,3,30,58,Height marks climb wall,ACT-081,pencil,SFX-079
+ZG14,4,58,89,Ride shoulder elevator,ACT-082,lift bell,SFX-080
+ZG14,5,89,120,Measure skyline gap,ACT-083,tape zip,SFX-081
+ZG14,6,120,150,Reveal button jar,ACT-084,rattle,SFX-082
+ZG15,1,0,3,Robot lip stuck open,ACT-085,digital stutter,SFX-083
+ZG15,2,3,30,Pigeon settles in whistle,ACT-086,coo,SFX-016
+ZG15,3,30,62,Counter flickers back to one,ACT-087,beep,SFX-014
+ZG15,4,62,93,Connect bike to robot,ACT-088,ratchet,SFX-084
+ZG15,5,93,126,Push toward raised finger,ACT-089,motor hum,SFX-085
+ZG15,6,126,155,Reveal dark robot rows,ACT-090,cable clinks,SFX-086
+ZG16,1,0,3,Soup pot hits table,ACT-091,thunk,SFX-087
+ZG16,2,3,32,Speech blows away,ACT-092,flutter,SFX-088
+ZG16,3,32,62,Gran flips recipe,ACT-093,simmer,SFX-089
+ZG16,4,62,95,Double emerges from tray,ACT-094,shimmer,SFX-090
+ZG16,5,95,125,Tumble into mitts,ACT-095,pop,SFX-006
+ZG16,6,125,155,Reveal open jar and fleeing double,ACT-096,splash,SFX-091
+ZG17,1,0,3,Shaker shakes itself,ACT-097,chirp,SFX-092
+ZG17,2,3,31,Bean inspects lid,ACT-098,knuckle crack,SFX-093
+ZG17,3,31,64,Wing flex inflates chick,ACT-099,puff,SFX-094
+ZG17,4,64,97,Fridge bows into stool,ACT-100,creak,SFX-007
+ZG17,5,97,130,Ride past shiny pans,ACT-101,cluck,SFX-095
+ZG17,6,130,160,Clipboard insert,ACT-102,whistle,SFX-019
+ZG18,1,0,3,Calendar skips a page,ACT-103,alarm,SFX-096
+ZG18,2,3,29,Empty Sunday space,ACT-104,email ping,SFX-097
+ZG18,3,29,59,Reveal seven sunlit magnets,ACT-105,snore,SFX-098
+ZG18,4,59,88,Slipper fashion show,ACT-106,shuffle,SFX-099
+ZG18,5,88,121,Days spring off fridge,ACT-107,clock bell,SFX-100
+ZG18,6,121,150,Queue seven Mondays,ACT-108,door knock,SFX-101
+ZG19,1,0,3,Finger supports sofa,ACT-109,TV chime,SFX-102
+ZG19,2,3,32,Cut to soap bubbles,ACT-110,sparkle,SFX-103
+ZG19,3,32,61,Foam avalanche resets,ACT-111,poof,SFX-104
+ZG19,4,61,93,Sock spins on phone,ACT-112,camera click,SFX-105
+ZG19,5,93,125,Dad taps upgrade,ACT-113,payment ding,SFX-106
+ZG19,6,125,155,Nature close-up of two eyes in pillows,ACT-114,crickets,SFX-107
+ZG20,1,0,3,Tissue emerges under belt,ACT-115,sneeze,SFX-005
+ZG20,2,3,31,Follow seed bag,ACT-116,rustle,SFX-108
+ZG20,3,31,60,Pass sock floor,ACT-117,elevator bell,SFX-109
+ZG20,4,60,90,Reveal wheel network,ACT-118,squeaking wheels,SFX-110
+ZG20,5,90,122,Hamster removes glasses,ACT-119,chart slap,SFX-111
+ZG20,6,122,150,Swap gym levels,ACT-120,wheel spin,SFX-112
+ZG21,1,0,3,Hoist toy-like van,ACT-121,suspension squeak,SFX-113
+ZG21,2,3,34,Reveal missing slipper under house,ACT-122,thump,SFX-114
+ZG21,3,34,64,Pavement sinks,ACT-123,stone crack,SFX-115
+ZG21,4,64,96,Line up sandwiches,ACT-124,zipper,SFX-062
+ZG21,5,96,131,Match duck drawing to vase shards,ACT-125,paper fold,SFX-116
+ZG21,6,131,160,Bag floats and broom enters frame,ACT-126,swish,SFX-117
+ZG22,1,0,3,Empty mirror with note,ACT-127,sticky peel,SFX-118
+ZG22,2,3,30,Search bald head with magnifier,ACT-128,ping,SFX-119
+ZG22,3,30,61,Melon juice taps cup,ACT-129,squirt,SFX-120
+ZG22,4,61,95,Tip jar overflows,ACT-130,coins,SFX-121
+ZG22,5,95,130,Align two wallets in glass,ACT-131,leather snap,SFX-122
+ZG22,6,130,160,Hold on bite into empty air,ACT-132,crunch cut short,SFX-123
+ZG23,1,0,3,Bus pops above crosswalk,ACT-133,air hiss,SFX-124
+ZG23,2,3,30,Cut lights on rope beats,ACT-134,relay clicks,SFX-066
+ZG23,3,30,60,Map blinks in rhythm,ACT-135,radio,SFX-125
+ZG23,4,60,91,Child copies jumps,ACT-136,shoe taps,SFX-126
+ZG23,5,91,121,Ripple through bus springs,ACT-137,boing,SFX-060
+ZG23,6,121,150,Fan out toy buses behind Bean,ACT-138,whistle,SFX-019
+ZG24,1,0,3,Garage folds into duffel,ACT-139,zip,SFX-029
+ZG24,2,3,33,Peek through closing gap,ACT-140,buckle,SFX-127
+ZG24,3,33,65,Rock tools across frame,ACT-141,mug clink,SFX-128
+ZG24,4,65,98,Track missing left shoe,ACT-142,phone buzz,SFX-129
+ZG24,5,98,130,Snack arrives through slit,ACT-143,wrapper,SFX-022
+ZG24,6,130,160,Dad measures house across street,ACT-144,distant zipper,SFX-130
+ZG25,1,0,3,Arm buzzes beside toast,ACT-145,double buzz,SFX-131
+ZG25,2,3,31,Tablet scans elbows,ACT-146,chirp,SFX-092
+ZG25,3,31,64,Scroll to houseplant photo,ACT-147,ping,SFX-119
+ZG25,4,64,95,Thumb rewrites apology,ACT-148,delete ticks,SFX-132
+ZG25,5,95,127,Hands negotiate across chest,ACT-149,shake,SFX-133
+ZG25,6,127,160,Zoom on locked phone,ACT-150,error beep,SFX-134
+ZG26,1,0,3,Plane slides past railing,ACT-151,jet pass,SFX-135
+ZG26,2,3,31,Reveal higher skyline,ACT-152,spring,SFX-136
+ZG26,3,31,60,Cut to baffled member in flowers,ACT-153,rustle,SFX-108
+ZG26,4,60,90,Bean sprouts cloud wool,ACT-154,airy puff,SFX-137
+ZG26,5,90,126,Descend one plate at a time,ACT-155,clicks,SFX-138
+ZG26,6,126,160,Pike points to roof silhouette,ACT-156,door ding,SFX-139
+ZG27,1,0,3,Burning card drops in tray,ACT-157,hiss,SFX-140
+ZG27,2,3,30,Steam monster waves,ACT-158,puff,SFX-094
+ZG27,3,30,63,Mountain squeezes through door,ACT-159,rumble,SFX-141
+ZG27,4,63,95,Forty hands receive towels,ACT-160,flutter,SFX-088
+ZG27,5,95,129,Pan over abandoned planet,ACT-161,squeak,SFX-048
+ZG27,6,129,160,Planet orbits Gran,ACT-162,stamp,SFX-037
+ZG28,1,0,3,Blink then door rattle,ACT-163,knock,SFX-045
+ZG28,2,3,32,Sink into enormous mat,ACT-164,foam squeak,SFX-142
+ZG28,3,32,64,Animate eyebrow counter,ACT-165,muffled shout,SFX-143
+ZG28,4,64,98,Buckets fall behind Pike,ACT-166,clatter,SFX-144
+ZG28,5,98,131,Push into sleeve,ACT-167,notification,SFX-145
+ZG28,6,131,165,Share marshmallows on two mats,ACT-168,gentle ping,SFX-146
+ZG29,1,0,3,Low dog POV,ACT-169,sniff,SFX-147
+ZG29,2,3,33,Human scratches ear with sneaker,ACT-170,shoe squeak,SFX-148
+ZG29,3,33,61,Chase sandwich past lane,ACT-171,starter pop,SFX-149
+ZG29,4,61,91,Alternate duck signals and turns,ACT-172,three squeaks,SFX-150
+ZG29,5,91,126,Tunnel tracking shot,ACT-173,cheer,SFX-151
+ZG29,6,126,155,Match headbands then two obedient sits,ACT-174,squeak,SFX-048
+ZG30,1,0,3,Gold disk flashes,ACT-175,sparkle,SFX-103
+ZG30,2,3,32,Match missing shoe to calendar,ACT-176,page flip,SFX-071
+ZG30,3,32,64,Practice podium smile,ACT-177,shutter,SFX-152
+ZG30,4,64,96,Show three contest mishaps,ACT-178,egg crack,SFX-153
+ZG30,5,96,129,Pan along tangled ribbon,ACT-179,hook clink,SFX-154
+ZG30,6,129,160,Read engraving then reveal crown,ACT-180,tiny fanfare,SFX-155
+ZG31,1,0,3,Mat rolls across register,ACT-181,till,SFX-156
+ZG31,2,3,31,Credit card scrapes gum,ACT-182,scrape,SFX-157
+ZG31,3,31,63,Cut between grape and fridge,ACT-183,counting clicks,SFX-158
+ZG31,4,63,95,Synchronize six movements in glass,ACT-184,taps,SFX-159
+ZG31,5,95,127,Sandwich slides away,ACT-185,squeak,SFX-048
+ZG31,6,127,160,Reveal second register then wink,ACT-186,chime,SFX-055
+ZG32,1,0,3,Health bar loses pixel,ACT-187,blip,SFX-160
+ZG32,2,3,31,Cardboard sword enters frame,ACT-188,swish,SFX-117
+ZG32,3,31,62,Surf rolling mat,ACT-189,arcade chime,SFX-161
+ZG32,4,62,96,Skull door opens to bedroom,ACT-190,growl,SFX-162
+ZG32,5,96,129,Count elastic corners,ACT-191,spring,SFX-136
+ZG32,6,129,160,Bar quits and Gran emerges,ACT-192,suitcase wheels,SFX-163
+ZG33,1,0,3,Three points before breakfast,ACT-193,buzz,SFX-164
+ZG33,2,3,31,Socks slump at bedside,ACT-194,alarm,SFX-096
+ZG33,3,31,63,Tiny counselor pats sock,ACT-195,pop,SFX-006
+ZG33,4,63,98,Mini cars jam table,ACT-196,horns,SFX-165
+ZG33,5,98,131,Pan past teacup shelter,ACT-197,sizzle,SFX-166
+ZG33,6,131,165,Pancake sprint into synchronized alerts,ACT-198,buzz chorus,SFX-167
+ZG34,1,0,3,Unfold handwritten note,ACT-199,rustle,SFX-108
+ZG34,2,3,30,Poster falls off crack,ACT-200,flap,SFX-168
+ZG34,3,30,61,Track prints to duck photos,ACT-201,camera,SFX-169
+ZG34,4,61,92,Map expands to globe,ACT-202,beep,SFX-014
+ZG34,5,92,124,Polish wheel through sunset,ACT-203,bell,SFX-170
+ZG34,6,124,155,Zoom into postcard across street,ACT-204,soft honk,SFX-171
+ZG35,1,0,3,Broad silhouette mimics pose,ACT-205,tap,SFX-172
+ZG35,2,3,30,Frame mismatched widths,ACT-206,stretch squeak,SFX-173
+ZG35,3,30,62,Balance on toe,ACT-207,wobble,SFX-174
+ZG35,4,62,94,Rotate to eyebrow close-up,ACT-208,sting,SFX-175
+ZG35,5,94,129,Wipe circle to double on stool,ACT-209,glass rub,SFX-176
+ZG35,6,129,160,Reveal looping projection at double width,ACT-210,rewind,SFX-177
+ZG36,1,0,3,Fingers cross courtyard,ACT-211,knock,SFX-045
+ZG36,2,3,31,Parcel lands on palm,ACT-212,box tap,SFX-178
+ZG36,3,31,63,Track arm around floors,ACT-213,meow,SFX-179
+ZG36,4,63,96,Second route draws on map,ACT-214,order ping,SFX-180
+ZG36,5,96,129,Reverse deliveries in overhead shot,ACT-215,swishes,SFX-181
+ZG36,6,129,160,Coin travels home to review,ACT-216,spring,SFX-136
+ZG37,1,0,3,Hold pigeon mid-flap,ACT-217,sudden silence,SFX-182
+ZG37,2,3,33,Orbit suspended snacks,ACT-218,single tick,SFX-183
+ZG37,3,33,62,Ghost scans identical watches,ACT-219,soft hum,SFX-184
+ZG37,4,62,94,Tilt from hat to white dot,ACT-220,suspense pluck,SFX-185
+ZG37,5,94,126,Find orange glow and position umbrella,ACT-221,click,SFX-030
+ZG37,6,126,155,Resume entire square in one beat,ACT-222,splat,SFX-186
+ZG38,1,0,3,Knitting bag on posing platform,ACT-223,clack,SFX-187
+ZG38,2,3,32,Tape circles shoulder,ACT-224,zip,SFX-029
+ZG38,3,32,64,Queue of giants with pattern cards,ACT-225,murmurs,SFX-188
+ZG38,4,64,97,Yarn pile grows sleeves,ACT-226,rapid clicks,SFX-189
+ZG38,5,97,130,Duck motif swims over flex,ACT-227,quack,SFX-190
+ZG38,6,130,160,Tiny sleeve slides off needles,ACT-228,applause,SFX-023
+ZG39,1,0,3,Lettuce chariot enters,ACT-229,crowd chant,SFX-191
+ZG39,2,3,32,Snail eyes appear one at a time,ACT-230,pop,SFX-006
+ZG39,3,32,65,Split two treadmill marks,ACT-231,whistle,SFX-019
+ZG39,4,65,98,Score changes with stride,ACT-232,ticks,SFX-192
+ZG39,5,98,132,Camera drops to white mark,ACT-233,hush,SFX-064
+ZG39,6,132,165,Extreme replay of eye and bands,ACT-234,applause,SFX-023
+ZG40,1,0,3,Bench spirals into box,ACT-235,suction,SFX-193
+ZG40,2,3,32,Chalk fleck follows room,ACT-236,pop,SFX-006
+ZG40,3,32,61,Echo from tiny opening,ACT-237,beep,SFX-014
+ZG40,4,61,94,Reel in childhood sock,ACT-238,ratchet,SFX-084
+ZG40,5,94,124,Laundry avalanche exposes cord,ACT-239,rustle,SFX-108
+ZG40,6,124,155,Reverse room then pan to socks,ACT-240,switch,SFX-194
+ZG41,1,0,3,Huge shadow shrinks,ACT-241,air hiss,SFX-124
+ZG41,2,3,31,Pan from sleeves to Pip,ACT-242,pop,SFX-006
+ZG41,3,31,64,Camera peeks from plant,ACT-243,shutter,SFX-152
+ZG41,4,64,97,Track bird then flying sleeves,ACT-244,flap,SFX-168
+ZG41,5,97,131,Clay muscles form in close-up,ACT-245,pat,SFX-050
+ZG41,6,131,165,Wide statue hides Zippy at base,ACT-246,camera clicks,SFX-195
+ZG42,1,0,3,Four bodies lean in opposite directions,ACT-247,shoe skid,SFX-196
+ZG42,2,3,30,Open tiny shoebox,ACT-248,spring,SFX-136
+ZG42,3,30,60,Orbit breakfast plate,ACT-249,toast crunch,SFX-197
+ZG42,4,60,91,Pass baton without movement,ACT-250,whistle,SFX-019
+ZG42,5,91,123,Legs bolt toward tree,ACT-251,digging,SFX-198
+ZG42,6,123,155,Track ball to paw-print reveal,ACT-252,bark,SFX-199
+ZG43,1,0,3,Giant sole exits locker,ACT-253,thud,SFX-200
+ZG43,2,3,31,Walk past giant ankle,ACT-254,hinge,SFX-201
+ZG43,3,31,64,Match poster dot to headband,ACT-255,gasp,SFX-052
+ZG43,4,64,96,Fridge rolls to stage,ACT-256,wheels,SFX-202
+ZG43,5,96,129,Rotate behind spaghetti,ACT-257,hush,SFX-064
+ZG43,6,129,160,Camera zooms past ribbon to eyes,ACT-258,shutter,SFX-152
+ZG44,1,0,3,Orange bench moves across grass,ACT-259,tiny steps,SFX-203
+ZG44,2,3,31,Pike punches tickets,ACT-260,stamp,SFX-037
+ZG44,3,31,61,Pan across teaspoon pool,ACT-261,pencil roll,SFX-204
+ZG44,4,61,94,Tray arrives under spotlight,ACT-262,ping,SFX-119
+ZG44,5,94,127,Baby ant raises entire platform,ACT-263,squeak,SFX-048
+ZG44,6,127,160,Zoom into envelope photo,ACT-264,cheer,SFX-151
+ZG45,1,0,3,Moon blows silver whistle,ACT-265,tweet,SFX-205
+ZG45,2,3,31,River sends ripple back,ACT-266,wave,SFX-206
+ZG45,3,31,62,Weights drift above rooftop,ACT-267,shimmer,SFX-090
+ZG45,4,62,94,Reveal tennis nest and shrinking roof,ACT-268,breeze,SFX-207
+ZG45,5,94,129,Band reels sneaker home,ACT-269,elastic twang,SFX-208
+ZG45,6,129,160,Cloud reveals planets with mats,ACT-270,bell,SFX-170
+ZG46,1,0,3,Bean stands on podium,ACT-271,fanfare,SFX-067
+ZG46,2,3,30,Catch ball before bounce,ACT-272,snap,SFX-209
+ZG46,3,30,62,Track mail van and balloon,ACT-273,whoosh,SFX-008
+ZG46,4,62,92,Wagon judges sip drinks,ACT-274,ice clink,SFX-210
+ZG46,5,92,127,Locked shot of rolling squirrel,ACT-275,wheels,SFX-202
+ZG46,6,127,160,Slow chip dive and escape,ACT-276,bag crackle,SFX-211
+ZG47,1,0,3,Sweat returns to brow,ACT-277,reverse drip,SFX-212
+ZG47,2,3,32,Foam bar rewinds,ACT-278,tape whirr,SFX-213
+ZG47,3,32,63,Salute laundry twice,ACT-279,rewind,SFX-177
+ZG47,4,63,95,Red light pulses under elbow,ACT-280,click,SFX-030
+ZG47,5,95,125,Rebuild breakfast in reverse,ACT-281,reverse crunch,SFX-214
+ZG47,6,125,155,Blank paper rolls out,ACT-282,printer,SFX-215
+ZG48,1,0,3,Lease appears under door,ACT-283,paper slide,SFX-216
+ZG48,2,3,32,Haul frame down hallway,ACT-284,scrape,SFX-157
+ZG48,3,32,62,Mirror hand standoff,ACT-285,pancake flip,SFX-217
+ZG48,4,62,95,Pan from contract to socks,ACT-286,stamp,SFX-037
+ZG48,5,95,128,Receipt echoes first rent bill,ACT-287,printer,SFX-215
+ZG48,6,128,160,Push into thin silver crack,ACT-288,glass tick,SFX-218
+ZG49,1,0,3,Frame cranes around tiny weight,ACT-289,steel strain,SFX-219
+ZG49,2,3,35,Little girl starts stopwatch,ACT-290,click,SFX-030
+ZG49,3,35,64,Bean paws metal circle,ACT-291,scratch,SFX-220
+ZG49,4,64,97,Stage rises with mayor’s hat,ACT-292,groan,SFX-221
+ZG49,5,97,130,Cut to leaning fountain then sticker,ACT-293,peel,SFX-222
+ZG49,6,130,165,Hold label then reflect widening crack in wrench,ACT-294,tick,SFX-020
+ZG50,1,0,3,Tap from behind fractured frame,ACT-295,three taps,SFX-223
+ZG50,2,3,33,Match first weight theft to silent face,ACT-296,muffled knock,SFX-224
+ZG50,3,33,65,Align trembling palms,ACT-297,quiet breath,SFX-225
+ZG50,4,65,99,Follow flashlight into smooth latch slot,ACT-298,tool clink,SFX-226
+ZG50,5,99,133,Track fingertips and pink lever,ACT-299,decisive click,SFX-227
+ZG50,6,133,170,Hold hug then autograph and paired reflections,ACT-300,pen squeak,SFX-228

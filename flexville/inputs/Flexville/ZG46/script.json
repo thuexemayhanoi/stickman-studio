@@ -1,0 +1,61 @@
+{
+  "id": "ZG46",
+  "title": "What If My Dog Broke Every Gym Record?",
+  "lead": "Zippy",
+  "co_star": "Bean",
+  "location": "City Hall",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Bean won before we started.",
+      "action": "Bean stands on podium",
+      "sfx": "fanfare"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 30,
+      "voiceover": "The city games open at nine. At eight fifty, Bean is already standing on the podium. The officials try to lure him down with a tennis ball. He catches it before it bounces. That's the first record.",
+      "action": "Catch ball before bounce",
+      "sfx": "snap"
+    },
+    {
+      "beat": 3,
+      "start_s": 30,
+      "end_s": 62,
+      "voiceover": "In the sprint I get a perfect start. Bean spots a mail truck. Second record. In the jumping event he hears Mom opening the refrigerator three blocks away. For a moment the stadium cameras lose him behind a passing balloon.",
+      "action": "Track mail van and balloon",
+      "sfx": "whoosh"
+    },
+    {
+      "beat": 4,
+      "start_s": 62,
+      "end_s": 92,
+      "voiceover": "The carrying event is my specialty. I've been practicing with two grocery bags. Bean trots in dragging a little wagon containing the entire judging panel. They look quite comfortable. One of them has ordered a drink.",
+      "action": "Wagon judges sip drinks",
+      "sfx": "ice clink"
+    },
+    {
+      "beat": 5,
+      "start_s": 92,
+      "end_s": 127,
+      "voiceover": "There's only one chance left. I challenge him to a statue contest. No movement. No blinking if we can help it. A squirrel rolls past on a skateboard. Bean doesn't flinch. A tennis ball lands beside my foot. Neither of us moves.",
+      "action": "Locked shot of rolling squirrel",
+      "sfx": "wheels"
+    },
+    {
+      "beat": 6,
+      "start_s": 127,
+      "end_s": 160,
+      "voiceover": "Then a judge opens a bag of chips. We both dive at exactly the same moment. The judges check the slow motion. It's a tie. Bean gets half a medal. I get the other half. The squirrel gets the chips and sets a new record for getting away.",
+      "action": "Slow chip dive and escape",
+      "sfx": "bag crackle"
+    }
+  ]
+}

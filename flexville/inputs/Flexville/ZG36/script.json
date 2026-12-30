@@ -1,0 +1,61 @@
+{
+  "id": "ZG36",
+  "title": "What If Every Stretch Made My Arms a Mile Longer?",
+  "lead": "Zippy",
+  "co_star": "Mr. Pike",
+  "location": "Apartments",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "My hand just rang next door.",
+      "action": "Fingers cross courtyard",
+      "sfx": "knock"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "I'm doing a nice easy stretch by the window. My fingertips reach the curtains, pass the curtains and tap on Mr. Pike's kitchen window across the courtyard. Pike opens it and hands me a package for apartment twelve.",
+      "action": "Parcel lands on palm",
+      "sfx": "box tap"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 63,
+      "voiceover": "Before I can pull back, my arm wraps around the elevator shaft. Somebody on the third floor hangs a grocery bag on my thumb. By the fifth floor I'm carrying two newspapers and a cat wearing a tiny medical cone.",
+      "action": "Track arm around floors",
+      "sfx": "meow"
+    },
+    {
+      "beat": 4,
+      "start_s": 63,
+      "end_s": 96,
+      "voiceover": "I send my other arm out to untangle the first one. Rookie mistake. Now I've got a second delivery route covering the bakery, the park and the entire west side of Flexville. Pip starts taking orders on my phone.",
+      "action": "Second route draws on map",
+      "sfx": "order ping"
+    },
+    {
+      "beat": 5,
+      "start_s": 96,
+      "end_s": 129,
+      "voiceover": "I spot a chance to get free. I make both hands follow the same route backward. The newspapers find their doorsteps. The groceries reach the right kitchen. The cat gets off at the bakery and refuses to discuss it.",
+      "action": "Reverse deliveries in overhead shot",
+      "sfx": "swishes"
+    },
+    {
+      "beat": 6,
+      "start_s": 129,
+      "end_s": 160,
+      "voiceover": "My last stop is Pike's window. He slips a coin into my palm and shuts the glass. My arms snap gently back to normal. Pip shows me my first customer review. “Very good reach. Delivery took five minutes. Handshake lasted two miles.”",
+      "action": "Coin travels home to review",
+      "sfx": "spring"
+    }
+  ]
+}

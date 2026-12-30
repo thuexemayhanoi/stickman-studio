@@ -1,0 +1,61 @@
+{
+  "id": "ZG11",
+  "title": "What If My Dumbbells Got Stronger Than Me?",
+  "lead": "Zippy",
+  "co_star": "Dad",
+  "location": "Garage",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 155,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "Dad, the weights are lifting me!",
+      "action": "Invert the curl",
+      "sfx": "squeak"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "I walk into the garage to pick up my pink dumbbells. Two little hands shoot out of each handle and grab my wrists. Suddenly I'm looking down at the top of Dad's head. He's been hiding a bald spot.",
+      "action": "Reveal bald spot from above",
+      "sfx": "boing"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 61,
+      "voiceover": "The dumbbells put me down, compare notes and curl me again. One complains that my legs keep swinging. The other asks for a heavier human. Excuse me? I have an excellent personality. Surely that counts for something.",
+      "action": "Dumbbells compare notes",
+      "sfx": "pencil taps"
+    },
+    {
+      "beat": 4,
+      "start_s": 61,
+      "end_s": 91,
+      "voiceover": "Dad says he installed a learning chip in each weight. They've spent a year watching me train. Now they want a turn. Fine. I put on my backpack and offer to be their deluxe adjustable model.",
+      "action": "Add rucksack",
+      "sfx": "zipper"
+    },
+    {
+      "beat": 5,
+      "start_s": 91,
+      "end_s": 124,
+      "voiceover": "They lift me halfway. Something squeaks inside the bag. They freeze. One gently lowers me onto a cushion. The other unzips the front pocket, reaches past my towel and pulls out the tiny pink weight I keep on my key ring.",
+      "action": "Lift baby key ring in towel",
+      "sfx": "toy chirp"
+    },
+    {
+      "beat": 6,
+      "start_s": 124,
+      "end_s": 155,
+      "voiceover": "Both dumbbells burst into tears. They wrap the little one in my towel and rock it to sleep. Dad checks the chip settings. “Family mode.” Lovely. I ask if we can finish our workout. They hand me a bottle. Apparently tonight I'm babysitting.",
+      "action": "Rock the weight then pass bottle",
+      "sfx": "hush"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ZG17",
+  "title": "What If My Protein Shaker Hatched a Chick?",
+  "lead": "Zippy",
+  "co_star": "Bean",
+  "location": "Home",
+  "language": "en-US",
+  "format": "9:16",
+  "target_seconds": 160,
+  "timing": "Estimated. Align cuts to recorded voice and action.",
+  "scenes": [
+    {
+      "beat": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "voiceover": "My shaker just chirped.",
+      "action": "Shaker shakes itself",
+      "sfx": "chirp"
+    },
+    {
+      "beat": 2,
+      "start_s": 3,
+      "end_s": 31,
+      "voiceover": "I thought it was the little metal ball rattling around inside. Then I heard a second chirp, followed by the unmistakable sound of somebody cracking their knuckles. I set the shaker on the counter and called Bean for backup.",
+      "action": "Bean inspects lid",
+      "sfx": "knuckle crack"
+    },
+    {
+      "beat": 3,
+      "start_s": 31,
+      "end_s": 64,
+      "voiceover": "The lid lifts. A yellow chick steps out, dries itself on a napkin and flexes one wing. I flex back. Its wing gets bigger. I do a little shoulder roll. It copies me and grows to the size of a toaster.",
+      "action": "Wing flex inflates chick",
+      "sfx": "puff"
+    },
+    {
+      "beat": 4,
+      "start_s": 64,
+      "end_s": 97,
+      "voiceover": "We play a careful game of follow the leader. One stretch gets it up to the cupboards. A second stretch bumps its head against the ceiling. I decide the safest move is to sit down. It sits down on the fridge.",
+      "action": "Fridge bows into stool",
+      "sfx": "creak"
+    },
+    {
+      "beat": 5,
+      "start_s": 97,
+      "end_s": 130,
+      "voiceover": "Now I've got a personal chauffeur with feathers. It carries me around the kitchen, stopping at every reflective surface to admire its shoulders. I can't imagine where it picked up that habit. Bean has seen enough.",
+      "action": "Ride past shiny pans",
+      "sfx": "cluck"
+    },
+    {
+      "beat": 6,
+      "start_s": 130,
+      "end_s": 160,
+      "voiceover": "One sharp whistle. The giant chick puts me down and starts doing push-ups. Bean makes a mark on his clipboard. I peek over his shoulder. Under “New clients,” he's written one word. “Chicken.” Under “Payment,” there's a picture of an egg.",
+      "action": "Clipboard insert",
+      "sfx": "whistle"
+    }
+  ]
+}
