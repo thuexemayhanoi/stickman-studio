@@ -1,96 +1,33 @@
 {
  "action": "upload",
  "channel": "@kydaiphongvan",
- "files_branch": "kh-kh110-2",
- "uploaded_branches": [],
+ "files_branch": "tt-ct01",
  "items": [
   {
-   "package": {
-    "file": "KH110_master.mp4",
-    "sha256": "2d538a58fd95b837d8d1afa096f233f3f89fb78b23e99a2e8955f740b07a9528",
-    "sealed": "KMHeP4KVezzv/BPcQ1BODUGMGth1WnI4mw3a+x9frhiG6rj84eNwMtsapMPjWraFc30v/X2cJHVyGP4EdZee1pLPajtUED5ko5d4dZDeSkqrOMas5jkp0UwFisbP/bQbugPqC9kgyq8vCVYU",
-    "parts": [
-     "KH110.p0",
-     "KH110.p1"
-    ]
-   },
-   "title": "Hai con Tốt phá cung vua: Hồ Vinh Hoa vs Từ Thiên Hồng 1991 | Nghệ thuật cờ tướng",
-   "description": "Ván cờ tướng có thật: Hồ Vinh Hoa (Đỏ) gặp Từ Thiên Hồng (Đen). Cúp Ngũ Dương lần 11 năm 1991, 12/1/1991. Kết quả: Đỏ thắng sau 46 hiệp.\nHồ Vinh Hoa mất cả Pháo lẫn Mã, nhưng hai con Tốt đi bộ từ nhà vào tận cung vua Đen mới là quân kết thúc ván đấu.\n\nĐỏ: Hồ Vinh Hoa (胡荣华, Thượng Hải). Đen: Từ Thiên Hồng (徐天红, Giang Tô). Khai cuộc: Pháo đầu đối Bình Phong Mã, Pháo biên.\n\nBối cảnh:\n- Ván đấu ngày 12 tháng 1 năm 1991. (nguồn: kho kỳ phổ trên GitHub)\n- Hồ Vinh Hoa vô địch cá nhân toàn quốc lần đầu năm 1960; từ 1960 đến 1979 ông giành 10 chức vô địch cá nhân liên tiếp. (nguồn: zh.wikipedia.org)\n- Hồ Vinh Hoa vô địch cá nhân toàn quốc lần cuối năm 2000, lúc 55 tuổi. (nguồn: wxf-xiangqi.org)\n- Từ Thiên Hồng vô địch cá nhân toàn quốc năm 1989. (nguồn: zh.wikipedia.org)\n- Từ Thiên Hồng vô địch thế giới năm 1993. (nguồn: zh.wikipedia.org)\n\nMục lục:\n0:00 Ván cờ có thật\n0:28 Pháo đầu mở trận\n1:17 Pháo Đỏ lên bờ\n2:04 Mã Đỏ cướp Tốt\n3:12 Xe Đen vượt sông\n4:06 Pháo Đen về đáy\n4:50 Hai Tốt Đỏ sánh vai\n5:37 Đổi Pháo lấy đường\n6:34 Pháo Đen sẩy chân\n7:19 Sáu quân đổi mạng\n8:46 Anh lính lên đường\n9:39 Vua Đỏ bị gõ cửa\n10:28 Hai cuộc chạy đua\n12:00 Bẻ cánh cửa đầu\n13:24 Lính thứ hai tới\n13:53 Tốt vào giữa cung\n14:49 Quét sạch sân nhà\n\nNguồn và cách làm:\n- Từng nước, điểm dừng và kết quả được đối chiếu ở 2 kho kỳ phổ: dpxq.com, wxf-xiangqi.org. Không loại trừ khả năng các kho cùng một gốc xa.\n- Máy cờ Fairy-Stockfish NNUE chấm lại sau ván. Biến viền xanh là phương án của máy, không phải nước của ván thật.\n- Lời bình do kênh tự viết, giọng đọc tổng hợp (TTS). Video không dùng ảnh, giọng hay lời của các kỳ thủ.\n\nQuý vị đã bao giờ thắng nhờ một con Tốt chưa? Hãy kể ở phần bình luận nhé!\nĐăng ký kênh Kỳ Đài Phong Vân: https://www.youtube.com/@kydaiphongvan\n\n#CờTướng #HồVinhHoa #TừThiênHồng #Xiangqi",
-   "category": "20",
-   "publishAt": "2027-01-26T21:30:00+07:00",
+   "clip": "CT01.mp4",
+   "thumbnail": "CT01.jpg",
+   "title": "Cả thành phố cấm đi lùi! Luật cờ tướng của quân Tốt | Tiểu Tốt Giang Hồ Tập 1 #Shorts",
+   "description": "Túi bạc rơi ngay sau gót chân, mà Tốt cờ tướng thì chỉ có tiến, không được lùi. Đúng hôm đó, quan đọc nhầm lệnh, cấm cả thành phố đi lùi. Ai sẽ là người mắc kẹt đầu tiên?\n\nTiểu Tốt Giang Hồ là loạt hoạt hình 3D hài cổ trang, mỗi tập một luật cờ tướng gây chuyện dở khóc dở cười ở Thành Phố Cờ Tướng. Tập 1: Cả thành phố cấm đi lùi.\n\nBấm Đăng ký kênh Kỳ Đài Phong Vân để xem tập mới lúc 17 giờ mỗi ngày: https://www.youtube.com/@kydaiphongvan\n\nHình dựng bằng đồ họa 3D, giọng đọc tổng hợp bằng AI. Nhạc và tiếng động nguyên bản.\n\n#cotuong #hoathinh3d #tieutotgiangho",
+   "category": "1",
+   "publishAt": "2027-01-01T17:00:00+07:00",
    "tags": [
-    "cờ tướng tàn cuộc",
-    "kỳ tiên hồ vinh hoa",
-    "đơn đề mã",
-    "pháo đầu",
-    "cờ tướng hay",
-    "hồ vinh hoa vs từ thiên hồng",
-    "hồ vinh hoa",
-    "từ thiên hồng",
-    "cờ tướng hồ vinh hoa",
-    "cờ tướng từ thiên hồng",
-    "胡荣华",
-    "徐天红",
     "cờ tướng",
-    "ván cờ tướng hay",
-    "cờ tướng đỉnh cao",
-    "bình luận cờ tướng",
-    "phân tích ván cờ tướng",
-    "kỳ phổ cờ tướng",
-    "cao thủ cờ tướng",
-    "kỳ đài phong vân",
-    "xiangqi",
-    "chinese chess",
-    "co tuong",
-    "ho vinh hoa",
-    "tu thien hong"
-   ],
-   "language": "vi",
-   "thumbnail": "KH110.jpg"
-  },
-  {
-   "package": {
-    "file": "KH131_master.mp4",
-    "sha256": "93ba677880f0bd99e6cc6636448fc4c2af8b32f1a6fbe0db08e53418e0e97ef4",
-    "sealed": "5L2mGwGJ36fjUGDhUSOOEA7hHh7sqvm0H/ccoyX7WV7V3+vqaSrldRSdl8F6lC5FnPbnUSU5FHFxXn17J+L4lu6Oc6IaV306k4c7TnR8YB/sU22wEYIe69jMkGtFuJAbJ748DHY+x3sMMx51",
-    "parts": [
-     "KH131.p0",
-     "KH131.p1"
-    ]
-   },
-   "title": "Song Pháo chồng nòng: Hồ Vinh Hoa vs Lữ Khâm 1996 | Nghệ thuật cờ tướng",
-   "description": "Ván cờ tướng có thật: Hồ Vinh Hoa (Đỏ) gặp Lữ Khâm (Đen). Giải đồng đội toàn quốc 1996, 22/5/1996. Kết quả: Đỏ thắng sau 43 hiệp.\nTừ hiệp 22 trên bàn không còn chiếc Xe nào, và Hồ Vinh Hoa dùng hai khẩu Pháo chồng nòng trước ngai để phá thành của Lữ Khâm.\n\nĐỏ: Hồ Vinh Hoa (胡荣华, Thượng Hải). Đen: Lữ Khâm (吕钦, Quảng Đông). Khai cuộc: Phi Tượng đối Quá Cung Pháo.\n\nBối cảnh:\n- Ván đấu ngày 22 tháng 5 năm 1996. (nguồn: kho kỳ phổ trên GitHub)\n- Hồ Vinh Hoa vô địch cá nhân toàn quốc lần đầu năm 1960; từ 1960 đến 1979 ông giành 10 chức vô địch cá nhân liên tiếp. (nguồn: zh.wikipedia.org)\n- Hồ Vinh Hoa vô địch cá nhân toàn quốc lần cuối năm 2000, lúc 55 tuổi. (nguồn: wxf-xiangqi.org)\n- Lữ Khâm vô địch cá nhân toàn quốc các năm 1986, 1988, 1999, 2003 và 2004. (nguồn: zh.wikipedia.org)\n- Lữ Khâm vô địch thế giới các năm 1990, 1995, 1997, 2001 và 2005. (nguồn: zh.wikipedia.org)\n\nMục lục:\n0:00 Ván cờ có thật\n0:28 Voi bước ra trước\n1:27 Đôi Xe đầu ngã\n2:19 Mã Đen lên đường\n3:33 Ngựa Đen ham lúa\n4:40 Xe Đỏ vào chợ\n5:59 Một bước lên sông\n7:28 Hai Xe cuối cùng\n8:09 Bốn ngựa bốn súng\n9:29 Vua Đen rời ghế\n10:17 Voi Đỏ mở đường\n11:21 Kê súng bắt ngựa\n12:55 Người hầu ngã xuống\n13:24 Pháo đuổi quanh nhà\n14:11 Khẩu Pháo thứ hai\n15:06 Hai nòng chồng nhau\n\nNguồn và cách làm:\n- Từng nước, điểm dừng và kết quả được đối chiếu ở 2 kho kỳ phổ: dpxq.com, wxf-xiangqi.org. Không loại trừ khả năng các kho cùng một gốc xa.\n- Máy cờ Fairy-Stockfish NNUE chấm lại sau ván. Biến viền xanh là phương án của máy, không phải nước của ván thật.\n- Lời bình do kênh tự viết, giọng đọc tổng hợp (TTS). Video không dùng ảnh, giọng hay lời của các kỳ thủ.\n\nKhông còn Xe, quý vị tin Mã hơn hay tin Pháo hơn? Hãy viết ở phần bình luận nhé!\nĐăng ký kênh Kỳ Đài Phong Vân: https://www.youtube.com/@kydaiphongvan\n\n#CờTướng #HồVinhHoa #LữKhâm #Xiangqi",
-   "category": "20",
-   "publishAt": "2027-01-27T21:30:00+07:00",
-   "tags": [
-    "cờ tướng danh thủ",
-    "hồ vinh hoa vs lữ khâm",
-    "kỳ tiên hồ vinh hoa",
-    "phản cung mã",
-    "phi tượng cục",
+    "luật cờ tướng",
+    "quân tốt cờ tướng",
+    "cách chơi cờ tướng",
+    "học cờ tướng",
+    "cờ tướng cơ bản",
+    "cờ tướng giải trí",
     "cờ tướng hay",
-    "hồ vinh hoa",
-    "lữ khâm",
-    "cờ tướng hồ vinh hoa",
-    "cờ tướng lữ khâm",
-    "胡荣华",
-    "吕钦",
-    "cờ tướng",
-    "ván cờ tướng hay",
-    "cờ tướng đỉnh cao",
-    "bình luận cờ tướng",
-    "phân tích ván cờ tướng",
-    "kỳ phổ cờ tướng",
-    "cao thủ cờ tướng",
-    "kỳ đài phong vân",
-    "xiangqi",
-    "chinese chess",
+    "hoạt hình cờ tướng",
+    "tiểu tốt giang hồ",
+    "hoạt hình 3d",
+    "hoạt hình hài",
+    "phim hài cổ trang",
     "co tuong",
-    "ho vinh hoa",
-    "lu kham"
+    "xiangqi"
    ],
-   "language": "vi",
-   "thumbnail": "KH131.jpg"
+   "language": "vi"
   }
  ]
 }
