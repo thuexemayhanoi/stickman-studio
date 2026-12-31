@@ -1,34 +1,78 @@
 {
  "action": "upload",
  "channel": "@kydaiphongvan",
- "files_branch": "kh-kh061-2",
+ "files_branch": "kh-kh027-2",
  "items": [
   {
    "package": {
-    "file": "KH061_master.mp4",
-    "sha256": "1e7af32db98686a15dcd583eabd17a07f0b672667a71ccd39f9df527d822ac35",
-    "sealed": "6R8fFkVnw4aaXM+n3UAxH/vcOFj/JvWsa9vbbfufR1GecIDym0a9O0GB47ZyTh9tKKy7JXsDxGeAFA6D13kgUcQUq9tUHEAxEzD/955tksxdanvg7S6Ibn/Dk7WszLxmUXFmlq3yUdAl4ylO",
+    "file": "KH027_master.mp4",
+    "sha256": "463872bd5b5e02948f19917bcb758e3c324b54a915fa09b161cc87bbcfdbeb31",
+    "sealed": "j6v1ElbUf5w+xDXQrJKU06UPsaqx86qGgnD1bZag9BXF5PtDBUZjXvlvy+Cp5tzf/fPiS4TrSXESp7+IIQrI1R1S73SAbWSrCBPU+8SgJ3lQ9IuTK3u7UWYBsAsPaPHWdVJyObVGARHj9wSV",
     "parts": [
-     "KH061.p0",
-     "KH061.p1"
+     "KH027.p0",
+     "KH027.p1"
     ]
    },
-   "title": "Không Xe vẫn bắt vua: Hồ Vinh Hoa vs Dương Quan Lân 1981 | Nghệ thuật cờ tướng",
-   "description": "Ván cờ tướng có thật: Hồ Vinh Hoa (Đỏ) gặp Dương Quan Lân (Đen). Cúp Ngũ Dương lần 2, đấu cuối năm 1981, 28/12/1981. Kết quả: Đỏ thắng sau 54 hiệp.\nCả bốn chiếc Xe đều nằm xuống giữa trận, Hồ Vinh Hoa mất hết Sĩ mà vẫn dùng một Mã, hai Pháo và một con Tốt vây kín cung Dương Quan Lân.\n\nĐỏ: Hồ Vinh Hoa (胡荣华, Thượng Hải). Đen: Dương Quan Lân (杨官璘, Quảng Đông). Khai cuộc: Tiên nhân chỉ lộ đối Tốt để Pháo.\n\nBối cảnh:\n- Ván đấu ngày 28 tháng 12 năm 1981. (nguồn: kho kỳ phổ trên GitHub)\n- Hồ Vinh Hoa vô địch cá nhân toàn quốc lần đầu năm 1960; từ 1960 đến 1979 ông giành 10 chức vô địch cá nhân liên tiếp. (nguồn: zh.wikipedia.org)\n- Hồ Vinh Hoa vô địch cá nhân toàn quốc lần cuối năm 2000, lúc 55 tuổi. (nguồn: wxf-xiangqi.org)\n- Dương Quan Lân vô địch cá nhân toàn quốc các năm 1956, 1957 và 1959. (nguồn: zh.wikipedia.org)\n- Cuối năm 1981, Hồ Vinh Hoa thắng Liễu Đại Hoa và giành Cúp Ngũ Dương lần thứ hai. (nguồn: wxf-xiangqi.org)\n\nMục lục:\n0:00 Ván cờ có thật\n0:29 Tốt dò đường\n1:32 Mở lộ hai cánh\n2:20 Đổi Xe đáy sâu\n3:45 Pháo Đỏ vào vườn\n5:07 Hai bên nhặt Tốt\n6:06 Ngựa Đỏ quay về\n7:17 Bốn quân ngã xuống\n8:26 Pháo Đen gõ đáy\n9:52 Song Mã kẹp cung\n11:17 Pháo chém Sĩ giữa\n12:10 Vòng chiếu ngựa Đen\n12:41 Bước hụt của Đen\n13:38 Song Pháo khóa vua\n14:33 Người lính cuối cùng\n\nNguồn và cách làm:\n- Từng nước, điểm dừng và kết quả được đối chiếu ở 2 kho kỳ phổ: dpxq.com, wxf-xiangqi.org. Không loại trừ khả năng các kho cùng một gốc xa.\n- Máy cờ Fairy-Stockfish NNUE chấm lại sau ván. Biến viền xanh là phương án của máy, không phải nước của ván thật.\n- Lời bình do kênh tự viết, giọng đọc tổng hợp (TTS). Video không dùng ảnh, giọng hay lời của các kỳ thủ.\n\nTheo quý vị, trận này công đầu thuộc về Pháo, Mã hay con Tốt? Hãy viết ở phần bình luận nhé!\nĐăng ký kênh Kỳ Đài Phong Vân: https://www.youtube.com/@kydaiphongvan\n\n#CờTướng #HồVinhHoa #DươngQuanLân #Xiangqi",
+   "title": "Đòn Sĩ làm ngòi Pháo: Triệu Quốc Vinh vs Hồ Vinh Hoa 1989 | Nghệ thuật cờ tướng",
+   "description": "Ván cờ tướng có thật: Triệu Quốc Vinh (Đỏ) gặp Hồ Vinh Hoa (Đen). Giải cá nhân toàn quốc 1989, 12/10/1989. Kết quả: Đỏ thắng sau 37 hiệp.\nTriệu Quốc Vinh giấu một khẩu Pháo ở cửa hông, rồi dùng chính chiếc Sĩ của mình làm ngòi nổ để hạ Hồ Vinh Hoa.\n\nĐỏ: Triệu Quốc Vinh (赵国荣, Hắc Long Giang). Đen: Hồ Vinh Hoa (胡荣华, Thượng Hải). Khai cuộc: Tiên nhân chỉ lộ đối Tốt để Pháo.\n\nBối cảnh:\n- Ván đấu ngày 12 tháng 10 năm 1989. (nguồn: kho kỳ phổ trên GitHub)\n- Triệu Quốc Vinh vô địch cá nhân toàn quốc các năm 1990, 1992, 1995 và 2008. (nguồn: zh.wikipedia.org)\n- Triệu Quốc Vinh vô địch thế giới năm 1991. (nguồn: zh.wikipedia.org)\n- Hồ Vinh Hoa vô địch cá nhân toàn quốc lần đầu năm 1960; từ 1960 đến 1979 ông giành 10 chức vô địch cá nhân liên tiếp. (nguồn: zh.wikipedia.org)\n- Hồ Vinh Hoa vô địch cá nhân toàn quốc lần cuối năm 2000, lúc 55 tuổi. (nguồn: wxf-xiangqi.org)\n\nMục lục:\n0:00 Ván cờ có thật\n0:29 Tốt dò đường\n1:32 Xe Đen vào giữa\n2:10 Ngựa Đỏ lên đồi\n3:31 Mỗi bên một miếng\n4:44 Đổi Xe trước cung\n5:41 Pháo Đỏ khóa trung lộ\n6:51 Bốn quân ngã liền\n8:39 Đất trống sau bão\n10:43 Xe Đỏ gõ hai cửa\n11:49 Nhổ con Tốt sông\n12:17 Một nước Tượng lạc\n13:09 Trở lại chỗ cũ\n13:41 Chiếc Sĩ châm ngòi\n14:45 Rút củi giữa cung\n\nNguồn và cách làm:\n- Từng nước, điểm dừng và kết quả được đối chiếu ở 2 kho kỳ phổ: dpxq.com, wxf-xiangqi.org. Không loại trừ khả năng các kho cùng một gốc xa.\n- Máy cờ Fairy-Stockfish NNUE chấm lại sau ván. Biến viền xanh là phương án của máy, không phải nước của ván thật.\n- Lời bình do kênh tự viết, giọng đọc tổng hợp (TTS). Video không dùng ảnh, giọng hay lời của các kỳ thủ.\n\nNếu cầm quân Đen ở hiệp 29, quý vị đi Tượng, đi Xe hay đi Mã? Hãy viết ở phần bình luận nhé!\nĐăng ký kênh Kỳ Đài Phong Vân: https://www.youtube.com/@kydaiphongvan\n\n#CờTướng #TriệuQuốcVinh #HồVinhHoa #Xiangqi",
    "category": "20",
-   "publishAt": "2027-01-13T21:30:00+07:00",
+   "publishAt": "2027-01-15T21:30:00+07:00",
    "tags": [
-    "cờ tướng hay",
-    "hồ vinh hoa vs dương quan lân",
+    "cờ tướng tàn cuộc",
+    "triệu quốc vinh vs hồ vinh hoa",
     "kỳ tiên hồ vinh hoa",
-    "kỳ ma dương quan lân",
     "tiên nhân chỉ lộ",
+    "cờ tướng hay",
+    "triệu quốc vinh",
     "hồ vinh hoa",
-    "dương quan lân",
+    "cờ tướng triệu quốc vinh",
     "cờ tướng hồ vinh hoa",
-    "cờ tướng dương quan lân",
+    "赵国荣",
     "胡荣华",
-    "杨官璘",
+    "cờ tướng",
+    "ván cờ tướng hay",
+    "cờ tướng đỉnh cao",
+    "bình luận cờ tướng",
+    "phân tích ván cờ tướng",
+    "kỳ phổ cờ tướng",
+    "cao thủ cờ tướng",
+    "kỳ đài phong vân",
+    "xiangqi",
+    "chinese chess",
+    "co tuong",
+    "trieu quoc vinh",
+    "ho vinh hoa"
+   ],
+   "language": "vi",
+   "thumbnail": "KH027.jpg"
+  },
+  {
+   "package": {
+    "file": "KH055_master.mp4",
+    "sha256": "ab003a7cf419e20c776bb40d09a0298272fc04d83ff2ab58fda7da8c46fbb2f7",
+    "sealed": "3Is80/g+zABuAUMLylNWsK1Mrfig8giCkpAvw9qGkXbI/RAXgqrKc8m37ycnClI9pOwm/SrXvoMeS8Jcfsmtx+3HeKEAhRfenENzB53ID1Z1hEhtnykoov7dsEuB3P3cI/fokQRla2Qhbyo3",
+    "parts": [
+     "KH055.p0",
+     "KH055.p1"
+    ]
+   },
+   "title": "Phế Mã ở hiệp 22: Hồ Vinh Hoa vs Triệu Quốc Vinh, Cúp Ngân Lệ 1992 | Nghệ thuật cờ tướng",
+   "description": "Ván cờ tướng có thật: Hồ Vinh Hoa (Đỏ) gặp Triệu Quốc Vinh (Đen). Cúp Ngân Lệ lần 3 năm 1992, 6/5/1992. Kết quả: Đỏ thắng sau 39 hiệp.\nBa năm sau trận thua, Hồ Vinh Hoa để mặc một con Mã ngã xuống bên bờ sông, cho con Mã còn lại xông vào cung Triệu Quốc Vinh.\n\nĐỏ: Hồ Vinh Hoa (胡荣华, Thượng Hải). Đen: Triệu Quốc Vinh (赵国荣, Hắc Long Giang). Khai cuộc: Pháo đầu đối Bình Phong Mã.\n\nBối cảnh:\n- Ván đấu ngày 6 tháng 5 năm 1992. (nguồn: kho kỳ phổ trên GitHub)\n- Hồ Vinh Hoa vô địch cá nhân toàn quốc lần đầu năm 1960; từ 1960 đến 1979 ông giành 10 chức vô địch cá nhân liên tiếp. (nguồn: zh.wikipedia.org)\n- Hồ Vinh Hoa vô địch cá nhân toàn quốc lần cuối năm 2000, lúc 55 tuổi. (nguồn: wxf-xiangqi.org)\n- Triệu Quốc Vinh vô địch cá nhân toàn quốc các năm 1990, 1992, 1995 và 2008. (nguồn: zh.wikipedia.org)\n- Triệu Quốc Vinh vô địch thế giới năm 1991. (nguồn: zh.wikipedia.org)\n\nMục lục:\n0:00 Ván cờ có thật\n0:29 Pháo đầu mở trận\n1:33 Pháo Đen qua sông\n2:55 Bỏ Tốt mở đường\n4:05 Đổi Xe đáy sâu\n5:20 Pháo Đỏ đổi cánh\n6:09 Xe Đen chặn sông\n6:54 Ngựa Đỏ vượt sông\n8:20 Để mặc ngựa ngã\n9:43 Pháo Đỏ khóa lộ\n10:30 Xe Đỏ vào vườn\n11:44 Vây từ bốn phía\n12:45 Người lính rẽ ngang\n13:59 Tốt vào cung\n15:06 Thu kiếm vào vỏ\n\nNguồn và cách làm:\n- Từng nước, điểm dừng và kết quả được đối chiếu ở 2 kho kỳ phổ: dpxq.com, wxf-xiangqi.org. Không loại trừ khả năng các kho cùng một gốc xa.\n- Máy cờ Fairy-Stockfish NNUE chấm lại sau ván. Biến viền xanh là phương án của máy, không phải nước của ván thật.\n- Lời bình do kênh tự viết, giọng đọc tổng hợp (TTS). Video không dùng ảnh, giọng hay lời của các kỳ thủ.\n\nNếu cầm quân Đỏ ở hiệp 22, quý vị cứu Mã hay phế Mã? Hãy viết ở phần bình luận nhé!\nĐăng ký kênh Kỳ Đài Phong Vân: https://www.youtube.com/@kydaiphongvan\n\n#CờTướng #HồVinhHoa #TriệuQuốcVinh #Xiangqi",
+   "category": "20",
+   "publishAt": "2027-01-16T21:30:00+07:00",
+   "tags": [
+    "cờ tướng pháo đầu phá bình phong mã",
+    "hồ vinh hoa vs triệu quốc vinh",
+    "kỳ tiên hồ vinh hoa",
+    "bình phong mã",
+    "pháo đầu",
+    "cờ tướng hay",
+    "hồ vinh hoa",
+    "triệu quốc vinh",
+    "cờ tướng hồ vinh hoa",
+    "cờ tướng triệu quốc vinh",
+    "胡荣华",
+    "赵国荣",
     "cờ tướng",
     "ván cờ tướng hay",
     "cờ tướng đỉnh cao",
@@ -41,55 +85,10 @@
     "chinese chess",
     "co tuong",
     "ho vinh hoa",
-    "duong quan lan"
+    "trieu quoc vinh"
    ],
    "language": "vi",
-   "thumbnail": "KH061.jpg"
-  },
-  {
-   "package": {
-    "file": "KH012_master.mp4",
-    "sha256": "22268b66c8ed1e06f79e2a36bd05fb9e6870818802ec5a05ae857aad08b1fa78",
-    "sealed": "yZaxc05m6c2WhvHKnHdew54cpbwToNPeviem4L1NxTTVETmMKwFlgbZOvBi6/CZQcER58dR89qj5ux1vjJjaqdMnOnzPjOOE1WXoWBr7NmMXRGSCrkDIwdGZCU5T/qqfuzaau+klhQ/vU+Mo",
-    "parts": [
-     "KH012.p0",
-     "KH012.p1"
-    ]
-   },
-   "title": "Phế Xe chiếu hết ở hiệp 38: Từ Thiên Hồng vs Lý Lai Quần 1990 | Nghệ thuật cờ tướng",
-   "description": "Ván cờ tướng có thật: Từ Thiên Hồng (Đỏ) gặp Lý Lai Quần (Đen). Cúp Ngũ Dương lần 10 năm 1990, 4/1/1990. Kết quả: Đỏ thắng sau 38 hiệp.\nTừ Thiên Hồng để mặc cho Lý Lai Quần chém mất một chiếc Xe, rồi dùng Mã, Xe và khẩu Pháo đáy chiếu hết trong năm hiệp.\n\nĐỏ: Từ Thiên Hồng (徐天红, Giang Tô). Đen: Lý Lai Quần (李来群, Hà Bắc). Khai cuộc: Pháo đầu đối Bình Phong Mã.\n\nBối cảnh:\n- Ván đấu ngày 4 tháng 1 năm 1990. (nguồn: kho kỳ phổ trên GitHub)\n- Từ Thiên Hồng vô địch cá nhân toàn quốc năm 1989. (nguồn: zh.wikipedia.org)\n- Từ Thiên Hồng vô địch thế giới năm 1993. (nguồn: zh.wikipedia.org)\n- Lý Lai Quần thắng 8 ván, hòa 5 ván và vô địch cá nhân toàn quốc năm 1982, Hồ Vinh Hoa đứng thứ hai. (nguồn: wxf-xiangqi.org)\n- Cúp Ngũ Dương lần thứ tư tổ chức tháng 1 năm 1984, có Hồ Vinh Hoa, Dương Quan Lân, Liễu Đại Hoa và Lý Lai Quần; Lý Lai Quần vô địch. (nguồn: ourgame.com)\n\nMục lục:\n0:00 Ván cờ có thật\n0:29 Tân vương ra trận\n1:28 Xe hai bên mở mắt\n2:28 Ngựa Đen ăn biên\n3:08 Hai Xe vào hàng ngang\n4:19 Pháo Đỏ dò cung\n5:28 Một Tốt đổi giông bão\n6:55 Pháo Đen cướp Sĩ\n8:08 Xe Đen tham mồi\n9:05 Khẩu Pháo ham chơi\n10:07 Tiếng nổ trung lộ\n11:23 Sĩ Đen rời giữa\n12:16 Xe Đỏ áp sát\n13:13 Bỏ Xe lấy vua\n14:19 Đòn cuối trong cung\n\nNguồn và cách làm:\n- Từng nước, điểm dừng và kết quả được đối chiếu ở 2 kho kỳ phổ: dpxq.com, wxf-xiangqi.org. Không loại trừ khả năng các kho cùng một gốc xa.\n- Máy cờ Fairy-Stockfish NNUE chấm lại sau ván. Biến viền xanh là phương án của máy, không phải nước của ván thật.\n- Lời bình do kênh tự viết, giọng đọc tổng hợp (TTS). Video không dùng ảnh, giọng hay lời của các kỳ thủ.\n\nNếu cầm quân Đỏ ở hiệp 33, quý vị có dám bỏ Xe không? Hãy viết ở phần bình luận nhé!\nĐăng ký kênh Kỳ Đài Phong Vân: https://www.youtube.com/@kydaiphongvan\n\n#CờTướng #TừThiênHồng #LýLaiQuần #Xiangqi",
-   "category": "20",
-   "publishAt": "2027-01-14T21:30:00+07:00",
-   "tags": [
-    "phế xe",
-    "lý lai quần và từ thiên hồng",
-    "kỳ thánh lý lai quần",
-    "bình phong mã",
-    "pháo đầu",
-    "cờ tướng hay",
-    "từ thiên hồng vs lý lai quần",
-    "từ thiên hồng",
-    "lý lai quần",
-    "cờ tướng từ thiên hồng",
-    "cờ tướng lý lai quần",
-    "徐天红",
-    "李来群",
-    "cờ tướng",
-    "ván cờ tướng hay",
-    "cờ tướng đỉnh cao",
-    "bình luận cờ tướng",
-    "phân tích ván cờ tướng",
-    "kỳ phổ cờ tướng",
-    "cao thủ cờ tướng",
-    "kỳ đài phong vân",
-    "xiangqi",
-    "chinese chess",
-    "co tuong",
-    "tu thien hong",
-    "ly lai quan"
-   ],
-   "language": "vi",
-   "thumbnail": "KH012.jpg"
+   "thumbnail": "KH055.jpg"
   }
  ]
 }
