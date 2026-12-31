@@ -31,6 +31,19 @@ jobs:
           YT_CODE: ${{ secrets.YT_CODE }}
           YT_CODE_BONGDA: ${{ secrets.YT_CODE_BONGDA }}
         run: python3 yt_test/upload.py
+      - name: Remove the temporary branches of films that are already uploaded
+        if: success()
+        run: |
+          python3 - <<'PY' > /tmp/done
+          import json, re
+          r = json.load(open('yt_test/request.json'))
+          names = [r.get('files_branch', ''), *r.get('uploaded_branches', [])] if r.get('action') == 'upload' else []
+          print('\n'.join(b for b in names if re.fullmatch(r'kh-kh[0-9]+-[0-9]+', b)))
+          PY
+          while read -r B; do
+            test -n "$B" || continue
+            git push -q origin --delete "refs/heads/$B" && echo "Removed $B" || echo "::warning::Could not remove $B"
+          done < /tmp/done
       - name: Hand over the encrypted inventory
         if: hashFiles('yt_test/inventory.enc') != ''
         uses: actions/upload-artifact@v4
