@@ -1,33 +1,197 @@
 {
  "action": "upload",
- "channel": "@kydaiphongvan",
- "files_branch": "tt-ct06",
+ "channel": "@u09lab",
+ "files_branch": "mns-tam-2",
  "items": [
   {
-   "clip": "CT06.mp4",
-   "thumbnail": "CT06.jpg",
-   "title": "Tượng đứng khóc nhìn người yêu lấy chồng bên kia sông! | Tiểu Tốt Giang Hồ Tập 6 #Shorts",
-   "description": "Tượng cờ tướng không bao giờ được qua sông. Nên khi thiệp cưới của người yêu bay sang từ bờ bên kia, anh Tượng to nhất Kỳ Quốc chỉ biết đứng khóc. Khoan, nhưng mà tên chú rể trên thiệp là ai?\n\nTiểu Tốt Giang Hồ là loạt hoạt hình 3D hài cổ trang, mỗi tập một luật cờ tướng gây chuyện dở khóc dở cười ở Thành Phố Cờ Tướng. Tập 6: Tượng nhìn người yêu lấy chồng.\n\nBấm Đăng ký kênh Kỳ Đài Phong Vân để xem tập mới lúc 17 giờ mỗi ngày: https://www.youtube.com/@kydaiphongvan\n\nHình dựng bằng đồ họa 3D, giọng đọc tổng hợp bằng AI. Nhạc và tiếng động nguyên bản.\n\n#cotuong #hoathinh3d #tieutotgiangho",
-   "category": "1",
-   "publishAt": "2027-01-06T17:00:00+07:00",
+   "package": {
+    "file": "mnc-040.mp4",
+    "sha256": "ca4c8735bdee92924a81c3676b3608804d1bfde30c5edd7faaeee1beb0f65c1b",
+    "sealed": "bwlCChaL/a2xVjHBArMTyjyMU6eGlVoOI3JoqunEXHxFfk/J99Ujk1JqwETg+mSPTPXHs7QgGcX/eypprp04ucUoKNdZSy2pVAJeXQDgFxZ51jLmjL7oHas7/jqflpMU3uyvGfiVbhKyeRBR",
+    "parts": [
+     "mnc-040.p0"
+    ]
+   },
+   "title": "Nhìn Qua Ống Nhòm, Con Kiến To Bằng Con Voi | Thu Hà",
+   "description": "Nhìn qua ống nhòm này, vật gì cũng to gấp mười. Cầm ngược thì mọi thứ nhỏ lại, mà ống nhòm lại hay tự lật.\n\nThu Hà đi tìm kẹp tóc, soi trúng một đàn kiến. Rồi chính cô bị thu nhỏ, và lần đầu nghe được các bạn kiến nói gì về dấu giày trên tổ của mình.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Gươm Chém Đứt Núi… Nhưng Phải Xin Lỗi Quả Núi.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #kienkhonglo",
    "tags": [
-    "cờ tướng",
-    "luật cờ tướng",
-    "quân tượng cờ tướng",
-    "tượng không qua sông",
-    "cách chơi cờ tướng",
-    "học cờ tướng",
-    "cờ tướng cơ bản",
-    "cờ tướng giải trí",
-    "hoạt hình cờ tướng",
-    "tiểu tốt giang hồ",
-    "hoạt hình 3d",
-    "hoạt hình hài",
-    "phim hài cổ trang",
-    "co tuong",
-    "xiangqi"
+    "kiến khổng lồ",
+    "ống nhòm thần kỳ",
+    "phóng to thu nhỏ",
+    "thế giới tí hon",
+    "đàn kiến",
+    "tổ kiến",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
    ],
-   "language": "vi"
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-040.jpg",
+   "publishAt": "2027-01-02T15:45:00+07:00"
+  },
+  {
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-001/mnc-001.out.enc",
+    "file": "mnc-001.mp4",
+    "sha256": "0cb440f31f56ad7ad0389f7c7ad763c7ea4739a9bb72e11837423fe5b651223d",
+    "sealed": "R1MWdeNUqXsvZlB8zzeVivemcaXTCnlNOuVmpC2+UnfdsVSs/9a0RqEdDia2NQJkuOj7T43ddCASOmP7ZS0lw/EjEzjp7gxdudP7Um82qIgG9xz/+XklbEXU2dKK55ItEWhgfMw9g/EPgMVH"
+   },
+   "title": "Gươm Chém Đứt Núi… Nhưng Phải Xin Lỗi Quả Núi | Thu Hà",
+   "description": "Gươm Thần Mây chém một nhát núi đứt làm đôi. Nhưng chém gì phải xin lỗi thứ đó, quên là gươm dỗi.\n\nHôm sau, quả núi đi thẳng vào phố tìm người đã chém mình. Thu Hà xin lỗi ba lần vẫn chưa được, vì cô chưa biết mình đã làm rơi cái gì trên đỉnh núi.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Dép Lào Boomerang: Ném Đâu Trúng Đó, Trừ Lần Này.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #guomthan",
+   "tags": [
+    "gươm thần",
+    "thanh gươm khổng lồ",
+    "chém núi",
+    "quả núi biết đi",
+    "bài học xin lỗi",
+    "tổ chim",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
+   ],
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-001.jpg",
+   "publishAt": "2027-01-02T17:00:00+07:00"
+  },
+  {
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-077/mnc-077.out.enc",
+    "file": "mnc-077.mp4",
+    "sha256": "68481e4d64296a770a5167fc1b50c9554ed51b81ffeb59ac206d983f20266579",
+    "sealed": "chCCJGiWcR9shVvheBqg9owE/URI9gDPh2P786qVLGgEbUvZIr1mLhmK90k28pH+SeK5CRnlOffVM47Zm5vj8gFXbkxTVSpLByCSTaYXuzNDD01y8ZTLtoNUUOXmExHq3KHQIl4p5jiCM9uH"
+   },
+   "title": "Dép Lào Boomerang: Ném Đâu Trúng Đó, Trừ Lần Này | Thu Hà",
+   "description": "Chiếc dép ném đâu trúng đó rồi tự bay về chân chủ, miễn là đi chân đất giữa trưa nắng. Giải ném dép của chợ phố, giải nhất là một năm ăn phở miễn phí.\n\nChung kết giữa Thu Hà và bà nội. Chiếc dép bay qua quả chuông rồi mất hút, và quay về lúc nửa đêm cùng một con mèo lạc.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Chiếc Rìu Mạnh Nhất… Phải Cãi Thắng Nó Mới Chém.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #deplao",
+   "tags": [
+    "dép lào",
+    "ném dép",
+    "dép boomerang",
+    "dép của bà",
+    "con mèo lạc",
+    "phở miễn phí",
+    "hài hước việt nam",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
+   ],
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-077.jpg",
+   "publishAt": "2027-01-03T15:45:00+07:00"
+  },
+  {
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-081/mnc-081.out.enc",
+    "file": "mnc-081.mp4",
+    "sha256": "7d1c6802df25c00c814eeb7b6cc0079e036cd5606ff34855e69d60626928df73",
+    "sealed": "zuFueS5+wven2wWJeE9GxkzOZ+0UUuZVpf3B8n6CXiHmwZNXNWdbxin7YBAC8pCOgYbh0Is4OXDv9akNhmy+v2+3TFCNgSrsVE/oa3XsSnXCZv5rukKc/SI2C31wKblK7pYDcjeCmgXTISbb"
+   },
+   "title": "Chiếc Rìu Mạnh Nhất… Phải Cãi Thắng Nó Mới Chém | Thu Hà",
+   "description": "Rìu Rồng chém đá đá vỡ, nhưng trước khi chém, nó đòi cãi nhau. Thu Hà chưa thắng lần nào.\n\nRồi cô bị Quái Đá kiện ra tòa vì chẻ đôi một cái ghế, và chiếc rìu tự xin làm luật sư. Cãi thắng rồi, sao anh Quái Đá vẫn buồn?\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Bắn Pháo Sáng Gọi Siêu Anh Hùng… Bà Nội Tới.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #riurong",
+   "tags": [
+    "rìu rồng",
+    "chiếc rìu biết nói",
+    "phiên tòa",
+    "luật sư",
+    "quái đá",
+    "cãi nhau",
+    "tòa án hài hước",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
+   ],
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-081.jpg",
+   "publishAt": "2027-01-03T17:00:00+07:00"
+  },
+  {
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-072/mnc-072.out.enc",
+    "file": "mnc-072.mp4",
+    "sha256": "8c85bfbbf5c4383c52e98c4792d6886e480950db946ecdebc58b3b90a4187866",
+    "sealed": "geK9U7seqvdkT1VX159mOdWxjWjO1QjJEjFv/auM5yOz2K2xv24tMjAVXxoCPHBdmJC/vs+DYInh54bIGN1MM8v59RAgxC0aLcAjpaFkXI89wXDqBU1XJ83so8qT90Pwk/D0QQJp+Xx1jGrZ"
+   },
+   "title": "Đôi Đũa Gắp Được Cả Quả Núi… Bằng Tay Trái | Thu Hà",
+   "description": "Đôi đũa gắp quả núi nhẹ như gắp đậu phụ, chỉ có điều phải dùng tay trái. Mà Thu Hà thì thuận tay phải.\n\nQuái Mì quấn kín cả phố, càng chém càng dài. Chỉ còn một cách là gắp, một sợi trước đã.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Tua Lại 10 Giây, Nói Sai Một Chữ Là Kẹt Mãi.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #mikhonglo",
+   "tags": [
+    "đôi đũa khổng lồ",
+    "quái mì",
+    "bát mì khổng lồ",
+    "gắp mì",
+    "mì khổng lồ",
+    "kiên nhẫn",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
+   ],
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-072.jpg",
+   "publishAt": "2027-01-04T17:00:00+07:00"
+  },
+  {
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-053/mnc-053.out.enc",
+    "file": "mnc-053.mp4",
+    "sha256": "30a8fb1ff2f177d89fcb34b109475bcdf7909986992a1306d0e9930dcc9c3881",
+    "sealed": "LHzv5MilHlcL6a5HyE34mL4/Nhn1V0QlV1RCOtvj1wkWnyiPVmuk/fE60n7gBWsIL9KD15OFHJG9NrpGqHJIlraw4+OMVXbvhXIXsQA8K+M4wwsQCne5/UdLfKWFdkkv/Su2f9mwUJcppyF3"
+   },
+   "title": "Tua Lại 10 Giây, Nói Sai Một Chữ Là Kẹt Mãi | Thu Hà",
+   "description": "Đồng hồ cát tua ngược mười giây, nhưng phải nói lại y như cũ. Lệch một chữ là kẹt trong vòng lặp.\n\nQuái Lặp Lại bắt cả phố diễn đi diễn lại một khoảnh khắc. Thu Hà nói đúng luật thì vòng lặp càng mượt, vậy nếu cố tình nói sai thì sao?\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Nỏ Thần Bắn Nghìn Mũi Tên… Ai Nhìn Lẫy Là Tịt.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #vonglapthoigian",
+   "tags": [
+    "vòng lặp thời gian",
+    "tua ngược thời gian",
+    "đồng hồ cát",
+    "du hành thời gian",
+    "quái lặp lại",
+    "mười giây",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
+   ],
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-053.jpg",
+   "publishAt": "2027-01-05T15:45:00+07:00"
   }
  ]
 }
