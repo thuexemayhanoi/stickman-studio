@@ -1,33 +1,133 @@
 {
  "action": "upload",
- "channel": "@kydaiphongvan",
- "files_branch": "tt-ct07",
+ "channel": "@u09lab",
  "items": [
   {
-   "clip": "CT07.mp4",
-   "thumbnail": "CT07.jpg",
-   "title": "Lính xin nghỉ ăn trưa, hai vua cùng hét! Luật lộ mặt Tướng cờ tướng | Tiểu Tốt Giang Hồ Tập 7",
-   "description": "Trong cờ tướng, hai Tướng không bao giờ được nhìn thẳng mặt nhau trên một cột trống. Mà ở giữa chỉ còn đúng một anh lính Tốt đang đói bụng. Anh mà đi ăn trưa, là loạn cả hai nước.\n\nTiểu Tốt Giang Hồ là loạt hoạt hình 3D hài cổ trang, mỗi tập một luật cờ tướng gây chuyện dở khóc dở cười ở Thành Phố Cờ Tướng. Tập 7: Hai vua suýt chạm mặt.\n\nBấm Đăng ký kênh Kỳ Đài Phong Vân để xem tập mới lúc 17 giờ mỗi ngày: https://www.youtube.com/@kydaiphongvan\n\nHình dựng bằng đồ họa 3D, giọng đọc tổng hợp bằng AI. Nhạc và tiếng động nguyên bản.\n\n#cotuong #hoathinh3d #tieutotgiangho #shorts",
-   "category": "1",
-   "publishAt": "2027-01-07T17:00:00+07:00",
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-032/mnc-032.out.enc",
+    "file": "mnc-032.mp4",
+    "sha256": "6d38a37edd3f1d9bacd645ecb8767ce57f99d3f1ec0ce965d978a796586ef29a",
+    "sealed": "TqS1tMjlKYLaZvDwsUOhAKatLy4YkbT2F2dqVGolWEvpu2VtufeDwSgl6f9jMWqrAazYPlSMxTtcqgqyTnRfUJNLgngKUYBDlwtvG617C3qsiVJLk6tyoI+sfRFfrSW7z5ZrC/xC/uFZYN3M"
+   },
+   "title": "Đại Bác To Bằng Con Thuyền… Bắn Ra Toàn Bong Bóng | Thu Hà",
+   "description": "Bong bóng của khẩu pháo này bọc được cả ngôi nhà rồi nhấc bay lên trời. Nhưng ai cười một tiếng là bong bóng vỡ.\n\nQuái Bùn Đen bò lên phố, bẩn hết hai trăm cái khăn. Thu Hà phải nhịn cười, mà cái mặt con quái thì buồn cười không chịu được.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Cả Kho Vũ Khí Kiện Tôi Ra Tòa… Vì Lấy Búa Thần Đập Cua.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #bongbong",
    "tags": [
-    "cờ tướng",
-    "luật cờ tướng",
-    "lộ mặt tướng",
-    "hai tướng đối mặt",
-    "cách chơi cờ tướng",
-    "học cờ tướng",
-    "cờ tướng cơ bản",
-    "cờ tướng giải trí",
-    "hoạt hình cờ tướng",
-    "tiểu tốt giang hồ",
-    "hoạt hình 3d",
-    "hoạt hình hài",
-    "phim hài cổ trang",
-    "co tuong",
-    "xiangqi"
+    "đại bác bong bóng",
+    "bong bóng khổng lồ",
+    "quái bùn",
+    "nhịn cười thử thách",
+    "hoa sen",
+    "vũ khí hài hước",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
    ],
-   "language": "vi"
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-032.jpg",
+   "publishAt": "2027-01-10T17:00:00+07:00"
+  },
+  {
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-061/mnc-061.out.enc",
+    "file": "mnc-061.mp4",
+    "sha256": "3c77453394a1f7199e5ac947e725de69c1716d8d84ada7d985741d8832ec198c",
+    "sealed": "ihLSrETkWta6qt0vrGYNeYG+T8nHd8qSrcs8sZvSMwG/At5op8r9eaNwS6EXcDaLCm2BFB5SaMj+JY7BIdvoAnC7bq64y+cZNw0bDE6H2NP+KZ9LxsvamWa59SPhR5EvH1DZUknlbIjAfyl8"
+   },
+   "title": "Chưởng Năm Màu… Lộ Hết Tâm Trạng Của Bạn | Thu Hà",
+   "description": "Đỏ là lửa, cam là khiên, vàng là sáng, xanh lá là chữa lành. Còn xanh dương thì Thu Hà không chịu nói.\n\nQuái Bắt Chước đánh lại y hệt mọi chiêu của cô. Chỉ có một màu nó không bắt chước được, là màu của người đang buồn thật.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Bật Cây Gậy Này Lên, Mưa Đá Rơi Ngược Lên Trời.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #ngusacchuong",
+   "tags": [
+    "ngũ sắc chưởng",
+    "chưởng năm màu",
+    "quái bắt chước",
+    "cảm xúc thật",
+    "nỗi buồn",
+    "siêu năng lực",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
+   ],
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-061.jpg",
+   "publishAt": "2027-01-08T17:00:00+07:00"
+  },
+  {
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-071/mnc-071.out.enc",
+    "file": "mnc-071.mp4",
+    "sha256": "1f121e48ac472f241c3c2dd8175af977a433e2a95517798324d8dfe9caa80255",
+    "sealed": "xsZq5wY7FOFU/twPgYiS7QFouJrwSwlYIe+f9pcdaWpRMybNq/+cDLkkuvAaQdjsBCvEqg3Zk+J1DdQWOJal1xHkiO3XPlbqZwhOa34MsGp9c9xyxnYK7JzDCGBpDwKVmA9UOJ+3i7AxXVOk"
+   },
+   "title": "Chổi Rơm Quét Bay Cả Cơn Bão, Với Một Điều Kiện | Thu Hà",
+   "description": "Cây chổi bà nội bện quét được gió cấp mười hai. Nhưng muốn quét ngoài đường thì phải quét sạch nhà mình trước đã.\n\nBão Rác cuốn vỏ chai, túi bóng của cả vùng thành một con quái khổng lồ. Thu Hà vác chổi ra quét, và không có gì xảy ra cả.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Đại Bác To Bằng Con Thuyền… Bắn Ra Toàn Bong Bóng.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #baovemoitruong",
+   "tags": [
+    "chổi rơm",
+    "chổi thần",
+    "quét bão",
+    "bão rác",
+    "bảo vệ môi trường",
+    "phân loại rác",
+    "bà nội",
+    "dọn phòng",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
+   ],
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-071.jpg",
+   "publishAt": "2027-01-10T15:45:00+07:00"
+  },
+  {
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-092/mnc-092.out.enc",
+    "file": "mnc-092.mp4",
+    "sha256": "4162ccf59a328c66abf899bef47a324ee46dbe23329afcf854c64597cc639e37",
+    "sealed": "m78v3EK5ssKbjre31sf0e0qzQbtC6m17mPj1gmnpOnhag4WYC+6Fpn9pGvf3iZABkxx7qCEdMQRoacS4ZtWAPvT81O7l+NDg7eTonzcDblhBEpACnSgz996ML0zOwqeW9XF0qoRL+z/hUYRA"
+   },
+   "title": "Cả Kho Vũ Khí Kiện Tôi Ra Tòa… Vì Lấy Búa Thần Đập Cua | Thu Hà",
+   "description": "Một trăm món vũ khí cùng nộp đơn kiện Thu Hà. Tội danh: dùng sai luật tám mươi tám lần.\n\nThanh gươm tố chuyện ma, khẩu súng đòi quyền nghỉ sáng, còn cây búa thì nhắc tới một con cua. Thua kiện là cô mất hết vũ khí.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Ngọn Giáo Chỉ Đâu Trúng Đó, Lỡ Tay Là Đền Tiền.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #phientoa",
+   "tags": [
+    "phiên tòa vũ khí",
+    "tòa án hài hước",
+    "kho vũ khí",
+    "kiện ra tòa",
+    "gươm thần",
+    "búa thần",
+    "quan tòa đá",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
+   ],
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-092.jpg",
+   "publishAt": "2027-01-11T15:45:00+07:00"
   }
  ]
 }
