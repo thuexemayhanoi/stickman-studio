@@ -1,69 +1,33 @@
 {
  "action": "upload",
- "channel": "@u09lab",
+ "channel": "@kydaiphongvan",
+ "files_branch": "tt-ct07",
  "items": [
   {
-   "package": {
-    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-011/mnc-011.out.enc",
-    "file": "mnc-011.mp4",
-    "sha256": "15833c2e2f1ce5226f6ccdc406b033eb77db08509304421e5893dd8959b7f8b2",
-    "sealed": "dj1RPcI9y68cXI/3NkuL557g5SzNuTWtYv4gxd0NckLoHokB8RIrF+O9MyLC+xEH3e+n+n/J1/GA+kiR0CQ7fcpWS8kaEpl101Qf14YDeNHYgKGd5lKC1RgBEuVR4vcGiH6BFfJol5wIKA5g"
-   },
-   "title": "Cây Gậy Dài Tới Trời, Nhưng Phải Hét To Mới Dài | Thu Hà",
-   "description": "Gậy Co Giãn Lá Thu dài được tới tận mây. Thu Hà càng hét to thì gậy càng dài.\n\nVậy mà hôm ấy cả thư viện bị cấm nói. Cây gậy thần teo lại bằng đúng một cái kim khâu, và hóa ra thứ cần sửa lại bé hơn nhiều.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Thanh Kiếm To Nhất Phố… Không Lọt Cửa Nhà Nào.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #gaythan",
-   "tags": [
-    "gậy thần",
-    "gậy co giãn",
-    "gậy dài tới trời",
-    "thư viện",
-    "quái sách",
-    "yêu sách",
-    "vũ khí thần kỳ",
-    "Thu Hà và vũ khí khổng lồ",
-    "Thu Hà",
-    "hoạt hình 3D",
-    "hoạt hình Việt Nam",
-    "hoạt hình hài hước",
-    "phim hoạt hình ngắn",
-    "vũ khí khổng lồ",
-    "shorts hoạt hình",
-    "Mây Ngũ Sắc"
-   ],
-   "language": "vi",
+   "clip": "CT07.mp4",
+   "thumbnail": "CT07.jpg",
+   "title": "Lính xin nghỉ ăn trưa, hai vua cùng hét! Luật lộ mặt Tướng cờ tướng | Tiểu Tốt Giang Hồ Tập 7",
+   "description": "Trong cờ tướng, hai Tướng không bao giờ được nhìn thẳng mặt nhau trên một cột trống. Mà ở giữa chỉ còn đúng một anh lính Tốt đang đói bụng. Anh mà đi ăn trưa, là loạn cả hai nước.\n\nTiểu Tốt Giang Hồ là loạt hoạt hình 3D hài cổ trang, mỗi tập một luật cờ tướng gây chuyện dở khóc dở cười ở Thành Phố Cờ Tướng. Tập 7: Hai vua suýt chạm mặt.\n\nBấm Đăng ký kênh Kỳ Đài Phong Vân để xem tập mới lúc 17 giờ mỗi ngày: https://www.youtube.com/@kydaiphongvan\n\nHình dựng bằng đồ họa 3D, giọng đọc tổng hợp bằng AI. Nhạc và tiếng động nguyên bản.\n\n#cotuong #hoathinh3d #tieutotgiangho #shorts",
    "category": "1",
-   "thumbnail": "mns/thu-ha-011.jpg",
-   "publishAt": "2027-01-07T15:45:00+07:00"
-  },
-  {
-   "package": {
-    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-073/mnc-073.out.enc",
-    "file": "mnc-073.mp4",
-    "sha256": "313e5de92008a79d9a09e6f6eed5163c7e26139a96741055d93cf63faea25fd7",
-    "sealed": "CvBRVmvMzs/yXDeIi5ZTW+5niVmoa/tdlQBtENxSJy4nI7F/+pTGs0br1uZjMmRjpvdrGxEUY7hHy+z8+pL8rPvd5zEJcQZhXuKKYpgW84TWp+k+LmOLI3w2Gcfqu75mX2q4QMBl6lun3hK5"
-   },
-   "title": "Chiếc Ô Che Được Thiên Thạch, Cấm Mở Trong Nhà | Thu Hà",
-   "description": "Ô giấy dầu năm màu che được cả mưa thiên thạch. Nhưng mở trong nhà là mất phép ngay.\n\nĐêm bão, hai trăm người trú trong nhà kho thì thiên thạch rơi thủng mái. Bà nội chỉ hỏi đúng một câu, và Thu Hà nhìn ra cửa sổ.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Ngựa Đồng Phun Lửa, Ai Chê Là Phun Ra Pháo Hoa.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #ochetroi",
+   "publishAt": "2027-01-07T17:00:00+07:00",
    "tags": [
-    "ô che trời",
-    "ô giấy dầu",
-    "mưa thiên thạch",
-    "cấm mở ô trong nhà",
-    "bà nội",
-    "đêm bão",
-    "Thu Hà và vũ khí khổng lồ",
-    "Thu Hà",
-    "hoạt hình 3D",
-    "hoạt hình Việt Nam",
-    "hoạt hình hài hước",
-    "phim hoạt hình ngắn",
-    "vũ khí khổng lồ",
-    "shorts hoạt hình",
-    "Mây Ngũ Sắc"
+    "cờ tướng",
+    "luật cờ tướng",
+    "lộ mặt tướng",
+    "hai tướng đối mặt",
+    "cách chơi cờ tướng",
+    "học cờ tướng",
+    "cờ tướng cơ bản",
+    "cờ tướng giải trí",
+    "hoạt hình cờ tướng",
+    "tiểu tốt giang hồ",
+    "hoạt hình 3d",
+    "hoạt hình hài",
+    "phim hài cổ trang",
+    "co tuong",
+    "xiangqi"
    ],
-   "language": "vi",
-   "category": "1",
-   "thumbnail": "mns/thu-ha-073.jpg",
-   "publishAt": "2027-01-14T17:00:00+07:00"
+   "language": "vi"
   }
  ]
 }
