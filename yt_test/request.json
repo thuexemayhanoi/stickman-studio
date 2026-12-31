@@ -1,33 +1,168 @@
 {
  "action": "upload",
- "channel": "@kydaiphongvan",
- "files_branch": "tt-ct12",
+ "channel": "@u09lab",
  "items": [
   {
-   "clip": "CT12.mp4",
-   "thumbnail": "CT12.jpg",
-   "title": "Một ngày duy nhất Tốt được đi lùi, và ai cũng dùng sai! | Tiểu Tốt Giang Hồ Tập 12 #Shorts",
-   "description": "Tốt cờ tướng không bao giờ được đi lùi. Bỗng một hôm có phép lạ, mỗi anh Tốt được lùi đúng một bước. Người dùng để né bùn, người dùng để rút lại lời lỡ miệng, còn Tiểu Tốt để dành đến phút cuối.\n\nTiểu Tốt Giang Hồ là loạt hoạt hình 3D hài cổ trang, mỗi tập một luật cờ tướng gây chuyện dở khóc dở cười ở Thành Phố Cờ Tướng. Tập 12: Một ngày Tốt được lùi.\n\nBấm Đăng ký kênh Kỳ Đài Phong Vân để xem tập mới lúc 17 giờ mỗi ngày: https://www.youtube.com/@kydaiphongvan\n\nHình dựng bằng đồ họa 3D, giọng đọc tổng hợp bằng AI. Nhạc và tiếng động nguyên bản.\n\n#cotuong #hoathinh3d #tieutotgiangho",
-   "category": "1",
-   "publishAt": "2027-01-12T17:00:00+07:00",
+   "package": {
+    "file": "mnc-039.mp4",
+    "sha256": "035e51cc67813a08d2fbb543b24871288bd0df74d859b51ec6ca48d694ea6bc6",
+    "sealed": "ue+ys250lDmw3iu2opWjUwtR+L6GOxLqoLNKUS5+SVF8BDCl99vdYnMbLr6gZQzpLokSQW6jhIt5FLj1yR/bWlp8O7sPX+DanqiAAXeRMx2KJfxWSWZnA2PiyLf0NBly+S8ZwFMkSVxFp3b+",
+    "parts": [
+     "mnc-039.p0"
+    ]
+   },
+   "title": "Bắn Pháo Sáng Gọi Siêu Anh Hùng… Bà Nội Tới | Thu Hà",
+   "description": "Bắn một phát lên trời là có người tới cứu ngay, nhưng không ai chọn được người tới là ai. Đêm ấy Nhện Khói phủ đen cả phố, gươm thần chém không trúng.\n\nThu Hà bắn pháo sáng gọi viện, và người bước ra khỏi làn khói mặc áo hoa tím, đi dép tổ ong, tay cầm chổi lông gà.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Đôi Đũa Gắp Được Cả Quả Núi… Bằng Tay Trái.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #banoi",
    "tags": [
-    "cờ tướng",
-    "luật cờ tướng",
-    "quân tốt cờ tướng",
-    "tốt không đi lùi",
-    "cách chơi cờ tướng",
-    "học cờ tướng",
-    "cờ tướng cơ bản",
-    "cờ tướng giải trí",
-    "hoạt hình cờ tướng",
-    "tiểu tốt giang hồ",
-    "hoạt hình 3d",
-    "hoạt hình hài",
-    "đá cầu",
-    "co tuong",
-    "xiangqi"
+    "bà nội",
+    "chổi lông gà",
+    "siêu anh hùng",
+    "nhện khổng lồ",
+    "pháo sáng",
+    "bà nội bá đạo",
+    "gia đình",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
    ],
-   "language": "vi"
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-039.jpg",
+   "publishAt": "2027-01-04T15:45:00+07:00"
+  },
+  {
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-004/mnc-004.out.enc",
+    "file": "mnc-004.mp4",
+    "sha256": "176192aef5e0e025a710bd1194b4683ec3b56877757958c62706ce1338bcc005",
+    "sealed": "6V1G3UPx2VpXZBNxRv3JWqA2D4PRD9Dlrn9wktjZMnUTLbtBjqV9ULfmOEBj6BqrL4wo+iYEepeo98VLqmCRuyPQS52kOhuOxygX0iclDPqYFruMIBWzLGT9wRS2rzAxzDUlqvelpInCCfCj"
+   },
+   "title": "Roi Tre Ngà Mười Hai Đốt… Hết Đốt Thì Sao? | Thu Hà",
+   "description": "Mỗi đốt tre vàng là một cú quật bay cả quái vật. Nhưng hết đốt thì phải ngồi chờ tre mọc lại.\n\nBầy Sâu Sắt vừa ăn hết một khu rừng và đang bò về phố. Thu Hà đếm lại số đốt trên roi, và không còn đủ.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Chợ Đêm Bán Vũ Khí Thần… Món Nào Cũng Bị Nguyền.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #roitre",
+   "tags": [
+    "roi tre ngà",
+    "tre ngà",
+    "vũ khí tre",
+    "sâu sắt",
+    "trồng tre",
+    "bảo vệ rừng",
+    "quái vật sâu",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
+   ],
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-004.jpg",
+   "publishAt": "2027-01-06T15:45:00+07:00"
+  },
+  {
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-005/mnc-005.out.enc",
+    "file": "mnc-005.mp4",
+    "sha256": "ce2f5a71f69c69b3819a9642f28dbc73c84b05f49de4a052c967734305b81cbe",
+    "sealed": "DLqqxXBoJmMgLviXI8bxpHTPl3f5ifyD+wuO6VNC8yz192al/vwb3erYVtUalhmDhfD3CShZBY9epTtfQjjfnS1PAQLcFFw06p1MSm1iFMU+uzVW6EZAm2NFRWapU65JXoxDnA3teIhCTi/k"
+   },
+   "title": "Ngựa Đồng Phun Lửa, Ai Chê Là Phun Ra Pháo Hoa | Thu Hà",
+   "description": "Khen một câu, nó phun lửa chảy cả đá. Chê một câu, nó phun ra pháo hoa màu hồng, có cả hình trái tim.\n\nQuái Băng tới dập tắt hội đèn và gọi con ngựa là cái ấm đun nước. Pháo hoa bay đầy trời, và con quái đứng im ngửa cổ lên nhìn.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Khẩu Súng Kéo Được Cả Mặt Trăng, Không Biết Đẩy.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #nguadong",
+   "tags": [
+    "ngựa đồng",
+    "ngựa phun lửa",
+    "pháo hoa",
+    "quái băng",
+    "hội đèn",
+    "giao thừa",
+    "khen ngợi",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
+   ],
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-005.jpg",
+   "publishAt": "2027-01-15T15:45:00+07:00"
+  },
+  {
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-021/mnc-021.out.enc",
+    "file": "mnc-021.mp4",
+    "sha256": "62dcff45fb54ea6400260ee5303e4acc6a2206e3ee66f27ce8a1d8d7b68e7264",
+    "sealed": "08/c/IXzyayfR+AlSVpOwcO88WHVOBfIORGa4tFYzXKiYW/lP7G3E6lY6K51L66us6wvo+xUYsTNJoeS9ePukArSgUX6mwidkAWj50+BfV6RwX3zRkwNpqBRnTaTpxLuEC9CSRFk5cWddrtz"
+   },
+   "title": "Thanh Kiếm To Nhất Phố… Không Lọt Cửa Nhà Nào | Thu Hà",
+   "description": "Đại Kiếm Năm Mét chém sóng biển tách làm đôi. Nhưng vác nó đi đâu cũng kẹt cửa.\n\nMột con nai con lạc trong mê cung toàn cửa hẹp. Thu Hà không vào được bằng cửa, thì cô đi lối khác.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Thanh Gươm Này Sạc Pin Bằng… Tiếng Cười.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #daikiem",
+   "tags": [
+    "đại kiếm",
+    "kiếm khổng lồ",
+    "kiếm 5 mét",
+    "mê cung",
+    "kẹt cửa",
+    "giải cứu nai con",
+    "hài hước",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
+   ],
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-021.jpg",
+   "publishAt": "2027-01-07T17:00:00+07:00"
+  },
+  {
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-022/mnc-022.out.enc",
+    "file": "mnc-022.mp4",
+    "sha256": "f58622379c38037f36e310e9c7fe58cc481e0ac0ba79aa59a9b4ebce787975de",
+    "sealed": "+qSQGkPfs64kLpP6FJgO4JPZ+ElMVeOZGPw5+dNMXiFX1URptH4HHWGwoG0O7f23NgQTrDGpHLrWSwlvo9I9cWfrI+c9FTtOCmsrnlmxKhyMtVLgrh8Olux5heJ80oXiJ26y6en5q+g7zEyP"
+   },
+   "title": "Sầu Riêng Khổng Lồ Chỉ Lăn Khi Có Người Hát Dở | Thu Hà",
+   "description": "Quả chùy gai nặng hai tấn nghiền nát mọi thứ, nhưng chỉ lăn khi Thu Hà hát. Mà cô hát dở nhất phố.\n\nRobot Máy Xúc xúc sạch cả cái chợ trăm năm. Thu Hà đứng trước hai trăm người và phải chọn: mất mặt năm phút, hay mất chợ cả đời.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Robot Nón Lá Cao 5 Tầng, Điều Khiển Bằng… Múa.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #saurieng",
+   "tags": [
+    "sầu riêng khổng lồ",
+    "chùy sầu riêng",
+    "hát dở",
+    "robot máy xúc",
+    "vượt qua xấu hổ",
+    "tự tin",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
+   ],
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-022.jpg",
+   "publishAt": "2027-01-12T15:45:00+07:00"
   }
- ]
+ ],
+ "files_branch": "mns-tam-3"
 }
