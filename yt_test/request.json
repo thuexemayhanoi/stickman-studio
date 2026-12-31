@@ -1,78 +1,33 @@
 {
  "action": "upload",
- "channel": "@u09lab",
- "files_branch": "mns-tam-1",
+ "channel": "@kydaiphongvan",
+ "files_branch": "tt-ct06",
  "items": [
   {
-   "package": {
-    "file": "mnc-002.mp4",
-    "sha256": "7e5218892ae65aa8281046d57d4d453541d510236635876a34c15351b4f8e5e5",
-    "sealed": "4YTBCGEGhThfS1Un5AwqEJRdeRFqQfkI8+let7gFIX452ySpiSM2vH7jAK7ywe1D1ZCmTUWffPOxPSXhobX9Vsqw+rz4YW2jUW8eS99gxITTAgCohhJa8Bfi9yfbRIsrgkRy1tB/KKn2Jp2S",
-    "parts": [
-     "mnc-002.p0",
-     "mnc-002.p1"
-    ]
-   },
-   "title": "Búa Gọi Sét Chỉ Nhấc Được Khi… Đói Bụng | Thu Hà",
-   "description": "Cây búa gọi được cả sét trời, nhưng chủ nó ăn no một miếng là búa nặng như núi. Đúng ngày hội cơm mới, Mây Đen Hạn Hán bay tới uống cạn nước của cánh đồng.\n\nThu Hà phải nhịn cỗ của bà nội để nhấc búa gọi mưa. Hóa ra đám mây dữ tợn kia cũng chỉ là một kẻ đói bụng, chưa ai mời ăn bữa nào.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Súng Sáu Nòng Mạnh Nhất Phố… Chỉ Bắn Ra Bánh Mì.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #buathan",
-   "tags": [
-    "búa trống đồng",
-    "búa thần",
-    "búa khổng lồ",
-    "gọi sét",
-    "gọi mưa",
-    "mây đen",
-    "hội cơm mới",
-    "bà nội",
-    "Thu Hà và vũ khí khổng lồ",
-    "Thu Hà",
-    "hoạt hình 3D",
-    "hoạt hình Việt Nam",
-    "hoạt hình hài hước",
-    "phim hoạt hình ngắn",
-    "vũ khí khổng lồ",
-    "shorts hoạt hình",
-    "Mây Ngũ Sắc"
-   ],
-   "language": "vi",
+   "clip": "CT06.mp4",
+   "thumbnail": "CT06.jpg",
+   "title": "Tượng đứng khóc nhìn người yêu lấy chồng bên kia sông! | Tiểu Tốt Giang Hồ Tập 6 #Shorts",
+   "description": "Tượng cờ tướng không bao giờ được qua sông. Nên khi thiệp cưới của người yêu bay sang từ bờ bên kia, anh Tượng to nhất Kỳ Quốc chỉ biết đứng khóc. Khoan, nhưng mà tên chú rể trên thiệp là ai?\n\nTiểu Tốt Giang Hồ là loạt hoạt hình 3D hài cổ trang, mỗi tập một luật cờ tướng gây chuyện dở khóc dở cười ở Thành Phố Cờ Tướng. Tập 6: Tượng nhìn người yêu lấy chồng.\n\nBấm Đăng ký kênh Kỳ Đài Phong Vân để xem tập mới lúc 17 giờ mỗi ngày: https://www.youtube.com/@kydaiphongvan\n\nHình dựng bằng đồ họa 3D, giọng đọc tổng hợp bằng AI. Nhạc và tiếng động nguyên bản.\n\n#cotuong #hoathinh3d #tieutotgiangho",
    "category": "1",
-   "thumbnail": "mns/thu-ha-002.jpg",
-   "publishAt": "2027-01-01T15:45:00+07:00"
-  },
-  {
-   "package": {
-    "file": "mnc-031.mp4",
-    "sha256": "e95a7c6db895f224a3b656955d526aad3e10f8f41a04b51b50fca59a29f79a80",
-    "sealed": "jMATMKqax1cF8+XEOipeqML2XCUldYwG3j+Y5zUaVHps77tPWNs2n2hnuWtbojG6YLGhASB+bFJaoeysK+3R36kpU0uZXyf8tAVVtD0gW+i40V189MW8uA3qogEci30R0Il4ELkxTEVACjN8",
-    "parts": [
-     "mnc-031.p0",
-     "mnc-031.p1"
-    ]
-   },
-   "title": "Súng Sáu Nòng Mạnh Nhất Phố… Chỉ Bắn Ra Bánh Mì | Thu Hà",
-   "description": "Sáu nòng, sáu màu, bắn vô tận, nhưng thứ bay ra là bánh mì nóng giòn. Cả phố cười, cho tới ngày Quái Đói kéo vào ăn sạch cái chợ.\n\nThu Hà nhắm mắt bóp cò, và phát hiện con quái ấy đang gom đồ ăn cho cả một làng sau lũ. Vũ khí mạnh nhất hóa ra là thứ làm kẻ thù no bụng.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Nhìn Qua Ống Nhòm, Con Kiến To Bằng Con Voi.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #banhmi",
+   "publishAt": "2027-01-06T17:00:00+07:00",
    "tags": [
-    "súng bắn bánh mì",
-    "bánh mì",
-    "súng sáu nòng",
-    "quái đói",
-    "cứu đói sau lũ",
-    "vũ khí hài hước",
-    "bánh mì việt nam",
-    "Thu Hà và vũ khí khổng lồ",
-    "Thu Hà",
-    "hoạt hình 3D",
-    "hoạt hình Việt Nam",
-    "hoạt hình hài hước",
-    "phim hoạt hình ngắn",
-    "vũ khí khổng lồ",
-    "shorts hoạt hình",
-    "Mây Ngũ Sắc"
+    "cờ tướng",
+    "luật cờ tướng",
+    "quân tượng cờ tướng",
+    "tượng không qua sông",
+    "cách chơi cờ tướng",
+    "học cờ tướng",
+    "cờ tướng cơ bản",
+    "cờ tướng giải trí",
+    "hoạt hình cờ tướng",
+    "tiểu tốt giang hồ",
+    "hoạt hình 3d",
+    "hoạt hình hài",
+    "phim hài cổ trang",
+    "co tuong",
+    "xiangqi"
    ],
-   "language": "vi",
-   "category": "1",
-   "thumbnail": "mns/thu-ha-031.jpg",
-   "publishAt": "2027-01-01T17:00:00+07:00"
+   "language": "vi"
   }
  ]
 }
