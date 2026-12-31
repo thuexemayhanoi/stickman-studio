@@ -1,33 +1,133 @@
 {
  "action": "upload",
- "channel": "@kydaiphongvan",
- "files_branch": "tt-ct10",
+ "channel": "@u09lab",
  "items": [
   {
-   "clip": "CT10.mp4",
-   "thumbnail": "CT10.jpg",
-   "title": "Vua đổi chân với lính để trốn họp, rồi không về được cung! | Tiểu Tốt Giang Hồ Tập 10 #Shorts",
-   "description": "Ngày hội phép thuật, ai cũng được đổi bước chân với người khác. Tướng đổi với Tốt để trốn buổi chầu, đi thẳng một mạch ra phố ăn mì. Tới lúc no mới nhớ: chân Tốt cờ tướng không biết lùi.\n\nTiểu Tốt Giang Hồ là loạt hoạt hình 3D hài cổ trang, mỗi tập một luật cờ tướng gây chuyện dở khóc dở cười ở Thành Phố Cờ Tướng. Tập 10: Ngày hội đổi năng lực.\n\nBấm Đăng ký kênh Kỳ Đài Phong Vân để xem tập mới lúc 17 giờ mỗi ngày: https://www.youtube.com/@kydaiphongvan\n\nHình dựng bằng đồ họa 3D, giọng đọc tổng hợp bằng AI. Nhạc và tiếng động nguyên bản.\n\n#cotuong #hoathinh3d #tieutotgiangho",
-   "category": "1",
-   "publishAt": "2027-01-10T17:00:00+07:00",
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-013/mnc-013.out.enc",
+    "file": "mnc-013.mp4",
+    "sha256": "b9c99a9379f5d8a4212b32f18befa2356265dfcd9417b35446aaa5fb081c818f",
+    "sealed": "0Zsr26liVHUwy9diysUkqvVmJT9zhpIDVKr9QoBEyhQ8rM0U5ULshI3Esl0tTLpwq/p+HzALd2126udZahFsORaHT+EkSnTEZX7P9ymUJnN3don0y8oKsMEu9jGhcnkYFqoXUJCjkS4agLnD"
+   },
+   "title": "Ném Đi Buổi Sáng, Tối Mới Nhớ Là Nó Đang Bay Về | Thu Hà",
+   "description": "Đĩa Hồi Quy bay đi bao lâu thì về đúng bấy lâu. Còn Thu Hà thì có trí nhớ của con cá vàng.\n\nTrùm Bóng Đêm chọn đúng lúc cô tay không, trong túi chỉ có nửa gói xôi lạc. Sáu giờ tối. Khoan, sáu giờ?\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Xích Dài Vô Tận… Rối Như Dây Tai Nghe Của Bạn.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #diahoiquy",
    "tags": [
-    "cờ tướng",
-    "luật cờ tướng",
-    "quân tướng cờ tướng",
-    "quân tốt cờ tướng",
-    "cách chơi cờ tướng",
-    "học cờ tướng",
-    "cờ tướng cơ bản",
-    "cờ tướng giải trí",
-    "hoạt hình cờ tướng",
-    "tiểu tốt giang hồ",
-    "hoạt hình 3d",
-    "hoạt hình hài",
-    "phim hài cổ trang",
-    "co tuong",
-    "xiangqi"
+    "đĩa bay",
+    "boomerang",
+    "trùm bóng đêm",
+    "hay quên",
+    "xôi lạc",
+    "việc tốt quay về",
+    "vũ khí thần kỳ",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
    ],
-   "language": "vi"
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-013.jpg",
+   "publishAt": "2027-01-16T17:00:00+07:00"
+  },
+  {
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-043/mnc-043.out.enc",
+    "file": "mnc-043.mp4",
+    "sha256": "6c8bfd0c5e70422099ba03a358b3514293a6d245233de901f4807e5116973cb6",
+    "sealed": "mcqQua/qWS4nFO+utgDz3S8F6D2kKtHDI+6TOTL/00zkdKfAsQNsz3/eRsAQJacm8YyMaIHWv98fUhd77xwfE745irQmiTmPFmkBZm5JFrv3+csgCm4HRXXpYUPCRUvEih2HfV0jVr8U3myd"
+   },
+   "title": "Lỡ Tay Dịch Chuyển Nhà Vệ Sinh Ra Giữa Quảng Trường | Thu Hà",
+   "description": "Hai cây đinh ghim đổi chỗ được hai nơi cho nhau chỉ bằng một cái búng tay. Ghim lệch một mét là có chuyện.\n\nBão Cát Ngoài Hành Tinh rơi xuống phố, chém không đứt, đập không tan. Đổi nó đi đâu mà không làm khổ ai? Người trả lời lại chính là cụ trưởng phường.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Nhìn Ai Người Đó Đứng Im, Cấm Được Chớp Mắt.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #dichchuyen",
+   "tags": [
+    "dịch chuyển tức thời",
+    "đổi chỗ",
+    "nhà vệ sinh",
+    "bão cát",
+    "sa mạc",
+    "hài hước",
+    "ngoài hành tinh",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
+   ],
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-043.jpg",
+   "publishAt": "2027-01-17T17:00:00+07:00"
+  },
+  {
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-063/mnc-063.out.enc",
+    "file": "mnc-063.mp4",
+    "sha256": "24650938a5f3742da63ece8c6d422763f96cdd32c6495b417f58ef8f713dda47",
+    "sealed": "C28ZO3AVi5ClhLlHoWvgiEMV+UkZbU7rO0wL7qOEGSS1wM37uPuLnZ7TIiBC9sYEJ2VO37d2HJq1QQZNmy8YW13aMdButEflGrbQswwKq7F3+bY12Vuj2l9wwKvdabLeTtvzkuvQbyzAM7k6"
+   },
+   "title": "Nhìn Ai Người Đó Đứng Im, Cấm Được Chớp Mắt | Thu Hà",
+   "description": "Thu Hà nhìn ai là người ấy dừng lại như bị bấm nút. Chớp mắt một cái là hết phép. Bạn thử không chớp xem được mấy giây?\n\nCú Đá tám trăm năm chưa chớp mắt lần nào, nhìn đâu hóa đá đó. Thu Hà thách nó thi trừng mắt, và nhìn thấy một hạt bụi.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Hát Đúng Một Nốt Là Núi Băng Vỡ… Mà Tôi Hát Dở.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #khongchopmat",
+   "tags": [
+    "thử thách không chớp mắt",
+    "thi trừng mắt",
+    "đứng hình",
+    "cú đá",
+    "hóa đá",
+    "siêu năng lực mắt",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
+   ],
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-063.jpg",
+   "publishAt": "2027-01-18T15:45:00+07:00"
+  },
+  {
+   "package": {
+    "url": "https://github.com/thuexemayhanoi/video-youtube/releases/download/c3-mnc-084/mnc-084.out.enc",
+    "file": "mnc-084.mp4",
+    "sha256": "bb3c4c809079865e2bea5ed614a798d5cb32edf43a697c89d5df3d438d272dc1",
+    "sealed": "ln+u2Ccf8OcmmG0kZFIrtjnGVg8HPRqojlGyNSrSmglYquaun0osAUKcs0sWAlchm5CDUL4BlmbJxiJpqR8Y2cnKvq6LF0dt+4sJylyqQzSmsnarBMZO6sMaHZH2UBDEDDZZmua6vl3HdsBD"
+   },
+   "title": "Cây Cung Hay Ghen, Tôi Gọt Táo Nó Cũng Bắn | Thu Hà",
+   "description": "Nó bắn xuyên trời, trúng quả sung ở làng bên. Nhưng thấy Thu Hà cầm món vũ khí khác là nó dỗi cả tuần.\n\nỞ chợ đêm, cô tìm lại được ngọn giáo bị mất trộm và lỡ tay cầm lên. Cây cung bảo nó ổn, và như bạn biết đấy, ổn nghĩa là không ổn.\n\n🍁 Loạt phim ngắn \"Thu Hà Và Vũ Khí Khổng Lồ\": mỗi tập một vũ khí to quá khổ, một cái luật oái oăm, và một con quái không xấu như bạn tưởng. Tập mới lúc 15:45 và 17:00 mỗi ngày.\n▶ Tập sau: Cái Kéo Cắt Ngắn Con Đường: Đi Học Còn 3 Bước.\n\n🔔 Đăng ký kênh Mây Ngũ Sắc để không lỡ tập nào:\nhttps://www.youtube.com/@u09lab?sub_confirmation=1\n\nPhim hoạt hình 3D do kênh tự dựng. Giọng đọc và nhạc được tạo bằng máy (giọng AI).\n\n#shorts #hoathinh #thuha #cungthan",
+   "tags": [
+    "cây cung thần",
+    "ghen tuông",
+    "bạn thân hay ghen",
+    "chợ đêm",
+    "cung tên",
+    "tình bạn",
+    "hài hước",
+    "Thu Hà và vũ khí khổng lồ",
+    "Thu Hà",
+    "hoạt hình 3D",
+    "hoạt hình Việt Nam",
+    "hoạt hình hài hước",
+    "phim hoạt hình ngắn",
+    "vũ khí khổng lồ",
+    "shorts hoạt hình",
+    "Mây Ngũ Sắc"
+   ],
+   "language": "vi",
+   "category": "1",
+   "thumbnail": "mns/thu-ha-084.jpg",
+   "publishAt": "2027-01-19T15:45:00+07:00"
   }
  ]
 }
