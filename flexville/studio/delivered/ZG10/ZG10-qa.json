@@ -1,0 +1,16 @@
+{
+ "file": "ZG10.mp4",
+ "sha256": "c77d3d175a340503ed641f6170a70570c7219c5fd3e40b4211934aec77d2f092",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": "30/1",
+ "seconds": 67.766667,
+ "lufs": -14.1,
+ "true_peak": -1.3,
+ "black": 0,
+ "freeze": 0,
+ "shots": 14,
+ "human_review": null
+}

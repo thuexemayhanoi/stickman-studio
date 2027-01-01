@@ -4,7 +4,7 @@ Numbers over time: '0 | @jump -300 .4 back | 1.9 0 .3 i' = start value, then (wh
 States over time: 'idle; @wave cheer; 1.2 flex'."""
 from gags import *
 import special, extras, seo
-S_, C_ = math.sin, math.cos; EASE.setdefault('l', lambda u: u)
+GD, ST, WD, DK, PK = props.GD, props.ST, props.WD, props.DK, props.PK; S_, C_ = math.sin, math.cos; EASE.setdefault('l', lambda u: u)
 WHO = dict(Z='Zippy', M='Mirror Zip', G='Gran June', D='Dad', O='Mom', P='Pip', K='Mr. Pike', C='Coach Dot', W='Mayor Watt', L='Luna', R='Ruby', I='Mia', B='Bella', V='Nova', A='Zara', OZ='Old Zippy', OD='Old Dad', SM='Steel Mask', MM='Multi Man', MV='Madame Volt', GC='Giant Champion')
 who = lambda n: WHO.get(n, n) if isinstance(n, str) else n
 def T(w, s):
@@ -149,7 +149,7 @@ def make(n, shots, moods=None, cover=None, buddy=None):
         b = Brush(c); i = cover[1] if isinstance(cover[1], int) else 0; w = Ctx(b, ep.id, ep.loc, ep.clips[i], .45, 1); cover[0](w); vignette(c); title_card(b, *cover[2:])
     return EP, cov, seo.meta(n)
 # ---------------------------------------------------------------- shared staging, grown episode by episode
-rig.GYM.update({'lean': '0 lean B:dongoai ng12 ; .5 lean B:dongoai ng14 ; 1 lean B:dongoai ng12 ; lap', 'down': '0 squat B:cross ; .6 squat B:cross ha.01 ; 1.2 squat B:cross ; lap', 'toes': '0 tiptoe B:buong ; .5 tiptoe B:buong ngh2 ; 1 tiptoe B:buong ngh-2 ; lap', 'hang': '0 dung B:bamcao ; .7 dung B:bamcao ngh2 ; 1.4 dung B:bamcao ngh-2 ; lap', 'bow': '0 dung B:buong ; .35 dung R:chongnanh L:dongoai ng48 gat20 ; 1.1 dung R:chongnanh L:dongoai ng48 gat20 ; 1.5 dung B:buong'})
+rig.GYM.update({'lotus': '0 ngoi B:dogoi ; .9 ngoi B:dogoi ha.01 ; 1.8 ngoi B:dogoi ; lap', 'lean': '0 lean B:dongoai ng12 ; .5 lean B:dongoai ng14 ; 1 lean B:dongoai ng12 ; lap', 'down': '0 squat B:cross ; .6 squat B:cross ha.01 ; 1.2 squat B:cross ; lap', 'toes': '0 tiptoe B:buong ; .5 tiptoe B:buong ngh2 ; 1 tiptoe B:buong ngh-2 ; lap', 'hang': '0 dung B:bamcao ; .7 dung B:bamcao ngh2 ; 1.4 dung B:bamcao ngh-2 ; lap', 'bow': '0 dung B:buong ; .35 dung R:chongnanh L:dongoai ng48 gat20 ; 1.1 dung R:chongnanh L:dongoai ng48 gat20 ; 1.5 dung B:buong'})
 cast.CAST['Barefoot Zippy'] = cast.D(band=OR, bottom=('shorts', OR), wrist=OR, shoe=(INK, INK)); WHO['BZ'] = 'Barefoot Zippy'
 def mob(w, m='idle', f='happy', n=12, x0=-620, x1=620, y=-60, s=.6, rows=2, seed=0, yaw=0, sync=True, dy=-150, **k):
     """a crowd of townspeople; sync = everybody moves on the same beat"""
@@ -176,3 +176,113 @@ def dark(w, a=.72, c='#060a24', holes=()):
     b = w.b; b.c.saveLayer(None, None); b.c.drawRect(skia.Rect.MakeLTRB(-4000, -5000, 4000, 3000), b.paint(c, a))
     for x, y, r in holes: S = skia.GradientShader.MakeRadial(skia.Point(x, y), r, [col('#000', 1), col('#000', .85), col('#000', 0)], [0, .55, 1]); b.c.drawCircle(x, y, r, skia.Paint(AntiAlias=True, Shader=S, BlendMode=skia.BlendMode.kDstOut))
     b.c.restore()
+def storeys(w, F2=-1290, wall='#bfe3d0', hole=None, items=(('stove', -560, 0, 1),), x0=-1300):
+    """a second room above this one, floor at F2; hole = x of a broken gap in the ceiling"""
+    b = w.b; b.r(x0, F2 - 2200, 2600, 2200, 0, wall, 0, .1); [b.l([(x, F2 - 2200), (x, F2)], 26, sh(wall, -.06), .8) for x in range(x0 + 200, -x0, 130)]; b.r(x0, F2 - 70, 2600, 70, 0, '#fff', 6)
+    for n, x, y, k in items: P(w, n, x, F2 + y, k)
+    b.r(x0, F2 - 8, 2600, 56, 0, '#b5793f'); b.r(x0, F2 + 44, 2600, 130, 0, '#e8d8c0')
+    if hole is not None:
+        with b.at(hole, F2 + 242): b.s('M-170 -262L-120 -200L-184 -150L-130 -110L-160 -50L-60 -66L0 -44L70 -70L150 -48L128 -112L180 -150L124 -196L172 -262Z', '#2a2038')
+def shad(w, x, m='idle', y=0, s=.95, yaw=0, c='#1b2452', a=.9, eyes='calm', **k):
+    """Zippy's shadow as its own person: a flat cut-out with two pale eyes"""
+    with special.silhouette(w.b, c, a): j = A(w, 'Z', x, m, 'flat', yaw, s, y, shadow=False, **k)
+    hx, hy = j['head']; d = 26 * S_(j['yaw']) * s
+    if eyes: [(w.b.e(hx + d + e * 34 * s, hy + 6, 11 * s, 20 * s * (.35 if eyes == 'sleepy' else 1), '#dfe6ff', 0, 0) if (w.t * .7) % 2.6 > .12 else None) for e in (-1, 1)]
+    return j
+def reach(R=None, L=None, kind='nam'):
+    """pose tweak: put a hand where you want it, in units of 603 px from the shoulder line: (out to the side, up, forward)"""
+    def pose(Q):
+        Q = dict(Q)
+        for q, v, d in (('R', R, -1), ('L', L, 1)):
+            if v: Q['a' + q] = [d * v[0], v[1], v[2]]; Q['e' + q] = [d * .8, -.8, -.2]; Q['k' + q] = kind
+        return Q
+    return pose
+def robo(w, x, y=0, k=1.5, talk=0., on=True, rot=0, finger=0, flash=False):
+    """the stand-in Coach robot with a working mouth, a pointing arm and its battery light"""
+    def f(b):
+        props.robot(b, w.t, on)
+        if talk: m = talk * abs(S_(w.t * 15)); b.r(-34, -434, 68, 12 + 34 * m, 10, '#7dffe0', 5)
+        if flash and w.t * 5 % 1 < .5: b.r(-54, -310, 108, 74, 14, '#e8433f', 5); b.t(0, -273, 'LOW', 42, '#fff')
+        if finger: b.tube([(92, -310), (170, -380), (150, -380 - 190 * finger)], 26, '#aab6c8'); b.l([(150, -400 - 190 * finger), (150, -450 - 190 * finger)], 16)
+    P(w, f, x, y, k, rot)
+def counter(w, x=0, y=0, W_=620, H_=430, c='#7fc6b4'):
+    """a kitchen counter; things go on top at y - H_"""
+    b = w.b; b.r(x - W_ / 2, y - H_ + 30, W_, H_ - 30, 10, c); n = max(1, round(W_ / 210)); g = W_ / n; [(b.r(x - W_ / 2 + i * g + 16, y - H_ + 64, g - 32, H_ - 110, 10, sh(c, .16), 6), b.e(x - W_ / 2 + i * g + g - 44, y - H_ + 120, 11, 11, GD, 4)) for i in range(n)]; b.r(x - W_ / 2 - 20, y - H_, W_ + 40, 44, 12, '#fff3dc')
+def CH(w, x, y, k=1., buff=1., rot=0, sx=1, **kw): P(w, lambda b: beasts.chick(b, w.t, buff, 1., **kw), x, y, k, rot, sx=sx)
+def sunny(w, x=0, wall='#ffe9a8'):
+    """a bright room with the sun in the window: somebody else's stolen Sunday"""
+    b = w.b; b.r(x - 1400, -2600, 2800, 2600, 0, wall, 0, .08); [b.l([(x - 1300 + i * 170, -2600), (x - 1300 + i * 170, 0)], 30, sh(wall, .25), .7) for i in range(16)]; b.r(x - 1400, -40, 2800, 900, 0, '#c98a4b', 0); b.r(x - 1400, -60, 2800, 40, 0, '#fff', 5)
+def window(w, x, y, W_=420, H_=420, sky='#8fdcff', sun=True, open_=False):
+    b = w.b; b.r(x - W_ / 2 - 26, y - H_ / 2 - 26, W_ + 52, H_ + 52, 14, '#fff'); p = rrect(x - W_ / 2, y - H_ / 2, W_, H_, 6); b.f(p, sky, 7)
+    with b.clip(p): sun and (b.glow(x + 60, y - 50, 300, '#fff3a0', .9), b.e(x + 60, y - 50, 74, 74, '#ffd23f'), [b.l([(x + 60 + C_(a + w.t * .3) * 96, y - 50 + S_(a + w.t * .3) * 96), (x + 60 + C_(a + w.t * .3) * 126, y - 50 + S_(a + w.t * .3) * 126)], 12, '#ffd23f') for a in [i * .785 for i in range(8)]]); b.s(f'M{x - W_} {y + H_ / 2}Q{x - 60} {y + H_ * .1} {x + W_} {y + H_ / 2}Z', '#7ccf6a', 5)
+    not open_ and (b.r(x - 8, y - H_ / 2, 16, H_, 0, '#fff', 4), b.r(x - W_ / 2, y - 8, W_, 16, 0, '#fff', 4)); b.r(x - W_ / 2 - 46, y + H_ / 2 + 20, W_ + 92, 34, 8, '#fff')
+def onearm(w, n, x, f=None, s=.92, y=50, up=.74, m='hips', yaw=0, **k):
+    """one straight arm overhead; returns where the hand is"""
+    return A(w, n, x, m, f, yaw, s, y, P=reach(R=(.26, up, .1)), **k)['haR']
+def melon(b, r=70):
+    b.e(0, 0, r, r * .92, '#4cae52'); [b.l(f'M{x * r} {-.86 * r * (1 - abs(x) * .3)}Q{x * 1.5 * r} 0 {x * r} {.86 * r * (1 - abs(x) * .3)}', max(3, r * .11), '#2c7a37') for x in (-.6, -.2, .2, .6)]; b.c.drawOval(skia.Rect.MakeLTRB(-r, -r * .92, r, r * .92), b.paint(INK, 1, 7))
+def glass(w, x, y, W_=420, H_=900, c='#dff1fb', frame='#c9d3e0', fill=None):
+    """a standing mirror or a sheet of glass; fill() draws what is in it"""
+    b = w.b; b.r(x - W_ / 2 - 24, y - H_ - 24, W_ + 48, H_ + 48, 34, frame); p = rrect(x - W_ / 2, y - H_, W_, H_, 22); b.f(p, c, 6)
+    with b.clip(p):
+        fill and fill(); [b.p([(x + a * W_, y - H_), (x + (a + .10) * W_, y - H_), (x + (a - .35) * W_, y), (x + (a - .45) * W_, y)], '#fff', 0) if False else b.c.drawPath(poly([(x + a * W_, y - H_), (x + (a + .10) * W_, y - H_), (x + (a - .35) * W_, y), (x + (a - .45) * W_, y)]), b.paint('#fff', .35)) for a in (.15, .32)]
+def hop(w, x=0, rate=1.25, f='happy', s=.9, y=60, H_=100, n='Z', c=None, rope=True, two=False, t=None, m='SH004'):
+    """skipping rope: returns the jump phase, 0..1 (top of the jump at .25)"""
+    t = w.t if t is None else t; u = (t * rate) % 1; up = max(0, S_(2 * math.pi * u)); a = 2 * math.pi * u * (2 if two else 1); b = w.b
+    def rp():
+        J = w.j[who(n)]; L, R = J['haL'], J['haR']; d = S_(a); cy = (y + 90) if d > 0 else -1180 * s; my = lerp((L[1] + R[1]) / 2, cy, abs(d) * 1.32); wd = 330 * s * (1 - .25 * abs(C_(a)))
+        q = f'M{L[0]} {L[1]}C{x + wd} {my} {x + wd * .4} {my} {x} {my}C{x - wd * .4} {my} {x - wd} {my} {R[0]} {R[1]}'; b.l(q, 20); b.l(q, 11, c or GD)
+    front = C_(a) < 0; J = A(w, n, x, m, f, 0, s, y - H_ * up, shadow=False, P=reach(R=(.52, -.22 + .05 * S_(a), .12), L=(.52, -.22 + .05 * S_(a), .12))); rope and rp(); b.soft(x, y + 4, 130 * (1 - .4 * up), 16, '#0a1030', .3, 8); return u
+def lamp3(w, x, y, k=1., on='r'):
+    """a traffic light showing r, y or g"""
+    b = w.b
+    with b.at(x, y, 0, k):
+        b.r(-12, -250, 24, 250, 6, '#56627a'); b.r(-58, -440, 116, 260, 26, '#2b3148')
+        for i, (q, c) in enumerate((('r', '#ff4f4f'), ('y', '#ffd23f'), ('g', '#4be07a'))): on == q and b.glow(0, -398 + i * 88, 110, c, .8); b.e(0, -398 + i * 88, 32, 32, c if on == q else sh(c, -.62), 5)
+def bus(w, x, y=0, k=1., rot=0, sq=0, c='#e8433f', txt='DOWNTOWN', riders=True, flip=False, face=None):
+    """a city bus that can squash (sq) and hop"""
+    b = w.b
+    with b.at(x, y, rot, -k if flip else k, k):
+        with b.at(0, 0, 0, 1 + .10 * sq, 1 - .16 * sq):
+            b.r(-500, -500, 1000, 440, 56, c); b.r(-500, -190, 1000, 34, 0, '#ffd23f', 5); b.r(-460, -450, 760, 210, 20, '#bfeaff'); b.r(330, -450, 140, 340, 16, '#bfeaff')
+            for i in range(5):
+                X = -388 + i * 152
+                if riders: b.e(X, -300, 50, 50, '#fff', 6); b.e(X - 14 + 6, -304, 6, 9, INK, 0, 0); b.e(X + 20, -304, 6, 9, INK, 0, 0); b.s(f'M{X - 50} -312C{X - 50} -366 {X + 50} -366 {X + 50} -312Q{X} -340 {X - 50} -312Z', ('#7a4a2a', '#ffb02e', '#25242c', '#e8433f', '#6f4fd0')[i], 5); face == 'happy' and b.s(f'M{X - 14} -284Q{X + 4} -256 {X + 24} -284Z', '#7a2230', 4)
+                i and b.r(X - 82, -450, 12, 210, 0, c, 4)
+            with b.at(-120, -520, 0, -1 if flip else 1, 1): b.r(-130, -26, 260, 52, 12, '#25242c'); b.t(0, 2, txt, 38, '#ffd23f', fit=230)
+            b.e(480, -130, 20, 20, '#fff3a0', 5)
+        for X in (-300, 300): props.wheel(b, X, -50 + 16 * (sq < 0) * -sq, 66, '#25242c', '#c3cad6', w.t * 200)
+def chat(w, x, y, k, title, sub, L, c='#5b4aa8', W_=620, H_=1060):
+    """a phone showing a group chat; L = (time, side 'l'|'r', sender, text)"""
+    b = w.b; on = [q for q in L if w.t >= T(w, q[0])]
+    with b.at(x, y, 0, k):
+        b.r(-W_ / 2 - 26, -H_ - 30, W_ + 52, H_ + 60, 60, '#25242c'); p = rrect(-W_ / 2, -H_, W_, H_, 38); b.f(p, '#eef0fb', 0)
+        with b.clip(p):
+            hs = [150 if len(q[3]) > 20 else 104 for q in on]; tot = sum(hs) + 26 * len(hs); Y = min(-H_ + 170, -40 - tot)
+            for q, h_ in zip(on, hs):
+                e = EASE['back'](cl((w.t - T(w, q[0])) * 6 + .02)); wd = min(W_ - 90, max(textw(z, 46, 'fredoka') for z in q[3].split('\n')) + 60); r = q[1] == 'r'; X = W_ / 2 - 24 - wd / 2 if r else -W_ / 2 + 24 + wd / 2
+                with b.at(X, Y + h_ / 2, 0, max(.01, e)): b.r(-wd / 2, -h_ / 2 + 30, wd, h_ - 34, 26, '#9be36a' if r else '#fff', 5); b.t(0, 13, q[3], 46, INK, 'fredoka', fit=wd - 34); b.t((wd / 2 - 14) * (1 if r else -1), -h_ / 2 + 14, q[2], 27, '#6b6f80', 'fredoka', al='r' if r else 'l')
+                Y += h_ + 26
+            b.r(-W_ / 2, -H_, W_, 140, 0, c, 0); b.t(0, -H_ + 56, title, 56, '#fff', fit=W_ - 60); b.t(0, -H_ + 108, sub, 32, '#d9d2ff', 'fredoka')
+def inside(w, tilt=0, wall='#7a5a4a'):
+    """inside the garage while somebody carries it: everything leans"""
+    b = w.b; w.cam(x=0, z=1.0, y=-620, roll=tilt); b.r(-1600, -2200, 3200, 2400, 0, wall, 0, .1); [b.l([(x, -2200), (x, 0)], 20, sh(wall, -.1), .8) for x in range(-1500, 1600, 200)]; b.r(-1600, -20, 3200, 900, 0, '#8d8a94', 7); b.p([(-1600, -1500), (0, -1900), (1600, -1500), (1600, -1440), (0, -1830), (-1600, -1440)], '#a8503a'); [b.r(x, -1460, 44, 1440, 4, '#a8703f') for x in (-620, 580)]
+def sky(w, c1='#6fc3f5', c2='#d6f1ff', n=7, v=0, rise=0):
+    """open sky with drifting clouds, drawn in world units over the set; v = sideways speed, rise = how fast we go up"""
+    b = w.b; c = b.c; S = skia.GradientShader.MakeLinear([skia.Point(0, -2400), skia.Point(0, 800)], [col(c1), col(c2)]); c.drawRect(skia.Rect.MakeLTRB(-4000, -5000, 4000, 3000), skia.Paint(Shader=S))
+    for i in range(n):
+        X = (h1(i + 3) * 2600 + w.t * v * (.5 + h1(i))) % 2600 - 1300; Y = (h1(i + 40) * 2600 + w.t * rise * (.5 + h1(i + 8))) % 2600 - 1900; props.cloud(b, X, Y, .7 + h1(i + 70) * .9)
+def deck(w, rail=True, c='#c9a27a', y=0):
+    """the gym roof: planks and a yellow rail"""
+    b = w.b; rail and [P(w, 'ZG26:2', x, y - 30, 1.25) for x in (-780, 0, 780)]; b.r(-1600, y - 34, 3200, 1200, 0, c, 7); [b.l([(x, y - 30), (x * 1.5, y + 900)], 5, sh(c, -.2)) for x in range(-1400, 1500, 160)]
+def gymbox(w, x, y, k=1., fly=True): P(w, 'flying Bolt Gym', x, y, k)
+def worn(w, n, what, k=1., dy=30, rot=0):
+    """hang a thing round a neck"""
+    j = w.j[who(n)]; x = lerp(j['neck'][0], j['chest'][0], .5); P(w, what, x, j['neck'][1] + dy + 190 * k, k, rot)
+GOLD = lambda b: props.medal(b, GD, '#3f7fe8', 1., '1')
+def tongue(w, n='Z', k=1.):
+    """a dog's idea of a human face"""
+    j = w.j[who(n)]; r = j['r']; x = j['head'][0] + 30 * S_(j['yaw']) * k; y = j['head'][1] + r * .52; w.b.s(f'M{x - 20 * k} {y - 8}L{x + 20 * k} {y - 8}L{x + 20 * k} {y + (40 + 10 * S_(w.t * 14)) * k}Q{x} {y + (64 + 12 * S_(w.t * 14)) * k} {x - 20 * k} {y + (40 + 10 * S_(w.t * 14)) * k}Z', '#ff8a9a', 6)
+def gallop(w, n, x, y=0, s=.8, f='happy', v=None, lick=True, flip=False):
+    """a person running on hands and feet"""
+    q = w.t * 9; j = pushup(w, n, x, y - 30 * abs(S_(q)), .92 + .08 * S_(q), f, s, flip=flip); return j

@@ -1,0 +1,16 @@
+{
+ "file": "ZG21.mp4",
+ "sha256": "575c9c3b27203a6a884b01bbd824a0bed4a1ccba1a7b20c84e91487bc7c7517d",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": "30/1",
+ "seconds": 63.533333,
+ "lufs": -14.1,
+ "true_peak": -1.8,
+ "black": 0,
+ "freeze": 0,
+ "shots": 14,
+ "human_review": null
+}

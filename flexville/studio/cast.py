@@ -304,7 +304,7 @@ def draw(b, name, P, yaw=0., lift=0., lr=(0, 0), F=None, talk=0., blink=0., t=0.
         if mus: muscle(b, h, k, 58, 42, .30); muscle(b, k, a, 42, 25, .34); b.e(k[0], k[1], 38, 36, INK, 0, 0)
         elif bot == 'pants': limb(b, (h, k, (lerp(k[0], a[0], .86), lerp(k[1], a[1], .86))), 50, bc, True, b.ow); limb(b, ((lerp(k[0], a[0], .9), lerp(k[1], a[1], .9)), a, a), 22, skin, False)
         else: limb(b, (h, k, a), lw, skin)
-        shoe(b, a[0], a[1] + B['ank'] * (1 if not (lr[0] or lr[1]) else .6), J['fy' + s], J['fp' + s], sd, *sole, s=1.12 if mus else 1.)
+        shoe(b, a[0], a[1] + B['ank'] * (1 if not (lr[0] or lr[1]) else .6), J['fy' + s], J['fp' + s], sd, *((over or {}).get('shoe' + s) or sole), s=1.12 if mus else 1.)
     def arm(s, hand_=True):
         h, e, a = S['sh' + s], S['el' + s], S['ha' + s]; sd = 1 if s == 'L' else -1; kk = P['k' + s]; A = ang(e, a)
         if mus: muscle(b, h, e, 50, 40, .55); muscle(b, e, a, 42, 24, .45); b.e(h[0], h[1] + 4, 62, 58, INK, 0, 0); hilite(b, h[0] - 14, h[1] - 18, 34, 26)
