@@ -179,7 +179,7 @@ def connect(app, channel, name):
         open_channel(app, channel, name, kept(app, channel))
         say(f'✅ {name} đã nối từ trước, quyền còn dùng được.')
         return
-    code = read_code(app, channel, os.environ.get('YT_CODE', '') + '\n' + os.environ.get('YT_CODE_BONGDA', ''))
+    code = read_code(app, channel, os.environ.get('YT_CODE', '') + '\n' + os.environ.get('YT_CODE_BONGDA', '') + '\n' + os.environ.get('YOUTUBE_CODE', ''))
     if not code:
         say(f'👉 [CẤP QUYỀN KÊNH {name}]({consent_link(app, channel)})')
         return

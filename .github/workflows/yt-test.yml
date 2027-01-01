@@ -30,6 +30,7 @@ jobs:
           YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
           YT_CODE: ${{ secrets.YT_CODE }}
           YT_CODE_BONGDA: ${{ secrets.YT_CODE_BONGDA }}
+          YOUTUBE_CODE: ${{ secrets.YOUTUBE_CODE }}
         run: python3 yt_test/upload.py
       - name: Remove the temporary branches of films that are already uploaded
         if: success()
