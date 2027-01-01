@@ -1,1 +1,41 @@
-{"action": "seal", "channel": "@dechecocacloai"}
+{
+ "action": "upload",
+ "channel": "@dechecocacloai",
+ "files_branch": "dcc-hd043",
+ "items": [
+  {
+   "package": {
+    "parts": [
+     "HD043.p0",
+     "HD043.p1"
+    ],
+    "file": "HD043.mp4",
+    "sha256": "715b8b80797ae71e9451796f79acea3b8feb7f65dda8f5b38d5b2f62aac9452d",
+    "sealed": "mBKT0up5XhfNTVVgE21UDFQ7RBXqYkoiKgLBOxXTDDHZWmgYKXQt5SLlTVRR+xXhHnz3jD+MN1h9iHB32747Jdo/kLEkWFm/sYWcAqjlUy1PlTeyv2kvCMBGUB3ZzWaxdiLPQLPnaehUvbzv"
+   },
+   "thumbnail": "HD043.jpg",
+   "title": "Thiếu 1 Mã vẫn thắng: Trềnh A Sáng lấy TỐT đổi XE | Cờ tướng hay",
+   "description": "Hai lần dao kề cổ, hai lần Hắc Tướng không đâm. Lần thứ ba, người ra tay là một con Tốt. Con Tốt Đổi Cỗ Xe: một ván cờ tướng kể theo giọng kiếm hiệp.\n\nKỳ thủ: quân đỏ Trang Hoành Minh, quân đen Trềnh A Sáng.\nTrận đấu: Giải vô địch châu Á lần 12, năm 2002.\nKết quả: bên đi sau thắng sau 56 hiệp.\nĐòn xuất hiện trong ván: đòn đôi, Xe Pháo phối hợp, chiếu đôi, thí Mã.\n\nCác hồi:\n0:00 Bày trận\n1:43 Đòn đôi\n3:25 Gõ Cửa Lúc Canh Ba\n5:15 Xe Pháo phối hợp\n7:16 Ngồi Yên Mà Tới\n9:09 Lá Rơi Không Tiếng\n10:48 Chiếu mở\n12:07 Trúc Gãy Còn Đứng\n\nNước đi giữ đúng kỳ phổ. Tên chiêu và nhân vật là hư cấu của kênh. Giọng đọc và hình do máy tính tạo ra.\n\nĐế Chế Cờ: cờ tướng, cờ úp, cờ vua kể theo giọng kiếm hiệp. https://www.youtube.com/@dechecocacloai\n\n#CờTướng #DeCheCo #BinhLuanCo #TrềnhASáng",
+   "category": "20",
+   "tags": [
+    "cờ tướng",
+    "bình luận cờ tướng",
+    "cờ tướng hay",
+    "ván cờ tướng đỉnh cao",
+    "chiến thuật cờ tướng",
+    "cờ tướng Việt Nam",
+    "Trang Hoành Minh",
+    "Trềnh A Sáng",
+    "cờ tướng đòn đôi",
+    "cờ tướng xe pháo phối hợp",
+    "cờ tướng chiếu đôi",
+    "cờ tướng thí mã",
+    "con tốt đổi cỗ xe",
+    "cờ kiếm hiệp",
+    "đế chế cờ"
+   ],
+   "language": "vi",
+   "publishAt": "2027-01-01T21:16:00+07:00"
+  }
+ ]
+}
