@@ -1,0 +1,28 @@
+{
+ "note": "What the channel owner approved, in their own words. Nothing else counts as approved.",
+ "reviews": [
+  {
+   "date": "2027-01-01",
+   "by": "owner",
+   "words": "Duyệt âm lượng push lun",
+   "approved": [
+    "audio level"
+   ],
+   "not_yet_scored": [
+    "picture",
+    "story",
+    "voice"
+   ],
+   "files": [
+    {
+     "file": "TEASER.mp4",
+     "sha256": "1852e8fb6cbb240e0494bca1905a2071d6aaa426d63cec1c7538db692217f2ef"
+    },
+    {
+     "file": "ZG01.mp4",
+     "sha256": "2c38f1334a22a2fdb8f073a52e5945cb86c2c639dc296cf4751897aae6f8bac3"
+    }
+   ]
+  }
+ ]
+}
