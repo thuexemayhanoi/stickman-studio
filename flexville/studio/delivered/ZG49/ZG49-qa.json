@@ -1,0 +1,16 @@
+{
+ "file": "ZG49.mp4",
+ "sha256": "a9b09fd662b08338ef264b1ca510a581c66c02255308979b76148badd4496fa6",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": "30/1",
+ "seconds": 69.2,
+ "lufs": -14.0,
+ "true_peak": -1.5,
+ "black": 0,
+ "freeze": 0,
+ "shots": 14,
+ "human_review": null
+}

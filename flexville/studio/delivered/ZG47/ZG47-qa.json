@@ -1,0 +1,16 @@
+{
+ "file": "ZG47.mp4",
+ "sha256": "a890d4a9218349ed30537bea30c8000ae36b3c23148e20db11047267a25435a3",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": "30/1",
+ "seconds": 69.166667,
+ "lufs": -14.1,
+ "true_peak": -1.4,
+ "black": 0,
+ "freeze": 0,
+ "shots": 13,
+ "human_review": null
+}

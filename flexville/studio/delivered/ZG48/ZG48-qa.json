@@ -1,0 +1,16 @@
+{
+ "file": "ZG48.mp4",
+ "sha256": "c8b3cb0bf0d30d9bc2f3473cafeb9aa02d97a51364f5de9c89e7e725cf6b63c1",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": "30/1",
+ "seconds": 69.833333,
+ "lufs": -14.0,
+ "true_peak": -1.3,
+ "black": 0,
+ "freeze": 0,
+ "shots": 13,
+ "human_review": null
+}

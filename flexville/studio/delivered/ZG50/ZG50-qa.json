@@ -1,0 +1,16 @@
+{
+ "file": "ZG50.mp4",
+ "sha256": "2b9ba308a9649a62b6312345c4c7dfebde40a0fc49d97885b1ecd0611b1a6ef7",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": "30/1",
+ "seconds": 73.4,
+ "lufs": -14.0,
+ "true_peak": -1.5,
+ "black": 0,
+ "freeze": 0,
+ "shots": 15,
+ "human_review": null
+}
