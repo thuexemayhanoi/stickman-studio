@@ -44,6 +44,52 @@ jobs:
             test -n "$B" || continue
             git push -q origin --delete "refs/heads/$B" && echo "Removed $B" || echo "::warning::Could not remove $B"
           done < /tmp/done
+      - name: Remove the 36 Zippy Flexville temporary branches, once (owner approved 2027-01-01)
+        if: success()
+        run: |
+          while read -r SHA B; do
+            test -n "$B" || continue
+            NOW=$(git ls-remote origin "refs/heads/$B" | cut -f1)
+            test "$NOW" = "$SHA" || { echo "Left $B alone: it changed or is gone"; continue; }
+            git push -q origin --delete "refs/heads/$B" && echo "Removed $B" || echo "::warning::Could not remove $B"
+          done <<'LIST'
+          555e286cc62e0723b0534c5852cf0132965c7bd5 zg-01-01-95941
+          c88703f86c77a52d9a5d6339b11895b31d14f8a3 zg-02-03-96586
+          438e6a472435e9aba04a28f46f1426a72eff1343 zg-04-05-96955
+          6b2403912b678870682dd07540944f7f838b4471 zg-06-07-97474
+          3b4742fb232e7255ab52472909190793e008ad1b zg-08-10-97719
+          e95184b4f89fb6cbdc6ca421fe897fb1a0b88b35 zg-11-11-97973
+          ab0149d2df0c99922fc9a5900c000b5f5fb92441 zg-12-12-98202
+          1e1857020b200ed1d5809f0b179f6079d7f31a58 zg-13-15-99077
+          9567767638e602078a6842c7873c2c34d492006b zg-16-21-99853
+          d7c95e207e37158001651eaa9e4911ac70046d9c zg-17-19-99663
+          69c89d85c43d010ff57cbbab4006d93dd13dc718 zg-22-24-15
+          61916dc560010865649a9b56e58ea8e324c45a78 zg-25-27-350
+          8e2614e993c883e2aae9549f901ae2ba76181142 zg-26-26-483
+          566b6600c3af09732e21933f3afe27e79019dc4f zg-28-28-831
+          20b732ae17144d8f7b2f63a5c6d46e7947dfc022 zg-29-29-652
+          004ed5e4d8368094747b6c235d92dfcdfe589113 zg-30-30-1139
+          32ee780c4426a7bf4a830636f470bcb4545146aa zg-31-31-958
+          b8e28bdb8c22c9f3978c9db48870caed8ff5d3be zg-32-32-1437
+          c9765ac3878cb71ec989ceb0c2b9bf70902b0a34 zg-33-33-1338
+          a9d1dac68ff844012baaf53bc95a65a1c867254d zg-34-34-1817
+          b615d2edacd8eb3d2e94c92a93421dbdc5e22bd0 zg-35-35-1669
+          dbb7939b0e099f8b9ec569bc0929f72f563d72ca zg-36-36-2189
+          d181dbfd1f9aa41b8001e0822241d732ab6f894e zg-37-37-1978
+          fc0e76a7a2a1807224c198cd1f077cb51952f006 zg-38-38-2455
+          4753943d70eff4b9df4c32984d2d26c851915cd5 zg-39-39-2307
+          60d293820d4e988e4c7e5cc3f4bfbe5460344e89 zg-40-40-2743
+          c7ac7aead8942acc5f5643ece7d6c878d8ee6574 zg-41-41-2605
+          9b0e64f073bda50960ae13725b1fa27ba3f634fa zg-42-42-3433
+          36f2e529635350552c1299a8b3114702b20eb12e zg-43-43-2882
+          847f31d36c003e0cd613efa0081fbd3621f43e8e zg-44-44-3573
+          8fab5d355f05a0afadb7334934e7a74f41200f77 zg-45-45-3693
+          1077d814128ac2cb39020ebebc0038626b75a202 zg-46-46-3831
+          8ca058d0f2882f97cf8b7a98e19f7f683592d19c zg-47-47-3960
+          ca4b658525fcee7c0b20df8364ef6b6c2388004f zg-48-48-4111
+          0dbea44f8321130d1f586b9baf390cc5c89be4d8 zg-49-49-4248
+          6bd592857f25f01766dc2927eb6aa835a60d7df2 zg-50-50-4407
+          LIST
       - name: Hand over the encrypted inventory
         if: hashFiles('yt_test/inventory.enc') != ''
         uses: actions/upload-artifact@v4
