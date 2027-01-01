@@ -1,0 +1,16 @@
+{
+ "file": "ZG34.mp4",
+ "sha256": "0f01853cdb33c67c7cc02409cc1fb1a9aa9cb71b87e013647764658a5a28d443",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": "30/1",
+ "seconds": 62.933333,
+ "lufs": -14.0,
+ "true_peak": -1.4,
+ "black": 0,
+ "freeze": 0,
+ "shots": 14,
+ "human_review": null
+}

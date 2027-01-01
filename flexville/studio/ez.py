@@ -286,3 +286,51 @@ def tongue(w, n='Z', k=1.):
 def gallop(w, n, x, y=0, s=.8, f='happy', v=None, lick=True, flip=False):
     """a person running on hands and feet"""
     q = w.t * 9; j = pushup(w, n, x, y - 30 * abs(S_(q)), .92 + .08 * S_(q), f, s, flip=flip); return j
+def hbar(w, x, y, k=1., v=1., name='ZIPPY', legs=False, c='#e8433f'):
+    """a game health bar, ten pieces; legs = it is leaving"""
+    b = w.b
+    with b.at(x, y, 0, k):
+        if legs: a = S_(w.t * 12); [b.l([(d * 60, 36), (d * 60 + 26 * a * d, 100 - 16 * max(0, a * d))], 12) for d in (-1, 1)]; b.r(230, 10, 110, 84, 12, '#a8703f'); b.arc(285, 10, 22, 180, 360, 9); b.l([(190, 20), (256, 16)], 11)
+        b.r(-230, -34, 460, 68, 20, '#25242c'); [b.r(-212 + i * 43, -20, 36, 40, 6, c if i < round(v * 10) else '#4a3038', 0) for i in range(10)]; b.s('M-262 30C-330 -20 -310 -70 -262 -40C-214 -70 -194 -20 -262 30Z', '#ff5d6e')
+        if legs: b.e(-24, -4, 15, 17, '#fff', 4); b.e(24, -4, 15, 17, '#fff', 4); b.e(-22, -2, 5, 7, INK, 0, 0); b.e(26, -2, 5, 7, INK, 0, 0)
+        else: b.t(0, -64, name, 46, '#fff', 'lucky', 8, INK)
+def bed(w, x, y=0, k=1., c='#6fa8e8', lump=False):
+    b = w.b
+    with b.at(x, y, 0, k): b.r(-420, -520, 60, 530, 16, '#a8703f'); b.r(-400, -170, 800, 90, 16, '#a8703f'); [b.r(q, -90, 44, 96, 8, '#7a4a2a') for q in (-380, 340)]; b.r(-380, -270, 770, 120, 44, '#fff'); b.r(-350, -340, 220, 100, 44, '#fff'); b.r(-130, -290, 530, 150, 40, c); lump and b.s('M-60 -270C0 -380 260 -380 330 -270Z', c)
+def exc(w, i, x, y, k=1., rot=0, flip=False, t0=0): P(w, lambda b: special.minizip(b, w.t + t0, i, .24), x, y, k, rot, sx=-1 if flip else 1)
+def mill4(w, x, y, k=1.5, run=1., face='smile', basket=False, wheels=False, flip=False, screen_=None, rot=0):
+    """the treadmill that wanted to see the world"""
+    b = w.b; t = w.t
+    with b.at(x, y - 20 * k * abs(S_(t * 9)) * run, rot, -k if flip else k, k):
+        if wheels: [props.wheel(b, X, -30, 34, rot=t * 400 * run) for X in (-180, 170)]
+        else: [(b.l([(X, -60), (X + 40 * S_(t * 11 + i * 1.6) * run, -24)], 16), b.r(X - 30 + 40 * S_(t * 11 + i * 1.6) * run, -26, 74, 26, 12, '#fff', 6)) for i, X in enumerate((-190, -90, 60, 160))]
+        b.s('M-250 -66L210 -66L230 -118L-250 -118Z', DK); b.s('M-236 -118L216 -118L206 -134L-226 -134Z', '#22232b'); b.tube([(190, -116), (236, -486)], 24, ST); b.tube([(228, -416), (110 + 14 * S_(t * 7) * (face == 'no'), -428)], 16, ST); b.s('M150 -560L330 -526L316 -420L140 -452Z', OR)
+        if screen_: b.s('M168 -540L310 -512L300 -438L158 -464Z', '#b9f6ff', 4); screen_(b)
+        else: b.s('M168 -540L310 -512L300 -438L158 -464Z', '#b9f6ff', 4); bl = (t * .8) % 2.3 < .1; [b.e(X, Y, 9, 2 if bl else 13, INK, 0, 0) for X, Y in ((210, -498), (262, -488))]; b.l({'smile': 'M206 -468Q232 -446 262 -458', 'sad': 'M208 -456Q234 -478 260 -446', 'no': 'M210 -464L260 -454'}[face], 7)
+        if basket: P(w, 'ZG34:2', -170, -130, .8); b.e(150, -150, 30, 24, GD); b.r(120, -146, 60, 10, 4, GD, 4)
+class frosted:
+    """everything drawn inside becomes a soft shape behind frosted glass"""
+    def __init__(s, b, c='#4f6f9a', bl=11, a=.85): s.b, s.c, s.bl, s.a = b, c, bl, a
+    def __enter__(s): s.b.c.saveLayer(None, skia.Paint(ImageFilter=skia.ImageFilters.Blur(s.bl, s.bl), ColorFilter=skia.ColorFilters.Blend(col(s.c, s.a), skia.BlendMode.kSrcIn)))
+    def __exit__(s, *a): s.b.c.restore()
+def curve(pts, u=1., n=14):
+    """points along a smooth line through pts, only the first u of its length"""
+    Q = [pts[0], *pts, pts[-1]]; o = []
+    for i in range(1, len(Q) - 2):
+        p0, p1, p2, p3 = Q[i - 1:i + 3]
+        for j in range(n): t = j / n; o.append(tuple(.5 * (2 * p1[q] + (p2[q] - p0[q]) * t + (2 * p0[q] - 5 * p1[q] + 4 * p2[q] - p3[q]) * t * t + (3 * p1[q] - p0[q] - 3 * p2[q] + p3[q]) * t ** 3) for q in (0, 1)))
+    o.append(pts[-1]); L = [0.]; [L.append(L[-1] + math.dist(a, b_)) for a, b_ in zip(o, o[1:])]; T_ = L[-1] * cl(u); r = [o[0]]
+    for a, b_, l0, l1 in zip(o, o[1:], L, L[1:]):
+        if l1 <= T_: r.append(b_)
+        else: q = (T_ - l0) / max(1e-6, l1 - l0); r.append((lerp(a[0], b_[0], q), lerp(a[1], b_[1], q))); break
+    return r if len(r) > 2 and math.dist(r[-1], r[-2]) > 1e-3 else [*r[:-1], r[-1], (r[-1][0] + .5, r[-1][1] + .1)] if len(r) > 1 else [r[0], (r[0][0] + 1, r[0][1]), (r[0][0] + 2, r[0][1])]
+def longarm(w, pts, u=1., hand='long', k=1., side=1):
+    """Zippy's arm, as long as you like; returns where the hand is"""
+    q = curve(pts, u); special.noodle(w.b, q[::3] + [q[-1]] if len(q) > 9 else q, (hand, 0), k, 24, side); return q[-1]
+def cold(w, a=.20, c='#5f9fe8'): w.b.c.drawRect(skia.Rect.MakeLTRB(-4000, -5000, 4000, 3000), w.b.paint(c, a))
+def stopw(w, x, y, k=1., on=True, glow_=0.): glow_ and w.b.glow(x, y - 120 * k, 260 * k, '#ff8a2e', glow_); P(w, 'ZG37:0', x, y, k)
+def fam(w, x, y=0, k=.9, f=('wow', 'yell', 'happy', 'shock'), run=0., rot=0, sx=1):
+    """Dad, Mom, Pip and Zippy on one pair of legs; f = their faces in that order"""
+    P(w, lambda b: special.family(b, w.t, f, run), x, y, k, rot, sx=sx)
+# ---- city blocks seen from above the street
+def town(w, y, k=1.): b = w.b; [(b.r(x, y - h1(i) * 420 * k - 160, 190 * k, 1900, 0, ('#8aa8c8', '#7c98ba', '#9bb6d2')[i % 3], 6), [b.r(x + 30 * k + (j % 2) * 80 * k, y - h1(i) * 420 * k - 110 + (j // 2) * 90, 44 * k, 50, 4, '#ffe9a0', 0) for j in range(6)]) for i, x in enumerate(range(-1400, 1500, int(200 * k)))]

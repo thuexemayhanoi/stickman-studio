@@ -1,0 +1,16 @@
+{
+ "file": "ZG29.mp4",
+ "sha256": "e1ee84cc96dc25b926839e78cdf56a9e082ac2d4cecdf7f3c6498998d3a192ca",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": "30/1",
+ "seconds": 64.733333,
+ "lufs": -14.0,
+ "true_peak": -1.4,
+ "black": 0,
+ "freeze": 0,
+ "shots": 14,
+ "human_review": null
+}

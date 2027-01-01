@@ -35,5 +35,11 @@
   "made_for_kids": false,
   "category": "1",
   "channel": "@oddstickgym",
-  "publish_at": "2027-01-12T19:00:00-05:00"
+  "publish_at": "2027-01-12T19:00:00-05:00",
+  "youtube": {
+    "id": "ldWQm_REcIA",
+    "url": "https://youtube.com/shorts/ldWQm_REcIA",
+    "publish_at": "2027-01-12T19:00:00-05:00",
+    "uploaded": "2027-01-01T10:37:32+00:00"
+  }
 }

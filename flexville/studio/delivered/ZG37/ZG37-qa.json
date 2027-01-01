@@ -1,0 +1,16 @@
+{
+ "file": "ZG37.mp4",
+ "sha256": "7f8711b9e828608283feed494323cdcacf5b3a60459525748e15aeea4688b291",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": "30/1",
+ "seconds": 65.6,
+ "lufs": -14.0,
+ "true_peak": -1.4,
+ "black": 0,
+ "freeze": 0,
+ "shots": 14,
+ "human_review": null
+}
