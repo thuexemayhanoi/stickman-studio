@@ -69,7 +69,7 @@ Không đăng lại một tập đã có mục `youtube` trong JSON, vì sẽ th
 ## Trạng thái
 
 - `ep/teaser.py`: video mẫu 15 giây, gồm câu mở đầu của 8 tập. Đã dựng, qua kiểm tra máy.
-- Đang làm loạt 50 tập theo lịch New York: `data/schedule.json`. Tập nào đã đăng thì `delivered/ZGnn/ZGnn.json` có mục `youtube` (mã video, giờ công khai).
+- Đủ 50 tập đã lên YouTube ngày 2027-01-01, riêng tư, hẹn giờ New York theo `data/schedule.json` (ZG01 ngày 1/1 đến ZG50 ngày 4/2). `publish.py --status` cùng ngày: 50/50 đúng giờ, đủ thẻ. Còn 36 nhánh tạm `zg-*` chứa MP4 chưa xóa được vì phiên làm việc không có quyền xóa nhánh. Mỗi tập có `delivered/ZGnn/ZGnn.json` có mục `youtube` (mã video, giờ công khai).
 - Dàn cảnh viết bằng `ez.py` (lối viết tắt), tiêu đề, mô tả và lịch ở `seo.py`, đăng bằng `publish.py`. SRT, JPG, JSON của từng tập nằm ở `delivered/`.
 - Chủ kênh đã duyệt **âm lượng** ngày 2027-01-01 (`delivered/owner-review.json`). Hình, truyện, giọng chưa có điểm duyệt.
 

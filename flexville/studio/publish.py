@@ -1,6 +1,6 @@
 """Hand finished films to the channel through the repo's YouTube connection (branch yt-test), then file their SEO.
 python publish.py zg02 zg03 ...   uploads PRIVATE with the New York time from seo.calendar(); YouTube makes each public at that minute.
-One temporary branch carries the MP4 and JPG, and is deleted after a successful run. No token is read or printed here."""
+One temporary branch carries the MP4 and JPG, deleted after a successful run where the session may delete branches (it prints the name when it may not). No token is read or printed here."""
 import sys, os, json, re, shutil, subprocess, time, tempfile, datetime as dt
 import seo
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.normpath(os.path.join(HERE, '..', '..')); WORK = os.environ['FLEX_WORK']; R = 'thuexemayhanoi/stickman-studio'; ID = ['-c', 'user.name=Claude', '-c', 'user.email=noreply@anthropic.com']
@@ -38,7 +38,7 @@ def main(eps):
         e = f'ZG{n:02d}'; v = next((re.search(r'video/([\w-]+)/edit', z)[1] for z in L if e + '.mp4' in z and '/edit' in z), None); f = f'{HERE}/delivered/{e}/{e}.json'
         if v: j = json.load(open(f)); j['youtube'] = dict(id=v, url=f'https://youtube.com/shorts/{v}', publish_at=j['publish_at'], uploaded=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')); json.dump(j, open(f, 'w'), indent=2, ensure_ascii=False)
         print(e, v or 'NOT UPLOADED')
-    if res == 'success': sh('git', 'push', '-q', 'origin', '--delete', f'refs/heads/{branch}', ok=True)
+    if res == 'success' and subprocess.run(['git', 'push', '-q', 'origin', '--delete', f'refs/heads/{branch}'], cwd=REPO, capture_output=True).returncode: print('could not delete the temporary branch', branch)
 def vid(e): return json.load(open(f'{HERE}/delivered/{e}/{e}.json'))['youtube']['id']
 def cover(eps):
     """python publish.py --cover zg36 : a new picture for a film that is already up; changes nothing else"""
