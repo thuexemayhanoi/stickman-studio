@@ -38,4 +38,13 @@ class Studio(unittest.TestCase):
     def test_encoder_keeps_colours(self):
         import inspect, director
         self.assertIn('out_color_matrix=bt709', inspect.getsource(director._seg))
+    def test_calendar_and_titles(self):
+        import seo
+        C = seo.calendar(); M = [seo.meta(n) for n in range(1, 51)]; self.assertEqual(sorted(C), list(range(1, 51)))
+        by = collections.defaultdict(list); [by[t.date()].append(t) for t in C.values()]; days = sorted(by)
+        for d in days:
+            self.assertEqual([t.hour for t in sorted(by[d])], [10, 19] if d.weekday() >= 4 else [19]); self.assertTrue(all(str(t.tzinfo) == 'America/New_York' and t.minute == 0 for t in by[d]))
+        self.assertEqual((days[-1] - days[0]).days + 1, len(days))
+        for m in M: self.assertTrue(3 <= len(m['title'].split()) <= 5, m['title']); self.assertIs(m['made_for_kids'], False); self.assertIn('sub_confirmation=1', m['description']); self.assertLessEqual(sum(len(t) + 2 for t in m['tags']), 500)
+        self.assertEqual(len({m['title'] for m in M}), 50); self.assertEqual(len({m['description'] for m in M}), 50)
 if __name__ == '__main__': unittest.main()

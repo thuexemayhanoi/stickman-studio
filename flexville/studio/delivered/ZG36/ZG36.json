@@ -35,5 +35,11 @@
   "made_for_kids": false,
   "category": "1",
   "channel": "@oddstickgym",
-  "publish_at": "2027-01-24T19:00:00-05:00"
+  "publish_at": "2027-01-24T19:00:00-05:00",
+  "youtube": {
+    "id": "vfQHg6Dchso",
+    "url": "https://youtube.com/shorts/vfQHg6Dchso",
+    "publish_at": "2027-01-24T19:00:00-05:00",
+    "uploaded": "2027-01-01T11:17:46+00:00"
+  }
 }

@@ -47,6 +47,18 @@ Tạo `ep/zgNN.py`, mỗi câu thoại là một `Shot(lời, hàm vẽ, tiếng
 
 Luật: không đưa tên giọng vào lời đọc. Lời của vai khác do Zippy nhại, viết trong `<d:...>` (trầm), `<h:...>` (cao), `<r:...>` (robot).
 
+**Viết nhanh bằng `ez.py`** (ZG02–ZG50 đều viết kiểu này): `C` máy quay, `A` diễn viên, `P` đạo cụ, `BE` con vật, `HD` đồ cầm tay, `FX` chữ và kỹ xảo, `Q` một câu thoại kèm tiếng. Giờ viết bằng giây (`'1.2'`), bằng lời đọc (`'@từ'`, `'@từ#2'`, `'@từ+.3'`) hoặc tính từ cuối cảnh (`'e-.5'`). Mẫu ngắn: `ep/zg44.py`.
+
+## Đăng
+
+```
+python publish.py zg12 zg13        # tải lên riêng tư, hẹn giờ theo seo.calendar() (New York)
+python publish.py --cover zg36     # chỉ thay ảnh bìa của video đã lên
+python publish.py --status         # hỏi YouTube cả loạt, so với lịch (chỉ đọc)
+```
+
+Không đăng lại một tập đã có mục `youtube` trong JSON, vì sẽ thành hai video. Quyền hiện có không tải được phụ đề, nên SRT nằm ở `delivered/`.
+
 ## Nguồn và giấy phép
 
 - Khung xương, bảng thế, thư viện động tác và kỹ xảo: `thuexemayhanoi/hoathinh`, `modules/wuxia`, commit `da9bdd0`, cùng chủ. Viết lại bằng Python, vẽ lại 2D. Kho gốc không bị sửa.

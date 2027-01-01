@@ -14,11 +14,11 @@ def wait_free():
         if not busy(): return
         time.sleep(15)
     raise SystemExit('the connection stayed busy for 20 minutes')
-def run(req, note):
-    """push one request, wait for its run, return the log lines"""
+def run(req, note, add=()):
+    """push one request (with the small files it needs in yt_test/), wait for its run, return the log lines"""
     d = tempfile.mkdtemp(); wait_free(); sh('git', 'fetch', '-q', '--depth=1', 'origin', 'yt-test'); sh('git', 'worktree', 'add', '-q', '--detach', d + '/w', 'FETCH_HEAD')
     try:
-        w = d + '/w'; json.dump(req, open(w + '/yt_test/request.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1); sh('git', 'add', 'yt_test/request.json', cwd=w); sh('git', *ID, 'commit', '-qm', note, cwd=w); sh('git', 'push', '-q', 'origin', 'HEAD:refs/heads/yt-test', cwd=w); head = sh('git', 'rev-parse', 'HEAD', cwd=w)
+        w = d + '/w'; json.dump(req, open(w + '/yt_test/request.json', 'w', encoding='utf8'), ensure_ascii=False, indent=1); [(os.makedirs(os.path.dirname(f'{w}/yt_test/{q}'), exist_ok=True), shutil.copy(p, f'{w}/yt_test/{q}')) for p, q in add]; sh('git', 'add', 'yt_test/request.json', *[f'yt_test/{q}' for _, q in add], cwd=w); sh('git', *ID, 'commit', '-qm', note, cwd=w); sh('git', 'push', '-q', 'origin', 'HEAD:refs/heads/yt-test', cwd=w); head = sh('git', 'rev-parse', 'HEAD', cwd=w)
     finally: sh('git', 'worktree', 'remove', '--force', d + '/w', ok=True)
     for _ in range(360):
         time.sleep(10); q = sh('gh', 'api', f'repos/{R}/actions/runs?head_sha={head}', '--jq', '.workflow_runs[0]|[.id,.status,.conclusion]|@tsv', ok=True).split('\t')
@@ -39,4 +39,14 @@ def main(eps):
         if v: j = json.load(open(f)); j['youtube'] = dict(id=v, url=f'https://youtube.com/shorts/{v}', publish_at=j['publish_at'], uploaded=dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds')); json.dump(j, open(f, 'w'), indent=2, ensure_ascii=False)
         print(e, v or 'NOT UPLOADED')
     if res == 'success': sh('git', 'push', '-q', 'origin', '--delete', f'refs/heads/{branch}', ok=True)
-if __name__ == '__main__': main([a.lower() for a in sys.argv[1:]])
+def vid(e): return json.load(open(f'{HERE}/delivered/{e}/{e}.json'))['youtube']['id']
+def cover(eps):
+    """python publish.py --cover zg36 : a new picture for a film that is already up; changes nothing else"""
+    E = [e.upper() for e in eps]; res, L = run(dict(action='thumbnail', channel='@oddstickgym', items=[dict(id=vid(e), thumbnail=f'zg/{e}.jpg') for e in E]), f'Oddstick Gym: đặt lại ảnh bìa {", ".join(E)}', [(f'{HERE}/delivered/{e}/{e}.jpg', f'zg/{e}.jpg') for e in E]); print(res); print('\n'.join(L))
+def status():
+    """python publish.py --status : ask YouTube about all films (read only) and compare with data/schedule.json"""
+    E = [f'ZG{n:02d}' for n in range(1, 51) if os.path.exists(f'{HERE}/delivered/ZG{n:02d}/ZG{n:02d}.json')]; E = [e for e in E if 'youtube' in json.load(open(f'{HERE}/delivered/{e}/{e}.json'))]; res, L = run(dict(action='status', channel='@oddstickgym', ids=[vid(e) for e in E]), f'Oddstick Gym: xem lại {len(E)} video (chỉ đọc)'); bad = 0
+    for e in E:
+        z = next((z for z in L if vid(e) in z), ''); want = seo.calendar()[int(e[2:])].astimezone(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'); good = want in z or 'public' in z; bad += not good; print('ok ' if good else 'BAD', e, want, z)
+    print(res, len(E), 'films,', bad, 'to look at')
+if __name__ == '__main__': a = [a.lower() for a in sys.argv[1:]]; status() if a == ['--status'] else cover(a[1:]) if a[:1] == ['--cover'] else main(a)
