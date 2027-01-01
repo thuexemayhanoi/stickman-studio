@@ -1,0 +1,329 @@
+{
+ "ZG01": [
+  "leg press",
+  "gong",
+  "towel shelf",
+  "monkey bars",
+  "scoreboard"
+ ],
+ "ZG07": [
+  "monkey bars",
+  "spin bike",
+  "battle ropes",
+  "cable tower",
+  "speed bag"
+ ],
+ "ZG09": [
+  "cable tower",
+  "climbing wall",
+  "elliptical",
+  "punching bag",
+  "flag banner"
+ ],
+ "ZG15": [
+  "punching bag",
+  "bench press",
+  "juice bar",
+  "stair climber",
+  "gym rings"
+ ],
+ "ZG20": [
+  "stair climber",
+  "trampoline",
+  "foam roller bin",
+  "water cooler",
+  "scoreboard"
+ ],
+ "ZG27": [
+  "water cooler",
+  "medicine balls",
+  "blue lockers",
+  "plyo boxes",
+  "speed bag"
+ ],
+ "ZG30": [
+  "plyo boxes",
+  "protein vending",
+  "kettlebell shelf",
+  "squat rack",
+  "flag banner"
+ ],
+ "ZG35": [
+  "squat rack",
+  "pommel horse",
+  "weigh scale",
+  "rowing machine",
+  "gym rings"
+ ],
+ "ZG39": [
+  "rowing machine",
+  "dumbbell wall",
+  "leg press",
+  "gong"
+ ],
+ "ZG43": [
+  "gong",
+  "towel shelf",
+  "monkey bars",
+  "spin bike"
+ ],
+ "ZG50": [
+  "spin bike",
+  "battle ropes",
+  "cable tower",
+  "climbing wall"
+ ],
+ "ZG02": [
+  "armchair",
+  "window seat",
+  "tv corner",
+  "big plant",
+  "kitchen shelf"
+ ],
+ "ZG05": [
+  "mint fridge",
+  "floor lamp",
+  "toy chest",
+  "coat rack",
+  "cuckoo clock"
+ ],
+ "ZG14": [
+  "dining table",
+  "washing machine",
+  "aquarium",
+  "bookshelf",
+  "family photos"
+ ],
+ "ZG17": [
+  "stove",
+  "armchair",
+  "window seat",
+  "tv corner",
+  "kitchen shelf"
+ ],
+ "ZG19": [
+  "big plant",
+  "mint fridge",
+  "floor lamp",
+  "toy chest",
+  "cuckoo clock"
+ ],
+ "ZG25": [
+  "coat rack",
+  "dining table",
+  "washing machine",
+  "aquarium",
+  "family photos"
+ ],
+ "ZG33": [
+  "bookshelf",
+  "stove",
+  "armchair",
+  "window seat"
+ ],
+ "ZG42": [
+  "tv corner",
+  "big plant",
+  "mint fridge",
+  "floor lamp"
+ ],
+ "ZG03": [
+  "lift doors",
+  "door 7",
+  "hall stairs",
+  "umbrella stand",
+  "fire extinguisher"
+ ],
+ "ZG08": [
+  "umbrella stand",
+  "laundry cart",
+  "door 5",
+  "door 6",
+  "notice board"
+ ],
+ "ZG10": [
+  "door 6",
+  "door 4",
+  "potted fern",
+  "radiator",
+  "wall bicycle"
+ ],
+ "ZG18": [
+  "radiator",
+  "lift doors",
+  "door 7",
+  "hall stairs",
+  "mailboxes"
+ ],
+ "ZG28": [
+  "hall stairs",
+  "umbrella stand",
+  "laundry cart",
+  "door 5",
+  "wall sconces"
+ ],
+ "ZG36": [
+  "door 5",
+  "door 6",
+  "door 4",
+  "potted fern",
+  "fire extinguisher"
+ ],
+ "ZG48": [
+  "potted fern",
+  "radiator",
+  "lift doors",
+  "door 7",
+  "notice board"
+ ],
+ "ZG06": [
+  "oil barrel",
+  "old television",
+  "lawn mower",
+  "dad invention",
+  "disco corner"
+ ],
+ "ZG11": [
+  "dad invention",
+  "surfboards",
+  "water heater",
+  "paint shelves"
+ ],
+ "ZG24": [
+  "paint shelves",
+  "workbench",
+  "step ladder",
+  "moving boxes"
+ ],
+ "ZG32": [
+  "moving boxes",
+  "tire stack",
+  "sled and skis",
+  "family car"
+ ],
+ "ZG40": [
+  "family car",
+  "tool wall",
+  "oil barrel",
+  "old television"
+ ],
+ "ZG47": [
+  "old television",
+  "lawn mower",
+  "dad invention",
+  "surfboards"
+ ],
+ "ZG04": [
+  "swing set",
+  "ice cream cart",
+  "round tree",
+  "street lamp",
+  "kite"
+ ],
+ "ZG13": [
+  "street lamp",
+  "blossom tree",
+  "poplar",
+  "picnic table"
+ ],
+ "ZG29": [
+  "picnic table",
+  "hedge",
+  "autumn tree",
+  "duck pond"
+ ],
+ "ZG34": [
+  "duck pond",
+  "flower bed",
+  "park bench",
+  "pine"
+ ],
+ "ZG44": [
+  "pine",
+  "slide",
+  "swing set",
+  "ice cream cart"
+ ],
+ "ZG16": [
+  "big scale",
+  "hat stand",
+  "sale sign",
+  "egg baskets",
+  "hanging lanterns"
+ ],
+ "ZG21": [
+  "balloon bunch",
+  "pizza oven",
+  "flower stall",
+  "bread stall"
+ ],
+ "ZG22": [
+  "melon crate",
+  "barrels",
+  "fish stall",
+  "cheese stall"
+ ],
+ "ZG31": [
+  "orange stall",
+  "big scale",
+  "hat stand",
+  "sale sign"
+ ],
+ "ZG12": [
+  "topiary flex",
+  "flag poles",
+  "bubble fountain",
+  "town cannon",
+  "blue banner"
+ ],
+ "ZG23": [
+  "marble columns",
+  "hero statue",
+  "news kiosk",
+  "clock tower",
+  "big city key"
+ ],
+ "ZG37": [
+  "street tram",
+  "podium",
+  "hedge row",
+  "topiary flex"
+ ],
+ "ZG46": [
+  "flag poles",
+  "bubble fountain",
+  "town cannon",
+  "marble columns"
+ ],
+ "ZG49": [
+  "hero statue",
+  "news kiosk",
+  "clock tower",
+  "street tram"
+ ],
+ "ZG26": [
+  "solar panels",
+  "billboard",
+  "greenhouse",
+  "ac unit",
+  "string lights"
+ ],
+ "ZG38": [
+  "tv antenna",
+  "roof garden",
+  "water tower",
+  "telescope"
+ ],
+ "ZG41": [
+  "vent pipes",
+  "pigeon coop",
+  "satellite dish",
+  "clothesline"
+ ],
+ "ZG45": [
+  "chimneys",
+  "solar panels",
+  "billboard",
+  "greenhouse"
+ ]
+}

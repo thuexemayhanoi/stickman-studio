@@ -1,0 +1,112 @@
+# HIỆU ỨNG VÕ CÔNG (VC) – v1.0 · MÃ | tên | nhóm | giây | bộ phát tham=số ; …
+VC001 | Nguyệt nha kiếm khí | kiếm khí | 0.90 | khi m=#7fd8ff r=1.3 ; hat kieu=theo h=tia n=50 m=#bff0ff co=.05 r=.5 ; vong tai=den kieu=mat luc=.72 r=1.6 m=#9fe6ff ; man luc=.74 rung=.5
+VC002 | Song nguyệt kiếm khí | kiếm khí | 1.00 | khi m=#8ae0c8 n=2 lech=1.6 r=1.2 cach=.4 ; hat kieu=theo h=tia n=40 m=#c8fff0 co=.045 r=.6 ; hat tai=den luc=.75 h=tia n=40 m=#c8fff0 v=5
+VC003 | Tam trùng kiếm lãng | kiếm khí | 1.20 | khi m=#5aa8ff n=3 lech=.0 cach=1.1 ngh=0 r=1.6 day=.5 ; vong tai=datden luc=.7 r=2.6 m=#7fc0ff ; man luc=.7 rung=.7
+VC004 | Xích diễm kiếm khí | kiếm khí | 1.00 | khi m=#ff7a2a m2=#ffd05a r=1.4 day=.6 ; hat kieu=theo n=90 m=#ff9a3a m2=#ffde7a co=.09 r=.6 g=-1.2 ; hat tai=den luc=.72 n=70 m=#ffb04a v=4 co=.10 ; man luc=.72 chop=.25 m=#ffb060 rung=.6
+VC005 | Hàn băng kiếm khí | kiếm khí | 1.10 | khi m=#cdf4ff m2=#ffffff r=1.3 ; hat kieu=theo h=sao n=50 m=#e6fbff co=.12 r=.7 ; gai tai=tu luc=.2 n=20 co=.55 ; anh hinh=tuyet tai=den luc=.7 yen=1 r=1.8 m=#dff8ff
+VC006 | Tử điện kiếm khí | kiếm khí | 0.90 | khi m=#b07aff r=1.3 ; set n=4 m=#d8b8ff lac=.10 r=.03 ; hat tai=den luc=.7 h=tia n=50 m=#e0ccff v=6 ; man luc=.7 chop=.3 m=#c8a0ff rung=.6
+VC007 | Kim phong kiếm khí | kiếm khí | 0.95 | khi m=#ffd24a m2=#fff3c0 r=1.2 ngh=60 ; hat kieu=theo h=la n=30 m=#ffcf5a m2=#ffe9a8 co=.10 r=.8 ; hat tai=den luc=.72 h=tia n=40 m=#ffe9a8 v=5
+VC008 | Trúc ảnh kiếm khí | kiếm khí | 1.10 | khi m=#8fe07a r=1.2 ngh=30 ; hat kieu=theo h=la n=60 m=#7fc25a m2=#c8e88a co=.13 r=.9 ; hat tai=den luc=.7 h=la n=50 m=#8fd06a v=3 co=.13
+VC009 | Hắc sát kiếm khí | kiếm khí | 1.10 | khi m=#3a2a5a m2=#8a5ad8 r=1.5 day=.7 dam=.95 ; hat kieu=theo h=khoi n=30 m=#2a2038 m2=#4a3468 co=.45 r=.5 phinh=1.2 ; man luc=.72 rung=.6
+VC010 | Trăm kiếm hồi sào | kiếm khí | 2.40 | kiem kieu=quat n=17 m=#9fe0ff r=1.5 goc=3.0 ; vong kieu=mat luc=.02 r=1.8 m=#8fd0ff n=2 ; hat tai=den luc=.75 h=tia n=80 m=#d0f2ff v=6 ; man luc=.78 chop=.3 m=#c8ecff rung=1
+VC011 | Kiếm vũ thiên hàng | kiếm khí | 2.20 | kiem kieu=mua n=22 m=#ffe08a r=2.2 ; dat hinh=batquai tai=datden r=2.6 m=#ffd86a ; hat tai=datden luc=.5 h=tia n=70 m=#fff0b0 v=4 rai=.6 ; man luc=.6 rung=.7
+VC012 | Kiếm trận hộ thân | kiếm khí | 2.40 | kiem kieu=vong n=9 m=#a8f0e0 r=1.25 y=.1 w=2.6 ; vong tai=dat r=1.7 m=#a8f0e0 n=2 ; hat tai=dat kieu=xoay h=tia n=40 m=#d0fff4 r=1.3 co=.05
+VC013 | Ba kiếm đuổi bóng | kiếm khí | 1.30 | kiem kieu=ban n=3 m=#ff9ab0 co=1.4 ; hat kieu=theo h=canh n=40 m=#ffb0c0 m2=#ffe0e6 co=.09 r=.7 ; hat tai=den luc=.6 h=tia n=30 m=#ffd0da v=5 rai=.5
+VC014 | Nhất tuyến kiếm quang | kiếm khí | 0.60 | chum m=#e8fbff r=.05 sang=1.6 ; anh hinh=vetchem tai=den luc=.35 yen=1 r=2.6 m=#ffffff ; man luc=.3 chop=.55 m=#ffffff rung=.8 nhoe=.2
+VC015 | Thập tự trảm | kiếm khí | 0.90 | khi m=#ffe9c0 ngh=45 r=1.3 ; khi m=#ffe9c0 ngh=-45 r=1.3 luc=.10 d=.9 ; vong tai=den kieu=mat luc=.75 r=1.5 m=#fff0d0 ; man luc=.75 chop=.3 rung=.7
+VC016 | Địa liệt kiếm ba | kiếm khí | 1.30 | khi m=#ffb46a ngh=0 r=1.1 day=.7 ; dat hinh=vetchem tai=datden theo=1 r=2.6 luc=.35 m=#ffb46a sang=1.2 ; manh loai=da tai=datden luc=.45 n=26 v=3 ; man luc=.45 rung=1
+VC017 | Đơn chưởng chưởng phong | chưởng pháp | 0.95 | anh hinh=chuong m=#ffd890 r=1.5 e=vao ; hat kieu=theo h=tia n=40 m=#ffe8b8 r=.5 ; vong tai=den kieu=mat luc=.7 r=1.7 m=#ffd890 ; man luc=.7 rung=.6 nhoe=.12
+VC018 | Bàn tay trấn núi | chưởng pháp | 1.60 | anh hinh=chuong m=#ffcf5a r=3.6 e=vao ; hat tai=tu kieu=tu n=60 m=#ffe090 r=1.5 d=.35 ; dat hinh=nutdat tai=datden luc=.62 r=2.4 m=#ffcf5a sang=1 ; manh loai=da tai=datden luc=.62 n=30 ; man luc=.62 chop=.25 m=#ffdf90 rung=1.2 nhoe=.2
+VC019 | Hỏa diễm chưởng | chưởng pháp | 1.10 | anh hinh=chuong m=#ff6a2a m2=#ffd86a r=1.7 e=vao ; hat kieu=theo n=90 m=#ff8a3a m2=#ffd06a co=.12 r=.6 g=-1.5 ; hat tai=den luc=.68 n=90 m=#ff9a4a m2=#ffe08a co=.14 v=4 g=-1 ; man luc=.68 chop=.3 m=#ff9a50 rung=.8
+VC020 | Chưởng sương đông | chưởng pháp | 1.20 | anh hinh=chuong m=#aee9ff r=1.6 e=vao ; hat kieu=theo h=sao n=50 m=#e0f8ff co=.12 r=.6 ; gai tai=datden vong=1 luc=.62 n=14 r=1.1 co=.8 ; man luc=.62 chop=.2 m=#d8f4ff rung=.6
+VC021 | Chưởng chuông đồng | chưởng pháp | 1.20 | anh hinh=chuong m=#ffc83a m2=#fff2b0 r=2.0 e=vao ; vong tai=tu kieu=mat r=1.4 m=#ffd86a n=3 ; vong tai=den kieu=mat luc=.66 r=2.2 m=#ffe08a ; man luc=.66 rung=1 chop=.2 m=#ffe6a0
+VC022 | Âm phong độc chưởng | chưởng pháp | 1.30 | anh hinh=chuong m=#7fd83a m2=#d8ff8a r=1.5 e=vao ; hat kieu=theo h=khoi n=40 m=#4a6a2a m2=#7fa03a co=.38 r=.5 phinh=1 ; hat tai=den luc=.65 h=khoi n=26 m=#5a7a30 m2=#8fb050 co=.5 v=1.6 g=-.4 phinh=1.2
+VC023 | Thái cực chưởng | chưởng pháp | 1.60 | anh hinh=thaicuc m=#dff0ff r=2.0 xoay=3 e=mem ; vong tai=tu kieu=mat r=1.5 m=#cfe6ff n=2 ; hat kieu=tu tai=tu h=cham n=50 m=#e8f6ff r=1.4 d=.5 ; man luc=.72 rung=.6
+VC024 | Chưởng đẩy mây | chưởng pháp | 1.40 | anh hinh=chuong m=#cfe4ff r=1.5 e=vao ; hat kieu=phun h=khoi n=50 m=#dfe9f6 m2=#ffffff co=.45 v=4.5 xoe=.4 g=0 phinh=1.4 ; vong tai=den kieu=mat luc=.65 r=1.9 m=#e4efff ; man luc=.65 rung=.6
+VC025 | Hổ hình quyền kình | quyền kình | 1.10 | anh hinh=daho m=#ffb05a r=2.0 e=vao ; hat kieu=theo h=tia n=50 m=#ffd090 r=.6 ; vong tai=den kieu=mat luc=.7 r=1.8 m=#ffc070 ; man luc=.7 rung=.9 nhoe=.15
+VC026 | Quyền gió trăm bước | quyền kình | 0.90 | anh hinh=quyen m=#ffe0a0 r=1.2 e=vao ; vong tai=tu kieu=mat r=.9 m=#ffe8c0 n=3 d=.6 ; vong tai=den kieu=mat luc=.72 r=1.7 m=#ffe0a0 ; man luc=.72 rung=.8
+VC027 | Loạn quyền ảnh | quyền kình | 1.20 | anh hinh=quyen m=#ffd8a8 r=.8 d=.4 ; anh hinh=quyen m=#ffd8a8 r=.8 luc=.15 d=.4 y=.4 ; anh hinh=quyen m=#ffd8a8 r=.8 luc=.30 d=.4 y=-.3 ; anh hinh=quyen m=#ffd8a8 r=1.0 luc=.45 d=.45 y=.1 ; hat tai=den luc=.35 h=tia n=70 m=#ffe8c8 v=4 rai=.7
+VC028 | Thốn kình bộc phát | quyền kình | 0.60 | vong tai=den kieu=mat r=1.4 m=#fff0d0 n=2 ; hat tai=den h=tia n=60 m=#fff4e0 v=7 ; man chop=.35 rung=1 nhoe=.25
+VC029 | Cước phong liên hoàn | cước kình | 0.90 | khi m=#cfe8ff ngh=10 r=1.0 day=.3 d=.6 ; khi m=#cfe8ff ngh=170 r=1.0 day=.3 luc=.25 d=.6 ; hat tai=dat kieu=vong h=khoi n=24 m=#cfc4b0 co=.3 r=1.2 g=0 phinh=1
+VC030 | Toàn phong địa cước | cước kình | 1.00 | vong tai=dat r=2.2 m=#e8dcc0 n=2 ; hat tai=dat kieu=vong h=khoi n=40 m=#c8b898 m2=#e0d4bc co=.35 r=2 g=0 phinh=1.2 ; manh loai=da tai=dat n=14 v=2.4 co=.08
+VC031 | Chỉ kình xuyên giấy | chỉ pháp | 0.70 | chum m=#ffe07a m2=#fff6d0 r=.035 sang=1.5 ; anh hinh=nhat tai=den luc=.3 yen=1 r=.9 m=#ffe48a ; hat tai=den luc=.3 h=tia n=30 m=#fff0b8 v=4
+VC032 | Năm ngón phóng tia | chỉ pháp | 1.20 | chum m=#8fe0ff r=.03 d=.35 ; chum m=#a8ffd8 r=.03 luc=.2 d=.35 cao0=.2 ; chum m=#ffd08a r=.03 luc=.4 d=.35 cao0=-.15 ; chum m=#ffa0c0 r=.03 luc=.6 d=.35 cao0=.1 ; hat tai=den luc=.15 h=tia n=70 m=#ffffff v=4 rai=.8
+VC033 | Điểm huyệt kim quang | chỉ pháp | 0.70 | anh hinh=nhat tai=den yen=1 r=.7 m=#ffe08a ; vong tai=den kieu=cam r=.7 m=#fff0c0 n=2 ; hat tai=den h=sao n=14 m=#fff6d8 co=.12 v=1.4 g=0
+VC034 | Cánh lan điểm huyệt | chỉ pháp | 1.10 | hat kieu=theo h=canh n=46 m=#e6b8ff m2=#ffffff co=.09 r=.5 ; anh hinh=hoamai tai=den luc=.5 yen=1 r=1.0 m=#f0ccff ; hat tai=den luc=.55 h=canh n=24 m=#f0d0ff v=1.6 g=1
+VC035 | Hào quang nội lực xanh | nội công | 2.40 | hao m=#5ad0ff m2=#e0f8ff ; hat tai=dat kieu=len h=tia n=40 m=#bff0ff v=1.6 r=.7 co=.05 song=.6 rai=.6 ; vong tai=dat r=1.5 m=#8fe0ff n=2
+VC036 | Hào quang chân khí vàng | nội công | 2.40 | hao m=#ffc23a m2=#fff4c8 h=2.8 ; hat tai=dat kieu=len n=50 m=#ffe08a v=1.4 r=.8 co=.05 song=.6 rai=.6 ; vong tai=dat r=1.8 m=#ffd86a n=3 ; man luc=.02 rung=.4
+VC037 | Huyết khí tà công | nội công | 2.40 | hao m=#ff2a3a m2=#ff9a7a h=2.9 v=3.2 ; hat tai=dat kieu=len h=khoi n=36 m=#5a1018 m2=#8a2028 v=1.1 r=.9 co=.35 rai=.6 phinh=.6 ; vong tai=dat r=2 m=#ff4a4a n=2 ; man rung=.4
+VC038 | Nội công ráng chiều | nội công | 2.40 | hao m=#a86aff m2=#f0dcff ; hat tai=tu kieu=xoay h=tia n=50 m=#d8b8ff r=1.0 cao=1.8 co=.05 cao0=-1.0 ; vong tai=dat r=1.6 m=#b88aff n=2
+VC039 | Hàn khí tỏa thân | nội công | 2.40 | hao m=#c8f2ff m2=#ffffff v=1.2 h=2.3 ; hat tai=dat kieu=len h=khoi n=30 m=#e8f6ff m2=#ffffff v=.5 r=1.2 co=.5 rai=.5 phinh=.6 ; hat tai=tu kieu=xoay h=sao n=26 m=#ffffff r=1.2 co=.08 cao=2 cao0=-1
+VC040 | Tụ khí hai tay | nội công | 1.60 | hat tai=tu kieu=tu h=tia n=90 m=#9fe8ff r=1.6 co=.05 ; cau tai=tu yen=1 r=.17 m=#bff2ff cho=.6 ; vong tai=tu kieu=cam luc=.75 r=.9 m=#d0f6ff
+VC041 | Đan điền phát sáng | nội công | 2.00 | cau tai=tu yen=1 r=.13 m=#ffd86a cho=.5 ; hat tai=tu kieu=tu n=60 m=#ffe8a8 r=1.1 co=.04 ; vong tai=tu kieu=cam r=1.0 m=#ffe08a n=3
+VC042 | Kinh mạch lưu quang | nội công | 2.20 | rong dau=khong tai=dat xa=.05 cao0=2.0 m=#8affd0 r=.42 to=.022 vong=3 dai=.9 e=deu ; rong dau=khong tai=dat xa=.05 cao0=2.0 m=#ffd890 r=.36 to=.018 vong=-3 dai=.9 e=deu ; hat tai=dat kieu=len n=24 m=#d8fff0 v=1 r=.5
+VC043 | Bế quan phá cảnh | nội công | 2.40 | cot tai=dat r=.8 h=9 m=#ffe6a0 ; vong tai=dat r=3.4 m=#ffe8b0 n=3 ; hat tai=dat kieu=len h=tia n=90 m=#fff0c8 v=4 r=1 co=.05 ; man chop=.5 m=#fff4d8 rung=1.1
+VC044 | Tẩu hỏa nhập ma | nội công | 2.40 | hao m=#b0203a m2=#7a4aff v=4 h=2.6 ; set tai=dat xa=.3 cao0=2.2 n=4 m=#ff6a8a r=.025 lac=.3 ; hat tai=tu kieu=no h=khoi n=30 m=#3a1424 m2=#5a2a4a co=.4 v=1.4 g=-.6 phinh=1 ; man rung=.6
+VC045 | Hộ thể chân khí | hộ thể | 1.80 | khien m=#8fe0ff r=1.25 ; vong tai=dat r=1.6 m=#9fe6ff
+VC046 | Chuông vàng úp thân | hộ thể | 2.00 | khien m=#ffcf4a m2=#fff6d0 r=1.3 cao=1.25 o=10 luoi=.7 ; anh hinh=batquai tai=tu yen=1 r=1.6 m=#ffe08a xoay=.6 ; vong tai=dat r=1.7 m=#ffd86a n=2
+VC047 | Hoa sen hộ pháp | hộ thể | 2.20 | anh hinh=sen tai=dat yen=1 r=2.8 y=.55 m=#ffb0d0 m2=#ffffff ; hat tai=dat kieu=len h=canh n=30 m=#ffc8dc m2=#ffffff v=.8 r=1.2 co=.10 ; vong tai=dat r=1.8 m=#ffc0d8 n=2
+VC048 | Băng giáp hộ thân | hộ thể | 1.80 | khien m=#d8f6ff r=1.2 o=14 luoi=.6 mep=1.5 ; gai tai=dat vong=1 n=14 r=1.35 co=.55 ; hat tai=tu h=sao n=24 m=#ffffff kieu=xoay r=1.2 cao=2 cao0=-1 co=.08
+VC049 | Phong tường | hộ thể | 1.60 | loc tai=dat r=1.3 h=2.7 m=#e0ece8 ; hat tai=dat kieu=xoay h=la n=36 m=#9ab86a m2=#d8c88a r=1.5 cao=2.4 co=.10 w=7
+VC050 | Thái cực dẫn khí | hộ thể | 2.00 | anh hinh=thaicuc tai=tu yen=1 r=2.2 m=#e8f2ff xoay=2 ; hat tai=tu kieu=xoay n=60 m=#d0e4ff r=1.3 cao=1.2 cao0=-.6 co=.05 w=6 ; vong tai=tu kieu=cam r=1.5 m=#e0ecff
+VC051 | Thanh long xuất hải | linh ảnh | 2.00 | rong m=#4ae0b8 m2=#d8fff0 r=.7 to=.17 vong=1.5 ; hat kieu=theo h=giot n=60 m=#a8f0ff co=.06 r=.9 g=3 ; vong tai=den kieu=mat luc=.8 r=2.4 m=#8ff0d8 ; man luc=.8 rung=1 chop=.2 m=#b0ffe8
+VC052 | Hỏa long gầm trời | linh ảnh | 2.00 | rong m=#ff6a1a m2=#ffe08a r=.8 to=.18 vong=1.8 ; hat kieu=theo n=110 m=#ff8a3a m2=#ffd06a co=.11 r=.9 g=-1 ; hat tai=den luc=.78 n=90 m=#ffa04a v=5 co=.14 ; man luc=.78 rung=1.2 chop=.35 m=#ffb060
+VC053 | Phượng hoàng niết bàn | linh ảnh | 2.20 | anh hinh=phuong m=#ff8a2a m2=#ffe89a r=4.2 e=mem len=1.2 ; hat kieu=theo h=long n=50 m=#ffb04a m2=#ffe8a0 co=.13 r=1.4 g=.6 ; hat tai=tu n=80 m=#ffa04a co=.10 v=3 g=-1.4 ; man luc=.05 chop=.3 m=#ffc070 rung=.6
+VC054 | Bạch hổ hư ảnh | linh ảnh | 1.60 | anh hinh=daho m=#e8f2ff r=3.4 e=vao ; hat kieu=theo h=tia n=60 m=#ffffff r=.9 ; dat hinh=nutdat tai=datden luc=.72 r=2 ; man luc=.72 rung=1.1 nhoe=.2
+VC055 | Linh xà quấn thân | linh ảnh | 1.80 | rong dau=xa m=#9ae04a m2=#e8ffb0 r=.6 to=.10 vong=2.6 dai=.6 ; hat kieu=theo h=khoi n=26 m=#54702a m2=#8aa84a co=.3 r=.5 phinh=.8
+VC056 | Tiên hạc bay về | linh ảnh | 2.20 | anh hinh=hac m=#f4faff r=2.4 e=mem len=1.4 ; hat kieu=theo h=long n=40 m=#ffffff m2=#d8e8ff co=.13 r=1 g=.5 ; vong tai=tu kieu=cam r=1.4 m=#e8f4ff
+VC057 | Hồ điệp loạn vũ | linh ảnh | 2.20 | anh hinh=buom m=#ffa0d8 r=.6 e=mem len=.5 ; anh hinh=buom m=#a0c8ff r=.5 e=mem len=1.0 luc=.1 ; anh hinh=buom m=#ffe08a r=.45 e=mem len=-.2 luc=.2 ; hat kieu=theo h=canh n=50 m=#ffc0e0 m2=#c0d8ff co=.08 r=1.2 g=.4
+VC058 | Mai hoa ấn | linh ảnh | 1.60 | anh hinh=hoamai m=#ff9ab4 m2=#ffffff r=2.2 xoay=.8 e=mem ; hat kieu=theo h=canh n=70 m=#ffb8c8 m2=#fff0f4 co=.10 r=1.1 g=.6 ; vong tai=den kieu=mat luc=.7 r=1.8 m=#ffc0d0
+VC059 | Thiên nhãn khai mở | linh ảnh | 1.80 | anh hinh=mat tai=tu yen=1 r=2.4 y=.9 m=#ffd86a ; vong tai=tu kieu=cam r=2 m=#ffe8a8 n=2 ; hat tai=tu kieu=no h=tia n=40 m=#fff0c0 v=3 g=0 ; man chop=.25 m=#ffe8b0
+VC060 | Tàn nguyệt vô thanh | linh ảnh | 1.60 | anh hinh=nguyet tai=tu yen=1 r=2.8 y=.6 m=#cfe0ff ; khi m=#dfeaff r=1.5 luc=.35 ngh=70 ; hat kieu=theo h=sao n=30 m=#e8f0ff co=.10 r=1 g=0
+VC061 | Lôi đình vạn quân | nguyên tố lôi | 1.10 | set tren=9 n=4 m=#c8d8ff r=.09 lac=.12 ; dat hinh=nutdat tai=datden luc=.05 r=2.2 m=#a8c4ff sang=1.4 ; hat tai=datden h=tia n=70 m=#e0eaff v=6 ; man chop=.6 m=#dce8ff rung=1.2
+VC062 | Chưởng tâm lôi | nguyên tố lôi | 0.90 | cau m=#b8ccff r=.26 ; set n=5 m=#d0dcff r=.03 lac=.18 ; vong tai=den kieu=mat luc=.7 r=1.6 m=#c0d0ff ; man luc=.7 chop=.35 m=#d0dcff rung=.7
+VC063 | Lôi xà cuộn đất | nguyên tố lôi | 1.30 | rong dau=khong tai=dat m=#a8c0ff r=.35 to=.05 vong=3 dai=.7 ; set tai=dat n=3 m=#d8e4ff r=.03 lac=.2 ; hat kieu=theo h=tia n=60 m=#e8f0ff r=.6 co=.05
+VC064 | Lôi võng thiên la | nguyên tố lôi | 1.60 | set tren=5 n=5 m=#c0a8ff r=.04 lac=.5 ; vong tai=datden r=2.8 m=#c8b0ff n=3 ; khien tai=den m=#b89aff r=1.7 o=12 luoi=.9 ; man rung=.6
+VC065 | Hỏa cầu thuật | nguyên tố hỏa | 1.10 | cau m=#ff7a2a m2=#ffe08a r=.32 ; hat kieu=theo n=90 m=#ff9a3a m2=#ffd86a co=.13 r=.35 g=-1.5 ; hat tai=den luc=.72 n=120 m=#ff8a3a m2=#ffe08a co=.17 v=5 g=-1 ; man luc=.72 chop=.4 m=#ffb060 rung=1
+VC066 | Lửa dữ đốt trời | nguyên tố hỏa | 1.80 | tuong m=#ff6a1a m2=#ffd86a rong=4.4 h=2.4 ; hat kieu=theo n=120 m=#ff8a3a m2=#ffd06a co=.12 r=1.6 g=-1.4 ; man rung=.4
+VC067 | Hỏa liên nở rộ | nguyên tố hỏa | 1.80 | anh hinh=sen tai=datden yen=1 r=3.2 y=.7 m=#ff6a2a m2=#ffe89a ; hat tai=datden kieu=len n=90 m=#ff9a4a m2=#ffe08a v=2 r=1.2 co=.10 ; vong tai=datden r=2.6 m=#ff9a4a n=2 ; man chop=.2 m=#ffb070 rung=.6
+VC068 | Phượng vũ lưu hỏa | nguyên tố hỏa | 1.60 | khi m=#ff8a3a m2=#ffe090 r=1.8 day=.8 ngh=20 ; hat kieu=theo h=long n=40 m=#ff9a4a m2=#ffd88a co=.12 r=1.2 g=.3 ; hat kieu=theo n=70 m=#ffb05a co=.09 r=1 g=-1
+VC069 | Thủy long quyển | nguyên tố thủy | 1.80 | rong m=#3aa8e8 m2=#d8f4ff r=.6 to=.16 vong=2 ; hat kieu=theo h=giot n=110 m=#8fd8ff m2=#e8faff co=.06 r=.9 g=4 ; vong tai=datden luc=.75 r=2.4 m=#9fdcff ; man luc=.75 rung=.8
+VC070 | Thủy mạc thiên hoa | nguyên tố thủy | 1.60 | tuong tai=tu xa=.5 m=#5ab8ea m2=#e0f6ff rong=3.6 h=2.8 ; hat tai=tu kieu=no h=giot n=100 m=#a8e0ff m2=#ffffff co=.05 v=3.4 g=5
+VC071 | Cuồng lan nộ hải | nguyên tố thủy | 1.80 | tuong m=#2a88c8 m2=#e8faff rong=5 h=3 hat=.7 ; hat kieu=theo h=giot n=130 m=#bfeaff m2=#ffffff co=.07 r=2 g=5 ; man luc=.6 rung=1
+VC072 | Vũ châu phi tiễn | nguyên tố thủy | 1.20 | hat kieu=phun h=tia n=70 m=#9fdcff co=.05 v=9 xoe=.18 g=.4 rai=.5 ; hat tai=den luc=.45 h=giot n=70 m=#c8f0ff co=.05 v=3 g=5 rai=.5
+VC073 | Băng phong thiên lý | nguyên tố băng | 1.80 | gai n=30 co=1.0 ; hat kieu=theo h=khoi n=36 m=#e6f6ff m2=#ffffff co=.5 r=.8 g=-.1 phinh=.8 ; hat kieu=theo h=sao n=40 m=#ffffff co=.09 r=1.2 g=.3 ; man luc=.3 rung=.6
+VC074 | Băng tinh nở hoa | nguyên tố băng | 1.60 | anh hinh=tuyet tai=den yen=1 r=2.6 xoay=.5 m=#cdf2ff ; gai tai=datden vong=1 n=16 r=1.2 co=.9 luc=.1 ; hat tai=den h=sao n=40 m=#ffffff v=2 g=.6 co=.10
+VC075 | Tuyết hoa phi vũ | nguyên tố băng | 2.00 | hat kieu=phun h=cham n=120 m=#ffffff m2=#d8f0ff co=.06 v=4 xoe=.6 g=.5 ; hat tai=den kieu=xoay h=sao n=40 m=#e8f8ff r=1.4 cao=2.2 cao0=-1 co=.09 w=4 ; anh hinh=tuyet m=#e8f8ff r=1.4 xoay=2
+VC076 | Cuồng phong quyển địa | nguyên tố phong | 2.00 | loc di=1 r=1.2 h=4 m=#dfe6dc ; hat kieu=xoay tai=datden h=la n=50 m=#8aa85a m2=#d8c07a r=1.8 cao=3 co=.12 w=6 ; hat tai=dat kieu=vong h=khoi n=30 m=#c8bca0 co=.4 r=2 g=0 phinh=1 ; man rung=.5
+VC077 | Phong nhận | nguyên tố phong | 0.90 | khi m=#d8fff0 n=4 lech=.7 cach=.5 r=.7 day=.22 ; hat kieu=theo h=la n=30 m=#a8d08a co=.10 r=.8
+VC078 | Phi sa tẩu thạch | nguyên tố thổ | 1.60 | hat kieu=phun h=khoi n=60 m=#c8a878 m2=#e0c89a co=.55 v=5 xoe=.5 g=.2 phinh=1.2 ; manh loai=da n=26 v=4.5 lech=.8 co=.10 ; man rung=.6
+VC079 | Địa long phiên thân | nguyên tố thổ | 1.60 | gai loai=da n=26 co=1.1 ; manh loai=da tai=giua luc=.2 n=30 v=3 ; hat kieu=theo h=khoi n=40 m=#a89878 m2=#cbb998 co=.5 r=1 g=0 phinh=1 ; man luc=.1 rung=1.2
+VC080 | Trụ đá trấn sơn | nguyên tố thổ | 1.60 | gai loai=da tai=datden vong=1 n=12 r=1.5 co=1.5 ; dat hinh=nutdat tai=datden r=2.6 ; hat tai=datden kieu=vong h=khoi n=40 m=#b0a288 co=.5 r=2.4 g=0 phinh=1 ; man rung=1.2
+VC081 | Tiếng gầm sóng âm | âm công | 1.20 | vong tai=tu kieu=mat r=2.6 m=#ffe2a8 n=4 ; vong tai=dat r=4 m=#ffe8c0 n=3 ; hat tai=dat kieu=vong h=khoi n=30 m=#d0c4a8 co=.35 r=3 g=0 phinh=1 ; man rung=1.2 nhoe=.3
+VC082 | Cầm âm nhận | âm công | 1.30 | khi m=#ffd8f0 n=5 ngh=0 lech=.0 cach=.6 r=.9 day=.14 ; hat kieu=theo h=sao n=30 m=#ffe8f6 co=.10 r=.8 g=0 ; vong tai=tu kieu=mat r=1 m=#ffd0ea n=3
+VC083 | Địch thanh mê hồn | âm công | 2.00 | rong dau=khong m=#c8b0ff r=.5 to=.028 vong=2.4 dai=.8 ; rong dau=khong m=#a0e8ff r=.4 to=.022 vong=-2 dai=.8 ; vong tai=den kieu=cam luc=.4 r=1.2 m=#d8c8ff n=3
+VC084 | Chuông cổ chấn hồn | âm công | 1.60 | vong tai=tu kieu=cam r=3.2 m=#ffd890 n=4 ; vong tai=dat r=4.5 m=#ffe0a8 n=2 ; man rung=.7
+VC085 | Độc vụ mê trận | độc thuật | 2.40 | hat tai=den kieu=len h=khoi n=60 m=#5a7a34 m2=#8aa84a co=.7 v=.5 r=1.8 rai=.4 phinh=.5 ; hat tai=den kieu=xoay n=40 m=#b8f06a r=1.6 cao=2 cao0=-1 co=.05 w=1.5
+VC086 | Mưa châm độc | độc thuật | 1.00 | hat kieu=phun h=tia n=60 m=#a8f05a co=.035 v=11 xoe=.16 g=.2 duoi=7 rai=.4 ; hat tai=den luc=.4 h=khoi n=20 m=#54702a co=.3 v=1 g=-.3 phinh=1
+VC087 | Huyết vụ tan hình | độc thuật | 1.40 | hat tai=tu h=khoi n=56 m=#6a1420 m2=#a83040 co=.5 v=2 g=-.4 phinh=1.2 ; hat tai=tu kieu=tu h=cham n=40 m=#ff6a6a r=1.4 co=.05 d=.5
+VC088 | Mặc ảnh phân thân | thân pháp | 1.40 | tan n=5 m=#3a3a5a m2=#8a8ab8 cach=.09 ; hat tai=dat kieu=vong h=khoi n=24 m=#2a2a38 m2=#4a4a60 co=.35 r=1 g=-.2 phinh=.8
+VC089 | Bóng chồng trên sóng | thân pháp | 1.20 | tan n=5 m=#7fd8ff m2=#ffffff cach=.07 ; vong tai=dat r=1.0 m=#a8e8ff n=2 ; hat tai=dat kieu=theo h=giot n=30 m=#bfeeff co=.05 r=.3 g=3
+VC090 | Đạp vân bước khí | thân pháp | 0.70 | vong tai=tu r=.8 cao=1 m=#ffffff n=2 ; hat tai=tu kieu=vong h=khoi n=16 m=#f0f6ff co=.22 r=.6 g=0 phinh=1
+VC091 | Trận bát quái | trận pháp | 3.00 | dat hinh=batquai r=2.8 m=#ffd86a xoay=.5 ; cot tai=dat r=2.7 h=2.6 m=#ffe8a8 sang=.5 ; hat tai=dat kieu=len n=50 m=#fff0c0 v=.9 r=2.6 co=.05 rai=.6
+VC092 | Trận thất tinh | trận pháp | 3.00 | dat hinh=thatinh r=3.0 m=#8fc8ff xoay=.2 ; kiem kieu=vong n=7 m=#a8d8ff r=2.4 y=.0 w=.6 co=1.2 ; hat tai=dat kieu=len h=sao n=36 m=#d8ecff v=.7 r=2.6 co=.10 rai=.6
+VC093 | Trận hoa mai | trận pháp | 2.60 | dat hinh=hoamai r=2.6 m=#ff9ac0 xoay=.7 ; hat tai=dat kieu=xoay h=canh n=80 m=#ffb8d0 m2=#ffffff r=2.4 cao=2.4 co=.10 w=2.4
+VC094 | Phù trận khóa hồn | trận pháp | 2.40 | dat hinh=batquai tai=datden r=2.0 m=#ff5a4a xoay=-1 ; hat tai=datden kieu=xoay h=giay n=16 m=#ffe08a m2=#ffd05a r=1.4 cao=2.2 co=.28 w=2 ; khien tai=den m=#ff8a6a r=1.4 o=10 luoi=.6
+VC095 | Va chạm tia lửa thép | va chạm | 0.45 | hat tai=tu h=tia n=60 m=#ffd890 m2=#fff6e0 co=.045 v=6 g=6 ; anh hinh=nhat tai=tu yen=1 r=.7 m=#fff2c8 d=.4 ; man chop=.18 rung=.45
+VC096 | Va chạm nội lực | va chạm | 0.80 | vong tai=tu kieu=mat r=2.4 m=#e8f4ff n=2 ; vong tai=dat r=3 m=#dfeaf6 n=2 ; hat tai=dat kieu=vong h=khoi n=36 m=#cfc6b4 co=.4 r=2.6 g=0 phinh=1 ; hat tai=tu h=tia n=60 m=#ffffff v=7 g=0 ; man chop=.4 rung=1.2 nhoe=.28
+VC097 | Trúng đòn tóe sáng | va chạm | 0.45 | anh hinh=nhat tai=tu yen=1 r=1.1 m=#fff0d0 ; hat tai=tu h=tia n=36 m=#ffffff v=5 g=2 co=.045 ; man chop=.16 rung=.55
+VC098 | Vỡ khiên khí | va chạm | 0.80 | khien m=#a8e4ff r=1.5 d=.35 luoi=1 ; hat tai=tu h=sao n=70 m=#d0f2ff v=5 g=2 co=.12 ; vong tai=tu kieu=cam r=2 m=#c8ecff ; man chop=.35 rung=.9
+VC099 | Chấn động mặt đất | va chạm | 1.20 | dat hinh=nutdat tai=dat r=2.4 ; vong tai=dat r=3.2 m=#e8dcc0 n=2 ; manh loai=da tai=dat n=26 v=2.8 ; hat tai=dat kieu=vong h=khoi n=36 m=#b8aa90 co=.45 r=2.4 g=0 phinh=1 ; man rung=1.3
+VC100 | Mực tàu tuyệt sát | va chạm | 1.10 | anh hinh=muc tai=den yen=1 r=2.8 m=#14121a m2=#3a3444 toi=1 ; anh hinh=vetchem tai=den yen=1 r=3.2 m=#d8303a luc=.05 ; hat tai=den h=giot n=50 m=#16141c m2=#2a2630 co=.10 v=5 g=4 ; man chop=.5 m=#f4ecdc rung=1
+VC101 | Vệt thép | vệt binh khí | 1.00 | vet m=#a8ccf0 m2=#ffffff giu=.10 goc=.72 dam=.10 sang=.55
+VC102 | Vệt vàng nội lực | vệt binh khí | 1.00 | vet m=#ffc24a m2=#fff0c0 giu=.14 goc=.62 dam=.12 sang=.8
+VC103 | Vệt đỏ sát khí | vệt binh khí | 1.00 | vet m=#ff5a4a m2=#ffd0a0 giu=.14 goc=.62 dam=.12 sang=.8
+VC104 | Vệt lam hàn khí | vệt binh khí | 1.00 | vet m=#5ac8ff m2=#e8fbff giu=.14 goc=.62 dam=.12 sang=.8
+VC105 | Vệt lục trúc phong | vệt binh khí | 1.00 | vet m=#7fe07a m2=#eaffd0 giu=.14 goc=.62 dam=.12 sang=.75
+VC106 | Vệt tím điện quang | vệt binh khí | 1.00 | vet m=#b07aff m2=#f0e0ff giu=.14 goc=.62 dam=.12 sang=.8
+VC107 | Vệt mực | vệt binh khí | 1.00 | vet m=#1a1620 m2=#4a4456 giu=.2 toi=1
+VC108 | Vệt cước phải | vệt quyền cước | .80 | vet chan=R m=#dfe8f0 m2=#ffffff giu=.10 goc=1 dam=.16 sang=.9
+VC109 | Vệt cước trái | vệt quyền cước | .80 | vet chan=L m=#dfe8f0 m2=#ffffff giu=.10 goc=1 dam=.16 sang=.9
+VC110 | Tàn ảnh khinh công | thân pháp | 1.00 | tan n=4 m=#a8c8ff m2=#ffffff cach=.06
+VC111 | Khói bấc đèn tắt | đèn | 1.60 | hat tai=tu h=khoi n=9 m=#8a8f98 m2=#c8ccd2 co=.10 v=.12 g=-.35 phinh=2.2 dam=.30 sang=.5

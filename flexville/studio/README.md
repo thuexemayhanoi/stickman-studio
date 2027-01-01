@@ -1,0 +1,52 @@
+# Flexville Studio (v2)
+
+Bộ dựng mới cho 50 Shorts "gym hài viễn tưởng" trong Matrix. Khung xương 3D, nét vẽ 2D theo `inputs/references/`, chạy bằng CPU, không dịch vụ trả phí. Bản cũ ở `flexville/engine/` giữ nguyên, không dùng nữa.
+
+## Chạy
+
+```
+pip install -r flexville/studio/requirements.txt      # cần thêm ffmpeg
+# giọng Kokoro: đặt kokoro-v1.0.onnx và voices-v1.0.bin vào ~/.cache/kokoro
+export FLEX_WORK=out/flexville
+python flexville/studio/director.py zg01              # ra MP4 và SRT
+python flexville/studio/pack.py zg01                  # ảnh bìa, SEO JSON, QA kỹ thuật
+python -m unittest tests.test_flexville_studio
+```
+
+Một tập 71 giây dựng hết khoảng 2 phút 20 giây trên máy 2 nhân. MP4 không đưa vào git.
+
+## Tài sản tính lại theo 300 cảnh thật
+
+| Nhóm | Có | File |
+|---|---|---|
+| Nhân vật có tên và người dân tự sinh | 16 vai, người dân không giới hạn | `cast.py` |
+| Con vật, khách viễn tưởng | 18 hình của 15 con, có Bean và Boo | `beasts.py` |
+| Đạo cụ truyện, 4 món mỗi tập | 200/200 | `props.py` |
+| Thiết bị, đồ nền cho 8 phim trường | 132 | `sets.py` |
+| Động tác lấy từ wuxia, thêm động tác gym và hài | 350 và 31 | `data/*.txt`, `rig.py` |
+| Nét mặt | 26 | `cast.py` |
+| Kỹ xảo lấy từ wuxia (10 mục vệt binh khí chưa hỗ trợ), thêm kỹ xảo hài | 161 | `data/vfx-*.txt`, `vfx.py` |
+| Tiếng động: 228 tên trong Matrix đều có tiếng | xong | `sound.py` |
+
+Danh sách 2.500 mã cũ đếm cả đổi màu, đổi cỡ và hình trùng. Ở đây chỉ đếm hình vẽ riêng: test so từng điểm ảnh, không in nhãn lên hình.
+
+**Chống lặp:** `sets.schedule()` chia thiết bị như chia bài, mỗi món ra tối đa 3 tập. Tường, cửa sổ, sàn, tiền cảnh cũng đổi theo tập. Chỉ nhân vật chính lặp lại.
+
+**Còn thiếu, vẽ khi làm tới tập:** Zippy già và Dad già (ZG06), cái bóng (ZG13), bản sao (ZG16, ZG47), phản diện mặt nạ thép (ZG27), nhân vật game (ZG32), Zippy tí hon (ZG33), nhà vô địch khổng lồ (ZG43).
+
+## Thêm một tập
+
+Tạo `ep/zgNN.py`, mỗi câu thoại là một `Shot(lời, hàm vẽ, tiếng)`. Độ dài lấy theo lời đã thu. `w.at('từ')` cho biết giây từ đó được đọc để canh trò đùa. Mẫu đầy đủ: `ep/zg01.py`. Dàn cảnh dùng chung ở `gags.py`.
+
+Luật: không đưa tên giọng vào lời đọc. Lời của vai khác do Zippy nhại, viết trong `<d:...>` (trầm), `<h:...>` (cao), `<r:...>` (robot).
+
+## Nguồn và giấy phép
+
+- Khung xương, bảng thế, thư viện động tác và kỹ xảo: `thuexemayhanoi/hoathinh`, `modules/wuxia`, commit `da9bdd0`, cùng chủ. Viết lại bằng Python, vẽ lại 2D. Kho gốc không bị sửa.
+- Chữ: Luckiest Guy (Apache 2.0), Fredoka và Baloo 2 (OFL 1.1), giấy phép trong `fonts/`.
+- Giọng: Kokoro (Apache 2.0). Đăng lên phải ghi giọng làm bằng AI.
+- Hình, nhạc, tiếng động còn lại tự vẽ và tổng hợp bằng công thức.
+
+## Trạng thái
+
+ZG01: đã dựng, qua kiểm tra máy, **chưa có điểm chủ kênh duyệt**. ZG02 đến ZG50: chưa dựng.

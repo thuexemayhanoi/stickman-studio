@@ -1,0 +1,352 @@
+{
+ "ZG01": {
+  "title": "What If My Reflection Walked Out of the Gym Mirror?",
+  "set": "Bolt Gym",
+  "partner": "Mirror Zip",
+  "roles": "Cleaner, Spectator",
+  "guest": ""
+ },
+ "ZG02": {
+  "title": "What If Grandma Benched My Entire Family?",
+  "set": "Home",
+  "partner": "Gran June",
+  "roles": "Sofa family, Pianist",
+  "guest": ""
+ },
+ "ZG03": {
+  "title": "What If My Neighbor Charged Rent for Every Push-Up?",
+  "set": "Apartments",
+  "partner": "Mr. Pike",
+  "roles": "Pigeon clerk, Upstairs tenant",
+  "guest": ""
+ },
+ "ZG04": {
+  "title": "What If My Dog Became My Personal Trainer?",
+  "set": "Park",
+  "partner": "Bean",
+  "roles": "Dog judge, Park audience",
+  "guest": "Zara"
+ },
+ "ZG05": {
+  "title": "What If Mom Could Pause My Workout?",
+  "set": "Home",
+  "partner": "Mom",
+  "roles": "Laundry helper",
+  "guest": ""
+ },
+ "ZG06": {
+  "title": "What If Dad Built a Time-Traveling Treadmill?",
+  "set": "Garage",
+  "partner": "Dad",
+  "roles": "Older Zippy, Older Dad",
+  "guest": "Nova"
+ },
+ "ZG07": {
+  "title": "What If My Sister Sold Tickets to My First Pull-Up?",
+  "set": "Bolt Gym",
+  "partner": "Pip",
+  "roles": "Ticket seller, Tiny horse, Parade band",
+  "guest": "Luna, Mia"
+ },
+ "ZG08": {
+  "title": "What If My Abs Moved In Next Door?",
+  "set": "Apartments",
+  "partner": "Mr. Pike",
+  "roles": "Mini ab tenant",
+  "guest": ""
+ },
+ "ZG09": {
+  "title": "What If My Gym Buddy Was a Ghost?",
+  "set": "Bolt Gym",
+  "partner": "Boo",
+  "roles": "Dance teacher",
+  "guest": ""
+ },
+ "ZG10": {
+  "title": "What If The Whole Block Joined My Leg Day?",
+  "set": "Apartments",
+  "partner": "Coach Dot",
+  "roles": "Painter, Crowd",
+  "guest": ""
+ },
+ "ZG11": {
+  "title": "What If My Dumbbells Got Stronger Than Me?",
+  "set": "Garage",
+  "partner": "Dad",
+  "roles": "Baby weight",
+  "guest": ""
+ },
+ "ZG12": {
+  "title": "What If My Sweat Could Power the City?",
+  "set": "City Hall",
+  "partner": "Mayor Watt",
+  "roles": "Farmer, Engineer, Child",
+  "guest": "Bella"
+ },
+ "ZG13": {
+  "title": "What If My Shadow Skipped Leg Day?",
+  "set": "Park",
+  "partner": "Boo",
+  "roles": "Shadow, Judge",
+  "guest": ""
+ },
+ "ZG14": {
+  "title": "What If Every Squat Made Me an Inch Taller?",
+  "set": "Home",
+  "partner": "Pip",
+  "roles": "Neighbor with toast",
+  "guest": ""
+ },
+ "ZG15": {
+  "title": "What If My Trainer Had a Low Battery?",
+  "set": "Bolt Gym",
+  "partner": "Coach Dot",
+  "roles": "Robot, Pigeon",
+  "guest": "Mia"
+ },
+ "ZG16": {
+  "title": "What If Grandma Challenged Me to Arm Wrestling?",
+  "set": "Market",
+  "partner": "Gran June",
+  "roles": "Market judge",
+  "guest": "Ruby"
+ },
+ "ZG17": {
+  "title": "What If My Protein Shaker Hatched a Chick?",
+  "set": "Home",
+  "partner": "Bean",
+  "roles": "Chick",
+  "guest": "Bella"
+ },
+ "ZG18": {
+  "title": "What If My Neighbor Stole My Rest Day?",
+  "set": "Apartments",
+  "partner": "Mr. Pike",
+  "roles": "Monday walker",
+  "guest": ""
+ },
+ "ZG19": {
+  "title": "What If My Muscles Only Worked During Commercials?",
+  "set": "Home",
+  "partner": "Pip",
+  "roles": "Couch audience",
+  "guest": "Luna"
+ },
+ "ZG20": {
+  "title": "What If My Gym Had a Secret Basement?",
+  "set": "Bolt Gym",
+  "partner": "Coach Dot",
+  "roles": "Hamster",
+  "guest": ""
+ },
+ "ZG21": {
+  "title": "What If I Could Lift Anything Except My Gym Bag?",
+  "set": "Market",
+  "partner": "Mom",
+  "roles": "Driver, Orange vendor",
+  "guest": ""
+ },
+ "ZG22": {
+  "title": "What If My Mirror Double Got a Job?",
+  "set": "Market",
+  "partner": "Mirror Zip",
+  "roles": "Cashier",
+  "guest": "Bella"
+ },
+ "ZG23": {
+  "title": "What If My Jump Rope Controlled Traffic?",
+  "set": "City Hall",
+  "partner": "Mayor Watt",
+  "roles": "Bus rider",
+  "guest": ""
+ },
+ "ZG24": {
+  "title": "What If Dad Turned Our Garage Into a Giant Gym Bag?",
+  "set": "Garage",
+  "partner": "Dad",
+  "roles": "Toolkit crew",
+  "guest": "Nova"
+ },
+ "ZG25": {
+  "title": "What If My Biceps Started a Group Chat?",
+  "set": "Home",
+  "partner": "Pip",
+  "roles": "Mini counselor",
+  "guest": ""
+ },
+ "ZG26": {
+  "title": "What If My Gym Floated Away on Leg Day?",
+  "set": "Rooftop",
+  "partner": "Coach Dot",
+  "roles": "New member",
+  "guest": "Ruby"
+ },
+ "ZG27": {
+  "title": "What If Grandma Opened a Gym for Supervillains?",
+  "set": "Bolt Gym",
+  "partner": "Gran June",
+  "roles": "Villain, Lava monster",
+  "guest": ""
+ },
+ "ZG28": {
+  "title": "What If My Neighbor Could Hear Every Rep?",
+  "set": "Apartments",
+  "partner": "Mr. Pike",
+  "roles": "Bucket assistant",
+  "guest": ""
+ },
+ "ZG29": {
+  "title": "What If I Traded Bodies With My Dog at the Gym?",
+  "set": "Park",
+  "partner": "Bean",
+  "roles": "Race judge",
+  "guest": "Zara"
+ },
+ "ZG30": {
+  "title": "What If My Gym Mirror Showed Tomorrow?",
+  "set": "Bolt Gym",
+  "partner": "Mirror Zip",
+  "roles": "Contestant",
+  "guest": "Luna"
+ },
+ "ZG31": {
+  "title": "What If The City Used Push-Ups as Money?",
+  "set": "Market",
+  "partner": "Mayor Watt",
+  "roles": "Cashier, Fridge buyer",
+  "guest": "Bella"
+ },
+ "ZG32": {
+  "title": "What If My Little Sister Became My Final Boss?",
+  "set": "Garage",
+  "partner": "Pip",
+  "roles": "Game avatar",
+  "guest": "Zara"
+ },
+ "ZG33": {
+  "title": "What If Mom Put a Fitness Tracker on My Excuses?",
+  "set": "Home",
+  "partner": "Mom",
+  "roles": "Mini Zippy",
+  "guest": ""
+ },
+ "ZG34": {
+  "title": "What If My Treadmill Ran Away From Home?",
+  "set": "Park",
+  "partner": "Dad",
+  "roles": "Duck",
+  "guest": ""
+ },
+ "ZG35": {
+  "title": "What If My Gym Rival Was My Own Reflection?",
+  "set": "Bolt Gym",
+  "partner": "Mirror Zip",
+  "roles": "Projection",
+  "guest": "Luna"
+ },
+ "ZG36": {
+  "title": "What If Every Stretch Made My Arms a Mile Longer?",
+  "set": "Apartments",
+  "partner": "Mr. Pike",
+  "roles": "Cat",
+  "guest": ""
+ },
+ "ZG37": {
+  "title": "What If My Rest Timer Froze the Whole City?",
+  "set": "City Hall",
+  "partner": "Boo",
+  "roles": "Runner, Pigeon",
+  "guest": ""
+ },
+ "ZG38": {
+  "title": "What If Grandma Entered a Bodybuilding Contest?",
+  "set": "Rooftop",
+  "partner": "Gran June",
+  "roles": "Giant model, Judge",
+  "guest": "Ruby"
+ },
+ "ZG39": {
+  "title": "What If I Had to Race a Snail on a Treadmill?",
+  "set": "Bolt Gym",
+  "partner": "Coach Dot",
+  "roles": "Snail, Crowd",
+  "guest": "Mia"
+ },
+ "ZG40": {
+  "title": "What If My Gym Got Swallowed by a Black Hole?",
+  "set": "Garage",
+  "partner": "Dad",
+  "roles": "Tool assistant",
+  "guest": "Nova"
+ },
+ "ZG41": {
+  "title": "What If I Could Only Flex When Nobody Looked?",
+  "set": "Rooftop",
+  "partner": "Pip",
+  "roles": "Sculptor, Child",
+  "guest": ""
+ },
+ "ZG42": {
+  "title": "What If My Entire Family Shared One Pair of Legs?",
+  "set": "Home",
+  "partner": "Mom",
+  "roles": "Relay judge",
+  "guest": ""
+ },
+ "ZG43": {
+  "title": "What If My Gym Locker Led to Another Universe?",
+  "set": "Bolt Gym",
+  "partner": "Boo",
+  "roles": "Giant champion",
+  "guest": ""
+ },
+ "ZG44": {
+  "title": "What If My Neighbor Built a Gym for Ants?",
+  "set": "Park",
+  "partner": "Mr. Pike",
+  "roles": "Ant coach, Baby ant",
+  "guest": ""
+ },
+ "ZG45": {
+  "title": "What If The Moon Became My Personal Trainer?",
+  "set": "Rooftop",
+  "partner": "Coach Dot",
+  "roles": "Moon, Planet class",
+  "guest": ""
+ },
+ "ZG46": {
+  "title": "What If My Dog Broke Every Gym Record?",
+  "set": "City Hall",
+  "partner": "Bean",
+  "roles": "Squirrel, Judges",
+  "guest": "Mia, Zara"
+ },
+ "ZG47": {
+  "title": "What If Dad Put an Undo Button on My Workout?",
+  "set": "Garage",
+  "partner": "Dad",
+  "roles": "Reverse double",
+  "guest": "Nova"
+ },
+ "ZG48": {
+  "title": "What If My Reflection Refused to Go Back?",
+  "set": "Apartments",
+  "partner": "Mirror Zip",
+  "roles": "Lease holder",
+  "guest": ""
+ },
+ "ZG49": {
+  "title": "What If The Whole City Tried to Lift One Dumbbell?",
+  "set": "City Hall",
+  "partner": "Mayor Watt",
+  "roles": "Child, Crane operator",
+  "guest": "Luna, Ruby"
+ },
+ "ZG50": {
+  "title": "What If My Reflection Needed Me to Save Him?",
+  "set": "Bolt Gym",
+  "partner": "Mirror Zip",
+  "roles": "Rescue team",
+  "guest": ""
+ }
+}

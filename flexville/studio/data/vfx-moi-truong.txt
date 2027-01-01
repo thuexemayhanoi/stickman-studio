@@ -1,0 +1,51 @@
+# HIỆU ỨNG MÔI TRƯỜNG (MT) – v1.0
+MT001 | Mưa rào | thời tiết | 8 | hat kieu=vung h=tia n=900 m=#c8d8e8 co=.034 duoi=18 vung=12,7,12 gio=.6,-11,.3 lac=0 cao0=2.4 sang=.8
+MT002 | Mưa bụi | thời tiết | 8 | hat kieu=vung h=tia n=520 m=#d8e4ee co=.022 duoi=12 vung=12,7,12 gio=.4,-5,.2 lac=.05 cao0=2.4 sang=.7
+MT003 | Tuyết rơi nhẹ | thời tiết | 8 | hat kieu=vung h=cham n=520 m=#ffffff co=.06 vung=12,7,12 gio=.4,-.8,.2 cao0=2.4 dam=.9
+MT004 | Bão tuyết | thời tiết | 8 | hat kieu=vung h=cham n=520 m=#ffffff co=.055 vung=14,8,14 gio=6,-1.8,1.4 lac=.4 cao0=2.4 dam=.9 ; hat kieu=vung h=khoi n=70 m=#e8f0f8 co=7 vung=30,4,30 gio=6,-.1,1 cao0=1 sang=.12 dam=.12
+MT005 | Sương trôi | thời tiết | 8 | hat kieu=vung h=khoi n=80 m=#e4ecf2 co=9 vung=34,1.2,34 gio=.5,.02,.1 lac=.3 cao0=.1 sang=.075 dam=.075
+MT006 | Sương mù nuốt cảnh | thời tiết | 8 | hat kieu=vung h=khoi n=110 m=#e4ebee co=9 vung=32,4,32 gio=.35,.03,.1 cao0=.6 sang=.13 dam=.13
+MT007 | Gió cuốn vệt | thời tiết | 6 | hat kieu=vung h=tia n=90 m=#ffffff co=.03 duoi=44 vung=12,3.4,8 gio=9,.1,.6 lac=.1 cao0=.8 sang=.5
+MT008 | Bão cát | thời tiết | 8 | hat kieu=vung h=khoi n=110 m=#d8b07a m2=#e8cc9a co=8 vung=32,5,32 gio=6,.1,1 cao0=1 sang=.16 dam=.16 ; hat kieu=vung n=260 m=#f0d8a8 co=.03 vung=12,5,12 gio=7,-.2,1 cao0=1
+MT009 | Sấm chớp chân trời | thời tiết | 1.2 | set tai=den cao0=14 n=3 m=#dce6ff r=.22 lac=.22 xa=.01 ; man chop=.45 m=#ccd8ff ; man luc=.35 chop=.3 m=#ccd8ff
+MT010 | Mưa ngừng giọt rơi | thời tiết | 6 | hat kieu=vung h=giot n=110 m=#cfe4f4 co=.06 vung=8,4,7 gio=0,-4,0 lac=0 cao0=1.6
+MT011 | Lá trúc rơi | cây lá | 8 | hat kieu=vung h=la n=90 m=#7fa84a m2=#c8c86a co=.085 vung=12,6,12 gio=.5,-.7,.2 lac=.5 cao0=1.6 quay=3
+MT012 | Lá phong đỏ rơi | cây lá | 8 | hat kieu=vung h=canh n=90 m=#d8482a m2=#f0a03a co=.085 vung=12,6,12 gio=.5,-.8,.2 lac=.5 cao0=1.6 quay=3
+MT013 | Hoa đào bay | cây lá | 8 | hat kieu=vung h=canh n=130 m=#ffb8cc m2=#fff0f4 co=.055 vung=12,6,12 gio=.9,-.6,.2 lac=.5 cao0=1.6 quay=3
+MT014 | Hoa mai rụng | cây lá | 8 | hat kieu=vung h=canh n=80 m=#fff4e0 m2=#ffe08a co=.055 vung=12,6,12 gio=.4,-.6,.1 lac=.4 cao0=1.6 quay=3
+MT015 | Lá xoáy vòng quanh người | cây lá | 3 | hat tai=dat kieu=xoay h=la n=80 m=#8ab050 m2=#d8c868 r=1.8 cao=2.6 co=.11 w=3.4 quay=3
+MT016 | Lá tung khi tiếp đất | cây lá | 1.4 | hat tai=dat kieu=vong h=la n=60 m=#8ab050 m2=#d8b858 r=2.4 co=.11 v=3 g=.8 quay=4 ; hat tai=dat kieu=vong h=khoi n=20 m=#c8bca0 co=.3 r=1.6 g=0 phinh=1
+MT017 | Cánh hoa cuốn theo kiếm | cây lá | 1.6 | hat kieu=theo h=canh n=90 m=#ffb0c8 m2=#ffffff co=.07 r=.9 g=.5 quay=4
+MT018 | Lông bồ công anh | cây lá | 8 | hat kieu=vung h=sao n=60 m=#ffffff co=.09 vung=10,4,10 gio=.4,.12,.1 lac=.4 cao0=1 sang=.7
+MT019 | Trúc bị chém văng mảnh | phá hủy | 2.2 | manh loai=tre tai=den n=6 co=.24 v=2.2 len=2.2 cao=1.2 ; hat tai=den h=la n=70 m=#8ab050 m2=#c8c868 co=.12 v=2.6 g=1.2 quay=4 ; man rung=.4
+MT020 | Trúc nổ mảnh | phá hủy | 1.8 | manh loai=tre tai=den n=26 co=.26 v=4.6 len=3.4 cao=1.4 ; hat tai=den h=tia n=30 m=#e8f0b8 v=5 ; hat tai=den h=la n=40 m=#8ab050 co=.10 v=3 g=1.5 ; man rung=.6
+MT021 | Bàn gỗ vỡ | phá hủy | 1.8 | manh loai=go tai=den n=22 co=.34 v=3.6 len=3.4 ; hat tai=den h=khoi n=16 m=#b09a78 co=.3 v=1.6 g=0 phinh=1 ; man rung=.7
+MT022 | Bình rượu vỡ | phá hủy | 1.4 | manh loai=gom tai=den n=20 co=.12 v=3 len=2.6 ; hat tai=den h=giot n=50 m=#e8d8b0 m2=#fff4d8 co=.045 v=3 g=6 ; man rung=.3
+MT023 | Ngói vỡ rơi | phá hủy | 2.0 | manh loai=ngoi tai=den n=26 co=.22 v=2.2 len=1.6 cao=2.4 rong=2 ; hat tai=den h=khoi n=20 m=#8f8a80 co=.35 v=1.2 g=0 phinh=1
+MT024 | Tường gạch sập | phá hủy | 2.4 | manh loai=da tai=den n=60 co=.24 v=2.6 len=2.2 cao=2.2 rong=2.6 m=#a88a70 ; hat tai=datden kieu=vong h=khoi n=50 m=#b8a890 co=.6 r=2.6 g=0 phinh=1.2 ; man rung=1.3
+MT025 | Đá tảng nổ tung | phá hủy | 2.0 | manh loai=da tai=den n=46 co=.24 v=5 len=4.4 ; hat tai=den h=khoi n=40 m=#b0a690 co=.5 v=2.6 g=0 phinh=1.2 ; vong tai=datden r=2.6 m=#e8dcc0 ; man chop=.2 rung=1.3
+MT026 | Cột gỗ gãy | phá hủy | 2.0 | manh loai=go tai=den n=14 co=.55 v=2.2 len=2.4 cao=2.4 ; hat tai=den h=khoi n=24 m=#a08a68 co=.35 v=1.4 g=0 phinh=1 ; man rung=.8
+MT027 | Mặt đất nứt toác | phá hủy | 3.0 | dat hinh=nutdat tai=datden r=3.4 ; manh loai=da tai=datden n=30 co=.12 v=1.6 len=2.6 rong=3 ; hat tai=datden kieu=vong h=khoi n=30 m=#a89c84 co=.45 r=2.6 g=0 phinh=1 ; man rung=1.2
+MT028 | Vết chém trên đất | phá hủy | 4.0 | dat hinh=vetchem tai=datden theo=1 r=2.4 ; hat tai=datden h=khoi n=16 m=#a89c84 co=.3 v=1.2 g=0 phinh=1
+MT029 | Cửa giấy rách tung | phá hủy | 1.8 | hat tai=den h=giay n=40 m=#f4ead0 m2=#ffffff co=.14 v=3 g=1.6 quay=5 ; manh loai=go tai=den n=12 co=.22 v=3 len=2.2 ; man rung=.5
+MT030 | Băng hồ rạn vỡ | phá hủy | 2.4 | dat hinh=nutdat tai=datden r=3.2 m=#bfe8ff sang=.5 toi=1 ; manh loai=bang tai=datden n=30 co=.22 v=2.6 len=3 rong=2 ; hat tai=datden h=giot n=50 m=#d8f2ff co=.05 v=3 g=5 ; man rung=1
+MT031 | Tuyết tung khi giao đấu | va đập | 1.2 | hat tai=dat kieu=vong h=khoi n=44 m=#f4f8ff m2=#ffffff co=.42 r=2.2 g=.4 phinh=1 ; hat tai=dat h=cham n=60 m=#ffffff co=.05 v=3.4 g=3 dam=.9
+MT032 | Bụi đất dưới chân | va đập | 0.9 | hat tai=dat kieu=vong h=khoi n=18 m=#b8a888 m2=#d0c4a8 co=.24 r=.9 g=0 phinh=1
+MT033 | Nước bắn lên | va đập | 1.1 | hat tai=dat kieu=no h=giot n=90 m=#c8eaff m2=#ffffff co=.05 v=4 huonglen=1.1 g=7 ; vong tai=dat r=1.6 m=#d8f2ff n=2
+MT034 | Gợn nước lan | va đập | 1.6 | vong tai=dat r=1.8 m=#e0f4ff n=3 sang=.7
+MT035 | Cát tung bước chân | va đập | 1.0 | hat tai=dat kieu=vong h=khoi n=22 m=#d8b888 m2=#e8d0a0 co=.3 r=1.1 g=.2 phinh=1 ; hat tai=dat h=cham n=30 m=#f0d8a8 co=.03 v=2 g=6
+MT036 | Tàn lửa bay | lửa khói | 8 | hat kieu=vung h=cham n=160 m=#ff9a3a m2=#ffd86a co=.045 vung=10,5,10 gio=.5,.9,.1 lac=.5 cao0=1 nhay=6
+MT037 | Lửa trại bập bùng | lửa khói | 8 | hao tai=den m=#ff7a1a m2=#ffe08a r=1.3 h=1.4 v=3 sau=0 ; hat tai=den kieu=vung h=cham n=30 m=#ffb04a co=.035 vung=1,2.4,1 gio=.1,1.1,0 cao0=.9 nhay=7
+MT038 | Nhà cháy ngút trời | lửa khói | 8 | tuong tai=den mat=1 xa=.01 m=#ff6a1a m2=#ffd86a rong=6 h=4 hat=.6 ; hat tai=den kieu=vung h=khoi n=30 m=#2a2422 m2=#4a403a co=1.8 vung=6,6,2 gio=.5,1.4,0 cao0=4 dam=.7 ; hat tai=den kieu=vung h=cham n=90 m=#ff9a3a co=.05 vung=7,6,3 gio=.6,1.8,0 cao0=3 nhay=6
+MT039 | Khói bếp vương | lửa khói | 8 | hat tai=den kieu=vung h=khoi n=16 m=#d8d8d4 co=.7 vung=.6,3,.6 gio=.12,.7,0 cao0=1.4 sang=.5 dam=.35
+MT040 | Hương trầm uốn lượn | lửa khói | 6 | rong dau=khong tai=den xa=.05 cao0=.2 m=#e8ecf0 r=.10 to=.02 vong=2 dai=.9 sang=.5 ; hat tai=den kieu=len h=khoi n=14 m=#e0e4e8 co=.10 v=.4 r=.05 rai=.8 phinh=1.4 sang=.5 dam=.4
+MT041 | Đom đóm đêm | ánh sáng | 8 | hat kieu=vung h=cham n=60 m=#d8ff8a m2=#fff0a0 co=.06 vung=12,3,12 gio=.12,.05,.08 lac=.8 cao0=.2 nhay=2.4
+MT042 | Bụi sáng trong nắng | ánh sáng | 8 | hat kieu=vung h=cham n=200 m=#fff0c8 co=.03 vung=8,4,8 gio=.08,-.05,.03 lac=.3 cao0=.6 sang=.8
+MT043 | Hoa đăng trôi lên trời | ánh sáng | 8 | hat kieu=vung h=cham n=40 m=#ffb45a m2=#ffd88a co=.26 vung=18,10,18 gio=.2,.5,.1 lac=.5 cao0=5
+MT044 | Sao băng | ánh sáng | 1.4 | chum tai=den cao0=10 xa=7 xien=3 m=#e8f0ff r=.05 d=.6 ; hat tai=den cao0=9 h=tia kieu=phun n=14 m=#ffffff v=9 g=2 xoe=.04 d=.7
+MT045 | Pháo hoa đêm hội | ánh sáng | 2.6 | hat tai=den cao0=7 n=240 h=tia m=#ffd86a m2=#ff8a5a v=8 co=.20 duoi=3 sang=1.8 g=1.2 huonglen=0 ; hat tai=den cao0=8.6 luc=.35 n=240 h=tia m=#8ad8ff m2=#d8a8ff v=8 co=.20 duoi=3 sang=1.8 g=1.2 huonglen=0 ; man chop=.08 m=#ffe0b0
+MT046 | Bùa giấy bay | huyền ảo | 5 | hat kieu=vung h=giay n=36 m=#ffd86a m2=#fff0b0 co=.13 vung=8,5,8 gio=.6,-.4,.2 lac=.5 cao0=1.4 quay=2.5
+MT047 | Tiền giấy lả tả | huyền ảo | 8 | hat kieu=vung h=giay n=60 m=#f4ecd8 m2=#ffffff co=.10 vung=10,6,10 gio=.4,-.7,.1 lac=.6 cao0=1.8 quay=3
+MT048 | Đàn chim bay qua | huyền ảo | 6 | hat kieu=vung h=chim n=11 m=#20242c co=.34 vung=16,2.4,8 gio=2.4,.12,.3 lac=.2 cao0=5.2 quay=0
+MT049 | Mực loang chuyển cảnh | huyền ảo | 1.4 | anh hinh=muc tai=tu yen=1 r=7 m=#0c0a10 m2=#1a1620 toi=1 s0=.1 s1=1.6
+MT050 | Trăng máu dâng | huyền ảo | 5 | anh hinh=nguyet tai=den cao0=5 yen=1 r=3 m=#ff5a4a ; hat kieu=vung h=khoi n=24 m=#5a1820 m2=#7a2830 co=2 vung=16,2,16 gio=.4,.05,.1 cao0=-.2 dam=.35 sang=.6
