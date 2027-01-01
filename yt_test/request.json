@@ -1,7 +1,6 @@
 {
- "action": "status",
- "channel": "@oddstickgym",
- "ids": [
-  "epFcaSavjuE"
+ "action": "connect",
+ "channels": [
+  "@dechecocacloai"
  ]
 }
