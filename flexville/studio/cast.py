@@ -12,7 +12,7 @@ FACE = dict(calm={}, cocky=dict(bL=-.5, hL=.55, bR=.9, mc=.75, mo=.34, te=1, ms=
     angry=dict(bL=1.2, bR=1.2, hL=-.2, hR=-.2, lid=.35, mc=-.7, mw=.28), yell=dict(bL=1.1, bR=1.1, lid=.2, mc=-.35, mo=.95, mw=.36, te=1), sad=dict(bL=-1, bR=-1, hL=.15, hR=.15, mc=-.75, mw=.24), cry=dict(bL=-1, bR=-1, hap=-1, mc=-.8, mo=.5, mw=.3, tear=1),
     worry=dict(bL=-.9, bR=-.9, hL=.4, hR=.4, mc=-.35, mw=.26, sweat=1), think=dict(bL=.5, bR=-.5, hR=.6, mc=-.1, ms=.5, mw=.2, px=.3, py=-.3), suspect=dict(bL=.7, bR=-.3, hR=.45, lid=.45, mc=-.15, mw=.24, ms=-.3), plot=dict(bL=.9, bR=.9, lid=.3, mc=.85, mw=.38, ms=.25),
     wink=dict(bL=-.4, hL=.5, bR=.2, ew=1, mc=.8, ms=.35, mw=.34), tired=dict(bL=-.5, bR=-.5, lid=.6, mc=-.3, mw=.22), flat=dict(mc=0, mw=.24), dizzy=dict(bL=-.6, bR=.6, es=1.2, mc=-.2, mo=.3, mw=.3, te=2), love=dict(bL=-.4, bR=-.4, hL=.5, hR=.5, mc=.9, mw=.3, blush=1), smile=dict(bL=-.2, bR=-.2, hL=.15, hR=.15, mc=.85, mw=.3),
-    sneeze=dict(bL=-.9, bR=-.9, hL=.9, hR=.9, hap=-1, mc=-.2, mo=.7, mw=.2), achoo=dict(bL=1, bR=1, hap=-1, mc=-.1, mo=1, mw=.34, te=1))
+    browup=dict(bL=-.7, hL=1.7, mc=0, mw=.24), sneeze=dict(bL=-.9, bR=-.9, hL=.9, hR=.9, hap=-1, mc=-.2, mo=.7, mw=.2), achoo=dict(bL=1, bR=1, hap=-1, mc=-.1, mo=1, mw=.34, te=1))
 @functools.lru_cache(None)
 def getface(n): return dict(F0, **FACE[n])
 def mixface(a, b, k): return {q: lerp(a[q], b[q], k) for q in F0}
@@ -327,9 +327,9 @@ def draw(b, name, P, yaw=0., lift=0., lr=(0, 0), F=None, talk=0., blink=0., t=0.
     if over.get('mid0'): over['mid0'](b, S, J)
     [arm(s) for s in bk]
     n_, h_ = S['neck'], S['hip']; dx, dy = n_[0] - h_[0], n_[1] - h_[1]; n = math.hypot(dx, dy) or 1; up = (dx / n, dy / n)
-    hs, hd = [], c.get('hd', []); Mh = J['Qd']; r = B['head']; fy = math.atan2(Mh[2], Mh[8]); fx = math.sin(fy) * 100; cy = math.cos(fy); roll = math.degrees(math.atan2(Mh[3], Mh[4]))
+    hs, hd = [], c.get('hd', []); Mh = over.get('hM') or J['Qd']; r = B['head']; fy = math.atan2(Mh[2], Mh[8]); fx = math.sin(fy) * 100; cy = math.cos(fy); roll = math.degrees(math.atan2(Mh[3], Mh[4]))
     def head_(part):
-        with b.at(S['head'][0], S['head'][1], roll * 0):
+        with b.at(S['head'][0], S['head'][1], over.get('hrot', 0)):
             if part == 0:
                 with b.at(0, 0, -roll, r / 100.): [q[0](b, fx, cy, t) for q in hd if q[0] not in (None, 'band')]
             else:

@@ -57,8 +57,8 @@ Luật: không đưa tên giọng vào lời đọc. Lời của vai khác do Zi
 ## Trạng thái
 
 - `ep/teaser.py`: video mẫu 15 giây, gồm câu mở đầu của 8 tập. Đã dựng, qua kiểm tra máy.
-- ZG01: đã dựng, qua kiểm tra máy.
-- ZG02 đến ZG50: chưa dựng.
+- Đang làm loạt 50 tập theo lịch New York: `data/schedule.json`. Tập nào đã đăng thì `delivered/ZGnn/ZGnn.json` có mục `youtube` (mã video, giờ công khai).
+- Dàn cảnh viết bằng `ez.py` (lối viết tắt), tiêu đề, mô tả và lịch ở `seo.py`, đăng bằng `publish.py`. SRT, JPG, JSON của từng tập nằm ở `delivered/`.
 - Chủ kênh đã duyệt **âm lượng** ngày 2027-01-01 (`delivered/owner-review.json`). Hình, truyện, giọng chưa có điểm duyệt.
 
 Màu: bộ xuất từng ghi nhãn bt709 trong khi dữ liệu là bt601 nên màu lệch nhẹ. Đã sửa trong `director._seg` và dựng lại ZG01.

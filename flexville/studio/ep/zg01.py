@@ -1,5 +1,5 @@
 """ZG01 · What If My Reflection Walked Out of the Gym Mirror?"""
-from gags import *
+from ez import *
 MX = 250; GX, GY = MX, -620
 SP = [(11, -620), (23, 620)]
 def inside(w, m='idle', f='smirk', yaw=0, s=1., x=MX, lat=False, **k): return lambda: w.actor(MZ, x, -110, m, f, yaw=yaw, s=s, shadow=False, lat=lat, **k)
@@ -172,9 +172,9 @@ EP = Episode('ZG01', [
     Shot('Pop!', s23, pre=.34, post=1.0, fx=[(0, F.suck(.34), 1.), ('pop', F.seq(1.2, (F.pop(1, 190, .2), 0, 1.3), (F.thud(70, .5), 0, .8), (F.shimmer(.5), .1, .5)), 2.), (('pop', .66), F.jingle(), .5)]),
     Shot('The cleaner comes back with a sign. "Winner by reflection."', s24, post=.5, fx=[(i * .22, F.thud(160, .1, i), .5) for i in range(4)] + [('sign', F.fanfare(), .9), (('sign', .3), F.applause(1.4), .6)]),
     Shot('From inside the glass, a giant finger adds, <d:"Best of three?">', s25, post=.95, fx=[('inside', F.cue('steam'), .9), ('best', F.squeak(1900, .4, 1.3), .7), (('best', .5), F.squeak(2100, .4, 1.2), .7), (-.62, F.whoosh(.4, 300, 2200), 1.1), (-.1, F.thud(90), 1.3)]),
+    cta(1, lambda w: w.actor(MZ, 330, 30, 'arms', 'smirk', yaw=-16, s=.92)),
 ], moods=lambda e: ((0, 'big'), (e.t0[1], 'main'), (e.t0[5], 'stop'), (e.t0[6], 'main'), (e.t0[9], 'sneak'), (e.t0[10], 'main'), (e.t0[11], 'stop'), (e.t0[12], 'main'), (e.t0[15], 'sneak'), (e.t0[18], 'main'), (e.t0[21], 'stop'), (e.t0[22] + .4, 'big'), (e.t0[24], 'sneak')))
 def cover(c, ep):
     b = Brush(c); w = Ctx(b, ep.id, ep.loc, ep.clips[9], .9, 1); w.cam(x=10, z=.98, fy=1640); w.b.glow(150, -700, 1100, '#bff4ff', .5); mirror(w, x=330, y=-70, k=1.5, glow=.5, rip=[(.55, 330, -640), (.3, 330, -640)]); w.fx('hao m=#ff9a2e m2=#fff0b0 h=3.2 v=3', .8, (190, 0), dur=2.2, k=1.3); w.actor(MZ, 190, 30, 'mostmuscular', 'yell', yaw=-16, s=1.3); w.actor(Zc, -330, 90, 'scared', 'shock', yaw=34, s=1.02); vignette(c); c.resetMatrix()
     with b.at(540, 250, -4): b.t(0, -60, 'MY REFLECTION', 138, '#fff', 'lucky', 20, INK, fit=980); b.t(0, 88, 'WALKED OUT!', 168, '#ffd23f', 'lucky', 22, INK, fit=980)
-SEO = dict(title='What If My Reflection Walked Out of the Gym Mirror? 😳 #shorts', description="Every morning I flex for the big silver mirror at Bolt Gym. Today my reflection stepped out, stole my tiny pink dumbbell and challenged me to a lift-off.\n\nWho wins: skinny Zippy or Mirror Zip? Comment below!\nA new What If cartoon from Flexville every day. Subscribe so you don't miss the rematch.\n\nAnimated comedy. Voice made with AI.\n\n#shorts #whatif #cartoon #gymcomedy #stickman #animation",
-    tags=['what if', 'what if my reflection', 'gym mirror', 'mirror comedy', 'stickman animation', 'gym comedy', 'funny cartoon', 'cartoon shorts', 'zippy', 'flexville', 'oddstick gym', 'animated shorts', 'sci fi comedy', 'gym humor'], hashtags=['#shorts', '#whatif', '#cartoon', '#gymcomedy', '#stickman'], pinned_comment='Best of three? 👀 Team Zippy or Team Mirror Zip? Vote below! 💪', made_for_kids=False)
+SEO = seo.meta(1)

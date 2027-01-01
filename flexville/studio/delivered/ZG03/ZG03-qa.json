@@ -1,0 +1,16 @@
+{
+ "file": "ZG03.mp4",
+ "sha256": "927419462845b9173715b267c4b1b10ada1e75643e7ed51c4ed574719a088062",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": "30/1",
+ "seconds": 65.633333,
+ "lufs": -14.0,
+ "true_peak": -1.4,
+ "black": 0,
+ "freeze": 0,
+ "shots": 18,
+ "human_review": null
+}

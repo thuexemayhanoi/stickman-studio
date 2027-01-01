@@ -1,0 +1,16 @@
+{
+ "file": "ZG06.mp4",
+ "sha256": "ede5a8c588bc693e2a56e09c003de1eb638d70db34ca44d1a2eaf0a84d9aff21",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": "30/1",
+ "seconds": 65.466667,
+ "lufs": -14.0,
+ "true_peak": -1.0,
+ "black": 0,
+ "freeze": 0,
+ "shots": 17,
+ "human_review": null
+}
