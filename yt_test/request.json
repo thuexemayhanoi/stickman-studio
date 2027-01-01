@@ -1,34 +1,10 @@
 {
- "action": "upload",
+ "action": "thumbnail",
  "channel": "@oddstickgym",
- "files_branch": "zg-50-50-4407",
  "items": [
   {
-   "clip": "ZG50.mp4",
-   "thumbnail": "ZG50.jpg",
-   "title": "He's Trapped In There",
-   "description": "What If My Reflection Needed Me to Save Him?\n\nThree quick taps. A pause. Three more. For once my skinny arms are the plan.\nShould they train together? Tell us in the comments.\n\n👉 Subscribe for a new weird day at the gym: https://www.youtube.com/@oddstickgym?sub_confirmation=1\n\nOriginal animated comedy for grown-ups who skip leg day. Narration voice made with AI.\n\n#shorts #gymhumor #whatif #animation #comedy",
-   "tags": [
-    "season finale",
-    "mirror double",
-    "rescue",
-    "gym comedy",
-    "gym humor",
-    "funny cartoon",
-    "what if",
-    "stickman animation",
-    "animated comedy",
-    "sci fi comedy",
-    "adult animation",
-    "cartoon for adults",
-    "shorts",
-    "zippy",
-    "flexville",
-    "oddstick gym"
-   ],
-   "language": "en",
-   "category": "1",
-   "publishAt": "2027-02-04T19:00:00-05:00"
+   "id": "vfQHg6Dchso",
+   "thumbnail": "zg/ZG36.jpg"
   }
  ]
 }
