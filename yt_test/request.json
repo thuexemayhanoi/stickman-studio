@@ -1,34 +1,4 @@
 {
- "action": "upload",
- "channel": "@kydaiphongvan",
- "files_branch": "tt-ct45",
- "items": [
-  {
-   "clip": "CT45.mp4",
-   "thumbnail": "CT45.jpg",
-   "title": "Xe chở nguyên căn nhà, tắc đường vì đúng một người! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 45 #Shorts",
-   "description": "Xe cờ tướng đi thẳng bao xa cũng được, nhưng gặp quân cùng phe đứng giữa đường thì phải dừng, không nhảy qua cũng không ăn được. Xe Đỏ nhận chở cả một căn nhà, tháo mái, hạ tường mà vẫn không qua nổi một người.\n\nTiểu Tốt Giang Hồ là loạt hoạt hình 3D hài cổ trang, mỗi tập một luật cờ tướng gây chuyện dở khóc dở cười ở Thành Phố Cờ Tướng. Tập 45: Xe chuyển nhà trong một nước.\n\nBấm Đăng ký kênh Kỳ Đài Phong Vân để xem tập mới lúc 17 giờ mỗi ngày: https://www.youtube.com/@kydaiphongvan\n\nHình dựng bằng đồ họa 3D, giọng đọc tổng hợp bằng AI. Nhạc và tiếng động nguyên bản.\n\n#cotuong #hoathinh3d #tieutotgiangho",
-   "category": "1",
-   "publishAt": "2027-02-14T17:00:00+07:00",
-   "tags": [
-    "cờ tướng",
-    "luật cờ tướng",
-    "quân xe cờ tướng",
-    "xe đi thẳng",
-    "xe bị chặn đường",
-    "quân cùng phe",
-    "cách chơi cờ tướng",
-    "học cờ tướng",
-    "cờ tướng cơ bản",
-    "cờ tướng giải trí",
-    "hoạt hình cờ tướng",
-    "tiểu tốt giang hồ",
-    "hoạt hình 3d",
-    "hoạt hình hài",
-    "co tuong",
-    "xiangqi"
-   ],
-   "language": "vi"
-  }
- ]
+ "action": "check",
+ "channel": "@oddstickgym"
 }
