@@ -1,1 +1,40 @@
-{"action": "check", "channel": "@dechecocacloai", "artifacts": [{"run": 53138827178, "name": "bang-theo-doi", "folder": "dcc/thu"}]}
+{
+ "action": "upload",
+ "channel": "@dechecocacloai",
+ "artifacts": [
+  {
+   "run": 53180781929,
+   "name": "HD029_dai-12-40_ngang",
+   "folder": "dcc/HD029"
+  }
+ ],
+ "items": [
+  {
+   "clip": "dcc/HD029/ban-dang.mp4",
+   "thumbnail": "dcc/HD029/thumbnail.jpg",
+   "title": "Nguyễn Minh Nhật Quang gặp Lại Lý Huynh: nước CHIẾU suýt hỏng cả ván | Cờ tướng hay 2019",
+   "description": "Một nước chiếu Tướng rất đẹp mắt. Và suýt nữa nó đánh rơi cả ván cờ đang thắng. Nước Chiếu Trả Giá: một ván cờ tướng kể theo giọng kiếm hiệp.\n\nKỳ thủ: quân đỏ Nguyễn Minh Nhật Quang, quân đen Lại Lý Huynh.\nTrận đấu: Giải vô địch cá nhân châu Á lần 19, năm 2019.\nKết quả: bên đi trước thắng sau 35 hiệp.\nĐòn xuất hiện trong ván: Pháo đầu, chiếu mở, đòn đôi, Xe Pháo phối hợp.\n\nCác hồi:\n0:00 Bày trận\n10:41 Mượn Vai Người Mà Nhảy\n11:44 Xe Pháo phối hợp\n\nKỳ phổ ván này theo một nguồn.\n\nNước đi giữ đúng kỳ phổ. Tên chiêu và nhân vật là hư cấu của kênh. Giọng đọc và hình do máy tính tạo ra.\n\nBật phụ đề (CC) nếu bạn xem không có tiếng.\n\nĐế Chế Cờ: cờ tướng, cờ úp, cờ vua kể theo giọng kiếm hiệp. https://www.youtube.com/@dechecocacloai\n\n#CờTướng #DeCheCo #BinhLuanCo #NguyễnMinhNhậtQuang",
+   "category": "20",
+   "language": "vi",
+   "tags": [
+    "cờ tướng lại lý huynh",
+    "cờ tướng",
+    "bình luận cờ tướng",
+    "cờ tướng hay",
+    "ván cờ tướng đỉnh cao",
+    "chiến thuật cờ tướng",
+    "cờ tướng Việt Nam",
+    "Nguyễn Minh Nhật Quang",
+    "Lại Lý Huynh",
+    "cờ tướng pháo đầu",
+    "cờ tướng chiếu mở",
+    "cờ tướng đòn đôi",
+    "cờ tướng xe pháo phối hợp",
+    "nước chiếu trả giá",
+    "cờ kiếm hiệp",
+    "đế chế cờ"
+   ],
+   "publishAt": "2027-01-03T19:00:00+07:00"
+  }
+ ]
+}
