@@ -1,0 +1,16 @@
+{
+ "file": "TEASER.mp4",
+ "sha256": "1852e8fb6cbb240e0494bca1905a2071d6aaa426d63cec1c7538db692217f2ef",
+ "size": [
+  1080,
+  1920
+ ],
+ "fps": "30/1",
+ "seconds": 15.0,
+ "lufs": -14.1,
+ "true_peak": -1.6,
+ "black": 0,
+ "freeze": 0,
+ "shots": 9,
+ "human_review": null
+}

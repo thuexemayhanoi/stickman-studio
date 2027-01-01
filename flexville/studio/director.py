@@ -129,8 +129,8 @@ def vignette(c):
     c.resetMatrix(); c.drawImageRect(_vig, skia.Rect.MakeWH(W, H), skia.SamplingOptions(skia.FilterMode.kLinear))
 # ---------------------------------------------------------------- episode
 class Episode:
-    def __init__(s, id, shots, moods=None, seed=None):
-        s.id, s.shots = id, shots; s.info = json.load(open(os.path.join(HERE, 'data/episodes.json')))[id]; s.loc = s.info['set']; s.seed = seed or int(id[2:]); s.clips = [Clip(q) for q in shots]; s.t0 = [0.]; [s.t0.append(s.t0[-1] + c.dur) for c in s.clips]; s.dur = s.t0[-1]; s.moods = moods
+    def __init__(s, id, shots, moods=None, seed=None, info=None):
+        s.id, s.shots = id, shots; s.info = info or json.load(open(os.path.join(HERE, 'data/episodes.json')))[id]; s.loc = s.info['set']; s.seed = seed or int(id[2:]); s.clips = [Clip(q) for q in shots]; s.t0 = [0.]; [s.t0.append(s.t0[-1] + c.dur) for c in s.clips]; s.dur = s.t0[-1]; s.moods = moods
     def frame(s, c, t):
         i = max(0, min(len(s.shots) - 1, int(np.searchsorted(s.t0, t + 1e-6, 'right')) - 1)); b = Brush(c); w = Ctx(b, s.id, s.loc, s.clips[i], t - s.t0[i], s.seed + i); c.save(); s.shots[i].draw(w); c.restore(); c.save(); vignette(c); s.shots[i].cap and caption(b, s.clips[i], t - s.t0[i]); c.restore(); c.resetMatrix(); return i
     def still(s, t): S = skia.Surface(W, H); S.getCanvas().clear(col('#000')); s.frame(S.getCanvas(), t); return S.makeImageSnapshot()
@@ -159,7 +159,7 @@ class Episode:
                 if re.search(r'[.!?]["”]?$', q[0]) or len(g) >= 9 or i == len(c.words) - 1: o.append(f'{n}\n{f(t0 + g[0][1])} --> {f(t0 + g[-1][2] + .12)}\n{" ".join(z[0] for z in g)}\n'); n += 1; g = []
         open(path, 'w', encoding='utf8').write('\n'.join(o))
 def _seg(a):
-    mod, i0, i1, path = a; import importlib; ep = importlib.import_module(mod).EP; p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-threads', '1', '-f', 'mp4', path + '.part'], stdin=subprocess.PIPE); A = np.zeros((H, W, 4), np.uint8); S = skia.Surface(A, colorType=skia.kRGBA_8888_ColorType); c = S.getCanvas()
+    mod, i0, i1, path = a; import importlib; ep = importlib.import_module(mod).EP; p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-threads', '1', '-f', 'mp4', path + '.part'], stdin=subprocess.PIPE); A = np.zeros((H, W, 4), np.uint8); S = skia.Surface(A, colorType=skia.kRGBA_8888_ColorType); c = S.getCanvas()
     for f in range(i0, i1): c.clear(0xff000000); ep.frame(c, f / FPS); S.flushAndSubmit() if hasattr(S, 'flushAndSubmit') else None; p.stdin.write(memoryview(A))
     p.stdin.close(); 
     if p.wait(): raise RuntimeError('ffmpeg failed')

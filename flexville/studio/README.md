@@ -32,7 +32,14 @@ Danh sách 2.500 mã cũ đếm cả đổi màu, đổi cỡ và hình trùng. 
 
 **Chống lặp:** `sets.schedule()` chia thiết bị như chia bài, mỗi món ra tối đa 3 tập. Tường, cửa sổ, sàn, tiền cảnh cũng đổi theo tập. Chỉ nhân vật chính lặp lại.
 
-**Còn thiếu, vẽ khi làm tới tập:** Zippy già và Dad già (ZG06), cái bóng (ZG13), bản sao (ZG16, ZG47), phản diện mặt nạ thép (ZG27), nhân vật game (ZG32), Zippy tí hon (ZG33), nhà vô địch khổng lồ (ZG43).
+**Bổ sung theo lời thoại của cả 50 tập:** `checklist.py` liệt kê 386 thứ được nhắc trong kịch bản và hình tương ứng, hiện không thiếu món nào (`python checklist.py`, test cũng kiểm tra).
+
+| Nhóm thêm | Có | File |
+|---|---|---|
+| Vai đặc biệt: Zippy già, Dad già, Steel Mask, Multi Man, trọng tài, nhà điêu khắc... | 21 | `special.py` |
+| Thân hình lạ: cổ dài, tay dài, bốn người chung đôi chân, Zippy tí hon, thứ Hai biết chạy... | 11 | `special.py` |
+| Kỹ xảo phim: hố đen, đường hầm thời gian, đóng băng, tua ngược, tượng đất, hologram, cái bóng, đèn pin | 9 mẫu trong `TRICKS`, thêm `freeze`, `rewind`, `clones` | `special.py` |
+| Đồ to, xe cộ, nhà cửa, màn hình, biển hiệu | 83 | `extras.py` |
 
 ## Thêm một tập
 
@@ -49,4 +56,9 @@ Luật: không đưa tên giọng vào lời đọc. Lời của vai khác do Zi
 
 ## Trạng thái
 
-ZG01: đã dựng, qua kiểm tra máy, **chưa có điểm chủ kênh duyệt**. ZG02 đến ZG50: chưa dựng.
+- `ep/teaser.py`: video mẫu 15 giây, gồm câu mở đầu của 8 tập. Đã dựng, qua kiểm tra máy.
+- ZG01: đã dựng, qua kiểm tra máy.
+- ZG02 đến ZG50: chưa dựng.
+- **Chưa có điểm chủ kênh duyệt** cho bản nào.
+
+Màu: bộ xuất từng ghi nhãn bt709 trong khi dữ liệu là bt601 nên màu lệch nhẹ. Đã sửa trong `director._seg` và dựng lại ZG01.

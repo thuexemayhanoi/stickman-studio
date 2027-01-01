@@ -318,10 +318,13 @@ def draw(b, name, P, yaw=0., lift=0., lr=(0, 0), F=None, talk=0., blink=0., t=0.
                 x, y = lerp(e[0], a[0], .86), lerp(e[1], a[1], .86)
                 with b.at(x, y, A): k = 1.4 if mus else 1.; b.r(-31 * k, -24 * k, 62 * k, 48 * k, 13, wr, None, .14); b.l([(-20 * k, 9 * k), (20 * k, 9 * k)], 3, sh(wr, -.3), .6)
             hand(b, a[0], a[1], A, kk, sd * (1 if math.cos(yaw) > 0 else -1), skin, 1.42 if mus else 1., P['o' + s])
-    R = (lambda s: (J['kn' + s][2] + J['an' + s][2]) / 2); [leg(s) for s in sorted('LR', key=R)]
-    hide = (over or {}).get('hide', ''); arm0 = arm; arm = lambda s: None if s in hide else arm0(s)
+    R = (lambda s: (J['kn' + s][2] + J['an' + s][2]) / 2); over = {**c.get('over', {}), **(over or {})}; NL = over.get('nolegs')
+    if over.get('back'): over['back'](b, S, J, t)
+    NL or [leg(s) for s in sorted('LR', key=R)]
+    if over.get('neck'): S['head'] = (S['head'][0] + over.get('sway', 0), S['head'][1] - over['neck'])
+    hide = over.get('hide', ''); arm0 = arm; arm = lambda s: None if s in hide else arm0(s)
     za = {s: (J['el' + s][2] + J['ha' + s][2]) / 2 - cz for s in 'LR'}; bk = [s for s in 'LR' if za[s] < (-10 if not mus else -40)]; fr = [s for s in sorted('LR', key=lambda s: za[s]) if s not in bk]
-    if over and over.get('mid0'): over['mid0'](b, S, J)
+    if over.get('mid0'): over['mid0'](b, S, J)
     [arm(s) for s in bk]
     n_, h_ = S['neck'], S['hip']; dx, dy = n_[0] - h_[0], n_[1] - h_[1]; n = math.hypot(dx, dy) or 1; up = (dx / n, dy / n)
     hs, hd = [], c.get('hd', []); Mh = J['Qd']; r = B['head']; fy = math.atan2(Mh[2], Mh[8]); fx = math.sin(fy) * 100; cy = math.cos(fy); roll = math.degrees(math.atan2(Mh[3], Mh[4]))
@@ -343,14 +346,15 @@ def draw(b, name, P, yaw=0., lift=0., lr=(0, 0), F=None, talk=0., blink=0., t=0.
     if mus: chestplate(b, S, J, up)
     else:
         cxp = (S['chest'][0], S['chest'][1]); limb(b, (h_, cxp, n_), 28, skin)
-        if bot == 'skirt':
+        if over.get('neck'): q = S['head']; m = ((n_[0] + q[0]) / 2 - over.get('sway', 0) * .6, (n_[1] + q[1]) / 2); pa = svg(f'M{n_[0]} {n_[1]}Q{m[0]} {m[1]} {q[0]} {q[1] + r * .8}'); b.line(pa, 30); b.line(pa, 5, '#77757f', .55)
+        if bot == 'skirt' and not NL:
             L, Rk = S['knL'], S['knR']; x0, x1 = min(L[0], Rk[0]) - 46, max(L[0], Rk[0]) + 46; yb = max(L[1], Rk[1]) + 26; b.s(f'M{h_[0] - 46} {h_[1] - 30}L{h_[0] + 46} {h_[1] - 30}C{x1 - 10} {h_[1] + 60} {x1} {yb - 40} {x1} {yb}Q{(x0 + x1) / 2} {yb + 20} {x0} {yb}C{x0} {yb - 40} {x0 + 10} {h_[1] + 60} {h_[0] - 46} {h_[1] - 30}Z', bc)
         if c.get('top'): torso(b, (n_[0], n_[1] + 4), h_, c['top'], *c.get('w', (48, 54)), deco=c.get('deco'))
-    if bot == 'shorts': shorts(b, h_, up, [(S['hj' + s], S['kn' + s]) for s in sorted('LR', key=R)], bc, '#fff', *((120, 76, 56) if mus else (100, 46, 44)))
-    if over and over.get('mid'): over['mid'](b, S, J)
+    if bot == 'shorts' and not NL: shorts(b, h_, up, [(S['hj' + s], S['kn' + s]) for s in sorted('LR', key=R)], bc, '#fff', *((120, 76, 56) if mus else (100, 46, 44)))
+    if over.get('mid'): over['mid'](b, S, J)
     hz = J['head'][2]; late = [s for s in fr if J['ha' + s][2] > hz - 30]; [arm(s) for s in fr if s not in late]
     head_(1); [arm(s) for s in late]
-    if over and over.get('front'): over['front'](b, S, J)
+    if over.get('front'): over['front'](b, S, J)
     S['yaw'] = fy; S['r'] = r; S['angL'], S['angR'] = ang(S['elL'], S['haL']), ang(S['elR'], S['haR']); return S
 def hilite(b, x, y, rx, ry, a=.5): b.soft(x, y, rx * .62, ry * .62, '#9a98a8', a, 11)
 def muscle(b, p, q, w0, w1, bulge):

@@ -25,4 +25,17 @@ class Studio(unittest.TestCase):
     def test_equipment_rotates(self):
         import sets
         u = collections.Counter(x for v in sets.schedule().values() for x in v); self.assertLessEqual(max(u.values()), 3)
+    def test_added_assets_are_all_different(self):
+        import extras, special, cast
+        from core import Brush
+        role = lambda n: lambda b: cast.draw(b, n, special.pose('flex', .3), .2, t=.4)
+        fn = [lambda b, f=f: f(b, .4) for _, f in extras.XP.values()] + [role(n) for n in special.ROLES] + [lambda b, f=f: f(b, .4) for f in (*special.BODIES.values(), *special.TRICKS.values())]
+        self.assertEqual(len({self.picture(f) for f in fn}), len(fn))
+    def test_every_scripted_thing_has_a_drawing(self):
+        import checklist
+
+        self.assertEqual(len(checklist.table()), 50); self.assertEqual(checklist.missing(), [])
+    def test_encoder_keeps_colours(self):
+        import inspect, director
+        self.assertIn('out_color_matrix=bt709', inspect.getsource(director._seg))
 if __name__ == '__main__': unittest.main()

@@ -1,0 +1,35 @@
+1
+00:00:00,110 --> 00:00:01,252
+We just passed a plane.
+
+2
+00:00:01,543 --> 00:00:02,881
+That old guy has my shoes.
+
+3
+00:00:03,176 --> 00:00:04,433
+There's a foot in my locker.
+
+4
+00:00:04,743 --> 00:00:06,225
+Gran hired a lava monster.
+
+5
+00:00:06,543 --> 00:00:08,055
+Good morning, upstairs neighbors.
+
+6
+00:00:08,376 --> 00:00:09,607
+Pip gave me a health bar.
+
+7
+00:00:09,909 --> 00:00:11,366
+My hand just rang next door.
+
+8
+00:00:11,676 --> 00:00:12,891
+The Moon just blew a whistle.
+
+9
+00:00:13,240 --> 00:00:14,417
+Welcome to Flexville.
