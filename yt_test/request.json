@@ -1,4 +1,34 @@
 {
- "action": "check",
- "channel": "@oddstickgym"
+ "action": "upload",
+ "channel": "@oddstickgym",
+ "files_branch": "zg-01-01-95941",
+ "items": [
+  {
+   "clip": "ZG01.mp4",
+   "thumbnail": "ZG01.jpg",
+   "title": "My Reflection Walked Out",
+   "description": "What If My Reflection Walked Out of the Gym Mirror?\n\nMy mirror double stole my tiny pink dumbbell and challenged me to a lift-off.\nTeam Zippy or Team Mirror Zip? Tell us in the comments.\n\n👉 Subscribe for a new weird day at the gym: https://www.youtube.com/@oddstickgym?sub_confirmation=1\n\nOriginal animated comedy for grown-ups who skip leg day. Narration voice made with AI.\n\n#shorts #gymhumor #whatif #animation #comedy",
+   "tags": [
+    "gym mirror",
+    "mirror double",
+    "evil twin",
+    "gym comedy",
+    "gym humor",
+    "funny cartoon",
+    "what if",
+    "stickman animation",
+    "animated comedy",
+    "sci fi comedy",
+    "adult animation",
+    "cartoon for adults",
+    "shorts",
+    "zippy",
+    "flexville",
+    "oddstick gym"
+   ],
+   "language": "en",
+   "category": "1",
+   "publishAt": "2027-01-01T10:00:00-05:00"
+  }
+ ]
 }
