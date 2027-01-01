@@ -41,6 +41,10 @@ Phim dài đi thẳng từ gói mã hoá ở mục Releases của `video-youtube
 `url`, `file` (tên MP4 trong gói), `sha256` của gói đã duyệt, `sealed` (khoá riêng của đúng gói đó, chỉ máy có `YT_CLIENT_JSON` mở được),
 `limit` (tuỳ chọn, hạ đỉnh âm thanh). Phiên không tạo được Releases thì cắt gói thành các mảnh dưới 100 MB ở nhánh tạm (`files_branch`) và ghi `"parts": ["HD007.p0", "HD007.p1"]` thay cho `url`. Lệnh `seal` in khoá công khai để niêm phong; không đăng gì.
 
+## Phim của Đế Chế Cờ (kythu)
+
+Phim dựng ở luồng `san-xuat` của repo công khai `kythu`, nằm ở Artifacts. Ghi `"artifacts": [{"run": 123, "name": "HD028_dai-12-40_ngang", "folder": "dcc/HD028"}]`, rồi dùng `"clip": "dcc/HD028/ban-dang.mp4"` và `"thumbnail": "dcc/HD028/thumbnail.jpg"`. Không phải chép phim vào repo này, không cần nhánh tạm.
+
 ## Kiểm kê kênh (chỉ đọc)
 
 `{"action": "inventory", "channel": "@...", "to": "<khóa công khai X25519, base64>"}` đọc mọi video, danh sách phát và trang kênh, mã hóa bằng khóa trong `to`, để ở artifact `inventory` 1 ngày. Không đổi gì trên kênh.

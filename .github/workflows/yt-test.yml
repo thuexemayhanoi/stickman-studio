@@ -25,6 +25,21 @@ jobs:
           case "$B" in *[!a-z0-9-]*) echo "Bad branch name"; exit 1;; esac
           git fetch -q --depth 1 origin "refs/heads/$B"
           git archive FETCH_HEAD | tar -x -C yt_test
+      - name: Bring in films that the kythu workshop rendered
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          python3 - <<'PY' > /tmp/films
+          import json, re
+          for a in json.load(open('yt_test/request.json')).get('artifacts', []):
+              run, name, folder = str(a['run']), a['name'], a['folder']
+              if not (re.fullmatch(r'[0-9]+', run) and re.fullmatch(r'[A-Za-z0-9_-]+', name) and re.fullmatch(r'dcc/[A-Za-z0-9_-]+', folder)):
+                  raise SystemExit('Bad artifact')
+              print(run, name, folder)
+          PY
+          while read -r RUN NAME FOLDER; do
+            gh run download "$RUN" -R thuexemayhanoi/kythu -n "$NAME" -D "yt_test/$FOLDER"
+            ls -la "yt_test/$FOLDER"
+          done < /tmp/films
       - name: Run the request
         env:
           YT_CLIENT_JSON: ${{ secrets.YT_CLIENT_JSON }}
