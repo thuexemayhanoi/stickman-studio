@@ -1,35 +1,41 @@
 {
  "action": "upload",
- "channel": "@kydaiphongvan",
- "files_branch": "tt-ct52",
+ "channel": "@dechecocacloai",
+ "files_branch": "dcc-hd043",
  "items": [
   {
-   "clip": "CT52.mp4",
-   "thumbnail": "CT52.jpg",
-   "title": "Ra toà vì không chịu đi ngang, ai ngờ đang cứu vua! Luật cờ tướng | Tiểu Tốt Giang Hồ Tập 52 #Shorts",
-   "description": "Quân bị ghim là quân đang đứng che cho Tướng nhà, hễ bước khỏi đường ấy là Tướng bị chiếu. Tiểu Tốt bị đưa ra xử vì cãi lệnh đi ngang, bèn dựng lại thế cờ ngay tại công đường bằng mấy cái chén trà.\n\nTiểu Tốt Giang Hồ là loạt hoạt hình 3D hài cổ trang, mỗi tập một luật cờ tướng gây chuyện dở khóc dở cười ở Thành Phố Cờ Tướng. Tập 52: Phiên toà xử quân ghim.\n\nBấm Đăng ký kênh Kỳ Đài Phong Vân để xem tập mới lúc 17 giờ mỗi ngày: https://www.youtube.com/@kydaiphongvan\n\nHình dựng bằng đồ họa 3D, giọng đọc tổng hợp bằng AI. Nhạc và tiếng động nguyên bản.\n\n#cotuong #hoathinh3d #tieutotgiangho",
-   "category": "1",
-   "publishAt": "2027-02-21T17:00:00+07:00",
+   "package": {
+    "parts": [
+     "HD043.p0",
+     "HD043.p1"
+    ],
+    "file": "HD043.mp4",
+    "sha256": "715b8b80797ae71e9451796f79acea3b8feb7f65dda8f5b38d5b2f62aac9452d",
+    "sealed": "mBKT0up5XhfNTVVgE21UDFQ7RBXqYkoiKgLBOxXTDDHZWmgYKXQt5SLlTVRR+xXhHnz3jD+MN1h9iHB32747Jdo/kLEkWFm/sYWcAqjlUy1PlTeyv2kvCMBGUB3ZzWaxdiLPQLPnaehUvbzv"
+   },
+   "thumbnail": "HD043.jpg",
+   "title": "Thiếu 1 Mã vẫn thắng: Trềnh A Sáng lấy TỐT đổi XE | Cờ tướng hay",
+   "description": "Hai lần dao kề cổ, hai lần Hắc Tướng không đâm. Lần thứ ba, người ra tay là một con Tốt. Con Tốt Đổi Cỗ Xe: một ván cờ tướng kể theo giọng kiếm hiệp.\n\nKỳ thủ: quân đỏ Trang Hoành Minh, quân đen Trềnh A Sáng.\nTrận đấu: Giải vô địch châu Á lần 12, năm 2002.\nKết quả: bên đi sau thắng sau 56 hiệp.\nĐòn xuất hiện trong ván: đòn đôi, Xe Pháo phối hợp, chiếu đôi, thí Mã.\n\nCác hồi:\n0:00 Bày trận\n1:43 Đòn đôi\n3:25 Gõ Cửa Lúc Canh Ba\n5:15 Xe Pháo phối hợp\n7:16 Ngồi Yên Mà Tới\n9:09 Lá Rơi Không Tiếng\n10:48 Chiếu mở\n12:07 Trúc Gãy Còn Đứng\n\nNước đi giữ đúng kỳ phổ. Tên chiêu và nhân vật là hư cấu của kênh. Giọng đọc và hình do máy tính tạo ra.\n\nĐế Chế Cờ: cờ tướng, cờ úp, cờ vua kể theo giọng kiếm hiệp. https://www.youtube.com/@dechecocacloai\n\n#CờTướng #DeCheCo #BinhLuanCo #TrềnhASáng",
+   "category": "20",
    "tags": [
     "cờ tướng",
-    "luật cờ tướng",
-    "quân bị ghim",
-    "ghim quân cờ tướng",
-    "chiếu tướng",
-    "quân tốt cờ tướng",
+    "bình luận cờ tướng",
+    "cờ tướng hay",
+    "ván cờ tướng đỉnh cao",
     "chiến thuật cờ tướng",
-    "cách chơi cờ tướng",
-    "học cờ tướng",
-    "cờ tướng cơ bản",
-    "cờ tướng giải trí",
-    "hoạt hình cờ tướng",
-    "tiểu tốt giang hồ",
-    "hoạt hình 3d",
-    "hoạt hình hài",
-    "co tuong",
-    "xiangqi"
+    "cờ tướng Việt Nam",
+    "Trang Hoành Minh",
+    "Trềnh A Sáng",
+    "cờ tướng đòn đôi",
+    "cờ tướng xe pháo phối hợp",
+    "cờ tướng chiếu đôi",
+    "cờ tướng thí mã",
+    "con tốt đổi cỗ xe",
+    "cờ kiếm hiệp",
+    "đế chế cờ"
    ],
-   "language": "vi"
+   "language": "vi",
+   "publishAt": "2027-01-01T21:44:00+07:00"
   }
  ]
 }
