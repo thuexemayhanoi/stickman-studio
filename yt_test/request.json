@@ -4,35 +4,40 @@
  "artifacts": [
   {
    "run": 53186666969,
-   "name": "HD028_dai-12-40_ngang",
-   "folder": "dcc/HD028"
+   "name": "HD059_dai-12-40_ngang",
+   "folder": "dcc/HD059"
   },
   {
    "run": 53186666969,
-   "name": "HD034_dai-12-40_ngang",
-   "folder": "dcc/HD034"
+   "name": "HD035_dai-12-40_ngang",
+   "folder": "dcc/HD035"
   },
   {
    "run": 53186666969,
-   "name": "HD047_dai-12-40_ngang",
-   "folder": "dcc/HD047"
+   "name": "HD048_dai-12-40_ngang",
+   "folder": "dcc/HD048"
   },
   {
    "run": 53186666969,
-   "name": "HD032_dai-12-40_ngang",
-   "folder": "dcc/HD032"
+   "name": "HD057_dai-12-40_ngang",
+   "folder": "dcc/HD057"
+  },
+  {
+   "run": 53186666969,
+   "name": "HD060_dai-12-40_ngang",
+   "folder": "dcc/HD060"
   }
  ],
  "items": [
   {
-   "clip": "dcc/HD028/ban-dang.mp4",
-   "thumbnail": "dcc/HD028/thumbnail.jpg",
-   "title": "Mất trắng 1 PHÁO ở ván sống còn: Vương Thiên Nhất gặp Trịnh Duy Đồng 2019 | Cờ tướng hay",
-   "description": "Một khẩu Pháo lao vào chỗ chết. Và chính cái xác của nó làm đổi cả ván cờ này. Mồi Ở Trung Lộ: một ván cờ tướng kể theo giọng kiếm hiệp.\n\nKỳ thủ: quân đỏ Trịnh Duy Đồng, quân đen Vương Thiên Nhất.\nTrận đấu: Cúp Bích Quế Viên lần 8, năm 2019.\nKết quả: bên đi sau thắng sau 56 hiệp.\nĐòn xuất hiện trong ván: Pháo đầu, Xe Pháo phối hợp.\n\nCác hồi:\n0:00 Bày trận\n6:52 Lao Mình Vào Lửa\n10:51 Mở Toang Cửa Chính\n11:55 Xe Pháo phối hợp\n\nKỳ phổ ván này theo một nguồn.\n\nNước đi giữ đúng kỳ phổ. Tên chiêu và nhân vật là hư cấu của kênh. Giọng đọc và hình do máy tính tạo ra.\n\nBật phụ đề (CC) nếu bạn xem không có tiếng.\n\nĐế Chế Cờ: cờ tướng, cờ úp, cờ vua kể theo giọng kiếm hiệp. https://www.youtube.com/@dechecocacloai\n\n#CờTướng #DeCheCo #BinhLuanCo #VươngThiênNhất",
+   "clip": "dcc/HD059/ban-dang.mp4",
+   "thumbnail": "dcc/HD059/thumbnail.jpg",
+   "title": "Đại sư Lữ Khâm vỡ trận từ HIỆP 8: Trịnh Duy Đồng đánh Pháo giữa 2010 | Cờ tướng hay",
+   "description": "Nhát Chém Hiệp Thứ Tám: một ván cờ tướng kể theo giọng kiếm hiệp.\n\nKỳ thủ: quân đỏ Trịnh Duy Đồng, quân đen Lữ Khâm.\nTrận đấu: Giải cá nhân toàn quốc Trung Quốc 2010.\nKết quả: bên đi trước thắng sau 48 hiệp.\nĐòn xuất hiện trong ván: Pháo đầu, thí Xe, Xe Pháo phối hợp.\n\nCác hồi:\n0:00 Bày trận\n1:25 Pháo đầu\n3:12 Chém Ngang Trung Lộ\n6:57 Thí Xe\n12:29 Xe Pháo phối hợp\n\nNước đi giữ đúng kỳ phổ. Tên chiêu và nhân vật là hư cấu của kênh. Giọng đọc và hình do máy tính tạo ra.\n\nBật phụ đề (CC) nếu bạn xem không có tiếng.\n\nĐế Chế Cờ: cờ tướng, cờ úp, cờ vua kể theo giọng kiếm hiệp. https://www.youtube.com/@dechecocacloai\n\n#CờTướng #DeCheCo #BinhLuanCo #TrịnhDuyĐồng",
    "category": "20",
    "language": "vi",
    "tags": [
-    "cờ tướng vương thiên nhất",
+    "cờ tướng lữ khâm",
     "cờ tướng",
     "bình luận cờ tướng",
     "cờ tướng hay",
@@ -40,94 +45,120 @@
     "chiến thuật cờ tướng",
     "cờ tướng Việt Nam",
     "Trịnh Duy Đồng",
-    "Vương Thiên Nhất",
+    "Lữ Khâm",
     "cờ tướng pháo đầu",
+    "cờ tướng thí xe",
     "cờ tướng xe pháo phối hợp",
-    "mồi ở trung lộ",
+    "nhát chém hiệp thứ tám",
     "cờ kiếm hiệp",
     "đế chế cờ"
    ],
-   "publishAt": "2027-01-02T19:00:00+07:00"
+   "publishAt": "2027-01-06T19:00:00+07:00"
   },
   {
-   "clip": "dcc/HD034/ban-dang.mp4",
-   "thumbnail": "dcc/HD034/thumbnail.jpg",
-   "title": "Con MÃ xông vào góc đáy rồi kẹt luôn: Hồng Trí gặp Uông Dương 2006 | Cờ tướng hay",
-   "description": "Con Mã Trong Góc Đáy: một ván cờ tướng kể theo giọng kiếm hiệp.\n\nKỳ thủ: quân đỏ Hồng Trí, quân đen Uông Dương.\nTrận đấu: Giải đại sư thế giới MMI lần 2, năm 2006.\nKết quả: bên đi sau thắng sau 55 hiệp.\nĐòn xuất hiện trong ván: Pháo đầu, thí Mã, Xe Pháo phối hợp, đòn đôi.\n\nCác hồi:\n0:00 Bày trận\n5:07 Mượn Lính Bắn Tượng\n6:30 Thí Mã\n8:59 Vào Hang Không Lối\n10:25 Xe Pháo phối hợp\n11:45 Mã ngọa tào\n\nNước đi giữ đúng kỳ phổ. Tên chiêu và nhân vật là hư cấu của kênh. Giọng đọc và hình do máy tính tạo ra.\n\nBật phụ đề (CC) nếu bạn xem không có tiếng.\n\nĐế Chế Cờ: cờ tướng, cờ úp, cờ vua kể theo giọng kiếm hiệp. https://www.youtube.com/@dechecocacloai\n\n#CờTướng #DeCheCo #BinhLuanCo #UôngDương",
+   "clip": "dcc/HD035/ban-dang.mp4",
+   "thumbnail": "dcc/HD035/thumbnail.jpg",
+   "title": "Đang thắng chắc, đi 1 nước PHÁO là trắng tay: Hứa Ngân Xuyên gặp Lữ Khâm 2005 | Cờ tướng hay",
+   "description": "Khẩu Pháo Đi Lạc: một ván cờ tướng kể theo giọng kiếm hiệp.\n\nKỳ thủ: quân đỏ Hứa Ngân Xuyên, quân đen Lữ Khâm.\nTrận đấu: Giải xếp hạng siêu cấp Kỳ Thanh 2004–2005.\nKết quả: bên đi sau thắng sau 43 hiệp.\nĐòn xuất hiện trong ván: Pháo đầu, thí Xe, chiếu mở.\n\nCác hồi:\n0:00 Bày trận\n4:39 Chín Bước Lấy Xe\n8:19 Người Ngồi Ngoài Biên\n10:23 Chiếu mở\n\nNước đi giữ đúng kỳ phổ. Tên chiêu và nhân vật là hư cấu của kênh. Giọng đọc và hình do máy tính tạo ra.\n\nBật phụ đề (CC) nếu bạn xem không có tiếng.\n\nĐế Chế Cờ: cờ tướng, cờ úp, cờ vua kể theo giọng kiếm hiệp. https://www.youtube.com/@dechecocacloai\n\n#CờTướng #DeCheCo #BinhLuanCo #LữKhâm",
    "category": "20",
    "language": "vi",
    "tags": [
-    "cờ tướng uông dương",
+    "cờ tướng hứa ngân xuyên",
     "cờ tướng",
     "bình luận cờ tướng",
     "cờ tướng hay",
     "ván cờ tướng đỉnh cao",
     "chiến thuật cờ tướng",
     "cờ tướng Việt Nam",
-    "Hồng Trí",
-    "Uông Dương",
+    "Hứa Ngân Xuyên",
+    "Lữ Khâm",
     "cờ tướng pháo đầu",
+    "cờ tướng thí xe",
+    "cờ tướng chiếu mở",
+    "khẩu pháo đi lạc",
+    "cờ kiếm hiệp",
+    "đế chế cờ"
+   ],
+   "publishAt": "2027-01-07T19:00:00+07:00"
+  },
+  {
+   "clip": "dcc/HD048/ban-dang.mp4",
+   "thumbnail": "dcc/HD048/thumbnail.jpg",
+   "title": "Nguyễn Thành Bảo hạ kỳ vương Triệu Quốc Vinh: 1 khẩu PHÁO chui tận sân sau, 2012 | Cờ tướng",
+   "description": "Khẩu Pháo Vào Sân Sau: một ván cờ tướng kể theo giọng kiếm hiệp.\n\nKỳ thủ: quân đỏ Nguyễn Thành Bảo, quân đen Triệu Quốc Vinh.\nTrận đấu: Giải danh nhân quốc tế Cúp Hàn Tín lần 4, năm 2012.\nKết quả: bên đi trước thắng sau 42 hiệp.\nĐòn xuất hiện trong ván: Pháo đầu, Xe Pháo phối hợp, đòn đôi, thí Mã.\n\nCác hồi:\n0:00 Bày trận\n3:25 Vào Nhà Không Gõ Cửa\n5:07 Xe Pháo phối hợp\n6:35 Đòn đôi\n8:48 Im Bốn Mươi Nước\n11:25 Thí Mã\n\nKỳ phổ ván này theo một nguồn.\n\nNước đi giữ đúng kỳ phổ. Tên chiêu và nhân vật là hư cấu của kênh. Giọng đọc và hình do máy tính tạo ra.\n\nBật phụ đề (CC) nếu bạn xem không có tiếng.\n\nĐế Chế Cờ: cờ tướng, cờ úp, cờ vua kể theo giọng kiếm hiệp. https://www.youtube.com/@dechecocacloai\n\n#CờTướng #DeCheCo #BinhLuanCo #NguyễnThànhBảo",
+   "category": "20",
+   "language": "vi",
+   "tags": [
+    "cờ tướng nguyễn thành bảo",
+    "cờ tướng",
+    "bình luận cờ tướng",
+    "cờ tướng hay",
+    "ván cờ tướng đỉnh cao",
+    "chiến thuật cờ tướng",
+    "cờ tướng Việt Nam",
+    "Nguyễn Thành Bảo",
+    "Triệu Quốc Vinh",
+    "cờ tướng pháo đầu",
+    "cờ tướng xe pháo phối hợp",
+    "cờ tướng đòn đôi",
     "cờ tướng thí mã",
-    "cờ tướng xe pháo phối hợp",
-    "cờ tướng đòn đôi",
-    "con mã trong góc đáy",
+    "khẩu pháo vào sân sau",
     "cờ kiếm hiệp",
     "đế chế cờ"
    ],
-   "publishAt": "2027-01-04T19:00:00+07:00"
+   "publishAt": "2027-01-09T19:00:00+07:00"
   },
   {
-   "clip": "dcc/HD047/ban-dang.mp4",
-   "thumbnail": "dcc/HD047/thumbnail.jpg",
-   "title": "Bỏ qua nước THẮNG NGAY mà vẫn thắng: Mạnh Thần gặp Hác Kế Siêu 2016 | Cờ tướng hay",
-   "description": "Cửa Giữa Mở Hai Lần: một ván cờ tướng kể theo giọng kiếm hiệp.\n\nKỳ thủ: quân đỏ Hác Kế Siêu, quân đen Mạnh Thần.\nTrận đấu: Giải Quốc thủ toàn quốc lần 5, Ôn Lĩnh, năm 2016.\nKết quả: bên đi sau thắng sau 54 hiệp.\nĐòn xuất hiện trong ván: đòn đôi, Xe Pháo phối hợp, Mã ngọa tào, chiếu đôi.\n\nCác hồi:\n0:00 Bày trận\n2:39 Đòn đôi\n7:51 Xe Pháo phối hợp\n9:14 Một Mạch Tới Đáy\n10:23 Song Pháo\n11:53 Chiếu mở\n\nKỳ phổ ván này theo một nguồn.\n\nNước đi giữ đúng kỳ phổ. Tên chiêu và nhân vật là hư cấu của kênh. Giọng đọc và hình do máy tính tạo ra.\n\nBật phụ đề (CC) nếu bạn xem không có tiếng.\n\nĐế Chế Cờ: cờ tướng, cờ úp, cờ vua kể theo giọng kiếm hiệp. https://www.youtube.com/@dechecocacloai\n\n#CờTướng #DeCheCo #BinhLuanCo #MạnhThần",
+   "clip": "dcc/HD057/ban-dang.mp4",
+   "thumbnail": "dcc/HD057/thumbnail.jpg",
+   "title": "Săn suốt 12 hiệp rồi SẢY TAY: Từ Thiên Hồng gặp Lữ Khâm, Cúp Ngũ Dương 1991 | Cờ tướng hay",
+   "description": "Con mồi đã mệt. Đường chạy đã hết. Chỉ còn phải bóp cò. Vậy mà con mồi quay lại, và cắn. Ba Nước Cuối Của Cuộc Săn: một ván cờ tướng kể theo giọng kiếm hiệp.\n\nKỳ thủ: quân đỏ Từ Thiên Hồng, quân đen Lữ Khâm.\nTrận đấu: Cúp Ngũ Dương lần 11, năm 1991.\nKết quả: bên đi sau thắng sau 49 hiệp.\nĐòn xuất hiện trong ván: Pháo đầu, Xe Pháo phối hợp, đòn đôi.\n\nCác hồi:\n0:00 Bày trận\n7:42 Xe Pháo phối hợp\n8:42 Mũi Tên Trúng Cổng\n10:18 Con Mồi Quay Lại\n11:13 Đòn đôi\n\nNước đi giữ đúng kỳ phổ. Tên chiêu và nhân vật là hư cấu của kênh. Giọng đọc và hình do máy tính tạo ra.\n\nBật phụ đề (CC) nếu bạn xem không có tiếng.\n\nĐế Chế Cờ: cờ tướng, cờ úp, cờ vua kể theo giọng kiếm hiệp. https://www.youtube.com/@dechecocacloai\n\n#CờTướng #DeCheCo #BinhLuanCo #LữKhâm",
    "category": "20",
    "language": "vi",
    "tags": [
-    "cờ tướng mạnh thần",
+    "cờ tướng lữ khâm",
     "cờ tướng",
     "bình luận cờ tướng",
     "cờ tướng hay",
     "ván cờ tướng đỉnh cao",
     "chiến thuật cờ tướng",
     "cờ tướng Việt Nam",
-    "Hác Kế Siêu",
-    "Mạnh Thần",
-    "cờ tướng đòn đôi",
-    "cờ tướng xe pháo phối hợp",
-    "cờ tướng mã ngọa tào",
-    "cờ tướng chiếu đôi",
-    "cửa giữa mở hai lần",
-    "cờ kiếm hiệp",
-    "đế chế cờ"
-   ],
-   "publishAt": "2027-01-05T19:00:00+07:00"
-  },
-  {
-   "clip": "dcc/HD032/ban-dang.mp4",
-   "thumbnail": "dcc/HD032/thumbnail.jpg",
-   "title": "Ăn MÃ vội 1 nước, mất vé chung kết? Cát Chấn Y gặp Doãn Thăng, giải thế giới 2025 | Cờ",
-   "description": "Con Tượng Bỏ Quên: một ván cờ tướng kể theo giọng kiếm hiệp.\n\nKỳ thủ: quân đỏ Cát Chấn Y, quân đen Doãn Thăng.\nTrận đấu: Giải vô địch thế giới lần 19, Thượng Hải, năm 2025.\nKết quả: bên đi sau thắng sau 34 hiệp.\nĐòn xuất hiện trong ván: Pháo đầu, đòn đôi, Xe Pháo phối hợp.\n\nCác hồi:\n0:00 Bày trận\n1:15 Pháo đầu\n5:40 Đòn đôi\n9:32 Khoét Trung Lộ\n11:11 Mượn Vai Người Lính\n\nKỳ phổ ván này theo một nguồn.\n\nNước đi giữ đúng kỳ phổ. Tên chiêu và nhân vật là hư cấu của kênh. Giọng đọc và hình do máy tính tạo ra.\n\nBật phụ đề (CC) nếu bạn xem không có tiếng.\n\nĐế Chế Cờ: cờ tướng, cờ úp, cờ vua kể theo giọng kiếm hiệp. https://www.youtube.com/@dechecocacloai\n\n#CờTướng #DeCheCo #BinhLuanCo #DoãnThăng",
-   "category": "20",
-   "language": "vi",
-   "tags": [
-    "cờ tướng doãn thăng",
-    "cờ tướng",
-    "bình luận cờ tướng",
-    "cờ tướng hay",
-    "ván cờ tướng đỉnh cao",
-    "chiến thuật cờ tướng",
-    "cờ tướng Việt Nam",
-    "Cát Chấn Y",
-    "Doãn Thăng",
+    "Từ Thiên Hồng",
+    "Lữ Khâm",
     "cờ tướng pháo đầu",
-    "cờ tướng đòn đôi",
     "cờ tướng xe pháo phối hợp",
-    "con tượng bỏ quên",
+    "cờ tướng đòn đôi",
+    "ba nước cuối của cuộc săn",
     "cờ kiếm hiệp",
     "đế chế cờ"
    ],
-   "publishAt": "2027-01-08T19:00:00+07:00"
+   "publishAt": "2027-01-10T19:00:00+07:00"
+  },
+  {
+   "clip": "dcc/HD060/ban-dang.mp4",
+   "thumbnail": "dcc/HD060/thumbnail.jpg",
+   "title": "Tướng bước 1 Ô là thua: Nguyễn Thành Bảo gặp Lại Lý Huynh, ASIAD 2010 | Cờ tướng hay",
+   "description": "Một Bước Tướng Ở Hiệp 61: một ván cờ tướng kể theo giọng kiếm hiệp.\n\nKỳ thủ: quân đỏ Nguyễn Thành Bảo, quân đen Lại Lý Huynh.\nTrận đấu: ASIAD Quảng Châu 2010.\nKết quả: bên đi trước thắng sau 63 hiệp.\nĐòn xuất hiện trong ván: Pháo đầu, Xe Pháo phối hợp, đòn đôi.\n\nCác hồi:\n0:00 Bày trận\n2:32 Xe Pháo phối hợp\n4:44 Kéo Rèm Bắn Súng\n6:57 Đòn đôi\n8:42 Ngựa Lao Vào Lửa\n11:52 Súng Kê Đầu Giường\n\nKỳ phổ ván này theo một nguồn.\n\nNước đi giữ đúng kỳ phổ. Tên chiêu và nhân vật là hư cấu của kênh. Giọng đọc và hình do máy tính tạo ra.\n\nBật phụ đề (CC) nếu bạn xem không có tiếng.\n\nĐế Chế Cờ: cờ tướng, cờ úp, cờ vua kể theo giọng kiếm hiệp. https://www.youtube.com/@dechecocacloai\n\n#CờTướng #DeCheCo #BinhLuanCo #NguyễnThànhBảo",
+   "category": "20",
+   "language": "vi",
+   "tags": [
+    "cờ tướng lại lý huynh",
+    "cờ tướng",
+    "bình luận cờ tướng",
+    "cờ tướng hay",
+    "ván cờ tướng đỉnh cao",
+    "chiến thuật cờ tướng",
+    "cờ tướng Việt Nam",
+    "Nguyễn Thành Bảo",
+    "Lại Lý Huynh",
+    "cờ tướng pháo đầu",
+    "cờ tướng xe pháo phối hợp",
+    "cờ tướng đòn đôi",
+    "một bước tướng ở hiệp 61",
+    "cờ kiếm hiệp",
+    "đế chế cờ"
+   ],
+   "publishAt": "2027-01-11T19:00:00+07:00"
   }
  ]
 }
